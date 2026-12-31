@@ -1,0 +1,450 @@
+{
+ "start": "2027-01-01",
+ "lede": "Sixty-six days to MP SET on 7 March 2027, then week by week to UGC NET. On a working day the three items take about three hours; on Sundays there is a full paper.",
+ "intro": "<div class='callout'><div class='ct'>How to use it</div><p>Tick what you finish. If you miss a day, do not double the next one: move on, and use Saturday to catch up. The MP SET date is tentative; if it moves, the last two weeks move with it and the weeks before stay as they are.</p></div>",
+ "weeks": [
+  {
+   "title": "Start: find your level",
+   "goal": "Three days to see where you stand before you study. Do not worry about the score.",
+   "days": [
+    [
+     "Read [the two exams](exams.html) and tick what you already know on [the syllabus](syllabus.html)",
+     "**Questions:** [Paper 1, November 2017](pyq/net-2017-11-p1.html) as a timed test",
+     "Write down your three weakest Paper 1 units"
+    ],
+    [
+     "**Questions:** [UGC NET English, July 2018](pyq/net-2018-07-p2.html) as a timed test, 2 hours",
+     "Read the explanation of every wrong answer",
+     "Skim the [timeline of English literature](notes/ref-timeline.html)"
+    ],
+    [
+     "Skim the unit pages of the [notes](notes/index.html), only the headings",
+     "**English:** Greek and Roman drama; Aristotle's terms ([notes](notes/p2-u01.html))",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ]
+   ]
+  },
+  {
+   "title": "Week 1: Drama, and Teaching Aptitude",
+   "goal": "Drama is usually among the biggest units. Learn dates and characters as you go.",
+   "days": [
+    [
+     "**English:** miracle, mystery and morality plays; University Wits; Marlowe ([notes](notes/p2-u01.html))",
+     "**Paper 1:** teaching: concept, levels, characteristics ([notes](notes/p1-u01.html))",
+     "**Questions:** 25 real questions on [English unit 1](practice.html#p2u1)"
+    ],
+    [
+     "**English:** Shakespeare: order of plays, sources, key lines ([notes](notes/p2-u01.html))",
+     "**Paper 1:** learners: adolescent and adult, individual differences ([notes](notes/p1-u01.html))",
+     "**Questions:** 15 real questions on [Paper 1 unit 1](practice.html#p1u1)"
+    ],
+    [
+     "**English:** Jonson, Webster, Jacobean drama ([notes](notes/p2-u01.html))",
+     "**Paper 1:** factors affecting teaching; methods ([notes](notes/p1-u01.html))",
+     "**Questions:** 25 real questions on [English unit 1](practice.html#p2u1)"
+    ],
+    [
+     "**English:** Restoration comedy to Sheridan ([notes](notes/p2-u01.html))",
+     "**Paper 1:** online learning: SWAYAM, MOOCs, support systems ([notes](notes/p1-u01.html))",
+     "**Questions:** 25 real questions on [English unit 1](practice.html#p2u1)"
+    ],
+    [
+     "**English:** Ibsen, Shaw, Wilde, Irish theatre; Absurd and epic theatre ([notes](notes/p2-u01.html))",
+     "**Paper 1:** evaluation: types, CBCS, computer-based testing ([notes](notes/p1-u01.html))",
+     "**Questions:** 15 real questions on [Paper 1 unit 1](practice.html#p1u1)"
+    ],
+    [
+     "**English:** modern British, American, Indian and African drama ([notes](notes/p2-u01.html))",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)",
+     "**Questions:** 50 real questions on [English unit 1](practice.html#p2u1)"
+    ],
+    [
+     "**Questions:** [UGC NET English, June 2019](pyq/net-2019-06-p2.html), full paper in 2 hours",
+     "Go through every wrong answer the same day",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ]
+   ]
+  },
+  {
+   "title": "Week 2: Poetry, and Research Aptitude",
+   "goal": "Read each poet's two or three most asked poems, not only the notes.",
+   "days": [
+    [
+     "**English:** Old and Middle English; Chaucer ([notes](notes/p2-u02.html))",
+     "**Paper 1:** research: meaning, types, positivism ([notes](notes/p1-u02.html))",
+     "**Questions:** 25 real questions on [English unit 2](practice.html#p2u2)"
+    ],
+    [
+     "**English:** Wyatt to Spenser; sonnet types; Shakespeare's sonnets ([notes](notes/p2-u02.html))",
+     "**Paper 1:** methods: experimental, descriptive, historical ([notes](notes/p1-u02.html))",
+     "**Questions:** 15 real questions on [Paper 1 unit 2](practice.html#p1u2)"
+    ],
+    [
+     "**English:** Donne and the Metaphysicals; Milton ([notes](notes/p2-u02.html))",
+     "**Paper 1:** steps of research; sampling; hypothesis ([notes](notes/p1-u02.html))",
+     "**Questions:** 25 real questions on [English unit 2](practice.html#p2u2)"
+    ],
+    [
+     "**English:** Dryden, Pope, Gray, Blake ([notes](notes/p2-u02.html))",
+     "**Paper 1:** thesis writing and referencing styles ([notes](notes/p1-u02.html))",
+     "**Questions:** 25 real questions on [English unit 2](practice.html#p2u2)"
+    ],
+    [
+     "**English:** the Romantics ([notes](notes/p2-u02.html))",
+     "**Paper 1:** ICT in research; ethics ([notes](notes/p1-u02.html))",
+     "**Questions:** 15 real questions on [Paper 1 unit 2](practice.html#p1u2)"
+    ],
+    [
+     "**English:** Victorians; Hopkins; war poets ([notes](notes/p2-u02.html))",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)",
+     "**Questions:** 50 real questions on [English unit 2](practice.html#p2u2)"
+    ],
+    [
+     "**Questions:** [UGC NET English, December 2019](pyq/net-2019-12-p2.html), full paper in 2 hours",
+     "Go through every wrong answer the same day",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ]
+   ]
+  },
+  {
+   "title": "Week 3: Modern poetry and Fiction, Communication",
+   "goal": "Fiction is the longest list in the syllabus. Use the tables, then the questions.",
+   "days": [
+    [
+     "**English:** Yeats, Eliot, Auden to Heaney; prosody ([notes](notes/p2-u02.html))",
+     "**Paper 1:** communication: types, models ([notes](notes/p1-u04.html))",
+     "**Questions:** 25 real questions on [English unit 2](practice.html#p2u2)"
+    ],
+    [
+     "**English:** American, Indian and postcolonial poetry ([notes](notes/p2-u02.html))",
+     "**Paper 1:** barriers; classroom communication ([notes](notes/p1-u04.html))",
+     "**Questions:** 15 real questions on [Paper 1 unit 4](practice.html#p1u4)"
+    ],
+    [
+     "**English:** rise of the novel to Austen; Gothic ([notes](notes/p2-u03.html))",
+     "**Paper 1:** mass media and society ([notes](notes/p1-u04.html))",
+     "**Questions:** 25 real questions on [English unit 3](practice.html#p2u3)"
+    ],
+    [
+     "**English:** Victorian novel ([notes](notes/p2-u03.html))",
+     "**Paper 1:** comprehension: method, then two passages ([notes](notes/p1-u03.html))",
+     "**Questions:** 10 real questions on [Paper 1 unit 3](practice.html#p1u3)"
+    ],
+    [
+     "**English:** James, Conrad, Forster; Joyce, Woolf, Lawrence ([notes](notes/p2-u03.html))",
+     "**Paper 1:** two more passages against the clock ([notes](notes/p1-u03.html))",
+     "**Questions:** 25 real questions on [English unit 3](practice.html#p2u3)"
+    ],
+    [
+     "**English:** British fiction after 1945; American novel ([notes](notes/p2-u03.html))",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)",
+     "**Questions:** 50 real questions on [English unit 3](practice.html#p2u3)"
+    ],
+    [
+     "**Questions:** [UGC NET English, June 2020, shift 1](pyq/net-2020-06-s1-p2.html), full paper in 2 hours",
+     "Go through every wrong answer the same day",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ]
+   ]
+  },
+  {
+   "title": "Week 4: World fiction, Prose and Criticism, Logical Reasoning",
+   "goal": "Literary Criticism pays back quickly: few names, asked every year.",
+   "days": [
+    [
+     "**English:** Indian and postcolonial fiction; the short story ([notes](notes/p2-u03.html))",
+     "**Paper 1:** arguments, propositions, square of opposition ([notes](notes/p1-u06.html))",
+     "**Questions:** 25 real questions on [English unit 3](practice.html#p2u3)"
+    ],
+    [
+     "**English:** prose from Bacon to Johnson ([notes](notes/p2-u04.html))",
+     "**Paper 1:** syllogisms and Venn diagrams ([notes](notes/p1-u06.html))",
+     "**Questions:** 25 real questions on [English unit 4](practice.html#p2u4)"
+    ],
+    [
+     "**English:** Romantic, Victorian, modern and Indian prose ([notes](notes/p2-u04.html))",
+     "**Paper 1:** fallacies; deductive and inductive ([notes](notes/p1-u06.html))",
+     "**Questions:** 25 real questions on [Paper 1 unit 6](practice.html#p1u6)"
+    ],
+    [
+     "**English:** Plato, Aristotle, Horace, Longinus ([notes](notes/p2-u08.html))",
+     "**Paper 1:** Indian logic: pramanas, anumana, hetvabhasa ([notes](notes/p1-u06.html))",
+     "**Questions:** 25 real questions on [English unit 8](practice.html#p2u8)"
+    ],
+    [
+     "**English:** Sidney to Johnson ([notes](notes/p2-u08.html))",
+     "**Paper 1:** Indian logic again: it is asked in almost every paper ([notes](notes/p1-u06.html))",
+     "**Questions:** 25 real questions on [Paper 1 unit 6](practice.html#p1u6)"
+    ],
+    [
+     "**English:** Wordsworth to Arnold and Pater ([notes](notes/p2-u08.html))",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)",
+     "**Questions:** 50 real questions on [English unit 8](practice.html#p2u8)"
+    ],
+    [
+     "**Questions:** [UGC NET English, December 2020 and June 2021, shift 1](pyq/net-2021-06-s1-p2.html), full paper in 2 hours",
+     "Go through every wrong answer the same day",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ]
+   ]
+  },
+  {
+   "title": "Week 5: Criticism and Theory, Maths and Data",
+   "goal": "Do data interpretation with a pen every day. It is five safe questions.",
+   "days": [
+    [
+     "**English:** Eliot, Richards, Empson, Leavis; New Criticism ([notes](notes/p2-u08.html))",
+     "**Paper 1:** number and letter series, coding ([notes](notes/p1-u05.html))",
+     "**Questions:** 25 real questions on [English unit 8](practice.html#p2u8)"
+    ],
+    [
+     "**English:** Formalism, Bakhtin, Frye; Indian poetics ([notes](notes/p2-u08.html))",
+     "**Paper 1:** percentage, ratio, average, profit and loss ([notes](notes/p1-u05.html))",
+     "**Questions:** 15 real questions on [Paper 1 unit 5](practice.html#p1u5)"
+    ],
+    [
+     "**English:** structuralism and narratology ([notes](notes/p2-u09.html))",
+     "**Paper 1:** time and distance, interest ([notes](notes/p1-u05.html))",
+     "**Questions:** 25 real questions on [English unit 9](practice.html#p2u9)"
+    ],
+    [
+     "**English:** Derrida, Foucault, Lacan ([notes](notes/p2-u09.html))",
+     "**Paper 1:** tables and bar charts ([notes](notes/p1-u07.html))",
+     "**Questions:** 15 real questions on [Paper 1 unit 7](practice.html#p1u7)"
+    ],
+    [
+     "**English:** Marxist and feminist theory; gender ([notes](notes/p2-u09.html))",
+     "**Paper 1:** pie and line charts; data and governance ([notes](notes/p1-u07.html))",
+     "**Questions:** 25 real questions on [English unit 9](practice.html#p2u9)"
+    ],
+    [
+     "**English:** postcolonial theory; new historicism; reader response ([notes](notes/p2-u09.html))",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)",
+     "**Questions:** 50 real questions on [English unit 9](practice.html#p2u9)"
+    ],
+    [
+     "**Questions:** [UGC NET English, December 2021 and June 2022, shift 1](pyq/net-2022-06-s1-p2.html), full paper in 2 hours",
+     "Go through every wrong answer the same day",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ]
+   ]
+  },
+  {
+   "title": "Week 6: Cultural Studies and Language, ICT",
+   "goal": "Two units where a short list of names and terms covers most questions.",
+   "days": [
+    [
+     "**English:** postmodernism, ecocriticism, newer theory; Dalit studies ([notes](notes/p2-u09.html))",
+     "**Paper 1:** ICT terms and abbreviations ([notes](notes/p1-u08.html))",
+     "**Questions:** 25 real questions on [English unit 9](practice.html#p2u9)"
+    ],
+    [
+     "**English:** Birmingham and Frankfurt schools ([notes](notes/p2-u07.html))",
+     "**Paper 1:** internet, e-mail, conferencing, security ([notes](notes/p1-u08.html))",
+     "**Questions:** 25 real questions on [English unit 7](practice.html#p2u7)"
+    ],
+    [
+     "**English:** Gramsci, Bourdieu, Barthes, Hall; media and audience ([notes](notes/p2-u07.html))",
+     "**Paper 1:** digital initiatives in higher education ([notes](notes/p1-u08.html))",
+     "**Questions:** 15 real questions on [Paper 1 unit 8](practice.html#p1u8)"
+    ],
+    [
+     "**English:** concepts, phonetics, morphology, syntax ([notes](notes/p2-u05.html))",
+     "**Paper 1:** ICT and governance ([notes](notes/p1-u08.html))",
+     "**Questions:** 25 real questions on [English unit 5](practice.html#p2u5)"
+    ],
+    [
+     "**English:** pragmatics, sociolinguistics, history of English ([notes](notes/p2-u05.html))",
+     "**Paper 1:** SDGs; pollution ([notes](notes/p1-u09.html))",
+     "**Questions:** 25 real questions on [English unit 5](practice.html#p2u5)"
+    ],
+    [
+     "**English:** language teaching methods and testing ([notes](notes/p2-u05.html))",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)",
+     "**Questions:** 50 real questions on [English unit 5](practice.html#p2u5)"
+    ],
+    [
+     "**Questions:** [UGC NET English, December 2022, shift 1](pyq/net-2022-12-s1-p2.html), full paper in 2 hours",
+     "Go through every wrong answer the same day",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ]
+   ]
+  },
+  {
+   "title": "Week 7: English in India and Research Methods, last Paper 1 units",
+   "goal": "Short units with factual questions. Learn the years.",
+   "days": [
+    [
+     "**English:** 1813 to 1904: acts, minutes, despatches ([notes](notes/p2-u06.html))",
+     "**Paper 1:** climate agreements and Indian laws ([notes](notes/p1-u09.html))",
+     "**Questions:** 25 real questions on [English unit 6](practice.html#p2u6)"
+    ],
+    [
+     "**English:** after 1947: commissions, policy, Indian English ([notes](notes/p2-u06.html))",
+     "**Paper 1:** energy resources; hazards ([notes](notes/p1-u09.html))",
+     "**Questions:** 15 real questions on [Paper 1 unit 9](practice.html#p1u9)"
+    ],
+    [
+     "**English:** research process, sources, databases ([notes](notes/p2-u10.html))",
+     "**Paper 1:** ancient India: Takshashila, Nalanda, Vikramashila ([notes](notes/p1-u10.html))",
+     "**Questions:** 25 real questions on [English unit 10](practice.html#p2u10)"
+    ],
+    [
+     "**English:** textual criticism and MLA style ([notes](notes/p2-u10.html))",
+     "**Paper 1:** commissions, UGC, NEP 2020, regulators ([notes](notes/p1-u10.html))",
+     "**Questions:** 15 real questions on [Paper 1 unit 10](practice.html#p1u10)"
+    ],
+    [
+     "**English:** the tables for [authors and works](notes/ref-authors.html) and [awards](notes/ref-awards.html)",
+     "**Paper 1:** governance, value education, skill education ([notes](notes/p1-u10.html))",
+     "**Questions:** 25 real questions on [English unit 10](practice.html#p2u10)"
+    ],
+    [
+     "**English:** [literary terms](notes/ref-terms.html) and [famous lines](notes/ref-quotes.html)",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)",
+     "**Questions:** 50 questions from your weakest units: [practise by unit](practice.html)"
+    ],
+    [
+     "**Questions:** [UGC NET English, December 2023, shift 1](pyq/net-2023-12-s1-p2.html), full paper in 2 hours",
+     "Go through every wrong answer the same day",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ]
+   ]
+  },
+  {
+   "title": "Week 8: MP SET papers",
+   "goal": "From here, whole papers in one sitting. Compare with the MP SET English cut-off: 194 out of 300 (unreserved) in SET 2025.",
+   "days": [
+    [
+     "**Questions:** [MP SET 2022, English](pyq/set-2022-p2.html), 2 hours",
+     "Go through every wrong answer",
+     "**English:** re-read the two units you lost most in"
+    ],
+    [
+     "**Questions:** [MP SET 2022, Paper 1](pyq/set-2022-p1.html), 1 hour",
+     "Go through every wrong answer",
+     "**Paper 1:** re-read the two units you lost most in"
+    ],
+    [
+     "**Questions:** [MP SET 2024, English](pyq/set-2024-p2.html), 2 hours",
+     "Go through every wrong answer",
+     "**English:** [timeline](notes/ref-timeline.html) and [theory terms](notes/ref-theory.html)"
+    ],
+    [
+     "**Questions:** [MP SET 2024, Paper 1](pyq/set-2024-p1.html), 1 hour",
+     "Go through every wrong answer",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ],
+    [
+     "**Questions:** [UGC NET English, June 2025](pyq/net-2025-06-p2.html), 2 hours",
+     "Go through every wrong answer",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ],
+    [
+     "**Questions:** 50 questions from your weakest units: [practise by unit](practice.html)",
+     "**English:** re-read the notes of your weakest unit",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ],
+    [
+     "**Questions:** [Full mock](mock.html): 150 questions, 3 hours, at the exam's time of day",
+     "Go through every wrong answer",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ]
+   ]
+  },
+  {
+   "title": "Last week",
+   "goal": "Nothing new. Short revision, one more paper, sleep.",
+   "days": [
+    [
+     "**Questions:** [MP SET 2025, Paper 1](pyq/set-2025-p1.html), 1 hour",
+     "Go through every wrong answer",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ],
+    [
+     "**Questions:** [UGC NET English, December 2025](pyq/net-2025-12-p2.html), 2 hours",
+     "Go through every wrong answer",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ],
+    [
+     "**English:** units 8 and 9, names and terms only",
+     "**Paper 1:** Indian logic, SDGs, ICT terms",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ],
+    [
+     "**English:** [authors and works](notes/ref-authors.html), [awards](notes/ref-awards.html)",
+     "**Paper 1:** commissions and years",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ],
+    [
+     "**English:** units 6 and 10",
+     "One data interpretation set and one passage",
+     "**Revise:** everything due in [Revision](revision.html), then 20 [flashcards](flashcards.html)"
+    ],
+    [
+     "Print the admit card, check the centre and the reporting time",
+     "Black ball-point pens and photo ID in the bag",
+     "Stop by evening and sleep early"
+    ],
+    [
+     "**MP SET 2027** (tentative date). Answer all 150 questions: nothing is taken off for a wrong one"
+    ]
+   ]
+  }
+ ],
+ "after": {
+  "title": "After MP SET: to UGC NET and the JRF line",
+  "sub": "NTA has not announced the June 2027 dates. The last June exams began on 13 June 2023, 25 June 2025 and 22 June 2026, so this plan aims to be ready by mid-June. JRF needs far more than NET: in December 2025 the unreserved cut-offs in English were 186 for JRF and 164 for Assistant Professor, out of 300.",
+  "rows": [
+   [
+    "8 to 14 March",
+    "Rest two days. List every question you were unsure of in MP SET",
+    "Same",
+    "None"
+   ],
+   [
+    "15 to 28 March",
+    "Units 1 to 3 again, now with the harder half: American, postcolonial, world literature",
+    "Units 5 and 7 daily, 20 minutes",
+    "One second-shift paper a week: [June 2020 S2](pyq/net-2020-06-s2-p2.html), [June 2021 S2](pyq/net-2021-06-s2-p2.html)"
+   ],
+   [
+    "29 March to 11 April",
+    "Units 8 and 9 from the original texts: read ten short primary extracts",
+    "Unit 6 with Indian logic",
+    "[June 2022 S2](pyq/net-2022-06-s2-p2.html), [December 2022 S2](pyq/net-2022-12-s2-p2.html)"
+   ],
+   [
+    "12 to 25 April",
+    "Units 5, 6, 7 and 10: make them your safest forty questions",
+    "Units 1 and 2",
+    "[June 2023 S1](pyq/net-2023-06-s1-p2.html) and [S2](pyq/net-2023-06-s2-p2.html)"
+   ],
+   [
+    "26 April to 9 May",
+    "Unit 4 and unseen passages; tables of authors, awards, journals",
+    "Units 9 and 10, with the year's news",
+    "[December 2023 S2](pyq/net-2023-12-s2-p2.html), [June 2024 S1](pyq/net-2024-06-s1-p2.html)"
+   ],
+   [
+    "10 to 23 May",
+    "Weakest two units only",
+    "Weakest two units only",
+    "[June 2024 S2](pyq/net-2024-06-s2-p2.html), [December 2024](pyq/net-2024-12-p2.html), one [full mock](mock.html) a week"
+   ],
+   [
+    "24 May to 6 June",
+    "Revision list to zero; flashcards daily",
+    "Revision list to zero",
+    "[June 2026 re-test](pyq/net-2026-06-p2.html), two full mocks a week in the 3-hour slot"
+   ],
+   [
+    "7 June to the exam",
+    "Names, terms, dates. No new books",
+    "Data interpretation and one passage daily",
+    "[December 2026](pyq/net-2026-12-p2.html), then only revision"
+   ]
+  ],
+  "foot": "<p class='small muted'>A sensible target for JRF: 75 or more of 100 in English and 36 or more of 50 in Paper 1, which is 222 out of 300. That would have cleared the December 2025 line with room to spare and come just under the unusually high June 2026 re-test line of 226. Cut-offs move with every paper, so treat it as a target, not a promise.</p>"
+ }
+}
