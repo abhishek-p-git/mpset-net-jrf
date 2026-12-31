@@ -156,7 +156,7 @@ b) E, A, D, C, B
 c) A, B, C, D, E
 d) A, C, D, B, E
 ANS: a
-EXP: *Love's Labour's Lost* is an early comedy and *The Tempest* one of the last plays, which fixes option a. Check: this is really the usual order of writing; *Twelfth Night* and *The Tempest* were both first printed in the First Folio of 1623.
+EXP: *Love's Labour's Lost* is an early comedy and *The Tempest* one of the last plays, which fixes option a. The dates of printing fit it too: *Love's Labour's Lost* in 1598, *A Midsummer Night's Dream* and *Much Ado* in 1600, and the other two only in the First Folio of 1623.
 N: 12
 U: 7
 T: Cultural studies, true statements
@@ -704,7 +704,7 @@ U: 1
 T: Indian English drama
 Q: Match the plays with the playwrights.
 | A. *Nala and Damayanti* | I. Sri Aurobindo |
-| B. *Javadeva* | II. Vasudeva Rao |
+| B. *Jayadeva* | II. Vasudeva Rao |
 | C. *The Viziers of Bassora* | III. P. A. Krishnaswamy |
 | D. *The Flute of Krishna* | IV. Harindranath |
 a) A-III, B-II, C-IV, D-I

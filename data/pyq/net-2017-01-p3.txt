@@ -246,7 +246,7 @@ Q: Which contemporary of John Donne wrote these lines on his death: "Here lies a
 a) George Herbert
 b) Henry King
 c) Thomas Carew
-d) Henry Crashaw
+d) Richard Crashaw
 ANS: c
 EXP: The lines close Carew's "An Elegy upon the Death of the Dean of Paul's, Dr John Donne", printed with Donne's poems in 1633. Henry King, a friend of Donne, also wrote an elegy for him, which makes option b tempting.
 
@@ -488,7 +488,7 @@ b) Northrop Frye
 c) Michael Ondaatje
 d) Joy Kogawa
 ANS: b
-EXP: The phrase is from Frye's essays on Canadian literature, collected in *The Bush Garden*, where he also speaks of the "garrison mentality". Atwood's *Survival* takes survival as the central Canadian theme.
+EXP: The phrase comes from Frye's criticism of Canadian literature, which also gave us the term "garrison mentality"; many of these essays are in *The Bush Garden* (1971). Atwood's *Survival* takes survival as the central Canadian theme.
 
 N: 41
 U: 9

@@ -1,0 +1,160 @@
+# title: Paper 1: ICT, environment, higher education
+URL | Uniform Resource Locator, the address of a web page (not "Universal")
+SMTP | Simple Mail Transfer Protocol; it sends mail
+POP and IMAP | Protocols that fetch mail; IMAP keeps it on the server
+HTTPS | Hypertext Transfer Protocol Secure; data is encrypted
+USB | Universal Serial Bus
+DVD | Digital Versatile Disc
+CD-ROM | Compact Disk Read Only Memory
+UPS | Uninterruptible Power Supply, a battery unit, not software
+GPS | Global Positioning System
+VoIP | Voice over Internet Protocol: phone calls over the internet
+MVNO | Mobile Virtual Network Operator: sells service on another company's network
+WiMAX | Worldwide Interoperability for Microwave Access, IEEE 802.16
+ARPANET | Advanced Research Projects Agency Network, 1969, forerunner of the internet
+MOOC | Massive Open Online Course
+Size of an IPv4 and an IPv6 address | 32 bits and 128 bits
+MAC address | 48-bit address fixed in the network card; identifies the device
+Memory from fastest to slowest | Registers, cache, RAM, secondary storage
+Volatile memory | Loses its contents without power: RAM and cache
+Units of storage in rising order | Bit, byte, KB, MB, GB, TB, PB, EB, ZB, YB
+A billion bytes | About one gigabyte
+Bytes in 1 KB of memory | 1024, or 2 to the power 10
+Data hierarchy | Bit, byte, field, record, file, database
+Places addressed by 8 bits | 2 to the power 8 = 256
+Address bus and data bus | Address bus is one-way; data bus is two-way
+Unit of printer quality | Dots per inch (DPI)
+Binary .101 in decimal | 0.625
+Decimal 85.125 in binary | 1010101.001
+Decimal 127 in octal and hexadecimal | 177 and 7F
+Octal 144 + 175 | 341 in octal (225 in decimal)
+Electronic part of first, second and third generation computers | Vacuum tubes, transistors, integrated circuits
+Father of supercomputing | Seymour Cray (CDC 6600, 1964)
+Harvard Mark I | Howard Aiken, 1937-44
+UNIVAC-I, IBM 701, IBM 650 | 1951, 1952, 1953
+Open source software | Source code may be studied, changed and shared
+Freeware and shareware | Freeware costs nothing but is closed; shareware is a trial before payment
+Device driver | Software that lets the operating system use a piece of hardware
+$E$5, E$5, $E5 in Excel | Absolute; row fixed; column fixed
+Mail merge | Joins one letter with a list of names and addresses
+Cc and Bcc | Cc is seen by all; Bcc is hidden from other receivers
+Asynchronous communication | Not at the same time: e-mail, forum, blog
+Simplex, half-duplex, full duplex | One way; in turns; both ways at once
+Fastest wired medium | Fibre optic cable
+Web 1.0, 2.0, 3.0 | Read-only pages; users share content; semantic web of linked data
+Cookie | Small text file a site leaves to remember the user
+Worm | Malware that copies itself across a network
+Trojan horse | Looks useful but hides a harmful effect
+Logic bomb | Malware that acts when a condition is met
+Rootkit | Hooks into the system to hide malware
+Phishing | Fake mail or site used to steal passwords
+Hallucination in AI | A confident answer from a model that is false
+IndiaAI Mission | Approved March 2024, about Rs 10,372 crore, seven pillars
+First machine of the National Supercomputing Mission | PARAM Shivay, IIT (BHU) Varanasi, 2019
+NKN | National Knowledge Network, 2010
+NPTEL | 2003, video and web courses by the IITs and IISc
+SWAYAM | Study Webs of Active Learning for Young Aspiring Minds, July 2017
+Four quadrants of SWAYAM | Video lecture, reading material, self-assessment, discussion forum
+SWAYAM credit limit under the 2021 rules | Up to 40 per cent of a programme's courses in a semester
+Shodhganga | INFLIBNET's store of Indian PhD theses
+National Digital Library of India | IIT Kharagpur; dedicated June 2018
+ShodhShuddhi | Plagiarism detection for universities, 2019
+DIKSHA | School content and teacher training, NCERT, 2017
+Academic Bank of Credits | 2021; stores a student's credits for transfer
+NAD | National Academic Depository: degrees and mark sheets online
+One Nation One Subscription | Approved November 2024; journals for government institutions through INFLIBNET
+NEAT | National Educational Alliance for Technology, 2019
+National e-Governance Plan | Approved May 2006, first with 27 mission mode projects
+Digital India | Launched 1 July 2015; nine pillars
+SMART governance | Simple, Moral, Accountable, Responsive, Transparent
+e-RaKAM | e-Rashtriya Kisan Agri Mandi, online auction for farmers, 2017
+Digital Personal Data Protection Act | 2023; Rules notified November 2025, in force in stages
+Gyandoot | Rural e-governance network, Dhar, Madhya Pradesh, 2000
+Brundtland Report | *Our Common Future*, 1987; defined sustainable development
+Number of MDGs and SDGs | 8 (2000 to 2015) and 17 (2015 to 2030)
+MDG 2 | Universal primary education
+MDG 4 | Cut under-five deaths by two-thirds
+MDG 5 | Cut maternal deaths by three-quarters
+SDG 2, 3, 4 | Zero hunger; good health; quality education
+SDG 6 and 7 | Clean water and sanitation; affordable and clean energy
+SDG 11, 13, 14, 15 | Sustainable cities; climate action; life below water; life on land
+Main city source of nitrogen oxides | Road transport
+Gas that harms the Taj Mahal | Sulphur dioxide
+Classical and photochemical smog | Smoke, fog and SO2 in cold; NOx, VOCs and sunlight in warmth
+Why winter smog stays | Temperature inversion traps pollutants near the ground
+India's yearly limits for PM2.5 and PM10 | 40 and 60 micrograms per cubic metre
+WHO 2021 yearly limit for PM2.5 | 5 micrograms per cubic metre
+High BOD means | Much organic waste and less dissolved oxygen
+Oligotrophic lake | Very low in nutrients, clear
+Source of arsenic in Bengal's ground water | Natural underground sediments
+Minamata and Itai-itai | Mercury and cadmium poisoning, Japan
+Steps of water treatment | Screening, coagulation, sedimentation, filtration, disinfection
+Biomagnification | Rise of a toxin at each step of the food chain
+Saline soil | EC above 4, SAR below 13
+Vector of kala-azar | Sandfly, *Phlebotomus argentipes*
+Night noise limit in a residential area | 45 dB(A); the day limit is 55
+Four streams in the Solid Waste Rules 2026 | Wet, dry, sanitary, special care
+Ghazipur landfill | East Delhi
+Warming power, low to high | CO2, methane, nitrous oxide, CFCs
+Share of warming, low to high | Nitrous oxide, CFCs, methane, CO2
+Ramsar Convention | 1971, wetlands
+Stockholm Conference | 1972, Human Environment; led to UNEP
+Montreal Protocol | 1987, ozone-depleting substances
+Basel Convention | 1989, movement of hazardous waste
+Earth Summit, Rio | 1992: Agenda 21, UNFCCC, Convention on Biological Diversity
+Kyoto Protocol, second period | At least 18 per cent below 1990, 2013 to 2020
+Kigali Amendment | Rwanda, 2016; phases down HFCs
+Paris Agreement | Adopted 12 December 2015; well below 2 degrees C, try for 1.5
+COP30 and COP31 | Belem, Brazil, 2025; Antalya, Turkey, 2026
+COP31 result | The "Antalya Pact" cover text was not adopted
+India's new climate targets for 2035 | Intensity down 47%, 60% non-fossil capacity, sink of 3.5 to 4 billion tonnes
+Wildlife, Water, Forest, Air, Environment Acts | 1972, 1974, 1980, 1981, 1986
+National Green Tribunal Act | 2010
+Articles 48A and 51A(g) | State's and citizen's duty to protect the environment
+NAPCC | 30 June 2008, eight missions
+International Solar Alliance | India and France, 2015; seat Gurugram; 116 members in November 2026
+India's non-fossil capacity, 30 November 2026 | 318.48 GW; solar 180.54, wind 59.77
+Breeder reactor | Makes more fissile fuel than it uses; U-238 to Pu-239
+Prototype Fast Breeder Reactor | Kalpakkam, first criticality 6 April 2026
+Light water reactor | Ordinary water is both moderator and coolant
+National Green Hydrogen Mission | 5 million tonnes a year by 2030
+BioE3 | Biotechnology for Economy, Environment and Employment, 2024
+Richter scale, one step up | 10 times the amplitude, about 32 times the energy
+Hazard with slow onset and no clear end | Drought
+Gas in the Bhopal disaster | Methyl isocyanate, December 1984
+Sendai Framework | Disaster risk reduction, 2015 to 2030
+In-situ and ex-situ conservation | National park, sanctuary; zoo, seed bank, botanical garden
+Nalanda | Bihar, Kumaragupta I, 5th century; World Heritage 2016
+Vikramshila | Founded by Dharmapala; Tantric Buddhism
+Odantapuri | Founded by Gopala, Bihar
+Takshashila | Now in Pakistan; linked with Chanakya and Panini
+Vallabhi and Pushpagiri | Gujarat and Odisha
+Upanayana and samavartana | Start and end of a pupil's life with the teacher
+Hymns in the Rigveda | 1028, in ten mandalas
+Wood's Despatch | 1854, "Magna Carta" of Indian education
+First three modern universities | Calcutta, Bombay, Madras, 1857
+Hunter Commission | 1882; primary education and private enterprise
+Indian Universities Act, 1904 | Curzon: smaller senates, stricter affiliation
+Radhakrishnan Commission | 1948-49, University Education Commission; asked for a UGC
+Kothari Commission | 1964-66; 10+2+3, 6% of GDP, three-language formula
+National Knowledge Commission | 2005, Sam Pitroda
+Education in the Concurrent List | 42nd Amendment, 1976; entry 25
+Article 21A | Free and compulsory education, ages 6 to 14
+UGC, start and Act | Inaugurated 28 December 1953; Act of 1956
+Section 12(ccc) of the UGC Act | Inter-University Centres
+AICTE | 1945; statutory under the Act of 1987
+NAAC | 1994, Bengaluru; accredits public and private institutions
+HEFA | Gives loans, not grants
+VBSA Bill, 2025 | One commission, three councils, in place of UGC, AICTE, NCTE; still with a joint committee, December 2026
+Acts for IITs, NITs, IIITs, IIMs | 1961, 2007, 2014, 2017
+Universities in India, October 2026 (UGC) | 1,303: 57 central, 523 state, 163 deemed, 560 private
+AISHE 2023-24 | Enrolment 4.50 crore; GER 30, women 31.2
+NEP 2020, date and chairman | 29 July 2020; K. Kasturirangan
+School design under NEP 2020 | 5+3+3+4: ages 3-8, 8-11, 11-14, 14-18
+NEP target for higher education GER | 50 per cent by 2035
+NEP and the size of institutions | Multidisciplinary with 3,000 or more students by 2040
+PARAKH | National assessment centre for schools, NEP 2020
+NCIVE | National Committee for the Integration of Vocational Education
+SPARC | Scheme for Promotion of Academic and Research Collaboration, 2018
+SANKALP | Skill Acquisition and Knowledge Awareness for Livelihood Promotion
+Body for a university's daily administration | Executive Council or Syndicate

@@ -1,0 +1,121 @@
+# title: Paper 1: teaching, research, communication
+Three levels of teaching, lowest first | Memory (Herbart), understanding (Morrison), reflective (Hunt)
+Communication pattern at the reflective level | Transactional; at the memory level it is mostly linear
+Three phases of teaching | Pre-active (plan), interactive (teach), post-active (evaluate and reflect)
+Skinner's definition of teaching | The arrangement of contingencies of reinforcement
+"All learning results from teaching" | False: we also learn from life, peers and self-study
+Best test of effective teaching | The learning outcomes of students, not coverage, interest or aids
+Best sign of quality in a classroom | The quality of the questions students ask
+Borich's five key behaviours | Lesson clarity, instructional variety, task orientation, engagement, student success rate
+Borich's helping behaviours | Using student ideas, structuring, questioning, probing, teacher affect
+Most important learner characteristic for teaching | Prior experience or knowledge (stressed by Ausubel)
+Erikson's crisis of adolescence | Identity versus role confusion
+Moratorium (Marcia) | Still exploring choices, commitment delayed
+Clique and crowd | Clique: small friendship group. Crowd: larger, looser group
+Andragogy | Malcolm Knowles's term for helping adults learn: self-directed, experience-based, problem-centred
+Convergent and divergent thinking | Convergent: one best answer by logic. Divergent: many unusual answers (Guilford)
+Piaget's four stages with ages | Sensorimotor 0-2, preoperational 2-7, concrete operational 7-11, formal operational 11 onwards
+Assimilation and accommodation | Assimilation fits new experience into a schema; accommodation changes the schema
+Schema | Organised body of stored information that shapes how new information is read and recalled
+Zone of proximal development | Vygotsky: gap between what a learner can do alone and with help
+Scaffolding | Right support, right amount, right time, withdrawn as skill grows
+Kohlberg's stages in order | Obedience, exchange, good relations, law and order, social contract, universal principles
+Negative reinforcement | Behaviour increases because something unpleasant is removed
+Extinction in learning | Behaviour dies out when reinforcement is withheld
+Memory span | Digits repeated correctly after one presentation; about seven plus or minus two (Miller, 1956)
+Elaborative interrogation | Learning by answering why a fact is true
+Interleaved practice | Mixing different kinds of problems while studying
+Four phases of interest (Hidi and Renninger) | Triggered situational, maintained situational, emerging individual, well-developed individual
+Belief perseverance | Holding on to a belief in spite of evidence against it
+"Net meaning" of an experience comes through | Reflection (John Dewey)
+Project method | W. H. Kilpatrick, 1918; learners plan, do and judge a real task
+Programmed instruction | Skinner: small steps, active response, immediate feedback, own pace
+Personalised System of Instruction | Fred Keller, 1960s: mastery at one's own pace
+Brainstorming needs | A large number of ideas first, with no criticism (Alex Osborn)
+Features of direct teaching | Explanation, examples, small steps, guided practice, review, feedback
+Features of indirect instruction | Concepts through questions, problem-based work, participation and collaboration
+Bloom's three domains | Cognitive, affective, psychomotor
+Revised Bloom levels (2001) | Remember, understand, apply, analyse, evaluate, create
+Gagne's lowest and highest types of learning | Signal learning is lowest, problem solving highest, of eight
+Order of a general lesson plan | Objectives, content, link with previous knowledge, presentation, recapitulation, assessment
+Four parts of pedagogical analysis | Content analysis, objectives, methods and materials, evaluation devices
+Jurisprudential inquiry model | Oliver and Shaver: students argue public issues, weighing values and evidence
+Phases of group investigation | Puzzling situation, reactions, study task, independent and group study, analysis of progress
+Technical-scientific curriculum models | Tyler and Taba
+4Rs of conflict resolution | Reading, writing, respect, resolution
+Epidiascope | Simple projector for opaque pages and transparencies
+Why is an overhead projector not instructional material? | It is equipment (hardware); it carries no content of its own
+Moodle and Mentimeter | Moodle: learning management system. Mentimeter: live polls and surveys
+IITBombayX runs on | Open edX
+Course Builder was created by | Google
+SWAYAM and SWAYAM Prabha | SWAYAM: online course platform. SWAYAM Prabha: educational DTH television channels
+Four quadrants of SWAYAM | E-tutorial, e-content, discussion forum, self-assessment
+SWAYAM credit limit in the 2021 regulations | Up to 40 per cent of a programme's courses in a semester
+Four types of evaluation by function | Placement (entry), formative (during), diagnostic (causes), summative (end)
+Norm-referenced and criterion-referenced tests | Norm: compared with other students. Criterion: compared with a fixed standard
+Maximum performance test | Aptitude, ability or achievement test; not personality, interest or attitude
+Analytic and holistic rubric | Analytic scores each criterion; holistic gives one overall score
+SGPA formula | Sum of (credit x grade point) divided by total credits of the semester
+Inclusive education in the RPwD Act, 2016 | Students with and without disabilities learn together; teaching is adapted to their needs
+Cycle of action research | Plan, act, observe, reflect (Kemmis and McTaggart; idea from Kurt Lewin)
+Four types of research by purpose | Fundamental: theory. Applied: use. Action: local improvement. Evaluative: impact
+Ex post facto research | Starts from the effect and looks back for the cause; no manipulation
+Order of research steps | Problem, review, hypothesis, design, data collection, analysis, conclusions and report
+Finalising a research problem | Area, earlier studies, gap, problem, definition
+Dewey's steps of reflective thinking | Felt difficulty, definition, hypothesis, reasoning out consequences, testing
+SQ3R | Survey, question, read, recall, review
+Positivism | Society can be studied with natural science methods: hypothetico-deductive, replicable, value-free (Comte)
+Post-positivism | Reality exists but is known imperfectly; claims are tested by falsification (Popper)
+Four preoccupations of quantitative research | Measurement, causality, generalisation, replication
+Grounded theory | Glaser and Strauss, 1967: collect and analyse together until saturation
+Ethnography | Study of a culture from inside, by living with the group
+Triangulation | Convergence of findings from several methods, sources, investigators or theories
+File drawer problem | Null results stay unpublished and bias a meta-analysis
+Independent, dependent and control variables | Independent is manipulated, dependent measured, control held constant
+Continuous and discrete data | Continuous is measured (weight); discrete is counted (children, population)
+Four scales of measurement | Nominal, ordinal, interval, ratio (S. S. Stevens, 1946)
+Threats to internal validity | History, maturation, testing, instrumentation, regression, selection, mortality
+External validity | Results hold for other people, places and times
+Regression effect | Extreme scorers move towards the average on a second measurement
+Demand characteristics | Cues that let participants guess the purpose and change behaviour to fit
+Informal experimental designs | Before-after without control, after-only with control, before-after with control
+Main weakness of pre-experimental designs | No proper comparison group
+Probability sampling methods | Simple random, systematic, stratified, cluster, multistage
+Non-probability sampling methods | Convenience, purposive, quota, snowball, dimensional
+Stratified and cluster sampling | Stratified: some units from every group. Cluster: whole groups, others left out
+Purposive sampling, other name | Deliberate or judgement sampling; it is non-probability
+Type I error | Rejecting a null hypothesis that is true (alpha)
+Type II error | Failing to reject a null hypothesis that is false (beta)
+p-value | Probability of results at least this extreme, given that the null hypothesis is true
+Mean from SD and mean of squares | Mean = square root of (mean of squares - SD squared)
+Coefficient of variation | SD divided by mean, times 100; smaller means more consistent
+Chi-square test | For data in frequencies; compares observed with expected
+t test and ANOVA | t test: two means, or significance of r. ANOVA (F): three or more means
+Conditions for Pearson's r | Interval or ratio data for both variables and a linear relationship
+MLA in-text citation | Author and page, no comma: (Said 3)
+Vancouver style | Numbered references, common in medicine
+Preliminary and supplementary pages of a thesis | Preliminary: title, preface, contents. Supplementary: bibliography, appendices
+Free and open source software for statistics | R
+UGC plagiarism Level 1 for a thesis | Above 10 to 40 per cent: submit a revised script within six months
+UGC plagiarism Level 2 for a thesis | Above 40 to 60 per cent: barred from resubmitting for one year
+UGC plagiarism Level 3 for a thesis | Above 60 per cent: registration cancelled
+Fabrication and falsification | Fabrication invents data; falsification changes or hides data
+Order of communication models | Lasswell 1948, Shannon-Weaver 1949, Newcomb 1953, Osgood 1954, Gerbner 1956, Westley-MacLean 1957, Berlo 1960
+Lasswell's formula | Who, says what, in which channel, to whom, with what effect
+"Meanings are in people, not in messages" | David Berlo, The Process of Communication (1960); SMCR model
+Cybernetics | Norbert Wiener: study of feedback and control in animals and machines
+Kinesics, proxemics, haptics, oculesics | Body movement, space, touch, eye contact
+Paralanguage | Tone, pitch, pace, pauses and sounds such as "um"
+Hall's four distances | Intimate to 18 inches, personal to 4 feet, social to 12 feet, public beyond
+Referential function | Jakobson: conveys new information; centred on context
+Grice's four maxims | Quantity (amount of information), quality (truth), relation, manner
+Key in Hymes's SPEAKING | The tone or manner of the communication; instrumentalities are the channels
+Cutlip's 7 Cs in order | Credibility, context, content, clarity, continuity and consistency, channels, capability of audience
+HURIER model of listening | Hearing, understanding, remembering, interpreting, evaluating, responding (Brownell)
+McLuhan's hot media | Print, radio, cinema; cool media are telephone and television
+Four theories of the press in order | Authoritarian, libertarian, Soviet communist, social responsibility (1956)
+Agenda setting and cultivation | McCombs and Shaw: what to think about. Gerbner: heavy viewing shapes our picture of the world
+Uses and gratifications | The audience is active and picks media to meet its own needs
+SITE | Satellite Instructional Television Experiment, 1975-76, ATS-6 satellite, about 2,400 villages
+Television in India: start and commercials | Delhi, 15 September 1959; commercials from 1 January 1976
+Gandhian method of communication | Massline: close to the people, in their own terms and symbols

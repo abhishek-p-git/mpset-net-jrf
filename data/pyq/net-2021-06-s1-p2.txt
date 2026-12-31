@@ -674,7 +674,7 @@ b) It observed that English need not be displaced, although regional languages w
 c) It argued that English, as a highly developed language, was best suited for India's industrial and scientific progress.
 d) It asserted that English could further polarise an already divided nation along socio-economic and intellectual lines.
 ANS: c
-EXP: The key credits the group with the view that English served India's industrial and scientific progress best. Options a and d state arguments from the other side of this debate: a quick change to Indian languages, and the fear that English divides the nation.
+EXP: The key credits the group with the view that English served India's industrial and scientific progress best. Options a and d state arguments from the other side of this debate: a quick change to Indian languages, and the fear that English divides the nation. Check: another solved copy marks option a, and the UGC's policy frame of 1978 did include teaching in the regional languages, so a may be the right answer.
 
 N: 52
 U: 5
@@ -942,7 +942,7 @@ b) B and C only
 c) C and D only
 d) A and D only
 ANS: c
-EXP: The early novels often explain Indian customs, as if for an outsider, which points to readers in Britain and British officials in India. Options with A or B suppose a wide Indian public for novels in English.
+EXP: Mukherjee infers from the novels themselves that the implied reader was British, in England or at least in the colonial service in India. Unlike novelists in the Indian languages, a writer in English had no sure Indian public, which rules out A and B.
 
 N: 72
 U: 2
@@ -983,7 +983,7 @@ b) *Journal of Popular Culture*
 c) *Journal of Public Culture*
 d) *Journal of Culture Studies*
 ANS: b
-EXP: Ray Browne founded the *Journal of Popular Culture* and made Bowling Green in Ohio a centre for the study of popular culture in America.
+EXP: Ray Browne founded the *Journal of Popular Culture* and made Bowling Green in Ohio a centre for the study of popular culture in America. The journal is usually dated from 1967, a little before the year given in the question.
 
 N: 75
 U: 3

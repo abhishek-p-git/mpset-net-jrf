@@ -7,7 +7,7 @@
 # held: 14 December 2023, second shift
 # key: NTA final key, as marked on EnglishFolio
 # source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2023-shift-2/
-# complete: no, 51 of 100; questions 52-100 left out because the source page could be read only as far as question 51
+# complete: yes
 # sort: 2023.122
 
 N: 1
@@ -629,3 +629,735 @@ c) B and D
 d) D and E
 ANS: c
 EXP: *Moth Smoke* and *The Reluctant Fundamentalist* are by the Pakistani novelist Mohsin Hamid. The others are by Bharati Mukherjee (*Darkness*), Jhumpa Lahiri (*Whereabouts*) and Anita Desai (*Clear Light of Day*).
+
+N: 52
+U: 8
+T: Sidney, The Defence of Poesy
+Q: Which statements are not true about *The Defence of Poesy* by Philip Sidney?
+A. The text was published posthumously in 1595.
+B. It is also titled *An Apology for Poetry*.
+C. Sidney criticises Geoffrey Chaucer's *Troilus and Criseyde* and Spenser's *The Shepheardes Calender*.
+D. The text is the first major piece of literary criticism in English.
+E. The text defends Plato for his decision to ban poets from the ideal state, as described in the *Republic*.
+a) A and B
+b) B and C
+c) C and D
+d) C and E
+ANS: d
+EXP: Sidney praises both works, although he dislikes Spenser's rustic old language. He answers Plato instead of defending the ban, and argues that Plato, the most poetical of philosophers, was against the abuse of poetry and not against poetry itself.
+
+N: 53
+U: 8
+T: Coleridge, Biographia Literaria
+Q: Which statements are not relevant to *Biographia Literaria*?
+A. The first volume recounts the author's friendship with Robert Southey and William Blake.
+B. Another edition was published in 1847 with notes added by his daughter Sara.
+C. It is a work by S. T. Coleridge in two volumes.
+D. In this work, Coleridge discusses the difference between fancy and imagination.
+E. In the first volume, Coleridge acknowledges his teachers and philosophers, including Aristotle and Plato.
+a) A and B
+b) B and C
+c) A and E
+d) D and E
+ANS: c
+EXP: Coleridge writes about Southey and above all Wordsworth, not Blake, so A is out and only options a and c remain. The great debt in his philosophical chapters is to the Germans, Kant and Schelling, and to the associationist Hartley, whom he argues against.
+
+N: 54
+U: 8
+T: Empson, Seven Types of Ambiguity
+Q: Which statements do not relate to William Empson's *Seven Types of Ambiguity*?
+A. Empson uses the term "ambiguity" to refer to any verbal nuance which may give room for alternative reactions to the same piece of literature.
+B. The first type of ambiguity is simple metaphor, which may be effective in several ways at once.
+C. The third type of ambiguity consists of two apparently disconnected meanings given simultaneously.
+D. Empson calls the fifth type of ambiguity an "unfortunate confusion", with examples from Shelley and Swinburne.
+E. The seventh type of ambiguity refers to the division in the reader's mind.
+a) A and B
+b) B and C
+c) C and D
+d) D and E
+ANS: d
+EXP: Each false statement changes one word. The fifth type is a "fortunate confusion", in which the author finds the idea in the act of writing, and the seventh shows a full division in the author's mind, not the reader's.
+
+N: 55
+U: 9
+T: Post-feminism
+Q: Which assumptions are not true with reference to post-feminism?
+A. Post-feminism is based on the postulates of feminism laid down by Elaine Showalter.
+B. It is a discourse popularised by the mass media in the 1990s, reflecting a reaction against the feminist theories of the 1970s and 1980s.
+C. Post-feminism establishes the relevance of the gender binary, where man is essentially powerful.
+D. Post-feminism is characterised by an emphasis on femininity as well as on "the career woman".
+E. Post-feminist discourse extends into other areas such as eco-feminism and cyberfeminism.
+a) A and C
+b) B and C
+c) C and D
+d) D and E
+ANS: a
+EXP: Showalter is a leading voice of the second wave, the very feminism to which post-feminism reacts, so A cannot be right. Post-feminism does not teach that men are powerful by nature; it presents women as already free to choose, a claim that critics such as Angela McRobbie question.
+
+N: 56
+U: 9
+T: New Historicism
+Q: Which statements are true about New Historicism?
+A. New Historicists do not use thick description for the examination of cultural production.
+B. Literary works are not autonomous and timeless.
+C. History is always narrated. History is a matter of interpretation.
+D. All historical analysis is objective.
+E. History is neither progressive nor linear.
+a) A and E
+b) A and C
+c) C and E
+d) A and B
+ANS: c
+EXP: B, C and E are all true, but options a, b and d contain A, which is false: Stephen Greenblatt took "thick description" from the anthropologist Clifford Geertz. With A out, option c is the only one left.
+
+N: 57
+U: 7
+T: Diaspora and identity
+Q: Which assumptions are not true in the context of diasporic identities?
+A. Migrancy constructs modes of existence and ways of seeing that go beyond the actual journey between countries.
+B. Migrancy can expose migrants and their children to displacement and fragmentation.
+C. The dominant narratives of belonging and identity can accommodate those who live in-between.
+D. Living in-between can be a pleasurable experience.
+E. Home is a problematic concept.
+a) A and B
+b) C and A
+c) C and B
+d) C and D
+ANS: d
+EXP: Studies of diaspora say that ideas of nation and home built on roots have no room for people who live between two cultures, and that this position is often painful. Statement C is the clearest error, but it stands in three options, so it is D that decides.
+
+N: 58
+U: 7
+T: Raymond Williams, dominant and residual culture
+Q: Which assertions are not true in the context of Cultural Studies?
+A. Popular culture means the set of practices, beliefs and objects that embody the most broadly shared meanings of a social system.
+B. Dominant culture signifies the invisible aspects of our practices and attitudes.
+C. Residual culture is that part of the old cultural practices that remains in traces in modern culture.
+D. The discipline is comparatively new and is opposed to the rigid methods associated with traditional Marxist approaches.
+E. It discourages the audibility of women in public spaces.
+a) E and B
+b) A and E
+c) B and C
+d) C and E
+ANS: a
+EXP: Dominant culture is the most visible part of a society, the values of those in power that pass as normal. Dominant, residual and emergent are the three terms of Raymond Williams. Cultural Studies wants silenced groups, women among them, to be heard, so E is false.
+
+N: 59
+U: 7
+T: E. P. Thompson, The Making of the English Working Class
+Q: Which statements are not true about E. P. Thompson's *The Making of the English Working Class*?
+A. It studies the development of working-class consciousness.
+B. It defines class as a relationship and not as a social structure.
+C. It is the first systematic study of the history of the working class.
+D. It critiques Virginia Woolf's *A Room of One's Own*.
+E. It reinforces the idea that race and ethnicity are the forms of collective identity.
+a) A and B
+b) C and D
+c) E and D
+d) B and D
+ANS: c
+EXP: Thompson's book (1963) covers the years from about 1780 to 1832 and shows class as something that people make through shared experience and struggle. His collective identity is class, not race, and Woolf does not come into it.
+
+N: 60
+U: 8
+T: Johnson, Life of Cowley
+Q: "Discordia concors", a phrase used by Johnson in his *Life of Cowley*, implies:
+A. a term used to refer to the ironic inversion of residual ideology in a text
+B. a combination of two philosophically similar discourses
+C. a term used to refer to diminishing metaphor
+D. a combination of dissimilar images
+E. a combination of contradictory ideas and concepts
+a) D and E
+b) C and D
+c) A and E
+d) B and D
+ANS: a
+EXP: Johnson describes the wit of the Metaphysical poets as a "combination of dissimilar images, or discovery of occult resemblances in things apparently unlike". In the same passage he complains that the most different ideas are "yoked by violence together".
+
+N: 61
+U: 9
+T: Feminist literary criticism
+Q: Which of these cover the basic issues related to feminist literary criticism?
+A. Women are caught up in a prison house of language that is male specific.
+B. Gender equality is just an idea and largely unachievable.
+C. Human society is largely entrenched in patriarchal ideology.
+D. Sex and gender cannot be treated as two distinct categories.
+E. One universal feminism will be the remedy for historical subjugation.
+a) A and D
+b) A and E
+c) A and C
+d) B and D
+ANS: c
+EXP: Man-made language and patriarchy are two starting points of feminist criticism. D is wrong because the distinction between sex (biological) and gender (social) is basic to it, and E ignores the differences of race and class that Black and third-world feminists have pointed out.
+
+N: 62
+U: 8
+T: Renaissance humanism
+Q: Choose the two statements which aptly describe Renaissance humanism.
+A. It prepared man for an eternal life.
+B. It was anthropocentric.
+C. It was a more theological philosophy.
+D. It rejected the distinction between the noumenal and the phenomenal world.
+E. It brought an immense revival of interest in classical literature and thought.
+a) B and E
+b) A and B
+c) B and D
+d) C and E
+ANS: a
+EXP: Humanism put human life and dignity at the centre and went back to Greek and Latin texts. A and C fit medieval scholastic thought better, and the terms noumenal and phenomenal belong to Kant, centuries later.
+
+N: 63
+U: 9
+T: Liberal humanism
+Q: Which statements are true about liberal humanism?
+A. Language is not constitutive.
+B. There is no fixed and absolute truth. There are no unalterable essences at all.
+C. Our mind is an empty state and all enquiry into the artistic phenomenon is objective.
+D. It is language that shapes reality and not the other way round.
+E. Truth is not provisional.
+a) D and E
+b) C and D
+c) C and E
+d) A and E
+ANS: c
+EXP: Liberal humanism is the older "common sense" view of literature, which trusts in lasting truths and in a neutral reader. B and D are the claims of the theory that came after it. Check: A is a liberal humanist belief too, because on that view language only reflects a reality already there, so option d fits just as well.
+
+N: 64
+U: 9
+T: Said, contrapuntal reading
+Q: Which two statements are true about the concept of contrapuntal reading?
+A. It locates the anxiety of influence in the text.
+B. It decodes the political unconscious of the author.
+C. It unveils how some literary texts are complicit in justifying the ideologies of imperialism.
+D. It shows how the author can consciously structure the meaning of the text.
+E. It decodes the intertextual elements in the text which shape the rendering of characters as heroes or villains.
+a) D and A
+b) C and E
+c) B and C
+d) C and D
+ANS: c
+EXP: Edward Said took the word from music, where two melodies sound together. In *Culture and Imperialism* he reads *Mansfield Park* along with the slave plantation that pays for the house, and so brings out what the novel hardly says. The anxiety of influence belongs to Harold Bloom.
+
+N: 65
+U: 9
+T: Feminism, objectification of the body
+Q: Which of these attributes given by society are not accepted by feminist critics regarding the objectification of woman's body?
+A. Beauty contests commodify the woman's body for the men's gaze.
+B. All women suffer from "penis envy".
+C. Cosmetic surgery and body adornment become "feminine" modes.
+D. The country is itself imaged as a woman's body that demands protection by men.
+E. Men have traditionally been projected as rational and women as "irrational" or emotional.
+a) D and E
+b) B and E
+c) C and E
+d) B and D
+ANS: b
+EXP: "Penis envy" is Freud's idea, attacked by Simone de Beauvoir and Kate Millett, and the pair rational man, emotional woman is the stereotype that feminism rejects. A, C and D are feminist observations about how the body is used.
+
+N: 66
+U: 8
+T: Authors and works, twentieth century
+Q: Match the author with the work.
+| A. Nigel Dennis | I. "Technique as Discovery" |
+| B. George Orwell | II. *The Gay Science* |
+| C. Mark Schorer | III. *Cards of Identity* |
+| D. Friedrich Nietzsche | IV. *Down and Out in Paris and London* |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-IV, B-III, C-II, D-I
+d) A-IV, B-III, C-I, D-II
+ANS: a
+EXP: Schorer's essay (1948) says that technique is the writer's only means of discovering his subject. Nietzsche first announces that "God is dead" in *The Gay Science* (1882), and Orwell's book (1933) is his account of poverty.
+
+N: 67
+U: 3
+T: Works and characters
+Q: Match the work with the character.
+| A. Charles Dickens's *Martin Chuzzlewit* | I. Abraham Durbeyfield |
+| B. G. B. Shaw's *The Doctor's Dilemma* | II. Harry |
+| C. Thomas Hardy's *Tess of the d'Urbervilles* | III. Sir Ralph Bloomfield Bonington |
+| D. T. S. Eliot's *The Family Reunion* | IV. Mrs Gamp |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-II, C-IV, D-I
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: Abraham is Tess's little brother, who is with her when the horse Prince is killed. Mrs Gamp is Dickens's drunken nurse with an umbrella, Bonington a pompous doctor in Shaw's play, and Harry, Lord Monchensey, comes home pursued by the Furies in Eliot's.
+
+N: 68
+U: 9
+T: Thinkers and concepts
+Q: Match the writer with the concept.
+| A. Hugo Gernsback | I. Biopolitics |
+| B. Edmund Husserl | II. Phenomenology |
+| C. J. C. Ransom | III. Science fiction novel |
+| D. Michel Foucault | IV. New Criticism |
+a) A-IV, B-II, C-III, D-I
+b) A-III, B-II, C-IV, D-I
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: b
+EXP: Gernsback founded the magazine *Amazing Stories* in 1926, and the Hugo Awards for science fiction carry his name. Foucault's biopolitics is the power of the modern state over the life and health of whole populations.
+
+N: 69
+U: 2
+T: Authors and works, 1770 to 1900
+Q: Match the author with the work.
+| A. Ann Radcliffe | I. *The Deserted Village* |
+| B. Oliver Goldsmith | II. *The Romance of the Forest* |
+| C. A. C. Swinburne | III. *The Vision of Judgment* |
+| D. Lord Byron | IV. *The Sisters* |
+a) A-III, B-II, C-I, D-IV
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-IV, C-III, D-I
+d) A-II, B-I, C-IV, D-III
+ANS: d
+EXP: Byron's poem (1822) mocks Southey's *A Vision of Judgement*, which had praised the dead King George III. Radcliffe is the Gothic novelist, and *The Sisters* is a late verse play by Swinburne.
+
+N: 70
+U: 4
+T: Indian autobiographies, public figures
+Q: Match the autobiography with the writer.
+| A. *My Second Innings* | I. T. N. Seshan |
+| B. *Justice for the Judge: An Autobiography* | II. L. K. Advani |
+| C. *My Country My Life* | III. Ranjan Gogoi |
+| D. *Through the Broken Glass* | IV. Shanti Bhushan |
+a) A-III, B-II, C-I, D-IV
+b) A-IV, B-III, C-II, D-I
+c) A-I, B-IV, C-III, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: The word "Judge" points to Ranjan Gogoi, a former Chief Justice of India, and that alone selects option b. Shanti Bhushan was a lawyer and law minister, and Seshan the Chief Election Commissioner known for strict elections.
+
+N: 71
+U: 3
+T: Partition fiction, authors
+Q: Match the work with the author.
+| A. *Aadha Gaon* (*Half a Village*) | I. Attia Hosain |
+| B. *Aag Ka Darya* (*River of Fire*) | II. Rahi Masoom Raza |
+| C. *Sunlight on a Broken Column* | III. Intizar Husain |
+| D. *Basti* | IV. Qurratulain Hyder |
+a) A-IV, B-II, C-III, D-I
+b) A-I, B-III, C-II, D-IV
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-I, C-IV, D-II
+ANS: c
+EXP: Only *Sunlight on a Broken Column* (1961) was written in English, and its title comes from T. S. Eliot's "The Hollow Men". Raza's novel is in Hindi, and those of Hyder and Husain are in Urdu.
+
+N: 72
+U: 4
+T: Essays and prose works, authors
+Q: Match the work with the author.
+| A. *The English Comic Writers* | I. David Hume |
+| B. *Essays, Moral and Political* | II. William Hazlitt |
+| C. *The Second Sex* | III. Robert Wilson Lynd |
+| D. *The Pleasures of Ignorance* | IV. Simone de Beauvoir |
+a) A-II, B-I, C-IV, D-III
+b) A-I, B-III, C-II, D-IV
+c) A-IV, B-II, C-I, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: a
+EXP: Hazlitt gave his lectures on the comic writers in 1818-19. Lynd was an Irish essayist who signed his weekly essays "Y. Y.", and Hume's essays belong to the 1740s.
+
+N: 73
+U: 7
+T: Film adaptations, Hindi cinema
+Q: Match the film with the work that inspired it.
+| A. *Kai Po Che!* | I. *Macbeth* by William Shakespeare |
+| B. *Slumdog Millionaire* | II. *Romeo and Juliet* by William Shakespeare |
+| C. *Maqbool* | III. *The 3 Mistakes of My Life* by Chetan Bhagat |
+| D. *Ishaqzaade* | IV. *Q & A* by Vikas Swarup |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-I, C-IV, D-III
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: *Maqbool* (2003) moves *Macbeth* to the Mumbai underworld and opens Vishal Bhardwaj's Shakespeare trilogy, followed by *Omkara* (*Othello*) and *Haider* (*Hamlet*).
+
+N: 74
+U: 3
+T: Indian English writers, recent works
+Q: Match the work with the author.
+| A. *The Nutmeg's Curse: Parables for a Planet in Crisis* | I. Amitava Kumar |
+| B. *Victory City* | II. Amitav Ghosh |
+| C. *A Time Outside This Time: A Novel* | III. Jhumpa Lahiri |
+| D. *Translating Myself and Others* | IV. Salman Rushdie |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-II, C-IV, D-I
+c) A-IV, B-I, C-III, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: d
+EXP: Ghosh's non-fiction book (2021) goes on from *The Great Derangement* and links the climate crisis with colonial conquest. Lahiri writes about her move into Italian, and Rushdie's novel (2023) retells the story of Vijayanagar.
+
+N: 75
+U: 3
+T: Partition stories
+Q: Match the story with the author.
+| A. "Malbe ka Malik" ("His Heap of Rubble") | I. Bhisham Sahni |
+| B. "Amritsar Aa Gaya Hai" ("We Have Arrived in Amritsar") | II. Ismat Chughtai |
+| C. "Jadein" ("Roots") | III. Rajinder Singh Bedi |
+| D. "Lajwanti" | IV. Mohan Rakesh |
+a) A-I, B-III, C-IV, D-II
+b) A-II, B-IV, C-III, D-I
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Bhisham Sahni, who also wrote *Tamas*, sets his story in a train on the way to Amritsar. Bedi's Lajwanti is a kidnapped wife who is taken back by her husband but treated like a goddess and no longer like a woman.
+
+N: 76
+U: 9
+T: Feminist classics, chronology
+Q: Put these texts in order of publication.
+A. *A Literature of Their Own: British Women Novelists from Brontë to Lessing* by Elaine Showalter
+B. "In Search of Our Mothers' Gardens" by Alice Walker
+C. *The Madwoman in the Attic: The Woman Writer and the Nineteenth-Century Literary Imagination* by Sandra Gilbert and Susan Gubar
+D. *Sexual Politics* by Kate Millett
+E. *The Second Sex* by Simone de Beauvoir
+a) E, C, B, D, A
+b) E, C, B, A, D
+c) E, D, B, A, C
+d) E, D, B, C, A
+ANS: c
+EXP: The years are 1949, 1970, 1974, 1977 and 1979. This works only if B means Walker's essay of 1974; the book of essays with the same title came out in 1983 and would stand last. Options c and d then differ in Showalter (1977) and Gilbert and Gubar (1979).
+
+N: 77
+U: 8
+T: Critical texts, chronology
+Q: Put these critical texts in order of publication (names as printed in the paper).
+A. *The Historical Novel* (Georg Lukács)
+B. *The New Criticism* (T. S. Eliot)
+C. *The Business of Criticism* (Helen Gardner)
+D. *The Political Unconscious* (Fredric Jameson)
+E. *Essays on Ideology* (Louis Althusser)
+a) B, E, D, A, C
+b) B, C, A, D, E
+c) B, C, D, A, E
+d) B, E, A, D, C
+ANS: b
+EXP: The key uses the dates of the English editions: 1941, 1959, 1962, 1981 and 1984. Check: *The New Criticism* is by John Crowe Ransom and not by Eliot, and Lukács wrote *The Historical Novel* in the 1930s, so by first publication A would come first.
+
+N: 78
+U: 3
+T: Women writers, chronology
+Q: Put these texts in order of publication.
+A. *Frankenstein* by Mary Shelley
+B. *A Room of One's Own* by Virginia Woolf
+C. *Maria* by Mary Wollstonecraft
+D. *The Female Eunuch* by Germaine Greer
+E. *The Return of the Soldier* by Rebecca West
+a) C, B, A, D, E
+b) C, A, E, D, B
+c) C, B, E, A, D
+d) A, E, B, C, D
+ANS: b
+EXP: *Maria* (1798), left unfinished by Mary Shelley's mother, comes first, then *Frankenstein* (1818) and West's novel of the First World War (1918), and only option b has these three in order. Check: Woolf's essay is from 1929 and Greer's book from 1970, so the true order is C, A, E, B, D, which is not offered.
+
+N: 79
+U: 4
+T: Late twentieth-century books, chronology
+Q: Put these works in order of publication.
+A. J. G. Ballard's *The Atrocity Exhibition*
+B. Donna Haraway's *When Species Meet*
+C. Thomas Friedman's *The World Is Flat*
+D. Francis Fukuyama's *The End of History and the Last Man*
+E. William Gibson's *Neuromancer*
+a) C, D, B, A, E
+b) A, E, D, C, B
+c) E, C, D, A, B
+d) D, E, C, B, A
+ANS: b
+EXP: The years are 1970, 1984, 1992, 2005 and about 2008. Fukuyama wrote just after the Cold War, and Gibson's novel, which made "cyberspace" a common word, belongs to the early days of home computers.
+
+N: 80
+U: 8
+T: English criticism, chronology
+Q: Put these works of literary criticism in order of publication.
+A. *An Apologie for Poetrie*
+B. *The Arte of Rhetorique*
+C. Preface to *Lyrical Ballads*
+D. *Essays in Criticism*
+E. "The Metaphysical Poets"
+a) E, A, B, C, D
+b) B, A, C, D, E
+c) C, D, B, A, E
+d) A, C, E, D, B
+ANS: b
+EXP: Thomas Wilson's *Arte of Rhetorique* (1553) is older than Sidney's *Apologie* (printed 1595). Then come Wordsworth's Preface (1800), Arnold's *Essays in Criticism* (1865) and T. S. Eliot's essay (1921).
+
+N: 81
+U: 8
+T: Indian poetics, chronology of thinkers
+Q: Put these Indian philosophers and literary critics in chronological order.
+A. Bhoja
+B. Lollata
+C. Udbhata
+D. Dandin
+E. Bhamaha
+a) D, C, B, A, E
+b) E, D, C, B, A
+c) C, A, B, E, D
+d) A, E, C, B, D
+ANS: b
+EXP: Bhamaha and Dandin are the early masters of alankara and style, Udbhata worked in Kashmir around 800, and Bhatta Lollata, a commentator on Bharata's rasa, came after him. King Bhoja, author of the *Shringaraprakasha*, belongs to the eleventh century.
+
+N: 82
+U: 3
+T: D. H. Lawrence, chronology
+Q: What is the correct order of publication of these works by D. H. Lawrence?
+A. *The Rainbow*
+B. *Kangaroo*
+C. *Women in Love*
+D. *Sons and Lovers*
+E. *The Widowing of Mrs Holroyd*
+a) D, E, A, C, B
+b) B, C, D, E, A
+c) A, B, C, D, E
+d) A, E, C, B, D
+ANS: a
+EXP: *Sons and Lovers* (1913) is the earliest, the play about Mrs Holroyd came out in 1914, *The Rainbow* in 1915 and its sequel *Women in Love* in 1920. *Kangaroo* (1923) came out of Lawrence's stay in Australia.
+
+N: 83
+U: 4
+T: Carlyle, chronology
+Q: What is the correct order of publication of these works by Thomas Carlyle?
+A. *The French Revolution: A History*
+B. "Signs of the Times"
+C. *Chartism*
+D. "Occasional Discourse on the Negro Question"
+E. *On Heroes, Hero-Worship, and the Heroic in History*
+a) D, E, B, C, A
+b) B, A, C, E, D
+c) B, C, D, E, A
+d) A, B, C, D, E
+ANS: b
+EXP: The years are 1829, 1837, 1839, 1841 and 1849. "Signs of the Times" is his early essay on the "Mechanical Age", and the last item, a racist pamphlet on the West Indies (reprinted in 1853 with a slur in its title), was answered by John Stuart Mill.
+
+N: 84
+U: 3
+T: Modern novels, chronology
+Q: Put these literary texts in chronological order.
+A. *Middlemarch*
+B. *The Good Soldier*
+C. *Night and Day*
+D. *A Passage to India*
+E. *Heart of Darkness*
+a) A, E, D, B, C
+b) A, C, D, B, E
+c) A, B, C, D, E
+d) A, D, B, C, E
+ANS: c
+EXP: The key has the order right for George Eliot (1871-72), Ford (1915), Woolf (1919) and Forster (1924). Check: Conrad's *Heart of Darkness* came out in 1899, so the true order is A, E, B, C, D, which is not among the options.
+
+N: 85
+U: 3
+T: Naipaul, chronology
+Q: Put these works of V. S. Naipaul in chronological order.
+A. *A House for Mr Biswas*
+B. *The Mimic Men*
+C. *The Mystic Masseur*
+D. *Half a Life*
+E. *Magic Seeds*
+a) A, D, C, B, E
+b) E, B, A, C, D
+c) C, A, B, D, E
+d) D, E, A, C, B
+ANS: c
+EXP: *The Mystic Masseur* (1957) was Naipaul's first published novel, and *Biswas* followed in 1961 and *The Mimic Men* in 1967. *Magic Seeds* (2004) continues the story of Willie Chandran from *Half a Life* (2001), the year of his Nobel Prize.
+
+N: 86
+U: 9
+T: Marxism and postmodernism
+Q: Assertion (A): Marxism makes no claim to universality.
+Reason (R): Postmodernism jettisons totalising frameworks.
+a) Both A and R are correct and R is the correct explanation of A.
+b) Both A and R are correct but R is NOT the correct explanation of A.
+c) A is correct but R is not correct.
+d) A is not correct but R is correct.
+ANS: b
+EXP: R is safe: Lyotard defines the postmodern as disbelief in grand narratives, and it does not explain anything about Marxism. Check: standard accounts count Marxism itself among the grand narratives, a theory of all history, so A looks false and d the better answer.
+
+N: 87
+U: 8
+T: Aphorism
+Q: Assertion (A): An aphorism is a concise expression of doctrine conveyed in a pithy and memorable statement.
+Reason (R): The term (printed as "aphoria" in the paper) is gradually applied to any statement generally accepted as true, so that it is now roughly synonymous with maxim.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is NOT the correct explanation of A
+c) A is correct but R is not correct.
+d) A is not correct but R is correct.
+ANS: a
+EXP: The word goes back to the *Aphorisms* of the physician Hippocrates and spread from medicine to every kind of wise short saying, as in Bacon's essays. Do not confuse it with "aporia", Derrida's word for a point where meaning is stuck.
+
+N: 88
+U: 4
+T: Montaigne and Bacon, the essay
+Q: Assertion (A): Michel de Montaigne established the "essay" as a new literary form in his text *Essays*.
+Reason (R): Francis Bacon is generally considered the father of the English essay.
+a) Both A and R are true and R is the correct explanation of A.
+b) Both A and R are true but R is NOT the correct explanation of A.
+c) A is true but R is false.
+d) A is false but R is true.
+ANS: b
+EXP: Montaigne's *Essais* appeared from 1580 and Bacon's first ten essays in 1597. The later English writer cannot explain what the earlier French one did, so R is true but is no reason for A.
+
+N: 89
+U: 3
+T: Pilkington and Gordimer
+Q: Consider these two statements.
+Statement I: Doris Pilkington's *Follow the Rabbit-Proof Fence* is based on the experiences of the "Stolen Generation".
+Statement II: Nadine Gordimer's *My Son's Story* deals with coloured or mixed-race protagonists against the backdrop of apartheid.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: a
+EXP: The Stolen Generations are the Aboriginal children taken from their families by the Australian state. In Gordimer's novel (1990) the boy Will tells of his father Sonny, a coloured teacher turned activist, and his love affair with a white woman.
+
+N: 90
+U: 3
+T: Morrison, Beloved
+Q: Consider these two statements.
+Statement I: Toni Morrison's *Beloved* is based on the true story of a black slave woman.
+Statement II: *Beloved* is a novel about the trauma of apartheid.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: The story behind the novel is that of Margaret Garner, who fled from Kentucky in 1856 and killed her child so that it would not be taken back into slavery. The trauma is that of American slavery; apartheid was the system in South Africa.
+
+P: "Studies serve for delight, for ornament, and for ability. Their chief use for delight is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment and disposition of business. For expert men can execute, and perhaps judge of particulars, one by one; but the general counsels, and the plots and marshalling of affairs, come best from those that are learned. To spend too much time in studies is sloth; to use them too much for ornament, is affectation; to make judgment wholly by their rules, is the humour of a scholar. They perfect nature, and are perfected by experience: for natural abilities are like natural plants, that need pruning by study; and studies themselves do give forth directions too much at large, except they be bounded in by experience. Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider. Some books are to be tasted, others to be swallowed, and some few to be chewed and digested; that is, some books are to be read only in parts; others to be read, but not curiously; and some few to be read wholly, and with diligence and attention. Reading maketh a full man; conference a ready man; and writing an exact man. Histories make men wise; poets witty; the mathematics subtile; natural philosophy deep; moral grave; logic and rhetoric able to contend."
+(Francis Bacon, "Of Studies", shortened)
+
+N: 91
+U: 4
+T: Bacon, Of Studies
+Q: Why should a man read books?
+a) To contradict and conflict
+b) To weigh and consider
+c) To find discourse
+d) To take for granted
+ANS: b
+EXP: Bacon first says what reading is not for, and options a, c and d are taken from that list. The purpose comes after "but".
+
+N: 92
+U: 4
+T: Bacon, Of Studies
+Q: How many categories has the author suggested for the purpose of reading?
+a) One
+b) Three
+c) Four
+d) Two
+ANS: b
+EXP: Books are to be tasted (read in parts), swallowed (read without great care) or chewed and digested (read fully and with attention). The three uses of studies, delight, ornament and ability, also make three.
+
+N: 93
+U: 4
+T: Bacon, Of Studies
+Q: What, according to the author, makes a man wise, witty, subtle and morally and philosophically deep?
+a) Thinking deep and loud
+b) Contemplation
+c) Interaction
+d) Reading
+ANS: d
+EXP: Histories, poets, mathematics and philosophy are all subjects that one reads. Interaction, which Bacon calls conference, makes a "ready" man instead.
+
+N: 94
+U: 4
+T: Bacon, Of Studies
+Q: How does reading become perfect?
+a) Through personal experience
+b) Through social experience
+c) Through practical experience
+d) Through cultural experience
+ANS: c
+EXP: Studies "perfect nature, and are perfected by experience", and by experience Bacon means the practice of life and business. Without that limit, he says, books give directions that are too general.
+
+N: 95
+U: 4
+T: Bacon, Of Studies
+Q: What are the advantages of studying books?
+a) Delight
+b) Ornament
+c) Ability to success
+d) Delight, ornament and ability
+ANS: d
+EXP: The answer is the opening sentence of the essay. Options a, b and c each give only one of the three uses.
+
+P: When she rises in the morning
+I linger to watch her;
+She spreads the bath-cloth underneath the window
+And the sunbeams catch her
+Glistening white on the shoulders,
+While down her sides the mellow
+Golden shadow glows as
+She stoops to the sponge, and her swung breasts
+Sway like full-blown yellow
+Gloire de Dijon roses.
+
+She drips herself with water, and her shoulders
+Glisten as silver, they crumple up
+Like wet and falling roses, and I listen
+For the sluicing of their rain-dishevelled petals.
+In the window full of sunlight
+Concentrates her golden shadow
+Fold on fold, until it glows as
+Mellow as the glory roses.
+(D. H. Lawrence, "Gloire de Dijon", 1917)
+
+N: 96
+U: 8
+T: Indian poetics, rasa
+Q: Which *rasa* is dominant in the poem?
+a) *Karuna rasa*
+b) *Adbhuta rasa*
+c) *Shringara rasa*
+d) *Hasya rasa*
+ANS: c
+EXP: *Shringara* is the rasa of love and beauty, and its basic emotion is *rati*, desire. The others are pity (*karuna*), wonder (*adbhuta*) and laughter (*hasya*); wonder is present, but it serves the love.
+
+N: 97
+U: 2
+T: Lawrence, Gloire de Dijon
+Q: What is the central symbol in the poem?
+a) Woman as morning
+b) Woman as rose
+c) Shoulders as sodden rose petals
+d) Shadow as flower head
+ANS: b
+EXP: "Gloire de Dijon" is the name of a yellow climbing rose, and the comparison runs from the title to the last line. Options c and d are single images inside this larger symbol.
+
+N: 98
+U: 2
+T: Lawrence, Gloire de Dijon
+Q: What is the woman doing in the poem?
+a) She is looking in the looking glass
+b) She is peeping out of the window of her room
+c) She is taking a bath
+d) She is collecting roses in the morning
+ANS: c
+EXP: The bath-cloth, the sponge and the dripping water make it plain. The window only lets in the light, and the roses are a comparison, not flowers that she picks.
+
+N: 99
+U: 2
+T: Lawrence, Gloire de Dijon
+Q: What are the objects which come in contact with the woman's body?
+a) Flower, sunbeam, shadow and water
+b) Shadow and sunbeams
+c) Sunbeams, shadow and water
+d) Sunbeams, water and flower
+ANS: c
+EXP: The sunbeams catch her, the golden shadow glows down her sides and she drips water on herself. The rose is only a figure of speech, which rules out a and d, and b forgets the water.
+
+N: 100
+U: 2
+T: Lawrence, Gloire de Dijon
+Q: The first two lines of the poem:
+a) act as a framing device for the rest of the poem
+b) give the setting of the poem
+c) have confirmation of life
+d) show unceasing life
+ANS: a
+EXP: They place a watcher ("I linger") and a woman who is watched, and everything after that is seen through his eyes. The setting, the window and the bath, comes only in the third line.
+
+P: end

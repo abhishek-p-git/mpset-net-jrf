@@ -7,7 +7,7 @@
 # held: December 2018, computer-based test (the source page gives no exact date or shift)
 # key: the site's own key as marked on EnglishFolio, built from cited sources; the page says no public copy of NTA's answer key for this session survives
 # source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2018/
-# complete: no, 71 of 100; questions 72-100 left out because the source page could be read only as far as question 71
+# complete: yes
 # sort: 2018.12
 
 N: 1
@@ -854,3 +854,337 @@ c) Marlowe's *Dr. Faustus*
 d) Thomas Middleton's *Women Beware Women*
 ANS: b
 EXP: Ferdinand says this to Miranda in Act III, Scene i, while he is carrying logs for Prospero. The faultless praise suits the romance; Middleton's and Webster's plays treat court love as corrupt.
+
+N: 72
+U: 5
+T: Holliday, native-speakerism
+Q: Traditional ELT methods and materials idealise the native speaker and set this figure against stereotyped non-native speakers. What does Adrian Holliday call this tendency?
+a) The near-native fallacy
+b) Native speakerism
+c) The non-native fallacy
+d) The native-speaker bias
+ANS: b
+EXP: Holliday uses the word for the belief that teachers from the West represent the ideal of both the language and the way to teach it. The options with "fallacy" echo Robert Phillipson's phrase "the native speaker fallacy", from *Linguistic Imperialism* (1992).
+
+N: 73
+U: 3
+T: Bunyan, The Pilgrim's Progress
+Q: On his journey in *The Pilgrim's Progress* Christian meets people who help him and people who harm him. Who among the following is not a helper?
+a) Mr. Worldly Wiseman
+b) The Interpreter
+c) Good Will
+d) The Evangelist
+ANS: a
+EXP: Mr. Worldly Wiseman sends Christian off the road to Mr. Legality in the village of Morality for an easier way to lose his burden. Evangelist sets him right again, Good Will opens the Wicket Gate, and the Interpreter shows him instructive pictures.
+
+N: 74
+U: 4
+T: Du Bois, The Souls of Black Folk
+Q: Which of these gives most accurately the famous sentence in which W. E. B. Du Bois describes the "twoness" of black Americans?
+a) "This double consciousness, this sense of always looking at one's self through the eyes of others, is a peculiar sensation."
+b) "This sense of always looking at one's self, a peculiar sensation through the eyes of others, is double consciousness."
+c) "It is a peculiar sensation, this double-consciousness, this sense of always looking at one's self through the eyes of others."
+d) "Through the eyes of others, this sense of always looking at one's self, we acquire the double-consciousness."
+ANS: c
+EXP: The sentence is in "Of Our Spiritual Strivings", the first chapter of *The Souls of Black Folk* (1903). Option a has the same meaning, but the question asks for the exact wording, which opens with "It is a peculiar sensation".
+
+N: 75
+U: 4
+T: Winstanley and the Diggers
+Q: The name "Digger" belongs to a group of agrarian communists who were active in England in 1649-50. Who led them?
+a) Laurence Clarkson
+b) Gerrard Winstanley
+c) John Lilburne
+d) George Fox
+ANS: b
+EXP: Winstanley's group dug and planted common land on St George's Hill in Surrey, because they held that the earth belongs to all. The others led or spoke for rival movements: Lilburne the Levellers, Fox the Quakers and Clarkson the Ranters.
+
+N: 76
+U: 2
+T: Death in nineteenth-century poetry
+Q: What attitude towards death do we find in poems such as Tennyson's "Crossing the Bar", Whitman's "Death Carol" and Kipling's "L'Envoi"?
+a) Despair
+b) Hope
+c) Resignation
+d) Protest
+ANS: b
+EXP: Tennyson hopes to see his "Pilot face to face", Whitman's bird sings a welcome to death, and Kipling imagines artists at happy work in the next life. Resignation is tempting because the poems are calm, but each of them looks forward to something.
+
+N: 77
+U: 2
+T: Blake, The Marriage of Heaven and Hell
+Q: In which work does William Blake say that Milton was "a true Poet and of the Devil's party without knowing it"?
+a) *The Marriage of Heaven and Hell*
+b) *Songs of Innocence*
+c) "London"
+d) "The Chimney Sweeper"
+ANS: a
+EXP: The remark is a note to "The Voice of the Devil". Blake means that Milton wrote with more freedom about Satan and Hell than about God and the angels, an idea that shaped the Romantic reading of *Paradise Lost*.
+
+N: 78
+U: 5
+T: History of English, Norman French
+Q: The Norman Conquest was a landmark in English history. What kind of French did the Normans speak, and what was it called?
+a) They spoke Norman French (Anglo-Norman). Theirs was certainly not the standard French.
+b) They spoke the standard French of mainland France. Their French was very sweet and musical.
+c) They spoke a dialectal French, also called Anglo-Frisian, which was somewhat closer to the Parisian.
+d) They spoke normal French, rather distinct from Anglo-Norman, another standard language.
+ANS: a
+EXP: Anglo-Norman grew from a northern dialect, and Chaucer jokes about the difference when his Prioress speaks the French of Stratford and does not know the French of Paris. Anglo-Frisian, in option c, is a name for a group of Germanic languages.
+
+N: 79
+U: 3
+T: Bankim Chandra Chatterjee, Rajmohan's Wife
+Q: Which of these statements about *Rajmohan's Wife* is not true?
+a) Its author's vivid description of the routine of Bengali households reveals a lot about the nineteenth century.
+b) Bankim Chandra published it as a book soon after its serialisation and was elated to see the first copy.
+c) By common consent it is the first novel in English published by an Indian.
+d) It was serialised in 1864 in a short-lived magazine in Calcutta.
+ANS: b
+EXP: The novel ran in the *Indian Field* in 1864 and was not made into a book in the author's lifetime. It came out in book form only in 1935, and by then Bankim was famous for his novels in Bengali.
+
+N: 80
+U: 9
+T: Deconstruction
+Q: Deconstructionist critics argue that texts are never free from ______.
+a) the material conditions that determine their production and reception
+b) the equivocal and ironically unstable worldview of the author
+c) distortions inherent in the rhetoricity of language
+d) the interpretations bestowed by the totalizing critic
+ANS: c
+EXP: Paul de Man in particular holds that figures of speech are part of all language, so a text always says something other than its plain statement. Option a is the position of Marxist critics and cultural materialists.
+
+N: 81
+U: 3
+T: Rushdie and Taslima Nasrin
+Q: The demolition of the disputed structure in Ayodhya in 1992 led to two controversial literary responses. Identify them.
+a) *Annals and Antiquities*, *Between Sunlight and Shadows*
+b) *The Moor's Last Sigh*, *Lajja*
+c) *Chronicles of a Riot Foretold*, *Shame*
+d) *Out of Place*, *The Algebra of Infinite Justice*
+ANS: b
+EXP: Taslima Nasrin's *Lajja* (1993) shows the attacks on a Hindu family in Bangladesh after the demolition, and Rushdie's novel (1995) brings in the Bombay violence that followed. *Shame* is a trap: it is the English meaning of *Lajja*, but also the title of Rushdie's novel of 1983 about Pakistan.
+
+N: 82
+U: 3
+T: Camus, The Plague
+Q: Albert Camus took the epigraph of *The Plague* from ______. "It is as reasonable to represent one kind of imprisonment by another, as it is to represent anything that really exists by that which exists not."
+a) Jeremy Bentham's *The Principles of Morals and Legislation*
+b) Robert Burton's *The Anatomy of Melancholy*
+c) Daniel Defoe's *Robinson Crusoe*
+d) James Hogg's *The Confessions of a Justified Sinner*
+ANS: c
+EXP: The sentence is from Defoe's preface to the third Crusoe volume, *Serious Reflections* (1720), where he defends his story as an allegory. It tells the reader to look for a second meaning in the closed city of Oran, often taken as the German occupation of France.
+
+N: 83
+U: 2
+T: Byron, The Isles of Greece
+Q: Which ancient Greek writer is named directly in Lord Byron's poem "The Isles of Greece"?
+a) Aeschylus
+b) Sappho
+c) Euripides
+d) Sophocles
+ANS: b
+EXP: She comes in the second line: "Where burning Sappho loved and sung". The song is part of Canto III of *Don Juan*, and it contrasts the glory of ancient Greece with its present state under Turkish rule.
+
+N: 84
+U: 2
+T: Marvell, An Horatian Ode
+Q: What is the delicate balancing act of Andrew Marvell's "Horatian Ode"?
+a) It celebrates Cromwell's victories while it invites sympathy for the executed King.
+b) It celebrates the Restoration while it regrets the frivolity of the new regime.
+c) It praises Roman virtues while it endorses Christian beliefs.
+d) It praises feminine virtues while it mocks the fixation on chastity.
+ANS: a
+EXP: The ode marks Cromwell's return from Ireland in 1650, yet its most moving lines describe Charles I on the scaffold: "He nothing common did or mean / Upon that memorable scene". The date rules out option b, since the Restoration came in 1660.
+
+N: 85
+U: 2
+T: Cavalier poets
+Q: Which of these themes was not common in the work of Cavalier poets such as Thomas Carew, Sir John Denham, Edmund Waller, Sir John Suckling, James Shirley, Richard Lovelace and Robert Herrick?
+a) Courtly ideals of the good life
+b) Carpe diem
+c) Pious devotion to religious virtues
+d) Loyalty to the king
+ANS: c
+EXP: The Cavaliers wrote polished, worldly lyrics about love, pleasure, friendship and the King's cause. Religious devotion is linked with contemporaries such as Herbert, Vaughan and Crashaw, although Herrick also wrote sacred verse in *Noble Numbers*.
+
+N: 86
+U: 2
+T: Donne, The Broken Heart
+Q: Read these lines by John Donne: "Ah, what a trifle is a heart, / If once into love's hands it come! / All other griefs allow a part / To other griefs, and ask themselves but some; / They come to us, but us love draws; / He swallows us and never chaws; / By him, as by chain'd shot, whole ranks do die; / He is the tyrant pike, our hearts the fry." Which sentence best paraphrases line 5?
+a) Emotions can damage us, but none as severely as love.
+b) Love tends to grab us and never let go.
+c) Distress comes in many forms, but none lasts as long as heartache.
+d) Unbidden pain afflicts us, but we are lured by love.
+ANS: d
+EXP: In "They come to us, but us love draws", the word "they" means the other griefs, and "draws" means pulls or attracts. The line is about who moves towards whom; options a and c compare how strong or how long the pain is, which it does not do.
+
+N: 87
+U: 3
+T: George Eliot, Adam Bede
+Q: ______ enjoyed *Adam Bede* so much that she recommended it warmly to her relatives and also commissioned two paintings of scenes from the novel.
+a) Queen Victoria
+b) George Eliot
+c) Horace Nightingale
+d) Margaret Cavendish
+ANS: a
+EXP: The Queen had Edward Henry Corbould paint Dinah Morris preaching and Hetty Sorrel making butter. The novel came out in 1859, long after the death of Margaret Cavendish, the seventeenth-century Duchess of Newcastle.
+
+N: 88
+U: 4
+T: Orwell, Politics and the English Language
+Q: A writer complains about "grammar bullies" in the newspapers who call a use such as "hopefully, we will be going there on Thursday" wrong. For this writer that is a game of social class, and it has nothing to do with the morality of writing, speaking and thinking clearly, which George Orwell discussed so well. Which famous essay by Orwell does the writer have in mind?
+a) "Inside the Whale"
+b) "Why I Write"
+c) "Reflections on Gandhi"
+d) "Politics and the English Language"
+ANS: d
+EXP: In the 1946 essay Orwell argues that vague, ready-made phrases make dishonest thinking easier, and he ends with six rules for plain prose. "Why I Write", from the same year, is about a writer's motives, not about clear language.
+
+N: 89
+U: 1
+T: Beckett, settings of the plays
+Q: Match the plays by Samuel Beckett with their settings.
+| A. *Krapp's Last Tape* | I. A country road. A tree. |
+| B. *Happy Days* | II. Bare interior; two small windows high up; grey light. |
+| C. *Waiting for Godot* | III. Expanse of scorched grass forming a low mound; blinding light. |
+| D. *Endgame* | IV. A late evening in the future; white light. |
+a) A-II, B-IV, C-III, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-III, C-I, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: Start with the road and tree of *Waiting for Godot*, then the mound in which Winnie is buried in *Happy Days*; only c and d have both. Hamm and Clov live in the room with two high windows, so *Endgame* takes II.
+
+N: 90
+U: 2
+T: Kipling, Epitaphs of the War
+Q: Rudyard Kipling wrote this epitaph, "Hindu Sepoy in France", about the war of 1914-18: "This man in his own country prayed we know not to what Powers. / We pray Them to reward him for his bravery in ours." Here "Powers" refers to ______, "Them" to ______ and "ours" to ______.
+a) the Hindus, the French, the British
+b) the military, the Hindu sepoys, Powers
+c) the divine, Powers, our country
+d) authorities, his compatriots, our country
+ANS: c
+EXP: "Powers" are the gods to whom the soldier prayed, and the capital in "Them" points back to the same gods. "Ours" balances "his own country", so it means the country in which he fought and died.
+
+N: 91
+U: 3
+T: Indian women novelists abroad
+Q: Match the authors with their novels.
+| A. Chitra Banerjee Divakaruni | I. *Inheritance* |
+| B. Anita Rau Badami | II. *Listening Now* |
+| C. Anjana Appachana | III. *Sister of My Heart* |
+| D. Indira Ganesan | IV. *The Hero's Walk* |
+a) A-III, B-IV, C-II, D-I
+b) A-I, B-III, C-II, D-IV
+c) A-IV, B-I, C-III, D-II
+d) A-IV, B-II, C-I, D-III
+ANS: a
+EXP: *Sister of My Heart* (1999), about the cousins Anju and Sudha, is the best known of the four, and only option a gives it to Divakaruni. Badami, who lives in Canada, is also the author of *Tamarind Mem*.
+
+N: 92
+U: 8
+T: Ransom and Tate, structure and texture
+Q: Allen Tate, according to the paper, made a useful distinction between structure and texture. What do the two terms refer to?
+a) the main line of a narrative, argument, etc., and the rhetorical, stylistic, metaphorical and other devices, respectively
+b) the rhetorical, stylistic, metaphorical and other devices, and the main line of a narrative, argument, etc., respectively
+c) the devices used to enlighten objects and materials in a narrative, and the objects and materials themselves, respectively
+d) the objects and materials on which a narrative casts light, and the devices used to enlighten them, respectively
+ANS: a
+EXP: Structure is the argument that can be put into other words, and texture is the local detail that cannot. The paper names the wrong critic: the pair belongs to John Crowe Ransom, while Tate's own terms are extension and intension, which together make "tension".
+
+N: 93
+U: 3
+T: Lawrence, characters
+Q: Match the characters with the novels by D. H. Lawrence.
+| A. Rupert Birkin | I. *Sons and Lovers* |
+| B. Lydia Lensky | II. *Kangaroo* |
+| C. Miriam Leivers | III. *Women in Love* |
+| D. Richard Somers | IV. *The Rainbow* |
+a) A-IV, B-I, C-II, D-III
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-I, B-II, C-IV, D-III
+ANS: c
+EXP: Miriam is the first love of Paul Morel in *Sons and Lovers*, and that pair alone settles the answer. Lydia is the Polish widow who marries Tom Brangwen, and Somers is the English writer who visits Australia in *Kangaroo*.
+
+N: 94
+U: 2
+T: Yeats, The Coming of Wisdom with Time
+Q: Which tone suits this poem best? "Though leaves are many, the root is one; / Through all the lying days of my youth / I swayed my leaves and flowers in the sun; / Now I may wither into the truth."
+a) Excitement
+b) Exultation
+c) Revulsion
+d) Regret
+ANS: d
+EXP: Yeats pairs the gain of truth with "wither", so wisdom arrives together with loss. The tone is a matter of judgement, since some readers hear calm acceptance here, but that is not among the options. The paper prints the title with "Age" in place of "Time".
+
+N: 95
+U: 1
+T: Webster, The Duchess of Malfi
+Q: "Search the heads of the greatest rivers in the world, you shall find them but bubbles of water." Who is the author of this line?
+a) Oscar Wilde
+b) Francis Bacon
+c) John Webster
+d) R. B. Sheridan
+ANS: c
+EXP: Bosola says this in *The Duchess of Malfi*, and he goes on to argue that princes are born from the same causes as humbler people. Bacon is tempting because the line sounds like one of his aphorisms.
+
+N: 96
+U: 2
+T: Dylan Thomas, Deaths and Entrances
+Q: Dylan Thomas took the title of *Deaths and Entrances* from ______.
+a) Rudyard Kipling's "A Death-Bed"
+b) T. S. Eliot's *Murder in the Cathedral*
+c) William Shakespeare's *Macbeth*
+d) John Donne's "Death's Duell"
+ANS: d
+EXP: "Death's Duell" is Donne's last sermon, in which leaving one death is only an entrance into another. The 1946 volume contains "Fern Hill" and "A Refusal to Mourn the Death, by Fire, of a Child in London".
+
+N: 97
+U: 1
+T: Dattani, On a Muggy Night in Mumbai
+Q: *Mango Souffle*, called India's first major film with a gay theme, is an adaptation of a play by Mahesh Dattani. Which one?
+a) *On a Muggy Night in Mumbai*
+b) *Do the Needful*
+c) *Bravely Fought the Queen*
+d) *Dance Like a Man*
+ANS: a
+EXP: Dattani himself directed the film, released in 2002, from his play about Kamlesh and his circle of friends. *Dance Like a Man* was also filmed, but it deals with a couple who are Bharatanatyam dancers.
+
+P: (Passage summarised in our own words.) The extract is from the first act of a famous play. A maid shows in a visitor in travelling clothes, Mrs. Linde, and Nora does not know her at first. Then she sees that it is Kristine, an old friend she has not met for nine or ten years, and says how much she has changed. Nora says that her own last eight years have been happy. She seats her friend by the stove, then remembers that Kristine lost her husband three years ago, and is sorry that she never wrote. Kristine says that he left her no money and no children, "not even a sense of loss to feed on". Nora cannot believe it, and mentions her own three lovely children.
+
+N: 98
+U: 1
+T: Ibsen, A Doll's House
+Q: From which play is this extract taken?
+a) *The Cherry Orchard* by Anton Chekhov
+b) *Wit* by Margaret Edson
+c) *The Importance of Being Earnest* by Oscar Wilde
+d) *A Doll's House* by Henrik Ibsen
+ANS: d
+EXP: Nora Helmer and Mrs. Linde are the heroine and her old school friend in Ibsen's play of 1879. Kristine is a foil to Nora: she has had to work for her living, while Nora seems to have been protected from the world.
+
+N: 99
+U: 1
+T: Ibsen, A Doll's House
+Q: What does Mrs. Linde's phrase "not even a sense of loss to feed on" imply?
+a) Mrs. Linde is completely devoid of all feeling.
+b) Mrs. Linde is sentimentally attached to a past that cannot be recovered.
+c) Mrs. Linde's separation from her tragic marriage is total.
+d) Mrs. Linde is given over to feeding on sorrow.
+ANS: c
+EXP: She has no money, no child and not even grief from the marriage, so nothing ties her to it. Option a goes too far, because she denies only her grief for the husband. We have made the wording of option c clearer than it is in the paper.
+
+N: 100
+U: 1
+T: Ibsen, A Doll's House
+Q: Which description fits the extract best?
+a) A chance meeting between old friends which leaves one of them puzzling over the inexplicable losses the other has suffered.
+b) A meeting, after a gap of years, of two friends, one of them married and the other unmarried.
+c) The sense of loss that comes with the passage of time, and the imperceptible dissolution of the conventional marriage.
+d) Friends comparing notes and counting their losses in a sudden and unexpected meeting.
+ANS: a
+EXP: The scene ends with Nora unable to understand how a marriage could leave nothing behind. Option d is close, but only Kristine has losses to count, and option b misses that she is a widow.
+P: end

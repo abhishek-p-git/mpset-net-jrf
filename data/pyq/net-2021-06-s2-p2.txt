@@ -866,7 +866,7 @@ b) B and C only
 c) C and D only
 d) D and A only
 ANS: b
-EXP: An aptronym is a name that fits its owner, such as Sir Epicure Mammon or Volpone the fox. A is false because the theory of the four humours goes back to Greek medicine, and D is a trap because Marston and Dekker were Jonson's rivals in the War of the Theatres.
+EXP: An aptronym is a name that fits its owner, such as Sir Epicure Mammon or Volpone the fox. A is false because the theory of the four humours goes back to Greek medicine, and D is a trap because Jonson's partners in *Eastward Ho* (1605), written for a children's company, were Chapman and Marston, not Dekker.
 
 N: 67
 U: 6
@@ -970,7 +970,7 @@ b) A and D only
 c) B and C only
 d) B and D only
 ANS: b
-EXP: The journal is the *Journal of Popular Culture*, linked with Ray Browne. Its subjects, such as comics and rock music, show that it set out to widen what scholars study.
+EXP: The journal is the *Journal of Popular Culture*, which Ray Browne founded in 1967, two years before the date in the question. Its subjects, such as comics and rock music, show that it set out to widen what scholars study.
 
 N: 75
 U: 7
@@ -1260,8 +1260,8 @@ a) PMLA
 b) MHRA
 c) ARIEL
 d) MFS
-ANS: d
-EXP: The key we could read gives MFS, but MFS is the journal *Modern Fiction Studies*, just as *PMLA* and *ARIEL* are journals. Check: MHRA, option b, is the documentation style, set out in the *MHRA Style Guide* of the Modern Humanities Research Association.
+ANS: b
+EXP: MHRA is the style set out in the *MHRA Style Guide* of the Modern Humanities Research Association. The other three are journals: *PMLA*, *ARIEL* and *Modern Fiction Studies* (MFS). The copy we read marks (d); standard sources support this answer.
 
 N: 97
 U: 10

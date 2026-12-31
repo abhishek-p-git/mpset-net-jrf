@@ -6,9 +6,9 @@
 # paper: 2
 # held: 13 October 2022, second shift
 # sort: 2022.062
-# key: NTA final key, as marked on EnglishFolio.
+# key: NTA final key, as marked on EnglishFolio (for questions 58 and 59 the key accepts options a, b and c)
 # source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2021-june-2022-shift-2/
-# complete: no, 52 of 100; questions 53-100 left out because the source page could be read only as far as question 52
+# complete: yes
 
 N: 1
 U: 6
@@ -646,3 +646,697 @@ c) B, C and D only
 d) C and D only
 ANS: b
 EXP: A, B, D and E all follow from its attack on a single Western standard. Peaceful co-existence is a principle of diplomacy, remembered from the Panchsheel agreement, and not of a criticism that studies conflict and power. Option a) is incomplete because it leaves out E.
+
+N: 53
+U: 3
+T: Fielding, Tom Jones
+Q: Which statements are true of Henry Fielding's *Tom Jones* (1749)?
+A. *Tom Jones* is comic and moralistic.
+B. Tom and Jones are the main characters of *Tom Jones*.
+C. Tom is caught poaching in a neighbour's game preserve.
+D. *The History of Tom Jones* is the full title of *Tom Jones*.
+E. All of the above
+a) E only
+b) A, C and D only
+c) A, B, C and D only
+d) B, C and D only
+ANS: b
+EXP: Tom Jones is one person, a foundling brought up by Squire Allworthy, so B is false and E falls with it. In full the title reads *The History of Tom Jones, a Foundling*, and the boy Tom is caught poaching while he shields the gamekeeper Black George.
+
+N: 54
+U: 4
+T: Nirad C. Chaudhuri
+Q: Which of these books are by Nirad C. Chaudhuri?
+A. *The Continent of Circe*
+B. *Principal Upanishads*
+C. *A Passage to England*
+D. *Our New Rulers*
+E. *The Autobiography of an Unknown Indian*
+a) B, C and D only
+b) C, D and E only
+c) A, C and E only
+d) A, B and D only
+ANS: c
+EXP: The *Autobiography* came first in 1951, *A Passage to England* in 1959 and *The Continent of Circe* in 1965. *The Principal Upanishads* is S. Radhakrishnan's translation, and *Our New Rulers* does not count as a book of Chaudhuri's in the key.
+
+N: 55
+U: 9
+T: Phenomenology
+Q: Which statements are true in the context of phenomenology?
+A. It is "a form of methodological idealism" which seeks to explore human consciousness.
+B. As a philosophical method, it was developed by Edmund Husserl.
+C. Martin Heidegger is one of its leading philosophers.
+D. Martin Heidegger's approach is "essentialist".
+E. A text is considered purely as an embodiment of the author's consciousness.
+a) A, B, C and D only
+b) B, C and D only
+c) A, B, C and E only
+d) C, D and E only
+ANS: c
+EXP: Husserl looked for the essences of things as they appear to the mind; Heidegger, his pupil, turned to existence in time and history, so "essentialist" fits the teacher and not him. Statement E describes the Geneva School of critics, such as Georges Poulet.
+
+N: 56
+U: 2
+T: Oodgeroo Noonuccal, We Are Going
+Q: In "We Are Going", the Aboriginal Australian poet Oodgeroo Noonuccal examines the impact of colonial conquest on Aboriginal Australians with reference to:
+A. loss of the "bora ground"
+B. loss of Aboriginal identity
+C. loss of new education
+D. loss of primitive culture
+E. none of the above
+a) A, B and D only
+b) C, D and E only
+c) A, B and C only
+d) A, C and D only
+ANS: a
+EXP: In this title poem of her 1964 book, the last people of a tribe come back to find rubbish dumped on their bora ring, the sacred ground of initiation. "New education" came with the settlers, so its loss makes no sense here.
+
+N: 57
+U: 9
+T: Derrida and Barthes
+Q: What are the points of agreement between Derrida and Barthes?
+A. Both believe in the endless play in language and literary texts.
+B. Both conclude that the meaning of a text is not final.
+C. Both hold that language has retrospective power.
+D. They believe that no meaning is reliable.
+E. They believe that "the relationship between words, meanings and texts are intrinsic to meaning rather than the word itself".
+a) A, B, D and E only
+b) A, B, C and D only
+c) B, C and D only
+d) C, D and E only
+ANS: a
+EXP: Derrida's *différance* and Barthes's "Death of the Author" both keep meaning open, because a word means only through its links with other words and texts. "Retrospective power" is not an idea of either, and option a is the only one that leaves C out.
+
+N: 58
+U: 9
+T: Genette, types of narrator
+Q: According to Gérard Genette, which of these are types of narrators?
+A. Extradiegetic
+B. Heterodiegetic
+C. Intradiegetic
+D. Homodiegetic
+E. Interdiegetic
+a) B and D only
+b) A and B only
+c) C and D only
+d) A and E only
+ANS: a/b
+EXP: Genette sorts narrators by level (extradiegetic, intradiegetic) and by whether they take part in the story (heterodiegetic, homodiegetic), so A, B, C and D are all his terms. For that reason NTA's final key accepts options a, b and c. Only "interdiegetic" is invented, which makes option d wrong.
+
+N: 59
+U: 9
+T: Reader-response criticism
+Q: Which statements are true about reader-response criticism?
+A. It challenges the notion that meaning is located within the text.
+B. It denies that the author is the originator of meaning.
+C. It sees the reader as a source of meaning.
+D. It treats the text as self-sufficient.
+E. It appreciates texts that are historical.
+a) A and B only
+b) A and C only
+c) A, B and C only
+d) B, D and E only
+ANS: a/b
+EXP: Statements A, B and C are all true of critics such as Iser and Fish, and NTA's final key accepts options a, b and c. Option c is the fullest answer. D is the New Critical view that this school set out to oppose.
+
+N: 60
+U: 8
+T: New Criticism
+Q: Which statements apply to New Criticism?
+A. It draws considerably on the works of I. A. Richards and the critical essays of T. S. Eliot.
+B. Some of its concepts are anticipated by F. R. Leavis.
+C. It distinguishes between literary and scientific uses of language.
+D. It encourages an extensive exploration of the contextual and autobiographical background of a literary work.
+E. It vouches for a historical analysis of a text.
+a) A, B and C only
+b) B, E and D only
+c) A, C and D only
+d) B and D only
+ANS: a
+EXP: Brooks, Ransom and Tate read the poem as an object complete in itself, so background and history (D and E) are what they shut out. The split between scientific and emotive language comes from Richards.
+
+N: 61
+U: 9
+T: Showalter, gynocriticism
+Q: Which of these are representative texts of gynocriticism?
+A. Patricia Meyer Spacks's *The Female Imagination*
+B. Mary Ellmann's *Thinking About Women*
+C. Sandra Gilbert and Susan Gubar's *The Madwoman in the Attic*
+D. Ellen Moers's *Literary Women*
+E. Kate Millett's *Sexual Politics*
+a) A and B only
+b) A, B and C only
+c) B, D and E only
+d) A, C and D only
+ANS: d
+EXP: Gynocriticism, Elaine Showalter's word, studies women as writers. Ellmann and Millett belong to the earlier "feminist critique", which looks at how men have written about women.
+
+N: 62
+U: 10
+T: Ethnographic research method
+Q: Which statements are true about the ethnographic research method?
+A. It enables the exploration of the consumption of literature within defined social and historical settings.
+B. Janice A. Radway's *Reading the Romance* (1984) is one of the first examples of the use of ethnographic research methodology.
+C. It is perceived as an act of uncovering an objective reality.
+D. *Reading National Geographic* (1993) by Catherine A. Lutz and Jane L. Collins uses the ethnographic method to find out the role of the magazine in moulding Americans' awareness of the world beyond the United States.
+E. It focuses more on objective data than on subjective interpretation of the materials.
+a) A, B and E only
+b) A and C only
+c) A, B and C only
+d) A, B, C and D only
+ANS: d
+EXP: Ethnography watches and talks to real readers: Radway interviewed women who bought romances in one American town. Interpretation by the researcher is at its centre, which rules out E, and only option d includes both of the model studies.
+
+N: 63
+U: 1
+T: Eugenics in drama
+Q: The concept of "eugenics" finds its illustration mainly in the writings of:
+A. John Osborne
+B. George Bernard Shaw
+C. Eugene O'Neill
+D. Harold Pinter
+E. Arthur Miller
+a) A and B only
+b) A and C only
+c) B and C only
+d) D and E only
+ANS: c
+EXP: Shaw's *Man and Superman* makes marriage the Life Force's way of breeding a better human being. In O'Neill's *Strange Interlude* Nina ends a pregnancy for fear of inherited madness and chooses a healthy father for her next child.
+
+N: 64
+U: 3
+T: Irish writers and works
+Q: Which of these pairs are correct?
+A. Roddy Doyle - *The Barrytown Trilogy*
+B. Abraham Stoker - *Confessions of an Irish Rebel*
+C. C. S. Lewis - *The Chronicles of Narnia*
+D. Brendan Behan - *Dracula*
+E. Eoin Colfer - *Artemis Fowl*
+a) A, C and E only
+b) A, B and D only
+c) A, C and D only
+d) C, D and E only
+ANS: a
+EXP: The works in B and D have been swapped: Bram (Abraham) Stoker wrote *Dracula* (1897) and Behan wrote *Confessions of an Irish Rebel*. C. S. Lewis fits the Irish list because he was born in Belfast.
+
+N: 65
+U: 2
+T: Figures of speech, classification
+Q: Which of these statements about figures of speech are true?
+A. Figures based on sound - paronomasia
+B. Figures based on construction - zeugma
+C. Figures based on imagination - irony
+D. Figures based on association - chiasmus
+E. Figures based on indirectness - euphemism
+a) A, B and E only
+b) A, B and C only
+c) B, C and D only
+d) C, D and E only
+ANS: a
+EXP: Paronomasia is the pun, zeugma makes one verb govern two unlike objects, and euphemism says a hard thing softly. Chiasmus reverses the order of words, so it belongs under construction, and irony rests on saying one thing and meaning another.
+
+N: 66
+U: 3
+T: Modern British and Irish works
+Q: Which authors are correctly matched with their works?
+A. Malcolm Bradbury - *The History Man* (printed in the paper as "The History of Man")
+B. William Golding - *Rites of Passage*
+C. Seamus Heaney - *Darkness Visible*
+D. Brian Friel - *Dancing at Lughnasa*
+E. Molly Keane - *The Norman Conquests*
+a) A, B and E only
+b) B, C and E only
+c) C, D and E only
+d) A, B and D only
+ANS: d
+EXP: *Darkness Visible* (1979) is also by Golding, a year before *Rites of Passage* won the Booker Prize. *The Norman Conquests* is a set of three comedies by Alan Ayckbourn.
+
+N: 67
+U: 9
+T: Theorists and works
+Q: Match the author with the work.
+| A. Karl Marx | I. *Madness and Civilization* |
+| B. Claude Lévi-Strauss | II. *Being and Nothingness* |
+| C. Michel Foucault | III. *The German Ideology* |
+| D. Jean-Paul Sartre | IV. *The Elementary Structures of Kinship* |
+a) A-III, B-II, C-I, D-IV
+b) A-IV, B-III, C-I, D-II
+c) A-II, B-III, C-I, D-IV
+d) A-I, B-II, C-III, D-IV
+ANS: x
+EXP: NTA dropped this question, because the right match is not among the options. It is A-III, B-IV, C-I, D-II: Marx (with Engels), Lévi-Strauss the anthropologist, Foucault and the existentialist Sartre.
+
+N: 68
+U: 3
+T: Early Indian women writers
+Q: Match the author with the work.
+| A. Cornelia Sorabji | I. *Between the Twilights* |
+| B. Krupabai Satthianadhan | II. *The Hindu Wife* |
+| C. Raj Lakshmi Debi | III. *Nectar in a Sieve* |
+| D. Kamala Markandaya | IV. *Saguna: A Story of Native Christian Life* |
+a) A-III, B-II, C-IV, D-I
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-III, C-I, D-IV
+d) A-I, B-IV, C-II, D-III
+ANS: d
+EXP: Start from the best-known pair, Markandaya and *Nectar in a Sieve* (1954), which leaves b and d. *Saguna* is the autobiographical novel of Krupabai Satthianadhan, a Christian from Madras, and Sorabji was India's first woman lawyer.
+
+N: 69
+U: 1
+T: Renaissance drama, characters
+Q: Match the character with the play.
+| A. Doll Common | I. *Twelfth Night* |
+| B. Malvolio | II. *The Alchemist* |
+| C. Mortimer | III. *The Duchess of Malfi* |
+| D. Bosola | IV. *Edward II* |
+a) A-I, B-IV, C-III, D-II
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-III, C-II, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: b
+EXP: Doll is the third partner of Subtle and Face in Jonson's play, and Bosola is the spy and murderer hired by the Duchess's brothers in Webster's. Mortimer is the rebel lord who becomes Queen Isabella's lover in Marlowe's.
+
+N: 70
+U: 3
+T: Short stories and authors
+Q: Match the story with the author.
+| A. "The Lion's Skin" | I. Washington Irving |
+| B. "The Man Who Liked Dickens" | II. W. Somerset Maugham |
+| C. "Rip Van Winkle" | III. Stephen Crane |
+| D. "The Bride Comes to Yellow Sky" | IV. Evelyn Waugh |
+a) A-I, B-II, C-IV, D-III
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-I, C-III, D-II
+ANS: c
+EXP: Waugh used "The Man Who Liked Dickens" again as the ending of *A Handful of Dust*, where Tony Last must read Dickens aloud for ever. Crane's story is a comic Western, and "Rip Van Winkle" is from Irving's *Sketch Book*.
+
+N: 71
+U: 2
+T: Twentieth-century poets, poems
+Q: Match the poet with the poem.
+| A. Stephen Spender | I. "Cargoes" |
+| B. W. H. Auden | II. "Consider" |
+| C. John Masefield | III. "Adlestrop" |
+| D. Edward Thomas | IV. "The Pylons" |
+a) A-I, B-II, C-III, D-IV
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: b
+EXP: Spender's poem gave the name "Pylon Poets" to the young left-wing writers of the 1930s. Masefield is the poet of ships, and "Adlestrop" remembers a train stop at a country station in the last summer before the First World War.
+
+N: 72
+U: 9
+T: Theoretical terms and thinkers
+Q: Match the term with the thinker.
+| A. "Bricolage" | I. Martin Heidegger |
+| B. "Dasein" | II. Sigmund Freud |
+| C. "Parapraxes" | III. Claude Lévi-Strauss |
+| D. "Polyphony" | IV. Mikhail Bakhtin |
+a) A-IV, B-I, C-II, D-III
+b) A-II, B-I, C-III, D-IV
+c) A-I, B-II, C-III, D-IV
+d) A-III, B-I, C-II, D-IV
+ANS: d
+EXP: Bricolage is making new things from what is at hand (*The Savage Mind*), Dasein is human "being there", and parapraxes are what we call Freudian slips. Polyphony, the many equal voices of a novel, is Bakhtin's term for Dostoevsky.
+
+N: 73
+U: 3
+T: Dalit writers and texts
+Q: Match the author with the work.
+| A. Perumal Murugan | I. *The Adivasi Will Not Dance* |
+| B. Hansda Sowvendra Shekhar | II. *The Weave of My Life* |
+| C. Baby Kamble | III. *One Part Woman* |
+| D. Urmila Pawar | IV. *The Prisons We Broke* |
+a) A-I, B-II, C-III, D-IV
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-I, C-II, D-IV
+d) A-IV, B-II, C-III, D-I
+ANS: b
+EXP: The trap is between b and c, the two Marathi autobiographies by Dalit women. *The Prisons We Broke* (*Jina Amucha*) is Baby Kamble's, and *The Weave of My Life* (*Aaydan*, on the weaving of baskets) is Urmila Pawar's.
+
+N: 74
+U: 3
+T: Indian English fiction, recent novels
+Q: Match the author with the novel.
+| A. Siddharth Dhanvant Shanghvi | I. *Almost Single* |
+| B. Advaita Kala | II. *Love Over Coffee* |
+| C. Amrit Shetty | III. *The Zoya Factor* |
+| D. Anuja Chauhan | IV. *The Lost Flamingoes of Bombay* |
+a) A-IV, B-III, C-II, D-I
+b) A-I, B-II, C-III, D-IV
+c) A-IV, B-I, C-III, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: *The Zoya Factor* (2008), about a woman who brings the cricket team luck, made Anuja Chauhan's name and was later filmed. Once that pair is fixed, only option d remains.
+
+N: 75
+U: 9
+T: Postcolonial theory, dates
+Q: Match the book with its year of publication.
+| A. *The Empire Writes Back* | I. 1990 |
+| B. *Nation and Narration* | II. 1993 |
+| C. *Culture and Imperialism* | III. 1989 |
+| D. *The Twice Born Fiction* | IV. 1971 |
+a) A-I, B-II, C-III, D-IV
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-III, C-II, D-I
+d) A-II, B-III, C-I, D-IV
+ANS: b
+EXP: Ashcroft, Griffiths and Tiffin came first (1989), then the essays edited by Homi Bhabha (1990) and Edward Said's sequel to *Orientalism* (1993). Meenakshi Mukherjee's study of the Indian novel in English is much earlier.
+
+N: 76
+U: 1
+T: Shakespeare, famous lines
+Q: Match the line with the play.
+| A. "There's no art to find the mind's construction in the face." | I. *Hamlet* |
+| B. "The time is out of joint." | II. *Richard III* |
+| C. "The better part of valour is discretion." | III. *Macbeth* |
+| D. "My kingdom for a horse!" | IV. *Twelfth Night* |
+a) A-I, B-IV, C-III, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-III, C-II, D-I
+d) A-II, B-III, C-IV, D-I
+ANS: b
+EXP: Duncan says A about the traitor Cawdor, Hamlet says B after meeting the Ghost, and Richard cries D at Bosworth. Those three pairs are enough to choose option b. Check: line C is spoken by Falstaff in *Henry IV, Part 1* and not in *Twelfth Night*, so none of the plays in the list is right for it.
+
+N: 77
+U: 3
+T: Indian diaspora writers
+Q: Which of these statements are correct?
+A. Bharati Mukherjee's novels display a split in the diasporic subjects.
+B. Rohinton Mistry belongs to the community of Parsis that fled to India from Persia to escape Islamic persecution.
+C. Sujata Bhatt recalls home as a nostalgic memory and longs intensely for it.
+D. Farrukh Dhondy connects Delhi and New York to discuss diasporic experiences.
+E. Sharat Chandra, in his poem "In the Third Country", wishes to die in India.
+a) A, B and D only
+b) A, B and C only
+c) A, D and E only
+d) B, C and E only
+ANS: b
+EXP: Dhondy's world is Poona (Pune) and London, not Delhi and New York, and with D out only b and d are left. Mukherjee's divided immigrants, as in *Jasmine*, make A certain, which settles option b.
+
+N: 78
+U: 1
+T: Aristophanes
+Q: Match the play of Aristophanes with its subject.
+| A. *Acharnians* | I. Government by women |
+| B. *Clouds* | II. Attack on the parties involved in war |
+| C. *Lysistrata* | III. Criticism of the new "spirit of philosophical inquiry" |
+| D. *Wasps* | IV. An attack on demagogues |
+a) A-I, B-III, C-II, D-IV
+b) A-II, B-IV, C-I, D-III
+c) A-III, B-I, C-IV, D-II
+d) A-II, B-III, C-I, D-IV
+ANS: d
+EXP: *Clouds* laughs at Socrates and his "thinking shop", and *Wasps* at the jurymen who serve the demagogue Cleon. In *Lysistrata* the women seize the Acropolis and refuse sex until the men make peace; this makes it an anti-war play too, but only it can go with women in power.
+
+N: 79
+U: 8
+T: Arnold, high seriousness
+Q: Who among these refers to "high seriousness" as a quality of a great poet and quotes John Milton to prove it?
+A. T. S. Eliot
+B. Ezra Pound
+C. Matthew Arnold
+D. I. A. Richards
+E. G. M. Hopkins
+a) A and B only
+b) B and C only
+c) D and E only
+d) C only
+ANS: d
+EXP: In "The Study of Poetry" (1880) Arnold takes lines from Homer, Dante, Shakespeare and Milton as "touchstones" of the best poetry. By the same test he puts Chaucer a step lower, since he misses high seriousness in him.
+
+N: 80
+U: 9
+T: Theory classics, chronology
+Q: Put these works in order of publication.
+A. *Mythologies*
+B. *Of Grammatology*
+C. *Culture and Society*
+D. *Blindness and Insight*
+E. *The Location of Culture*
+a) A, B, C, D, E
+b) A, C, B, D, E
+c) D, B, C, A, E
+d) B, C, D, A, E
+ANS: b
+EXP: Barthes (1957), Raymond Williams (1958), Derrida (1967, in French), Paul de Man (1971) and Homi Bhabha (1994). Option a is close, but Williams wrote nine years before Derrida's book.
+
+N: 81
+U: 7
+T: M. N. Srinivas, The Remembered Village
+Q: Consider these two statements.
+Statement I: In *The Remembered Village* (1976; "My Remembered Village" in the paper), M. N. Srinivas highlights the ethnographic details of a village, Rampura, near Mysore.
+Statement II: It also stresses the importance of the economic freedom of the masses for their overall upliftment.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: The sociologist wrote the book from memory after his field notes were lost in a fire, hence the title. It describes caste, work and friendship in the village and is not a programme for economic change.
+
+N: 82
+U: 8
+T: Keats and T. S. Eliot, critical terms
+Q: Consider these two statements.
+Statement I: The term "Negative Capability" was coined by John Keats.
+Statement II: While analysing the term "dissociation of sensibility", T. S. Eliot says that *Hamlet* is an artistic failure.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: Keats used the phrase in a letter of December 1817. Eliot does call *Hamlet* an artistic failure, but in "Hamlet and His Problems" (1919), where the term is "objective correlative"; "dissociation of sensibility" belongs to "The Metaphysical Poets" (1921).
+
+N: 83
+U: 1
+T: Eighteenth-century theatre
+Q: Consider these two statements.
+Statement I: The theatre was more popular in eighteenth-century England.
+Statement II: Theatre had court patronage in and around London.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: The key goes by the usual account of literary history, in which drama loses ground to the new novel and is held back by the Licensing Act of 1737. Spoken drama in London was limited to the theatres with a royal patent, Drury Lane and Covent Garden, which supports Statement II.
+
+N: 84
+U: 9
+T: Foucault, The Birth of the Clinic
+Q: Consider these two statements.
+Statement I: According to Michel Foucault, the French Revolution created the grounds for the birth of "the clinic".
+Statement II: Foucault mentions that doctors started caring for the body of the patients the way priests cared for the soul of sinners.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: *The Birth of the Clinic* (1963) shows how the Revolution reformed hospitals and medical teaching and dreamed of a national medical profession, a kind of clergy for the body. In the new clinic the doctor's trained look, the "medical gaze", becomes a form of power.
+
+N: 85
+U: 8
+T: Arnold and Coleridge on the poet
+Q: Consider these two statements.
+Statement I: The best poetry will be found to have a power of forming, sustaining and delighting us, as nothing else can.
+Statement II: No man has ever been a great poet without being, at the same time, a great critic.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: Statement I is Arnold's sentence in "The Study of Poetry". Statement II twists Coleridge, who wrote in *Biographia Literaria* that no man was ever yet a great poet without being at the same time a profound philosopher, not a critic.
+
+N: 86
+U: 9
+T: Barthes and Benjamin
+Q: Consider these two statements.
+Statement I: Roland Barthes believes that the author is "the epitome and culmination of capitalist ideology".
+Statement II: Walter Benjamin, in "The Storyteller", observes that every real story has something useful in it.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: In "The Death of the Author" Barthes links the cult of the author with capitalism's respect for the individual person. Benjamin says that a real story carries a moral, a proverb or practical advice, so that the storyteller has counsel for the listeners.
+
+N: 87
+U: 3
+T: Jerome K. Jerome, Three Men in a Boat
+Q: Consider these two statements.
+Statement I: Jerome K. Jerome's *Three Men in a Boat* (1889) is humorous and journalistic in form.
+Statement II: It is about three young men and their dog on a holiday.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: J., George, Harris and the dog Montmorency row up the Thames from Kingston to Oxford. The book was planned as a travel guide and first came out in a magazine, which explains its journalistic style.
+
+N: 88
+U: 3
+T: Indian English novel, 1930s and 1940s
+Q: Consider these two statements.
+Statement I: The Indian English novelists had a warm reception for their writings in Europe, and they grew well in India during the 1930s and 1940s.
+Statement II: The two world wars added an overall sense of gloom and civilisational crisis across the globe, especially in Europe.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: The big three, Mulk Raj Anand, R. K. Narayan and Raja Rao, all began to publish novels in the 1930s, and London firms brought them out. Graham Greene helped Narayan to a publisher, and E. M. Forster wrote the preface to Anand's *Untouchable*.
+
+N: 89
+U: 4
+T: Johnson, beliefs
+Q: Consider these two statements.
+Statement I: Dr Johnson had an inclination towards the Tory political ideology.
+Statement II: Dr Johnson strongly believed in transcendental scepticism.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: Johnson's Tory views are certain: his own *Dictionary* gives a friendly definition of "Tory" and calls "Whig" the name of a faction. Check: "transcendental scepticism" is not a usual description of Johnson, a firm Anglican who kicked a stone to refute Berkeley's doubts about matter, so c looks like the better answer.
+
+N: 90
+U: 9
+T: Derrida, The Truth in Painting
+Q: Consider these two statements.
+Statement I: Derrida mentions that an aesthetic discourse always involves values and interests from outside "a pure and neutral aesthetic realm".
+Statement II: Derrida believed that outside influence in the assessment of aesthetics always enters as and when philosophers and historians point out the element of "truth".
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: a
+EXP: Both sum up *The Truth in Painting* (1978), where Derrida reads Kant on beauty. His example is the frame or *parergon*, which is neither inside nor outside the work, so that no aesthetic judgement is ever "pure".
+
+P: "Such is the matter of imaginative or artistic literature - this transcript, not of mere fact, but of fact in its infinite variety, as modified by human preference in all its infinitely varied forms. It will be good literary art not because it is brilliant or sober, or rich, or impulsive, or severe, but just in proportion as its representation of that sense, that soul-fact, is true, verse being only one department of such literature, and imaginative prose, it may be thought, being the special art of the modern world. That imaginative prose should be the special and opportune art of the modern world results from two important facts about the latter: first, the chaotic variety and complexity of its interests, making the intellectual issue, the really master currents of the present time incalculable - a condition of mind little susceptible of the restraint proper to verse form, so that the most characteristic verse of the nineteenth century has been lawless verse; and secondly, an all-pervading naturalism, a curiosity about everything whatever as it really is, involving a certain humility of attitude, cognate to what must, after all, be the less ambitious form of literature. And prose thus asserting itself as the special and privileged artistic faculty of the present day, will be, however critics may try to narrow its scope, as varied in its excellence as humanity itself reflecting on the facts of its latest experience - an instrument of many stops, meditative, observant, descriptive, eloquent, analytic, plaintive, fervid."
+(Walter Pater, "Style")
+
+N: 91
+U: 8
+T: Pater, Style
+Q: In the passage, Walter Horatio Pater's statement that imaginative prose should be "special" implies:
+a) abstract language
+b) environmental crisis
+c) intellectual complexities
+d) metaphorical functions
+ANS: c
+EXP: Pater's first reason for prose is the "chaotic variety and complexity" of modern interests, which cannot be held in by verse. The other three options are not in the passage.
+
+N: 92
+U: 8
+T: Pater, Style
+Q: Which expression comes closest to the meaning of "fervid"?
+a) feeling nostalgic
+b) portraying feelings that are too strong
+c) riding strong feelings
+d) expressing humility of attitude
+ANS: b
+EXP: "Fervid" comes from a Latin word for boiling and means burning with feeling, often to excess. Option d borrows words from the passage but describes the curious, humble attitude of naturalism, nearly the opposite.
+
+N: 93
+U: 8
+T: Pater, Style
+Q: According to the passage, artistic literature is the representation of:
+a) facts enhanced by creative illusions
+b) facts transformed by human predilection in an array of forms
+c) facts arranged by political reflection
+d) complex and natural instincts of a poet
+ANS: b
+EXP: This only rewords the first sentence: "predilection" is "preference", and "an array of forms" is "infinitely varied forms". Option a is wrong because Pater wants truth to the writer's sense of fact, not illusion.
+
+N: 94
+U: 8
+T: Pater, Style
+Q: Which of these is closest to what the author means by the "less ambitious form of literature"?
+a) literature responsive to a heightened state of human perception
+b) imaginative literature
+c) artistic literature
+d) poetry without form and diction
+ANS: a
+EXP: The less ambitious form is prose, which grows out of a humble curiosity about everything as it really is; the key's phrase about perception is the nearest to that. Imaginative or artistic literature is the wider class that holds both verse and prose, so b and c are too broad.
+
+N: 95
+U: 8
+T: Pater, Style
+Q: According to the author, prose should be:
+a) socio-political
+b) subjective
+c) as varied as human experience
+d) as visual as other art forms
+ANS: c
+EXP: Pater says that prose will be "as varied in its excellence as humanity itself" and calls it an instrument of many stops, like an organ. "Subjective" tempts because of the talk of human preference, but variety is his conclusion.
+
+P: Light-winged Smoke! Icarian bird,
+Melting thy pinions in thy upward flight;
+Lark without song, and messenger of dawn,
+Circling above the hamlets as thy nest;
+Or else, departing dream, and shadowy form
+Of midnight vision, gathering up thy skirts;
+By night star-veiling, and by day
+Darkening the light and blotting out the sun;
+Go thou, my incense, upward from this hearth,
+And ask the gods to pardon this clear flame.
+(Henry David Thoreau, "Smoke")
+
+N: 96
+U: 2
+T: Thoreau, Smoke
+Q: The poem deals with ______.
+a) fire in the forest
+b) fire in the city
+c) fire on the ship
+d) fire in the village
+ANS: d
+EXP: The smoke circles above "the hamlets", which are small villages, so d is the nearest option. Check: the poem speaks of smoke from the poet's own hearth, not of a village on fire, so strictly none of the four fits.
+
+N: 97
+U: 2
+T: Thoreau, Smoke
+Q: Which figure of speech is implicit in "Light-winged Smoke!"?
+a) Apostrophe
+b) Simile
+c) Oxymoron
+d) Hyperbole
+ANS: a
+EXP: The poet speaks directly to a thing that cannot answer, which is apostrophe. Smoke is also compared to a bird, but without "like" or "as", so that is a metaphor and not a simile.
+
+N: 98
+U: 2
+T: Thoreau, Smoke
+Q: In the first line of the poem, "Icarian bird" connotes ______.
+a) short of ambition
+b) pride
+c) destruction
+d) waxen wing
+ANS: x
+EXP: NTA dropped this question. The phrase recalls Icarus, who flew too near the sun until the wax of his wings melted, so pride, destruction and the waxen wing can each be defended.
+
+N: 99
+U: 2
+T: Thoreau, Smoke
+Q: The word "Lark" in the third line means ______.
+a) laugh
+b) escape
+c) giggle
+d) skylark
+ANS: d
+EXP: The skylark sings as it rises at dawn; the smoke also rises at dawn but is silent, so it is a "lark without song". The other options play on the slang sense of "lark" as a bit of fun.
+
+N: 100
+U: 2
+T: Thoreau, Smoke
+Q: Why does the poet seek pardon from the gods?
+a) The singing birds disrupt the peace of the forest.
+b) The earth is full of peace and tranquillity.
+c) The speaker admits the sin of setting the fire.
+d) The narrator is over-enthusiastic.
+ANS: c
+EXP: The last line asks pardon for "this clear flame", so the fire on the hearth is what needs forgiving. The line also hints at Prometheus, who stole fire from the gods.
+
+P: end

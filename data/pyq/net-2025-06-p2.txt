@@ -984,7 +984,7 @@ b) A, C and D only
 c) B, C and D only
 d) B, D and E only
 ANS: b
-EXP: Mill's book (1869) compares the law of marriage with slavery. B is close to a sentence in Virginia Woolf's *A Room of One's Own*, and E belongs to twentieth-century feminism.
+EXP: Mill's book (1869) compares the law of marriage with slavery. B is close to a sentence in Virginia Woolf's *A Room of One's Own*, and E belongs to twentieth-century feminism. Check: C is only half of Mill's sentence, which says he is "far from pretending" that wives are in general no better treated than slaves; option b still stands as the only one without B or E.
 N: 78
 U: 9
 T: Bakhtin, chronotope

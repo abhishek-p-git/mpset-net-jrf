@@ -7,7 +7,7 @@
 # held: 8 July 2018
 # key: the site's own key as marked on EnglishFolio, built from cited sources; the page says no public copy of CBSE's answer key for this session survives
 # source: https://englishfolio.com/previous-year-papers/ugc-net/english/july-2018/
-# complete: no, 70 of 100; questions 71-100 left out because the source page could be read only as far as question 70
+# complete: yes
 # sort: 2018.07
 
 N: 1
@@ -834,3 +834,346 @@ c) *Prancing N-----*; *Ash Wednesday*
 d) *A Handful of Dust*; *The Waste Land*
 ANS: d
 EXP: Waugh's 1934 title comes from Eliot's line "I will show you fear in a handful of dust" in "The Burial of the Dead". The title in option c, with a racial slur masked here, is a novel by Ronald Firbank and not by Waugh.
+
+N: 71
+U: 4
+T: Victorian background, 1830-1850
+Q: Between 1830 and 1850 the illusion of peace in Victorian England was broken by events such as:
+a) the Revolution in France and the Chartist Movement in England
+b) the General Strike of 1835 and the Rail Tragedy of 1847
+c) the visionary libertarianism of the poets and the lawless embodiment of revolution
+d) the disaster of the Indian Mutiny and the incompetent bungling of the Crimean War
+ANS: a
+EXP: France had revolutions in 1830 and 1848, and the Chartists presented their petitions for the vote in 1839, 1842 and 1848. Option d names real events, but the Crimean War (1853-56) and the Indian uprising of 1857 come after 1850.
+
+N: 72
+U: 3
+T: Swift, Gulliver's Travels
+Q: Gulliver boasts about his countrymen and is told that they must be "the most pernicious race of little odious vermin that nature ever suffered to crawl upon the surface of the earth". Whose response is this?
+a) the King of Lilliput's
+b) the King of Brobdingnag's
+c) the Governor of Glubbdubdrib's
+d) that of the first of the Houyhnhnms he meets
+ANS: b
+EXP: In Book II, Chapter 6, the giant king draws this conclusion after Gulliver has proudly described English government, law and war. The word "little" is a clue: the speaker is looking down on tiny creatures, which the King of Lilliput could not do.
+
+N: 73
+U: 2
+T: Dante, Inferno
+Q: In Dante's *Inferno* Judas is unable to speak. Why?
+a) His tongue has been transformed into a coiled snake.
+b) His head is battered and he cannot open his mouth.
+c) Lucifer is chewing on his head.
+d) His tongue has been pulled out and nailed on the tree of sin.
+ANS: c
+EXP: In Canto XXXIV Lucifer has three mouths, and Judas hangs head first in the middle one with only his legs outside. Brutus and Cassius, the other two traitors, are in the side mouths with their heads hanging out.
+
+N: 74
+U: 9
+T: Language and reality
+Q: Read the two statements and choose the right option.
+Assertion (A): Our reality is a linguistic reality, one that language mediates for us.
+Reason (R): The way we perceive and understand reality is largely constructed by the words and other signs we use.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: a
+EXP: This is the constructivist view that structuralism and poststructuralism draw from Saussure: signs do not label a world already divided up, they do the dividing. R gives the reason why A holds, so option a fits better than b.
+
+N: 75
+U: 9
+T: Aijaz Ahmad, In Theory
+Q: Aijaz Ahmad's *In Theory* works out the relations between three entities. Which three?
+a) Classes, Nations, Literatures
+b) Regions, Nation, Languages
+c) State, Religions, Gender
+d) Literature, Print, Theory
+ANS: a
+EXP: The full title of the 1992 book is *In Theory: Classes, Nations, Literatures*. It is a Marxist critique of postcolonial theory, with well-known chapters on Edward Said and on Fredric Jameson's idea of "national allegory".
+
+N: 76
+U: 4
+T: Royal Society, motto
+Q: In 1660 a group of twelve that included Robert Boyle and Christopher Wren formed the Royal Society, which in 1663 became The Royal Society of London for Improving Natural Knowledge. What is its motto?
+a) "In Him we trust"
+b) "In the words of no one"
+c) "Lighted to lighten"
+d) "Love conquers all"
+ANS: b
+EXP: The Latin motto is *Nullius in verba*, adapted from Horace, and it means that members should trust experiment and not authority. For literature, remember that Thomas Sprat's history of the Society (1667) praised a plain, close style of prose.
+
+N: 77
+U: 2
+T: Yeats, Coole and Ballylee, 1931
+Q: Of whom did Yeats say "We were the last Romantics"?
+a) the Pre-Raphaelite Brotherhood
+b) the Imagiste poets
+c) his friends in the Irish Literary Revival
+d) himself and his lady love, Maud Gonne
+ANS: c
+EXP: The phrase comes near the end of "Coole and Ballylee, 1931", a poem about Lady Gregory's house at Coole Park, where the writers of the Revival met. The "we" is that circle, not the poet and Maud Gonne.
+
+N: 78
+U: 2
+T: Shelley, The Wandering Jew
+Q: Who wrote *The Wandering Jew*, a poem in four cantos, and the short lyric "The Wandering Jew's Soliloquy"?
+a) S. T. Coleridge
+b) Lord Byron
+c) Thomas Gray
+d) P. B. Shelley
+ANS: d
+EXP: These are early works of Shelley, and the same figure returns as Ahasuerus in *Queen Mab* and *Hellas*. Coleridge is tempting because the Ancient Mariner is another wanderer who cannot find rest.
+
+N: 79
+U: 8
+T: T. S. Eliot, Tradition and the Individual Talent
+Q: Where, according to T. S. Eliot, are we likely to find "not only the best, but the most individual parts" of a poet's work?
+a) in the poet's juvenilia or rejected drafts
+b) in the best anthologies and scrap-books
+c) in those parts where the dead poets assert their immortality
+d) in those parts where the living poets depart from their ancestors
+ANS: c
+EXP: In the 1919 essay Eliot turns the usual idea of originality round: a poet is most individual where the tradition is most alive in the work. Option d is the common view that he is arguing against.
+
+N: 80
+U: 2
+T: Chaucer, The Canterbury Tales
+Q: Which of these is true of *The Canterbury Tales*?
+a) Chaucer the pilgrim narrates Sir Thopas' Tale only.
+b) Chaucer the pilgrim narrates The Tale of Melibee only.
+c) Chaucer the pilgrim narrates both Sir Thopas' Tale and The Tale of Melibee.
+d) Chaucer the pilgrim attempts an unnamed tale but stops abruptly because the other pilgrims intervene.
+ANS: c
+EXP: The Host stops Sir Thopas, a parody of the tail-rhyme romance, because he cannot bear its rhyming, and Chaucer then tells the long prose Tale of Melibee. Option d misuses this interruption: the tale has a name, and only the Host breaks in.
+
+N: 81
+U: 5
+T: History of English, Norman period
+Q: In the reign of the Norman kings it was fashionable to speak ______ in the upper-class circles of England.
+a) Norse
+b) Latin
+c) Danish
+d) French
+ANS: d
+EXP: After 1066 the court, the nobility and the law used Anglo-Norman French, which is why English has so many French words for government, food and fashion. Latin was the language of the Church and of learning, not of fashionable talk.
+
+N: 82
+U: 2
+T: Yeats and Shri Purohit Swami
+Q: Who worked with Purohit Swami on the English translation of the *Ten Principal Upanishads*?
+a) Christopher Fry
+b) Aldous Huxley
+c) Lawrence Durrell
+d) W. B. Yeats
+ANS: d
+EXP: The translation by Shri Purohit Swami and Yeats was published in 1937. Huxley is the tempting choice because of his interest in Vedanta and his book *The Perennial Philosophy*.
+
+N: 83
+U: 2
+T: Jonson, To Penshurst
+Q: What is the unique distinction of Ben Jonson's "To Penshurst"?
+a) It is the only distinguished poem in English addressed to the Lords of Penshurst.
+b) It celebrates the knighthood of Philip Sidney, the youngest scion of the family.
+c) It is one of the first English poems to celebrate a specific place, and so a forerunner of *Cooper's Hill* and *Windsor-Forest*.
+d) It is the first poem in an elegiac series that the late Elizabethan poets began on the death of the Lord of Penshurst.
+ANS: c
+EXP: The poem, printed in *The Forest* (1616), praises the Sidney family's house in Kent and is a founding example of the country-house poem. Denham's *Cooper's Hill* and Pope's *Windsor-Forest* carry on the poetry of place.
+
+N: 84
+U: 1
+T: Stoppard, plays and their sources
+Q: Match the plays by Tom Stoppard with the earlier works that inform them.
+| A. *Rosencrantz and Guildenstern Are Dead* | I. *Hamlet* |
+| B. *Indian Ink* | II. *A Passage to India* |
+| C. *Inspector Hound* | III. *The Mousetrap* |
+| D. *Travesties* | IV. *The Importance of Being Earnest* |
+a) A-III, B-II, C-I, D-IV
+b) A-I, B-II, C-IV, D-III
+c) A-IV, B-III, C-I, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: x
+EXP: The source does not score this question, because no option gives the right match, which is A-I, B-II, C-III, D-IV. *The Real Inspector Hound* parodies Agatha Christie's country-house mystery, and *Travesties* is built round a Zurich production of Wilde's comedy.
+
+N: 85
+U: 1
+T: Sophocles, Oedipus Rex
+Q: What does Oedipus ask for as his punishment after he discovers the truth about his crimes?
+a) exile
+b) castration
+c) decapitation
+d) blindness
+ANS: a
+EXP: He begs Creon to send him out of Thebes, the penalty he himself had proclaimed for the killer of Laius. Blindness is the trap: he has already put out his own eyes, so it is not something he asks for.
+
+N: 86
+U: 3
+T: Lawrence, Women in Love
+Q: How does D. H. Lawrence's *Women in Love* open?
+a) Rupert Birkin, Lawrence's alter ego, is taking a walk in the English countryside.
+b) The Brangwen sisters, Ursula and Gudrun, are "working and talking".
+c) The wedding party gathers at Shortlands, the Criches' home.
+d) The last lesson is in progress, "peaceful and still", in Ursula's classroom.
+ANS: b
+EXP: The first chapter, "Sisters", shows the two women sewing and sketching at home in Beldover while they talk about marriage. Options c and d are real scenes, but they open the second and third chapters.
+
+N: 87
+U: 8
+T: Johnson, Life of Gray
+Q: Of which English poet did Samuel Johnson write this? "These odes are marked by glittering accumulations of ungraceful ornaments; they strike, rather than please; the images are magnified by affectation; the language is laboured into harshness ... 'Double, double, toil and trouble'. He has a kind of strutting dignity, and is tall by walking on tiptoe. His art and his struggle are too visible, and there is too little appearance of ease and nature."
+a) Thomas Gray
+b) John Dryden
+c) John Milton
+d) Thomas Wyatt
+ANS: a
+EXP: Johnson is attacking Gray's Pindaric odes, "The Progress of Poesy" and "The Bard", in the *Lives of the Poets*. The same Life ends with warm praise of the "Elegy Written in a Country Churchyard".
+
+N: 88
+U: 7
+T: Film, art and the smoking disclaimer
+Q: The film-maker Vishal Bhardwaj objects to the rule that a disclaimer must appear each time a character smokes on screen. He asks whether anyone would have wanted such a notice on a painting by M. F. Husain of a man with a cigar. What is his point?
+a) The disclaimer is ineffectual because M. F. Husain's painting would not have carried it.
+b) The disclaimer on objects perceived as "art" is simply superfluous.
+c) The disclaimer is ineffectual because "art" entertains but does not instruct.
+d) The disclaimer, on screen or on a Husain painting, distracts us from enjoying art.
+ANS: b
+EXP: The comparison asks us to treat film as art in the same way as painting, and nobody expects a health warning on a painting. Option a takes the example for the argument, and option d brings in enjoyment, which he does not mention.
+
+N: 89
+U: 5
+T: Speech act theory
+Q: According to ______, certain verbs actually "perform" an act when they are uttered.
+a) Speech Act theorists such as Austin and Searle
+b) Russian Formalists such as Shklovsky and Propp
+c) language theorists such as Sapir and Whorf
+d) cognitive linguists such as Lakoff and Johnson
+ANS: a
+EXP: In *How to Do Things with Words* (1962) J. L. Austin calls utterances such as "I promise" or "I name this ship" performatives. John Searle developed the theory in *Speech Acts* (1969).
+
+N: 90
+U: 3
+T: Gothic fiction
+Q: Haunted castles, strange noises and an acceptance of the supernatural with all its trappings are the marks of ______.
+a) metafiction
+b) fantasy fiction
+c) epistolary fiction
+d) gothic fiction
+ANS: d
+EXP: Horace Walpole's *The Castle of Otranto* (1764) set the pattern, and Ann Radcliffe and Matthew Lewis carried it on. Fantasy also accepts the supernatural, but the haunted castle belongs to the gothic.
+
+N: 91
+U: 1
+T: Shakespeare, The Tempest
+Q: Read the passage and decide which statements are true. "... sure it waits upon / Some god o' th' island. Sitting on a bank, / Weeping again the King my father's wrack, / This music crept by me upon the waters, / Allaying both their fury and my passion / With its sweet air. Thence I have followed it, / Or it hath drawn me rather ..."
+A. The lines are spoken by Edgar in *King Lear*, as part of a long speech on the heath.
+B. The lines are spoken by Ferdinand in *The Tempest*, and describe Ariel's music.
+C. The passage reappears in an altered and ironic version in T. S. Eliot's *The Waste Land*.
+D. The passage reappears word for word in W. H. Auden's *The Sea and the Mirror*.
+a) A and D
+b) B and C
+c) C and D
+d) A and C
+ANS: b
+EXP: Ferdinand says this in Act I, Scene ii, when he believes that his father has drowned. Eliot reworks the lines in "The Fire Sermon". Auden's poem is a commentary on *The Tempest*, which makes D tempting, but it does not reprint this speech.
+
+N: 92
+U: 1
+T: Shakespeare, order of the plays
+Q: Which option arranges these plays by Shakespeare in their order of composition (early, middle, late)?
+a) *As You Like It*, *Love's Labour's Lost*, *Antony and Cleopatra*, *The Tempest*, *A Midsummer Night's Dream*
+b) *Antony and Cleopatra*, *The Tempest*, *A Midsummer Night's Dream*, *Love's Labour's Lost*, *As You Like It*
+c) *Love's Labour's Lost*, *A Midsummer Night's Dream*, *As You Like It*, *Antony and Cleopatra*, *The Tempest*
+d) *A Midsummer Night's Dream*, *Antony and Cleopatra*, *The Tempest*, *As You Like It*, *Love's Labour's Lost*
+ANS: c
+EXP: Approximate dates are *Love's Labour's Lost* 1594-95, *A Midsummer Night's Dream* 1595-96, *As You Like It* 1599, *Antony and Cleopatra* 1606-07 and *The Tempest* 1610-11. Only option c puts *The Tempest*, a late romance, at the end.
+
+N: 93
+U: 9
+T: Reader-response criticism
+Q: Who among the following is not a reader-response critic?
+a) Maud Bodkin
+b) Hans-Robert Jauss
+c) Stanley Fish
+d) Wolfgang Iser
+ANS: a
+EXP: Bodkin is a myth critic who used Jung in *Archetypal Patterns in Poetry* (1934). Jauss gave us the "horizon of expectations", Iser the "implied reader" and Fish the "interpretive community".
+
+N: 94
+U: 3
+T: Tolstoy, Anna Karenina
+Q: What do the closing lines of *Anna Karenina* present?
+a) a sad reflection on Anna's unfortunate suicide, which should have been averted
+b) the enlivening freshness of a rain that has been threatening to break out
+c) Levin's affirmation that, whatever happens to him, life is not meaningless but unquestionably meaningful
+d) Vronsky's lament over Anna's death, which ends on a positive note and affirms the human tendency to pass over tragic events with hope
+ANS: c
+EXP: Anna dies at the end of Part Seven, and Part Eight closes with Levin on his estate, sure that his life now has the meaning of goodness. Vronsky has already left for the war in Serbia, so the last word is not his.
+
+N: 95
+U: 3
+T: Collins, The Moonstone
+Q: Which novel begins with a Prologue called "The Storming of Seringapatam", whose narrator says "I address these lines, written in India, to my relatives in England"?
+a) *The Siege of Krishnapur* by J. G. Farrell
+b) *The Moonstone* by Wilkie Collins
+c) *The Sign of Four* by Sir Arthur Conan Doyle
+d) *The Jewel in the Crown* by Paul Scott
+ANS: b
+EXP: The Prologue tells how John Herncastle takes the yellow diamond when Tipu Sultan's capital falls in 1799. *The Sign of Four* also turns on Indian treasure, but its background is the uprising of 1857.
+
+N: 96
+U: 2
+T: T. S. Eliot, Gerontion
+Q: "______ has many cunning passages, contrived corridors / And issues, deceives with whispering ambitions, / Guides us by vanities." What is the subject of these lines by T. S. Eliot?
+a) History
+b) Politics
+c) State
+d) Religion
+ANS: a
+EXP: The lines are from "Gerontion" (1920), the monologue of an old man who finds no wisdom in the past. History is pictured as a house full of misleading corridors.
+
+P: (Passage summarised in our own words.) The poem is "The Mountain" by Louise Glück. A teacher tells a class that a life in art is a life of work without end. The faces of the students barely change, so the teacher explains the work through Sisyphus, who must push a rock up a mountain again and again with no result. The teacher claims that there is joy in this, while secretly pushing a rock of their own. The students are not listening and are not fooled, and their fingers tap on the desks. The teacher then takes the myth back: it happens in hell, and the artist lies because he longs to reach the top and live there for ever. At the end the speaker stands on the summit with empty hands, and the rock has made the mountain higher.
+
+N: 97
+U: 2
+T: Glück, The Mountain
+Q: Whose poetic voice do we hear right from the beginning of the poem?
+a) a student's
+b) a teacher's
+c) the critics'
+d) an observer's
+ANS: b
+EXP: The poem opens with "My students", so the speaker is the person who teaches them. An observer would not say "my".
+
+N: 98
+U: 2
+T: Glück, The Mountain
+Q: The speaker brings up the story of Sisyphus specifically to explain ______.
+a) art in life
+b) life in art
+c) endless labor
+d) poetic expectation
+ANS: c
+EXP: The students seem to need more about the phrase "endless labor", and the myth is offered as its illustration. "Life in art" is the wider subject of the lesson, but it is the labour that the story explains.
+
+N: 99
+U: 2
+T: Glück, The Mountain
+Q: In their context, the words about the students' fingers tapping at the wooden desks best represent the students' ______.
+a) lack of protest
+b) lack of interest
+c) show of disrespect
+d) show of impatience
+ANS: b/d
+EXP: Drumming with the fingers is a common sign of impatience, and the source marks d. It also accepts b, because the same lines say that the students are not listening.
+
+N: 100
+U: 2
+T: Glück, The Mountain
+Q: Why does the speaker say that the rock has added height to the mountain?
+a) because the speaker is already on the top of the mountain
+b) because both the hands of the speaker are now free
+c) because the mountain now seems largely incomprehensible
+d) because she feels that the immensity of the problem has grown
+ANS: d
+EXP: Each finished effort becomes part of the mountain, so the next climb is longer and the artist's task is never over. Options a and b repeat details from the closing lines but do not explain the image.
+P: end

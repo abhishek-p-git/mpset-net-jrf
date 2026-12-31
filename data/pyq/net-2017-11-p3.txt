@@ -63,7 +63,7 @@ b) Dopey
 c) Dynamo
 d) Pookey
 ANS: a
-EXP: Peppermint's story, which the little boy retells to his father on the way to church, is comic on the surface. It also prepares for the sudden death of John Andrew himself in a riding accident.
+EXP: Peppermint's story, one of Ben's tales for the little boy, is comic on the surface. It also prepares for the sudden death of John Andrew himself in a riding accident.
 
 N: 6
 U: 10
@@ -492,7 +492,7 @@ b) Robert Browning
 c) Matthew Arnold
 d) Elizabeth Barrett Browning
 ANS: d
-EXP: The lines come at the end of "The Dead Pan" (1844), in which the old gods give way to Christian truth and the poet is told to sing of real things. Robert Browning is the obvious distractor because of the shared name.
+EXP: The lines come near the end of "The Dead Pan" (1844), in which the old gods give way to Christian truth and the poet is told to sing of real things. Robert Browning is the obvious distractor because of the shared name.
 
 N: 43
 U: 2

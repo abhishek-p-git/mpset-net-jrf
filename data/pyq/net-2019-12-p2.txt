@@ -749,8 +749,8 @@ EXP: Jim Dixon in *Lucky Jim* (1954) is a young lecturer at odds with the preten
 
 N: 59
 U: 6
-T: Hinglish, Chutneyfying English
-Q: Who are the co-editors of *Chutneyfying English: The Phenomenon of Hinglish*?
+T: Hinglish, Chutnefying English
+Q: Who are the co-editors of *Chutnefying English: The Phenomenon of Hinglish*?
 A. Yamuna Kachru
 B. Rita Kothari
 C. Rupert Snell
@@ -1020,8 +1020,8 @@ a) Both A and R are true, and R is the correct explanation of A
 b) Both A and R are true, but R is not the correct explanation of A
 c) A is true, but R is false
 d) A is false, but R is true
-ANS: b
-EXP: R is the standard description of Cultural Studies: culture is always read together with power, class and politics. We give b because the two solved copies that follow NTA's released paper mark it. Check: A contradicts R and is false by every standard account, so the sound answer is d, which a third solved copy gives.
+ANS: d
+EXP: R is the standard description of Cultural Studies, close to Ziauddin Sardar's list of its aims: culture is always read together with power, class and politics. A says the opposite, that culture is cut off from its context, so A is false, and options a and b, which call both true, cannot stand. The copy we read marks (b); standard sources support this answer.
 
 N: 80
 U: 1

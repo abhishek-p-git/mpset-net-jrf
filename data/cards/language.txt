@@ -1,0 +1,140 @@
+# title: Language, ELT and English in India
+*Langue* and *parole* | Saussure: the shared language system, and the individual act of speech
+Competence and performance | Chomsky, *Aspects of the Theory of Syntax* (1965): what the speaker knows, and what the speaker actually says
+Signifier and signified | The two sides of Saussure's sign: sound-image and concept, joined arbitrarily
+Synchronic and diachronic | Study of a language at one moment, and through time
+*Course in General Linguistics* | Saussure's Geneva lectures of 1907-11, edited by Bally and Sechehaye, published 1916
+Saussure's speaking-circuit needs how many people? | At least two
+Why Saussure avoids the word "symbol" | A symbol is never wholly arbitrary; it keeps a trace of a natural bond
+Syntagmatic and associative (paradigmatic) relations | Relations of sequence and combination, and relations of selection
+Social fact, collective consciousness | Durkheim's terms, used to explain Saussure's *langue*
+Icon, index, symbol | C. S. Peirce: sign by resemblance, by physical link, by convention
+Expression plane and content plane | Louis Hjelmslev, founder of glossematics
+Metaphor and metonymy as two poles of language | Roman Jakobson, from his study of aphasia (1956): similarity and contiguity
+Which disorder destroys metaphor? | The similarity disorder; the contiguity disorder destroys metonymy
+Jakobson's six functions | Emotive, conative, referential, poetic, phatic, metalingual
+Phatic communion | Malinowski's term for talk that keeps social contact, such as remarks on the weather
+Metalanguage | A second-order language used to describe language
+Paralanguage | Meaning beyond words: tone, pitch, loudness, pause, gesture
+Displacement | Hockett's design feature: we can talk about what is not present
+Productivity (design feature) | The power to make endless new sentences
+Duality of patterning | Meaningless sounds combine to make meaningful units
+Bow-wow theory | Language began as imitation of natural sounds; used to explain onomatopoeia
+Halliday's three metafunctions | Ideational, interpersonal, textual
+Phonetics and phonology | How speech sounds are made, carried and heard; how they pattern in a language
+Glottis | The space between the vocal folds; the larynx is the whole voice box
+Three-term label for /p/ | Voiceless bilabial plosive
+Three-term label for /ð/ | Voiced dental fricative, as in *this*
+Affricate | Complete closure with slow release: /tʃ/ and /dʒ/
+Fricative | Close approximation of the articulators with audible friction; English has nine
+Consonants and vowels of RP | 24 consonants (15 voiced, 9 voiceless) and 20 vowels, all voiced
+Cardinal vowels | Daniel Jones's fixed reference points: eight primary, eight secondary
+Palatalisation and velarisation | Raising the front of the tongue to the hard palate; raising the back to the velum
+Phoneme and allophone | Smallest sound unit that changes meaning; its variants, as in *pin* and *spin*
+Grapheme | Smallest unit of writing that can change meaning
+Onset, nucleus, coda | Consonants before the vowel, the vowel, consonants after it; nucleus and coda make the rhyme
+First sound of a three-consonant onset in English | Always /s/, as in *spring*
+Tempo | The pace of speech, a suprasegmental feature
+Aphaeresis, syncope, apocope | Loss of sound at the beginning, middle and end of a word
+IPA: association and alphabet | Association founded in Paris in 1886 (Paul Passy); alphabet published in 1888
+Morpheme | Smallest unit that carries meaning
+Functional morpheme | A free grammatical word: *and*, *the*, *in*
+Inflectional and derivational morphemes | Mark grammar (*-ed*); make a new word (*-er*)
+Lexeme | The set of forms of one word: *go, goes, went, gone, going*
+Portmanteau word | A blend, such as *brunch*; the sense comes from Lewis Carroll's Humpty Dumpty
+Etymon and cognate | The source word; a sister word from the same ancestor
+Homophone and homonym | Same sound only (*flour*, *flower*); same sound and usually spelling (*bank*)
+Phonestheme | A sound group that suggests a meaning, as *gl-* in *glitter*
+Ghost word | A word born from a copyist's, printer's or editor's error; named by W. W. Skeat, 1886
+Spoonerism | Initial sounds of two words exchanged: "hissed the mystery lectures"
+Immediate Constituent analysis | Cutting a sentence step by step into its largest parts; linked with Bloomfield
+*Syntactic Structures* | Chomsky, 1957: birth of generative grammar
+*Knowledge of Language* | Chomsky, 1986: I-language and E-language
+Deep and surface structure | One deep structure lies under an active sentence and its passive
+Structural ambiguity | One surface structure with two deep structures: "Hari wrote a poem on the mountains"
+Universal Grammar | Chomsky's inborn core common to all languages; argued from the poverty of the stimulus
+Two of Chomsky's terms from mathematics | Generation and transformation
+X-bar theory | Every phrase has a head with specifier, complement and adjunct on one plan
+Adjunct | Optional part of a sentence giving place, time or manner
+Collocation | Words that habitually go together: *heavy rain*; Firth's idea
+Hyponymy | One general word covering many kinds: *flower* over *rose* and *lily*
+Basic English | C. K. Ogden's 850-word system (1930), promoted by I. A. Richards
+*The Meaning of Meaning* | Ogden and Richards, 1923
+Pragmatics | The study of meaning in context
+Constative and performative | J. L. Austin: utterances that describe; utterances that do something, such as "I promise"
+Locutionary, illocutionary, perlocutionary | Austin: saying; what is done in saying; the effect produced by saying
+Searle's five speech acts | Representatives, directives, commissives, expressives, declarations
+Grice's four maxims | Quantity, quality, relation, manner
+"The limits of my language mean the limits of my world" | Wittgenstein, *Tractatus*
+Positive and negative face | Brown and Levinson: the wish to be liked; the wish not to be imposed on
+Idiolect | One person's own variety of a language
+Register | A variety defined by use: legal, medical, religious
+Jargon and taboo | Technical words of a trade; words avoided for religious or polite reasons
+Pidgin and creole | Contact language with no native speakers; a pidgin that has become a mother tongue
+Diglossia | High and low varieties of a language for different purposes; Charles Ferguson, 1959
+Convergence and divergence | Howard Giles: speech moving closer to the listener, or further away
+Linguistic relativity | Sapir and Whorf: language shapes thought
+*Language* (1921) and *Language* (1933) | Edward Sapir; Leonard Bloomfield
+Communicative competence | Dell Hymes: knowing when, where and how to use language
+*Man Made Language* | Dale Spender, 1980: men have controlled meaning in English
+Genderlect | Linked with Deborah Tannen, *You Just Don't Understand* (1990)
+*Language Death* | Nancy Dorian, 1981, on East Sutherland Gaelic
+Esperanto and Volapük | Ludwig Zamenhof, 1887; J. M. Schleyer
+Four dialects of Old English | Northumbrian, Mercian, Kentish, West Saxon
+Sir William Jones, 1786 | Said Sanskrit, Greek and Latin share a common source; start of comparative philology
+Grimm's Law | Indo-European /p t k/ became Germanic /f θ h/: *pater*, *father*
+Verner's Law | Explains exceptions to Grimm's Law by the position of stress
+Great Vowel Shift | About 1400-1700: long vowels were raised and the highest became diphthongs
+*-en* in *oxen* | From the Old English weak plural in *-an*
+Finnish belongs to which family? | Uralic, not Indo-European
+*Robot* and *pistol*; *coach*; *sauna* | Czech; Hungarian; Finnish
+*Mongoose*, *loot*, *curry*, *betel* | Marathi, Hindi/Urdu, Tamil, Malayalam
+*Caste*, *blunder*, *flak*, *potato* | Portuguese, Norse, German, Spanish
+*Modern English Usage*, *Usage and Abusage*, *The Complete Plain Words* | Fowler 1926, Partridge 1942, Gowers 1954
+Survey of English Usage | Founded by Randolph Quirk, 1959
+Stages of first-language acquisition | Cooing, babbling, one-word (holophrastic), two-word, telegraphic
+First grammatical morpheme acquired in English | Present progressive *-ing* (Roger Brown, 1973)
+*Verbal Behavior* | B. F. Skinner, 1957; reviewed by Chomsky in 1959
+Zone of proximal development | Vygotsky: what a learner can do with help but not yet alone
+Krashen's five hypotheses | Acquisition-learning, monitor, natural order, input (i + 1), affective filter
+Output hypothesis | Merrill Swain, from French immersion classes in Canada
+Interaction hypothesis | Michael Long: negotiation of meaning makes input comprehensible
+Interlanguage and fossilization | Larry Selinker, 1972: the learner's own system; its ceasing to develop
+Integrative and instrumental motivation | Gardner and Lambert: closeness to a people and culture; practical goals such as a job
+MLAT | Modern Language Aptitude Test, by Carroll and Sapon
+Wernicke's and Broca's areas | Understanding (posterior); speech production (anterior); joined by the arcuate fasciculus
+Grammar-translation method | Oldest method: deductive rules, translation, written language, accuracy
+Direct method | No mother tongue, speech first, inductive grammar; needs small classes
+Audiolingual method | Drills, habit formation, language laboratory; grew from the US Army Specialised Training Programme
+Silent Way, Suggestopedia, Community Language Learning, TPR | Gattegno, Lozanov, Curran, Asher
+Bangalore Project | N. S. Prabhu's task-based teaching, 1979-84
+Post-method pedagogy | B. Kumaravadivelu: particularity, practicality, possibility
+Mechanical drill | One controlled response; understanding not needed
+Notional-functional syllabus | D. A. Wilkins: organised by meanings and by uses of language
+Reliability and validity of a test | Consistent results; measuring what it claims to measure
+Washback | The effect of a test on teaching and learning
+*Cohesion in English* | Halliday and Hasan, 1976: reference, substitution, ellipsis, conjunction, lexical cohesion
+Corpus linguistics | Computer study of large bodies of real texts; supports grammar based on observation
+Charles Grant, *Observations* | 1792: first blueprint for English education in India
+Charter Act of 1813 | One lakh rupees a year for education; missionaries admitted
+Rammohan Roy's letter, 11 December 1823 | To Lord Amherst, against a Sanskrit College and for useful sciences
+2 February 1835 and 7 March 1835 | Macaulay's Minute; Bentinck's Resolution
+"Magna Carta" of Indian education | Wood's Despatch, 1854
+First three Indian universities | Calcutta, Bombay and Madras, 1857
+Indian Universities Act, 1904 | Lord Curzon's tightening of control, after the 1902 commission
+Sadler Commission, 1917-19 | Studied the problems of Calcutta University
+Article 343 | Hindi in Devanagari as official language of the Union; English to continue for fifteen years
+Article 348 | Language of the Supreme Court, High Courts and laws: English
+Radhakrishnan Commission, 1948-49 | "Federal language"; English divides the people into two nations
+Kothari Commission, 1964-66 | English as a library language; report *Education and National Development*
+Indian Institute of Translation and Interpretation | Body proposed by NEP 2020
+Central Institute of English, Hyderabad | Founded 1958, first director V. K. Gokak; now EFLU
+Central Institute of Indian Languages | Mysore, 1969
+Kachru's three circles | Inner (UK, USA), Outer (India, Nigeria), Expanding (China, Japan)
+*Lathi-charge* | Kachru's hybridised item: one Indian part and one English
+*Hobson-Jobson* | Yule and Burnell's glossary of Anglo-Indian words, 1886
+*Masks of Conquest* | Gauri Viswanathan, 1989: English literature as a tool of British rule
+*The Lie of the Land*; *Rethinking English* | Edited by Rajeswari Sunder Rajan; edited by Svati Joshi
+*After Amnesia*; *Colonial Transactions* | G. N. Devy, 1992; Harish Trivedi, 1993
+*The Otherness of English* | Probal Dasgupta, 1993: India's "Auntie Tongue Syndrome"
+*Chutnefying English* | Edited by Rita Kothari and Rupert Snell, 2011, on Hinglish

@@ -7,7 +7,7 @@
 # held: 6 December 2023, first shift
 # key: NTA final key, as marked on EnglishFolio
 # source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2023-shift-1/
-# complete: no, 44 of 100; questions 45-100 left out because the source page could be read only as far as question 44
+# complete: yes
 # sort: 2023.121
 
 N: 1
@@ -513,3 +513,833 @@ c) A, C and E
 d) C, D and E
 ANS: c
 EXP: Sobti wrote the story "Sikka Badal Gaya", Raza the novel *Aadha Gaon*, and Cowasjee edited collections of Partition stories. Deshpande writes about middle-class women's lives, and Mukherjee about immigrants in North America.
+
+N: 45
+U: 8
+T: Forster, Aspects of the Novel
+Q: Which of these are not mentioned as aspects of the novel by E. M. Forster?
+A. Story
+B. Imagination
+C. Plot
+D. Harmony
+E. Prophecy
+a) A and C
+b) C and E
+c) A and E
+d) B and D
+ANS: d
+EXP: In *Aspects of the Novel* (1927) Forster deals with story, people, plot, fantasy, prophecy, pattern and rhythm. "Harmony" and "imagination" sound close to rhythm and fantasy, which is the trap.
+
+N: 46
+U: 1
+T: Tennessee Williams, A Streetcar Named Desire
+Q: Which statements are true about Tennessee Williams's *A Streetcar Named Desire*?
+A. It is set in New Orleans.
+B. The protagonist is a Mississippi landowner.
+C. It ends with Blanche's defeat and departure.
+D. Tom Wingfield is the narrator.
+E. Laura and Stella are cousins.
+a) A and D
+b) A and C
+c) B and C
+d) B and E
+ANS: b
+EXP: Blanche DuBois, who has already lost the family estate, is broken by Stanley Kowalski and led away to a mental hospital. Tom and Laura Wingfield belong to *The Glass Menagerie*, so D and E mix up two plays.
+
+N: 47
+U: 1
+T: Beckett, Waiting for Godot
+Q: Which statements are true about Samuel Beckett's *Waiting for Godot*?
+A. It illustrates the vanity of humankind.
+B. It has uncompromising views on humanitarian communism.
+C. It projects self-deception, striving to disguise failure.
+D. It is a static representation without structure or development.
+E. Its incoherent dialogue suggests the despair of a society.
+a) A and C
+b) C and D
+c) A and B
+d) D and E
+ANS: d
+EXP: Act II repeats Act I, Godot never comes and the tramps do not move: a play in which nothing happens, twice, as one reviewer put it. The key prefers the statements on form and language (D and E) to the general moral ones.
+
+N: 48
+U: 7
+T: Adorno and Horkheimer, culture industry
+Q: Which of these assertions are not true in the context of the culture industry?
+A. The term "culture industry" was used by the Frankfurt School to describe the operations of mass media.
+B. The dominant capitalist class instils its values and beliefs in the minds of working-class people.
+C. The word "industry" signifies the production of cultural products for mass consumption.
+D. The authentic culture arising from the working class is preserved and protected.
+E. The mass culture thus produced induces activism and critical thinking among the youth.
+a) D and A
+b) E and B
+c) B and C
+d) D and E
+ANS: d
+EXP: Adorno and Horkheimer coined the term in *Dialectic of Enlightenment*. For them films, radio and hit songs are factory goods that make people passive and push out any real culture of the people, the opposite of D and E.
+
+N: 49
+U: 8
+T: New Criticism
+Q: Which assumptions are true in the context of New Criticism?
+A. The new movement in literature popularised close reading of the text.
+B. The leading critics of New Criticism are Allen Tate, Robert Penn Warren, R. P. Blackmur and Kenneth Burke.
+C. The critical approach is extensively used in the study of novels and plays.
+D. This approach tends to discredit the historical, social and political contexts of a work of literature.
+E. J. C. Ransom published the book *The New Criticism*, in which he appreciates I. A. Richards, William Empson and T. S. Eliot.
+a) A, B and C
+b) B, C and D
+c) C, D and E
+d) A, B and D
+ANS: d
+EXP: Close reading worked best on short poems, so C is wrong. Ransom's book (1941) gave the movement its name, but it finds fault with Richards, Empson, Eliot and Winters and ends by calling for an "ontological critic".
+
+N: 50
+U: 1
+T: Theatre of the Absurd
+Q: In Absurd theatre, the characters often use disjointed, repetitive and clichéd speech to:
+A. suggest that meaninglessness is also about a meaning.
+B. suggest the working of the subconscious.
+C. bring about comic action and relief.
+D. illustrate the illogical and purposeless human condition.
+E. defy the self-professed "modern" notion of dignity and wisdom.
+a) A and B
+b) B and C
+c) D and E
+d) A and D
+ANS: c/d
+EXP: NTA's final key accepts two answers. D is the core of the matter, since broken language shows a world without reason or purpose, and it can be joined either with E or with A. The speech is often funny, but relief is not its aim.
+
+N: 51
+U: 7
+T: Gramsci, intellectuals
+Q: Which statements fit Antonio Gramsci's definition of intellectuals?
+A. Every social group that enters the world of production creates organically a stratum of intellectuals.
+B. Intellectuals give a social group homogeneity and an awareness of its function in all fields.
+C. Intellectuals do not work for consolidating the power of a social group.
+D. The category of ecclesiastics is organically bound to the bourgeoisie.
+E. The monopoly held by the ecclesiastics in the superstructural domain was not exercised without contestation.
+a) A, B and C
+b) B, C and D
+c) A, B and E
+d) C, D and E
+ANS: c
+EXP: In the *Prison Notebooks* these are the "organic" intellectuals, who help a class to win and keep hegemony, so C is false. The clergy are his example of "traditional" intellectuals, tied to the landed aristocracy and not to the bourgeoisie.
+
+N: 52
+U: 9
+T: Baudrillard, simulacra
+Q: The term "simulacra" in postmodern discourse is about:
+A. absence of vivid representation of reality
+B. artificially produced reality dubbed as authentic
+C. a rejection of the modernist view of reality
+D. the gap between perception and reality
+E. the psychological interplay at the level of the subconscious
+a) C and E
+b) D and E
+c) A and B
+d) B and C
+ANS: c
+EXP: For Jean Baudrillard a simulacrum is a copy without an original, and Disneyland is his well-known example. The sign no longer represents anything real (A) and is taken as more real than reality (B), which he calls the hyperreal.
+
+N: 53
+U: 9
+T: Barthes, structural analysis of narrative
+Q: Roland Barthes, in "Introduction to the Structural Analysis of Narratives" (1966), proposed three levels of narrative structure. Which are they?
+A. Functions
+B. Actions
+C. Grammar
+D. Narration
+E. Coherence
+a) A, E and C
+b) A, B and D
+c) B, C and E
+d) A, C and D
+ANS: b
+EXP: Functions are the smallest units (as in Propp), actions are the level of the characters (as in Greimas) and narration is the level of telling (as in Todorov). Each level gets its meaning from the one above it.
+
+N: 54
+U: 1
+T: Arthur Miller, plays
+Q: Which statements are true about Arthur Miller's plays?
+A. *After the Fall* is a semi-autobiographical play.
+B. *Incident at Vichy* deals with the Nazi persecution of the Jews.
+C. *The Price* anticipates an economic crash.
+D. *The Creation of the World* is not a serio-comic rewriting of the story of Jesus.
+E. *The Crucible* uses a specific setting to consider the responsibilities of the artist.
+a) E and A
+b) A and C
+c) A and B
+d) D and E
+ANS: c
+EXP: *After the Fall* (1964) draws on Miller's marriage to Marilyn Monroe, and *Incident at Vichy* (1964) shows men held for a racial check in occupied France. *The Price* looks back at the crash of 1929, and *The Crucible* is about witch-hunts and conscience, not artists.
+
+N: 55
+U: 9
+T: Postmodernism, key ideas
+Q: Which statements or concepts are relevant for understanding postmodernism?
+A. Postmodernism and postcolonialism are mutually dependent in responding to colonial experience.
+B. Lyotard argues that the postmodern condition is characterised by a deeply felt scepticism towards metanarratives.
+C. Edward W. Said has been instrumental in postmodern theory and criticism.
+D. Jean Baudrillard's *Simulacra and Simulation* is a seminal postmodern text.
+E. Fredric Jameson argues that parody has been replaced by pastiche in postmodernism.
+a) B, D and E
+b) A, B and D
+c) B, C and E
+d) C, D and E
+ANS: a
+EXP: Lyotard, Baudrillard and Jameson are the three names to join with postmodernism. For Jameson pastiche is "blank parody", imitation without a satirical purpose. Said belongs to postcolonial theory.
+
+N: 56
+U: 9
+T: Postcolonial theory
+Q: Which statements are valid for postcolonial theory and literature?
+A. Abrogation, resistance and assertion form the basis of postcolonial thought.
+B. Postcolonial theory defends the binaries of Master and Slave, White and Black, and Coloniser and Colonised.
+C. *Weep Not, Child* is the first novel in English by an East African writer, Ngũgĩ wa Thiong'o.
+D. *Wide Sargasso Sea* by Jean Rhys is based on the experiences of the colonised African population.
+E. Homi K. Bhabha, Edward W. Said and Gayatri Spivak are important postcolonial thinkers.
+a) A, B and D
+b) B, D and E
+c) A, C and E
+d) C, D and E
+ANS: c
+EXP: Postcolonial theory questions such binaries and does not defend them. *Wide Sargasso Sea* tells the story of Antoinette, a white Creole woman of the Caribbean, the "madwoman" of *Jane Eyre*.
+
+N: 57
+U: 9
+T: Said, Orientalism
+Q: Which statements are true of Edward Said's *Orientalism*?
+A. It was published in 1979.
+B. It uses the concept of discursive formation as argued by Foucault.
+C. It gives a detailed analysis of imaginative geography and of the representation of the Orient.
+D. It is one of the foundational texts of postcolonial theory.
+E. It makes use of Barthes's concept of the "death of the author".
+a) A, B and E
+b) A, B and C
+c) A, C and E
+d) B, C and D
+ANS: d
+EXP: The book came out in 1978, and that one year decides the question. Said also parts company with the "death of the author" idea, because he believes that individual writers leave their mark on the discourse.
+
+N: 58
+U: 9
+T: Kristeva, chora
+Q: Which statements fit Julia Kristeva's definition of the *chora*?
+A. Liminal space
+B. Space of the marginalised
+C. Non-expressive totality created by the bodily drives
+D. The chora has no fixed identity.
+E. It precedes the linguistic sign.
+a) A, B and E
+b) C, D and E
+c) A, C and D
+d) A, B and C
+ANS: b
+EXP: Kristeva takes the word from Plato's *Timaeus* and uses it in *Revolution in Poetic Language* for the moving, pre-verbal stage of the drives, linked with the mother's body. It belongs to the "semiotic", before the "symbolic" order of language. Liminal space is an idea tied to Homi Bhabha.
+
+N: 59
+U: 9
+T: Anti-humanism and the subject
+Q: "The fact that I am a black working-class man will determine my worldview just as much, and perhaps far more than I consciously learn in the domain of ideas." Which statements agree with this?
+A. Man is capable of making free choices in the sphere of intellect and morality.
+B. The unconscious determines human thought and behaviour.
+C. Man is condemned to be free.
+D. We bear a form of "otherness" within ourselves.
+E. We can no longer talk unequivocally of a writer's intention.
+a) B, D and E
+b) A, B and C
+c) C, D and E
+d) A, B and E
+ANS: a
+EXP: The speaker is shaped by race, class and gender more than by conscious choice, so A and C, which both speak of freedom, must go. "Condemned to be free" is Sartre's existentialism, the view of man that this kind of theory rejects.
+
+N: 60
+U: 8
+T: Freud, Civilization and Its Discontents
+Q: According to Sigmund Freud, civilisation is to some extent the cumulative product of our psychology. Which statements fit his view?
+A. The purpose of human life is the pursuit of happiness.
+B. Man is wholly good.
+C. Abolition of private property will remove ill will and hostility among men.
+D. Creative art reflects the purpose of human life.
+E. Civilisation is analogous with the human psyche.
+a) C, D and E
+b) B, C and D
+c) A, D and E
+d) A, B and C
+ANS: c
+EXP: In *Civilization and Its Discontents* (1930) Freud says that people strive for happiness, find some of it in art, and that a culture has a super-ego just as a person has. He rejects B and C, because he holds aggression to be inborn and older than property.
+
+N: 61
+U: 7
+T: Limbale, Dalit aesthetics
+Q: Sharankumar Limbale argues that Dalit literature is unique because:
+A. it brings out the Dalit reality, which is liminal in time and space.
+B. it has unique historical and ideological concerns.
+C. it offers literary and cultural representations of marginalised and dispossessed people.
+D. it brings out narratives and discourses of pity.
+E. it uses disrespectful and offensive language towards revered figures.
+a) A, B and C
+b) B, C and D
+c) A, B and D
+d) A, C and E
+ANS: a
+EXP: In *Towards an Aesthetic of Dalit Literature* Limbale asks for new standards, because this writing grows out of revolt and self-respect and not out of the wish to please. Pity is exactly what it does not ask for, and E is a charge made by its opponents.
+
+N: 62
+U: 3
+T: Tolstoy, Anna Karenina
+Q: Which statements best describe Anna Karenina's situation and worldview?
+A. Anna is deeply committed to the family and children.
+B. Anna's choices were more an outcome of passion and instinct.
+C. Anna accepted the exile to which she was condemned.
+D. Anna's passionate spirit and determination to live life on her own terms make her unique.
+E. She became a victim of rampant patriarchal forces.
+a) A, C and D
+b) A, B and E
+c) A, D and E
+d) A, B and D
+ANS: c
+EXP: All four options hold A, which points to her painful love for her son Seryozha, so the choice lies among the rest. The key sees her as a woman of strong will broken by a society that punishes her and not her lover, and it does not accept that passion alone moved her.
+
+N: 63
+U: 7
+T: Dalit writing, New Historicist reading
+Q: Which statements fit a New Historicist reading of Dalit writing?
+A. Dalit writing does not essentialise Indian society, culture and identity.
+B. Dalit writing has inflected the immanent metanarratives.
+C. There is no single location of Dalit writing.
+D. Dalit writing is only a political category.
+E. Dalit writing is not grounded in history.
+a) A, B and C
+b) A, C and D
+c) C, D and E
+d) B, D and E
+ANS: a
+EXP: New Historicism reads texts as part of history and looks for many voices against one grand story, so E is impossible. The word "only" in D is the usual sign of a false statement.
+
+N: 64
+U: 7
+T: Postcolonial and racial terms
+Q: Which of these statements are true?
+A. Miscegenation is a sexual relationship or marriage between people of the same race.
+B. Creole is a language that has evolved from a pidgin but serves as the native language of a speech community.
+C. Indian tribal people are popularly termed aboriginals.
+D. Mulatto is a person of mixed white and black ancestry.
+E. The Australian indigenous population is termed Red Indians.
+a) A and E
+b) B and C
+c) C and D
+d) B and D
+ANS: d
+EXP: Miscegenation means the mixing of different races. Indian tribal people are called Adivasis, and "Aboriginal" is used of the first peoples of Australia; "Red Indians" was an old and now offensive name for Native Americans. "Mulatto" is also a dated and offensive word today.
+
+N: 65
+U: 9
+T: Bhabha, nation and narration
+Q: Which statements fit Homi K. Bhabha's theory of the nation?
+A. Nation arises from similarities among people.
+B. Nationalist representation is defined by ambivalence.
+C. Nationalist representation engages with two contradictory modes of representation.
+D. Nationalist discourses are split by a disruptive double-narrative movement.
+E. Nation is a stable and fixed category.
+a) A, B and C
+b) B, C and E
+c) B, C and D
+d) C, D and E
+ANS: c
+EXP: In "DissemiNation" Bhabha's two modes are the pedagogical, which teaches the people that they are one with a long past, and the performative, in which living people keep changing the story. A and E state the fixed view of the nation that he attacks.
+
+N: 66
+U: 3
+T: Indian English novels and authors
+Q: Match the novel with the author.
+| A. *Waiting for the Mahatma* | I. Bhabani Bhattacharya |
+| B. *So Many Hungers!* | II. R. K. Narayan |
+| C. *The Sword and the Sickle* | III. Manohar Malgonkar |
+| D. *Distant Drum* | IV. Mulk Raj Anand |
+a) A-II, B-I, C-IV, D-III
+b) A-I, B-III, C-II, D-IV
+c) A-IV, B-II, C-I, D-III
+d) A-III, B-IV, C-II, D-I
+ANS: a
+EXP: Malgonkar had been an army officer, and *Distant Drum* (1960) is an army novel. *So Many Hungers!* (1947) is about the Bengal famine, and *The Sword and the Sickle* (1942) ends Anand's Lalu trilogy.
+
+N: 67
+U: 3
+T: Protagonists of modern novels
+Q: Match the character with the novel.
+| A. Sethe | I. *The Handmaid's Tale* |
+| B. Okonkwo | II. *Beloved* |
+| C. Offred | III. *Things Fall Apart* |
+| D. Winston Smith | IV. *Nineteen Eighty-Four* |
+a) A-II, B-III, C-I, D-IV
+b) A-III, B-II, C-IV, D-I
+c) A-I, B-III, C-II, D-IV
+d) A-IV, B-I, C-III, D-II
+ANS: a
+EXP: Offred's name means "of Fred", the Commander who owns her in Atwood's Gilead. Sethe is the escaped slave who killed her baby daughter in Morrison's novel, Okonkwo is Achebe's proud Igbo warrior and Winston Smith is Orwell's rebel.
+
+N: 68
+U: 3
+T: Short stories and authors
+Q: Match the story with the author.
+| A. "A Simple Heart" | I. Joseph Conrad |
+| B. "An Outpost of Progress" | II. Gustave Flaubert |
+| C. "Six Feet of the Country" | III. R. K. Narayan |
+| D. "A Horse and Two Goats" | IV. Nadine Gordimer |
+a) A-I, B-IV, C-III, D-II
+b) A-II, B-I, C-IV, D-III
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: Conrad's story of two useless white traders in Africa prepares the way for *Heart of Darkness*. Flaubert's is about the servant Félicité and her parrot, and Gordimer's about the burial of a black man on a farm under apartheid.
+
+N: 69
+U: 3
+T: Conflict novels, Kashmir and Punjab
+Q: Match the novel with the author.
+| A. *The Collaborator* | I. Amandeep Sandhu |
+| B. *The Garden of Solitude* | II. Shahnaz Bashir |
+| C. *Roll of Honour* | III. Siddhartha Gigoo |
+| D. *The Half Mother* | IV. Mirza Waheed |
+a) A-IV, B-III, C-I, D-II
+b) A-I, B-II, C-III, D-IV
+c) A-II, B-III, C-IV, D-I
+d) A-III, B-I, C-II, D-IV
+ANS: a
+EXP: Three of the novels are about Kashmir: Waheed's on a youth near the border, Gigoo's on the exile of the Pandits and Bashir's on a mother whose son has disappeared. *Roll of Honour* is set in a Punjab school in 1984, which separates Sandhu from the others.
+
+N: 70
+U: 9
+T: Critical terms and critics
+Q: Match the term with the critic.
+| A. Heteroglossia | I. William Empson |
+| B. Structures of feeling | II. Raymond Williams |
+| C. Ambiguity | III. Mikhail Bakhtin |
+| D. Discourse | IV. Michel Foucault |
+a) A-III, B-II, C-I, D-IV
+b) A-I, B-IV, C-III, D-II
+c) A-IV, B-II, C-I, D-III
+d) A-II, B-IV, C-III, D-I
+ANS: a
+EXP: Empson wrote *Seven Types of Ambiguity* (1930), and Williams used "structure of feeling" for the lived sense of a period. Option c swaps Bakhtin and Foucault, but heteroglossia, the mix of social voices in the novel, is Bakhtin's.
+
+N: 71
+U: 3
+T: Women characters in novels
+Q: Match the character with the novel.
+| A. Christophine | I. *Wuthering Heights* |
+| B. Zillah | II. *Wide Sargasso Sea* |
+| C. Estella | III. *Things Fall Apart* |
+| D. Ekwefi | IV. *Great Expectations* |
+a) A-IV, B-III, C-II, D-I
+b) A-I, B-II, C-III, D-IV
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: c
+EXP: Start with Estella, the cold beauty brought up by Miss Havisham, and only option c is left. Christophine is Antoinette's nurse, Zillah a servant at the Heights, and Ekwefi Okonkwo's second wife and the mother of Ezinma.
+
+N: 72
+U: 3
+T: Novels and their subtitles
+Q: Match the novel with its subtitle.
+| A. *The Castle of Otranto* | I. A Pure Woman |
+| B. *Tess of the d'Urbervilles* | II. The Modern Prometheus |
+| C. *Frankenstein* | III. A Novel without a Hero |
+| D. *Vanity Fair* | IV. A Gothic Story |
+a) A-IV, B-I, C-II, D-III
+b) A-I, B-II, C-III, D-IV
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-IV, C-II, D-I
+ANS: a
+EXP: Walpole added "A Gothic Story" to the second edition, and so gave a whole genre its name. Hardy's "A Pure Woman" was a challenge to readers who blamed Tess, and Prometheus is the Titan who made men out of clay.
+
+N: 73
+U: 2
+T: Figures of speech
+Q: Match the figure of speech with its definition.
+| A. Hyperbole | I. Referring to something by the name of something else that is closely connected with it |
+| B. Metonymy | II. A roundabout or indirect manner of writing or speaking |
+| C. Synecdoche | III. A figure of speech in which a part represents the whole |
+| D. Periphrasis | IV. An intentional exaggeration for emphasis or comic effect |
+a) A-II, B-III, C-IV, D-I
+b) A-I, B-II, C-IV, D-III
+c) A-III, B-IV, C-II, D-I
+d) A-IV, B-I, C-III, D-II
+ANS: d
+EXP: Metonymy and synecdoche are the pair to keep apart: "the Crown" for the king is metonymy (connection), while "all hands on deck" is synecdoche (part for whole).
+
+N: 74
+U: 9
+T: Postcolonial terms
+Q: Match the term with its meaning.
+| A. Ambivalence | I. Rejection of a normative concept of "correct" or "standard" English |
+| B. Magic realism | II. Marriage or cohabitation by persons of different race |
+| C. Abrogation | III. Complex mix of attraction and repulsion |
+| D. Miscegenation | IV. Inclusion of fantastic or mythical elements into seemingly realistic fiction |
+a) A-I, B-II, C-IV, D-III
+b) A-II, B-III, C-I, D-IV
+c) A-IV, B-I, C-III, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Abrogation goes with appropriation in *The Empire Writes Back*: writers first refuse the standard of the imperial centre and then bend English to their own use. Ambivalence is Homi Bhabha's word for the mixed feelings between coloniser and colonised.
+
+N: 75
+U: 9
+T: Theorists of nation and empire
+Q: Match the book with the author.
+| A. *The Wretched of the Earth* | I. Benedict Anderson |
+| B. *Nation and Narration* | II. Homi K. Bhabha |
+| C. *Culture and Imperialism* | III. Edward W. Said |
+| D. *Imagined Communities* | IV. Frantz Fanon |
+a) A-I, B-III, C-IV, D-II
+b) A-II, B-I, C-III, D-IV
+c) A-IV, B-II, C-III, D-I
+d) A-II, B-IV, C-I, D-III
+ANS: c
+EXP: Anderson's nation is a community imagined by people who will never meet, helped by newspapers and novels. Fanon wrote his book (1961) out of the Algerian war, and Jean-Paul Sartre gave it a preface.
+
+N: 76
+U: 7
+T: Culture, key books in order
+Q: Put these works in order of publication.
+A. *Culture and Society*
+B. *Culture and Anarchy*
+C. *To Hell with Culture*
+D. *Studies in a Dying Culture*
+E. *Notes Towards the Definition of Culture*
+a) E, B, A, D, C
+b) C, E, D, B, A
+c) A, D, E, B, C
+d) B, A, D, C, E
+ANS: x
+EXP: NTA dropped this question, because no option is right. Matthew Arnold (1869) must come first, and Christopher Caudwell (1938), T. S. Eliot (1948) and Raymond Williams (1958) follow in that order, while option d puts Williams second. *To Hell with Culture* is by Herbert Read.
+
+N: 77
+U: 2
+T: Medieval classics, chronology
+Q: Put these works in the correct order of composition or publication.
+A. *Beowulf*
+B. *Divina Commedia*
+C. *Summa Theologica*
+D. *Le Morte d'Arthur*
+E. *The Canterbury Tales*
+a) B, A, C, D, E
+b) A, C, B, E, D
+c) C, A, D, E, B
+d) D, A, E, C, B
+ANS: b
+EXP: After the Old English *Beowulf* come Thomas Aquinas (thirteenth century), Dante (early fourteenth), Chaucer (late fourteenth) and Malory, printed by Caxton in 1485. It helps to remember that Dante's poem builds on the thought of Aquinas.
+
+N: 78
+U: 8
+T: Indian poetics, chronology
+Q: Put these texts in chronological order.
+A. Bharata's *Natyashastra*
+B. Kshemendra's *Aucityavicaracarca*
+C. Bhamaha's *Kavyalankara*
+D. Kuntaka's *Vakroktijivita*
+E. Anandavardhana's *Dhvanyaloka*
+a) A, B, C, D, E
+b) A, C, D, E, B
+c) A, C, E, D, B
+d) B, A, C, E, D
+ANS: c
+EXP: The order of the schools is rasa, alankara, dhvani (ninth century), vakrokti (tenth century) and aucitya (eleventh century). Option b puts Kuntaka before Anandavardhana, but Kuntaka wrote partly as an answer to the dhvani theory.
+
+N: 79
+U: 7
+T: Hoggart
+Q: Put these works of Richard Hoggart in order of publication.
+A. *An Imagined Life*
+B. *The Uses of Literacy*
+C. *Higher Education: Demand and Response*
+D. *A Local Habitation*
+E. *A Sort of Clowning*
+a) A, B, D, E, C
+b) D, B, C, A, E
+c) B, E, A, C, D
+d) B, C, D, E, A
+ANS: d
+EXP: *The Uses of Literacy* (1957), on working-class culture, helped to found British Cultural Studies. D, E and A are the three parts of his autobiography (1988, 1990, 1992), and only option d keeps them in order.
+
+N: 80
+U: 3
+T: Indian English novels, chronology
+Q: What is the correct order of publication of these texts?
+A. R. K. Narayan's *The Financial Expert*
+B. Manohar Malgonkar's *A Bend in the Ganges*
+C. Raja Rao's *Kanthapura*
+D. Shashi Tharoor's *The Great Indian Novel*
+E. Arundhati Roy's *The God of Small Things*
+a) D, A, B, C, E
+b) A, D, C, B, E
+c) C, A, B, D, E
+d) E, D, C, B, A
+ANS: c
+EXP: The years are 1938, 1952, 1964, 1989 and 1997. *Kanthapura* is the only one written before Independence, so it must come first.
+
+N: 81
+U: 3
+T: Dickens, chronology
+Q: What is the correct order of publication of these novels by Charles Dickens?
+A. *Great Expectations*
+B. *Hard Times*
+C. *Oliver Twist*
+D. *David Copperfield*
+E. *A Tale of Two Cities*
+a) E, C, A, B, D
+b) C, D, B, E, A
+c) B, A, D, C, E
+d) D, B, C, A, E
+ANS: b
+EXP: *Oliver Twist* belongs to the late 1830s, *David Copperfield* to 1849-50, *Hard Times* to 1854, *A Tale of Two Cities* to 1859 and *Great Expectations* to 1860-61. The last two followed each other in Dickens's magazine *All the Year Round*.
+
+N: 82
+U: 3
+T: Diaspora writing, chronology
+Q: Put these works in order of publication.
+A. Chitra Banerjee Divakaruni's *The Mistress of Spices*
+B. Anand Giridharadas's *India Calling: An Intimate Portrait of a Nation's Remaking*
+C. V. S. Naipaul's *India: A Wounded Civilization*
+D. Bharati Mukherjee's *Desirable Daughters*
+E. Salman Rushdie's *Midnight's Children*
+a) A, B, C, D, E
+b) B, C, D, A, E
+c) C, E, A, D, B
+d) E, D, C, B, A
+ANS: c
+EXP: Naipaul's book (1977) is about India at the time of the Emergency, and *Midnight's Children* followed in 1981. The rest are from 1997, 2002 and 2011.
+
+N: 83
+U: 4
+T: Sri Aurobindo, chronology
+Q: Put these works of Sri Aurobindo in order of publication.
+A. *The Hour of God*
+B. *The Mother*
+C. *The Life Divine*
+D. *The Future Poetry*
+E. *The Synthesis of Yoga*
+a) B, D, C, A, E
+b) A, B, C, D, E
+c) E, C, D, A, B
+d) C, A, D, B, E
+ANS: x
+EXP: NTA dropped this question. *The Life Divine*, *The Synthesis of Yoga* and *The Future Poetry* first came out in parts in Aurobindo's monthly *Arya* (1914-21) and only later as books, so each has two possible dates.
+
+N: 84
+U: 9
+T: Nation and empire, chronology
+Q: What is the correct order of these publications?
+A. Simon Gikandi's *Maps of Englishness: Writing Identity in the Culture of Colonialism*
+B. Frantz Fanon's *The Wretched of the Earth*
+C. Homi K. Bhabha's *Nation and Narration*
+D. Ernest Gellner's *Nations and Nationalism*
+E. Robert Young's *Colonial Desire: Hybridity in Theory, Culture and Race*
+a) B, D, E, C, A
+b) A, B, C, D, E
+c) A, C, D, E, B
+d) B, D, C, E, A
+ANS: d
+EXP: The years are 1961, 1983, 1990, 1995 and 1996. Options a and d differ only in C and E: Young discusses hybridity, an idea already made famous by Bhabha, so his book is the later one.
+
+N: 85
+U: 9
+T: Theory and ideas, chronology
+Q: Put these works in order of publication.
+A. Michel Foucault's *The Order of Things*
+B. M. K. Gandhi's *Hind Swaraj or Indian Home Rule*
+C. Stephen Greenblatt's *The Swerve: How the World Became Modern*
+D. Donna Haraway's *When Species Meet*
+E. Tony Bennett's *Formalism and Marxism*
+a) A, B, C, E, D
+b) B, A, E, D, C
+c) C, D, E, B, A
+d) D, C, A, E, B
+ANS: b
+EXP: Gandhi wrote *Hind Swaraj* in 1909, on the ship from England to South Africa. Foucault's book is from 1966, Bennett's from 1979, Haraway's from about 2008 and Greenblatt's from 2011.
+
+N: 86
+U: 9
+T: Foucault, discourse
+Q: Assertion (A): Discourses are cultural and social practices rooted in psychic and physical reality.
+Reason (R): Foucault defines discourse as the material manifestation of thought which shapes our subjectivity.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A).
+b) Both (A) and (R) are correct but (R) is NOT the correct explanation of (A).
+c) (A) is correct but (R) is not correct.
+d) (A) is not correct but (R) is correct.
+ANS: a
+EXP: For Foucault discourse is more than talk: in clinics, prisons and schools it forms the people of whom it speaks. Because it works on minds and bodies in this material way (R), it can be called a practice rooted in both (A).
+
+N: 87
+U: 9
+T: Rich and Morrison, feminism
+Q: Assertion (A): Toni Morrison and Adrienne Rich have contributed to a distinctive style.
+Reason (R): Feminism, Adrienne Rich observes, is the field where "subjectivity and politics have to come together" in the most natural way.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A).
+b) Both (A) and (R) are correct but (R) is NOT the correct explanation of (A).
+c) (A) is correct but (R) is not correct.
+d) (A) is not correct but (R) is correct.
+ANS: b
+EXP: Both sentences stand on their own, but Rich's remark is about feminism joining personal and public life. It does not say anything about why her style or Morrison's is distinctive.
+
+N: 88
+U: 7
+T: Raymond Williams, Keywords
+Q: Assertion (A): Culture is one of the two or three most complicated words in the English language.
+Reason (R): This is mainly because several different though related meanings have emerged at particular moments throughout its long history.
+a) Both (A) and (R) are true and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true but (R) is NOT the correct explanation of (A).
+c) (A) is true but (R) is false.
+d) (A) is false but (R) is true.
+ANS: a
+EXP: A is the famous opening of the entry "Culture" in Williams's *Keywords* (1976), where he follows the word from farming to manners to the arts. Check: Williams calls the long history only part of the reason and gives as the main one its use for key concepts in several different disciplines, so b can also be defended.
+
+N: 89
+U: 4
+T: Pilkington, Follow the Rabbit-Proof Fence
+Q: Consider these two statements.
+Statement I: The non-fictional narrative *Follow the Rabbit-Proof Fence* by Doris Pilkington is based on the real-life experiences of three Aboriginal girls who fled from the Moore River Native Settlement.
+Statement II: The names of the three girls are Molly, Daisy and Mary.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: The girls were Molly, Daisy and Gracie. Molly, the eldest, was the author's mother, and in 1931 she led the others along the fence on the long walk home to Jigalong.
+
+N: 90
+U: 9
+T: Woolf and Spivak, titles
+Q: Consider these two statements.
+Statement I: *A Room of One's Own* is a feminist essay by Virginia Woolf about women's education, exclusion and writing.
+Statement II: *In Other Worlds* is a collection of essays written by Edward W. Said on contemporary ideas such as psychoanalysis and social theory.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: *In Other Worlds: Essays in Cultural Politics* (1987) is by Gayatri Chakravorty Spivak. Said's collection of essays with a similar ring is *The World, the Text, and the Critic*.
+
+P: Shall I compare thee to a Summer's day?
+Thou art more lovely and more temperate:
+Rough winds do shake the darling buds of May,
+And summer's lease hath all too short a date:
+Sometimes too hot the eye of heaven shines,
+And often is his gold complexion dimm'd.
+(William Shakespeare, Sonnet 18)
+
+N: 91
+U: 8
+T: Indian poetics, upamana and upameya
+Q: What is the *upamana* (the object with which something is compared) in the poem?
+a) Addressee
+b) Rough winds
+c) Buds of May
+d) Summer's day
+ANS: d
+EXP: In Sanskrit poetics the *upamana* is the standard of comparison, in Western terms the vehicle. Here the friend is measured against a summer's day; winds and buds are only details of that summer.
+
+N: 92
+U: 8
+T: Indian poetics, upamana and upameya
+Q: What is the *upameya* (the object that is compared) in the poem?
+a) Addressee
+b) Rough winds
+c) Buds of May
+d) Summer's day
+ANS: a
+EXP: The *upameya* is the subject of the comparison, the tenor. It is "thee", the person to whom the poet speaks.
+
+N: 93
+U: 2
+T: Shakespeare, Sonnet 18
+Q: What is the gender of the addressee in the poem?
+a) Feminine gender
+b) Masculine gender
+c) Common gender
+d) Neutral gender
+ANS: b
+EXP: The lines themselves do not say it, but Sonnets 1 to 126 are usually read as addressed to a young man, the "Fair Youth". The woman, the "Dark Lady", comes in only from Sonnet 127.
+
+N: 94
+U: 8
+T: Indian poetics, upamana and upameya
+Q: Which statement rightly shows the relationship of *upameya* with *upamana* in the poem?
+a) *Upameya* is superior to *upamana*
+b) *Upamana* is superior to *upameya*
+c) Both *upamana* and *upameya* are equal
+d) Both are governed by position and superimposition
+ANS: a
+EXP: The friend is "more lovely and more temperate" than the summer's day. When the subject beats the standard in this way, Sanskrit critics speak of *vyatireka*; in an ordinary simile the standard is the higher one, which makes option b tempting.
+
+N: 95
+U: 8
+T: Indian poetics, rupaka
+Q: The poem is an example of:
+a) *Paramparita rupaka* (consequential metaphor), because here the superimposition, based on a resemblance, is the cause of another superimposition.
+b) *Niranga rupaka* (entire metaphor), because here the *upameya* is superimposed by the *upamana* together with its subordinate parts.
+c) *Mala rupaka* (serial metaphor), because here the *upameya* is superimposed by a series of *upamanas*.
+d) *Mishrita rupaka* (mixed metaphor), because here the common attribute, the words implying comparison, the *upamana* and the *upameya* are all expressed.
+ANS: a
+EXP: One metaphor brings on the next: once the sun is "the eye of heaven", it can also have a "gold complexion" that is dimmed. Option b gives the wrong name to its own definition, since a metaphor with all its parts is *sanga*, and *niranga* means "without parts".
+
+P: (Passage summarised in our own words.) The passage is from William Empson's *Seven Types of Ambiguity*. Empson says that logical connectives such as "therefore" and "although" are usually unnecessary and often mislead, because they are too simple. When two sentences are simply placed side by side, the connection is already implied. In the same way readers judge without thinking the forces that hold a variety of ideas together. Many forces are hidden inside the ideas, so it is much easier to find words for the ideas than for the forces. By showing the nature of the ambiguities, he believes he has also shown the forces strong enough to hold them together. These forces are essential to the poem as a whole. They cannot be discussed in terms of ambiguity, because they are complementary to it, but the study of ambiguity can make much clear about them. The greater the contradiction, the greater the tension, and this tension must be conveyed and sustained.
+
+N: 96
+U: 8
+T: Empson, Seven Types of Ambiguity
+Q: What is possible in the analysis of a poem if the forces are included in the ideas?
+a) The ideas can be defined easily.
+b) The forces can be defined easily.
+c) Both the ideas and the forces can be defined easily.
+d) It is difficult to define both the ideas and the forces.
+ANS: a
+EXP: Empson says that it is much easier to find words for the ideas than for the forces hidden in them. Option b turns this round.
+
+N: 97
+U: 8
+T: Empson, Seven Types of Ambiguity
+Q: What does the term "logical connectives" mean?
+a) The nature of ambiguity
+b) The logical content
+c) The statement of logical form in addition to logical context
+d) The statement of logical form
+ANS: c
+EXP: Words like "therefore" and "although" spell out a logical relation that the context already gives, which is why Empson finds them unnecessary. The phrase "in addition to" makes c better than d.
+
+N: 98
+U: 8
+T: Empson, Seven Types of Ambiguity
+Q: It is easier to find words for ideas than for forces because:
+a) Ideas are embedded in forces
+b) Forces are embedded in ideas
+c) Two elements are synonymously defined
+d) Forces are abstract
+ANS: b
+EXP: The passage says that many forces are covertly included within the ideas. Option a reverses the two terms.
+
+N: 99
+U: 8
+T: Empson, Seven Types of Ambiguity
+Q: Why does the author say that "the tension must be conveyed and must be sustained"?
+a) Because it is unnecessary and often misleading
+b) Because it is too simple
+c) Because tension is often an important clue to the meaning of a poem
+d) Because it is impregnated with adjectives
+ANS: c
+EXP: Options a and b are what the passage says of logical connectives, not of tension. The idea that tension carries a poem's meaning passed from Empson to the New Critics, for example to Allen Tate.
+
+N: 100
+U: 8
+T: Empson, Seven Types of Ambiguity
+Q: Which of these is not correct in relation to a poem?
+a) Forces are indispensable for the totality of a poem
+b) Forces can be discussed in terms of ambiguity
+c) Forces and ambiguity are complementary to it
+d) Many forces are included within the ideas
+ANS: b
+EXP: The passage says plainly that the forces cannot be discussed in terms of ambiguity, because they are complementary to it. The other three options repeat statements from the text.
+
+P: end

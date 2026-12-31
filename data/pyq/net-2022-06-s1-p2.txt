@@ -8,7 +8,7 @@
 # sort: 2022.061
 # key: NTA final key, as marked on EnglishFolio.
 # source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2021-june-2022-shift-1/
-# complete: no, 51 of 100; questions 52-100 left out because the source page could be read only as far as question 51
+# complete: yes
 
 N: 1
 U: 9
@@ -627,3 +627,696 @@ c) B and C only
 d) A and E only
 ANS: c
 EXP: Brecht sets *Saint Joan of the Stockyards* among the meat bosses of Chicago, and Miller's Willy Loman is worn out by selling and by paying for goods on instalments. Galsworthy's *Loyalties* is about antisemitism and class loyalty, and Shaw's *Candida* about marriage.
+
+N: 52
+U: 5
+T: Neuro-Linguistic Programming
+Q: Which statements are true of Neuro-Linguistic Programming (NLP)?
+A. "Neuro" in NLP means that our behaviour is determined by our sensory experiences.
+B. Grammatical knowledge is a matter of practice.
+C. NLP was developed by Richard Bandler and John Grinder in the 1970s.
+D. "Neuro" covers "invisible thoughts and visible physiological reactions".
+E. All of the above.
+a) E only
+b) A, C and D only
+c) A and D only
+d) B, C and D only
+ANS: b
+EXP: Bandler and Grinder set up NLP in California in the 1970s, and its "neuro" part is about how we take in the world through the senses and react to it. Statement B is about learning grammar and not about NLP, so "all of the above" falls as well.
+
+N: 53
+U: 7
+T: Crenshaw, intersectionality
+Q: Kimberlé Crenshaw's term "intersectionality" is widely used for:
+A. academic deterioration
+B. racial justice
+C. peace formation
+D. complex construction of power
+E. identity politics
+a) B, D and E only
+b) A, C and E only
+c) B, D and C only
+d) C, D and E only
+ANS: a
+EXP: Crenshaw, a legal scholar, used the term in 1989 to show that race and gender work together, so that a Black woman's case is missed when each is looked at alone. It is a tool for studying power, identity and racial justice.
+
+N: 54
+U: 3
+T: Indian speculative fiction
+Q: Which of these pairs belong to science fiction or speculative fiction?
+A. Vandana Singh - *The Woman Who Thought She Was a Planet*
+B. Tehmina Durrani - *Blasphemy*
+C. Salman Rushdie - *The Satanic Verses*
+D. Priya Sarukkai Chabria - *Generation 14*
+E. Gautam Bhatia - *The Wall*
+a) A, B and D only
+b) A, D and E only
+c) A, C and D only
+d) D, A and C only
+ANS: b
+EXP: Singh, Chabria and Bhatia are names to remember for Indian speculative fiction in English. *Blasphemy* is a realistic Pakistani novel about abuse by a religious leader, and *The Satanic Verses* is magic realism.
+
+N: 55
+U: 3
+T: Atwood, chronology
+Q: Put these novels by Margaret Atwood in order of publication.
+A. *Lady Oracle*
+B. *The Blind Assassin*
+C. *The Handmaid's Tale*
+D. *The Testaments*
+E. *Alias Grace*
+a) A, B, C, D, E
+b) A, C, E, B, D
+c) E, A, D, B, C
+d) C, A, D, E, B
+ANS: b
+EXP: The dates are 1976, 1985, 1996, 2000 and 2019. *The Testaments* is the sequel to *The Handmaid's Tale*, so any order that puts D in the middle is wrong. *The Blind Assassin* and *The Testaments* both won the Booker Prize.
+
+N: 56
+U: 7
+T: Ngũgĩ wa Thiong'o, Literature in Schools
+Q: Which statements fit Ngũgĩ wa Thiong'o's article "Literature in Schools"?
+A. It discusses the relevance and adequacy of the present education system.
+B. It advocates teaching European texts and literature to students of third-world countries.
+C. It takes a negative view of the literature taught to Kenyan students in national schools.
+D. It argues that cultural imperialism distorts people's vision of history.
+E. It observes that European teachers are better equipped to teach literature to Kenyan students.
+a) A, B and C only
+b) C, D and E only
+c) B, C and D only
+d) A, C and D only
+ANS: d
+EXP: Ngũgĩ wants African literature at the centre of the Kenyan syllabus, because a child who reads only European books learns to see the world through European eyes. B and E say the opposite of what he argues.
+
+N: 57
+U: 8
+T: Bhartrhari, sphota
+Q: Which concepts are associated with Bhartrhari's theory of *sphota*?
+A. Rasa
+B. Alankara
+C. Dhvani
+D. Vakrokti
+E. Shabda Brahman
+a) A and E only
+b) C and E only
+c) D and B only
+d) A and C only
+ANS: b
+EXP: In the *Vakyapadiya*, *sphota* is the whole, undivided meaning that flashes on the hearer, *dhvani* is the sound that reveals it, and *Shabda Brahman* is the ultimate reality seen as word. Rasa belongs to Bharata, alankara to Bhamaha and vakrokti to Kuntaka.
+
+N: 58
+U: 3
+T: Graphic narratives
+Q: Which of these graphic narratives show a political crisis?
+A. Amruta Patil - *Kari*
+B. Joe Sacco - *Footnotes in Gaza*
+C. Art Spiegelman - *Maus*
+D. Sarnath Banerjee - *Corridor*
+E. Phoebe Gloeckner - *The Diary of a Teenage Girl*
+a) A, B and C only
+b) C, D and E only
+c) B and C only
+d) B, C and D only
+ANS: c
+EXP: Sacco investigates killings of Palestinians in 1956, and Spiegelman tells his father's story of the Holocaust with Jews as mice and Nazis as cats. *Kari*, *Corridor* and Gloeckner's book are about private and city life.
+
+N: 59
+U: 3
+T: Anglo-Irish novel
+Q: Which of these novels represent Anglo-Irish relations in the twentieth century?
+A. Elizabeth Bowen - *The Last September*
+B. May Sinclair - *The Divine Fire*
+C. J. G. Farrell - *Troubles*
+D. J. G. Farrell - *The Siege of Krishnapur*
+E. Jeffery Farnol - *Black Bartlemy's Treasure*
+a) A, B and C only
+b) A and C only
+c) D, E and B only
+d) B, C and A only
+ANS: b
+EXP: Both novels are set in big houses during the Irish War of Independence: a country house in Bowen, the decaying Majestic Hotel in Farrell. *The Siege of Krishnapur*, also by Farrell, is about India in 1857.
+
+N: 60
+U: 3
+T: Indian English fiction, 1980s and 1990s
+Q: Which of these novels were published in the 1980s and the 1990s?
+A. *Red Earth and Pouring Rain*
+B. *The Circle of Reason*
+C. *The Ghosts of Vasu Master*
+D. *Miguel Street*
+E. *The Siege of Babylon*
+a) B, C, D and E only
+b) A, B and C only
+c) B, A and D only
+d) A, C and E only
+ANS: b
+EXP: Amitav Ghosh's *The Circle of Reason* came out in 1986, Githa Hariharan's *The Ghosts of Vasu Master* in 1994 and Vikram Chandra's *Red Earth and Pouring Rain* in 1995. V. S. Naipaul's *Miguel Street* (1959) and Farrukh Dhondy's *The Siege of Babylon* (1978) are earlier.
+
+N: 61
+U: 7
+T: Latin American literature
+Q: Which statements about Latin American literature are appropriate?
+A. There has been racial coherence and unity in literary representations of Latin America.
+B. The Latin American literary tradition draws an analogy between plant growth and human movement.
+C. Dzul Poot's stories depict the geography of the Chilam Balam towns.
+D. Quechua had a wide popularity and presence across different nations.
+E. Latin American literature is unitary and refrains from intertextuality of any kind.
+a) A, D and E only
+b) C, B and E only
+c) B, C and E only
+d) B, C and D only
+ANS: d
+EXP: Start from what is clearly false: the region mixes native, African and European peoples, so A and E cannot stand, and only option d leaves both out. Quechua, the language of the Incas, is spoken in several Andean countries, and Domingo Dzul Poot was a Maya storyteller of Yucatán.
+
+N: 62
+U: 9
+T: Barthes, narrative codes
+Q: According to Roland Barthes, which of these "codes" are common to all narratives?
+A. Synthetic code
+B. Proairetic code
+C. Semic code
+D. Hermeneutic code
+E. Symbolic code
+a) A and B only
+b) B and C only
+c) A, B and C only
+d) B, C, D and E only
+ANS: d
+EXP: In *S/Z* (1970), his reading of Balzac's "Sarrasine", Barthes names five codes: hermeneutic (riddles), proairetic (actions), semic (hints of character), symbolic (oppositions) and cultural or referential. There is no "synthetic" code.
+
+N: 63
+U: 8
+T: Aristotle, Poetics
+Q: What does Aristotle mean by "language with pleasurable accessories" in his definition of tragedy?
+A. A language full of pompous vocabulary
+B. An embellished language
+C. A language full of rhythm and harmony
+D. A language to which song is added
+E. Emotive language
+a) A and B only
+b) B and E only
+c) C and D only
+d) A, B and D only
+ANS: c
+EXP: Aristotle explains the phrase himself in chapter 6 of the *Poetics*: he means language with rhythm and harmony, or with song added. "Embellished" is how some translators render the phrase, but the question asks what it stands for.
+
+N: 64
+U: 1
+T: Pinter
+Q: Which statements about Harold Pinter are true?
+A. He was born in 1925.
+B. He was influenced by Samuel Beckett and the Theatre of the Absurd.
+C. *The Caretaker* and *The Alchemist* are his famous plays.
+D. Stanley is a character in *The Birthday Party*.
+E. *Betrayal* is a story of a married couple.
+a) A, D and E only
+b) B, D and E only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: Pinter was born in 1930, and *The Alchemist* is by Ben Jonson, so A and C are out. *Betrayal* (1978) tells of Robert, his wife Emma and her affair with his friend Jerry, in reverse order.
+
+N: 65
+U: 8
+T: Plato, objections to poetry
+Q: Which of these are Plato's main objections to poetry?
+A. The poet is an imitator.
+B. The poet is incapable of bravery.
+C. By feeding passions and emotions, the poet weakens the citizens' power of reason.
+D. The poet is less responsible.
+E. The poet has no knowledge of the world.
+a) A, C and E only
+b) A and B only
+c) B and D only
+d) E and D only
+ANS: a
+EXP: In Book X of the *Republic* the poet copies a copy of the Form, writes about things he does not know, and "waters" the passions that reason should dry up. Bravery and a sense of duty in the poet himself are not part of the charge.
+
+N: 66
+U: 2
+T: Movement poets, works
+Q: Match the writer with the work.
+| A. Donald Davie | I. "Against Romanticism" |
+| B. Philip Larkin | II. *Hurry on Down* |
+| C. Kingsley Amis | III. *The Shires* |
+| D. John Wain | IV. *The North Ship* |
+a) A-IV, B-I, C-II, D-III
+b) A-I, B-III, C-IV, D-II
+c) A-II, B-I, C-III, D-IV
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: All four are linked with the Movement of the 1950s. *The North Ship* (1945) is Larkin's first book of poems, *Hurry on Down* (1953) is Wain's novel, and Amis's poem title states the Movement's own programme.
+
+N: 67
+U: 4
+T: Indian nature writing
+Q: Match the author with the book.
+| A. Salim Ali | I. *Wild Beauty* |
+| B. Jim Corbett | II. *The Fall of a Sparrow* |
+| C. Kailash Sankhala | III. *Nights and Days: My Book of Indian Wildlife* |
+| D. M. Krishnan | IV. *My India* |
+a) A-II, B-IV, C-I, D-III
+b) A-III, B-II, C-IV, D-I
+c) A-I, B-III, C-IV, D-II
+d) A-II, B-III, C-IV, D-I
+ANS: a
+EXP: *The Fall of a Sparrow* (1985) is the autobiography of the ornithologist Salim Ali, which already leaves only options a and d. Corbett, the hunter of man-eaters, wrote *My India* (1952) about the poor people he lived among.
+
+N: 68
+U: 2
+T: Figures of speech
+Q: Match the line with the figure of speech.
+| A. "Willing to wound, and yet afraid to strike." | I. Irony |
+| B. "It is a truth universally acknowledged that a single man in possession of a good fortune must be in want of a wife." | II. Simile |
+| C. "Thou still unravish'd bride of quietness, / Thou foster-child of silence and slow time." | III. Antithesis |
+| D. "And ice, mast-high, came floating by, / As green as emerald." | IV. Assonance |
+a) A-II, B-III, C-I, D-IV
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-II, C-IV, D-I
+d) A-I, B-IV, C-II, D-III
+ANS: b
+EXP: Pope sets "willing" against "afraid", Austen means that it is the mothers who want the rich man, and Coleridge's "as green as" marks a simile. In Keats the long i of "bride", "quietness", "child", "silence" and "time" makes the assonance.
+
+N: 69
+U: 3
+T: Campus novel
+Q: Match the author with the novel.
+| A. Malcolm Bradbury | I. *The Masters* |
+| B. David Lodge | II. *Lucky Jim* |
+| C. Kingsley Amis | III. *The History Man* |
+| D. C. P. Snow | IV. *Changing Places* |
+a) A-I, B-II, C-III, D-IV
+b) A-III, B-IV, C-II, D-I
+c) A-II, B-III, C-IV, D-I
+d) A-IV, B-III, C-I, D-II
+ANS: b
+EXP: All four are university novels: Snow's (1951) is about the election of a college head, Amis's (1954) about a junior lecturer, and those of Bradbury and Lodge both came out in 1975. Bradbury and Lodge are easily swapped; *Changing Places* is about an exchange of professors.
+
+N: 70
+U: 9
+T: Theory books and authors
+Q: Match the book with the author.
+| A. *The Poetics of Prose* | I. Stanley Fish |
+| B. *Problems of Dostoevsky's Poetics* | II. Tzvetan Todorov |
+| C. *Surprised by Sin* | III. Mikhail Bakhtin |
+| D. *The Way Women Write* | IV. Mary Hiatt |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-IV, C-II, D-I
+c) A-II, B-III, C-I, D-IV
+d) A-II, B-IV, C-III, D-I
+ANS: c
+EXP: Bakhtin's idea of the polyphonic novel comes from his Dostoevsky book, and Fish's *Surprised by Sin* (1967) says that *Paradise Lost* makes its reader fall as Adam fell. Todorov applied structuralism to stories, and Hiatt counted features of style in men's and women's prose.
+
+N: 71
+U: 2
+T: Modern poets, famous lines
+Q: Match the line with the poet (two of the lines are given here only by their opening words).
+| A. "Faces along the bar ..." | I. Wilfred Owen |
+| B. "The awful daring of a moment's surrender" | II. T. S. Eliot |
+| C. "Bent double, like old beggars under sacks" | III. Allen Ginsberg |
+| D. "I saw the best minds of my generation ..." | IV. W. H. Auden |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-IV, D-II
+c) A-I, B-IV, C-II, D-III
+d) A-II, B-IV, C-I, D-III
+ANS: a
+EXP: The poems are Auden's "September 1, 1939", Eliot's *The Waste Land* (the thunder's "Datta" passage), Owen's "Dulce et Decorum Est" and Ginsberg's "Howl". Option d swaps Auden and Eliot, but Auden's line belongs to a New York bar on the eve of war.
+
+N: 72
+U: 7
+T: Race, gender and sexuality, books
+Q: Match the book with the author.
+| A. *Gender and Nation* | I. Catherine Belsey |
+| B. *Greek Homosexuality* | II. K. J. Dover |
+| C. *The Subject of Tragedy* | III. W. E. B. Du Bois |
+| D. *The Souls of Black Folk* | IV. Nira Yuval-Davis |
+a) A-I, B-IV, C-III, D-II
+b) A-III, B-II, C-IV, D-I
+c) A-II, B-IV, C-III, D-I
+d) A-IV, B-II, C-I, D-III
+ANS: d
+EXP: Du Bois's book (1903) gave us "double consciousness", and Belsey's (1985) studies how Renaissance drama builds the idea of the self for men and for women. Dover was a classical scholar whose study appeared in 1978.
+
+N: 73
+U: 1
+T: Shakespeare, chronology
+Q: Match the play with its date.
+| A. *Hamlet* | I. 1606 |
+| B. *Macbeth* | II. 1599 |
+| C. *Julius Caesar* | III. 1604 |
+| D. *Othello* | IV. 1600 |
+a) A-III, B-IV, C-II, D-I
+b) A-I, B-II, C-IV, D-III
+c) A-II, B-I, C-III, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: x
+EXP: NTA dropped this question. The dates of Shakespeare's plays are estimates, but the usual order is *Julius Caesar* (1599), *Hamlet* (about 1600), *Othello* (about 1604) and *Macbeth* (about 1606), which is what option d says.
+
+N: 74
+U: 3
+T: Modernist works, dates
+Q: Match the work with its year of publication.
+| A. *To the Lighthouse* | I. 1913 |
+| B. *Sons and Lovers* | II. 1927 |
+| C. *Finnegans Wake* | III. 1939 |
+| D. *The Waste Land* | IV. 1922 |
+a) A-I, B-II, C-IV, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-I, C-III, D-IV
+ANS: d
+EXP: 1922 is the great year of modernism, with *The Waste Land*, *Ulysses* and *Jacob's Room*. *Finnegans Wake* took Joyce seventeen years and came out in 1939, and that date alone picks option d.
+
+N: 75
+U: 2
+T: Poems by prose writers
+Q: Match the writer with the work.
+| A. O. Henry | I. "The Last Suttee" |
+| B. Rudyard Kipling | II. "Beauty" |
+| C. Oscar Wilde | III. "At Verona" |
+| D. Ralph Waldo Emerson | IV. "Hard to Forget" |
+a) A-III, B-I, C-IV, D-II
+b) A-II, B-IV, C-III, D-I
+c) A-IV, B-I, C-III, D-II
+d) A-I, B-III, C-II, D-IV
+ANS: c
+EXP: Kipling's ballad about a Rajput queen fits his Indian subjects, and Wilde's sonnet imagines Dante in exile at Verona. Those two leave only option c.
+
+N: 76
+U: 3
+T: Indian English short fiction
+Q: Which of these pairs are correct?
+A. *The Boyfriend* - Juliette Banerjee
+B. *Nude Therapy* - Margaret Chatterjee
+C. *The Other Woman and Other Stories* - Dina Mehta
+D. *The Yankee and the Yogi* - B. G. Siddharth
+E. *Prejudice of Ages* - Vera Sharma
+a) A, B and C
+b) A, C and D
+c) B, C and E
+d) C, D and E
+ANS: b
+EXP: *Nude Therapy* is by Saros Cowasjee, not Margaret Chatterjee, which removes options a and c. Between the two that are left, Juliette Banerjee's *The Boyfriend* is a correct pair, so option b is the answer.
+
+N: 77
+U: 9
+T: Avant-garde movements
+Q: Which of these combinations are correct?
+A. Dadaism - Tristan Tzara
+B. Super-realism - Guillaume Apollinaire
+C. Surrealism - Filippo Marinetti
+D. Futurism - André Breton
+E. Nihilism - Ivan Sergeyevich Turgenev
+a) A, C and E
+b) A, B and E
+c) B, C and D
+d) C, D and E
+ANS: b
+EXP: The names in C and D are swapped: Marinetti wrote the Futurist manifesto (1909) and Breton the Surrealist one (1924). Apollinaire coined the word *surréalisme* in 1917, and Turgenev made "nihilist" popular through Bazarov in *Fathers and Sons*.
+
+N: 78
+U: 2
+T: Poets Laureate
+Q: Who among these were Poets Laureate of England?
+A. Alfred Austin
+B. Robert Bridges
+C. Watts-Dunton
+D. Oscar Wilde
+a) A and C only
+b) A and D only
+c) B, C and D only
+d) A, B and C only
+ANS: x
+EXP: NTA dropped this question, because the right answer, "A and B only", is not among the options. Austin followed Tennyson in 1896 and Bridges followed Austin in 1913; Watts-Dunton was a critic and Swinburne's friend.
+
+N: 79
+U: 2
+T: Brathwaite, The Arrivants
+Q: Match these works of Edward Brathwaite with their year of publication.
+| A. *Rights of Passage* | I. 1973 |
+| B. *Islands* | II. 1969 |
+| C. *Masks* | III. 1967 |
+| D. *The Arrivants* | IV. 1968 |
+a) A-II, B-I, C-III, D-IV
+b) A-I, B-III, C-IV, D-II
+c) A-IV, B-II, C-I, D-III
+d) A-III, B-IV, C-II, D-I
+ANS: x
+EXP: NTA dropped this question, because no option has the right match, which is A-III, B-II, C-IV, D-I. *Rights of Passage* (1967), *Masks* (1968) and *Islands* (1969) were collected as *The Arrivants: A New World Trilogy* in 1973.
+
+N: 80
+U: 9
+T: Feminist texts, chronology
+Q: What is the correct order of these feminist texts?
+A. *Sexual Politics*
+B. *A World of Difference*
+C. *The Female Imagination*
+D. *Thinking About Women*
+E. *A Room of One's Own*
+a) A, B, C, D, E
+b) E, B, D, A, C
+c) E, D, A, C, B
+d) B, C, D, E, A
+ANS: c
+EXP: Virginia Woolf (1929), Mary Ellmann (1968), Kate Millett (1970), Patricia Meyer Spacks (1975) and Barbara Johnson (1987) wrote them in that order. Johnson's book uses deconstruction, a good sign that it comes last.
+
+N: 81
+U: 1
+T: Wilde, The Importance of Being Earnest
+Q: Consider these two statements.
+Statement I: According to W. H. Auden, *The Importance of Being Earnest* is the purest example in English literature of a "verbal opera".
+Statement II: Oscar Wilde had a deep insight into the range of arts that, in a combined form, make theatre performance possible.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: Auden meant that in this play character and plot serve the talk, as they serve the music in an opera. Wilde wrote on stage costume in "The Truth of Masks" and cared about colour, dress and setting, which supports Statement II.
+
+N: 82
+U: 5
+T: Literature in the ELT classroom
+Q: Consider these two statements.
+Statement I: The teaching of non-native literature to students of English Language Teaching is arid.
+Statement II: Negative responses in the ELT classroom can create an interesting classroom situation.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: a
+EXP: The key accepts both. The idea is that texts far from the learners' own world can feel dry, but that a class which dislikes a text has something real to talk about. These are opinions about teaching and not facts, so learn the key without treating it as a rule.
+
+N: 83
+U: 4
+T: Victorian prose, Carlyle and Ruskin
+Q: Consider these two statements.
+Statement I: "... he who discovers no God whatever, how shall he discover Heroes, the visible Temples of God?" is a statement by Thomas Carlyle.
+Statement II: "It is not that men are ill fed, but that they have no pleasure in the work by which they make their bread, and therefore look to wealth as the only means of pleasure" is a statement by John Ruskin.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: Hero-worship and capital letters are the marks of Carlyle, here in *Past and Present* (1843). The second line comes from "The Nature of Gothic" in *The Stones of Venice*, where Ruskin says that machine-like labour degrades the worker.
+
+N: 84
+U: 7
+T: Arendt, post-truth
+Q: Consider these two statements.
+Statement I: Hannah Arendt's "defactualization" is very close to the concept of "post-truth".
+Statement II: Post-truth relies on absolute lies.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Arendt used "defactualization" in "Lying in Politics", her essay on the Pentagon Papers, for a state in which people no longer tell fact from fiction. Post-truth means that feeling and belief count for more than facts, so it can work with half-truths and does not need complete lies.
+
+N: 85
+U: 8
+T: Comparative literature
+Q: Consider these two statements.
+Statement I: Comparative Literature is a study of different cultures, nations and genres, and it explores the relationship between literature and other forms of cultural expression.
+Statement II: In the study of literature and culture, the importance of methodology is secondary.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: Statement I is close to the usual definition of the subject as study across languages, nations and arts. Statement II fails because a comparison is only as good as its method, and comparatists have argued about method from the start.
+
+N: 86
+U: 7
+T: Gilman, women and economics
+Q: Assertion (A): In the 19th century, Charlotte Perkins Gilman put economic independence above voting rights.
+Reason (R): The representation of women as power-seekers was not socially acceptable in 19th-century America.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: In *Women and Economics* (1898) Gilman says that women's dependence on men for a living is the root of their position. The key reads R as the cause: an open demand for power met more resistance than a demand for work.
+
+N: 87
+U: 9
+T: Barthes, readerly and writerly
+Q: Assertion (A): Roland Barthes describes two basic categories of text as "the readerly" and "the writerly".
+Reason (R): Language is the window through which one sees the world.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: b
+EXP: In *S/Z* the readerly text is consumed passively, while the writerly text makes the reader a producer of meaning. R is a general remark on language, accepted here as correct, but it says nothing about these two kinds of text.
+
+N: 88
+U: 9
+T: Marxism, culture and ideology
+Q: Assertion (A): Marxists present Marxism as a scientific account of social change.
+Reason (R): Marxist ideology believes that culture is a mirror of social life and that the artist is an engineer of the human soul who educates the working classes.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: Marx and Engels called their view "scientific" socialism, as against utopian socialism. R joins the reflection theory of art with the Soviet phrase "engineers of human souls", linked with Stalin and Socialist Realism, and the key takes it as following from the claim to know the laws of society.
+
+N: 89
+U: 9
+T: Lacan
+Q: Assertion (A): Jacques Lacan was radically critical of the existing psychoanalytical theory.
+Reason (R): Lacan was expelled from the International Psychoanalytical Association in 1959.
+a) Both (A) and (R) are true and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true but (R) is NOT the correct explanation of (A)
+c) (A) is true but (R) is false
+d) (A) is false but (R) is true
+ANS: b
+EXP: Lacan attacked American ego psychology and called for a "return to Freud" read through linguistics. His quarrel with the Association was over his short sessions and teaching, so on the key's view R is a fact but not the cause of A. Check: the break with the Association is usually dated 1963, and Lacan founded his own school in 1964, which would make R false and c the better answer.
+
+N: 90
+U: 9
+T: Kolodny, reading paradigms
+Q: Assertion (A): In so far as we are taught how to read, what we engage are not texts but paradigms.
+Reason (R): We appropriate meaning from a text according to what we need or desire, in other words, according to the critical assumptions or predispositions that we bring to it.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: Both sentences come from Annette Kolodny's feminist essay "Dancing Through the Minefield" (1980). Her point is that readers find what their training prepares them to find, which is exactly why R explains A.
+
+P: (Passage summarised in our own words.) The passage is from Roland Barthes's essay "Toys" in *Mythologies*. Barthes says that modern toys are faithful and complicated copies of adult things. Before them the child can only be an owner and a user, never a creator. He does not invent the world but uses it, and his actions hold no adventure, wonder or joy. Even the causes behind adult life are handed to him ready-made, so he discovers nothing for himself. A simple set of blocks teaches a very different way of learning the world. With blocks the child does not care whether his objects have an adult name. He acts not as a user but as a demiurge: he makes forms that walk and roll, and creates life, not property. The objects then seem to act by themselves and are no longer dead, complicated matter in his palm.
+
+N: 91
+U: 7
+T: Barthes, Toys
+Q: The world of objects makes the child:
+a) Imaginative
+b) Inventor
+c) Actant
+d) Creator
+ANS: c/d
+EXP: NTA accepts two answers because the passage describes two worlds. Ready-made toys turn the child into a mere doer, an actant, while plain blocks make him a creator. The word Barthes uses for the first case, "user", is not offered.
+
+N: 92
+U: 7
+T: Barthes, Toys
+Q: In the context of the passage, which statement is the closest to being true?
+a) Children actively learn while playing.
+b) Children are objects for toy makers.
+c) Toys affect the cognitive abilities of the children.
+d) Children recreate meaning from the toys.
+ANS: c
+EXP: The whole argument is that the kind of toy shapes the way the child learns the world. Option a is too general, because with ready-made toys the child does not learn actively at all.
+
+N: 93
+U: 7
+T: Barthes, Toys
+Q: "Adult causality" in the passage is about:
+a) Sensual and sexual knowledge of the world.
+b) Cognitive and logical structure of the world.
+c) Nihilistic recreation of the world.
+d) Linguistic structure of the objects.
+ANS: b
+EXP: Causality is the link between cause and effect, that is, how adults explain why things work. The toy supplies these explanations ready-made, so the child never has to reason them out.
+
+N: 94
+U: 7
+T: Barthes, Toys
+Q: Which of these is a correct interpretation of the passage?
+a) The child claims the object as his property.
+b) The objects that the child holds are obscure and useless.
+c) The child cannot understand the design of the object.
+d) In touching the object, the child creates dynamic forms of life.
+ANS: d
+EXP: With blocks the child makes forms that walk and roll. Option a is the trap: Barthes says that he creates life, not property.
+
+N: 95
+U: 7
+T: Barthes, Toys
+Q: The word "demiurge" connotes:
+a) cognitive inactiveness of the children.
+b) their sensational realisation of the objects.
+c) their creative abilities.
+d) their sudden discovery.
+ANS: c
+EXP: In Plato's *Timaeus* the demiurge is the craftsman god who shapes the world. Barthes uses the word as the opposite of "user", for the child who makes things.
+
+P: (Passage summarised in our own words.) The poem is Philip Larkin's "Mr Bleaney". A landlady shows a rented room and says that Mr Bleaney lived in it for as long as he worked at "the Bodies", until he was moved. The curtains are thin and too short, the window looks on littered building land, and there is a bed, a chair and a bare bulb. The speaker takes the room. He now lies where Bleaney lay, uses the same saucer as an ashtray and tries to shut out the noise of the radio set that Bleaney talked the landlady into buying. He knows Bleaney's habits: his meal times, his football pools, his summer holidays at Frinton and his Christmas at his sister's in Stoke. At the end he wonders whether Bleaney too lay there in the cold and feared that the way we live measures what we are, and that one hired box meant he deserved no better. The speaker says he does not know.
+
+N: 96
+U: 2
+T: Larkin, Mr Bleaney
+Q: The poem "Mr Bleaney" is written in a ______ form.
+a) Satirical
+b) Lyrical
+c) Dramatic
+d) Philosophical
+ANS: c
+EXP: It opens in the middle of a scene with the landlady's own words, answers with "I'll take it" and goes on as the speech of a character in a setting, close to a dramatic monologue. The thought at the end is philosophical, but that is its content and not its form.
+
+N: 97
+U: 2
+T: Larkin, Mr Bleaney
+Q: Mr Bleaney was the ______ of the house.
+a) Owner
+b) Tenant
+c) Master
+d) Possessor
+ANS: b
+EXP: He rented one room from the landlady, and the poem later calls it a hired box. The other three words all give him a claim to the house that he never had.
+
+N: 98
+U: 2
+T: Larkin, Mr Bleaney
+Q: In the third line, "They" refers to ______.
+a) Workers
+b) Owners
+c) Master
+d) Manufacturers
+ANS: x
+EXP: NTA dropped this question. "They" are the people who moved Bleaney from his job at "the Bodies", which is usually read as a car-body works, but the poem does not say exactly who they were.
+
+N: 99
+U: 2
+T: Larkin, Mr Bleaney
+Q: According to the speaker, Mr Bleaney was:
+a) a humorous person
+b) a social and fun-loving person
+c) a hard-working person
+d) a sad and dull person
+ANS: d
+EXP: The speaker lists fixed habits, the same holidays every year and an almost empty room. Nothing in the poem shows Bleaney laughing with others or working hard.
+
+N: 100
+U: 2
+T: Larkin, Mr Bleaney
+Q: The poem "Mr Bleaney" deals with the portrayal of his ______.
+a) richness
+b) extravagance
+c) luxuriousness
+d) ordinariness
+ANS: d
+EXP: The bare bulb, the thin curtains and the football pools build up a very ordinary life. The first three options all mean wealth and are ruled out by the room itself.
+
+P: end

@@ -1196,8 +1196,8 @@ a) Both Statement I and Statement II are true
 b) Both Statement I and Statement II are false
 c) Statement I is true and Statement II is false
 d) Statement I is false and Statement II is true
-ANS: b
-EXP: Stanislavski co-founded the Moscow Art Theatre, which made its name with Chekhov's plays. Check: standard sources support both statements, since he staged *The Seagull* and Chekhov's later plays and wrote *My Life in Art* (1924), so a looks like the right answer.
+ANS: a
+EXP: Stanislavski co-founded the Moscow Art Theatre, which made its name with his productions of *The Seagull* and Chekhov's later plays. *My Life in Art* (1924) is his autobiography, so Statement II is certainly true. The copy we read marks (b); standard sources support this answer.
 
 N: 88
 U: 7

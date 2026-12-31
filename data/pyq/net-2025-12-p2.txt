@@ -891,7 +891,7 @@ b) A, B, D, C, E
 c) C, A, E, B, D
 d) A, C, D, E, B
 ANS: a
-EXP: The poets are Spenser (A), Coleridge (B), Shelley (C), Milton (D) and Shakespeare (E, Sonnet 106). Check: Shakespeare's sonnets were printed in 1609 and Milton's sonnet on his blindness in 1673, so E should come before D, and no option has that order.
+EXP: The poets are Spenser (A), Coleridge (B), Shelley (C), Milton (D) and Shakespeare (E, Sonnet 106). Check: Shakespeare's sonnets were printed in 1609 and Milton's sonnet on his blindness in 1673, so the true order begins A, E, D, which no option gives.
 
 N: 68
 U: 1
@@ -1205,17 +1205,17 @@ Go, go, go, seek some other where; importune me no more.
 How many weeping eyes I made to pine in woe,
 How many sighing hearts I have not skill to show,
 But I the prouder grew and still this spake therefore:
-Go, go, go, seek some other where; importune me no more.
+Go, go, go, seek some other where, importune me no more.
 
 Then spake fair Venus' son, that proud victorious boy,
 Saying: You dainty dame, for that you be so coy,
 I will so pluck your plumes as you shall say no more:
-Go, go, go, seek some other where; importune me no more.
+Go, go, go, seek some other where, importune me no more.
 
 As soon as he had said, such change grew in my breast
 That neither night nor day I could take any rest.
 Wherefore I did repent that I had said before:
-Go, go, go, seek some other where; importune me no more.
+Go, go, go, seek some other where, importune me no more.
 
 N: 91
 U: 2
@@ -1273,7 +1273,7 @@ ANS: b
 EXP: The refrain follows "I the prouder grew", so it is the voice of pride. In the last stanza the same words come back as the thing she repents.
 
 P: Passage for questions 96 to 100, from Joseph Addison, *The Spectator*, No. 23 (1711). We identified it from the wording of the questions; the paper's extract may begin or end at a different point.
-There is nothing that more betrays a base, ungenerous spirit than the giving of secret stabs to a man's reputation. Lampoons and satires, that are written with wit and spirit, are like poisoned darts, which not only inflict a wound, but make it incurable. For this reason I am very much troubled when I see the talents of humour and ridicule in the possession of an ill-natured man. There cannot be a greater gratification to a barbarous and inhuman wit, than to stir up sorrow in the heart of a private person, to raise uneasiness among near relations, and to expose whole families to derision, at the same time that he remains unseen and undiscovered. If, besides the accomplishments of being witty and ill-natured, a man is vicious into the bargain, he is one of the most mischievous creatures that can enter into a civil society. His satire will then chiefly fall upon those who ought to be the most exempt from it. Virtue, merit, and every thing that is praiseworthy, will be made the subject of ridicule and buffoonery. It is impossible to enumerate the evils which arise from these arrows that fly in the dark, and I know no other excuse that is or can be made for them, than that the wounds they give are only imaginary, and produce nothing more than a secret shame or sorrow in the mind of the suffering person.
+There is nothing that more betrays a base, ungenerous spirit than the giving of secret stabs to a man's reputation. Lampoons and satires, that are written with wit and spirit, are like poisoned darts, which not only inflict a wound, but make it incurable. For this reason I am very much troubled when I see the talents of humour and ridicule in the possession of an ill-natured man. There cannot be a greater gratification to a barbarous and inhuman wit, than to stir up sorrow in the heart of a private person, to raise uneasiness among near relations, and to expose whole families to derision, at the same time that he remains unseen and undiscovered. If, besides the accomplishments of being witty and ill-natured, a man is vicious into the bargain, he is one of the most mischievous creatures that can enter into a civil society. His satire will then chiefly fall upon those who ought to be the most exempt from it. Virtue, merit, and everything that is praiseworthy, will be made the subject of ridicule and buffoonery. It is impossible to enumerate the evils which arise from these arrows that fly in the dark, and I know no other excuse that is or can be made for them, than that the wounds they give are only imaginary, and produce nothing more than a secret shame or sorrow in the mind of the suffering person.
 
 N: 96
 U: 4

@@ -226,7 +226,7 @@ T: Rymer, poetic justice
 Q: Who devised the term "poetic justice"?
 a) Aristotle
 b) John Dryden
-c) Thomas Rhymer
+c) Thomas Rymer
 d) Ben Jonson
 ANS: c
 EXP: Thomas Rymer (the paper spells it Rhymer) used the term in *The Tragedies of the Last Age* (1678) for the idea that good should be rewarded and evil punished in a play. Aristotle discusses the fall of good and bad characters but has no such term.
@@ -586,9 +586,9 @@ U: 4
 T: Prose works, late seventeenth century
 Q: Match each author with the work.
 | A. John Locke | I. *A Short View of the Immorality and Profanity of the Stage* |
-| B. William Dampier | II. *Two Treatises on Government* |
+| B. William Dampier | II. *Two Treatises of Government* |
 | C. Jeremy Collier | III. *A Short View of Tragedy* |
-| D. Thomas Rhymer | IV. *Voyages* |
+| D. Thomas Rymer | IV. *Voyages* |
 a) A-II, B-I, C-IV, D-III
 b) A-III, B-IV, C-I, D-II
 c) A-II, B-IV, C-I, D-III

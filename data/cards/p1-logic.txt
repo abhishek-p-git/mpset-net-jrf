@@ -1,0 +1,107 @@
+# title: Paper 1: logic, maths, data
+Valid argument | If the premises are true, the conclusion must be true. It is about form, not fact.
+Sound argument | Valid, and all its premises are true.
+Strong argument | Inductive: if the premises are true, the conclusion is probably true.
+Cogent argument | An inductive argument that is strong and has true premises.
+The one mix a valid argument can never have | True premises with a false conclusion.
+True and false belong to... | Propositions (statements). Arguments are valid or invalid.
+Four steps to evaluate a deductive argument | Find premises and conclusion, test the structure, check the truth of the premises, decide soundness.
+Induction presupposes... | The uniformity of nature. Hume showed it cannot be proved without a circle.
+Abduction | Inference to the best explanation (C. S. Peirce).
+"Just as", "in the same way as" signal which reasoning? | Analogical.
+Necessary condition | In its absence the event cannot occur. Oxygen for fire.
+Sufficient condition | In its presence the event must occur.
+Copula | The form of "to be" that joins subject and predicate in a categorical proposition.
+A, E, I, O propositions | A: All S are P. E: No S are P. I: Some S are P. O: Some S are not P.
+Which terms are distributed in A, E, I, O? | A: subject. E: both. I: none. O: predicate.
+Contradictories | A and O, E and I. Exactly one is true. They differ in quantity and quality.
+Contraries | A and E. Cannot both be true, can both be false.
+Subcontraries | I and O. Can both be true, cannot both be false.
+Subalterns | A and I, E and O. Truth passes down, falsity passes up.
+A is false: what follows? | O is true. E and I are undetermined.
+E is false: what follows? | I is true. A and O are undetermined.
+I is true: what follows? | E is false. A and O are undetermined.
+O is true: what follows? | A is false. E and I are undetermined.
+I is false: what follows? | A is false, E is true, O is true.
+O is false: what follows? | A is true, E is false, I is true.
+"None but the brave win" in standard form | All winners are brave (an A proposition).
+"Not all S are P" in standard form | Some S are not P (an O proposition).
+Which propositions convert simply? | E and I. "No S are P" equals "No P are S".
+Which propositions keep their meaning under contraposition? | A and O.
+Obversion | Change the quality and replace the predicate by its complement. Works for all four.
+Obverse of "No pens are pencils" | All pens are non-pencils.
+Major, minor and middle term | Major: predicate of the conclusion. Minor: its subject. Middle: in both premises, never in the conclusion.
+Mood of a syllogism | The letters of its three propositions in order, such as AAA or EIO.
+Figure of a syllogism | The position of the middle term in the two premises. There are four figures.
+Middle term in figures 1, 2, 3, 4 | 1: subject then predicate. 2: predicate in both. 3: subject in both. 4: predicate then subject.
+Barbara | AAA in the first figure: All M are P, all S are M, so all S are P.
+How many syllogism forms, and how many are valid? | 256 forms. 15 valid in modern logic, 24 in traditional logic.
+Undistributed middle | The middle term is not distributed in either premise. "All cats are animals, all dogs are animals..."
+Illicit major, illicit minor | A term is distributed in the conclusion but not in its premise.
+Exclusive premises | Two negative premises. Nothing follows from them.
+Existential fallacy | A particular conclusion drawn from two universal premises.
+Affirming the consequent | If P then Q; Q; therefore P. Invalid.
+Denying the antecedent | If P then Q; not P; therefore not Q. Invalid.
+Modus tollens | If P then Q; not Q; therefore not P. Valid.
+Circles in a Venn test of a syllogism | Three overlapping circles, one for each term. Two are enough for a single proposition.
+Venn: shading and cross | Shading means the area is empty. A cross means it has at least one member.
+Ad hominem | Attacks the person, not the argument. "You do it too" is its tu quoque form.
+Straw man | Attacks a twisted, weaker version of the other person's view.
+Red herring | Draws attention away by changing the subject.
+Begging the question | The conclusion is used as its own reason (circular argument, petitio principii).
+False cause | Takes one thing as the cause of another only because they came together or in order.
+Slippery slope | Claims without proof that one step will lead through a chain to disaster.
+Composition and division | Composition: from parts to whole. Division: from whole to parts.
+Hasty generalisation | From a few or unusual cases to all cases. Not the same as parts to whole.
+Three fallacies of relevance often listed together | Ad hominem, straw man, red herring. False cause is not one of them.
+Equivocation and amphiboly | Equivocation: one word with two senses. Amphiboly: loose grammar with two meanings.
+Stipulative definition | Gives a meaning to a new term. A proposal, so neither true nor false. Example: googol.
+Connotation and denotation | Connotation (intension): qualities implied. Denotation (extension): things covered. More of one usually means less of the other.
+Increasing connotation: integer, prime, real, positive integer | Real number, integer, positive integer, prime number.
+Six pramanas | Pratyaksha, anumana, upamana, shabda, arthapatti, anupalabdhi.
+Charvaka accepts | Only perception (pratyaksha).
+Buddhists and Vaisheshikas accept | Two: perception and inference.
+Samkhya and Yoga accept | Three: perception, inference, testimony (shabda).
+Nyaya accepts | Four: perception, inference, comparison, testimony.
+Prabhakara Mimamsa accepts | Five: all except anupalabdhi.
+Bhatta Mimamsa and Advaita Vedanta accept | All six pramanas.
+Arthapatti | Postulation. Fat Devadatta does not eat by day, so he must eat at night.
+Anupalabdhi | Non-apprehension: absence is known because the thing is not perceived where it would be.
+Upamana: stock example | A gavaya (wild ox) recognised from the report that it is like a cow.
+Paksha, sadhya, hetu | Minor term (hill), major term (fire), middle term (smoke).
+Five members of the Nyaya argument in order | Pratijna, hetu, udaharana, upanaya, nigamana.
+Vyapti | Invariable concomitance of hetu and sadhya, free from conditions. The ground of inference.
+Upadhi | A hidden condition that spoils a vyapti, such as wet fuel for "fire, so smoke".
+Svarthanumana and pararthanumana | Inference for oneself; inference for others, stated in five members.
+Purvavat and sheshavat | Purvavat: cause to effect (clouds, rain). Sheshavat: effect to cause (swollen river, past rain).
+Kevalanvayi | Inference whose vyapti rests only on agreement in presence; no negative case exists.
+Kevalavyatireki | Inference whose vyapti rests only on agreement in absence.
+Anvayavyatireki | Vyapti known by both presence and absence, as with smoke and fire.
+Asiddha | Unproved middle term. Three kinds: ashrayasiddha, svarupasiddha, vyapyatvasiddha.
+Sadharana | Middle term too wide: it is found in contrary cases too.
+Asadharana | Middle term too narrow: found only in the subject. "Sound is eternal because it is audible."
+Anupasamhari | Non-exclusive middle: the subject covers everything. "All things are non-eternal because knowable."
+Viruddha | The reason proves the opposite. "Sound is eternal because it is produced."
+Satpratipaksha | The reason is balanced by another, equally strong reason for the opposite.
+Badhita | The conclusion is set aside by a stronger pramana. "Fire is cold because it is a substance."
+Ashrayasiddha | The subject itself is unreal. "The sky-lotus is fragrant."
+Svalakshana | The unique particular, known by perception alone, in Buddhist logic. Inference grasps samanyalakshana.
+Pragabhava | Absence of a thing before it is made: "the jar will exist".
+Jaina indirect knowledge (paroksha) | Memory, recognition, tarka, inference, testimony. Naya is not in this list.
+Sum of the first n squares | n(n + 1)(2n + 1)/6. For n = 10 it is 385.
+Average of the first n multiples of k | k(n + 1)/2.
+Average speed over equal distances at a and b | 2ab/(a + b). At 40 and 60 it is 48, not 50.
+Compound minus simple interest for two years | P x (R/100) squared.
+Two changes of a% and b% one after another | a + b + ab/100, with a minus sign for a fall.
+Same selling price, one at x% gain, one at x% loss | A loss of x squared/100 per cent on the whole.
+Angle between clock hands: speeds to use | Hour hand 30 degrees an hour and 0.5 a minute. Minute hand 6 degrees a minute.
+km/h to m/s | Multiply by 5/18. So 72 km/h is 20 m/s.
+Place from the bottom when you know the place from the top | Total minus place from the top, plus 1.
+Percentage points and per cent: 20% to 30% | A rise of 10 percentage points, which is a 50% rise.
+One per cent of a pie chart in degrees | 3.6 degrees.
+Bar chart and histogram | Bar chart: categories, with gaps. Histogram: continuous classes, no gaps.
+Ogive | Graph of cumulative frequency. The two ogives meet at the median.
+Four scales of measurement, weakest first | Nominal, ordinal, interval, ratio.
+Primary and secondary data | Primary: collected first-hand. Secondary: already gathered by others, such as Census reports.
+NDSAP, 2012 | National Data Sharing and Accessibility Policy, the policy behind the open data portal data.gov.in.
+DPDP Act, 2023 | Digital Personal Data Protection Act. Rules notified on 14 November 2025; Data Protection Board of India.
