@@ -12,6 +12,7 @@ Open `index.html` in a browser, or use the live site on GitHub Pages. Nothing to
 | `plan.html` | Day-by-day plan to MP SET, then week by week to NET |
 | `notes/` | Notes for every unit, and quick tables |
 | `pyq/` | Real papers from 2017 to 2026, year by year, as timed tests with explanations |
+| `doubts.html` | Past questions whose keyed answer looks doubtful, and why |
 | `practice.html`, `mock.html`, `revision.html`, `flashcards.html`, `search.html`, `trends.html` | Practice by unit, mock papers, spaced revision, cards, search, what the papers ask |
 
 ## Editing

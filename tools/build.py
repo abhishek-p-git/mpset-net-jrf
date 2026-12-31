@@ -116,7 +116,7 @@ def build_pyq_index(papers):
         by[(m['exam'], m['cycle'])].append((m, r))
     nq = sum(len(r) for _, r in papers)
     h = [f'''<main class="page"><h1>Past papers, year by year</h1><p class="lede">Every UGC NET and MP SET sitting from 2017 to 2026. Papers marked “Take it” are here as timed tests: {len(papers)} papers, {nq:,} real questions, each with the answer and a short explanation. We reworded the questions, so use the official booklet when you want the exact print.</p>
-<div class="callout"><div class="ct">Who publishes what</div><p>UGC published its question booklets up to July 2018. NTA, which runs NET since December 2018, publishes final answer keys but usually not the papers, so later papers come from pages that collected candidates’ response sheets. MPPSC publishes the MP SET papers.</p></div>''']
+<div class="callout"><div class="ct">Who publishes what</div><p>UGC published its question booklets up to July 2018. NTA, which runs NET since December 2018, publishes final answer keys but usually not the papers, so later papers come from pages that collected candidates’ response sheets. MPPSC publishes the MP SET papers.</p><p>Some keyed answers look wrong to us: <a href="../doubts.html">see them on one page</a>.</p></div>''']
     used = set()
     for y in cyc['years']:
         h.append(f"<section class='sec' id='y{y['year']}'><div class='ym'><h3>{y['year']}</h3>")
@@ -283,6 +283,21 @@ def build_tools(bank):
     tool_page('backup.html', 'Back up my progress', '', '<p class="lede">Your scores, ticks and mistakes are kept only in this browser. Save them to a file, then open the file here on another phone or computer.</p><div class="card"><div class="row"><button class="btn pri" id="dl">Save my progress to a file</button><label class="btn">Restore from a file<input type="file" id="up" accept="application/json" hidden></label></div><p id="msg" role="status"></p></div>', 'BACKUP()')
 
 
+def build_doubts(papers):
+    """Every question whose explanation says "Check:": the key is kept, and the reader is told why it looks doubtful."""
+    got = [(m, [q for q in r if 'Check:' in q['ex']]) for m, r in papers]
+    n, tot = sum(len(r) for _, r in got), sum(len(r) for _, r in papers)
+    h = [f"<main class='page'><h1>Answers to treat with care</h1><p class='lede'>{n} of the {tot:,} past questions here have a keyed answer that looks doubtful to us, or an option list with a fault. The tests follow the key we read, because the key decides the marks. This page says why each one looks doubtful.</p>"]
+    for m, r in sorted((x for x in got if x[1]), key=lambda x: x[0]['sort'], reverse=True):
+        h.append(f"<section class='sec'><h2><a href='pyq/{m['id']}.html'>{E(m['title'])}</a></h2><ul>")
+        for q in r:
+            a = 'dropped' if q.get('x') else 'key ' + ' or '.join('abcd'[k] for k in [q['a']] + ([] if q.get('b') is None else [q['b']] if isinstance(q['b'], int) else q['b']))
+            c = q['ex'].split('Check:', 1)[1].strip()
+            h.append(f"<li><b>Question {q['n']}</b>, {inline(E(q['t']))} ({a}). {inline(E(c[0].upper() + c[1:]))}</li>")
+        h.append('</ul></section>')
+    page('doubts.html', 'Answers to treat with care', ''.join(h) + '</main>', 'pyq')
+
+
 def build_trends(papers):
     h = ['<main class="page"><h1>What the papers ask</h1><p class="lede">Counted from the real questions on this site. The unit of each question is our own reading, so treat small differences as noise.</p>']
     for p in (2, 1):
@@ -380,6 +395,7 @@ if __name__ == '__main__':
     build_timeline()
     build_plan()
     build_tools(bank)
+    build_doubts(papers)
     build_trends(papers)
     for n, nav in (('exams', 'exams'), ('sources', ''), ('updates', '')):
         md_page(n, nav)
