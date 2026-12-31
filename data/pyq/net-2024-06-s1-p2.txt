@@ -742,7 +742,7 @@ b) A, C and D only
 c) C, D and E only
 d) A, C and E only
 ANS: d
-EXP: Pinter won in 2005, Pamuk in 2006 and Müller in 2009. Atwood has won the Booker Prize twice but not the Nobel; the Canadian laureate is Alice Munro (2013).
+EXP: Pinter won in 2005, Pamuk in 2006 and Müller in 2009. Atwood has won the Booker Prize twice but not the Nobel. The Canadian laureates are Alice Munro (2013) and Anne Carson (2026).
 N: 65
 U: 3
 T: Graphic narratives

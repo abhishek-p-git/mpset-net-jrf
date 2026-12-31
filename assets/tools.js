@@ -8,7 +8,7 @@
   function seen() { return S.get('sn-seen', {}); }
   function card(q, extra) {
     return '<div class="qcard"><div class="meta"><span>' + esc(q.y) + ' · Q' + q.n + ' · ' + esc(q.s) + ' · ' + esc(q.t) + '</span>' + (extra || '') + '</div>' + (q.p ? '<details><summary>Passage or data</summary><div class="pass">' + QTEXT({ q: q.p }, 'en') + '</div></details>' : '') +
-      '<div class="q">' + QTEXT(q, 'en') + '</div><ol>' + q.o.map(function (o, k) { return '<li><b>(' + L[k] + ')</b> ' + esc(o) + '</li>'; }).join('') + '</ol><details><summary>Answer and explanation</summary><div class="ex"><b>' + (q.x ? 'Dropped' : '(' + L[q.a] + ')' + (q.b != null ? ' / (' + L[q.b] + ')' : '')) + '</b> ' + esc(q.ex) + '</div></details></div>';
+      '<div class="q">' + QTEXT(q, 'en') + '</div><ol>' + q.o.map(function (o, k) { return '<li><b>(' + L[k] + ')</b> ' + esc(o) + '</li>'; }).join('') + '</ol><details><summary>Answer and explanation</summary><div class="ex"><b>' + (q.x ? 'Dropped' : '(' + L[q.a] + ')' + (q.b != null ? [].concat(q.b).map(function (k) { return ' / (' + L[k] + ')'; }).join('') : '')) + '</b> ' + esc(q.ex) + '</div></details></div>';
   }
 
   /* ---------- practice by unit ---------- */

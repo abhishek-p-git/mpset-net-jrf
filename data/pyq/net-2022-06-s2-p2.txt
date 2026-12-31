@@ -740,7 +740,7 @@ a) B and D only
 b) A and B only
 c) C and D only
 d) A and E only
-ANS: a/b
+ANS: a/b/c
 EXP: Genette sorts narrators by level (extradiegetic, intradiegetic) and by whether they take part in the story (heterodiegetic, homodiegetic), so A, B, C and D are all his terms. For that reason NTA's final key accepts options a, b and c. Only "interdiegetic" is invented, which makes option d wrong.
 
 N: 59
@@ -756,7 +756,7 @@ a) A and B only
 b) A and C only
 c) A, B and C only
 d) B, D and E only
-ANS: a/b
+ANS: a/b/c
 EXP: Statements A, B and C are all true of critics such as Iser and Fish, and NTA's final key accepts options a, b and c. Option c is the fullest answer. D is the New Critical view that this school set out to oppose.
 
 N: 60

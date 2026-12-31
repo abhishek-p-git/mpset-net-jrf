@@ -51,10 +51,12 @@ def parse(path):
                 a = v.lower().replace(' ', '')
                 if a == 'x':
                     cur['x'] = 1
-                elif re.fullmatch(r'[a-d](/[a-d])?', a):
+                elif re.fullmatch(r'[a-d](/[a-d]){0,2}', a):
                     cur['a'] = 'abcd'.index(a[0])
                     if len(a) == 3:
                         cur['b'] = 'abcd'.index(a[2])
+                    elif len(a) == 5:
+                        cur['b'] = ['abcd'.index(a[2]), 'abcd'.index(a[4])]
                 else:
                     raise ValueError(f'line {ln}: ANS "{v}" is not a letter a-d')
                 mode = None

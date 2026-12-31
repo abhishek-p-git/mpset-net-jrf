@@ -292,9 +292,9 @@
     fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
     review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
   }
-  // q.b is a second option that the final key also accepted as correct (rare; written "ANS: c/d")
-  function isR(q, k) { return k != null && (k === q.a || k === q.b); }
-  function ansL(q) { return '(' + L[q.a] + ')' + (q.b != null ? ' / (' + L[q.b] + ')' : ''); }
+  // q.b is another option, or a list of two, that the final key also accepted (rare; written "ANS: c/d" or "ANS: a/b/c")
+  function isR(q, k) { return k != null && (k === q.a || (q.b != null && [].concat(q.b).indexOf(k) >= 0)); }
+  function ansL(q) { return '(' + L[q.a] + ')' + (q.b != null ? [].concat(q.b).map(function (k) { return ' / (' + L[k] + ')'; }).join('') : ''); }
   function explain(q, chosen) {
     var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
     var h = '<div class="expl">';

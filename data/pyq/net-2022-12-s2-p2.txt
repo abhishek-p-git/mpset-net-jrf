@@ -536,7 +536,7 @@ b) B, C and D only
 c) A, B and C only
 d) A, B and E only
 ANS: b
-EXP: *Dance Like a Man* is by Mahesh Dattani, and *The Princes* is best known as a novel by Manohar Malgonkar. Currimbhoy wrote many plays on public events, including *An Experiment with Truth* on Gandhi.
+EXP: *Dance Like a Man* is by Mahesh Dattani, and *Princes* is by Gieve Patel (do not mix it up with *The Princes*, a novel by Manohar Malgonkar). Currimbhoy wrote many plays on public events, including *An Experiment with Truth* on Gandhi.
 
 N: 46
 U: 1
