@@ -1,0 +1,913 @@
+# id: net-2017-01-p3
+# title: UGC NET English, January 2017, Paper 3
+# exam: UGC NET
+# cycle: January 2017
+# short: Jan 2017 P3
+# paper: 2
+# held: 22 January 2017
+# sort: 2017.012
+# key: EnglishFolio's own answers, worked out from sources it cites; the page says no public copy of CBSE's key for this session survives
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/january-2017-paper-3/
+# complete: yes
+
+N: 1
+U: 3
+T: Diaspora writers
+Q: Which of these writers is NOT diasporic?
+a) Beryl Bainbridge
+b) Timothy Mo
+c) Hanif Kureishi
+d) Sam Selvon
+ANS: a
+EXP: Bainbridge was a novelist from the Liverpool area with no migrant background. Mo has Hong Kong roots, Kureishi has a Pakistani father, and Selvon moved from Trinidad to London.
+
+N: 2
+U: 9
+T: Barthes, The Death of the Author
+Q: Barthes says that a text is not a line of words giving one "theological" meaning, but a space where many writings meet. Which statement puts this best?
+a) A text is a tissue of lies without referential validity
+b) A text is a message from the Author-God with many meanings
+c) A text is a force field where meanings collapse under opposition
+d) A text is a linguistic construct without unity of meaning, linked to many sources of language and culture
+ANS: d
+EXP: In "The Death of the Author" Barthes calls the text a tissue of quotations from many centres of culture. Option b keeps the Author-God, which is exactly the idea he rejects.
+
+N: 3
+U: 1
+T: Congreve, The Way of the World
+Q: In Congreve's *The Way of the World*, what is Fainall to Lady Wishfort?
+a) Her son
+b) Her son-in-law
+c) Her nephew
+d) Her servant
+ANS: b
+EXP: Fainall is married to Lady Wishfort's daughter, Mrs Fainall. The nephew is Sir Wilfull Witwoud.
+
+N: 4
+U: 4
+T: Modernist magazines
+Q: Match each periodical with its founder or founders.
+| A. *The Egoist* | I. Wyndham Lewis and Ezra Pound |
+| B. *The English Review* | II. Harriet Monroe |
+| C. *Blast* | III. Harriet Weaver and Dora Marsden |
+| D. *Poetry: A Magazine of Verse* | IV. Ford Madox Ford |
+a) A-II, B-III, C-I, D-IV
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-II, C-I, D-IV
+ANS: c
+EXP: Ford founded *The English Review* in 1908, Monroe started *Poetry* in Chicago in 1912, and *Blast* (1914) was the Vorticist magazine of Lewis and Pound. *The Egoist* grew out of Marsden's *The New Freewoman*.
+
+N: 5
+U: 2
+T: Coleridge, The Ancient Mariner
+Q: What is the theme of Coleridge's *The Rime of the Ancient Mariner*?
+a) Killing a living creature is immoral
+b) People should honour and respect all living things
+c) Prayer can work miracles
+d) True harmony comes only through working together
+ANS: b
+EXP: The Mariner's closing lesson is "He prayeth best, who loveth best / All things both great and small". Option a covers only the killing of the albatross, not the wider love the poem ends on.
+
+N: 6
+U: 5
+T: Swain, Output Hypothesis
+Q: Who proposed the Comprehensible Output Hypothesis?
+a) Stephen Krashen
+b) M. A. K. Halliday
+c) Merrill Swain
+d) Gertrude Buck
+ANS: c
+EXP: Swain argued from French immersion classes in Canada that learners must also produce language to notice gaps in what they know. Krashen's hypothesis is about comprehensible input.
+
+N: 7
+U: 3
+T: Sterne, Tristram Shandy
+Q: Who wrote the letter to Laurence Sterne that led to the sausage-shop episode in *Tristram Shandy*?
+a) William Wilberforce
+b) Ignatius Sancho
+c) William Blackstone
+d) John Hawkins
+ANS: b
+EXP: Sancho, a Black Londoner who had been born into slavery, asked Sterne in 1766 to write about the suffering of slaves. Sterne answered with the scene of the kind Black girl in the sausage shop. Wilberforce's campaign came later.
+
+N: 8
+U: 1
+T: Brecht, Mother Courage
+Q: In Brecht's *Mother Courage and Her Children*, which song does Yvette sing to Mother Courage and Kattrin?
+a) "The Song of the Great Souls of the Earth"
+b) "The Fraternization Song"
+c) "The Song of the Great Capitulation"
+d) "The Memorial Song"
+ANS: b
+EXP: Yvette, the camp prostitute, sings of falling in love with an enemy soldier. "The Song of the Great Capitulation" is sung by Mother Courage herself.
+
+N: 9
+U: 3
+T: Flaubert, Madame Bovary
+Q: In *Madame Bovary*, what excuse does Emma use for her weekly meetings with Léon in Rouen?
+a) Weekly confession
+b) Visiting a blind friend
+c) Weekly shopping
+d) Piano lessons
+ANS: d
+EXP: Emma tells Charles that she is taking piano lessons in Rouen, and even produces false receipts to support the lie.
+
+N: 10
+U: 3
+T: Ambai, stories in translation
+Q: Which two books by C. S. Lakshmi (Ambai) are available in English translation?
+I. *Astride the Wheel*
+II. *Going Home*
+III. *A Purple Sea*
+IV. *In a Forest, A Deer*
+a) II and III
+b) I and II
+c) I and IV
+d) III and IV
+ANS: d
+EXP: Both story collections were translated from Tamil by Lakshmi Holmström. *Astride the Wheel* is an Odia novel by Chandrasekhar Rath.
+
+N: 11
+U: 2
+T: Elizabeth Barrett Browning, Sonnets from the Portuguese
+Q: Elizabeth Barrett Browning's *Sonnets from the Portuguese* is:
+I. a sequence of forty-four Petrarchan sonnets
+II. a rewriting of Popean didactic verse
+III. a picture of a contemporary setting and the small events of ordinary life
+IV. a scathing criticism of the British colonial enterprise
+a) I and II
+b) I and III
+c) II and IV
+d) I and IV
+ANS: b
+EXP: The 44 sonnets follow her courtship with Robert Browning, so the old love-sonnet form is set in a modern life of letters, visits and illness. Statements II and IV have nothing to do with a love sequence, which settles the pair.
+
+N: 12
+U: 4
+T: Gandhi, My Experiments with Truth
+Q: Gandhi's *The Story of My Experiments with Truth* tells his life from early childhood up to:
+a) 1925
+b) 1929
+c) 1921
+d) 1927
+ANS: c
+EXP: The story stops around 1921, because Gandhi felt his life after that was fully public. The later dates tempt because it was written and published in instalments from 1925 to 1929.
+
+N: 13
+U: 5
+T: Grapheme
+Q: What is the smallest unit in a writing system that can cause a difference of meaning?
+a) Phoneme
+b) Grapheme
+c) Morpheme
+d) Jargon
+ANS: b
+EXP: The grapheme does in writing what the phoneme does in speech. A morpheme is the smallest unit that carries meaning, not one that only tells words apart.
+
+N: 14
+U: 3
+T: Emecheta, The Joys of Motherhood
+Q: Nnu Ego is a character in:
+a) Chinua Achebe's *Anthills of the Savannah*
+b) Chimamanda Ngozi Adichie's *Half of a Yellow Sun*
+c) Buchi Emecheta's *The Joys of Motherhood*
+d) Ben Okri's *The Famished Road*
+ANS: c
+EXP: Nnu Ego is the Igbo mother whose life of sacrifice in colonial Lagos makes the title ironic.
+
+N: 15
+U: 5
+T: Language terms
+Q: Match each term with its definition.
+| A. Etymon | I. Shifting between language varieties in discourse |
+| B. Code-switching | II. Rules governing the social use of language |
+| C. Cognate | III. The source word from which another word comes |
+| D. Pragmatics | IV. Words with a common ancestor |
+a) A-IV, B-I, C-III, D-II
+b) A-III, B-II, C-IV, D-I
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: An etymon is the parent word, while cognates are sister words from the same parent, such as English "father" and Latin "pater". Mixing up these two leads to option a.
+
+N: 16
+U: 2
+T: Keats, To Autumn
+Q: Which feature would help you identify Keats's "To Autumn" as a Romantic poem?
+a) A logical succession of images
+b) Concise couplets
+c) Lavish natural imagery
+d) Iambic pentameter
+ANS: c
+EXP: Rich, sensuous pictures of nature mark the poem as Romantic. Iambic pentameter is used in almost every period, so it proves nothing.
+
+N: 17
+U: 9
+T: Bakhtin, heteroglossia
+Q: Which statement best describes Bakhtin's idea of heteroglossia?
+a) It makes the novelist's job easier by adding diversity
+b) It works with the novel's style to bring in many social voices and the writer's ideological position
+c) It creates concrete concepts within one unified artistic view
+d) It blends many voices into one single vision
+ANS: b
+EXP: Heteroglossia is the presence of many social languages in a text, each carrying its own outlook, with the author's intention refracted through them. Options c and d describe the single voice that Bakhtin contrasts with the novel.
+
+N: 18
+U: 3
+T: Joyce, Ulysses
+Q: In *Ulysses*, Leopold Bloom works for a Dublin:
+a) bar
+b) park
+c) newspaper
+d) bank
+ANS: c
+EXP: Bloom sells advertising space for the *Freeman's Journal*, and the "Aeolus" chapter shows him in the newspaper office.
+
+N: 19
+U: 1
+T: Pinter, early plays
+Q: Which pair of plays belongs to the early part of Harold Pinter's career?
+I. *The Caretaker*
+II. *One for the Road*
+III. *Celebration*
+IV. *The Room*
+a) I and III
+b) II and III
+c) I and IV
+d) II and IV
+ANS: c
+EXP: *The Room* (1957) was his first play and *The Caretaker* (1960) his first big success. *One for the Road* (1984) is one of the later political plays and *Celebration* (2000) was his last stage play.
+
+N: 20
+U: 2
+T: Carew, elegy on Donne
+Q: Which contemporary of John Donne wrote these lines on his death: "Here lies a king, that ruled as he thought fit / The universal monarchy of wit"?
+a) George Herbert
+b) Henry King
+c) Thomas Carew
+d) Henry Crashaw
+ANS: c
+EXP: The lines close Carew's "An Elegy upon the Death of the Dean of Paul's, Dr John Donne", printed with Donne's poems in 1633. Henry King, a friend of Donne, also wrote an elegy for him, which makes option b tempting.
+
+N: 21
+U: 2
+T: Hope, Australia
+Q: Which statements are true of A. D. Hope's poem "Australia"?
+I. The country is said to be without songs, architecture or history
+II. Its five cities are compared to five dry rivers
+III. The poet turns to it hoping to find "the Arabian desert of the human mind"
+IV. It is called the first of lands and the warmest
+a) I and III
+b) II and III
+c) III and IV
+d) I and IV
+ANS: a
+EXP: Hope compares the five cities to sores, not dry rivers, and calls Australia the last and emptiest of lands. The poem then turns, and he hopes that prophets may still come from the desert.
+
+N: 22
+U: 5
+T: Ogden and Richards, Basic English
+Q: Who worked out Basic English?
+I. I. A. Richards
+II. Alastair Fowler
+III. William Empson
+IV. C. K. Ogden
+a) I and II
+b) II and III
+c) I and IV
+d) I and III
+ANS: c
+EXP: Ogden published the 850-word system in 1930 and Richards developed and promoted it with him; they had earlier written *The Meaning of Meaning* together. Empson supported Basic English but did not create it.
+
+N: 23
+U: 2
+T: Slavery in eighteenth-century poems
+Q: Which British writers dealt openly with slavery in some of their poems?
+I. Hannah More
+II. Mary Collier
+III. Anna Seward
+IV. Anna Yearsley
+a) I and III
+b) I and IV
+c) II and III
+d) III and IV
+ANS: b
+EXP: In 1788 More published "Slavery, a Poem" and Yearsley "A Poem on the Inhumanity of the Slave-Trade". Mary Collier is known for "The Woman's Labour", about working women in England.
+
+N: 24
+U: 3
+T: Indian English novels
+Q: Match each novelist with the novel.
+| A. Anita Desai | I. *Rich Like Us* |
+| B. Nayantara Sahgal | II. *The Nowhere Man* |
+| C. Arun Joshi | III. *In Custody* |
+| D. Kamala Markandaya | IV. *The Last Labyrinth* |
+a) A-III, B-II, C-IV, D-I
+b) A-III, B-I, C-IV, D-II
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: b
+EXP: *In Custody* is Desai's novel about an Urdu poet, *Rich Like Us* is Sahgal's Emergency novel, *The Last Labyrinth* is by Joshi, and *The Nowhere Man* is Markandaya's story of an Indian in England.
+
+N: 25
+U: 3
+T: American novels, chronology
+Q: Which is the correct order of publication?
+a) *American Pastoral*, *Sister Carrie*, *The Great Gatsby*, *Beloved*
+b) *The Great Gatsby*, *Sister Carrie*, *Beloved*, *American Pastoral*
+c) *Sister Carrie*, *The Great Gatsby*, *Beloved*, *American Pastoral*
+d) *Sister Carrie*, *The Great Gatsby*, *American Pastoral*, *Beloved*
+ANS: c
+EXP: The dates are 1900 (Dreiser), 1925 (Fitzgerald), 1987 (Morrison) and 1997 (Philip Roth).
+
+N: 26
+U: 7
+T: Marx and Engels, ideology
+Q: In *The German Ideology*, what did Marx and Engels first mean by "ideology"?
+a) Something that hides material conditions, a kind of false consciousness
+b) The elaborate structures and institutions of bourgeois society
+c) The ideas of base and superstructure that govern economic relations
+d) The basic class consciousness of the proletariat that leads to its awakening
+ANS: a
+EXP: They compared ideology to a camera obscura, in which people and their conditions appear upside down. The words "false consciousness" come from a later letter by Engels, but the idea of a distorted picture is already here.
+
+N: 27
+U: 3
+T: Coetzee, Life and Times of Michael K
+Q: Which novel by Coetzee follows a poor man of colour who survives a civil war without taking sides?
+a) *Disgrace*
+b) *Age of Iron*
+c) *Waiting for the Barbarians*
+d) *Life and Times of Michael K*
+ANS: d
+EXP: Michael K, a gardener with a harelip, tries to take his mother to the countryside and then lives off the land, outside both camps. *Waiting for the Barbarians* is told by a magistrate of an unnamed empire.
+
+N: 28
+U: 3
+T: Anita Desai, Baumgartner's Bombay
+Q: Which line by T. S. Eliot is the epigraph to Anita Desai's *Baumgartner's Bombay*?
+a) "I will show you fear in a handful of dust" (*The Waste Land*)
+b) "In my beginning is my end" ("East Coker")
+c) "Human kind cannot bear very much reality" ("Burnt Norton")
+d) "I have measured out my life with coffee spoons" ("The Love Song of J. Alfred Prufrock")
+ANS: b
+EXP: The line suits a novel that starts with the death of Hugo Baumgartner, a German Jewish refugee in Bombay, and then circles back to his childhood in Berlin.
+
+N: 29
+U: 2
+T: Chaucer, General Prologue
+Q: Which two characters in the General Prologue to *The Canterbury Tales* are examples of deep Christian goodness?
+I. Summoner
+II. Parson
+III. Ploughman
+IV. Pardoner
+a) I and II
+b) II and IV
+c) II and III
+d) I and IV
+ANS: c
+EXP: The poor Parson practises what he preaches, and the Ploughman, his brother, works honestly and helps his neighbours. The Summoner and the Pardoner are the most corrupt of the Church figures.
+
+N: 30
+U: 1
+T: Shakespeare, Henry IV Part 1
+Q: What are Falstaff's first words in *Henry IV, Part 1*?
+a) "Now, Harry, what time of day is it, lad?"
+b) "Now, Hal, what time of day is it, lad?"
+c) "Now, Harry, what time of night is it, lad?"
+d) "Now, Hal, what time of night is it, lad?"
+ANS: b
+EXP: Falstaff calls the Prince "Hal", the tavern name. Hal answers by asking what a man who lives for sack and sleep has to do with the time of the day.
+
+N: 31
+U: 2
+T: Romantic women poets
+Q: Anna Barbauld, Laetitia Elizabeth Landon, Charlotte Smith, Mary Robinson and Felicia Hemans are:
+a) First-wave feminists
+b) Women poets of the Romantic period
+c) Victorian writers of popular fiction
+d) Nineteenth-century stage artists
+ANS: b
+EXP: All five published verse between the 1770s and the 1830s and have been brought back into the study of Romanticism. Smith's *Elegiac Sonnets* helped to revive the sonnet.
+
+N: 32
+U: 2
+T: Yeats, The Song of Wandering Aengus
+Q: Ray Bradbury's *The Golden Apples of the Sun* takes its title from the last line of which poem by Yeats?
+a) "The Death of Cuchulain"
+b) "The Peacock"
+c) "The Hour Before Dawn"
+d) "The Song of Wandering Aengus"
+ANS: d
+EXP: The poem, from *The Wind Among the Reeds* (1899), ends with "The silver apples of the moon, / The golden apples of the sun".
+
+N: 33
+U: 1
+T: Stoppard, Travesties
+Q: Which play by Tom Stoppard is set in Zurich during the First World War and has Joyce, Tristan Tzara and Lenin as characters?
+a) *After Magritte*
+b) *Dirty Linen*
+c) *Artist Descending a Staircase*
+d) *Travesties*
+ANS: d
+EXP: *Travesties* (1974) is told through the unreliable memory of Henry Carr, a British consular official, and borrows its plot from *The Importance of Being Earnest*.
+
+N: 34
+U: 2
+T: Tennyson, Ulysses
+Q: In "Ulysses", the speaker says of his son Telemachus: "Most blameless is he, centred in the sphere / Of common duties, decent not to fail / In offices of tenderness". What does he suggest about him?
+a) He shows heroic qualities
+b) He is patient and selfless
+c) He is very much like his father
+d) He may be too tender-hearted to be king
+ANS: b
+EXP: Ulysses praises a steady, dutiful son who will civilise the people by slow degrees. Some readers hear a touch of scorn, which is what option d plays on, but the lines themselves call him blameless and fit to rule.
+
+N: 35
+U: 1
+T: Restoration comedy
+Q: Which statement about Restoration comedy is NOT true?
+a) It shows the London life of pleasure-seeking young men
+b) The names of characters sum up their traits
+c) Unchaste women, widows and cuckolds hardly appear
+d) Heroines want a say in choosing their husbands
+ANS: c
+EXP: Unfaithful wives, eager widows and cuckolds are the stock figures of these plays, for example in Wycherley's *The Country Wife*.
+
+N: 36
+U: 1
+T: Pirandello, Six Characters in Search of an Author
+Q: What happens to the Boy at the end of Pirandello's *Six Characters in Search of an Author*?
+a) He drowns in the fountain
+b) He is shot dead by the Father
+c) He leaves the stage alone
+d) He commits suicide
+ANS: d
+EXP: The Boy shoots himself with a revolver, and the actors argue over whether the death is real or pretended. It is the little girl, the Child, who drowns in the fountain.
+
+N: 37
+U: 3
+T: Thackeray, Vanity Fair
+Q: Which adjective does NOT fit Becky Sharp in *Vanity Fair*?
+a) Ambitious
+b) Energetic
+c) Wellborn
+d) Scheming
+ANS: c
+EXP: Becky is the poor daughter of an artist and a French opera girl, and her low birth is the reason she has to climb by her wits.
+
+N: 38
+U: 1
+T: Chekhov, The Cherry Orchard
+Q: Who first suggests selling off the orchard in Chekhov's *The Cherry Orchard*?
+a) Trofimov
+b) Yepikhodov
+c) Lopakhin
+d) Varya
+ANS: c
+EXP: The merchant Lopakhin advises the family to cut down the trees and lease the land for summer cottages. They ignore him, and in the end he buys the estate himself.
+
+N: 39
+U: 4
+T: Periodicals, eighteenth century
+Q: Put these English periodicals in the order in which they were founded: *The Tatler*, *The Spectator*, *The Gentleman's Magazine*, *The Rambler*.
+a) *The Tatler*, *The Spectator*, *The Gentleman's Magazine*, *The Rambler*
+b) *The Spectator*, *The Tatler*, *The Gentleman's Magazine*, *The Rambler*
+c) *The Rambler*, *The Tatler*, *The Spectator*, *The Gentleman's Magazine*
+d) *The Tatler*, *The Spectator*, *The Rambler*, *The Gentleman's Magazine*
+ANS: a
+EXP: Steele began *The Tatler* in 1709, *The Spectator* followed in 1711, Edward Cave's *Gentleman's Magazine* in 1731 and Johnson's *Rambler* in 1750.
+
+N: 40
+U: 8
+T: Frye, Canadian writing
+Q: Who named "strangled articulateness" as a theme in Canadian writing?
+a) Margaret Atwood
+b) Northrop Frye
+c) Michael Ondaatje
+d) Joy Kogawa
+ANS: b
+EXP: The phrase is from Frye's essays on Canadian literature, collected in *The Bush Garden*, where he also speaks of the "garrison mentality". Atwood's *Survival* takes survival as the central Canadian theme.
+
+N: 41
+U: 9
+T: Showalter, gynocriticism
+Q: Which two of these critics are gynocritics?
+I. Alice Jardine
+II. Elaine Showalter
+III. Sandra Gilbert
+IV. Kate Millett
+a) I and II
+b) II and IV
+c) II and III
+d) III and IV
+ANS: c
+EXP: Gynocritics study women as writers. Showalter coined the term, and Gilbert wrote *The Madwoman in the Attic* with Susan Gubar. Millett's *Sexual Politics* studies how male writers portray women, and Jardine worked on "gynesis" in French theory.
+
+N: 42
+U: 1
+T: Karnad, Hayavadana
+Q: Which of these is NOT one of the three main characters of Girish Karnad's *Hayavadana*?
+a) Padmini
+b) Gautama
+c) Kapila
+d) Devadatta
+ANS: b
+EXP: The main plot is a triangle of Padmini, her scholarly husband Devadatta and his strong friend Kapila, whose heads get exchanged. Gautama is not one of the three.
+
+N: 43
+U: 6
+T: Sri Aurobindo, Baroda
+Q: Aurobindo Ghosh, the author of *Savitri*, taught for some time at Baroda College after he returned from England in 1893. Which subject did he teach?
+a) English
+b) French
+c) Sanskrit
+d) Bengali
+ANS: a/b
+EXP: Aurobindo taught French at Baroda College at first and later became professor of English, so the source marks English and also accepts French. Sanskrit and Bengali were languages he studied for himself in these years.
+
+N: 44
+U: 2
+T: Marlowe, Hero and Leander
+Q: Marlowe's *Hero and Leander* can be classed as:
+a) a complaint
+b) stichomythia
+c) an epyllion
+d) a pastourelle
+ANS: c
+EXP: An epyllion is a short narrative poem in the epic manner, usually on a love story from myth. Shakespeare's *Venus and Adonis* is the other famous Elizabethan example. Stichomythia is dialogue in alternate single lines.
+
+N: 45
+U: 5
+T: Language families
+Q: Which of these does NOT belong to the Indo-European family?
+a) English
+b) German
+c) Scandinavian
+d) Finnish
+ANS: d
+EXP: Finnish is a Uralic language, related to Estonian and more distantly to Hungarian. The other three are Germanic, which is a branch of Indo-European.
+
+N: 46
+U: 8
+T: Longinus, On the Sublime
+Q: Which of these does Longinus reject as a way of reaching the sublime?
+a) Great thoughts
+b) Immoderate emotion
+c) Noble diction
+d) Dignified and elevated arrangement of words
+ANS: b
+EXP: Strong and genuine passion is one of his five sources of the sublime, but emotion that is excessive or out of place is listed among the faults. The other three options are all true sources.
+
+N: 47
+U: 2
+T: Beat writers
+Q: Which of these is NOT a Beat writer?
+a) Jack Kerouac
+b) Allen Ginsberg
+c) Robert Lowell
+d) William Burroughs
+ANS: c
+EXP: Lowell is linked with confessional poetry through *Life Studies* (1959). The other three wrote the core Beat books: *On the Road*, *Howl* and *Naked Lunch*.
+
+N: 48
+U: 1
+T: Jonson, masques
+Q: Which masque by Ben Jonson, performed on Twelfth Night, was the first to feature Prince Charles?
+a) *The Masque of Blackness*
+b) *The Masque of Queens*
+c) *Pleasure Reconciled to Virtue*
+d) *The Gypsies Metamorphosed*
+ANS: c
+EXP: Charles led the dancers in *Pleasure Reconciled to Virtue* in January 1618. Its figure of Comus is often seen as a source for Milton's masque. *Blackness* and *Queens* were made for Queen Anne.
+
+N: 49
+U: 2
+T: Bishop, style
+Q: Elizabeth Bishop's poems are best remembered for their:
+a) conversational intimacy
+b) intellectual tenor
+c) astringent satire
+d) urban topography
+ANS: a
+EXP: Bishop writes in a quiet, natural speaking voice that seems to think and correct itself as it looks closely at things, as in "The Fish" and "At the Fishhouses". Her usual scenes are coasts and travel, not the city.
+
+N: 50
+U: 3
+T: Godwin, Caleb Williams
+Q: Which chilling novel of surveillance and entrapment had the alternative title *Things as They Are*?
+a) Horace Walpole's *The Castle of Otranto*
+b) Matthew Gregory Lewis's *The Monk*
+c) Thomas Love Peacock's *Nightmare Abbey*
+d) William Godwin's *Caleb Williams*
+ANS: d
+EXP: Godwin's 1794 novel was first called *Things as They Are; or, The Adventures of Caleb Williams*. Its hero is hunted by his master Falkland after finding out that he is a murderer.
+
+N: 51
+U: 2
+T: Browning, My Last Duchess
+Q: In "My Last Duchess", which of these is NOT one of the Duchess's faults, according to the Duke?
+a) She was flattered by the compliments of Fra Pandolf
+b) She enjoyed the sunset as much as her husband's favour
+c) She would not listen when her husband tried to correct her
+d) She was equally grateful for every kindness, whoever it came from
+ANS: c
+EXP: The Duke never tried to correct her: he says that even to explain would be "some stooping; and I choose / Never to stoop". The other three complaints are all in his speech.
+
+N: 52
+U: 9
+T: Barthes, From Work to Text
+Q: In "From Work to Text", what does Barthes say about the text?
+I. The text is singular
+II. The text can be held in the hand
+III. The text is held in language
+IV. The text is a methodological field
+a) I and III
+b) II and IV
+c) III and IV
+d) II and III
+ANS: c
+EXP: Barthes says it is the work that is held in the hand, while the text is held in language and exists as a methodological field. The text is also plural, so statement I is wrong.
+
+N: 53
+U: 2
+T: Heaney, Digging
+Q: Heaney's "Digging", from *Death of a Naturalist*, shows all of these EXCEPT:
+a) his concern with his roots
+b) his obsession with Irish legend and folklore
+c) his respect for the natural world of the farming community and the labour of his forefathers
+d) his changed vocation of digging with a pen
+ANS: b
+EXP: The poem is about the real work of his father and grandfather with a spade, and it ends with the pen as his own tool. Myth enters his work later, in the bog poems of *North*.
+
+N: 54
+U: 6
+T: Indian writers, source languages
+Q: Match each writer with the language he writes in.
+| A. O. V. Vijayan | I. Kannada |
+| B. Vilas Sarang | II. Malayalam |
+| C. Krishna Baldev Vaid | III. Marathi |
+| D. Girish Karnad | IV. Hindi |
+a) A-II, B-IV, C-III, D-I
+b) A-I, B-III, C-IV, D-II
+c) A-II, B-III, C-IV, D-I
+d) A-II, B-III, C-I, D-IV
+ANS: c
+EXP: Vijayan wrote *The Legends of Khasak* in Malayalam, Sarang wrote in Marathi, Vaid in Hindi and Karnad in Kannada. Several of them also translated their own work into English.
+
+N: 55
+U: 2
+T: Milton, Paradise Lost
+Q: In Book 8 of *Paradise Lost*, what does Adam tell Raphael is his chief weakness?
+a) Gluttony
+b) Pride in being superior to Eve
+c) Too much trust in his free will
+d) Passion for Eve
+ANS: d
+EXP: Adam admits that with Eve "here passion first I felt" and that her beauty makes his reason give way. Raphael warns him, and the weakness explains why he later chooses to fall with her.
+
+N: 56
+U: 2
+T: Chronology, early English texts
+Q: Which is the correct order of these early texts?
+a) *Troilus and Criseyde*, *The Owl and the Nightingale*, *Utopia*, *Morte d'Arthur*
+b) *Troilus and Criseyde*, *Utopia*, *Morte d'Arthur*, *The Owl and the Nightingale*
+c) *The Owl and the Nightingale*, *Troilus and Criseyde*, *Morte d'Arthur*, *Utopia*
+d) *The Owl and the Nightingale*, *Morte d'Arthur*, *Troilus and Criseyde*, *Utopia*
+ANS: c
+EXP: *The Owl and the Nightingale* is from about 1200, Chaucer's *Troilus* from the 1380s, Malory's *Morte d'Arthur* was printed by Caxton in 1485 and More's *Utopia* came out in 1516.
+
+N: 57
+U: 1
+T: Sophocles, Oedipus the King
+Q: In Sophocles's *Oedipus the King*, where was Laius killed?
+a) At the edge of the forest, on his way to Delphi
+b) At the edge of the forest, returning from Delphi
+c) At the crossroads, returning from Delphi
+d) At the crossroads, on his way to Delphi
+ANS: d
+EXP: Laius had set out to consult the oracle at Delphi and died where three roads meet. It was Oedipus who was coming away from Delphi, and that is the trap in option c.
+
+N: 58
+U: 3
+T: Calvino, If on a Winter's Night a Traveler
+Q: Which of these are correct chapter titles from Calvino's *If on a Winter's Night a Traveler*?
+I. Looks down in the gathering shadow
+II. In a network of lines that enlace
+III. In a network of lines that interface
+IV. What story there awaits its end?
+a) I and II
+b) I and IV
+c) III and IV
+d) II and IV
+ANS: a
+EXP: The book has two "network of lines" titles, one ending in "enlace" and one in "intersect", so "interface" is wrong. The last title should read "What story down there awaits its end?". Read together, the titles form one long sentence.
+
+N: 59
+U: 3
+T: Forster, Maurice
+Q: E. M. Forster's *Maurice*, published in 1971, was influenced by a socialist writer who lived openly as a homosexual. Who was he?
+a) Oscar Wilde
+b) Edward Carpenter
+c) W. H. Auden
+d) E. F. Benson
+ANS: b
+EXP: Forster wrote that the novel was the direct result of a visit to Carpenter and his partner George Merrill at Millthorpe in 1913. It was published only after Forster's death.
+
+N: 60
+U: 6
+T: Kachru, Indianization of English
+Q: Who developed the idea of the "Indianisation" of English?
+a) L. M. Khubchandani
+b) B. Kumaravadivelu
+c) B. B. Kachru
+d) Rajendra Singh
+ANS: c
+EXP: Braj B. Kachru wrote *The Indianization of English* (1983) and also gave us the model of three circles of World Englishes. Kumaravadivelu is known for postmethod pedagogy.
+
+N: 61
+U: 8
+T: Formalism, literature and history
+Q: Which way of relating literature to history belongs to formalism?
+a) Literary texts are universal and rise above history; the work is self-contained, a world in itself
+b) The historical context is essential for understanding the text, but the text stays separate from it in its literariness
+c) Literary works help us understand the period they show, realist texts above all
+d) Literary texts are tied up with other discourses and are part of a history that is still being written
+ANS: a
+EXP: Formalism treats the work as independent of its age and author. Option d describes New Historicism, and option b the older use of history as background.
+
+N: 62
+U: 3
+T: Grass, The Tin Drum
+Q: Where is Oskar Matzerath at the opening of Günter Grass's *The Tin Drum*?
+a) On the war front, entertaining soldiers with a troupe of dwarfs
+b) In a mental hospital, writing his story
+c) In hospital after a fall in the wine cellar
+d) At a ball where the young women ignore him
+ANS: b
+EXP: Oskar admits in the first sentence that he is an inmate of a mental hospital, which warns us that he is an unreliable narrator. The troupe and the cellar fall belong to the story he goes on to tell.
+
+N: 63
+U: 3
+T: Lawrence, The Plumed Serpent
+Q: Where is D. H. Lawrence's 1926 novel *The Plumed Serpent* set?
+a) Egypt
+b) South Africa
+c) Mexico
+d) Peru
+ANS: c
+EXP: The plumed serpent is the Aztec god Quetzalcoatl, whose cult is revived in the Mexico of the novel.
+
+N: 64
+U: 3
+T: Scott, historical novel
+Q: Which two of these writers can be described as authors of historical novels?
+I. Sir Walter Scott
+II. Charlotte Brontë
+III. Maria Edgeworth
+IV. Jane Austen
+a) I and II
+b) II and III
+c) I and III
+d) III and IV
+ANS: c
+EXP: Edgeworth's *Castle Rackrent* (1800) looked back at Irish life, and Scott said that her Irish fiction encouraged him to write *Waverley* (1814). Brontë's *Shirley* is set in the past, but she is not known mainly for historical fiction.
+
+N: 65
+U: 3
+T: Ishiguro, novels set in Japan
+Q: Which novels by Kazuo Ishiguro are set mostly in Japan?
+I. *The Unconsoled*
+II. *The Remains of the Day*
+III. *An Artist of the Floating World*
+IV. *A Pale View of Hills*
+a) I and III
+b) II and III
+c) III and IV
+d) I and IV
+ANS: c
+EXP: His first two novels look back at Japan just after the war: *A Pale View of Hills* recalls Nagasaki, and *An Artist of the Floating World* follows an old painter. *The Remains of the Day* is set in England, and *The Unconsoled* in an unnamed European city.
+
+N: 66
+U: 4
+T: Bacon, The Advancement of Learning
+Q: In *The Advancement of Learning*, which kinds of knowledge does Bacon want studied further?
+I. Moral
+II. Forbidden
+III. Civil
+IV. Spiritual
+a) I and III
+b) I and IV
+c) II and III
+d) II and IV
+ANS: a
+EXP: Bacon divides the study of man into parts that include moral knowledge (the will and conduct) and civil knowledge (society, business and government), and finds both neglected. He sets divinity apart and warns against prying into God's secrets.
+
+N: 67
+U: 4
+T: Carlyle, Sartor Resartus
+Q: Which text claims to be the life of a mad German philosopher, put together by an invented editor?
+a) *Sartor Resartus*
+b) *The Dream of Gerontius*
+c) *The Professor*
+d) *Felix Holt*
+ANS: a
+EXP: Carlyle's editor pieces together the papers of Professor Teufelsdröckh and his philosophy of clothes. The title means "the tailor re-tailored".
+
+N: 68
+U: 8
+T: Sidney, An Apology for Poetry
+Q: In Sidney's *A Defence of Poesy*, which is more useful, history or poetry?
+a) History is more useful than poetry
+b) Poetry is more useful than history, because it shows virtue rewarded and vice punished
+c) History encourages people to be wicked
+d) The two mean the same thing
+ANS: b
+EXP: The historian is tied to what happened, where the wicked often do well, while the poet can show what should be. Sidney does say that history may be an encouragement to wickedness, which makes option c tempting, but it does not answer the comparison.
+
+N: 69
+U: 4
+T: Bunyan, The Pilgrim's Progress
+Q: Which statement about Christian and Faithful at Vanity Fair in Bunyan's *The Pilgrim's Progress* is NOT true?
+a) Their clothes differ from those of the people at the fair
+b) They speak the language of the Bible
+c) They try every entertainment
+d) They refuse to look at the goods
+ANS: c
+EXP: The pilgrims stop their ears, look upwards and say that they buy only the truth. Their strange dress, speech and lack of interest cause the uproar that ends in Faithful's death.
+
+N: 70
+U: 3
+T: Malory, Morte d'Arthur
+Q: What does *Morte d'Arthur* mean?
+a) Arthur mortified
+b) Death of Arthur
+c) Castle of Arthur
+d) Burial of Arthur
+ANS: b
+EXP: The French title means "the death of Arthur", although Malory's book covers the king's whole reign and the Grail quest too.
+
+N: 71
+U: 3
+T: Forster, Aspects of the Novel
+Q: Read the assertion and the reason, both on E. M. Forster's view of the novel.
+Assertion (A): The secret lives of characters in novels are visible to us, while our own secret lives are invisible.
+Reason (R): Novels, even novels about wicked people, can comfort us and give us an illusion of clear sight and power.
+a) Both A and R are correct, and R explains A
+b) Both A and R are correct, but R does not explain A
+c) A is right, R is wrong
+d) A is wrong, R is right
+ANS: b
+EXP: Both ideas are Forster's in *Aspects of the Novel*. The comfort in R follows from the fact in A: we feel powerful because we can see into characters. So R is a result of A and not its explanation.
+
+P: (Passage summarised in our own words.) A short poem called "Dead Fox", spoken by "we". Two people walk a trail through sand dunes towards the ocean on a sunny day. Early on, one of them catches sight of a dead fox lying on the sloping side of a dune. Neither of them looks at it properly, and they act as if they know nothing about it. They climb the steep dune instead, look out at the sea and the meadow, and decide to keep their minds on the scenery. But a bad smell starts to come and go on the air. It spreads, grows stronger and mixes with the heat until nothing else matters. By the end the two of them have stopped talking.
+
+N: 72
+U: 2
+T: Unseen poem
+Q: In the poem "Dead Fox", who is meant by the opening "We"?
+a) A group
+b) Two persons
+c) The speaker and an imagined listener
+d) An unspecified crowd
+ANS: b
+EXP: The poem goes on to say "neither of us", and "neither" can be used only of two.
+
+N: 73
+U: 2
+T: Unseen poem
+Q: Where was the dead fox seen?
+a) At the end of the trail
+b) On the steep side of the dune
+c) On the sloping side of the dune
+d) In the swampy undergrowth
+ANS: c
+EXP: The fox lies on the slope near the start of the walk. The steep dune is the one the walkers climb to get the view, so option b mixes up two places.
+
+N: 74
+U: 2
+T: Unseen poem
+Q: How is the reaction to the dead fox best described?
+I. Evasive
+II. Angry
+III. Bizarre
+IV. Muted
+a) I and II
+b) II and III
+c) I and IV
+d) III and IV
+ANS: c
+EXP: The walkers look away and pretend not to know (evasive), and they say almost nothing about it (muted). There is no anger or odd behaviour in the poem.
+
+N: 75
+U: 2
+T: Unseen poem
+Q: Which sense overpowers the visitors and leaves them speechless at the close of the poem?
+a) Sight
+b) Touch
+c) Sound
+d) Smell
+ANS: d
+EXP: The walkers can choose not to look, but they cannot shut out the smell. The poem moves from the pleasant view to a stench that ends their talk.
+P: end

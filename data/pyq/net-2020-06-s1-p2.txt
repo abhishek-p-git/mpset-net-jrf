@@ -1,0 +1,1351 @@
+# id: net-2020-06-s1-p2
+# title: UGC NET English, June 2020, shift 1
+# exam: UGC NET
+# cycle: June 2020
+# short: June 2020 S1
+# paper: 2
+# held: 1 October 2020, first shift
+# sort: 2020.061
+# key: NTA final key as marked on EnglishFolio (questions 1-41); YCT solved paper hosted by Payyanur College (questions 42-100)
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2020-shift-1/
+# source2: https://payyanurcollege.ac.in/wp-content/uploads/2024/09/JUNE-2020-SHIFT-I.pdf
+# complete: yes
+// Questions 34-41 were read in both places and the answers agree. Questions 91-100 were also compared with notes.ugcnetenglish.in and agree.
+// The Lear and Oliver Twist lines (questions 96-100) were written from general knowledge of the works, not copied from the source page.
+
+N: 1
+U: 10
+T: Deduction and induction
+Q: Deduction differs from induction because it draws its conclusions from which of these?
+a) Verification
+b) Particular instances
+c) Applications
+d) General truths
+ANS: d
+EXP: Deduction moves from a general truth to a particular case. Induction goes the other way, from particular instances to a general statement, which is why option b is the trap.
+
+N: 2
+U: 9
+T: Critical theory journals
+Q: Which of these journals publishes only on critical theory?
+a) Salmagundi
+b) Diacritics
+c) Callaloo
+d) Grand Street
+ANS: b
+EXP: *Diacritics*, founded at Cornell University in 1971, is devoted to criticism and theory. *Callaloo* is a journal of African diaspora writing, and *Salmagundi* and *Grand Street* are general literary magazines.
+
+N: 3
+U: 9
+T: Post-structuralism
+Q: Which assumption best expresses the position of post-structuralism?
+a) Definite structures underlie empirical events
+b) Language is representational
+c) Apprehension of reality is a construct
+d) Knowledge runs on axiomatic procedures
+ANS: c
+EXP: Post-structuralists hold that we know reality only through language and discourse, so our grasp of it is constructed. Option a states the structuralist position that they question.
+
+N: 4
+U: 5
+T: Saussure, langue and parole
+Q: Which statement is correct about Saussure's analysis of language?
+a) *La langue* is the system of a language
+b) *Parole* is the study of language as a system at one point of time
+c) *La langue* is the particular instance of speech and writing
+d) *Parole* is the study of language over a period of time
+ANS: a
+EXP: *Langue* is the shared system of a language and *parole* is the individual act of speech. Options b and d describe synchronic and diachronic study, a different pair of terms.
+
+N: 5
+U: 9
+T: Jauss, reception theory
+Q: Which theorist particularly stresses the social and historical dimensions of the reception of a text?
+a) Wolfgang Iser
+b) Stanley Fish
+c) Hans Robert Jauss
+d) Pierre Bourdieu
+ANS: c
+EXP: Jauss studies how the "horizon of expectations" of readers changes through history. Iser, his colleague at Konstanz, looks instead at the individual act of reading and the gaps in the text.
+
+N: 6
+U: 2
+T: Metaphysical poets
+Q: Which set is made up of Metaphysical poets?
+a) Dryden, Herbert, Pope
+b) Vaughan, Dryden, Donne
+c) Donne, Vaughan, Marvell
+d) Johnson, Eliot, Grierson
+ANS: c
+EXP: Donne, Vaughan and Marvell are all grouped as Metaphysical poets. Option d lists the critics who named, attacked or revived the group: Johnson, Eliot and Grierson.
+
+N: 7
+U: 8
+T: Aristotle, Poetics
+Q: Which statement about Aristotle's *Poetics* is true? The value of poetry comes from:
+a) integrating rhetoric and mimesis
+b) focusing on both rhetoric and mimesis
+c) preferring rhetoric to mimesis
+d) focusing on mimesis rather than rhetoric
+ANS: d
+EXP: In the *Poetics* the poet is a maker of imitations, above all of action, and mimesis is what defines poetry. Aristotle treats persuasion separately in the *Rhetoric*.
+
+N: 8
+U: 8
+T: Johnson, Life of Milton
+Q: Who said of blank verse, quoting an unnamed critic, that it is "verse only to the eye"?
+a) John Dryden
+b) Alexander Pope
+c) Samuel Taylor Coleridge
+d) Samuel Johnson
+ANS: d
+EXP: Johnson quotes the remark of an "ingenious critic" in his "Life of Milton", where he doubts that English verse can do without rhyme, though he would not wish Milton to have been a rhymer.
+
+N: 9
+U: 8
+T: Sidney, An Apology for Poetry
+Q: According to Sir Philip Sidney, poetry is of three kinds. Which are they?
+a) Religious, dramatic, romantic
+b) Classical, romantic, neo-classical
+c) Philosophical, imaginative, narrative
+d) Religious, philosophical, imaginative
+ANS: d
+EXP: Sidney names divine poets such as David and Solomon, philosophical poets such as Lucretius, and the "right poets" who invent freely. The third, imaginative kind is the one he defends.
+
+N: 10
+U: 9
+T: Bloom, The Anxiety of Influence
+Q: How does Harold Bloom define "clinamen" in *The Anxiety of Influence*?
+a) Poetic hyperbole
+b) Poetic misprision
+c) Poetic sublime
+d) Poetic supplement
+ANS: b
+EXP: Clinamen, the first of Bloom's six revisionary ratios, is poetic misreading or misprision: the later poet swerves away from the earlier one. The word comes from Lucretius, who used it for the swerve of atoms.
+
+N: 11
+U: 7
+T: Robertson, glocalization
+Q: Who popularised the term "glocalization"?
+a) Ronald Robertson
+b) Francis Fukuyama
+c) John Urry
+d) John Tomlinson
+ANS: a
+EXP: The sociologist Roland Robertson (the paper prints Ronald) used the word in the 1990s for the way the global and the local shape each other. John Urry is known for *The Tourist Gaze*, and Tomlinson for work on cultural imperialism.
+
+N: 12
+U: 7
+T: McLuhan, Understanding Media
+Q: Who coined the dictum "the medium is the message"?
+a) Raymond Williams
+b) Erving Goffman
+c) Marshall McLuhan
+d) John Fiske
+ANS: c
+EXP: McLuhan's phrase, from *Understanding Media* (1964), says that a medium changes society by its form, whatever content it carries. Raymond Williams criticised this as technological determinism.
+
+N: 13
+U: 9
+T: Voloshinov, multi-accentuality
+Q: Who presented the concept of the "multi-accentuality" of the sign?
+a) Roland Barthes
+b) Stuart Hall
+c) Jacques Derrida
+d) Valentin Voloshinov
+ANS: d
+EXP: In *Marxism and the Philosophy of Language* (1929) Voloshinov argues that different classes give the same sign different accents, so the sign is an arena of class struggle. Stuart Hall later borrowed the idea, which makes him the tempting choice.
+
+N: 14
+U: 6
+T: Rammohan Roy, letter of 1823
+Q: To which British authority did Rammohan Roy address his letter of 11 December 1823, which urged Western education?
+a) Lord Amherst
+b) Lord Minto
+c) Lord Macaulay
+d) Lord Bentick
+ANS: a
+EXP: Roy wrote to Lord Amherst, then Governor-General, to oppose the plan for a Sanskrit College and to ask for teaching in mathematics, natural philosophy and other useful sciences. Bentinck and Macaulay belong to the decisions of 1835.
+
+N: 15
+U: 6
+T: Cornwallis, Anglicising policy
+Q: Which administrator, as recorded by Sir Thomas Munro, wanted to make everything as English as possible?
+a) Lord Bentick
+b) Lord Hastings
+c) Lord Cornwallis
+d) Lord Wellesley
+ANS: c
+EXP: Munro was describing Cornwallis, who reorganised the administration on English lines and kept Indians out of the higher posts. Warren Hastings, by contrast, is linked with the Orientalist policy.
+
+N: 16
+U: 6
+T: CIEFL, Hyderabad
+Q: Who was the first Director of the Central Institute of English and Foreign Languages, Hyderabad?
+a) Prof. V.K. Gokak
+b) Prof. C.D. Narasimhaiah
+c) Prof. C.J. Daswani
+d) Prof. K.R.S. Iyengar
+ANS: a
+EXP: V. K. Gokak, the Kannada writer and scholar of English, was the first Director. The institute was set up in 1958 as the Central Institute of English and is now the English and Foreign Languages University (EFLU).
+
+N: 17
+U: 5
+T: Paralanguage
+Q: Which of these best explains "paralanguage"?
+a) Ways in which people mask their meaning with words
+b) Ways in which people show meaning other than through words
+c) Ways in which words carry meanings the speaker did not intend
+d) Ways in which silence communicates wrong meanings
+ANS: b
+EXP: Paralanguage is what goes with the words, such as tone, pitch, loudness and pauses, and in wider use gesture and expression. It adds meaning without being verbal content.
+
+N: 18
+U: 1
+T: Shakespeare, Hamlet
+Q: Which two oppositions does Hamlet's "To be or not to be" best evoke?
+1. Life and death
+2. Action and emotion
+3. Affirmation and confirmation
+4. Doing and abstaining from doing
+a) 1 and 4 only
+b) 2 and 4 only
+c) 3 and 1 only
+d) 4 and 3 only
+ANS: a
+EXP: The speech weighs living against dying, and also bearing troubles against taking arms against them. Affirmation and confirmation are not opposites at all, which rules out options c and d.
+
+N: 19
+U: 5
+T: Chomsky, competence and performance
+Q: Which linguist proposed the terms "competence" and "performance"?
+a) Noah Webster
+b) Steven Pinker
+c) Roman Jakobson
+d) Noam Chomsky
+ANS: d
+EXP: Chomsky separates a speaker's knowledge of the language (competence) from its actual use (performance) in *Aspects of the Theory of Syntax* (1965). The pair is close to Saussure's langue and parole, but competence is in the mind of the speaker.
+
+N: 20
+U: 9
+T: Semiotics
+Q: Which statement defines the scope of semiotics?
+a) It studies the sound systems of a language
+b) It is a study of sign systems
+c) It studies human sign systems only
+d) It studies non-human sign systems only
+ANS: b
+EXP: Semiotics is the general study of signs and sign systems of every kind, from language to dress to traffic lights. The word "only" makes options c and d too narrow, and option a describes phonology.
+
+N: 21
+U: 4
+T: Hobbes, Leviathan
+Q: According to Thomas Hobbes in *Leviathan*, which is the only "science" that God has so far bestowed on mankind?
+a) Astronomy
+b) Architecture
+c) Occult sciences
+d) Geometry
+ANS: d
+EXP: Hobbes admired geometry because it begins with settled definitions, and he tried to build his political argument in *Leviathan* (1651) in the same way.
+
+N: 22
+U: 4
+T: Hazlitt on Coleridge
+Q: Which poet was, for William Hazlitt, the only person he ever knew who answered to the idea of a man of genius?
+a) Coleridge
+b) Wordsworth
+c) Byron
+d) Shelley
+ANS: a
+EXP: Hazlitt says this of Coleridge in *Lectures on the English Poets*. He describes their first meeting in the essay "My First Acquaintance with Poets".
+
+N: 23
+U: 8
+T: Wilde, The Decay of Lying
+Q: Which essay holds that, as a method, realism is a complete failure?
+a) Virginia Woolf, "The Mark on the Wall"
+b) Oscar Wilde, "The Decay of Lying"
+c) D. H. Lawrence, "Why the Novel Matters"
+d) Mary McCarthy, "My Confession"
+ANS: b
+EXP: In Wilde's dialogue "The Decay of Lying" Vivian attacks realism and claims that life imitates art far more than art imitates life.
+
+N: 24
+U: 3
+T: Nabokov, Pale Fire
+Q: Which novel is built as a 999-line poem with a Foreword before it and a Commentary and Index after it?
+a) *Ragtime*
+b) *Pale Fire*
+c) *The Inner Side of the Wind*
+d) *Hourglass*
+ANS: b
+EXP: In Nabokov's *Pale Fire* (1962) the poem is by the invented poet John Shade, and the mad editor Charles Kinbote tells his own story in the notes.
+
+N: 25
+U: 3
+T: Barthelme, Snow White
+Q: Which novel includes a questionnaire with Yes/No answers that asks the reader whether they like the story so far?
+a) *Mantissa* by John Fowles
+b) *Waterland* by Graham Swift
+c) *Snow White* by Donald Barthelme
+d) *If on a Winter's Night a Traveller* by Italo Calvino
+ANS: c
+EXP: Barthelme's *Snow White* (1967) breaks off for a questionnaire to the reader, a standard example of metafiction. Calvino's novel also addresses the reader, but it does so through a second-person story.
+
+N: 26
+U: 3
+T: Dostoevsky, The Brothers Karamazov
+Q: What is the subject of Ivan's controversial essay in *The Brothers Karamazov*?
+a) Transubstantiation
+b) The evils of clergy
+c) The Eucharist
+d) Ecclesiastical courts
+ANS: d
+EXP: Ivan's article is about the ecclesiastical courts and whether the Church should absorb the State. The company discusses it in Father Zosima's cell early in the novel.
+
+N: 27
+U: 3
+T: Conan Doyle, The Musgrave Ritual
+Q: Which Sherlock Holmes story refers to a significant event in English history?
+a) "The Musgrove Ritual"
+b) "The Speckled Band"
+c) "The Solitary Cyclist"
+d) "The Red-Headed League"
+ANS: a
+EXP: In "The Musgrave Ritual" (misspelt in the paper) the old family catechism leads to the lost crown of Charles I, so the story looks back to the Civil War and the king's execution.
+
+N: 28
+U: 3
+T: Dickens, Bleak House
+Q: Harold Skimpole is a character in which novel?
+a) *Bleak House*
+b) *Dombey and Son*
+c) *Great Expectations*
+d) *Oliver Twist*
+ANS: a
+EXP: Skimpole is the charming parasite in *Bleak House* who calls himself a mere child about money. Dickens drew him partly from the essayist Leigh Hunt.
+
+N: 29
+U: 3
+T: Byron, A Fragment
+Q: Who wrote "A Fragment" (1819), one of the earliest vampire stories in English?
+a) P. B. Shelley
+b) Lord Byron
+c) Bram Stoker
+d) Mary Shelley
+ANS: b
+EXP: Byron began the story at the Villa Diodati in 1816, in the same contest that led to *Frankenstein*, and it was printed with *Mazeppa* in 1819. John Polidori built "The Vampyre" on it.
+
+N: 30
+U: 3
+T: Chaman Nahal, Azadi
+Q: Lala Kanshi Ram is a character in which novel?
+a) Arun Joshi's *The Apprentice*
+b) Chaman Nahal's *Azadi*
+c) Anita Desai's *Fire on the Mountain*
+d) Kamala Markandaya's *A Handful of Rice*
+ANS: b
+EXP: Lala Kanshi Ram is the grain merchant of Sialkot whose family is uprooted by Partition in *Azadi* (1975), which won the Sahitya Akademi Award.
+
+N: 31
+U: 2
+T: Larkin, Deceptions
+Q: Which poem by Philip Larkin deals with the trauma of a rape victim, and opens with the speaker saying that even from so far away he can taste her grief?
+a) "Deceptions"
+b) "Faith Healing"
+c) "Sad Steps"
+d) "Wild Oats"
+ANS: a
+EXP: "Deceptions", from *The Less Deceived*, responds to a Victorian girl's account recorded by Henry Mayhew. The title of the volume comes from the poem's ending.
+
+N: 32
+U: 2
+T: Heaney, Strange Fruit
+Q: In which of his bog poems does Seamus Heaney describe the "perishable treasure" of a body and call it "Murdered, forgotten, nameless, terrible"?
+a) "Bog Queen"
+b) "Grauballe Man"
+c) "Punishment"
+d) "Strange Fruit"
+ANS: d
+EXP: "Strange Fruit", from *North* (1975), looks at the preserved head of a girl. "Punishment" is about the Windeby girl and links her with women shamed during the Troubles.
+
+N: 33
+U: 2
+T: Milton, Paradise Lost
+Q: Which book of *Paradise Lost* contains the speech rhythms of the marital quarrel between Adam and Eve?
+a) Book 4
+b) Book 6
+c) Book 7
+d) Book 9
+ANS: d
+EXP: Book 9 holds their dispute about working apart, the Fall, and the bitter mutual blame with which the book ends. Book 4 shows the pair in innocence.
+
+N: 34
+U: 2
+T: Byron, Mazeppa
+Q: Who wrote *Mazeppa*, a long narrative poem about a seventeenth-century Ukrainian military leader?
+a) William Cowper
+b) Lord Byron
+c) P. B. Shelley
+d) S. T. Coleridge
+ANS: b
+EXP: Byron's *Mazeppa* (1819) tells how the young Mazeppa was tied to a wild horse as punishment for a love affair.
+
+N: 35
+U: 1
+T: Pinter, comedy of menace
+Q: Which statement about the plays of Harold Pinter is true?
+a) Menace is in the air and leads to bloody violence
+b) Menace is in the air and is realised through the female characters
+c) Menace is in the air but is never pinned down or explained
+d) Menace is in the air and anarchy follows in a systematic manner
+ANS: c
+EXP: Pinter's early plays are called "comedy of menace" because the threat is felt but its source stays unexplained, as with Goldberg and McCann in *The Birthday Party*.
+
+N: 36
+U: 1
+T: Marlowe, Doctor Faustus
+Q: To which mythological figure is Faustus compared in the Prologue of *Doctor Faustus*?
+a) Perseus
+b) Theseus
+c) Icarus
+d) Achilles
+ANS: c
+EXP: The Chorus says that "his waxen wings did mount above his reach", an image of Icarus, whose wings melted when he flew too near the sun. It announces the theme of overreaching.
+
+N: 37
+U: 1
+T: Beckett, Waiting for Godot
+Q: In Beckett's *Waiting for Godot*, who speaks the words "Astride of a grave and a difficult birth"?
+a) Estragon
+b) Lucky
+c) Vladimir
+d) Pozzo
+ANS: c
+EXP: Vladimir says this near the end of Act II as he watches Estragon sleep. He is echoing Pozzo, who has just said that women give birth astride of a grave, so Pozzo is the trap.
+
+N: 38
+U: 1
+T: Congreve, The Way of the World
+Q: Which pair names the major themes of Congreve's *The Way of the World*?
+a) Jealousy and revenge
+b) Love and intrigue
+c) Intrigue and death
+d) Love and loyalty
+ANS: b
+EXP: The play (1700) turns on Mirabell's love for Millamant and the plots over her fortune, which Lady Wishfort controls. It is a comedy of manners, so death has no place in it.
+
+N: 39
+U: 1
+T: Pinter, The Birthday Party
+Q: Which game do the characters play in Act II of Pinter's *The Birthday Party*?
+a) Chess
+b) Cards
+c) Blind man's buff
+d) Musical chairs
+ANS: c
+EXP: During the party Stanley is blindfolded in a game of blind man's buff, his glasses are broken and he attacks Meg. The game turns his helplessness into a stage picture.
+
+N: 40
+U: 1
+T: Webster, The Duchess of Malfi
+Q: What is *The Duchess of Malfi* based on?
+a) A French romance
+b) An Italian novella
+c) A German fable
+d) A Scottish chronicle
+ANS: b
+EXP: The story comes from a novella by Matteo Bandello. Webster knew it through William Painter's *The Palace of Pleasure*, which used Belleforest's French version, and that is why option a tempts.
+
+N: 41
+U: 10
+T: MLA Handbook, 8th edition
+Q: Which two of these entries strictly follow the eighth edition of the MLA Handbook?
+1. Nunberg, Geoffrey, editor. *The Future of the Book*. U of California P, 1996.
+2. Puig, Manuel. *Kiss of the Spider Woman*. Trans. Thomas Colchie, London: Vintage, 1991.
+3. Nunberg, Geoffrey, ed. *The Future of the Book*. Berkeley: U of California P, 1996.
+4. Puig, Manuel, *Kiss of the Spider Woman*. Translated by Thomas Colchie, Vintage Books, 1991.
+a) 1 and 2 only
+b) 1 and 3 only
+c) 1 and 4 only
+d) 2 and 3 only
+ANS: c
+EXP: The eighth edition (2016) spells out "editor" and "translated by" and drops the city of publication. Entries 2 and 3 use the older "Trans.", "ed." and the city names London and Berkeley.
+
+N: 42
+U: 10
+T: Hypothesis
+Q: Which two statements describe a research hypothesis?
+1. A proposition that is always true
+2. A provisional explanation of something
+3. A theory that evidence will disprove
+4. A statement assumed to be true for the sake of argument
+a) 1 and 2 only
+b) 2 and 3 only
+c) 2 and 4 only
+d) 1 and 3 only
+ANS: c
+EXP: A hypothesis is a tentative explanation, taken as true for the time being so that it can be tested. It is neither always true nor bound to be disproved.
+
+N: 43
+U: 10
+T: Plagiarism
+Q: Which two practices must a writer follow to avoid plagiarism?
+1. Subjectivity
+2. Acknowledgement
+3. Citation
+4. Interpretation
+a) 1 and 2 only
+b) 1 and 3 only
+c) 3 and 4 only
+d) 2 and 3 only
+ANS: d
+EXP: Plagiarism is the use of another person's words or ideas without credit, so acknowledging and citing the source is the remedy. Interpreting a source in your own way still needs a citation.
+
+N: 44
+U: 9
+T: Feminism, key texts
+Q: Which two of these texts are linked to literary feminism?
+1. *A Small Place*
+2. *The Yellow Wallpaper*
+3. *Emma*
+4. *A Room of One's Own*
+a) 1 and 4 only
+b) 3 and 4 only
+c) 2 and 4 only
+d) 1 and 3 only
+ANS: c
+EXP: Charlotte Perkins Gilman's story (1892) and Virginia Woolf's essay (1929) are founding feminist texts. *A Small Place* is Jamaica Kincaid's attack on colonialism and tourism in Antigua.
+
+N: 45
+U: 9
+T: Irigaray and Cixous, écriture féminine
+Q: Which two theorists proposed a separate realm of female experience, captured in a style of writing different from men's?
+1. Elaine Showalter
+2. Luce Irigaray
+3. Kate Millett
+4. Simone de Beauvoir
+5. Hélène Cixous
+a) 1, 3 and 4 only
+b) 2 and 4 only
+c) 3, 4 and 5 only
+d) 2 and 5 only
+ANS: d
+EXP: Cixous's *écriture féminine* and Irigaray's "womanspeak" (*parler femme*) tie a different style to female experience. Showalter and Millett belong to Anglo-American feminism, and Beauvoir rejected the idea of a female essence.
+
+N: 46
+U: 9
+T: Structuralism
+Q: Which statements correctly describe the basic assumptions of Structuralism?
+1. It is concerned with signs and signification.
+2. It considers only verbal conventions and codes.
+3. It began with the works of Jacques Derrida.
+4. It challenges the belief that literature reflects a given reality.
+5. All signs are arbitrary, yet we cannot understand reality without them.
+a) 1, 3 and 5 only
+b) 1, 4 and 5 only
+c) 1, 2 and 3 only
+d) 1, 2 and 5 only
+ANS: b
+EXP: Structuralism starts from Saussure's theory of the arbitrary sign and covers all codes, such as food, dress and myth, and so statement 2 is wrong. Derrida is the thinker who took it apart, not its founder.
+
+N: 47
+U: 8
+T: Russian Formalism
+Q: Which two terms are associated with formalist criticism?
+1. aura
+2. actant
+3. narratee
+4. defamiliarization
+5. foregrounding
+a) 1 and 3 only
+b) 2 and 4 only
+c) 2 and 3 only
+d) 4 and 5 only
+ANS: d
+EXP: Defamiliarization is Shklovsky's term and foregrounding comes from the Prague School, chiefly Mukařovský. Aura is Walter Benjamin's word, actant is Greimas's and narratee is a term of narratology.
+
+N: 48
+U: 8
+T: Rhyme, debate on
+Q: Which two figures believed that rhyme is not an integral part of poetry?
+1. Wordsworth
+2. Horace
+3. Samuel Daniel
+4. Philip Sidney
+a) 1 and 3 only
+b) 2 and 4 only
+c) 1 and 4 only
+d) 4 and 3 only
+ANS: b
+EXP: Sidney says that it is not rhyming and versing that makes a poet, and Horace wrote and taught an unrhymed classical art. Samuel Daniel is the clear wrong choice, because he wrote *A Defence of Rhyme*. Check: this key is disputed, since Wordsworth too treats metre and rhyme as something added to poetry, not its essence.
+
+N: 49
+U: 8
+T: T. S. Eliot, The Metaphysical Poets
+Q: Which two French masters does T. S. Eliot contrast with Dryden and Milton in "The Metaphysical Poets"?
+1. François Villon
+2. Jean Racine
+3. Charles Baudelaire
+4. Arthur Rimbaud
+a) 1 and 3 only
+b) 1 and 4 only
+c) 2 and 3 only
+d) 2 and 4 only
+ANS: c
+EXP: Eliot says that Milton and Dryden lack a certain curiosity about the soul which Racine and Baudelaire have. The essay (1921) is also the source of "dissociation of sensibility".
+
+N: 50
+U: 7
+T: Bourdieu
+Q: Which two terms are linked specifically to Pierre Bourdieu?
+1. habitus
+2. consciousness
+3. desire
+4. distinction
+a) 1 and 3 only
+b) 1 and 4 only
+c) 2 and 4 only
+d) 3 and 4 only
+ANS: b
+EXP: Habitus is the set of dispositions that we take in from our class and upbringing. *Distinction* (1979) is Bourdieu's study of how taste marks and keeps up social class.
+
+N: 51
+U: 6
+T: Macaulay, Minute of 1835
+Q: Which two things did Macaulay's Minute of 1835 seek to do?
+1. Promote European literature and science among the natives of India.
+2. Give knowledge of English literature and science through translated texts.
+3. Encourage branches of native learning through more useful studies.
+4. Stop spending on oriental publications and use the funds only for English education.
+a) 1 and 4 only
+b) 2 and 4 only
+c) 1 and 3 only
+d) 2 and 3 only
+ANS: a
+EXP: Macaulay wanted the money moved from Arabic and Sanskrit books and colleges to English education in European literature and science. English was to be the medium, so the idea of translated texts in statement 2 is not his plan.
+
+N: 52
+U: 5
+T: Metalanguage
+Q: Which two statements apply to metalanguage?
+1. It is a technical language that describes the properties of language.
+2. It is known as a "first-order" language.
+3. It is a second-order language that replaces first-order language with metaphors.
+4. It is a second-order language.
+a) 1 and 2 only
+b) 3 and 4 only
+c) 1 and 4 only
+d) 2 and 3 only
+ANS: c
+EXP: A metalanguage is language about language, for example the terms noun and clause in grammar. The language it describes is the first-order or object language.
+
+N: 53
+U: 5
+T: Structural ambiguity
+Q: Which two statements can be accepted about the sentence "Hari wrote a poem on the mountains"?
+1. It is an example of lexical ambiguity.
+2. It is an example of structural ambiguity.
+3. It involves two deep structures.
+4. It involves two surface structures.
+a) 1 and 2 only
+b) 2 and 3 only
+c) 2 and 4 only
+d) 3 and 4 only
+ANS: b
+EXP: The poem may be about the mountains, or the writing may have taken place on the mountains. One surface structure therefore carries two deep structures, which is structural ambiguity.
+
+N: 54
+U: 4
+T: Pepys, Diary
+Q: Which two events are described in the *Diary* of Samuel Pepys?
+1. The Plague in London
+2. The Great Fire of London
+3. The War of Spanish Succession
+4. The Essex Rebellion
+a) 1 and 2 only
+b) 1 and 3 only
+c) 2 and 3 only
+d) 2 and 4 only
+ANS: a
+EXP: Pepys kept his diary from 1660 to 1669, so it covers the Plague of 1665 and the Fire of 1666. The Essex Rebellion was in 1601 and the War of the Spanish Succession began in 1701.
+
+N: 55
+U: 4
+T: Periodical essay, origins
+Q: Which two writers inspired the rise of the periodical essay?
+1. Robert Burton
+2. François Rabelais
+3. Francis Bacon
+4. Michel de Montaigne
+a) 3 and 1 only
+b) 1 and 2 only
+c) 3 and 4 only
+d) 2 and 4 only
+ANS: c
+EXP: Montaigne created the personal essay and Bacon brought the form into English. Addison and Steele later adapted it for the daily paper.
+
+N: 56
+U: 8
+T: Pater, Style
+Q: Which two works does Walter Pater name as examples of "great art" in his essay "Style"?
+1. *Iliad*
+2. *The Divine Comedy*
+3. *Les Misérables*
+4. *Faust*
+a) 1 and 2 only
+b) 1 and 4 only
+c) 2 and 3 only
+d) 2 and 4 only
+ANS: c
+EXP: At the end of "Style" Pater separates good art, which depends on form, from great art, which also depends on the greatness of its matter. His examples include *The Divine Comedy*, *Paradise Lost*, *Les Misérables* and the English Bible.
+
+N: 57
+U: 4
+T: Thoreau, Civil Disobedience
+Q: According to Thoreau's "Civil Disobedience", which two things did he learn from his night in jail?
+1. The State is ultimately weak.
+2. Captivity inspires courage.
+3. Neighbours are friends only in good times.
+4. Captivity brings wisdom about human affairs.
+a) 1 and 2 only
+b) 1 and 3 only
+c) 1 and 4 only
+d) 3 and 4 only
+ANS: b
+EXP: Thoreau says that he saw the State was half-witted and timid and lost his remaining respect for it. He also saw that the friendship of his neighbours was for summer weather only.
+
+N: 58
+U: 4
+T: De Quincey, The English Mail-Coach
+Q: Which two are section titles in De Quincey's "The English Mail-Coach"?
+1. The Glory of Mobility
+2. The Vision of Sudden Death
+3. The Glory of Motion
+4. The Vision of Unexpected Truth
+a) 1 and 2 only
+b) 1 and 4 only
+c) 2 and 3 only
+d) 2 and 4 only
+ANS: c
+EXP: The essay (1849) has the sections "The Glory of Motion" and "The Vision of Sudden Death", and ends with a "Dream-Fugue" on the theme of sudden death.
+
+N: 59
+U: 3
+T: Novelists on the novel
+Q: Which two books explore the art of the novel and were written by novelists?
+1. *The Brief Compass*
+2. *The Naive and the Sentimental Novelist*
+3. *The Visionary Company*
+4. *Testaments Betrayed*
+a) 1 and 2 only
+b) 1 and 3 only
+c) 2 and 3 only
+d) 2 and 4 only
+ANS: d
+EXP: Orhan Pamuk wrote *The Naive and the Sentimental Novelist* and Milan Kundera wrote *Testaments Betrayed*. *The Visionary Company* is Harold Bloom's study of the Romantic poets.
+
+N: 60
+U: 3
+T: Burgess, novels on writers
+Q: Anthony Burgess wrote novels about the lives of which two writers?
+1. Milton
+2. Marlowe
+3. Shelley
+4. Keats
+a) 1 and 2 only
+b) 1 and 4 only
+c) 2 and 3 only
+d) 2 and 4 only
+ANS: d
+EXP: *A Dead Man in Deptford* (1993) is about Marlowe and *ABBA ABBA* (1977) is about the last months of Keats in Rome. Burgess also wrote *Nothing Like the Sun* on Shakespeare.
+
+N: 61
+U: 2
+T: Marvell, To His Coy Mistress
+Q: Which two rivers does Marvell mention near the start of "To His Coy Mistress"?
+1. The Ganges
+2. The Thames
+3. The Humber
+4. The Jhelum
+a) 1 and 4 only
+b) 1 and 2 only
+c) 1 and 3 only
+d) 2 and 3 only
+ANS: c
+EXP: The lady would look for rubies by the Ganges while the speaker complained by the Humber. The Humber runs past Hull, Marvell's home town.
+
+N: 62
+U: 2
+T: Dramatic monologue
+Q: Which two of these poems are dramatic monologues?
+1. Tennyson, "Ulysses"
+2. Larkin, "Church Going"
+3. Carol Ann Duffy, "Medusa"
+4. Katherine Philips, "A Married State"
+a) 1 and 4 only
+b) 2 and 3 only
+c) 3 and 4 only
+d) 1 and 3 only
+ANS: d
+EXP: In "Ulysses" and "Medusa" the speaker is a figure clearly separate from the poet. "Church Going" is a personal lyric in a voice close to Larkin's own.
+
+N: 63
+U: 2
+T: Robert Browning, poems
+Q: Which two poems are by Robert Browning?
+1. "Locksley Hall"
+2. "The Pied Piper of Hamelin"
+3. "The Lady of Shalott"
+4. "Two in the Campagna"
+a) 1 and 4 only
+b) 2 and 3 only
+c) 1 and 3 only
+d) 2 and 4 only
+ANS: d
+EXP: "The Pied Piper of Hamelin" and "Two in the Campagna" are Browning's. "Locksley Hall" and "The Lady of Shalott" are by Tennyson.
+
+N: 64
+U: 1
+T: Brecht and Bronnen, Epic Theatre
+Q: Which two dramatists are associated with Epic Theatre?
+1. Fernando Arrabal
+2. Bertolt Brecht
+3. Arnolt Bronnen
+4. James Saunders
+a) 1 and 2 only
+b) 2 and 3 only
+c) 1 and 4 only
+d) 2 and 4 only
+ANS: b
+EXP: Brecht developed Epic Theatre in Germany in the 1920s, when Bronnen was one of his associates. Arrabal and Saunders are usually discussed with the Theatre of the Absurd.
+
+N: 65
+U: 1
+T: Shakespeare, Hamlet and Milton, Il Penseroso
+Q: Which two characters or speakers show the studious abstraction of the scholar?
+1. Shylock
+2. Hamlet
+3. Il Penseroso
+4. Mosca
+a) 1 and 4 only
+b) 2 and 3 only
+c) 3 and 4 only
+d) 1 and 3 only
+ANS: b
+EXP: Hamlet is a student from Wittenberg given to reflection, and the speaker of Milton's "Il Penseroso" loves study by midnight lamp. Shylock is a moneylender and Mosca is the scheming servant in Jonson's *Volpone*.
+
+N: 66
+U: 9
+T: Theory, terms and theorists
+Q: Match the terms in List I with the theorists in List II.
+| A. arche-écriture | I. Julia Kristeva |
+| B. cyborg | II. Donna Haraway |
+| C. genotext | III. Friedrich Schleiermacher |
+| D. hermeneutic circle | IV. Jacques Derrida |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-II, C-IV, D-I
+d) A-IV, B-I, C-II, D-III
+ANS: a
+EXP: Arche-writing is from Derrida's *Of Grammatology*, the cyborg from Haraway's "A Cyborg Manifesto", genotext (with phenotext) from Kristeva, and the hermeneutic circle from Schleiermacher.
+
+N: 67
+U: 9
+T: Theory, terms and theorists
+Q: Match the terms in List I with the theorists in List II.
+| A. Superreader | I. Michel Foucault |
+| B. Biopower | II. Mikhail Bakhtin |
+| C. Bricolage | III. Michael Riffaterre |
+| D. Chronotope | IV. Claude Lévi-Strauss |
+a) A-III, B-II, C-IV, D-I
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-I, C-III, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: Riffaterre's superreader is the sum of readers' responses, biopower is Foucault's term for control over life, bricolage is from Lévi-Strauss's *The Savage Mind*, and the chronotope is Bakhtin's term for time-space in the novel.
+
+N: 68
+U: 8
+T: Critics and their texts
+Q: Match the critics in List I with their texts in List II.
+| A. Horace | I. *A Defence of Rhyme* |
+| B. John Dryden | II. *Timber: or, Discoveries* |
+| C. Samuel Daniel | III. *Ars Poetica* |
+| D. Ben Jonson | IV. *Of Dramatic Poesy* |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: c
+EXP: Daniel's *A Defence of Rhyme* (1603) answered Campion, and Jonson's *Timber* is a commonplace book printed after his death. The last two pairs decide between options b and c.
+
+N: 69
+U: 7
+T: Cultural Studies, authors and texts
+Q: Match the authors in List I with their texts in List II.
+| A. Michel de Certeau | I. *Distinction* |
+| B. John Fiske | II. *Reading the Romance* |
+| C. Pierre Bourdieu | III. *Understanding Popular Culture* |
+| D. Janice Radway | IV. *The Practice of Everyday Life* |
+a) A-IV, B-I, C-II, D-III
+b) B-III, C-IV, D-I, A-II
+c) A-IV, B-III, C-I, D-II
+d) B-III, C-I, D-IV, A-II
+ANS: c
+EXP: De Certeau writes of the tactics of ordinary people in *The Practice of Everyday Life*, and Radway studies women readers of romance novels. Fiske's *Understanding Popular Culture* came out in 1989.
+
+N: 70
+U: 5
+T: Linguists and their concepts
+Q: Match the linguists in List I with their concepts in List II.
+| A. Paul Grice | I. language death |
+| B. Edward Sapir | II. linguistic signs |
+| C. Ferdinand de Saussure | III. linguistic relativity |
+| D. Nancy Dorian | IV. cooperative principle |
+a) A-I, B-III, C-II, D-IV
+b) A-IV, B-III, C-II, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: b
+EXP: Grice's cooperative principle has four maxims, Sapir (with Whorf) gives linguistic relativity, and Dorian studied the dying Gaelic of East Sutherland in *Language Death* (1981).
+
+N: 71
+U: 5
+T: Loan words from Indian languages
+Q: Match the borrowed English words in List I with their source languages in List II.
+| A. Mongoose | I. Tamil |
+| B. Loot | II. Malayalam |
+| C. Curry | III. Hindi/Urdu |
+| D. Betel | IV. Marathi |
+a) A-IV, B-III, C-I, D-II
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-III, C-IV, D-I
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: Mongoose is from Marathi *mangus*, loot from Hindi *lut*, curry from Tamil *kari*, and betel from Malayalam *vettila*, which reached English through Portuguese.
+
+N: 72
+U: 4
+T: Essayists and their essays
+Q: Match the essayists in List I with their essays in List II.
+| A. George Orwell | I. "On the Artificial Comedy of the Last Century" |
+| B. Michel de Montaigne | II. "Why I Write" |
+| C. Charles Lamb | III. "A Modest Proposal" |
+| D. Jonathan Swift | IV. "On the Cannibals" |
+// Option a is printed with III twice in the copy we read.
+a) A-III, B-IV, C-III, D-I
+b) A-II, B-IV, C-I, D-III
+c) A-IV, B-III, C-II, D-I
+d) A-II, B-III, C-I, D-IV
+ANS: b
+EXP: Lamb's essay defends Restoration comedy as a world outside ordinary morals. Swift's "A Modest Proposal" (1729) is the satire that suggests eating the children of the Irish poor.
+
+N: 73
+U: 3
+T: Novels with one-letter titles
+Q: Match the authors in List I with their novels in List II.
+| A. Thomas Pynchon | I. *G.* |
+| B. Howard Jacobson | II. *V.* |
+| C. Anthony Burgess | III. *J* |
+| D. John Berger | IV. *M/F* |
+a) A-III, B-IV, C-I, D-II
+b) A-II, B-III, C-IV, D-I
+c) A-II, B-III, C-I, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: b
+EXP: *V.* (1963) was Pynchon's first novel, and *G.* won John Berger the Booker Prize in 1972. *J* (2014) is Jacobson's dystopia and *M/F* (1971) is Burgess's riddle novel.
+
+N: 74
+U: 2
+T: Yeats, lines and poems
+Q: Match the phrases in List I with the poems by W. B. Yeats in List II.
+| A. "Monuments of unageing intellect" | I. "Leda and the Swan" |
+| B. "the foul rag-and-bone shop of the heart" | II. "Adam's Curse" |
+| C. "mastered by the brute blood of the air" | III. "Sailing to Byzantium" |
+| D. "weary-hearted as that hollow moon" | IV. "The Circus Animals' Desertion" |
+a) A-III, B-IV, C-II, D-I
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: The "brute blood of the air" is Zeus as the swan in "Leda and the Swan", and the hollow moon closes "Adam's Curse", an early poem on the labour behind beauty and verse.
+
+N: 75
+U: 2
+T: Romantic poets and works
+Q: Match the poets in List I with their works in List II.
+| A. John Keats | I. *Alastor* |
+| B. William Wordsworth | II. *Songs of Experience* |
+| C. P. B. Shelley | III. *Lamia* |
+| D. William Blake | IV. *The Excursion* |
+a) A-III, B-I, C-IV, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-I, B-IV, C-III, D-II
+d) A-IV, B-II, C-I, D-III
+ANS: b
+EXP: Wordsworth's *The Excursion* (1814) was the only part of *The Recluse* printed in his lifetime. Shelley's *Alastor* (1816) is partly a reply to it.
+
+N: 76
+U: 8
+T: Critical terms, chronology
+Q: Arrange these terms in the chronological order in which they emerged.
+A. Heresy of Paraphrase
+B. Stream of Consciousness
+C. Practical Criticism
+D. Defamiliarization
+a) D, B, C, A
+b) B, D, A, C
+c) B, D, C, A
+d) D, C, B, A
+ANS: c
+EXP: William James used "stream of consciousness" in 1890, Shklovsky wrote of defamiliarization in 1917, Richards published *Practical Criticism* in 1929, and Cleanth Brooks named the heresy of paraphrase in 1947.
+
+N: 77
+U: 8
+T: Critical essays, chronology
+Q: Arrange these works in the chronological order of publication.
+A. "Preface to *Lyrical Ballads*"
+B. "A Defence of Rhyme"
+C. "Life of Cowley"
+D. "The Frontiers of Criticism"
+a) A, C, B, D
+b) B, A, C, D
+c) B, C, A, D
+d) C, A, D, B
+ANS: c
+EXP: Daniel's *Defence* is from 1603, Johnson's "Life of Cowley" from 1779, Wordsworth's Preface from 1800 and T. S. Eliot's "The Frontiers of Criticism" from 1956.
+
+N: 78
+U: 5
+T: Language books, chronology
+Q: Arrange these books in the chronological order of publication.
+A. *Aspects of the Theory of Syntax*
+B. *Course in General Linguistics*
+C. *Semiotics and the Philosophy of Language*
+D. *How to Do Things with Words*
+// Options a and c are misprinted in the copy we read (one letter repeated); the missing letter has been restored.
+a) D, B, A, C
+b) C, B, A, D
+c) B, D, A, C
+d) B, A, D, C
+ANS: c
+EXP: Saussure's *Course* came out in 1916, Austin's lectures in 1962, Chomsky's *Aspects* in 1965 and Umberto Eco's *Semiotics and the Philosophy of Language* in the 1980s.
+
+N: 79
+U: 4
+T: English prose, chronology
+Q: Arrange these works in the chronological order of publication.
+A. *Advancement of Learning*
+B. *The Origin of Species*
+C. *On Heroes and Hero Worship*
+D. *The Lives of the Poets*
+a) D, A, C, B
+b) D, A, B, C
+c) A, D, C, B
+d) A, D, B, C
+ANS: c
+EXP: Bacon's book is from 1605, Johnson's *Lives* from 1779-81, Carlyle's lectures on heroes from 1841 and Darwin's *Origin* from 1859.
+
+N: 80
+U: 4
+T: Periodicals of the 18th century, chronology
+Q: Arrange these eighteenth-century periodicals in the chronological order in which they began.
+A. *The Critical Review*
+B. *The Monthly Review*
+C. *The Gentleman's Magazine*
+D. *The Rambler*
+a) A, D, B, C
+b) D, A, B, C
+c) B, A, C, D
+d) C, B, D, A
+ANS: d
+EXP: *The Gentleman's Magazine* began in 1731, *The Monthly Review* in 1749, Johnson's *Rambler* in 1750 and *The Critical Review*, first edited by Smollett, in 1756.
+
+N: 81
+U: 3
+T: Modernist novels, chronology
+Q: Arrange these novels in the chronological order of publication.
+A. *Crome Yellow*
+B. *Sons and Lovers*
+C. *Mrs Dalloway*
+D. *A Portrait of the Artist as a Young Man*
+// Option a is misprinted in the copy we read (D repeated); the missing letter has been restored.
+a) B, A, D, C
+b) A, B, D, C
+c) A, C, B, D
+d) B, D, A, C
+ANS: d
+EXP: *Sons and Lovers* is from 1913, *A Portrait* from 1916, Huxley's *Crome Yellow* from 1921 and *Mrs Dalloway* from 1925.
+
+N: 82
+U: 3
+T: Women novelists, chronology
+Q: Arrange these women novelists in chronological order by date of birth.
+A. Anne Brontë
+B. Jane Austen
+C. Ann Radcliffe
+D. Fanny Burney
+E. Maria Edgeworth
+a) B, A, D, C, E
+b) C, D, B, E, A
+c) D, C, E, B, A
+d) A, B, C, E, D
+ANS: c
+EXP: Burney was born in 1752, Radcliffe in 1764, Edgeworth in 1768, Austen in 1775 and Anne Brontë in 1820.
+
+N: 83
+U: 2
+T: Authors in order of birth
+Q: Arrange these authors in chronological order of birth.
+A. Oscar Wilde
+B. William Langland
+C. Geoffrey Chaucer
+D. John Dryden
+E. Alexander Pope
+a) B, C, D, E, A
+b) A, B, C, E, D
+c) B, C, D, A, E
+d) C, B, A, D, E
+ANS: a
+EXP: Langland is usually placed about a decade before Chaucer, who was born in the early 1340s. Dryden was born in 1631, Pope in 1688 and Wilde in 1854.
+
+N: 84
+U: 1
+T: English plays, chronology
+Q: Arrange these plays in chronological order.
+A. *The Country Wife*
+B. *Cymbeline*
+C. *The Spanish Tragedy*
+D. *The Rivals*
+a) B, A, C, D
+b) B, C, D, A
+c) C, B, A, D
+d) C, A, B, D
+ANS: c
+EXP: Kyd's *The Spanish Tragedy* is from the late 1580s, *Cymbeline* from about 1610, Wycherley's *The Country Wife* from 1675 and Sheridan's *The Rivals* from 1775.
+
+N: 85
+U: 1
+T: Restoration and 18th-century plays, chronology
+Q: Arrange these plays in chronological order.
+A. *All for Love*
+B. *Venice Preserved*
+C. *The School for Scandal*
+D. *The Country Wife*
+a) B, C, A, D
+b) D, A, B, C
+c) C, B, D, A
+d) A, D, C, B
+ANS: b
+EXP: *The Country Wife* is from 1675, Dryden's *All for Love* from 1677, Otway's *Venice Preserved* from 1682 and Sheridan's *The School for Scandal* from 1777.
+
+N: 86
+U: 10
+T: Research methods and tools
+Q: Read the assertion and the reason.
+Assertion A: Research methods are a range of tools used for different types of inquiry.
+Reason R: The tools used in research are products of the situations in which they are applied.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: b
+EXP: A says what methods are for, and R says where tools come from. Both can stand, but the origin of a tool does not explain why there are different methods for different inquiries.
+
+N: 87
+U: 9
+T: Semiotics
+Q: Read the assertion and the reason.
+Assertion A: Signs are never neutral or innocent.
+Reason R: In all cases signs are organised into systems that convey some meaning.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: a
+EXP: Because a sign always works inside a system of meanings, it carries the values of that system. This is the point Roland Barthes makes in *Mythologies*.
+
+N: 88
+U: 7
+T: Bourdieu, consumption and class
+Q: Read the two statements.
+Statement I: Consumption is an outcome of self-interest and a maximisation of personal pleasure.
+Statement II: There are strong correlations between social status and such things as housing styles, musical tastes and food preferences.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: Statement I gives the economist's view of the consumer, and Statement II gives the sociological view, for which Bourdieu's *Distinction* is the main source. The key accepts both.
+
+N: 89
+U: 6
+T: Orientalists in British India
+Q: Read the two statements.
+Statement I: The Orientalists in British India were not sympathetic towards India's ancient learning.
+Statement II: William Jones thought that in "imagination", "ratiocination" and "philosophy" Indians were by no means inferior to Europeans.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: The Orientalists, such as Jones, Colebrooke and H. H. Wilson, admired and promoted Sanskrit and Persian learning. It was the Anglicists, such as Macaulay, who looked down on it.
+
+N: 90
+U: 6
+T: English in India, purposes
+Q: Read the assertion and the reason.
+Assertion A: English was introduced in India mainly for the benefit and consolidation of British power.
+Reason R: English catered to the social and economic aspirations of the emerging middle class and urban elites in India.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: b
+EXP: A gives the ruler's motive and R gives the reason why many Indians wanted English. Both are true, but the wishes of the Indian middle class do not explain the British motive.
+
+P: (Passage summarised in our own words.) The passage is Stephen Spender's short love poem "Daybreak". At dawn the speaker watches a woman asleep nearby. Seen from the side, her face looks like the face of an angel cut in stone. Her hair is called a harp, and a breeze has a hand that plays on it against the white cloud of the pillows. Her cheeks are the colour of a rose. She stirs and wakes, and her first word, "Darling", is like the song of a bird. She tells of her dreams, in which one dream flowed into another, and the waking dream of the speaker is joined to her sleep.
+
+N: 91
+U: 2
+T: Spender, Daybreak
+Q: Which of these best describes the lady's face as she lies asleep at dawn?
+a) Her face appears to be that of a stone sculpture.
+b) The side-view of her face appears to be that of a sculpted angel.
+c) Her face appears to be that of a stone-angel.
+d) The side-view of her face appears to be that of an angel.
+ANS: b
+EXP: The poem gives two details, a profile and an angel made of stone. Option b is the only one that keeps both; option c leaves out the side-view and option d leaves out the stone.
+
+N: 92
+U: 2
+T: Spender, Daybreak
+Q: Match the items in List I with what they are compared to in the poem, in List II.
+| A. Her hair | I. a player |
+| B. pillows | II. a harp |
+| C. breeze | III. a rose |
+| D. cheeks | IV. a cloud |
+a) A-I, B-II, C-IV, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-III, C-I, D-II
+ANS: c
+EXP: The hair is the harp and the breeze is the player whose hand moves over it. The pillows are the cloud and the cheeks have the colour of the rose.
+
+N: 93
+U: 2
+T: Spender, Daybreak
+Q: Match the phrases in List I with the figures of speech in List II.
+| A. "Her hair a harp" | I. Simile |
+| B. "the hand of a breeze" | II. Metaphor |
+| C. "seems the stone face" | III. Oxymoron |
+| D. "my waking dream" | IV. Synecdoche |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-II, C-III, D-I
+c) A-IV, B-III, C-II, D-I
+d) A-I, B-IV, C-II, D-III
+ANS: a
+EXP: "Her hair a harp" states identity, so it is a metaphor, while "seems" marks a simile. "Waking dream" joins two opposites, which is an oxymoron. Check: "the hand of a breeze" is usually called personification, but that is not among the choices.
+
+P: (Passage summarised in our own words.) The passage is from the Preface to Immanuel Kant's *Groundwork of the Metaphysics of Morals*. Logic, Kant says, cannot have an empirical part, that is, a part in which the laws of thought rest on grounds taken from experience. If it had one it would not be logic, a standard that is valid for all thought and can be demonstrated. Natural philosophy and moral philosophy can each have an empirical part. The first has to determine the laws of nature as an object of experience, and these are laws by which everything does happen. The second determines the laws of the human will so far as nature affects it, and these are laws by which everything ought to happen. Ethics must also consider why what ought to happen often does not.
+
+N: 94
+U: 4
+T: Kant, Groundwork
+Q: Why, according to the passage, can logic have no empirical part?
+1. The laws of thought are subjective.
+2. It propounds laws whose applicability can be shown.
+3. Its laws are valid for all thought.
+4. Its laws are valid for everyone's experience.
+a) 1 and 4 only
+b) 2 and 3 only
+c) 1 and 3 only
+d) 2 and 4 only
+ANS: b
+EXP: Kant calls logic valid for all thought and capable of demonstration, which gives statements 3 and 2. Statement 4 is the trap, because logic does not rest on experience at all.
+
+N: 95
+U: 4
+T: Kant, Groundwork
+Q: Going by the passage, which two statements are correct?
+1. For natural philosophy, nature influences the laws.
+2. For moral philosophy, nature is to be experienced.
+3. Natural philosophy does not describe how things actually do happen.
+4. Moral philosophy accounts for what should be.
+a) 1 and 3 only
+b) 2 and 4 only
+c) 3 and 4 only
+d) 1 and 4 only
+ANS: d
+EXP: The laws of natural philosophy are drawn from nature and say what does happen, so statement 3 is false. Moral philosophy deals with what ought to happen, which is statement 4.
+
+P: From Shakespeare, *King Lear*, Act 4, Scene 6:
+"There thou mightst behold the great image of authority: a dog's obeyed in office.
+Thou rascal beadle, hold thy bloody hand!
+Why dost thou lash that whore? Strip thine own back;
+Thou hotly lusts to use her in that kind
+For which thou whip'st her. The usurer hangs the cozener.
+Through tatter'd clothes small vices do appear;
+Robes and furr'd gowns hide all. Plate sin with gold,
+And the strong lance of justice hurtless breaks;
+Arm it in rags, a pigmy's straw does pierce it."
+
+N: 96
+U: 1
+T: Shakespeare, King Lear
+Q: Who speaks these lines, and to whom?
+a) Edgar to Lear
+b) Goneril to Edgar
+c) Lear to Gloucester
+d) Gloucester to Lear
+ANS: c
+EXP: The mad Lear speaks to the blinded Gloucester near Dover, while Edgar stands by and remarks on the "reason in madness".
+
+N: 97
+U: 1
+T: Shakespeare, King Lear
+Q: Why is the church officer told to whip his own back and not the prostitute's?
+a) As a religious man he should punish himself for the sins of others.
+b) He at one time had lusted after her.
+c) Men like him make them prostitutes.
+d) He does not have the authority to whip a woman.
+ANS: c
+EXP: The key takes the lines as an attack on the hypocrisy of men who create the vice that they then punish. Check: the text says that the beadle himself "hotly lusts" after her, so option b, though it puts this in the past, is closer to the literal words.
+
+N: 98
+U: 1
+T: Shakespeare, King Lear
+Q: The lines from "Through tatter'd clothes" to "straw does pierce it" deal with two failings, vice and sin. What does the speaker say about them?
+a) Vice afflicts all but sin afflicts only the weak.
+b) Sin afflicts all but vice afflicts only the strong.
+c) Sin and vice are seen in both the weak and the strong.
+d) Sin and vice are palpable in the weak and impalpable in the strong.
+ANS: d
+EXP: Rags let small vices show, while robes and gold hide great ones, so the poor are punished and the rich escape. Option c misses the point, since the faults of the strong are not seen.
+
+P: From Dickens, *Oliver Twist*, Chapter 1:
+"The surgeon deposited it in her arms. She imprinted her cold white lips passionately on its forehead; passed her hands over her face; gazed wildly round; shuddered; fell back - and died. They chafed her breast, hands, and temples; but the blood had stopped forever. They talked of hope and comfort. They had been strangers too long.
+'It's all over, Mrs. Thingummy!' said the surgeon at last."
+
+N: 99
+U: 3
+T: Dickens, Oliver Twist
+Q: In the expression "passed her hands over her face", whose face is it?
+a) The lady surgeon's
+b) The child's
+c) The nurse's
+d) The patient's
+ANS: d
+EXP: The young mother, who is the patient, is the subject of the whole sentence and passes her hands over her own face. The child is called "it" in the passage, which rules out option b.
+
+N: 100
+U: 3
+T: Dickens, Oliver Twist
+Q: What is implied by the words "They had been strangers too long"?
+a) Those who spoke of "hope and comfort" had been strangers too long.
+b) "Hope" had been a stranger to "comfort" for too long.
+c) "Hope and comfort" had been strangers to the patient too long.
+d) "Hope and comfort" had been strangers to the surgeon, the nurse and the patient too long.
+ANS: c
+EXP: "They" refers to hope and comfort, which the dying mother had not known for a long time. The sentence before it also begins with "They", meaning the people at the bedside, and this makes option a tempting.

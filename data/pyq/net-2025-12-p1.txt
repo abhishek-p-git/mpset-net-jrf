@@ -1,0 +1,632 @@
+# id: net-2025-12-p1
+# title: UGC NET Paper 1, December 2025
+# exam: UGC NET
+# cycle: December 2025
+# short: Dec 2025
+# paper: 1
+# held: 5 January 2026, first shift
+# sort: 2025.12
+# key: Answer key given with the paper by Vision JRF (the page does not say whether it is NTA's final key)
+# source: https://visionjrf.com/previous-year-papers/p1-2026-01-05-m
+# complete: no, 46 of 50; questions 21, 24 and 33 left out because they are given only as pictures we could not read, and question 30 because one of its options could not be read
+
+// Second source for wording: https://yuvijen.com/ugc-net-qp/ugc-net-paper-1-2026-01-05-morning/
+// Question 1: Yuvijen's key prints option 1 (3.24); Vision JRF's key and the arithmetic give option 4 (2.78).
+// Question 13: text and options from https://testbook.com/question-answer/population-standard-deviation-and--696a33c3f1b13d999456dfeb
+// Question 34: option 2 reads 'B, D and C only' on Vision JRF and 'B, D and E only' on Yuvijen; the second is used.
+// Question 35: text and options from Yuvijen.
+
+P: Number of laptops sold by five stores (A to E) in the first five months of 2025.
+|! Store | January | February | March | April | May |
+| A | 430 | 376 | 440 | 346 | 408 |
+| B | 312 | 506 | 336 | 380 | 366 |
+| C | 370 | 556 | 470 | 324 | 460 |
+| D | 428 | 360 | 530 | 356 | 306 |
+| E | 420 | 382 | 384 | 484 | 500 |
+
+N: 1
+U: 7
+T: Percentages, table
+Q: The laptops sold by store D in February and May together are about what percentage more than those sold by store B in January and March together?
+a) 3.24
+b) 1.98
+c) 2.18
+d) 2.78
+ANS: d
+EXP: D: 360 + 306 = 666. B: 312 + 336 = 648. The difference is 18, and 18/648 x 100 = 2.78%. Divide by store B's figure, because B is what D is compared with.
+
+N: 2
+U: 7
+T: Totals, table
+Q: For exactly how many stores is the total number of laptops sold in all five months more than 2000?
+a) 2
+b) 3
+c) 4
+d) 5
+ANS: a
+EXP: Totals: A 2000, B 1900, C 2180, D 1980, E 2170. Only C and E are above 2000. Store A is the trap: it sold exactly 2000, which is not "more than 2000".
+
+N: 3
+U: 7
+T: Averages, table
+Q: What is the average number of laptops sold by store C in February, March and April?
+a) 390
+b) 450
+c) 480
+d) 410
+ANS: b
+EXP: (556 + 470 + 324) / 3 = 1350 / 3 = 450.
+
+N: 4
+U: 7
+T: Percentages, table
+Q: Store A's sales in May are about what percentage of its sales in March?
+a) 94.39
+b) 84.77
+c) 92.73
+d) 88.52
+ANS: c
+EXP: 408/440 x 100 = 92.73%. The words "of its sales in March" tell you that March is the base.
+
+N: 5
+U: 7
+T: Totals, table
+Q: M is the number of laptops sold by stores B and D together in March. N is the number sold by stores A and E together in January. What is M - N?
+a) 16
+b) 30
+c) 40
+d) 24
+ANS: a
+EXP: M = 336 + 530 = 866 and N = 430 + 420 = 850, so M - N = 16.
+
+P: end
+
+N: 6
+U: 1
+T: Levels of teaching
+Q: A teacher asks pupils the height of the Qutub Minar. At which level is this question?
+a) Reflection level
+b) Understanding level
+c) Memory level
+d) Reasoning level
+ANS: c
+EXP: The question asks only for recall of a fact, so it is at the memory level, the lowest of the three levels of teaching (memory, understanding, reflective). Understanding would need the pupil to explain or relate the fact.
+
+N: 7
+U: 1
+T: Motivation, intrinsic
+Q: Read the assertion and the reason.
+Assertion (A): Intrinsic motivation is the most important factor in a person's learning.
+Reason (R): A teacher cannot motivate learners enough to make them interested in learning.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: Motivation from within keeps learning going, so A holds. R is wrong because a good teacher can raise interest through examples, feedback, suitable tasks and encouragement.
+
+N: 8
+U: 1
+T: Lesson plan, steps
+Q: Arrange the steps of a general lesson plan in the right order.
+A. Assessment
+B. Selection of teaching material
+C. Recapitulation
+D. Content delivery
+E. Formulation of objectives
+a) E, B, D, C, A
+b) A, C, E, B, D
+c) A, D, C, B, E
+d) E, C, D, B, A
+ANS: a
+EXP: Objectives come first because they decide the material; then the content is taught, summed up (recapitulation) and finally assessed. Material must be chosen before delivery, which rules out E, C, D, B, A.
+
+N: 9
+U: 1
+T: Rubrics and AI
+Q: Which of these statements are correct?
+A. A task-specific rubric makes scoring easier.
+B. Artificial Intelligence is the evolved intelligence of adult human beings.
+C. An assessment rubric can be used in individual assessment.
+D. Super Intelligence means general and strong artificial intelligence that surpasses human intelligence.
+E. An analytic rubric is good for summative evaluation.
+a) A, C and D only
+b) B and E only
+c) A, B, C and D only
+d) C, D and E only
+ANS: a
+EXP: B is wrong because AI is intelligence shown by machines, not by adults. E is treated as wrong because an analytic rubric, which scores each criterion separately, suits feedback during learning (formative use), while a holistic rubric gives the quick overall score wanted at the end.
+
+N: 10
+U: 1
+T: Evaluation, types
+Q: Match the function in List I with the type of evaluation in List II.
+| A. Monitoring the learning process of the learner | I. Placement |
+| B. Finding the causes of learning difficulties and giving remedies | II. Formative |
+| C. The first stage of evaluation, which gives information about learners at entry | III. Diagnostic |
+| D. Finding how far the instructional objectives have been achieved | IV. Summative |
+a) A-II, B-I, C-III, D-IV
+b) A-III, B-IV, C-II, D-I
+c) A-II, B-III, C-I, D-IV
+d) A-IV, B-II, C-III, D-I
+ANS: c
+EXP: Placement checks entry behaviour, formative watches progress during teaching, diagnostic looks for the causes of difficulty, and summative judges achievement at the end. "Causes and remedies" is the signal for diagnostic.
+
+N: 11
+U: 2
+T: Hypothesis testing, p-value
+Q: Which statement best describes the p-value in hypothesis testing?
+a) The probability of failing to reject the null hypothesis, given the observed results
+b) The probability that the null hypothesis is true, given the observed results
+c) The probability that the observed results are statistically significant, given that the null hypothesis is true
+d) The probability of getting results as extreme as, or more extreme than, those observed, given that the null hypothesis is true
+ANS: d
+EXP: The p-value starts by assuming the null hypothesis is true and asks how likely data at least this extreme would be. Option b is the common mistake: the p-value is not the probability that the null hypothesis itself is true.
+
+N: 12
+U: 2
+T: Survey, online tools
+Q: Read the assertion and the reason.
+Assertion (A): Online survey tools have made it easier to conduct surveys and analyse data.
+Reason (R): Online surveys do not present challenges such as selection bias.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: Online tools collect and tabulate answers quickly, so A holds. R is wrong: people without internet access are left out and volunteers choose themselves, so selection bias is a well-known weakness of online surveys.
+
+N: 13
+U: 2
+T: Mean and standard deviation
+Q: The population standard deviation (S) and the mean of the squared values (MS) of four sets of positive numbers are given. Work out the mean of each set and arrange the sets in descending order of their means.
+A. S = 5, MS = 61
+B. S = 7, MS = 113
+C. S = 8, MS = 145
+D. S = 6, MS = 85
+a) C, B, D, A
+b) A, B, D, C
+c) D, C, A, B
+d) B, A, C, D
+ANS: a
+EXP: Variance = mean of squares - square of the mean, so mean = square root of (MS - S squared). A: 61 - 25 = 36, mean 6. B: 113 - 49 = 64, mean 8. C: 145 - 64 = 81, mean 9. D: 85 - 36 = 49, mean 7. Descending: C, B, D, A.
+
+N: 14
+U: 2
+T: Quantitative research
+Q: Which of these are the central preoccupations of quantitative research?
+A. Causality
+B. Replication
+C. Generalisation
+D. Measurement
+a) C and D only
+b) A and B only
+c) A, B and C only
+d) A, B, C and D
+ANS: d
+EXP: Research textbooks name all four as the main concerns of quantitative work: measuring concepts, explaining causes, generalising from a sample to a population, and allowing others to repeat the study. Qualitative research cares more about meaning and context.
+
+N: 15
+U: 2
+T: Research methods, limitations
+Q: Match the research method in List I with its difficulty in List II.
+| A. Case study | I. Respondents may distort their answers to seem socially acceptable |
+| B. Correlational research | II. Hard to generalise to the wider population |
+| C. Observation | III. People may change their behaviour when they know data is being collected |
+| D. Survey research | IV. Shows association but not cause and effect |
+a) A-III, B-II, C-IV, D-I
+b) A-I, B-IV, C-III, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-IV, C-III, D-I
+ANS: d
+EXP: One case cannot speak for a population (II), correlation is not causation (IV), being watched changes behaviour, often called the Hawthorne effect (III), and survey answers suffer from social desirability bias (I).
+
+N: 16
+U: 4
+T: Communication models, Lasswell
+Q: Who gave the communication model built on "Who, says what, in which channel, to whom, with what effect?"
+a) Aristotle
+b) Shannon and Weaver
+c) Harold D. Lasswell
+d) Osgood and Schramm
+ANS: c
+EXP: Lasswell put the communication process as these five questions in 1948. Shannon and Weaver's model is about the technical transmission of signals and noise, and the Osgood-Schramm model is circular.
+
+N: 17
+U: 4
+T: Global village
+Q: Read the assertion and the reason.
+Assertion (A): The world has become a "global village" because of the mass media.
+Reason (R): People cannot share their opinions and views freely on social networking sites.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: Marshall McLuhan popularised the phrase "global village" for a world drawn together by electronic media. R is taken as wrong because social networking sites are built for sharing opinions, and this is one more reason the world feels smaller.
+
+N: 18
+U: 4
+T: Communication models, order
+Q: Arrange these communication models in the order in which they appeared.
+A. Westley and Maclean
+B. Osgood
+C. Harold D. Lasswell
+D. Theodore M. Newcomb
+E. Claude Shannon and Warren Weaver
+a) A, B, C, D, E
+b) E, D, C, B, A
+c) D, B, A, E, C
+d) C, E, D, B, A
+ANS: d
+EXP: Lasswell 1948, Shannon and Weaver 1949, Newcomb 1953, Osgood (with Schramm) 1954, Westley and Maclean 1957. Starting with Lasswell and ending with Westley and Maclean is enough to pick the option.
+
+N: 19
+U: 4
+T: News agencies
+Q: Which of these are news agencies or sources of news?
+A. Reuters
+B. Associated Press
+C. United News of India
+D. National Institute of Design
+E. Asian Academy of Film and Television
+a) A, B and C only
+b) D and E only
+c) B, C and D only
+d) C, D and E only
+ANS: a
+EXP: Reuters (London), Associated Press (USA) and United News of India supply news to papers and channels. The other two are teaching institutions for design and for film and television.
+
+N: 20
+U: 4
+T: Television in India, dates
+Q: Match the TV service in List I with its starting date in List II.
+| A. Intelsat, an international satellite system, began operating | I. 15 September 1959 |
+| B. Intersputnik, an international satellite system, began operating | II. 1 January 1976 |
+| C. Delhi Television Centre went on air | III. 1971 |
+| D. Commercials began to be telecast at all TV centres | IV. 1965 |
+a) A-I, B-II, C-III, D-IV
+b) A-IV, B-III, C-II, D-I
+c) A-IV, B-III, C-I, D-II
+d) A-III, B-II, C-IV, D-I
+ANS: c
+EXP: Television in India began at Delhi on 15 September 1959, and commercials came on 1 January 1976. Intelsat's first satellite went up in 1965, and the Soviet-led Intersputnik followed in 1971.
+
+N: 22
+U: 5
+T: Coding and decoding
+Q: In a code, EARTH is written as 102364016 and HEART as 161023640. How is BIRTH written in that code?
+a) 418364016
+b) 184364016
+c) 814361640
+d) 418346016
+ANS: a
+EXP: Each letter becomes twice its place in the alphabet: E = 10, A = 2, R = 36, T = 40, H = 16. So BIRTH = B 4, I 18, R 36, T 40, H 16 = 418364016. Option d differs only in the middle (346 in place of 364), so compare the digits with care.
+
+N: 23
+U: 5
+T: Averages
+Q: The average marks of 30 students fall by 2 when a student who scored 90 leaves and a new student joins. What are the new student's marks?
+a) 50
+b) 30
+c) 35
+d) 60
+ANS: b
+EXP: The number of students stays 30, so the total falls by 30 x 2 = 60. The new student scored 60 less than the one who left: 90 - 60 = 30. Option d gives the fall in the total, not the marks.
+
+N: 25
+U: 5
+T: Compound interest
+Q: The difference between the simple interest and the compound interest on a sum at 12% a year for two years is Rs. 72. What is the sum?
+a) Rs. 5700
+b) Rs. 5500
+c) Rs. 5200
+d) Rs. 5000
+ANS: d
+EXP: For two years the difference is P x (r/100) squared. So 72 = P x 0.12 x 0.12 = 0.0144P, and P = 72 / 0.0144 = 5000.
+
+N: 26
+U: 6
+T: Hetvabhasa, fallacies
+Q: Read the assertion and the reason.
+Assertion (A): According to the classical Indian school of logic, the argument "wherever there is fire, there is smoke" is fallacious.
+Reason (R): In this argument the middle term is non-exclusive.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: Smoke always has fire, but fire can exist without smoke, as in a red-hot iron ball, so A is right. R names the wrong fault: a non-exclusive middle (anupasaṃhārī) covers everything and leaves no example outside it, while here the middle term "fire" is simply too wide, since it is also found where there is no smoke.
+
+N: 27
+U: 6
+T: Connotation and denotation
+Q: Arrange these terms in order of increasing connotation.
+A. Prime number
+B. Positive integer
+C. Real number
+D. Integer
+a) A, B, D, C
+b) B, A, D, C
+c) D, C, B, A
+d) C, D, B, A
+ANS: d
+EXP: Connotation is the set of qualities a term implies; the more qualities, the fewer things it covers. Real number is the widest with the least connotation, then integer, positive integer and prime number. Option a gives the reverse order, that of increasing denotation.
+
+N: 28
+U: 6
+T: Equivalent propositions
+Q: Which of these statements are logically equivalent?
+A. All pens are non-pencils.
+B. All non-pencils are pens.
+C. No pencils are pens.
+D. No pens are pencils.
+a) B and D only
+b) A and B only
+c) B, C and D only
+d) A, C and D only
+ANS: d
+EXP: Start from D, "No pens are pencils". Its converse is C, and its obverse is A, and both are always equivalent to an E proposition. B says something new, that everything which is not a pencil is a pen, so it does not belong.
+
+N: 29
+U: 6
+T: Square of opposition
+Q: If the statement "All whales are mammals" is taken as false, which statement can be immediately inferred to be true?
+a) All mammals are whales.
+b) Some whales are not mammals.
+c) Some whales are mammals.
+d) All mammals are non-whales.
+ANS: b
+EXP: An A proposition ("All S are P") and the O proposition ("Some S are not P") are contradictories, so if one is false the other must be true. "Some whales are mammals" stays undetermined when the A proposition is false.
+
+N: 31
+U: 8
+T: ICT acronyms
+Q: Which acronym is wrongly matched with its expansion?
+a) CPU: Central Processing Unit
+b) UPS: Uninterruptable Power Software
+c) DVD: Digital Versatile Disk
+d) MAN: Metropolitan Area Network
+ANS: b
+EXP: UPS stands for Uninterruptible Power Supply. It is a hardware unit with a battery that keeps a computer running for a short time when the mains fail, not software.
+
+N: 32
+U: 8
+T: Computer memory, RAM
+Q: Read the assertion and the reason.
+Assertion (A): Random Access Memory (RAM) is volatile.
+Reason (R): RAM does not need a continuous power supply to keep its data.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: "Volatile" means the contents are lost when power goes off, which is true of RAM. So R says the opposite of the truth; it would describe non-volatile memory such as ROM or flash.
+
+N: 34
+U: 8
+T: Networking devices
+Q: Which of these are computer networking devices?
+A. CD-RW
+B. Hub
+C. Hard disk
+D. Switch
+E. Router
+a) A and C only
+b) B, D and E only
+c) A, B and C only
+d) A, B, D and E only
+ANS: b
+EXP: A hub and a switch join computers within a network, and a router joins one network to another. CD-RW and hard disk are storage devices.
+
+N: 35
+U: 8
+T: MS-Excel, cell references
+Q: Match the MS-Excel cell reference in List I with its description in List II.
+| A. $E$5 | I. Absolute reference: column and row both stay fixed when the fill handle is used |
+| B. E$5 | II. Mixed reference: the row is fixed and the column can change |
+| C. E5 | III. Relative reference: column and row can both change |
+| D. $E5 | IV. Mixed reference: the column is fixed and the row can change |
+a) A-I, B-II, C-III, D-IV
+b) A-IV, B-II, C-III, D-I
+c) A-I, B-III, C-II, D-IV
+d) A-III, B-IV, C-I, D-II
+ANS: a
+EXP: The dollar sign locks whatever comes right after it. $E$5 locks both parts, E$5 locks only row 5, $E5 locks only column E, and E5 locks nothing.
+
+N: 36
+U: 9
+T: Air pollutants
+Q: Which of these is not a gaseous pollutant in the atmosphere?
+a) Tropospheric ozone
+b) Sulphur dioxide
+c) Atmospheric aerosols
+d) Nitrogen dioxide
+ANS: c
+EXP: Aerosols are tiny solid particles or liquid droplets suspended in air, so they are particulate pollutants. The other three are gases; ozone near the ground is a secondary pollutant formed from other gases in sunlight.
+
+N: 37
+U: 9
+T: Coal, geological periods
+Q: In which geological period did coal form on a large scale?
+a) Cambrian period
+b) Ordovician period
+c) Silurian period
+d) Carboniferous period
+ANS: d
+EXP: The name Carboniferous means "coal-bearing". Dead plants of its vast swamp forests were buried and slowly turned to coal; the other three periods are older and came before large forests existed.
+
+N: 38
+U: 9
+T: Environmental agreements, order
+Q: Arrange these environmental agreements and conferences in chronological order.
+A. Stockholm Conference (UNCHE), 1972
+B. Paris Agreement, 2015
+C. Montreal Protocol, 1987
+D. Kyoto Protocol, 1997
+E. Earth Summit (UNCED), 1992
+a) A, E, C, D, B
+b) A, C, E, D, B
+c) C, E, A, B, D
+d) E, A, C, B, D
+ANS: b
+EXP: The order is Stockholm 1972, Montreal 1987, Rio Earth Summit 1992, Kyoto 1997, Paris 2015. The usual slip is to put the Earth Summit before the Montreal Protocol, which deals with substances that deplete the ozone layer.
+
+N: 39
+U: 9
+T: Ethanol blending programme
+Q: Which of these are key objectives of India's ethanol blending programme?
+A. To promote India's energy security
+B. To reduce greenhouse gas emissions
+C. To promote ethanol imports on a large scale
+D. To strengthen the rural economy
+E. To help turn waste into wealth
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, B, D and E only
+ANS: d
+EXP: Blending ethanol made at home from sugarcane, grain and farm residue into petrol cuts oil imports and emissions, pays farmers and uses waste. Large-scale imports (C) would defeat the aim of self-reliance.
+
+N: 40
+U: 9
+T: Environmental laws, years
+Q: Match the Act in List I with its year in List II.
+| A. Forest Conservation Act | I. 1974 |
+| B. Wildlife (Protection) Act | II. 1980 |
+| C. Environment (Protection) Act | III. 1972 |
+| D. Water (Prevention and Control of Pollution) Act | IV. 1986 |
+a) A-II, B-III, C-IV, D-I
+b) A-IV, B-III, C-I, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-II, C-IV, D-I
+ANS: a
+EXP: Wildlife 1972, Water 1974, Forest 1980, Environment 1986. The Environment (Protection) Act came after the Bhopal gas disaster of December 1984, which helps to fix it as the latest of the four.
+
+N: 41
+U: 10
+T: AICTE
+Q: Which institution recognises and regulates quality in technical education, engineering and similar fields?
+a) AICTE
+b) NCTE
+c) Ministry of Education
+d) UGC
+ANS: a
+EXP: The All India Council for Technical Education was set up in 1945 and became a statutory body under the AICTE Act of 1987. NCTE looks similar but deals with teacher education.
+
+N: 42
+U: 10
+T: NAAC
+Q: Read the assertion and the reason.
+Assertion (A): NAAC also assesses and accredits private higher education institutions in India.
+Reason (R): The UGC assesses and accredits only government higher education institutions in India.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: NAAC, an autonomous body set up by the UGC in 1994, accredits both public and private institutions. R is wrong because the UGC itself does not accredit; it gives grants, recognises universities and sets standards.
+
+N: 43
+U: 10
+T: Higher education bodies, years
+Q: Arrange these institutions in ascending order of the year they were established.
+A. UGC
+B. University of Delhi
+C. IGNOU
+D. NAAC
+E. Jawaharlal Nehru University, New Delhi
+a) A, E, D, B, C
+b) B, A, E, C, D
+c) A, C, E, B, D
+d) B, D, A, E, C
+ANS: b
+EXP: University of Delhi 1922, UGC 1953 (statutory from 1956), JNU 1969, IGNOU 1985, NAAC 1994. Delhi University is older than the UGC, which removes the options that begin with A.
+
+N: 44
+U: 10
+T: NEP 2020
+Q: Which statements about NEP 2020 are true?
+A. The NEP committee was headed by the educationist Sukhdev Thorat.
+B. NEP uses the umbrella term SEDG for minorities, women, SCs, STs and the urban and rural poor.
+C. NEP repeats the recommendation of the Kothari Commission (1964-66) to spend 6 percent of GDP on education.
+D. NEP promotes philanthropic education.
+E. Karnataka and Tamil Nadu have rejected NEP and set up their own State Education Policy Commissions.
+a) A and D only
+b) A, B, C and E only
+c) B, C, D and E only
+d) B, C and E only
+ANS: c
+EXP: A is wrong because the committee that drafted the policy was headed by K. Kasturirangan. SEDG stands for Socio-Economically Disadvantaged Groups, and the policy encourages private philanthropic effort in education, so D belongs in the list.
+
+N: 45
+U: 10
+T: Ancient universities
+Q: Match the ancient centre of learning in List I with the description in List II.
+| A. Takshashila | I. Founded by Gopala of the Pala dynasty |
+| B. Nalanda | II. Vajrayana and Tantric Buddhism |
+| C. Vikramshila | III. Chanakya |
+| D. Odantpuri | IV. Considered the world's first residential university |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-III, C-I, D-II
+c) A-II, B-I, C-III, D-IV
+d) A-I, B-II, C-IV, D-III
+ANS: a
+EXP: Tradition links Chanakya with Takshashila, Nalanda is known as the first residential university, and Vikramshila was the great centre of Tantric Buddhism. Do not confuse the two Pala foundations: Gopala is linked with Odantapuri and Dharmapala with Vikramshila.
+
+P: (Passage summarised in our own words.) At low tide a man walks over the sands and round a headland to a small bay facing the open sea. No boat can come in, because seams of rock stick out and dangerous currents swirl around them. On foot it can be reached only at one of the lowest ebb tides, and nobody can stay long, because once the tide turns the water comes in fast. So few people ever explore the bay or the cave behind it. The bay looks clean and fresh, since the sea covers it completely at high tide. The cave is dark, cool and inviting. In its farthest corner he finds a wide crack like a chimney and, looking up, seems to see a patch of daylight.
+
+N: 46
+U: 3
+T: Passage: the bay and the cave
+Q: According to the writer, the bay cannot be reached by boat because
+a) it has many layers of rock
+b) there are too many eddies
+c) one has to pass through the open sea
+d) seams of rock and treacherous swirling currents stand in the way
+ANS: d
+EXP: The writer gives two obstacles together, the jutting rock and the dangerous currents. Options a and b each give only half of the reason, and the open sea itself is not named as the obstacle.
+
+N: 47
+U: 3
+T: Passage: the bay and the cave
+Q: The bay could be visited by anyone
+a) on certain religious occasions
+b) when the tide is low
+c) at any time one wishes
+d) during leisure time
+ANS: b
+EXP: The passage says the bay can be reached on foot only when the sea goes far out at one of the lowest tides.
+
+N: 48
+U: 3
+T: Passage: the bay and the cave
+Q: It was not possible to linger on the expedition because
+a) the tide turned rapidly
+b) the rocks rose alarmingly
+c) it was inaccessible by boat
+d) the tide turned slowly
+ANS: a
+EXP: Once the tide turns, the water comes in quickly and would cut a visitor off. Option c is true of the bay but explains why boats cannot come, not why a walker cannot stay.
+
+N: 49
+U: 3
+T: Passage: the bay and the cave
+Q: The bay was found fresh because
+a) the sea water had receded
+b) the man was the first person to visit it
+c) few people who could reach it easily went there
+d) the sea had covered it completely at high tide
+ANS: d
+EXP: The passage links the clean, unlittered look directly to the high tide that washes over the whole bay. Option c tempts because visitors are few, but that is not the reason the writer gives.
+
+N: 50
+U: 3
+T: Passage: the bay and the cave
+Q: When the man passed through the cave, he discovered
+a) a secluded corner
+b) a large crack that let in light
+c) a chimney-shaped monument
+d) pleasant darkness all around
+ANS: b
+EXP: He finds a wide crack and thinks he sees daylight through it. "Chimney" is only a comparison for the shape of the crack, so option c is a trap.

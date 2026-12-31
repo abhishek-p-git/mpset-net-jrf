@@ -1,0 +1,633 @@
+# id: net-2019-06-p1
+# title: UGC NET Paper 1, June 2019
+# exam: UGC NET
+# cycle: June 2019
+# short: June 2019
+# paper: 1
+# held: 26 June 2019, first shift
+# sort: 2019.06
+# key: Answer key published with the paper at humanperitus.in; the key at visionjrf.com gives the same 50 answers
+# source: https://visionjrf.com/previous-year-papers/p1-2019-06-26-m
+# complete: yes
+// Question 22 is an image at visionjrf.com; its text was read at https://lisportal.com/?p=4995, which marks the same answer.
+
+N: 1
+U: 2
+T: Research errors, regression effect
+Q: During data collection, the attitude of respondents shifts between two points of time. What is this called?
+a) Reactive effect
+b) Maturation effect
+c) Regression effect
+d) Conditioning effect
+ANS: c
+EXP: People who take an extreme position in the first round often move towards the middle in the second; this is the regression effect. Maturation is change due to growth over time, and the reactive effect is change caused by the research tool itself.
+
+N: 2
+U: 2
+T: Research design, reference period
+Q: The time-frame in which a study explores a situation or problem is also called the
+a) reference period
+b) age
+c) longitudinal
+d) retrospective time
+ANS: a
+EXP: The reference period is the stretch of time a study asks about, for example the past five years. Longitudinal and retrospective are types of study design, not names for the time-frame.
+
+N: 3
+U: 1
+T: Direct teaching
+Q: Which strategies are associated with direct teaching?
+(i) Providing examples and explanation
+(ii) Promoting inquiry
+(iii) Focusing on concepts
+(iv) Giving review and recapitulation
+(v) Offering practice and feedback
+(vi) Raising and solving problems
+Choose the correct option.
+a) (i), (ii) and (iii)
+b) (ii), (iii) and (iv)
+c) (i), (iv) and (v)
+d) (iv), (v) and (vi)
+ANS: c
+EXP: Direct teaching is teacher-led: explain, review, give practice and correct. Inquiry and problem solving belong to indirect teaching, so options with (ii) or (vi) fall out.
+
+N: 4
+U: 1
+T: Tests, maximum performance
+Q: Which of the following is an example of a maximum performance test?
+a) Personality tests
+b) Projective personality tests
+c) Aptitude tests
+d) Interest and attitude scales
+ANS: c
+EXP: An aptitude test asks for a person's best effort and has right answers. The other three measure typical behaviour or feelings. The same idea came back in the December 2019 paper.
+
+N: 5
+U: 2
+T: Sampling, non-probability
+Q: Which of these are non-probability sampling procedures?
+(i) Simple random sampling
+(ii) Dimensional sampling
+(iii) Snowball sampling
+(iv) Cluster sampling
+(v) Quota sampling
+(vi) Stratified sampling
+Choose the correct option.
+a) (i), (ii) and (iii)
+b) (ii), (iv) and (v)
+c) (i), (iii) and (iv)
+d) (ii), (iii) and (v)
+ANS: d
+EXP: In dimensional, snowball and quota sampling the units do not have a known chance of selection. Simple random, cluster and stratified sampling all depend on random selection.
+
+N: 6
+U: 1
+T: Learner characteristics
+Q: Which characteristics of a learner influence his or her perspective in a course of study?
+(i) Commitment of the learner
+(ii) Interest of the parents in the learner
+(iii) Prior knowledge of the learner
+(iv) Skill of the learner in the area concerned
+(v) Family size of the learner
+(vi) Socio-economic background of the family
+Choose the correct option.
+a) (i), (iii) and (iv)
+b) (i), (ii) and (iii)
+c) (iii), (iv) and (v)
+d) (iv), (v) and (vi)
+ANS: a
+EXP: Commitment, prior knowledge and skill belong to the learner. The other three describe the family, so they are not characteristics of the learner.
+
+N: 7
+U: 2
+T: Correlation
+Q: The major characteristic of correlation analysis is that it seeks out
+a) differences among variables
+b) variations among variables
+c) association among variables
+d) regression among variables
+ANS: c
+EXP: Correlation shows how strongly, and in which direction, two variables move together. Regression goes further and predicts one variable from another, and neither proves cause.
+
+N: 8
+U: 1
+T: Tests, norm-referenced
+Q: In which type of testing is the performance of one student compared with that of another?
+a) Criterion-referenced testing
+b) Diagnostic testing
+c) Summative testing
+d) Norm-referenced testing
+ANS: d
+EXP: Norm-referenced tests rank a student against the group. Criterion-referenced tests, the tempting option, compare each student with a fixed standard, not with other students.
+
+N: 9
+U: 1
+T: Questioning
+Q: Which questions are based on process rather than on content?
+(i) Convergent
+(ii) Divergent
+(iii) Fact-based
+(iv) Concept-based
+(v) Open
+(vi) Closed
+Choose the correct option.
+a) (i), (ii) and (iii)
+b) (ii), (iii) and (iv)
+c) (iv), (v) and (vi)
+d) (ii), (iv) and (v)
+ANS: d
+EXP: Divergent, concept-based and open questions make students think through a process and allow several answers. Convergent, fact-based and closed questions check content with one right answer.
+
+N: 10
+U: 2
+T: Research design
+Q: The conceptual framework in which research is conducted is called a
+a) synopsis of research
+b) research design
+c) research hypothesis
+d) research paradigm
+ANS: b
+EXP: Textbooks define a research design as the conceptual structure within which research is carried out: the plan for collecting, measuring and analysing data. A paradigm is a wider set of beliefs about knowledge, such as positivism.
+
+P: (Passage summarised in our own words.) Geography studies how the Earth's surface is organised, by nature and by people. Scale is the level at which a thing is examined; pattern is the variation seen in it at a particular scale; process explains how the pattern arose. What a passenger sees from an aircraft window changes with scale. High up, at the global scale, there are clouds and the sun or moon. Lower down, land and water differ in colour and shape. At the continental scale the passenger sees how landmasses line up with other elements. Processes repeat in cycles, and nature follows its own rhythm of time cycles. Physical geography studies the results of man and nature acting on each other in order to manage global climate change better.
+
+N: 11
+U: 3
+T: Passage, geography
+Q: At what scale does a passenger in an aircraft see the alignment of landmasses with other elements?
+a) Global scale
+b) Continental scale
+c) Local scale
+d) Time scale
+ANS: b
+EXP: The passage places the lining up of landmasses at the continental scale. At the global scale the passenger sees mainly clouds and the sun or moon.
+
+N: 12
+U: 3
+T: Passage, geography
+Q: Physical geography studies the results of the interaction of man and nature in order to
+a) understand global climate change
+b) study the impact of human activities on nature
+c) address the issue of global climate change
+d) reduce conflict between man and animals
+ANS: c
+EXP: The stated purpose is to manage climate change better, that is, to act on it. "Understand" is tempting but stops short of that purpose.
+
+N: 13
+U: 3
+T: Passage, geography
+Q: The time cycles of the system of nature follow their own
+a) path
+b) rhythm
+c) process
+d) cycle
+ANS: b
+EXP: The passage speaks of natural systems keeping their own rhythm of time cycles. "Cycle" only repeats a word from the question.
+
+N: 14
+U: 3
+T: Passage, geography
+Q: In geography, pattern studies the variation observed in a phenomenon at
+a) a particular scale
+b) any scale
+c) every scale
+d) most scales
+ANS: a
+EXP: Pattern is defined in the passage as the variation seen at a given scale. Change the scale and the pattern changes too, which is why "any" and "every" are wrong.
+
+N: 15
+U: 3
+T: Passage, geography
+Q: The view of a passenger looking out of an aircraft window is affected by the
+a) process
+b) pattern
+c) scale
+d) rhythm
+ANS: c
+EXP: The example is given to show the effect of scale: as the height changes, different things come into view.
+
+P: end
+
+N: 16
+U: 6
+T: Propositions, conversion
+Q: The proposition "No red is black" is equivalent to which of these?
+(i) No black is red.
+(ii) All red are black.
+(iii) Some red are not black.
+(iv) Red is not black.
+Choose the correct option.
+a) (i), (ii), (iii) and (iv)
+b) (iii) only
+c) (i) and (iv)
+d) (iv) only
+ANS: c
+EXP: A universal negative (E) proposition converts simply, so "No black is red" says the same, and "Red is not black" is only another wording. "Some red are not black" follows from it but says less, so it is not equivalent.
+
+N: 17
+U: 4
+T: Media, terms
+Q: Match Set A (media) with Set B (transmission or communication).
+|! Set A | Set B |
+| (a) Audio | (i) Bandwidth |
+| (b) Advertising | (ii) Linear communication |
+| (c) Internet | (iii) Non-personal communication |
+| (d) Newspaper | (iv) Frequency modulation |
+a) (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)
+b) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)
+c) (a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)
+d) (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)
+ANS: c
+EXP: FM radio carries audio, bandwidth is the capacity of an internet link, advertising is paid non-personal communication, and a newspaper sends its message one way.
+
+N: 18
+U: 4
+T: Mass media, active audience
+Q: Mass media do not have pre-determined functions for everyone, and people use them as they like. This suggests that
+a) audiences are active
+b) content is of little significance
+c) content lacks plurality
+d) audiences are homogeneous
+ANS: a
+EXP: This is the uses and gratifications view: people choose media to meet their own needs. If they use the same media in different ways, they are certainly not homogeneous.
+
+N: 19
+U: 6
+T: Syllogism
+Q: Which conclusions follow from the two premises?
+Premises: (i) Some bags are tables. (ii) All bags are chairs.
+(a) Some tables are chairs.
+(b) No chair is a table.
+(c) Some chairs are bags.
+(d) Some bags are not tables.
+Choose the correct option.
+a) (a) and (c)
+b) (b), (c) and (d)
+c) (a) and (d)
+d) (b) only
+ANS: a
+EXP: The bags that are tables are also chairs, so some tables are chairs, and "All bags are chairs" converts to "Some chairs are bags". Conclusion (d) does not follow, since "some are" does not mean "some are not".
+
+N: 20
+U: 5
+T: Average
+Q: The average of 35 raw scores is 18. The average of the first seventeen is 14 and that of the last seventeen is 20. What is the eighteenth score?
+a) 42
+b) 46
+c) 52
+d) 56
+ANS: c
+EXP: Total = 35 x 18 = 630. The other 34 scores add up to 17 x 14 + 17 x 20 = 238 + 340 = 578, so the eighteenth is 630 - 578 = 52.
+
+N: 21
+U: 5
+T: Time and distance, trains
+Q: A train leaves Agra at 5 a.m. and reaches Delhi at 9 a.m. Another train leaves Delhi at 7 a.m. and reaches Agra at 10:30 a.m. At what time do the two trains cross each other?
+a) 6:36 a.m.
+b) 6:56 a.m.
+c) 7 a.m.
+d) 7:56 a.m.
+ANS: d
+EXP: By 7 a.m. the first train has covered 2/4 = 1/2 of the way. The rest closes at 1/4 + 1/3.5 = 15/28 of the way per hour, so the time is (1/2)/(15/28) = 14/15 hour = 56 minutes. Options a to c are at or before 7 a.m., when the second train has not even moved.
+
+N: 22
+U: 5
+T: Number and reciprocal
+Q: Which of these fractions can be the sum of an integer and its reciprocal?
+a) 15/8
+b) 26/5
+c) 36/7
+d) 37/5
+ANS: b
+EXP: The sum is n + 1/n = (n squared + 1)/n. For n = 5 this is 26/5. For denominators 8 and 7 the top would have to be 65 and 50, and 37 goes with 6, not 5.
+
+N: 23
+U: 4
+T: Communication process
+Q: A communication process can be considered complete when
+a) the sender transmits the message
+b) the message enters the channel
+c) the message leaves the channel
+d) the receiver understands the message
+ANS: d
+EXP: The aim of communication is shared meaning, so sending alone is not enough. The other three options stop before the receiver has decoded anything.
+
+N: 24
+U: 6
+T: Square of opposition
+Q: If "All republics are grateful" is true, which of these can be false?
+(i) Republics are not grateful.
+(ii) Some republics are not grateful.
+(iii) No republics are grateful.
+(iv) Some republics are grateful.
+Choose the correct option.
+a) (i) only
+b) (ii) only
+c) (i), (ii) and (iii)
+d) (ii) and (iii)
+ANS: c
+EXP: If the A proposition is true, its contrary (No republics are grateful) and its contradictory (Some are not) are both false, and so is (i). Statement (iv) follows from A, so it stays true.
+
+N: 25
+U: 6
+T: Reasoning, analogical
+Q: "The pre-active stage of classroom teaching is important just as the pre-learning preparation stage of communication is." What kind of reasoning is this?
+a) Hypothetical
+b) Deductive
+c) Inductive
+d) Analogical
+ANS: d
+EXP: The words "just as" compare two similar cases and carry a point from one to the other, which is analogy. A hypothetical argument would use "if ... then".
+
+N: 26
+U: 5
+T: Coding, letter count
+Q: If REASON is coded as 5 and GOVERNMENT as 9, what is the code for ACCIDENT?
+a) 6
+b) 7
+c) 8
+d) 9
+ANS: b
+EXP: The code is the number of letters minus one: REASON 6 - 1 = 5, GOVERNMENT 10 - 1 = 9, so ACCIDENT 8 - 1 = 7. The trap is to answer 8, the plain letter count.
+
+N: 27
+U: 4
+T: Communication process, message
+Q: A customer writes to a bank: "Kindly send me a statement of the transactions in my savings account 'A' for the last three months." In terms of communication, this request is called
+a) input
+b) message
+c) output
+d) feedback
+ANS: b
+EXP: The request is the content that the sender passes to the receiver, that is, the message. Feedback would be the bank's reply.
+
+N: 28
+U: 6
+T: Square of opposition, contraries
+Q: Two premises have the same subject and predicate but differ in quality only. What are they called?
+a) Contradictories
+b) Contraries
+c) Subaltern
+d) Superaltern
+ANS: b
+EXP: "All S are P" and "No S are P" are both universal and differ only in quality, so they are contraries. Contradictories differ in both quantity and quality; subalterns differ in quantity only.
+
+N: 29
+U: 4
+T: Communication and society
+Q: In the context of communication, what is the usual sequence?
+a) Language, Communication, Society, Civilization
+b) Communication, Society, Language, Civilization
+c) Communication, Language, Society, Civilization
+d) Language, Society, Communication, Civilization
+ANS: c
+EXP: People first communicated by signs and sounds, then formed languages, which held societies together, and from them civilizations grew. Option a fails because communication is older than language.
+
+N: 30
+U: 5
+T: Profit and loss
+Q: Sanjay sold an article at a loss of 25%. If the selling price had been Rs 175 more, he would have made a gain of 10%. What was the cost price?
+a) Rs 350
+b) Rs 400
+c) Rs 500
+d) Rs 750
+ANS: c
+EXP: The move from 25% loss to 10% gain is 35% of the cost price. So 35% = 175 and the cost price is 175/0.35 = Rs 500.
+
+P: The table gives the yearly expenditure of a company (in lakh rupees).
+|! Year | Salary | Transport | Bonus | Interest on loans | Taxes |
+| 2008 | 150 | 90 | 2.00 | 20.0 | 80 |
+| 2009 | 180 | 100 | 2.50 | 30.5 | 95 |
+| 2010 | 200 | 110 | 2.75 | 35.5 | 105 |
+| 2011 | 240 | 115 | 3.00 | 40.0 | 85 |
+| 2012 | 250 | 125 | 3.25 | 42.5 | 100 |
+
+N: 31
+U: 7
+T: Table, percentage
+Q: The total bonus paid over the period is about what percentage of the total salary paid?
+a) 0.9%
+b) 1.3%
+c) 1.6%
+d) 2.0%
+ANS: b
+EXP: Bonus = 2 + 2.5 + 2.75 + 3 + 3.25 = 13.5; salary = 150 + 180 + 200 + 240 + 250 = 1020. 13.5/1020 = 1.32%.
+
+N: 32
+U: 7
+T: Table, ratio
+Q: What is the approximate ratio of the total expenditure on taxes for all the years to the total expenditure on transport for all the years?
+a) 31:40
+b) 25:36
+c) 27:30
+d) 31:36
+ANS: d
+EXP: Taxes = 80 + 95 + 105 + 85 + 100 = 465; transport = 90 + 100 + 110 + 115 + 125 = 540. Dividing both by 15 gives 31:36.
+
+N: 33
+U: 7
+T: Table, average
+Q: What is the average interest per year that the company paid during this period?
+a) Rs 30.5 lakh
+b) Rs 32.7 lakh
+c) Rs 33.7 lakh
+d) Rs 35.5 lakh
+ANS: c
+EXP: (20 + 30.5 + 35.5 + 40 + 42.5)/5 = 168.5/5 = 33.7. The middle value 35.5 is the median, not the average.
+
+N: 34
+U: 7
+T: Table, ratio of totals
+Q: What is the approximate ratio of the total expenditure in 2008 to the total expenditure in 2009?
+a) 57:75
+b) 52:68
+c) 57:68
+d) 68:57
+ANS: c
+EXP: 2008: 150 + 90 + 2 + 20 + 80 = 342. 2009: 180 + 100 + 2.5 + 30.5 + 95 = 408. Dividing both by 6 gives 57:68; option d has the years the wrong way round.
+
+N: 35
+U: 7
+T: Table, percentage of totals
+Q: The total expenditure on all items in 2008 is about what percentage of the total expenditure in 2012?
+a) 66%
+b) 69%
+c) 72%
+d) 75%
+ANS: a
+EXP: 2008 total = 342; 2012 total = 250 + 125 + 3.25 + 42.5 + 100 = 520.75. 342/520.75 = 65.7%, about 66%.
+
+P: end
+
+N: 36
+U: 9
+T: Montreal Protocol
+Q: What does the Montreal Protocol aim at?
+a) Cutting greenhouse gas emissions
+b) Phasing out ozone-depleting substances
+c) Stopping the movement of hazardous waste across borders
+d) Improving cooperation among UN members on the peaceful use of nuclear energy
+ANS: b
+EXP: The 1987 protocol phases out CFCs and similar chemicals that thin the ozone layer. Greenhouse gases are the subject of the Kyoto Protocol, and hazardous waste of the Basel Convention.
+
+N: 37
+U: 8
+T: File formats, video
+Q: Which of these is not a video file format?
+a) .AVI
+b) .MOV
+c) .MP4
+d) .JPEG
+ANS: d
+EXP: JPEG is a format for still pictures. AVI, MOV and MP4 all hold video.
+
+N: 38
+U: 8
+T: SMTP
+Q: SMTP stands for
+a) Simple Mail Transport Protocol
+b) Simple Mail Terminal Protocol
+c) Simple Mail Transfer Protocol
+d) Simple Mail Transition Protocol
+ANS: c
+EXP: SMTP is the protocol used to send mail; POP and IMAP are used to fetch it. "Transport" is the common wrong guess.
+
+N: 39
+U: 9
+T: Earthquakes, Richter scale
+Q: Consider the two statements.
+Statement I: Earthquake A is 5 on the Richter scale and earthquake B is 8 on the same scale. B has 1000 times the wave amplitude of A.
+Statement II: The energy released in B is three times that in A.
+a) I is correct and II is incorrect.
+b) Both I and II are correct.
+c) II is correct and I is incorrect.
+d) Both I and II are incorrect.
+ANS: a
+EXP: The scale is logarithmic: each step means 10 times the amplitude, so 3 steps mean 1000 times. Energy grows about 32 times a step, so B releases over 30,000 times the energy of A, not three times.
+
+N: 40
+U: 9
+T: Air pollution, Taj Mahal
+Q: The Taj Mahal is threatened mainly by the harmful effects of
+a) sulphur dioxide
+b) chlorine
+c) oxygen
+d) hydrogen
+ANS: a
+EXP: Sulphur dioxide forms acid in moist air, and the acid eats into marble (calcium carbonate). This is often called marble cancer.
+
+N: 41
+U: 10
+T: UGC, functions
+Q: Which of these are main functions of the UGC?
+(i) Recognition of institutions
+(ii) Maintenance of quality and standards
+(iii) Appointment of Vice Chancellors
+(iv) Giving grants to institutions
+(v) Making state governments responsible for educational development
+Choose the correct option.
+a) (i), (ii) and (iii)
+b) (i), (iii) and (iv)
+c) (i), (ii) and (iv)
+d) (ii), (iii) and (v)
+ANS: c
+EXP: The UGC Act, 1956 gives the Commission the tasks of funding universities and keeping up standards, and it maintains the list of recognised institutions. Vice Chancellors are appointed under each university's own act, not by the UGC.
+
+N: 42
+U: 9
+T: Water pollution, arsenic
+Q: Ground water in large parts of Eastern India is contaminated by
+a) arsenic
+b) lead
+c) mercury
+d) nickel
+ANS: a
+EXP: Arsenic from river sediments enters the ground water of the Ganga basin, above all in West Bengal and Bihar. Long use of such water causes skin disease and cancer.
+
+N: 43
+U: 10
+T: UGC, faculty recharge
+Q: What was the main aim of the UGC's faculty recharge scheme?
+a) To deal with the shortage of faculty in institutions of higher education
+b) To improve the teaching skills of faculty
+c) To improve research infrastructure for faculty in colleges and universities
+d) To strengthen links between universities and industry
+ANS: a
+EXP: The UGC Faculty Recharge Programme recruited good researchers as assistant, associate and full professors to fill gaps in university departments. It was a hiring scheme, not a training one, which rules out option b.
+
+N: 44
+U: 10
+T: National Academic Depository
+Q: Which online store keeps academic awards such as certificates, diplomas, degrees and mark sheets?
+a) SWAYAM
+b) National Digital Library
+c) National Academic Library
+d) National Academic Depository
+ANS: d
+EXP: The National Academic Depository holds awards in digital form so that they can be checked online. SWAYAM offers courses, and the National Digital Library offers reading material.
+
+N: 45
+U: 10
+T: SPARC
+Q: Which scheme helps academic and research collaboration between Indian institutions and the best institutions of the world?
+a) ICSSR-IMPRESS
+b) Staff Development Scheme
+c) SPARC
+d) Institutional Development Scheme
+ANS: c
+EXP: SPARC is the Scheme for Promotion of Academic and Research Collaboration, started in 2018. IMPRESS funds social science research within India.
+
+N: 46
+U: 8
+T: Memory units
+Q: A computer has a main memory of 960 Kbytes. What is the exact number of bytes in it?
+a) 960 x 8
+b) 960 x 1000
+c) 960 x 1024
+d) 960 x 1024 x 1024
+ANS: c
+EXP: One kilobyte of memory is 1024 (2 to the power 10) bytes. Option a would convert bytes to bits, and option d would be for megabytes.
+
+N: 47
+U: 8
+T: E-mail, address book
+Q: In e-mail, where is it convenient to store contact information for quick use?
+a) Address box
+b) Message box
+c) Address book
+d) Message book
+ANS: c
+EXP: The address book (contacts list) stores names and addresses to pick from. The address box is only the field where the receiver's address is typed.
+
+N: 48
+U: 10
+T: SWAYAM
+Q: Which of these is a non-conventional learning programme in higher education?
+a) SWAYAM
+b) Face-to-face teaching and learning
+c) Tutorial class
+d) Seminar
+ANS: a
+EXP: SWAYAM is the Government of India's platform for free online courses (MOOCs). Lectures, tutorials and seminars are conventional classroom forms.
+
+N: 49
+U: 9
+T: Energy, geothermal
+Q: For which source of energy is the efficiency of electric power generation the lowest?
+a) Solar
+b) Wind
+c) Geothermal
+d) Nuclear
+ANS: c
+EXP: Geothermal steam is much cooler than steam in other power plants, so only a small part of its heat (around a tenth) turns into electricity. Solar is the tempting option, but its usual efficiency is higher.
+
+N: 50
+U: 10
+T: University governance
+Q: Which body is responsible for the day-to-day administration of a university?
+a) Senate
+b) Syndicate or Executive Council
+c) Student Council
+d) Academic Council
+ANS: b
+EXP: The Syndicate or Executive Council is the chief executive body. The Senate or Court is the larger body that reviews broad policy, and the Academic Council deals with courses and standards.

@@ -1,0 +1,1346 @@
+# id: net-2023-06-s1-p2
+# title: UGC NET English, June 2023, shift 1
+# exam: UGC NET
+# cycle: June 2023
+# short: June 2023 S1
+# paper: 2
+# held: 14 June 2023, first shift
+# sort: 2023.061
+# key: NTA final key, as marked on EnglishFolio, for questions 1-59. Questions 60-100 could not be read there: their text and answers come from arpitakarwa.com, compared with notes.ugcnetenglish.in, and their order within 60-90 is ours
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2023-shift-1/
+# complete: yes
+
+// Second source, questions 60-100: https://arpitakarwa.com/?p=31564 (all 100 questions, in another order)
+// Compared with: https://notes.ugcnetenglish.in/question-papers/ugc-net-english-june-2023-shift-1/
+// The two agree on questions 60-100 except question 95, where the second site marks option a.
+// Block order (60-65 choose several, 66-75 match, 76-85 put in order, 86-90 statements, 91-100 passages) follows the paper's pattern.
+
+N: 1
+U: 2
+T: Skelton, early Tudor poetry
+Q: Which of these is an early Tudor poet?
+a) Geoffrey Chaucer
+b) John Skelton
+c) William Langland
+d) John Gower
+ANS: b
+EXP: John Skelton (died 1529) wrote under Henry VII and Henry VIII and gave his name to the short, tumbling "Skeltonic" line. Chaucer, Langland and Gower all belong to the fourteenth century, before the Tudors.
+
+N: 2
+U: 1
+T: Milton, Samson Agonistes
+Q: Which work by Milton tries to adapt the form of Greek tragedy?
+a) Samson Agonistes
+b) Paradise Regained
+c) Lycidas
+d) Comus
+ANS: a
+EXP: *Samson Agonistes* (1671) uses a chorus, a messenger and a single day's action on the Greek model. *Comus* is also dramatic, but it is a masque.
+
+N: 3
+U: 2
+T: Ted Hughes, Wodwo
+Q: Ted Hughes's *Wodwo* is:
+a) a volume named after the wild men of the woods in Sir Gawain and the Green Knight
+b) a volume named after the elves of the masque in The Tempest
+c) a volume named after the central character of Pearl
+d) a volume named after the monster in Beowulf
+ANS: a
+EXP: "Wodwo" is a Middle English word for a wild man of the woods, one of the creatures Gawain meets on his journey. Hughes used it for his 1967 collection.
+
+N: 4
+U: 2
+T: Beat Generation
+Q: Who was NOT a member of the Beat Generation?
+a) Allen Ginsberg
+b) Gregory Corso
+c) Jack Kerouac
+d) Rita Dove
+ANS: d
+EXP: Rita Dove, born in 1952, is a later African American poet and a former US Poet Laureate. Ginsberg, Corso and Kerouac were at the centre of the Beat movement of the 1950s.
+
+N: 5
+U: 2
+T: Dharker, Purdah
+Q: *Purdah* is a collection of poems by:
+a) Adil Jussawalla
+b) Imtiaz Dharker
+c) Agha Shahid Ali
+d) Sujata Bhatt
+ANS: b
+EXP: *Purdah* is Imtiaz Dharker's first collection, and its title poem treats the veil as both shelter and confinement. Sujata Bhatt's first book was *Brunizem*.
+
+N: 6
+U: 2
+T: Kath Walker (Oodgeroo Noonuccal)
+Q: Who among these is an Australian Aboriginal poet?
+a) Judith Wright
+b) Kath Walker
+c) Robert Frost
+d) Maya Angelou
+ANS: b
+EXP: Kath Walker, later known as Oodgeroo Noonuccal, published *We Are Going* (1964), the first book of verse by an Aboriginal Australian. Judith Wright was Australian and supported Aboriginal rights, but she was not Aboriginal.
+
+N: 7
+U: 1
+T: Red Lion playhouse
+Q: Who built the Red Lion in Stepney in 1567?
+a) Richard Burbage
+b) James Burbage
+c) John Brayne
+d) Philip Henslowe
+ANS: c
+EXP: John Brayne, a grocer, built the Red Lion playhouse. James Burbage, his brother-in-law, is the trap: the two men built the Theatre in Shoreditch together in 1576.
+
+N: 8
+U: 9
+T: Cultural materialism, Political Shakespeare
+Q: In which year was *Political Shakespeare*, edited by Jonathan Dollimore and Alan Sinfield, published?
+a) 1980
+b) 1984
+c) 1987
+d) 1985
+ANS: d
+EXP: *Political Shakespeare: New Essays in Cultural Materialism* came out in 1985 and gave British cultural materialism its name and manifesto. 1980 is the year of Greenblatt's *Renaissance Self-Fashioning*.
+
+N: 9
+U: 1
+T: Shakespeare, Globe Theatre fire
+Q: During a performance of which play did the Globe Theatre burn down in 1613?
+a) Henry VI
+b) Henry VIII
+c) Richard II
+d) Richard III
+ANS: b
+EXP: On 29 June 1613 a cannon fired during *Henry VIII* (also called *All Is True*) set the thatched roof alight. The theatre was rebuilt the next year with a tiled roof.
+
+N: 10
+U: 1
+T: Kushner, Angels in America
+Q: Who wrote the play *Angels in America*?
+a) David Mamet
+b) August Wilson
+c) Sam Shepard
+d) Tony Kushner
+ANS: d
+EXP: Tony Kushner's two-part play deals with AIDS, politics and faith in the America of the 1980s. Its parts are *Millennium Approaches* and *Perestroika*.
+
+N: 11
+U: 1
+T: Peter Brook, The Empty Space
+Q: Name the book in which Peter Brook makes a study of the theatre of the late 1940s.
+a) The Empty Space
+b) Experimental Drama
+c) After Brecht: British Epic Theatre
+d) Around the Absurd: Essays on Modern and Postmodern Drama
+ANS: a
+EXP: *The Empty Space* (1968) is the only book here by Peter Brook. It divides theatre into Deadly, Holy, Rough and Immediate. Check: the book is a general account of theatre based on lectures of the 1960s, so "a study of the late 1940s" does not describe it well.
+
+N: 12
+U: 3
+T: Austen, Persuasion
+Q: In which novel by Jane Austen is Captain Frederick Wentworth a character?
+a) Emma
+b) Northanger Abbey
+c) Mansfield Park
+d) Persuasion
+ANS: d
+EXP: Wentworth is the naval officer whom Anne Elliot was persuaded to refuse and whom she marries eight years later. *Persuasion* appeared after Austen's death, dated 1818.
+
+N: 13
+U: 8
+T: Matthew Arnold on Charlotte Brontë
+Q: Who wrote that Charlotte Brontë's mind contained "nothing but hunger, rebellion, and rage"?
+a) Elizabeth Gaskell
+b) Matthew Arnold
+c) Charles Dickens
+d) Mary Shelley
+ANS: b
+EXP: Arnold wrote this in a letter of 1853 after reading *Villette*. Gaskell is tempting because she wrote the *Life of Charlotte Brontë*, but hers is a sympathetic portrait.
+
+N: 14
+U: 3
+T: Dickens, Great Expectations
+Q: From which novel by Charles Dickens are these lines taken?
+"I took her hand in mine, and we went out of the ruined place; and, as the morning mists had risen long ago when I first left the forge, so, the evening mists were rising now, and in all the broad expanse of tranquil light they showed to me, I saw no shadow of another parting from her."
+a) Great Expectations
+b) David Copperfield
+c) Nicholas Nickleby
+d) Bleak House
+ANS: a
+EXP: This is the revised ending, where Pip meets Estella at the ruins of Satis House. The word "forge" is the clue, since Pip grew up at Joe Gargery's forge.
+
+N: 15
+U: 3
+T: George Eliot, Adam Bede
+Q: In George Eliot's *Adam Bede*, Adam is a:
+a) mason
+b) teacher
+c) carpenter
+d) doctor
+ANS: c
+EXP: Adam is a carpenter, and the novel (1859) opens in the workshop at Hayslope. George Eliot drew partly on her father, who had also worked as a carpenter.
+
+N: 16
+U: 3
+T: Poe, Tales of the Grotesque and Arabesque
+Q: Who wrote *Tales of the Grotesque and Arabesque*?
+a) Herman Melville
+b) Nathaniel Hawthorne
+c) Mark Twain
+d) Edgar Allan Poe
+ANS: d
+EXP: This is Poe's first collection of stories, dated 1840, and it includes "The Fall of the House of Usher". Hawthorne's comparable collection is *Twice-Told Tales*.
+
+N: 17
+U: 3
+T: Raja Rao, Kanthapura
+Q: What is the name of the goddess in *Kanthapura*?
+a) Kenchamma
+b) Akkayya
+c) Narsiga
+d) Tiruchengode
+ANS: a
+EXP: Kenchamma is the village goddess who protects Kanthapura, and Achakka, the narrator, keeps calling on her. Her local legend gives Raja Rao's 1938 novel its quality of a sthala-purana.
+
+N: 18
+U: 3
+T: Atwood, novels
+Q: Which of these was NOT written by Margaret Atwood?
+a) The Edible Woman
+b) The Stone Angel
+c) Surfacing
+d) The Handmaid's Tale
+ANS: b
+EXP: *The Stone Angel* (1964) is by another Canadian Margaret, Margaret Laurence. The other three are Atwood's, from 1969, 1972 and 1985.
+
+N: 19
+U: 4
+T: Frazer, The Golden Bough
+Q: *The Golden Bough*, which influenced T. S. Eliot's poetry and criticism, was written by:
+a) John Ruskin
+b) James George Frazer
+c) Thomas Carlyle
+d) David Wilson
+ANS: b
+EXP: Frazer's study of myth and ritual (first edition 1890) gave Eliot the vegetation ceremonies he used in *The Waste Land*. Eliot's notes to the poem acknowledge it along with Jessie Weston's book.
+
+N: 20
+U: 8
+T: Empson, Seven Types of Ambiguity
+Q: In which year was *Seven Types of Ambiguity* published?
+a) 1920
+b) 1924
+c) 1927
+d) 1930
+ANS: d
+EXP: William Empson published it in 1930, when he was only twenty-four. It grew out of work he did for I. A. Richards, whose *Principles of Literary Criticism* is dated 1924.
+
+N: 21
+U: 4
+T: Carlyle, Condition of England
+Q: Who started the debate on "the condition of England question"?
+a) William Hazlitt
+b) Walter Bagehot
+c) Thomas Carlyle
+d) Matthew Arnold
+ANS: c
+EXP: Carlyle raised the question in *Chartism* (1839) and took it further in *Past and Present* (1843). It named the gap between industrial wealth and the misery of workers, which the industrial novels then took up.
+
+N: 22
+U: 8
+T: Dryden, Essay of Dramatic Poesy
+Q: Which character discusses the relative merits of French and English drama in Dryden's *Essay of Dramatic Poesy*?
+a) Neander
+b) Lisideius
+c) Crites
+d) Eugenius
+ANS: a/b
+EXP: NTA's final key accepts two answers. Lisideius argues that French drama is better, and Neander, who speaks for Dryden, answers him by defending English drama. Crites speaks for the ancients and Eugenius for the moderns.
+
+N: 23
+U: 5
+T: Saussure, Course in General Linguistics
+Q: At which university did Saussure give the lectures that were published after his death as the *Course in General Linguistics*?
+a) Frankfurt
+b) Madrid
+c) Geneva
+d) Rome
+ANS: c
+EXP: Saussure lectured at Geneva between 1907 and 1911. Charles Bally and Albert Sechehaye put the book together from students' notes and published it in 1916.
+
+N: 24
+U: 5
+T: Chomsky, generative grammar
+Q: Noam Chomsky is known for his:
+a) generative grammar
+b) glossematic linguistics
+c) linguistic determinism
+d) Grammar Translation Method
+ANS: a
+EXP: Chomsky set out generative grammar in *Syntactic Structures* (1957). Glossematics belongs to Hjelmslev, and linguistic determinism is linked with Sapir and Whorf.
+
+N: 25
+U: 9
+T: Lacan, Name of the Father
+Q: Who made the term "the Name of the Father" famous?
+a) Hélène Cixous
+b) Jacques Lacan
+c) Carl Jung
+d) Northrop Frye
+ANS: b
+EXP: For Lacan the Name of the Father (*Nom-du-Père*) is the law that brings the child into language and the symbolic order. In French it puns on *non*, the father's "no".
+
+N: 26
+U: 9
+T: Said, works
+Q: Which of these books was NOT written by Edward Said?
+a) On Late Style: Music and Literature against the Grain
+b) The World, the Text and the Critic
+c) Image-Music-Text
+d) The Question of Palestine
+ANS: c
+EXP: *Image-Music-Text* (1977) is a selection of essays by Roland Barthes, translated by Stephen Heath. The other three are Said's.
+
+N: 27
+U: 7
+T: Bourdieu, habitus
+Q: What does Pierre Bourdieu mean by "habitus"?
+a) A culture of growing consumerism in post-capitalist societies
+b) The masses giving in to material fetishism
+c) A person's posture, speech, and mental habits of perceiving, classifying, appreciating, feeling and acting
+d) Personal habits that do not deeply affect society
+ANS: c
+EXP: Habitus is the set of lasting dispositions, in body and mind, that people absorb from their social position. Option d misses the point, because for Bourdieu these habits reproduce society.
+
+N: 28
+U: 7
+T: Haraway, Cyborg Manifesto
+Q: Donna Haraway's "Cyborg Manifesto" stresses that:
+a) the boundaries between animal, human and machine are breaking down
+b) cyborgs will soon set up a dictatorship of the proletariat
+c) humans and non-humans will fight over cultural capital
+d) identity politics will be strengthened by artificial intelligence
+ANS: a
+EXP: Haraway's 1985 essay uses the cyborg as a figure for blurred borders: human and animal, organism and machine, physical and non-physical. She uses it to question fixed identities, which rules out option d.
+
+N: 29
+U: 7
+T: Habermas, public sphere
+Q: The concept of the public sphere plays an important part in the work of:
+a) Jürgen Habermas
+b) Jonathan Dollimore
+c) Jean Baudrillard
+d) Raymond Williams
+ANS: a
+EXP: Habermas described the rise of the bourgeois public sphere, in coffee houses, journals and salons, in *The Structural Transformation of the Public Sphere* (1962).
+
+N: 30
+U: 4
+T: Johnson, Life of Savage
+Q: *An Account of the Life of Mr Richard Savage, Son of the Earl Rivers* (1744) was the first major biography by:
+a) Alexander Pope
+b) Joseph Addison
+c) Samuel Johnson
+d) James Boswell
+ANS: c
+EXP: Johnson wrote it about his friend, the poor poet Richard Savage, and later included it in the *Lives of the Poets*. Boswell is the trap: he wrote Johnson's own life, in 1791.
+
+N: 31
+U: 8
+T: Peacock, Four Ages of Poetry
+Q: Which essay was written by Thomas Love Peacock?
+a) "Revolt of the Tartars"
+b) "An Essay on the Principles of Human Action"
+c) "The Four Ages of Poetry"
+d) "Seven Lamps of Architecture"
+ANS: c
+EXP: Peacock's teasing essay of 1820 said that poetry had become useless in a scientific age, and it provoked Shelley's *Defence of Poetry*. The others are by De Quincey, Hazlitt and Ruskin.
+
+N: 32
+U: 4
+T: Locke, tabula rasa
+Q: Who proposed that the mind at birth is a blank slate (*tabula rasa*)?
+a) John Locke
+b) J. S. Mill
+c) Bertrand Russell
+d) Francis Bacon
+ANS: a
+EXP: In the *Essay Concerning Human Understanding* Locke argued against innate ideas and compared the mind to white paper that experience writes on.
+
+N: 33
+U: 9
+T: Eco, The Aesthetics of Thomas Aquinas
+Q: *The Aesthetics of Thomas Aquinas* was written by:
+a) James Joyce
+b) Umberto Eco
+c) Walter Pater
+d) Matthew Arnold
+ANS: b
+EXP: The book grew out of Umberto Eco's university thesis on Aquinas. Joyce is tempting because Stephen Dedalus builds his theory of beauty on Aquinas in *A Portrait*.
+
+N: 34
+U: 4
+T: Bacon, The Advancement of Learning
+Q: To whom did Francis Bacon dedicate *The Advancement of Learning*?
+a) King James I
+b) King Henry IV
+c) King Richard II
+d) Queen Elizabeth I
+ANS: a
+EXP: The book appeared in 1605, two years after James I came to the throne. Elizabeth I had died in 1603.
+
+N: 35
+U: 4
+T: Hobbes, Leviathan
+Q: In which year was Thomas Hobbes's *Leviathan* first published?
+a) 1631
+b) 1641
+c) 1651
+d) 1661
+ANS: c
+EXP: *Leviathan* came out in 1651, just after the Civil War, and argues for a strong sovereign as the cure for the "war of all against all".
+
+N: 36
+U: 5
+T: Skinner, behaviourism
+Q: Who argued that children learn language through behaviourist reinforcement, by linking words with meanings?
+a) Noam Chomsky
+b) B. F. Skinner
+c) Stephen Krashen
+d) Peter Singer
+ANS: b
+EXP: Skinner set out this view in *Verbal Behavior* (1957). Chomsky attacked it in a famous review of 1959 and argued for an inborn language faculty.
+
+N: 37
+U: 5
+T: MLAT, language aptitude
+Q: What is the full form of MLAT?
+a) Modern Language Alertness Test
+b) Modern Language Affective Test
+c) Modern Language Aptitude Test
+d) Modern Language Acid Test
+ANS: c
+EXP: John Carroll and Stanley Sapon developed the Modern Language Aptitude Test in the 1950s to predict how well a person would learn a foreign language.
+
+N: 38
+U: 6
+T: Kothari Commission
+Q: What did the Kothari Commission suggest?
+a) That English be used as a link language for translating from one Indian language into another
+b) That English be studied as a library language, to gain knowledge of science, technology, commerce and trade from standard books
+c) That research in India be done only in English
+d) That university teachers must know how to speak and write English
+ANS: b
+EXP: The Education Commission of 1964-66 under D. S. Kothari wanted regional languages as the medium of higher education, with English kept as a "library language" for access to world knowledge.
+
+N: 39
+U: 10
+T: Interview, structured
+Q: What does a structured interview consist of?
+a) A series of pre-determined questions
+b) Pre-determined questions together with questions asked during the interview
+c) A series of questions on the structure of the research
+d) Questions asked at random
+ANS: a
+EXP: In a structured interview everyone gets the same fixed questions in the same order. Option b describes a semi-structured interview.
+
+N: 40
+U: 10
+T: Ethnography
+Q: Which method studies the diversity of human cultures in their particular settings?
+a) Visual Method of Study
+b) Archival Method of Research
+c) Discourse Analysis
+d) Ethnography
+ANS: d
+EXP: Ethnography studies people in their own setting, usually through long fieldwork and participant observation. Archival work studies stored records instead.
+
+N: 41
+U: 2
+T: Dryden, Religio Laici
+Q: Which of these statements about *Religio Laici* are true?
+A. It was written by John Dryden.
+B. It strongly criticised the Anglican Church.
+C. The title means "A Layman's Faith".
+D. It was published in 1690.
+E. It is a philosophical and religious prose treatise.
+a) A, B and C
+b) A and C
+c) A and D
+d) D and E
+ANS: b
+EXP: *Religio Laici* (1682) is a poem in couplets that defends the Church of England against deists and Catholics. Dryden's Catholic poem, *The Hind and the Panther*, came later, in 1687.
+
+N: 42
+U: 1
+T: Albee, plays
+Q: Which two of these plays were written by Edward Albee?
+A. The Zoo Story
+B. The Price
+C. A Delicate Balance
+D. Fences
+E. Operation Sidewinder
+a) A and D
+b) B and D
+c) A and C
+d) B and C
+ANS: c
+EXP: Albee wrote *The Zoo Story* and *A Delicate Balance*, which won a Pulitzer Prize. *The Price* is by Arthur Miller, *Fences* by August Wilson and *Operation Sidewinder* by Sam Shepard.
+
+N: 43
+U: 1
+T: Ezekiel, plays
+Q: Which three of these plays were written by Nissim Ezekiel?
+A. Savaksa
+B. Marriage-Poem
+C. Nalini
+D. Mister Behram
+E. Sleepwalkers
+a) A, B and D
+b) B, C and D
+c) A, C and D
+d) B, C and E
+ANS: d
+EXP: Ezekiel's *Nalini*, *Marriage-Poem* and *The Sleepwalkers* appeared together in *Three Plays* (1969). *Savaksa* and *Mister Behram* are by Gieve Patel.
+
+N: 44
+U: 1
+T: Sultan Padamsee Award
+Q: Which two of these dramatists have won the Sultan Padamsee Award?
+A. Mahesh Dattani
+B. Gurcharan Das
+C. Girish Karnad
+D. Cyrus Mistry
+a) A and C
+b) B and D
+c) B and C
+d) A and D
+ANS: b
+EXP: Gurcharan Das won it for *Larins Sahib* and Cyrus Mistry for *Doongaji House*. The award is for Indian plays in English and is run by Theatre Group, Bombay.
+
+N: 45
+U: 1
+T: Sheridan, works
+Q: Identify the works by Richard Brinsley Sheridan.
+A. Richelieu
+B. St Patrick's Day
+C. The Duenna
+D. The Citizen of the World
+E. Irene
+a) A and B
+b) C and D
+c) B and C
+d) A and E
+ANS: c
+EXP: Sheridan wrote the farce *St Patrick's Day* and the comic opera *The Duenna*, both in 1775. *Richelieu* is by Bulwer-Lytton, *The Citizen of the World* by Goldsmith and *Irene* by Johnson.
+
+N: 46
+U: 3
+T: Anand, Lalu trilogy
+Q: Which of these works of fiction form a trilogy by Mulk Raj Anand?
+A. The Village
+B. The Private Life of an Indian Prince
+C. Across the Black Waters
+D. The Sword and the Sickle
+E. The Road
+a) A, B and C
+b) A, C and D
+c) B, D and E
+d) C, D and E
+ANS: b
+EXP: The trilogy follows Lal Singh (Lalu) from his Punjab village to the trenches of the First World War and back to peasant politics. *The Road* is a separate, later novel.
+
+N: 47
+U: 3
+T: Faulkner, novels
+Q: Which of these works were written by William Faulkner?
+A. Sanctuary
+B. Color Struck
+C. Jesus, the Son of Man
+D. Light in August
+E. Absalom, Absalom!
+a) A, B and C
+b) B, C and D
+c) A, D and E
+d) C, D and E
+ANS: c
+EXP: The three Faulkner novels are from 1931, 1932 and 1936. *Color Struck* is a play by Zora Neale Hurston, and *Jesus, the Son of Man* is by Kahlil Gibran.
+
+N: 48
+U: 3
+T: Edwardian novelists
+Q: Who among these are called Edwardian novelists?
+A. George Eliot
+B. Arnold Bennett
+C. H. G. Wells
+D. E. M. Forster
+E. Robert Louis Stevenson
+a) A, B and C
+b) A, C and D
+c) B, C and D
+d) B, D and E
+ANS: c
+EXP: The Edwardian label covers the reign of Edward VII (1901-1910), when Bennett, Wells and Forster made their names. George Eliot died in 1880 and Stevenson in 1894.
+
+N: 49
+U: 3
+T: Gibbon, A Scots Quair
+Q: Which books make up Lewis Grassic Gibbon's *A Scots Quair*?
+A. Sunset Song
+B. Brothers and Sisters
+C. Cloud Howe
+D. Men and Wives
+E. Grey Granite
+a) A, B and C
+b) A, C and E
+c) B, C and E
+d) C, D and E
+ANS: b
+EXP: The trilogy (1932-34) follows Chris Guthrie from farm to small town to city. *Brothers and Sisters* and *Men and Wives* are by Ivy Compton-Burnett.
+
+N: 50
+U: 2
+T: Movement poets
+Q: Which of these poets belong to the Movement?
+A. Donald Davie
+B. H. D. (Hilda Doolittle)
+C. Michael Longley
+D. Philip Larkin
+E. Derek Walcott
+a) A and E
+b) A and D
+c) B and E
+d) C and D
+ANS: b
+EXP: Davie and Larkin both appear in Robert Conquest's anthology *New Lines* (1956), the Movement's showcase. H. D. was an Imagist, and Longley belongs to the later Belfast poets.
+
+N: 51
+U: 2
+T: Oxford Professor of Poetry
+Q: Which of these poets held the Oxford Professor of Poetry chair?
+A. James Fenton
+B. Margaret Atwood
+C. Seamus Heaney
+D. Anne Sexton
+E. Paul Muldoon
+a) B, C and D
+b) A, B and C
+c) A, C and E
+d) C, D and E
+ANS: c
+EXP: Heaney held the chair from 1989, Fenton followed him in 1994 and Muldoon in 1999. Matthew Arnold and W. H. Auden are earlier holders worth knowing.
+
+N: 52
+U: 8
+T: John Dennis, works
+Q: Which of these works were written by John Dennis?
+A. The Advancement and Reformation of Modern Poetry
+B. The Christian Hero
+C. The Grounds of Criticism in Poetry
+D. The Conscious Lovers
+E. An Essay on the Genius and Writings of Shakespeare
+a) A, B and C
+b) A, C and E
+c) B, C and D
+d) C, D and E
+ANS: b
+EXP: Dennis was a leading critic of the early eighteenth century who linked great poetry with passion and religion. *The Christian Hero* and *The Conscious Lovers* are both by Richard Steele.
+
+N: 53
+U: 4
+T: Carlyle, works
+Q: Which of these works were written by Thomas Carlyle?
+A. Chartism
+B. Past and Present
+C. The French Revolution
+D. Suspiria de Profundis
+E. The English Mail Coach
+a) A, B and C
+b) B, C and D
+c) A, B and D
+d) C, D and E
+ANS: a
+EXP: Carlyle's three are from 1839, 1843 and 1837. *Suspiria de Profundis* and "The English Mail-Coach" are by Thomas De Quincey.
+
+N: 54
+U: 5
+T: Corpus linguistics
+Q: Which of these statements about corpus linguistics are true?
+A. It works with a collection of naturally occurring spoken and written texts.
+B. It has ensured the supremacy of speech over writing.
+C. It is about teaching linguistics at school level.
+D. It is a method that uses computer-based empirical analysis of language use.
+E. It is based purely on Chomskyan linguistics.
+a) A and B
+b) B and C
+c) A and D
+d) C and E
+ANS: c
+EXP: A corpus is a large body of real texts that a computer can search for patterns of use. Statement E is the reverse of the truth, since Chomsky preferred the native speaker's intuition to corpus data.
+
+N: 55
+U: 8
+T: Cambridge critics
+Q: Who among these are known as the Cambridge Critics?
+A. Arthur Quiller-Couch
+B. F. R. Leavis
+C. George Saintsbury
+D. I. A. Richards
+E. William Empson
+a) B, C and D
+b) A, B and C
+c) A, C and E
+d) B, D and E
+ANS: d
+EXP: Richards, his pupil Empson, and Leavis made close reading the mark of Cambridge English. Quiller-Couch did hold the chair at Cambridge, but he belonged to the older, appreciative style of criticism.
+
+N: 56
+U: 8
+T: New Criticism, key terms
+Q: Which of these terms are integral to New Criticism?
+A. Tension
+B. Mirror Stage
+C. Irony
+D. Polyphony
+E. Paradox
+a) B, C and D
+b) A, B and C
+c) A, C and E
+d) B, D and E
+ANS: c
+EXP: Tension is Allen Tate's term, and irony and paradox are Cleanth Brooks's. The mirror stage belongs to Lacan and polyphony to Bakhtin.
+
+N: 57
+U: 8
+T: Victorian criticism, texts
+Q: Which of these are significant texts of Victorian criticism?
+A. Studies in the History of the Renaissance
+B. From Ritual to Romance (printed as "From Rituals to Romance")
+C. "Hamlet and His Problems"
+D. "The Function of Criticism at the Present Time"
+E. Modern Painters
+a) B, C and D
+b) A, D and E
+c) A, C and D
+d) B, D and E
+ANS: b
+EXP: They are by Pater (1873), Arnold (1864) and Ruskin (from 1843). Jessie Weston's *From Ritual to Romance* and T. S. Eliot's Hamlet essay belong to around 1920.
+
+N: 58
+U: 7
+T: Frankfurt School
+Q: Which of these facts about the Frankfurt School are correct?
+A. It was founded in Frankfurt in 1925.
+B. Adorno and Horkheimer were two of its members.
+C. It established the term "Critical Theory".
+D. It had strong ties with the Moscow Linguistic Circle.
+E. It was forced into exile by the rise of Nazism.
+a) B, C and D
+b) A, B and C
+c) A, C and E
+d) B, C and E
+ANS: d
+EXP: The Institute for Social Research was founded in 1923, not 1925, which rules out A. It moved to the United States in the 1930s after the Nazis took power.
+
+N: 59
+U: 7
+T: Stuart Hall, works
+Q: Which of these works were written by the cultural theorist Stuart Hall?
+A. "Encoding/decoding"
+B. "The Rediscovery of 'Ideology': Return of the Repressed in Media Culture and Communication Studies"
+C. The Raw and the Cooked
+D. "What is Digital Humanities?"
+E. "Culture Industry"
+a) A and B
+b) B and C
+c) C and D
+d) D and E
+ANS: a
+EXP: "Encoding/decoding" describes dominant, negotiated and oppositional readings of a media message. *The Raw and the Cooked* is by Lévi-Strauss, and the culture industry is Adorno and Horkheimer's idea.
+
+N: 60
+U: 7
+T: Baudrillard, hyperreality
+Q: Which of these concepts are associated with Jean Baudrillard?
+A. Hyperreality
+B. Bricolage
+C. Rhizome
+D. Simulacra
+E. Dispositif
+a) A and B
+b) A and E
+c) C and D
+d) A and D
+ANS: d
+EXP: Baudrillard argues in *Simulacra and Simulation* that copies without originals now make up a "hyperreal" world. Bricolage is Lévi-Strauss's term, rhizome Deleuze and Guattari's, and dispositif Foucault's.
+
+N: 61
+U: 1
+T: Jonson, plays
+Q: Which two of these plays were written by Ben Jonson?
+A. Flowers for Latin Speaking
+B. The Devil is an Ass
+C. Sapho and Phao
+D. The Woman in the Moon
+E. The Staple of News
+a) A and D
+b) A and C
+c) B and E
+d) D and E
+ANS: c
+EXP: *The Devil is an Ass* (1616) and *The Staple of News* (1626) are later comedies by Jonson. *Sapho and Phao* and *The Woman in the Moon* are by John Lyly, and the Latin phrase book is by Nicholas Udall.
+
+N: 62
+U: 1
+T: Gay, Pope and Arbuthnot
+Q: Which playwrights worked together on the satire *Three Hours after Marriage*?
+A. John Gay
+B. John Dryden
+C. Alexander Pope
+D. William Congreve
+E. John Arbuthnot
+a) A, B and D
+b) A, C and E
+c) A, B and E
+d) A, D and E
+ANS: b
+EXP: Gay, Pope and Arbuthnot, all members of the Scriblerus Club, wrote it together in 1717. Dryden is impossible, since he died in 1700.
+
+N: 63
+U: 1
+T: Bhasa, plays
+Q: Which three of these plays are by the Sanskrit dramatist Bhasa?
+A. Charudatta
+B. Ratnavali
+C. Urubhanga
+D. Malavikagnimitram
+E. Karnabharam
+a) A, B and D
+b) A, C and E
+c) B, C and E
+d) C, D and E
+ANS: b
+EXP: *Urubhanga* and *Karnabharam* are Bhasa's one-act plays from the *Mahabharata*, and *Charudatta* lies behind Shudraka's *Mricchakatika*. *Ratnavali* is by Harsha and *Malavikagnimitram* by Kalidasa.
+
+N: 64
+U: 2
+T: T. S. Eliot, Prufrock
+Q: Which of these figures are named in "The Love Song of J. Alfred Prufrock"?
+A. Ezra Pound
+B. Michelangelo
+C. Valerie Eliot
+D. Hamlet
+E. Walt Whitman
+a) A, C and E
+b) B and D
+c) B, D and E
+d) D and E
+ANS: b
+EXP: The women in the poem talk of Michelangelo, and Prufrock says he is not Prince Hamlet. Pound helped to get the poem published in 1915, but he is not named in it.
+
+N: 65
+U: 2
+T: Ramanujan, life and work
+Q: A. K. Ramanujan was also:
+A. a photographer
+B. a translator
+C. a painter
+D. a classical singer
+E. a teacher at the University of Chicago
+a) A, C and E
+b) B, C and D
+c) B and D
+d) B and E
+ANS: d
+EXP: Ramanujan taught at Chicago for about three decades and translated classical Tamil and medieval Kannada poetry, as in *The Interior Landscape* and *Speaking of Siva*.
+
+N: 66
+U: 3
+T: Authors and works
+Q: Match List I with List II.
+| A. Graham Greene | I. Down and Out in Paris and London |
+| B. Daniel Defoe | II. The Grass is Singing |
+| C. George Orwell | III. A Journal of the Plague Year |
+| D. Doris Lessing | IV. A Sort of Life |
+a) A-IV, B-I, C-II, D-III
+b) A-IV, B-III, C-I, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: b
+EXP: *A Sort of Life* is Greene's autobiography, and *The Grass is Singing* (1950) is Lessing's first novel. Defoe's book, about the plague of 1665, was written in 1722.
+
+N: 67
+U: 3
+T: Victorian novelists and works
+Q: Match List I with List II.
+| A. George Meredith | I. The Virginians |
+| B. George Eliot | II. Scenes of Clerical Life |
+| C. Charlotte Brontë | III. Evan Harrington |
+| D. William Makepeace Thackeray | IV. The Professor |
+a) A-III, B-II, C-IV, D-I
+b) A-IV, B-III, C-I, D-II
+c) A-I, B-II, C-III, D-IV
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: *Scenes of Clerical Life* was George Eliot's first book of fiction, and *The Professor* was Charlotte Brontë's first novel, printed only after her death. *The Virginians* continues Thackeray's *Henry Esmond*.
+
+N: 68
+U: 3
+T: Indian English novelists and works
+Q: Match List I with List II.
+| A. Humayun Kabir | I. A Goddess Named Gold |
+| B. Bhabani Bhattacharya | II. Men and Rivers |
+| C. Manohar Malgonkar | III. Combat of Shadows |
+| D. Kamala Markandaya | IV. Possession |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-I, B-II, C-III, D-IV
+d) A-II, B-I, C-III, D-IV
+ANS: d
+EXP: Kabir's only novel, *Men and Rivers*, is set among the river people of East Bengal. Bhattacharya's *A Goddess Named Gold* is set just before Independence.
+
+N: 69
+U: 2
+T: Indian English poets and works
+Q: Match List I with List II.
+| A. The Feast of Youth | I. Meena Kandasamy |
+| B. Hunger | II. P. Lal |
+| C. Writers Workshop | III. Harindranath Chattopadhyay |
+| D. Touch | IV. Jayanta Mahapatra |
+a) A-II, B-III, C-IV, D-I
+b) A-II, B-III, C-I, D-IV
+c) A-III, B-IV, C-II, D-I
+d) A-IV, B-II, C-I, D-III
+ANS: c
+EXP: P. Lal founded Writers Workshop, the Calcutta publishing house, in 1958. "Hunger" is one of Jayanta Mahapatra's best-known poems, and *Touch* is Meena Kandasamy's first collection.
+
+N: 70
+U: 2
+T: Auden group
+Q: Match List I with List II.
+| A. Lions and Shadows | I. W. H. Auden |
+| B. The Still Centre | II. Louis MacNeice |
+| C. Translation of Agamemnon | III. Stephen Spender |
+| D. The Sea and the Mirror | IV. Christopher Isherwood |
+a) A-IV, B-III, C-II, D-I
+b) A-II, B-III, C-I, D-IV
+c) A-III, B-II, C-IV, D-I
+d) A-IV, B-II, C-I, D-III
+ANS: a
+EXP: All four belonged to the Auden circle of the 1930s. *Lions and Shadows* is Isherwood's lightly fictional autobiography, and *The Sea and the Mirror* is Auden's commentary on *The Tempest*.
+
+N: 71
+U: 8
+T: Critical terms and critics
+Q: Match List I with List II.
+| A. Egotistical Sublime | I. Matthew Arnold |
+| B. Willing Suspension of Disbelief | II. Joseph Addison |
+| C. Touchstone | III. John Keats |
+| D. Pleasures of the Imagination | IV. Samuel Taylor Coleridge |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-II, B-IV, C-I, D-III
+d) A-II, B-IV, C-I, D-II
+ANS: a
+EXP: Keats used "egotistical sublime" of Wordsworth, in a letter of 1818, and set it against his own idea of the poet without a fixed self. Addison's papers on the pleasures of the imagination ran in *The Spectator* in 1712.
+
+N: 72
+U: 8
+T: Critics and ideas
+Q: Match List I with List II.
+| A. Response to Stephen Gosson | I. Aristotle |
+| B. The Individual Talent | II. Matthew Arnold |
+| C. Catharsis | III. T. S. Eliot |
+| D. Sweetness and Light | IV. Philip Sidney |
+a) A-IV, B-II, C-III, D-I
+b) A-IV, B-III, C-I, D-II
+c) A-IV, B-III, C-II, D-I
+d) A-IV, B-I, C-II, D-III
+ANS: b
+EXP: Sidney's *Apology* is usually read as an answer to Gosson's *School of Abuse* (1579), which was dedicated to him. Arnold borrowed "sweetness and light" from Swift for *Culture and Anarchy*.
+
+N: 73
+U: 8
+T: New Criticism, texts
+Q: Match List I with List II.
+| A. Practical Criticism | I. John Crowe Ransom |
+| B. The New Criticism | II. F. R. Leavis |
+| C. The Well Wrought Urn | III. I. A. Richards |
+| D. The Great Tradition | IV. Cleanth Brooks |
+a) A-II, B-I, C-III, D-IV
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: Ransom's *The New Criticism* (1941) gave the movement its name. Brooks took his title, *The Well Wrought Urn*, from Donne's "The Canonization".
+
+N: 74
+U: 9
+T: Barthes, dates of works
+Q: Match the works of Roland Barthes in List I with their years in List II.
+| A. Writing Degree Zero | I. 1957 |
+| B. Mythologies | II. 1953 |
+| C. The Empire of Signs | III. 1973 |
+| D. The Pleasure of the Text | IV. 1970 |
+a) A-IV, B-II, C-III, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-IV, B-III, C-II, D-I
+d) A-II, B-I, C-IV, D-III
+ANS: d
+EXP: The list shows his path from the study of style (1953) and popular myth (1957) to Japan as a system of signs (1970) and the reader's pleasure (1973). *S/Z* also belongs to 1970.
+
+N: 75
+U: 7
+T: Cultural theorists and concepts
+Q: Match List I with List II.
+| A. Antonio Gramsci | I. Popular Culture |
+| B. Pierre Bourdieu | II. Hegemony |
+| C. Dick Hebdige | III. Cultural Capital |
+| D. Raymond Williams | IV. Subculture |
+a) A-IV, B-I, C-II, D-III
+b) A-II, B-III, C-IV, D-I
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-III, C-I, D-II
+ANS: b
+EXP: Hebdige wrote *Subculture: The Meaning of Style* (1979), on punks, mods and others. Gramsci's hegemony is rule by consent, and Bourdieu's cultural capital is the advantage that taste and education give.
+
+N: 76
+U: 1
+T: Indian English playwrights, birth order
+Q: Arrange these playwrights in order of their year of birth.
+A. Asif Currimbhoy
+B. Gurcharan Das
+C. Nissim Ezekiel
+D. Gieve Patel
+E. Cyrus Mistry
+a) A, D, C, B, E
+b) E, C, B, D, A
+c) C, A, D, B, E
+d) C, E, D, A, B
+ANS: c
+EXP: Ezekiel was born in 1924, Currimbhoy in 1928, Patel in 1940, Das in 1943 and Mistry in 1956.
+
+N: 77
+U: 2
+T: English poetry, order of works
+Q: Arrange these texts in order of publication.
+A. "September 1, 1939"
+B. "The Collar"
+C. Beppo
+D. Paradise Lost
+E. Seeing Things
+a) B, D, C, A, E
+b) B, A, E, C, D
+c) A, E, B, C, D
+d) C, B, A, D, E
+ANS: a
+EXP: Herbert's "The Collar" is from 1633, Milton's epic from 1667, Byron's *Beppo* from 1818, Auden's poem from 1939 and Heaney's *Seeing Things* from 1991.
+
+N: 78
+U: 2
+T: Indian English poetry, order of works
+Q: Arrange these Indian books of poetry in order of publication.
+A. Time to Change
+B. Banaras and Other Poems
+C. Savitri
+D. The Golden Threshold
+E. Anthropocene: Climate Change, Contagion, Consolation
+a) B, D, E, C, A
+b) D, C, A, B, E
+c) A, B, C, D, E
+d) C, E, B, A, D
+ANS: b
+EXP: Sarojini Naidu's *The Golden Threshold* (1905) comes first, then Sri Aurobindo's *Savitri* (complete by 1951) and Ezekiel's *A Time to Change* (1952). Sudeep Sen's *Anthropocene*, written around the pandemic, is clearly last.
+
+N: 79
+U: 3
+T: English novels 1890-1916, order
+Q: Arrange these novels in order of publication.
+A. Tess of the d'Urbervilles
+B. Kim
+C. The Old Wives' Tale
+D. The Time Machine
+E. A Portrait of the Artist as a Young Man
+a) A, D, B, C, E
+b) D, A, C, B, E
+c) B, D, A, C, E
+d) A, C, B, E, D
+ANS: a
+EXP: The years are 1891 (*Tess*), 1895 (*The Time Machine*), 1901 (*Kim*), 1908 (*The Old Wives' Tale*) and 1916 (*A Portrait*).
+
+N: 80
+U: 3
+T: Indian English novels, order
+Q: Arrange these texts in order of publication.
+A. Two Virgins
+B. The Painter of Signs
+C. Shadow from Ladakh
+D. A Bend in the Ganges
+E. To Whom She Will
+a) A, B, C, D, E
+b) D, B, E, C, A
+c) E, D, C, A, B
+d) C, D, E, A, B
+ANS: c
+EXP: The order is Jhabvala's *To Whom She Will* (1955), Malgonkar's *A Bend in the Ganges* (1964), Bhattacharya's *Shadow from Ladakh* (1966), Markandaya's *Two Virgins* (1973) and Narayan's *The Painter of Signs* (1976).
+
+N: 81
+U: 4
+T: English prose writers, birth order
+Q: Arrange these writers of non-fictional prose in order of their year of birth.
+A. Joseph Addison
+B. Francis Bacon
+C. Charles Lamb
+D. Virginia Woolf
+E. Matthew Arnold
+a) A, D, C, B, E
+b) B, A, C, E, D
+c) C, A, D, E, B
+d) D, C, B, A, E
+ANS: b
+EXP: Bacon was born in 1561, Addison in 1672, Lamb in 1775, Arnold in 1822 and Woolf in 1882.
+
+N: 82
+U: 4
+T: English essays, order of works
+Q: Arrange these texts in chronological order.
+A. The Advancement of Learning
+B. An Apologie for Poetry
+C. "The Uses of the Spectator"
+D. "My Relations"
+E. "How it Strikes a Contemporary"
+a) A, B, C, D, E
+b) B, A, C, D, E
+c) C, A, D, E, B
+d) D, C, B, A, E
+ANS: b
+EXP: Sidney's *Apologie* was printed in 1595, before Bacon's *Advancement* (1605). Then come Addison (1711), Lamb's essay from the Elia series (1821) and Woolf's essay on modern criticism (1923).
+
+N: 83
+U: 8
+T: English criticism, order of works
+Q: Arrange these works in order of publication.
+A. Essay of Dramatic Poesy
+B. A Room of One's Own
+C. Culture and Anarchy
+D. The Lives of the Poets
+E. "Preface to the Lyrical Ballads"
+a) A, D, E, C, B
+b) D, A, E, B, C
+c) A, C, D, E, B
+d) E, D, C, A, B
+ANS: a
+EXP: Dryden's essay is from 1668, Johnson's *Lives* from 1779-81, Wordsworth's Preface from 1800, Arnold's book from 1869 and Woolf's from 1929.
+
+N: 84
+U: 7
+T: Raymond Williams, order of works
+Q: Arrange these works by Raymond Williams in order of publication.
+A. The Long Revolution
+B. Culture and Society
+C. Marxism and Literature
+D. Writing in Society
+E. The Politics of Modernism
+a) A, B, C, D, E
+b) B, A, C, D, E
+c) C, A, D, E, B
+d) D, C, B, A, E
+ANS: b
+EXP: *Culture and Society* (1958) comes before *The Long Revolution* (1961), which continues it. *Marxism and Literature* is from 1977, *Writing in Society* from the 1980s, and *The Politics of Modernism* came out in 1989 after his death.
+
+N: 85
+U: 9
+T: World events behind theory
+Q: Arrange these events, which affected literary criticism and theory, in chronological order.
+A. Man's first flight to the Moon
+B. End of World War II
+C. Martin Luther King Jr.'s "I Have a Dream" speech
+D. Russian Revolution
+E. India's Independence
+a) C, D, E, A, B
+b) D, A, E, B, C
+c) C, E, B, D, A
+d) D, B, E, C, A
+ANS: d
+EXP: The dates are 1917 (Russian Revolution), 1945 (end of the war), 1947 (Independence), August 1963 (King's speech) and the end of the 1960s (the Apollo flights).
+
+N: 86
+U: 1
+T: Bentley, The Life of the Drama
+Q: Consider the two statements.
+Statement I: *The Life of the Drama* was written by Eric Bentley.
+Statement II: *The Life of the Drama* highlights the lives of certain important dramatists of the twentieth century.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement II is true but Statement I is false
+ANS: c
+EXP: Bentley's book of 1964 is about the parts of a play, such as plot, character, dialogue and thought, and about kinds of drama. It is not a set of biographies, though the word "Life" in the title invites that mistake.
+
+N: 87
+U: 2
+T: Wordsworth, Immortality Ode
+Q: Consider the two statements.
+Statement I: "Ode: Intimations of Immortality from Recollections of Early Childhood" was published in 1807.
+Statement II: The poem sums up Wordsworth's philosophy of childhood.
+a) Both Statement I and Statement II are false
+b) Both Statement I and Statement II are true
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: b
+EXP: The ode closed *Poems, in Two Volumes* (1807). It pictures the child as close to a divine origin, a vision that fades into "the light of common day" as we grow up.
+
+N: 88
+U: 8
+T: Criticism, definition and types
+Q: Consider the two statements.
+Statement 1: Criticism is the construction of a judgement about the negative or positive qualities of someone or something.
+Statement 2: Criticism can be theoretical, practical, impressionistic, affective, prescriptive or descriptive.
+a) Statement 1 is true but Statement 2 is false
+b) Statement 1 is false but Statement 2 is true
+c) Both Statement 1 and Statement 2 are false
+d) Both Statement 1 and Statement 2 are true
+ANS: d
+EXP: The word comes from the Greek *krinein*, to judge, which supports Statement 1. Statement 2 lists the usual types, for example Dryden's prescriptive and Pater's impressionistic criticism.
+
+N: 89
+U: 9
+T: Queer theory and race
+Q: Consider the Assertion (A) and the Reason (R).
+Assertion (A): The experience of homosexuality in a homophobic culture is different for whites and for blacks.
+Reason (R): Sexuality and sexual identity are experienced differently by whites and by blacks.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: The reasoning is that of intersectionality: race and sexuality act together, so a general difference in how sexual identity is lived (R) explains the particular case in A. Black feminist and queer critics made this argument.
+
+N: 90
+U: 7
+T: Cultural studies, meaning of culture
+Q: Consider the Assertion (A) and the Reason (R).
+Assertion (A): Scholars of cultural studies hold that "culture" in this field is political in emphasis, rather than aesthetic or humanist.
+Reason (R): The object of study in cultural studies is "high art" and the exalted literary canon.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: Cultural studies looks at everyday and popular culture as a place of power and conflict, so A holds. R describes the traditional view of culture that the field set out to challenge.
+
+P: (Passage summarised in our own words.) The poem is George Barker's sonnet "To My Mother". The speaker addresses a woman who is very dear to him but far away. He remembers her sitting below a window. The third line compares her in hugeness to the continent of Asia and her laughter to an earthquake. She has gin and chicken in her Irish hand. She is lively and generous, and most tender to the lame dogs and hurt birds around her. When a bomber passes she will not go to the cellar, but stays at the table like a mountain that only faith can move. He sends her all his faith and love, to tell her that her time of mourning will pass.
+
+N: 91
+U: 2
+T: Barker, To My Mother
+Q: Towards whom is the person described in the poem sympathetic?
+a) Wounded human beings only
+b) Wounded birds only
+c) Disabled dogs and wounded birds
+d) Animals and birds in general
+ANS: c
+EXP: The poem names lame dogs and hurt birds as the creatures she cares for. Option d is too wide, since the point is her tenderness to the injured.
+
+N: 92
+U: 2
+T: Barker, To My Mother
+Q: The person described is most likely to be:
+a) a non-believer
+b) a Christian
+c) a believer
+d) a Marxist
+ANS: c
+EXP: The poem says that only faith can move her and sends her the speaker's faith. It never names a religion, so "a Christian" claims more than the lines allow.
+
+N: 93
+U: 2
+T: Barker, To My Mother
+Q: The poem makes use of:
+a) cartographic and nature images
+b) nature images only
+c) medical images
+d) astronomical images
+ANS: a
+EXP: Asia is an image from the map, while the mountain, dogs and birds come from nature. The continent rules out option b.
+
+N: 94
+U: 2
+T: Barker, To My Mother
+Q: The person described in the poem:
+a) is alive
+b) is dead
+c) is deaf
+d) will be dead soon
+ANS: a
+EXP: The speaker uses the present tense for her and sends her a message, so she is alive. The wish that she move out of mourning concerns her grief, not her death.
+
+N: 95
+U: 2
+T: Barker, To My Mother
+Q: The third line of the poem suggests something about:
+a) the person's complexion
+b) the person's physique
+c) the person's nationality
+d) the continent the person belongs to
+ANS: b
+EXP: The comparison with Asia is about size, so it describes her large build. Nationality is a trap: the word "Irish" comes in the next line.
+
+P: (Passage summarised in our own words.) Practical criticism studies a poem apart from the conditions in which it was produced. I. A. Richards developed the method at Cambridge in the 1920s. He believed that close attention to the words and to technical effects would show whether a poem was really good. The method looks for coherence in images, themes and patterns of language. Richards thought of it as scientific, and as leading to objective judgements of value. The American New Critics, among them John Crowe Ransom and Cleanth Brooks, were strongly influenced by it. Their approach ranked texts, and valued those that gave universal meaning through aesthetic form above formula writing. This favoured group makes up the literary canon.
+
+N: 96
+U: 8
+T: Richards, close reading
+Q: What does close reading mean in the passage?
+a) Reading a text by an interdisciplinary mode of inquiry
+b) Reading a text for its emotional effect
+c) Reading a text through a phenomenological approach
+d) Reading a text by focusing on its words and technical aspects
+ANS: d
+EXP: The passage defines the method as attention to the words on the page and to technical effects. Emotional effect is what Wimsatt and Beardsley later warned against as the "affective fallacy".
+
+N: 97
+U: 8
+T: Richards, practical criticism
+Q: What was the purpose of I. A. Richards's practical criticism?
+a) To give criticism a practical view of life and human issues
+b) To bring in an objective approach to the study of texts
+c) To support the prescriptive function of literature
+d) To bring out the contextual aspects of a text
+ANS: b
+EXP: Richards saw the method as scientific, leading to objective judgements of value. Option d is the opposite of what he did, since he removed even the poets' names and dates from the poems he gave his students.
+
+N: 98
+U: 8
+T: Richards, practical criticism
+Q: "The methodology of practical criticism seeks coherence in images, themes and patterns of language." What does this imply about practical criticism?
+a) It involves a political way of interpreting texts
+b) It favours a pragmatic approach
+c) It judges texts purely as literary works, without placing them in context
+d) It is a criticism based on activism
+ANS: c
+EXP: If the critic looks only at images, themes and patterns inside the text, history and biography are left out. Later political approaches reacted against exactly this.
+
+N: 99
+U: 8
+T: Richards, value judgement
+Q: Which kind of value judgement did practical criticism promote?
+a) Giving weight to the author's intention
+b) Favouring the affective dimension
+c) Valuing historical scholarship
+d) Judging value in terms of universal truths
+ANS: d
+EXP: The passage says that texts giving universal meaning through aesthetic form were ranked highest. Intention and history are outside material, which the method sets aside.
+
+N: 100
+U: 8
+T: Literary canon
+Q: What does "literary canon" mean in the passage?
+a) A selection of random, arbitrary literary works
+b) A selection of works of Christian exegesis
+c) A selection of literary texts established as part of a great tradition
+d) A curated selection from popular literature
+ANS: c
+EXP: The canon is the group of texts ranked as the best, and the wording recalls F. R. Leavis's *The Great Tradition*. Option b plays on the older, biblical sense of "canon".
+P: end

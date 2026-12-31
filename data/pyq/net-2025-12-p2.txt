@@ -1,0 +1,1331 @@
+# id: net-2025-12-p2
+# title: UGC NET English, December 2025
+# exam: UGC NET
+# cycle: December 2025
+# short: Dec 2025
+# paper: 2
+# held: 5 January 2026, first shift
+# sort: 2025.12
+# key: Questions 1 to 57: NTA final key, as marked on EnglishFolio. Questions 58 to 100: the key given by Limitless Literature, which matches the final key on 56 of the first 57.
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2025/
+# complete: yes
+# note: Questions 58 to 90 follow the order of the second source (limitlessliterature.com, topic-wise page), so their numbers may differ from the booklet's. The lists of question 84 are from testbook.com, whose answer is the same.
+
+N: 1
+U: 9
+T: Freud, dream symbols
+Q: In Freud's *The Interpretation of Dreams*, hollow or enclosing objects stand for the female and long objects for the male. Which of these pairings is wrong?
+a) Ponds as female or yonic symbols
+b) Flowers as female or yonic symbols
+c) Towers as symbols of sexual pleasure
+d) Lances as male or phallic symbols
+ANS: c
+EXP: A tower is a long, upright object, so in this scheme it is a male (phallic) symbol. Sexual pleasure is linked with actions such as dancing, riding or flying, not with towers.
+
+N: 2
+U: 4
+T: Coleridge, silent revolutions
+Q: In 1832 Coleridge listed the "silent revolutions" that had taken place in England. Which item below is not one of them?
+a) The Professions fell off from the Church
+b) Fraternity fell off from Society
+c) Literature fell off from the Professions
+d) The Press fell off from Literature
+ANS: b
+EXP: Coleridge's list is a chain: professions from Church, literature from professions, press from literature. Fraternity and society play no part in it.
+
+N: 3
+U: 2
+T: Post-war English poetry
+Q: Assertion A: English poetry changed after 1945.
+Reason R: Some poets kept up the Romantic traditions in spite of Modernism.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: b
+EXP: Both statements hold, but the survival of Romantic habits is a continuity, so it cannot be the cause of the change. The change is usually tied to the war, the welfare state and the Movement's plain style.
+
+N: 4
+U: 7
+T: Bourdieu, Freud, Binet, Eco
+Q: Match the terms with the thinkers.
+| A. Habitus | I. Pierre Bourdieu |
+| B. Anaclisis | II. Sigmund Freud |
+| C. Fetishism | III. Alfred Binet |
+| D. Hyperreality | IV. Umberto Eco |
+a) A-III, B-II, C-I, D-IV
+b) A-II, B-I, C-III, D-IV
+c) A-I, B-II, C-III, D-IV
+d) A-IV, B-II, C-III, D-I
+ANS: c
+EXP: Habitus is Bourdieu's word for lasting, socially formed dispositions; anaclisis is Freud's term for sexual drives leaning on the self-preservative ones. Binet gave fetishism its sexual sense, and Eco wrote *Travels in Hyperreality*. Baudrillard is also famous for hyperreality, but he is not in the list.
+
+N: 5
+U: 3
+T: Brookmyre, 9/11 fiction
+Q: Assertion A: The attacks of 11 September 2001 were a defining event of the early twenty-first century.
+Reason R: Christopher Brookmyre's novel *A Big Boy Did It and Ran Away*, published two days earlier, was strikingly prescient.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: b
+EXP: Both are true, but a novel's foresight does not explain why the attacks defined the period. R is only a related fact.
+
+N: 6
+U: 8
+T: Critical quotations and their sources
+Q: Which statements are correctly matched with their texts?
+A. "The poet is indeed the right popular philosopher": *An Apology for Poetry*
+B. The proposal to "halt at the frontier of metaphysics": *The Metaphysical Poets*
+C. The complaint that frantic novels and German tragedies have driven out Shakespeare and Milton: *Preface to Lyrical Ballads*
+D. "For poetry the idea is everything": *The Study of Poetry*
+E. The couplet on the fool who exposes himself in verse: *Essay on Man*
+a) A, C and D only
+b) A, B and D only
+c) B, C and E only
+d) C, D and E only
+ANS: a
+EXP: Sidney, Wordsworth and Arnold are matched correctly. The "frontier of metaphysics" phrase comes from T. S. Eliot's "Tradition and the Individual Talent", and the couplet on the fool is from Pope's *Essay on Criticism*.
+
+N: 7
+U: 3
+T: Anita Desai, novels
+Q: In which novel by Anita Desai does a pregnant heroine leave her husband for the island of Manori, off Bombay?
+a) *Fire on the Mountain*
+b) *Clear Light of Day*
+c) *Where Shall We Go This Summer?*
+d) *Bye-Bye Blackbird*
+ANS: c
+EXP: Sita, expecting her fifth child, goes back to Manori in *Where Shall We Go This Summer?* (1975) because she does not want to give birth in a violent world. *Fire on the Mountain* is set in Kasauli.
+
+N: 8
+U: 7
+T: Raymond Williams, culture
+Q: Who called culture "one of the two or three most complicated words in the English language"?
+a) Raymond Williams
+b) John Storey
+c) Ben Agger
+d) Peter Goodall
+ANS: a
+EXP: The remark opens the entry "Culture" in Raymond Williams's *Keywords* (1976). John Storey quotes it in his textbook, which is why he is a tempting choice.
+
+N: 9
+U: 3
+T: E. M. Forster, contrasts
+Q: In which of these pairs is the contrast wrongly stated for the Forster novel?
+a) East and West in *A Passage to India*
+b) English and French culture in *Where Angels Fear to Tread*
+c) English and Italian culture in *A Room with a View*
+d) The Schlegels and the Wilcoxes in *Howards End*
+ANS: b
+EXP: *Where Angels Fear to Tread* (1905) sets English suburbia against Italy, in the town of Monteriano, not against France.
+
+N: 10
+U: 1
+T: Arnold, Empedocles on Etna
+Q: Matthew Arnold's *Empedocles on Etna* is an example of which form?
+a) Narrative poem
+b) Comedy
+c) Tragi-comedy
+d) Closet drama
+ANS: d
+EXP: It is a dramatic poem written to be read, not staged, which is what closet drama means. Arnold dropped it from his 1853 volume because its suffering finds no vent in action.
+
+N: 11
+U: 3
+T: Dystopian novel
+Q: Which of these is not a dystopian novel?
+a) George Orwell's *Nineteen Eighty-Four*
+b) Jane Austen's *Pride and Prejudice*
+c) Aldous Huxley's *Brave New World*
+d) William Golding's *Lord of the Flies*
+ANS: b
+EXP: *Pride and Prejudice* is a comedy of manners. *Lord of the Flies* counts because the boys' island society collapses into terror.
+
+N: 12
+U: 8
+T: Wordsworth criticism, chronology
+Q: Arrange these critical works in order of publication.
+A. T. S. Eliot, *The Use of Poetry and the Use of Criticism*
+B. J. C. Smith, *A Study of Wordsworth*
+C. D. G. James, *Scepticism and Poetry*
+D. Marjorie L. Barstow, *Wordsworth's Theory of Poetic Diction*
+E. Josephine Miles, *Pathetic Fallacy in the Nineteenth Century*
+a) D, A, C, E, B
+b) A, B, D, C, E
+c) C, A, E, B, D
+d) A, C, D, E, B
+ANS: a
+EXP: Barstow 1917, Eliot 1933, James 1937, Miles 1942, Smith 1944. Knowing that Barstow is the only one from before 1930 is enough to pick the option.
+
+N: 13
+U: 1
+T: Shaw, Arms and the Man
+Q: Arrange these facts about Shaw's *Arms and the Man* in chronological order.
+A. Its first performance at the Avenue Theatre
+B. The British film directed by Cecil Lewis
+C. The German film that was nominated for an Academy Award
+D. The Serbo-Bulgarian war in which the play is set
+E. The Old Vic revival with Ralph Richardson and Laurence Olivier
+a) D, A, E, C, B
+b) A, D, B, C, E
+c) A, D, C, E, B
+d) D, A, B, E, C
+ANS: d
+EXP: The war was in 1885, the premiere in 1894, the Cecil Lewis film in 1932, the Old Vic revival in 1944 and the German film *Helden* in 1958.
+
+N: 14
+U: 9
+T: Dollimore and Sinfield, cultural materialism
+Q: Dollimore and Sinfield give four characteristics of cultural materialism. Which of these is not one of them?
+a) Historical context
+b) Theoretical method
+c) Political commitment
+d) Transcendental significance
+ANS: d
+EXP: The four are historical context, theoretical method, political commitment and textual analysis. The first of them is meant precisely to undermine the transcendent meaning given to the literary text.
+
+N: 15
+U: 7
+T: Television and popular culture
+Q: Assertion A: Television is the popular cultural form of the twentieth and twenty-first centuries.
+Reason R: Meanings are produced, not simply transmitted, both by the encoders and by the audiences.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: b
+EXP: Both are accepted in cultural studies, but Stuart Hall's encoding and decoding model (R) explains how television makes meaning, not why it became the most popular form.
+
+N: 16
+U: 1
+T: Mystery cycles
+Q: Assertion A: The best-known mystery cycles come from York, Wakefield and Chester.
+Reason R: In the ninth century King Alfred encouraged writing in the vernacular as a second best, because Latin learning had grown weak.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: b
+EXP: Both facts are right, but Alfred's translation programme came some five centuries before the cycles and does not explain them. The plays grew out of the Corpus Christi festival and the town guilds.
+
+N: 17
+U: 5
+T: Morphemes, functional
+Q: Which of these is an example of a functional morpheme?
+a) teach
+b) and
+c) -er
+d) -ed
+ANS: b
+EXP: Functional morphemes are free grammatical words such as *and*, *the*, *in*. *Teach* is a lexical morpheme, *-er* is derivational and *-ed* is inflectional.
+
+N: 18
+U: 4
+T: Bacon, position as essayist
+Q: Assertion A: Bacon's position as an essayist is a peculiar one.
+Reason R: He bears no resemblance to Addison or Hazlitt.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: b
+EXP: Bacon's essays are impersonal, compressed counsels, unlike the friendly periodical or familiar essay. The key accepts both statements but does not treat the comparison as the cause of his peculiarity.
+
+N: 19
+U: 8
+T: Horace, Ars Poetica
+Q: Which of these is not a concern of Horace's *Ars Poetica*?
+a) The writer's detachment from work, tradition and custom
+b) The moral and social functions of poetry
+c) The part the audience plays in composition
+d) Awareness of literary history and of change in language
+ANS: a
+EXP: Horace asks for the opposite of detachment: long labour, study of the Greek models and respect for custom and usage. Teaching and delighting, the audience's taste and the life of words are all in the poem.
+
+N: 20
+U: 4
+T: Rousseau, Peter Gay on
+Q: Who wrote that Rousseau, like Plato, wanted to produce the moral man who would make the moral society?
+a) J. S. Mill
+b) Mary Wollstonecraft
+c) Dr Johnson
+d) Peter Gay
+ANS: d
+EXP: Peter Gay, the twentieth-century historian of the Enlightenment, made this comparison. Wollstonecraft is tempting because she argued with Rousseau over the education of women.
+
+N: 21
+U: 8
+T: Sidney, Apologie for Poetrie
+Q: Assertion A: Sidney's *Apologie for Poetrie* is a seminal text.
+Reason R: It is the first English synthesis of Renaissance criticism, drawing on Aristotle, Horace, Boccaccio and Scaliger.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: a
+EXP: Being the first to bring the classical and Italian critics together in English is exactly what makes the work seminal, so R explains A.
+
+N: 22
+U: 9
+T: Shklovsky, defamiliarisation
+Q: Assertion A: The technique of art is to make objects "unfamiliar" and so to lengthen perception.
+Reason R: The process of perception is an aesthetic end in itself and must be prolonged.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: a
+EXP: This is Viktor Shklovsky's argument in "Art as Technique" (1917). Art makes strange because perceiving is the point, so R gives the reason for A.
+
+N: 23
+U: 7
+T: Cultural theory, key terms
+Q: Match the terms with their meanings.
+| A. Feral | I. The way heterosexual men look at women as objects of desire |
+| B. Grand Narrative | II. The interior story as told or shown in film |
+| C. Gaze | III. The big stories, such as humanism, used to map human history |
+| D. Diegesis | IV. A state halfway between the domestic and the wild |
+a) A-I, B-III, C-II, D-IV
+b) A-IV, B-II, C-III, D-I
+c) A-IV, B-III, C-I, D-II
+d) A-II, B-III, C-I, D-IV
+ANS: c
+EXP: Grand narrative is Lyotard's term and the male gaze is Laura Mulvey's. Diegesis is the world and events inside the story; feral describes animals that have moved from tame to wild.
+
+N: 24
+U: 2
+T: Chaucer, works
+Q: Which statements about Chaucer's works are correct?
+A. *The Book of the Duchess* is an elegy for Blanche of Lancaster, who died in 1368.
+B. *The House of Fame* is the first work in English to echo Dante's journey.
+C. *The Canterbury Tales* takes in literary, social and moral concerns and goes beyond them.
+D. *The Legend of Good Women* calls on Cupid, Venus and similar abstractions.
+E. *The Miller's Tale* is a fable of deception in war, like *The Knight's Tale*.
+a) A, B and C only
+b) A, C and D only
+c) B, C and E only
+d) B, D and E only
+ANS: a
+EXP: E is plainly false: the Miller tells a fabliau of a cheated husband in Oxford, a comic answer to the Knight's romance. The key also rejects D and accepts A, B and C.
+
+N: 25
+U: 7
+T: Ien Ang, writings
+Q: Which of these works are by Ien Ang?
+A. "Wanted: Audiences"
+B. "Culture and Communication: Towards an Ethnographic Critique of Media Consumption in the Transnational Media System"
+C. "The Photographic Message"
+D. "Feminist Desire and Female Pleasure"
+E. "On Popular Music"
+a) A, C and D only
+b) A, B and E only
+c) B, C and E only
+d) A, B and D only
+ANS: d
+EXP: Ien Ang, author of *Watching Dallas*, writes on audiences and pleasure. "The Photographic Message" is by Roland Barthes and "On Popular Music" by Adorno.
+
+N: 26
+U: 9
+T: Showalter, three phases
+Q: In Elaine Showalter's account of women's writing, in which phase did women writers imitate the dominant male tradition?
+a) The colonial-feminism phase
+b) The feminist phase
+c) The female phase
+d) The feminine phase
+ANS: d
+EXP: *A Literature of Their Own* gives three phases: Feminine (1840-1880, imitation), Feminist (1880-1920, protest) and Female (1920 onwards, self-discovery). The names look alike, so learn them with their dates.
+
+N: 27
+U: 10
+T: MLA, in-text citation
+Q: Which of these in-text citations is wrong?
+a) A sentence that names no author, on doctors and the health effects of climate change, ending (Lemery and Auerbach 4-5)
+b) A sentence that begins "According to Naomi Baron" and quotes Baron on reading as half of literacy, ending (Baron 194)
+c) A sentence in which Gao Xingjian is named as saying that literature has nothing to do with utility, ending (7)
+d) A sentence in which the author mentions Bureau de la Rivière, another of Charles V's executors, ending (Christine 192)
+ANS: b
+EXP: In MLA style, when the author is named in the sentence the bracket holds only the page number, so it should be (194). Option c does this correctly.
+
+N: 28
+U: 2
+T: Poetry, genres
+Q: Match the kinds of poetry with the examples.
+| A. Dub poetry | I. "Tintern Abbey" |
+| B. Bucolic poetry | II. *Ariel* |
+| C. Confessional poetry | III. *The Dread Affair* |
+| D. Topographical poetry | IV. *Eclogues* |
+a) A-II, B-I, C-III, D-IV
+b) A-III, B-IV, C-II, D-I
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-II, C-III, D-IV
+ANS: b
+EXP: *The Dread Affair* is by the dub poet Benjamin Zephaniah, the *Eclogues* are Virgil's pastorals, *Ariel* is by Sylvia Plath, and "Tintern Abbey" describes a particular place.
+
+N: 29
+U: 5
+T: Phonetics, manner of articulation
+Q: Put these manners of articulation of English consonants in their usual order, starting from the plosives.
+A. Close approximation
+B. Intermittent closure
+C. Complete closure and sudden release
+D. Complete closure and slow release
+E. Open approximation
+a) A, D, C, E, B
+b) C, D, A, E, B
+c) C, A, D, B, E
+d) A, D, C, B, E
+ANS: b
+EXP: The labels describe plosives (C), affricates (D), fricatives (A), frictionless continuants or approximants (E) and trills (B).
+
+N: 30
+U: 9
+T: Loomba, definition of colonialism
+Q: Which postcolonial critic defined colonialism as "the conquest and control of other people's land and goods"?
+a) Meenakshi Mukherjee
+b) Leela Gandhi
+c) Harish Trivedi
+d) Ania Loomba
+ANS: d
+EXP: The definition is in the opening chapter of Ania Loomba's *Colonialism/Postcolonialism* (1998). Leela Gandhi wrote *Postcolonial Theory: A Critical Introduction*, published the same year.
+
+N: 31
+U: 5
+T: Phonetics, voicing
+Q: Which statements about voiced and voiceless sounds are correct?
+A. All 20 vowel sounds of English are voiced.
+B. When the vocal cords are drawn apart, the sounds produced are voiceless.
+C. The rapid opening and closing of the vocal cords is vibration, and the sound it gives is voiceless.
+D. Fifteen of the twenty-four consonants of English are voiced.
+E. The articulatory system includes some organs in the leg and the hand.
+a) A, B and D only
+b) B, C and D only
+c) A, C and E only
+d) B, D and E only
+ANS: a
+EXP: Vibration gives voice, so C turns the rule upside down. English (RP) has 15 voiced and 9 voiceless consonants: /p t k f θ s ʃ h tʃ/.
+
+N: 32
+U: 3
+T: Hardy, chronology of novels
+Q: Arrange these Hardy novels in order of publication.
+A. *The Trumpet Major*
+B. *The Hand of Ethelberta*
+C. *Tess of the d'Urbervilles*
+D. *The Woodlanders*
+E. *The Return of the Native*
+a) B, E, A, D, C
+b) E, D, A, B, C
+c) C, B, A, D, E
+d) D, B, E, A, C
+ANS: a
+EXP: *Ethelberta* 1876, *Return of the Native* 1878, *Trumpet Major* 1880, *Woodlanders* 1887, *Tess* 1891.
+
+N: 33
+U: 5
+T: Origin of language, bow-wow theory
+Q: Assertion A: All modern languages have some words whose pronunciation seems to echo natural sounds.
+Reason R: Early humans imitated the sounds of things around them, such as birds, and then used the imitations to name those things even when they were absent.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: a
+EXP: R states the "bow-wow" theory of the origin of language, which is offered as the explanation of onomatopoeic words. Its weakness is that such words are few in any language.
+
+N: 34
+U: 3
+T: Twentieth-century novel, chronology
+Q: Arrange these novels in order of publication.
+A. *The Handmaid's Tale*
+B. *Lucky Jim*
+C. *The Prime of Miss Jean Brodie*
+D. *Things Fall Apart*
+a) D, A, B, C
+b) B, D, C, A
+c) B, A, C, D
+d) D, B, A, C
+ANS: b
+EXP: *Lucky Jim* 1954, *Things Fall Apart* 1958, *The Prime of Miss Jean Brodie* 1961, *The Handmaid's Tale* 1985.
+
+N: 35
+U: 1
+T: Karnad, Hayavadana
+Q: Girish Karnad's *Hayavadana* and Thomas Mann's short novel *The Transposed Heads* are both based on a tale from which work?
+a) *Hitopadesha*
+b) *Panchatantra*
+c) *Jataka Katha*
+d) *Kathasaritsagara*
+ANS: d
+EXP: The story of the exchanged heads is one of the vampire's tales in Somadeva's eleventh-century *Kathasaritsagara*. Karnad took it through Mann's version and added the horse-headed man of the title.
+
+N: 36
+U: 5
+T: Linguistics, branches
+Q: Match the branches of language study with what they cover.
+| A. Phonology | I. Word system of languages |
+| B. Morphology | II. Sentence structure of languages |
+| C. Syntax | III. Meaning |
+| D. Semantics | IV. Sound systems of languages |
+a) A-IV, B-II, C-III, D-I
+b) A-IV, B-I, C-II, D-III
+c) A-I, B-IV, C-II, D-III
+d) A-I, B-III, C-II, D-IV
+ANS: b
+EXP: From smallest unit upwards: sounds (phonology), words (morphology), sentences (syntax), meaning (semantics).
+
+N: 37
+U: 7
+T: Berger, theories of the gaze
+Q: According to Jeremy Hawthorn, which work prepared the ground for theories of the gaze?
+a) John Berger, *Ways of Seeing*
+b) Michael Argyle and Mark Cook, *Gaze and Mutual Gaze*
+c) Sigmund Freud, *Three Essays on the Theory of Sexuality*
+d) Michel Foucault, *Discipline and Punish: The Birth of the Prison*
+ANS: a
+EXP: Berger's 1972 book argued that in European art men look and women are looked at, three years before Laura Mulvey's essay on the male gaze. Foucault's panopticon is a later and separate strand on surveillance.
+
+N: 38
+U: 3
+T: Mulk Raj Anand
+Q: Which statements about Mulk Raj Anand are correct?
+A. He was educated at Lahore, London and Cambridge and took a doctorate in philosophy.
+B. He was linked with the Progressive Writers' Movement and settled in London after the war.
+C. In *Coolie*, evil appears as greed, selfishness and inhumanity.
+D. In "The Barber's Trade Union" he makes Munoo the barber as memorable as Bakha.
+E. His early novels draw directly on everyday life.
+a) A, B and E only
+b) B, C and D only
+c) A, C and E only
+d) B, D and E only
+ANS: c
+EXP: After the war Anand came back to India and settled in Bombay, so B fails. The barber boy in the story is Chandu; Munoo is the hero of *Coolie*, so D fails.
+
+N: 39
+U: 8
+T: I. A. Richards, Principles of Literary Criticism
+Q: Which of these are chapters of I. A. Richards's *Principles of Literary Criticism*?
+A. "Poetry for Poetry's Sake"
+B. "Critical Principles: The Indemonstrability of Values"
+C. "On Looking at a Picture"
+D. "The Theory of Interpretation"
+E. "The Analysis of a Poem"
+a) A, C and E only
+b) A, B and C only
+c) C, D and E only
+d) B, C and D only
+ANS: a
+EXP: "Poetry for Poetry's Sake" answers A. C. Bradley, and "The Analysis of a Poem" holds Richards's diagram of the reader's response. B and D are not chapter titles of this book.
+
+N: 40
+U: 7
+T: Fiske, power of the audience
+Q: Who argued that the audience has power because meanings do not circulate in the cultural economy in the way that wealth does in the financial one?
+a) Tamar Liebes
+b) Elihu Katz
+c) Ien Ang
+d) John Fiske
+ANS: d
+EXP: John Fiske, in *Television Culture* (1987), separates the financial economy from the cultural economy, where viewers produce their own meanings and pleasures. Liebes and Katz studied how different groups watched *Dallas*.
+
+N: 41
+U: 6
+T: Indian literatures
+Q: Assertion A: A dozen or more languages and literatures flourish in India today, mostly on a regional basis.
+Reason R: The Aryans brought Sanskrit, Muslim rule led to Urdu and a composite culture, and British rule made Indo-Anglian literature possible.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: b
+EXP: R is a true account of outside influences on Indian writing, but it covers Sanskrit, Urdu and English, not the growth of the regional languages that A speaks of.
+
+N: 42
+U: 9
+T: Limbale, Dalit aesthetics
+Q: Which of these is not one of Sharankumar Limbale's conceptions of Dalit aesthetics?
+a) Human beings are first and foremost human: this is *satyam*
+b) The liberation of human beings is *shivam*
+c) The humanity of human beings is *sundaram*
+d) The equality, liberty, justice and fraternity of human beings are *satyam* and *sundaram*
+ANS: d
+EXP: In *Towards an Aesthetic of Dalit Literature* Limbale rewrites satyam, shivam and sundaram in human terms, one idea for each word. Option d mixes two of them and is not in his list.
+
+N: 43
+U: 9
+T: Woolf, A Room of One's Own
+Q: Which feminist asked why men drank wine and women water, why one sex was so prosperous and the other so poor, what effect poverty has on fiction, and what conditions are needed for works of art?
+a) Virginia Woolf
+b) Kate Millett
+c) Elaine Showalter
+d) Jane Freedman
+ANS: a
+EXP: The questions come after the two college meals described in *A Room of One's Own* (1929). Woolf's answer is money and a room of one's own.
+
+N: 44
+U: 9
+T: Archetypes, symbols
+Q: Match the archetypal symbols with their meanings.
+| A. The sea | I. Creative energy |
+| B. Rivers | II. Wisdom |
+| C. Sun | III. The mother of all life |
+| D. Serpent | IV. Death and rebirth |
+a) A-III, B-II, C-I, D-IV
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-III, C-I, D-IV
+d) A-II, B-IV, C-III, D-I
+ANS: b
+EXP: This is the list in Guerin's *Handbook of Critical Approaches to Literature*. Rivers mean death and rebirth because of baptism and the flow of time; the serpent can also mean evil or energy, but wisdom is the sense offered here.
+
+N: 45
+U: 7
+T: Will Wright, the Western
+Q: Will Wright found that the professional Western reverses the binary oppositions of the classic Western. In what order does John Storey report them?
+A. Hero / society
+B. Outside society / inside society
+C. Good / bad
+D. Weak / strong
+E. Wilderness / civilisation
+a) A, B, C, D, E
+b) A, C, B, D, E
+c) A, B, C, E, D
+d) E, A, B, C, D
+ANS: a
+EXP: Wright's *Sixguns and Society* applies Lévi-Strauss's binary oppositions to the Western. In Storey's summary the list begins with hero and society and ends with wilderness and civilisation.
+
+N: 46
+U: 7
+T: Essay film, chronology
+Q: The essay film was first theorised by Sergei Eisenstein, Hans Richter, Alexandre Astruc and others. Arrange these films and writings in order of their appearance.
+A. *As You See*
+B. *Notebook on Cities and Clothes*
+C. "The Film Essay: A New Type of Documentary Film"
+D. "The Camera Stylo"
+E. "Notes for a Film of 'Capital'"
+a) A, B, C, D, E
+b) E, C, D, A, B
+c) A, B, E, C, D
+d) A, B, C, E, D
+ANS: b
+EXP: Eisenstein's notes date from 1927-28, Richter's essay from 1940 and Astruc's from 1948. The two films are from the 1980s: Harun Farocki's *As You See* (1986) and Wim Wenders's *Notebook on Cities and Clothes* (1989).
+
+N: 47
+U: 9
+T: Canadian criticism
+Q: Match the Canadian writers with their critical works.
+| A. D. G. Jones | I. *Vertical Man/Horizontal World* |
+| B. Margaret Atwood | II. *Patterns of Isolation in English Canadian Fiction* |
+| C. John Moss | III. *Survival* |
+| D. Laurence Ricou | IV. *Butterfly on Rock* |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-I, C-IV, D-II
+c) A-II, B-III, C-I, D-IV
+d) A-I, B-IV, C-II, D-III
+ANS: a
+EXP: All four are thematic studies of the early 1970s. Atwood's *Survival* (1972) is the famous one and leaves only options a and c; Jones's *Butterfly on Rock* (1970) then decides for a.
+
+N: 48
+U: 5
+T: Syllables, counting
+Q: Arrange these words by number of syllables, from fewest to most.
+A. Demonstrate
+B. Orange
+C. Girl
+D. Agriculture
+E. Relativity
+a) B, E, C, D, A
+b) C, B, A, D, E
+c) C, B, E, D, A
+d) B, C, E, D, A
+ANS: b
+EXP: Girl 1, or-ange 2, dem-on-strate 3, ag-ri-cul-ture 4, rel-a-tiv-i-ty 5.
+
+N: 49
+U: 7
+T: McRobbie, Jackie
+Q: Which four subcodes does Angela McRobbie find in the girls' magazine *Jackie*?
+a) Cinema; personal and domestic life; fashion and beauty; pop music
+b) Romance; personal and domestic life; fashion and beauty; mall culture
+c) Romance; personal and domestic life; fashion and beauty; pop music
+d) Cinema; personal and domestic life; cosmetics and beauty; pop music
+ANS: c
+EXP: McRobbie reads *Jackie* as an ideology of teenage femininity with four codes: romance, personal and domestic life, fashion and beauty, and pop music. Romance is the leading one, so options with cinema fall out at once.
+
+N: 50
+U: 7
+T: Cultural studies, authors and works
+Q: Match the authors with their works.
+| A. John Fiske | I. *Watching Dallas* |
+| B. Rachel Bowlby | II. *Fiction and the Reading Public* |
+| C. Ien Ang | III. *Television Culture* |
+| D. Q. D. Leavis | IV. *Just Looking: Consumer Culture in Dreiser, Gissing and Zola* |
+a) A-III, B-IV, C-I, D-II
+b) A-II, B-I, C-III, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-IV, B-II, C-III, D-I
+ANS: a
+EXP: Q. D. Leavis's 1932 study belongs to the *Scrutiny* line, while Ang and Fiske defend popular television and its viewers.
+
+N: 51
+U: 5
+T: Saussure, arbitrariness of the sign
+Q: Which statement misreports what Saussure says about the arbitrary nature of the sign in the *Course in General Linguistics*?
+a) The bond between the signifier and the signified is arbitrary.
+b) The linguistic sign is arbitrary.
+c) The word "symbol" has been used for the linguistic sign, or more exactly for the signified.
+d) A symbol is never wholly arbitrary, because there is a rudiment of a natural bond.
+ANS: c
+EXP: Saussure says that "symbol" has been used for the signifier, not the signified. He rejects the word because a symbol, such as the scales of justice, keeps a natural link with its meaning.
+
+N: 52
+U: 6
+T: Indian English poets, backgrounds
+Q: Match these poets with the family or community they come from.
+| A. A. K. Ramanujan | I. Zoroastrian |
+| B. Sharat Chandra | II. Jew |
+| C. Jimmy Avissa (as printed) | III. Hindu Srivaisnava |
+| D. Nissim Ezekiel | IV. Lingayat |
+a) A-III, B-I, C-II, D-IV
+b) A-IV, B-III, C-I, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-I, B-III, C-II, D-IV
+ANS: c
+EXP: Two sure matches settle it: Ramanujan came from a Tamil Srivaisnava family in Mysore, and Ezekiel from Bombay's Bene Israel Jews.
+
+N: 53
+U: 3
+T: Dickens, Bleak House
+Q: Which Dickens novel opens with London wrapped in fog?
+a) *Bleak House*
+b) *A Tale of Two Cities*
+c) *Oliver Twist*
+d) *David Copperfield*
+ANS: a
+EXP: The fog of the first chapter of *Bleak House* (1852-53) is thickest at the Court of Chancery and stands for the confusion of the law.
+
+N: 54
+U: 3
+T: Beckett, the trilogy
+Q: Which novel is not part of the Beckett trilogy published in one volume in London in 1959?
+a) *Molloy*
+b) *Murphy*
+c) *Malone Dies*
+d) *The Unnamable*
+ANS: b
+EXP: *Murphy* (1938) is an earlier novel, written in English. The trilogy was first written in French.
+
+N: 55
+U: 8
+T: Kuntaka, Vakroktijivita
+Q: Arrange these levels of vakrata (obliquity) in the order given in Kuntaka's *Vakroktijivita*.
+A. Episodic
+B. Compositional
+C. Phonetic
+D. Lexical
+E. Grammatical
+a) A, B, C, D, E
+b) B, C, D, E, A
+c) C, D, E, A, B
+d) E, A, B, C, D
+ANS: c
+EXP: Kuntaka moves from the smallest unit to the largest: phonetic, lexical, grammatical, sentential, episodic, compositional. The sentence level is the one missing from this list.
+
+N: 56
+U: 1
+T: Drama, chronology of lines
+Q: Arrange these lines by the date of publication of the plays they come from.
+A. "Nothing happens, nobody comes, nobody goes" (*Waiting for Godot*)
+B. "All the world's a stage, / And all the men and women merely players" (*As You Like It*)
+C. "Come, violent death, / Serve for mandragora to make me sleep!" (*The Duchess of Malfi*)
+D. "The last temptation is the greatest treason" (*Murder in the Cathedral*)
+E. "Never speak disrespectfully of Society" (*The Importance of Being Earnest*)
+a) B, C, E, D, A
+b) B, E, D, A, C
+c) C, B, E, A, D
+d) E, C, B, D, A
+ANS: a
+EXP: Shakespeare and Webster come first, then Wilde (staged 1895), T. S. Eliot (1935) and Beckett (French text 1952). *As You Like It* was written about 1599, well before *Malfi*, though both were first printed in 1623.
+
+N: 57
+U: 2
+T: Sturm und Drang
+Q: Herder, Goethe and Schiller, who experimented with subjective expression, belonged to which movement?
+a) The Storm and Stress movement
+b) The Hermeneutic Circle
+c) The French Revolution
+d) The Religious Movement
+ANS: a
+EXP: *Sturm und Drang* flourished in Germany in the 1770s and prepared the way for Romanticism. Goethe's *The Sorrows of Young Werther* is its best-known novel.
+
+N: 58
+U: 10
+T: MLA, three or more authors
+Q: A book has eight authors: Rita Charon, Sayantani DasGupta, Nellie Hermann, Craig Irvine, Eric R. Marcus, Edgar Rivera Colón, Danielle Spencer and Maura Spiegel. Which form is right for the works-cited list under the *MLA Handbook*, 9th edition?
+a) Charon, Rita. and Dasgupta, et al.
+b) Charon, Rita, et al.
+c) Charon, Rita and Dasgupta, Hermann, Irvine, Marcus, Colon, Spencer, Spiegel.
+d) Rita Charon and others.
+ANS: b
+EXP: For three or more authors, MLA gives only the first, surname first, followed by a comma and *et al.* The in-text form is (Charon et al. and the page number).
+
+N: 59
+U: 3
+T: R. K. Narayan, novels
+Q: Match the situations with the novels by R. K. Narayan.
+| A. A disappointed lover becomes a sadhu for a change | I. *The Guide* |
+| B. A discharged convict is taken for a sadhu | II. *Waiting for the Mahatma* |
+| C. The true, historical Mahatma | III. *Mr. Sampath* |
+| D. A scenario-writer goes over the possible history of Malgudi | IV. *The Bachelor of Arts* |
+a) A-III, B-II, C-I, D-IV
+b) A-I, B-IV, C-III, D-II
+c) A-I, B-IV, C-II, D-III
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Chandran in *The Bachelor of Arts* turns sannyasi after losing Malathi; Raju in *The Guide* is the convict taken for a holy man. Srinivas, the scenario-writer, belongs to *Mr. Sampath*.
+
+N: 60
+U: 9
+T: Frye, mythoi and seasons
+Q: In *Anatomy of Criticism* Northrop Frye links the seasons with genres. Which of these correspondences does he not indicate?
+a) The mythos of spring: comedy
+b) The mythos of summer: romance
+c) The mythos of fall: tragedy
+d) The mythos of winter: satire
+ANS: c
+EXP: Frye's scheme is spring and comedy, summer and romance, autumn and tragedy, winter and irony or satire. Learn the four pairs, whatever this question does with them. Check: Frye does pair autumn with tragedy, so all four options are his and the question has no sound answer.
+
+N: 61
+U: 1
+T: Yeats, The Countess Cathleen
+Q: Match the characters in W. B. Yeats's *The Countess Cathleen* with their descriptions.
+| A. Shemus Rua | I. Foster mother of the Countess Cathleen |
+| B. Aleel | II. Wife of Shemus Rua |
+| C. Oona | III. A peasant |
+| D. Mary | IV. A poet |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-I, C-III, D-II
+c) A-I, B-III, C-II, D-IV
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: In the play the Countess sells her soul to save starving peasants such as Shemus and Mary. Aleel, the poet who loves her, is the easiest name to fix.
+
+N: 62
+U: 3
+T: Women novelists, characters
+Q: Match the characters with the novels.
+| A. Marya Zelli | I. *After Leaving Mr. Mackenzie* |
+| B. Julia Martin | II. *The Life and Loves of a She-Devil* |
+| C. Rosamund Stacey | III. *Quartet* |
+| D. Ruth Patchett | IV. *The Millstone* |
+a) A-II, B-IV, C-I, D-III
+b) A-I, B-II, C-III, D-IV
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: The first two are Jean Rhys heroines, Rosamund Stacey is the unmarried mother of Margaret Drabble's *The Millstone*, and Ruth Patchett takes her revenge in Fay Weldon's novel.
+
+N: 63
+U: 8
+T: Sanskrit poetics, alamkaras
+Q: Match these figures of speech with their meanings.
+| A. Aprastutaprashamsa | I. A joint statement of the qualities and actions of things |
+| B. Vyajastuti | II. A similar good or bad result is shown by linking one thing with another |
+| C. Nidarshana | III. The praise of an object with which one is not concerned |
+| D. Svabhavokti | IV. Praise in the form of dispraise |
+a) A-III, B-I, C-II, D-IV
+b) A-I, B-III, C-IV, D-II
+c) A-IV, B-III, C-I, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: The names carry the clue: *aprastuta* is what is not the matter in hand, *vyaja-stuti* is praise under a pretext, *svabhava-ukti* is describing a thing as it is. *Nidarshana* means illustration.
+
+N: 64
+U: 3
+T: Charlotte Brontë, letters
+Q: A novelist admits in a letter that writing about men from observation and experience is hard, while with women the ground is surer. Who wrote it, and to whom?
+a) Charlotte Brontë, to James Taylor
+b) Jane Austen, to Elizabeth Sewell
+c) Margaret Oliphant, to Isabella Blackwood
+d) Charlotte Yonge, to Felicia Skene
+ANS: a
+EXP: James Taylor worked for Brontë's publishers, Smith, Elder, and read her manuscripts. Austen is ruled out by dates: Elizabeth Sewell was born in 1815 and was a child when Austen died.
+
+N: 65
+U: 9
+T: Baudrillard, postmodernism
+Q: Who became the popular image of the notorious French postmodernist philosopher?
+a) Jean Baudrillard
+b) Jacques Derrida
+c) Jean-François Lyotard
+d) Romain Rolland
+ANS: a
+EXP: Baudrillard's claims about simulation, and his essays arguing that the Gulf War did not take place, made him a media figure. Lyotard defined the postmodern condition but was less of a celebrity.
+
+N: 66
+U: 9
+T: Critical essays, authors
+Q: Match the critical essays with their authors.
+| A. "Keats's Sylvan Historian: History without Footnotes" | I. Gayatri C. Spivak |
+| B. "Tools for Reading Poetry" | II. Cleanth Brooks |
+| C. "Three Women's Texts and a Critique of Imperialism" | III. Herman Rapaport |
+| D. "The Linguistic Foundation" | IV. Jonathan Culler |
+a) A-II, B-III, C-IV, D-I
+b) A-II, B-III, C-I, D-IV
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: Brooks's reading of the "Ode on a Grecian Urn" is in *The Well Wrought Urn*, Spivak's essay reads *Jane Eyre* beside *Wide Sargasso Sea* and *Frankenstein*, and "The Linguistic Foundation" is the first chapter of Culler's *Structuralist Poetics*.
+
+N: 67
+U: 2
+T: Poetry, chronology of lines
+Q: Arrange these lines by the date of publication of the poems they come from.
+A. "She is the Rose, the glorie of the day"
+B. "Resembles life what once was deem'd of light"
+C. "Away! the moor is dark beneath the moon"
+D. "When I consider how my light is spent"
+E. "When in the chronicle of wasted time / I see descriptions of the fairest wights"
+a) A, D, E, B, C
+b) A, B, D, C, E
+c) C, A, E, B, D
+d) A, C, D, E, B
+ANS: a
+EXP: The poets are Spenser (A), Coleridge (B), Shelley (C), Milton (D) and Shakespeare (E, Sonnet 106). Check: Shakespeare's sonnets were printed in 1609 and Milton's sonnet on his blindness in 1673, so E should come before D, and no option has that order.
+
+N: 68
+U: 1
+T: Congreve, The Way of the World
+Q: Which character in Congreve's *The Way of the World* is described wrongly?
+a) Fainall: in love with Mrs. Marwood
+b) Mirabell: in love with Mrs. Millamant
+c) Witwoud: a follower of Mrs. Millamant
+d) Petulant: a follower of Mrs. Marwood
+ANS: d
+EXP: In Congreve's list of characters both Witwoud and Petulant are followers of Mrs. Millamant.
+
+N: 69
+U: 1
+T: Shaw, Pygmalion
+Q: Shaw's *Pygmalion* reworks the myth of a sculptor who falls in love with an ivory statue. Which people does the myth belong to?
+a) Roman
+b) Greek
+c) Italian
+d) French
+ANS: b
+EXP: Pygmalion is a figure of Greek legend, a king or sculptor of Cyprus. The Roman option tempts because the best-known telling is in Ovid's Latin *Metamorphoses*.
+
+N: 70
+U: 4
+T: Arnold, Culture and Anarchy
+Q: In which work does Matthew Arnold use the teaching that "the kingdom of God is within you"?
+a) *Essays in Criticism*
+b) *Culture and Anarchy*
+c) "The Study of Poetry"
+d) *Literature and Dogma*
+ANS: b
+EXP: In "Sweetness and Light", the first chapter of *Culture and Anarchy*, Arnold says that culture, like religion, places human perfection in an inward condition. *Literature and Dogma* is his book on the Bible, which makes it the tempting choice.
+
+N: 71
+U: 9
+T: Feminism, essentialism
+Q: Fiona Tolan says in "Feminisms" that if one theme runs through every feminist debate, it is the question of what?
+a) Eco-feminism
+b) Essentialism
+c) Radical feminism
+d) Gynocriticism
+ANS: b
+EXP: The question is whether "woman" has a fixed nature or is made by culture. The other three options are kinds of feminism or feminist criticism, not a question that all of them share.
+
+N: 72
+U: 1
+T: Pinter, The Birthday Party
+Q: Which of these settings for Harold Pinter's *The Birthday Party* is wrong?
+a) Act I: a morning in winter
+b) Act I: a morning in summer
+c) Act II: evening of the same day
+d) Act III: the next morning
+ANS: a
+EXP: The play covers about twenty-four hours in a seaside boarding house, and Pinter sets the first act on a summer morning. Options a and b contradict each other, so the answer had to be one of them.
+
+N: 73
+U: 1
+T: Shakespeare, Othello
+Q: Which Shakespearean character speaks these lines?
+"Put out the light, and then put out the light: / If I quench thee, thou flaming minister, / I can again thy former light restore"
+a) King Lear
+b) Hamlet
+c) Othello
+d) Macbeth
+ANS: c
+EXP: Othello says this in Act V, scene ii, before killing Desdemona: a candle can be lit again, a life cannot. Macbeth's "Out, out, brief candle" is a different image of light.
+
+N: 74
+U: 5
+T: Phonology, consonant clusters
+Q: When an English syllable begins with a cluster of three consonants, what is the first consonant?
+a) /s/
+b) /p/
+c) /ʃ/
+d) /n/
+ANS: a
+EXP: The pattern is /s/, then /p/, /t/ or /k/, then /l/, /r/, /j/ or /w/, as in *spring*, *street* and *square*.
+
+N: 75
+U: 9
+T: Structuralism and after
+Q: Which statements are correct?
+A. Structuralism looks for the structures and systems of relations in language that shape how we think.
+B. Saussure's theory separates *la langue* from *la parole*.
+C. Roland Barthes, Jacques Derrida, Michel Foucault and Tzvetan Todorov are known as the "school of London".
+D. Shklovsky held that literature constantly works to estrange and defamiliarise.
+E. Jonathan Culler and Robert Scholes helped to bring psychoanalysis into English-language criticism.
+a) A, B and D only
+b) A, D and E only
+c) B, D and E only
+d) C, D and E only
+ANS: a
+EXP: The group in C worked in Paris, not London. Culler and Scholes introduced structuralism, not psychoanalysis, to readers of English.
+
+N: 76
+U: 10
+T: Thesis format
+Q: Arrange these parts in the order in which they appear in a thesis.
+A. Bibliography
+B. Introduction
+C. Conclusion
+D. Table of Contents
+E. Preface
+a) E, D, B, C, A
+b) E, B, C, D, A
+c) D, B, C, A, E
+d) D, B, A, C, E
+ANS: a
+EXP: The preliminary pages (preface, contents) come first, then the text (introduction to conclusion), then the reference matter (bibliography).
+
+N: 77
+U: 9
+T: Deconstruction and poststructuralism
+Q: Assertion A: Poststructuralism and deconstruction are virtually synonymous.
+Reason R: Deconstruction arises out of the structuralism of Roland Barthes, as a reaction against the certainties of structuralism.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: a
+EXP: The key accepts that deconstruction, by turning against structuralism's confidence in stable systems, is what poststructuralism means. Remember, though, that the founder of deconstruction is Derrida; Barthes himself moved from structuralism to poststructuralism.
+
+N: 78
+U: 4
+T: Bacon, Of Studies
+Q: Arrange these statements in the order in which they come in Bacon's essay "Of Studies".
+A. Their chief use for delight is in privateness and retiring.
+B. To spend too much time in studies is sloth.
+C. Crafty men contemn studies, simple men admire them, and wise men use them.
+D. They perfect nature, and are perfected by experience.
+E. Histories make men wise; poets witty; the mathematics subtle.
+a) B, D, C, A, E
+b) A, B, D, C, E
+c) C, A, E, B, D
+d) A, C, D, E, B
+ANS: b
+EXP: The essay goes from the uses of study (A), to its misuse (B), to its link with experience (D), to the attitudes of different men (C), and near the end to what each subject does for the mind (E).
+
+N: 79
+U: 6
+T: Mahapatra, Orissa
+Q: Whose poetry is full of the Orissa scene, with the Jagannatha temple at Puri appearing often in it?
+a) Jayanta Mahapatra
+b) Keki N. Daruwalla
+c) Shiv K. Kumar
+d) Arvind Krishna Mehrotra
+ANS: a
+EXP: Mahapatra lived in Cuttack; "Dawn at Puri" and *Relationship* are the poems to remember. He won the first Sahitya Akademi Award given for poetry in English, in 1981.
+
+N: 80
+U: 10
+T: Research databases
+Q: Match the sources with the research material they give.
+| A. Bartleby | I. The world's largest bibliographic database |
+| B. Project MUSE | II. A repository of theses |
+| C. WorldCat | III. A range of verse and fiction |
+| D. Shodhganga | IV. Full-text research articles |
+a) A-III, B-IV, C-I, D-II
+b) A-I, B-III, C-II, D-IV
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: a
+EXP: Shodhganga is INFLIBNET's store of Indian theses, and WorldCat is OCLC's joint library catalogue. Project MUSE holds journals and scholarly books; Bartleby offers older literary texts.
+
+N: 81
+U: 9
+T: Melanie Klein
+Q: According to which theorist does the interplay of introjection and projection help to build the ego and the superego and lay the foundations of the Oedipus complex?
+a) Sandor Ferenczi
+b) Robert Young
+c) Sigmund Freud
+d) Melanie Klein
+ANS: d
+EXP: Klein, the founder of object-relations theory, traces these processes to the first months of life, much earlier than Freud. Ferenczi introduced the word introjection, which makes him tempting.
+
+N: 82
+U: 5
+T: Phonetics, glottis
+Q: What is the space between the vocal folds called?
+a) Larynx
+b) Glottis
+c) Velum
+d) Tongue
+ANS: b
+EXP: The larynx is the whole voice box that holds the vocal folds; the glottis is only the opening between them. A sound made there, as in the glottal stop, is called glottal.
+
+N: 83
+U: 6
+T: Indian English literature, university courses
+Q: Arrange these institutions in the order in which they began to offer courses in Indian English writing.
+A. Central Institute of English, Hyderabad
+B. University of Mysore
+C. Karnataka University
+D. Andhra University
+E. Osmania University
+a) A, B, D, C, E
+b) C, D, B, E, A
+c) B, D, C, E, A
+d) D, B, A, C, E
+ANS: d
+EXP: Andhra University comes first: K. R. Srinivasa Iyengar, the pioneer historian of Indian writing in English, taught there. Mysore, where C. D. Narasimhaiah taught, comes next.
+
+N: 84
+U: 4
+T: Essay titles, authors
+Q: Match the authors with the essays.
+| A. Francis Bacon | I. "Of Marriage" |
+| B. Thomas Fuller | II. "Of Solitude" |
+| C. Abraham Cowley | III. "An Essay on Death" |
+| D. Sir Thomas Browne | IV. "Of Toleration" |
+a) A-II, B-I, C-III, D-IV
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-I, C-II, D-IV
+d) A-III, B-II, C-I, D-IV
+ANS: c
+EXP: "Of Solitude" is the sure one: it is among Cowley's *Essays, in Verse and Prose* (1668), and only option c gives it to him. Bacon also wrote "Of Marriage and Single Life", so read the exact titles with care.
+
+N: 85
+U: 9
+T: Toril Moi, works
+Q: Which of these books are by Toril Moi?
+A. *French Feminist Thought: A Reader*
+B. *Feminisms: A Reader*
+C. *Feminist Literary Criticism*
+D. *Sexual/Textual Politics*
+E. *What Is a Woman?*
+a) A, D and E only
+b) A, B and C only
+c) C, D and E only
+d) B, C and D only
+ANS: a
+EXP: Moi edited *French Feminist Thought* (1987) and wrote *Sexual/Textual Politics* (1985) and *What Is a Woman?* (1999). *Feminisms: A Reader* was edited by Maggie Humm, and *Feminist Literary Criticism* by Mary Eagleton.
+
+N: 86
+U: 3
+T: Kailyard School
+Q: Which statements about the Kailyard School are correct?
+A. The sentimental novels of Scottish provincial life that appeared in the 1890s are called the Kailyard School.
+B. "Kailyard" means a village cabbage patch and points to small-town concerns.
+C. Dorothy L. Sayers wrote a novel about "Peter Pan" with a lower-class detective.
+D. J. I. M. Stewart's *Lament for a Maker* features Lord Peter Wimsey.
+E. Barrie's *A Window in Thrums* is the best-known work of the movement.
+a) A, B and E only
+b) B, C and D only
+c) A, D and E only
+d) A, B and C only
+ANS: a
+EXP: C and D scramble detective fiction: Lord Peter Wimsey is Sayers's own aristocratic detective, while J. I. M. Stewart wrote crime novels as Michael Innes. Barrie is the author of *Peter Pan*.
+
+N: 87
+U: 4
+T: Prose works, chronology
+Q: Arrange these works in order of publication.
+A. *Religio Medici*
+B. *The Terrors of the Night*
+C. *Essays of Elia*
+D. *Utopia*
+E. *The Four Ages of Poetry*
+a) D, B, C, A, E
+b) E, D, A, B, C
+c) C, B, A, D, E
+d) D, B, A, E, C
+ANS: d
+EXP: More's *Utopia* 1516, Nashe's *Terrors of the Night* 1594, Browne's *Religio Medici* 1642-43, Peacock's *Four Ages of Poetry* 1820, Lamb's *Essays of Elia* 1823.
+
+N: 88
+U: 1
+T: Webster, The Duchess of Malfi
+Q: Which details from the list of characters of *The Duchess of Malfi* are correct?
+A. Ferdinand: Duke of Calabria
+B. Cardinal: Executioner
+C. Antonio Bologna: Steward of the Household to the Duchess
+D. Delio: Court Officer
+E. Daniel de Bosola: Gentleman of the Horse to the Duchess
+a) A, B and D only
+b) A, C and E only
+c) B, C and D only
+d) B, D and E only
+ANS: b
+EXP: The Cardinal is Ferdinand's brother, and Delio is Antonio's friend. Bosola gets the post of Gentleman of the Horse so that he can spy on the Duchess.
+
+N: 89
+U: 5
+T: Sociolinguistics, jargon and taboo
+Q: Which definition of a social variation in language is wrong?
+a) Convergence: a style that lowers social distance by using forms like those of the listener.
+b) Register: a conventional use of language that suits a situation, an occupation or a topic.
+c) Slang: informal words used in place of everyday ones, often by younger speakers or special groups.
+d) Jargon: words, often about the body or sex, that people avoid for religious or polite reasons.
+ANS: d
+EXP: Option d defines taboo terms. Jargon is the special technical vocabulary of a job or an interest, such as *plaintiff* and *suffix*.
+
+N: 90
+U: 4
+T: Nirad C. Chaudhuri, travel writing
+Q: Which book holds an account of the "Adventures of a Brown Man in Search of Civilization"?
+a) *A Passage to England*
+b) *A Passage to India*
+c) *Tuneless India*
+d) *Defence of India*
+ANS: a
+EXP: *A Passage to England* (1959) is Nirad C. Chaudhuri's record of his first visit to the country he had known through books. The quoted phrase is also the title of a 1972 James Ivory film about him.
+
+P: Poem for questions 91 to 95, attributed to Queen Elizabeth I. It is given here in a commonly printed form, because our source did not show the paper's own text.
+When I was fair and young, then favor graced me.
+Of many was I sought their mistress for to be.
+But I did scorn them all and answered them therefore:
+Go, go, go, seek some other where; importune me no more.
+
+How many weeping eyes I made to pine in woe,
+How many sighing hearts I have not skill to show,
+But I the prouder grew and still this spake therefore:
+Go, go, go, seek some other where; importune me no more.
+
+Then spake fair Venus' son, that proud victorious boy,
+Saying: You dainty dame, for that you be so coy,
+I will so pluck your plumes as you shall say no more:
+Go, go, go, seek some other where; importune me no more.
+
+As soon as he had said, such change grew in my breast
+That neither night nor day I could take any rest.
+Wherefore I did repent that I had said before:
+Go, go, go, seek some other where; importune me no more.
+
+N: 91
+U: 2
+T: Elizabeth I, When I was fair and young
+Q: What did the lady repent of?
+a) Her rudeness and false pride
+b) Breaking the hearts of many lovers
+c) Not answering her last lover
+d) Not caring for the feelings of others
+ANS: a
+EXP: The last stanza says she repented "that I had said before", that is, the proud refrain "Go, go, go". Broken hearts are mentioned earlier, but what she regrets is her own scornful answer.
+
+N: 92
+U: 2
+T: Elizabeth I, When I was fair and young
+Q: Why did the lady reject all the proposals?
+a) She was in love with someone else
+b) She scorned them all
+c) She was innocent
+d) She was proud and arrogant
+ANS: d
+EXP: The question asks for the reason, and the poem gives it: "I the prouder grew". Scorn (option b) is how she rejected them, not why.
+
+N: 93
+U: 2
+T: Elizabeth I, When I was fair and young
+Q: Why was the last lover "proud" and "victorious"?
+a) He was richer and more handsome than the lady
+b) He was more virtuous and prouder than the lady
+c) He was handsome and self-confident
+d) He did not submit to the lady
+ANS: c
+EXP: The key takes the two words as praise of looks and confidence. Check: in the poem the "proud victorious boy" is Cupid, the son of Venus, who is victorious because nobody can resist him; he is not one of the lady's lovers.
+
+N: 94
+U: 2
+T: Elizabeth I, When I was fair and young
+Q: What does the line "When I was fair and young, then favor graced me" suggest?
+a) Good fortune and wealth
+b) Great beauty and youth
+c) Many proposals of love
+d) Favour from many lovers
+ANS: c
+EXP: The next line explains the favour: "Of many was I sought". Option b only repeats the words "fair and young".
+
+N: 95
+U: 2
+T: Elizabeth I, When I was fair and young
+Q: What does the refrain "Go, go, go, seek some other where; importune me no more" stand for?
+a) Reluctance towards her lovers
+b) Arrogance and self-pride
+c) Not being impressed by their pursuit
+d) Annoyance at their pursuit
+ANS: b
+EXP: The refrain follows "I the prouder grew", so it is the voice of pride. In the last stanza the same words come back as the thing she repents.
+
+P: Passage for questions 96 to 100, from Joseph Addison, *The Spectator*, No. 23 (1711). We identified it from the wording of the questions; the paper's extract may begin or end at a different point.
+There is nothing that more betrays a base, ungenerous spirit than the giving of secret stabs to a man's reputation. Lampoons and satires, that are written with wit and spirit, are like poisoned darts, which not only inflict a wound, but make it incurable. For this reason I am very much troubled when I see the talents of humour and ridicule in the possession of an ill-natured man. There cannot be a greater gratification to a barbarous and inhuman wit, than to stir up sorrow in the heart of a private person, to raise uneasiness among near relations, and to expose whole families to derision, at the same time that he remains unseen and undiscovered. If, besides the accomplishments of being witty and ill-natured, a man is vicious into the bargain, he is one of the most mischievous creatures that can enter into a civil society. His satire will then chiefly fall upon those who ought to be the most exempt from it. Virtue, merit, and every thing that is praiseworthy, will be made the subject of ridicule and buffoonery. It is impossible to enumerate the evils which arise from these arrows that fly in the dark, and I know no other excuse that is or can be made for them, than that the wounds they give are only imaginary, and produce nothing more than a secret shame or sorrow in the mind of the suffering person.
+
+N: 96
+U: 4
+T: Addison, The Spectator
+Q: What excuse does the author offer for ill-natured satirists?
+a) The arrows of satire fly in the dark
+b) The attacks are unintentional and impersonal
+c) The wounds they give are only imaginary
+d) The satirist is ill-natured
+ANS: c
+EXP: The last sentence says it: the only excuse is that "the wounds they give are only imaginary". The arrows that fly in the dark are part of the charge, not the excuse.
+
+N: 97
+U: 4
+T: Addison, The Spectator
+Q: What troubles the author most?
+a) That humour and ridicule belong to ill-natured persons
+b) That talent and wisdom belong to enemies
+c) That talent and wit belong to ill-natured persons
+d) That wit and humour belong to barbarous persons
+ANS: a
+EXP: Option a repeats the text: he is "very much troubled" to see "the talents of humour and ridicule in the possession of an ill-natured man". Options c and d change one of the two terms.
+
+N: 98
+U: 4
+T: Addison, The Spectator
+Q: What is made the subject of ridicule and buffoonery?
+a) Virtue, merit and what is praiseworthy
+b) Well-meaning persons
+c) New social initiatives
+d) The privacy of the upper middle class
+ANS: a
+EXP: The passage says this directly of the satirist who is vicious as well as witty and ill-natured. Families are exposed to derision too, but the text says nothing about class.
+
+N: 99
+U: 4
+T: Addison, The Spectator
+Q: What is the danger of satire?
+a) Secret stabs to a man's reputation
+b) Wit and spirit like poisoned darts
+c) Bad and inhuman persons in society
+d) Witty and ill-natured persons
+ANS: a
+EXP: The harm is done to reputation, and in secret, so the victim cannot reply. The poisoned darts in option b are the comparison used for lampoons, not for wit and spirit.
+
+N: 100
+U: 4
+T: Addison, The Spectator
+Q: What does the expression "secret stabs" stand for in the passage?
+a) Treachery and backbiting
+b) Lampoons and satires
+c) Poisoned darts that prick and wound
+d) Ridicule and mockery
+ANS: b
+EXP: The second sentence names the "secret stabs" of the first: "lampoons and satires". The poisoned darts are only a simile for them.

@@ -1,0 +1,669 @@
+# id: net-2018-07-p1
+# title: UGC NET Paper 1, July 2018
+# exam: UGC NET
+# cycle: July 2018
+# short: July 2018
+# paper: 1
+# held: 8 July 2018
+# sort: 2018.07
+# key: Answers as marked in the solved copy at librarianshipstudies.com (2020), which does not say whose key it is; the solved Set P at geekscompete.blogspot.com agrees except on questions 8, 10, 16, 27 and 29. CBSE's own key could not be read
+# source: https://www.ugcnetonline.in/question_papers/July%202018/Paper%20I/08072018/J%2000018%20Paper%20I%20Set%20P.pdf
+# complete: yes
+// Question numbers follow Set P. Key read at https://librarianshipstudies.com/2020/05/ugc-net-library-and-information-science_96.html
+
+N: 1
+U: 1
+T: Nature of teaching
+Q: Which set of statements best describes the nature and objectives of teaching?
+(a) Teaching and learning are integrally related.
+(b) There is no difference between teaching and training.
+(c) All teaching aims to bring about some kind of transformation in students.
+(d) All good teaching is formal in nature.
+(e) A teacher is a senior person.
+(f) Teaching is a social act whereas learning is a personal act.
+Choose the correct option.
+a) (a), (b) and (d)
+b) (b), (c) and (e)
+c) (a), (c) and (f)
+d) (d), (e) and (f)
+ANS: c
+EXP: Teaching happens between people, learning inside a person, and the goal is change in the learner. Training is narrower than teaching, and good teaching can be informal, so (b) and (d) fail.
+
+N: 2
+U: 1
+T: Learner characteristics, prior experience
+Q: Which learner characteristic is highly related to the effectiveness of teaching?
+a) Prior experience of the learner
+b) Educational status of the learner's parents
+c) Peer groups of the learner
+d) Family size of the learner
+ANS: a
+EXP: New ideas are built on what the learner already knows, a point stressed by Ausubel. Parents, peers and family size act only from outside.
+
+N: 3
+U: 1
+T: Teaching methods
+Q: Match Set I (methods of teaching) with Set II (basic requirements for success).
+|! Set I | Set II |
+| (a) Lecturing | (i) Presentation in small steps with feedback |
+| (b) Discussion in groups | (ii) Production of a large number of ideas |
+| (c) Brainstorming | (iii) Delivery of content in clear language |
+| (d) Programmed instruction | (iv) Use of teaching aids |
+| | (v) Theme-based interaction among participants |
+a) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)
+b) (a)-(ii), (b)-(iii), (c)-(iv), (d)-(v)
+c) (a)-(iii), (b)-(v), (c)-(ii), (d)-(i)
+d) (a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)
+ANS: c
+EXP: Brainstorming goes for quantity of ideas, and programmed instruction (Skinner) for small steps with quick feedback. These two pairs are enough to pick option c.
+
+N: 4
+U: 1
+T: Evaluation, formative
+Q: Which of these procedures would be called formative evaluation?
+(a) A teacher awards grades after covering the course work.
+(b) During classroom interaction the teacher gives corrective feedback.
+(c) The teacher gives marks to students on a unit test.
+(d) The teacher clears the doubts of students in the class itself.
+(e) The overall performance of students is reported to parents every three months.
+(f) The teacher raises the motivation of learners through a question-answer session.
+Choose the correct option.
+a) (a), (b) and (c)
+b) (b), (c) and (d)
+c) (a), (c) and (e)
+d) (b), (d) and (f)
+ANS: d
+EXP: Formative evaluation takes place during teaching and helps the learner improve. Grades, marks and reports judge what has already been done, so they are summative.
+
+N: 5
+U: 1
+T: Teaching and learning
+Q: Assertion (A): All teaching should aim at ensuring learning.
+Reason (R): All learning results from teaching.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: c
+EXP: Learning is the purpose of teaching, so (A) holds. But people also learn by themselves, from experience and from peers, so (R) is false.
+
+N: 6
+U: 2
+T: Types of research
+Q: Match Set I (types of research) with Set II (their characteristics).
+|! Set I | Set II |
+| (a) Fundamental research | (i) Finding the extent of the perceived impact of an intervention |
+| (b) Applied research | (ii) Developing an effective explanation through theory building |
+| (c) Action research | (iii) Improving an existing situation through interventions |
+| (d) Evaluative research | (iv) Exploring the possibility of using a theory in various situations |
+| | (v) Enriching technological resources |
+a) (a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)
+b) (a)-(v), (b)-(iv), (c)-(iii), (d)-(ii)
+c) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)
+d) (a)-(ii), (b)-(iii), (c)-(iv), (d)-(v)
+ANS: a
+EXP: Fundamental research builds theory, applied research puts theory to use, action research improves a local situation, and evaluative research measures impact. Start with action and improvement: it removes option d.
+
+N: 7
+U: 2
+T: Action research
+Q: Which set of activities best shows the cyclic nature of action research?
+a) Reflect, Observe, Plan, Act
+b) Observe, Act, Reflect, Plan
+c) Act, Plan, Observe, Reflect
+d) Plan, Act, Observe, Reflect
+ANS: d
+EXP: This is the well-known spiral of Kemmis and McTaggart, which goes back to Kurt Lewin. Reflection at the end feeds the next plan, and that makes it a cycle.
+
+N: 8
+U: 2
+T: Scientific method, steps
+Q: Which sequence of research steps is nearest to the scientific method?
+a) Suggested solution of the problem; deducing the consequences of the solution; perceiving the problem situation; locating the difficulty; testing the solutions
+b) Perceiving the problem situation; locating and defining the actual problem; hypothesising; deducing the consequences of the suggested solution; testing the hypothesis in action
+c) Defining a problem; identifying its causes; defining a population; drawing a sample; collecting data; analysing results
+d) Identifying the causal factors; defining the problem; developing a hypothesis; selecting a sample; collecting data; arriving at generalisations and conclusions
+ANS: b
+EXP: These are John Dewey's steps of reflective thinking: felt difficulty, definition, hypothesis, reasoning out consequences, testing. Option c is a survey routine and has no hypothesis.
+
+N: 9
+U: 2
+T: Research ethics
+Q: The problem of "research ethics" is concerned with which aspect of research?
+a) Following the prescribed format of a thesis
+b) Data analysis through qualitative or quantitative techniques
+c) Defining the population of the research
+d) Evidence-based research reporting
+ANS: d
+EXP: Honesty in what is reported is the core of research ethics: no invented, changed or hidden results. The other options are matters of technique or format.
+
+N: 10
+U: 2
+T: Conference, seminar, workshop
+Q: In which activity is the potential for nurturing creative and critical thinking relatively greater?
+a) Preparing a research summary
+b) Presenting a seminar paper
+c) Taking part in a research conference
+d) Taking part in a workshop
+ANS: c
+EXP: A conference puts one's ideas before many scholars with different views, so they are questioned and extended. A workshop mainly trains participants in a skill, though some solved copies mark it as the answer.
+
+P: (Passage summarised in our own words.) To build internal strength India must look at technology in three dimensions: people, the overall economy and strategic interests. Time is a fourth dimension, since the modern dynamism of business, trade and technology keeps shifting the goals. Technology is the key to more productive employment in competitive markets and to upgrading human skills, and wide use of it can give people employment, nutrition, health and a life of dignity. Without technological progress, productivity falls and precious natural resources are wasted; activities with low productivity and low value addition hurt the poorest most. India cannot become a major economic power simply by importing projects, machinery or know-how. It needs medium-term and long-term plans that build core technological strengths at home, while also meeting short-term needs.
+
+N: 11
+U: 3
+T: Passage, technology and India
+Q: According to the passage, which of these are indicative of the fourth dimension?
+(a) Aspirations of people
+(b) Modern-day dynamism
+(c) Economy in the global context
+(d) Strategic interests
+Choose the correct option.
+a) (a), (b) and (c) only
+b) (b), (c) and (d) only
+c) (a), (c) and (d) only
+d) (a), (b) and (d) only
+ANS: c
+EXP: The key takes people, economy and strategic interests, the three concerns that the passage sets out first. Check: the passage itself describes the fourth dimension as time and links it to modern-day dynamism, item (b), which option c leaves out.
+
+N: 12
+U: 3
+T: Passage, technology and India
+Q: More productive employment demands
+a) pervasive use of technology
+b) limiting the competitive market
+c) geo-political considerations
+d) large industries
+ANS: a
+EXP: The passage calls technology the key to more productive employment. It accepts competitive markets as a fact and does not ask to limit them.
+
+N: 13
+U: 3
+T: Passage, technology and India
+Q: The absence of technology would lead to
+(a) less pollution
+(b) wastage of precious natural resources
+(c) low value addition
+(d) hurting the poorest most
+Choose the correct option.
+a) (a), (b) and (c) only
+b) (b), (c) and (d) only
+c) (a), (b) and (d) only
+d) (a), (c) and (d) only
+ANS: b
+EXP: Waste, low value addition and harm to the poorest are the three results named. Pollution is not discussed, and only option b leaves it out.
+
+N: 14
+U: 3
+T: Passage, technology and India
+Q: The advantage of technological inputs would result in
+a) unbridled technological growth
+b) importing plant machinery
+c) side-lining environmental issues
+d) lifting our people to a life of dignity
+ANS: d
+EXP: The passage treats technology as a means to better living for people. Imported machinery is what it says will not be enough.
+
+N: 15
+U: 3
+T: Passage, technology and India
+Q: Envisioning a developed India requires
+a) aspiring to be a major economic player
+b) dependence on projects designed abroad
+c) focus on short-term projects
+d) development of core technological strengths
+ANS: d
+EXP: Core strength built at home is the conclusion of the passage. Aspiration alone, imports and short-term projects are each described as not enough.
+
+P: end
+
+N: 16
+U: 4
+T: Selective attention
+Q: Students accept certain stimuli in classroom communication and do not accept others. This differentiation is the basis of
+a) selective expectation of performance
+b) selective affiliation to peer groups
+c) selective attention
+d) selective morality
+ANS: c
+EXP: Selective attention means letting in some stimuli and filtering out the rest. It is the first filter a message meets, before it is understood or remembered.
+
+N: 17
+U: 4
+T: Classroom communication
+Q: Assertion (A): The initial messages of a teacher to students in the classroom need not be critical to establish interactions later.
+Reason (R): More control over the communication process means more control over what the students are learning.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: d
+EXP: First messages set the tone for the whole term, so they are critical and (A) is false. A teacher who manages communication well also guides what is learnt, so (R) is accepted.
+
+N: 18
+U: 4
+T: Classroom communication
+Q: Assertion (A): To communicate well in the classroom is a natural ability.
+Reason (R): Effective teaching in the classroom demands knowledge of the communication process.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: d
+EXP: Communication skill is learnt and practised, not inborn, so (A) is false. The need to know the process, stated in (R), itself points against (A).
+
+N: 19
+U: 4
+T: Classroom communication, transactional
+Q: Assertion (A): Classroom communication is a transactional process.
+Reason (R): A teacher does not operate under the assumption that students' responses are purposive.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: c
+EXP: In a transaction both sides send and receive at the same time. A teacher does treat students' responses as meaningful and reacts to them, so (R) is false.
+
+N: 20
+U: 4
+T: Human communication
+Q: Which set of statements is correct for describing the human communication process?
+(a) Non-verbal communication can stimulate ideas.
+(b) Communication is a learnt ability.
+(c) Communication is not a universal panacea.
+(d) Communication cannot break down.
+(e) More communication means more effective learning by students.
+(f) The value of what is learnt through classroom communication is not an issue for students.
+Choose the correct option.
+a) (a), (c), (e) and (f)
+b) (b), (d), (e) and (f)
+c) (a), (b), (c) and (d)
+d) (a), (d), (e) and (f)
+ANS: c
+EXP: The first three are standard textbook points, and (d) goes with the idea that we cannot stop communicating: even silence sends a message. More talk does not by itself mean more learning, so (e) is wrong.
+
+N: 21
+U: 5
+T: Number series
+Q: Find the next term in the series -1, 5, 15, 29, ?, ...
+a) 36
+b) 47
+c) 59
+d) 63
+ANS: b
+EXP: The differences are 6, 10, 14, so the next is 18 and 29 + 18 = 47.
+
+N: 22
+U: 5
+T: Letter series
+Q: Find the next term in the series ABD, DGK, HMS, MTB, SBL, ?, ...
+a) ZKU
+b) ZCA
+c) ZKW
+d) KZU
+ANS: c
+EXP: First letters move +3, +4, +5, +6, so +7 gives Z. Second letters move +5, +6, +7, +8, so +9 from B gives K. Third letters move +7, +8, +9, +10, so +11 from L gives W.
+
+N: 23
+U: 5
+T: Coding, letter shift
+Q: If VARANASI is coded as WCUESGZQ, what is the code of KOLKATA?
+a) LOQOZEH
+b) HLZEOOQ
+c) ZELHOQO
+d) LQOOFZH
+ANS: d
+EXP: Each letter moves by its position: +1, +2, +3 and so on. K+1 = L, O+2 = Q, L+3 = O, K+4 = O, A+5 = F, T+6 = Z, A+7 = H.
+
+N: 24
+U: 6
+T: Blood relations
+Q: Introducing Rakesh to her husband, a woman said, "His brother's father is the only son of my grandfather." How is the woman related to Rakesh?
+a) Aunt
+b) Mother
+c) Sister
+d) Daughter
+ANS: c
+EXP: The only son of her grandfather is her father. He is also the father of Rakesh's brother, and so of Rakesh, which makes her Rakesh's sister.
+
+N: 25
+U: 5
+T: Ratio
+Q: Two numbers are in the ratio 2 : 5. If 16 is added to both, the ratio becomes 1 : 2. What are the numbers?
+a) 16, 40
+b) 20, 50
+c) 28, 70
+d) 32, 80
+ANS: d
+EXP: (2x + 16)/(5x + 16) = 1/2 gives 4x + 32 = 5x + 16, so x = 16 and the numbers are 32 and 80. To confirm: 48 : 96 = 1 : 2.
+
+N: 26
+U: 6
+T: Reasoning, analogical
+Q: "The superiority of intellect lies in its power to concentrate on one theme, in the same way as a concave mirror collects all the rays that strike it into one point." What type of reasoning is this?
+a) Mathematical
+b) Psychological
+c) Analogical
+d) Deductive
+ANS: c
+EXP: The phrase "in the same way as" compares the mind with a mirror, which is an analogy. "Psychological" is tempting because of the subject, but it names no type of reasoning.
+
+N: 27
+U: 6
+T: Syllogism, most
+Q: Which conclusions are validly drawn from the two premises, taken singly or jointly?
+Premises: (A) Most of the dancers are physically fit. (B) Most of the singers are dancers.
+(a) Most of the singers are physically fit.
+(b) Most of the dancers are singers.
+(c) Most of the physically fit persons are dancers.
+(d) Most of the physically fit persons are singers.
+Choose the correct option.
+a) (a) and (b)
+b) (b) and (c)
+c) (c) and (d)
+d) (d) and (a)
+ANS: b
+EXP: The keyed conclusions (b) and (c) are the two premises turned round, as "Some S are P" can be turned round. Conclusions (a) and (d) try to link singers with fitness, which two "most" premises cannot do. Check: in strict logic "most" cannot be converted (most singers may be dancers while only a few dancers sing), so none of the four really follows.
+
+N: 28
+U: 6
+T: Inductive reasoning
+Q: Which of these is a presupposition of inductive reasoning?
+a) Law of identity
+b) Unchangeability in nature
+c) Harmony in nature
+d) Uniformity of nature
+ANS: d
+EXP: Induction goes from observed cases to unobserved ones, so it assumes that nature behaves in the same way under the same conditions. David Hume pointed out that this assumption cannot itself be proved.
+
+N: 29
+U: 6
+T: Square of opposition
+Q: The proposition "Domestic animals are hardly ferocious" is taken to be false. Which of these can be claimed to be certainly true?
+(a) All domestic animals are ferocious.
+(b) Most of the domestic animals are ferocious.
+(c) No domestic animal is ferocious.
+(d) Some domestic animals are non-ferocious.
+Choose the correct option.
+a) (a) and (b)
+b) (a) only
+c) (c) and (d)
+d) (b) only
+ANS: a
+EXP: The key reads "hardly" as "some domestic animals are not ferocious" (an O proposition). If that is false, its contradictory "All are ferocious" is true, and "most" is then true as well. Statements (c) and (d) agree with the proposition that has been denied.
+
+N: 30
+U: 6
+T: Venn diagrams
+Q: Which statement about the Venn diagram method is not correct?
+a) It is a method of testing the validity of arguments.
+b) It shows both the premises of a syllogism in one diagram.
+c) It needs two overlapping circles for the two premises of a standard-form categorical syllogism.
+d) It can be used to represent classes as well as propositions.
+ANS: c
+EXP: A syllogism has three terms, so it needs three overlapping circles. Two circles are enough only for a single proposition.
+
+P: The table gives the production, exports and per capita consumption of rice in country P from 2012 to 2016.
+|! Year | Production (million kg) | Exports (million kg) | Per capita consumption (kg) |
+| 2012 | 186.5 | 114 | 36.25 |
+| 2013 | 202 | 114 | 35.2 |
+| 2014 | 238 | 130 | 38.7 |
+| 2015 | 221 | 116 | 40.5 |
+| 2016 | 215 | 88 | 42 |
+Consumption (million kg) = Production - Exports. Per capita consumption = Consumption (million kg) / Population (million).
+
+N: 31
+U: 7
+T: Table, percentage increase
+Q: In which year was the percentage increase in the consumption of rice over the previous year the highest?
+a) 2013
+b) 2014
+c) 2015
+d) 2016
+ANS: b
+EXP: Consumption is 72.5, 88, 108, 105 and 127. The rises are 21.4% in 2013, 22.7% in 2014, a fall in 2015 and 21.0% in 2016. The year 2016 is tempting because its rise of 22 is the largest in kg, but its base is bigger.
+
+N: 32
+U: 7
+T: Table, population
+Q: What was the population of the country in 2014 (in million)?
+a) 2.64
+b) 2.72
+c) 2.79
+d) 2.85
+ANS: c
+EXP: Population = consumption / per capita consumption = (238 - 130)/38.7 = 108/38.7 = 2.79 million.
+
+N: 33
+U: 7
+T: Table, ratio
+Q: In which year was the ratio of exports to consumption the highest?
+a) 2012
+b) 2013
+c) 2014
+d) 2015
+ANS: a
+EXP: 114/72.5 = 1.57 in 2012, 114/88 = 1.30 in 2013, 130/108 = 1.20 in 2014 and 116/105 = 1.10 in 2015. The exports of 2012 and 2013 are equal, so the year with less consumption has the higher ratio.
+
+N: 34
+U: 7
+T: Table, population
+Q: In which year was the population of the country the highest?
+a) 2013
+b) 2014
+c) 2015
+d) 2016
+ANS: d
+EXP: Population: 88/35.2 = 2.50, 108/38.7 = 2.79, 105/40.5 = 2.59 and 127/42 = 3.02 million. So 2016 is the highest.
+
+N: 35
+U: 7
+T: Table, average
+Q: What is the average consumption of rice (in million kg) over the period 2012 to 2016?
+a) 104
+b) 102.1
+c) 108
+d) 100.1
+ANS: d
+EXP: (72.5 + 88 + 108 + 105 + 127)/5 = 500.5/5 = 100.1.
+
+P: end
+
+N: 36
+U: 8
+T: ICT, meaning
+Q: Which of these statements about the term ICT is/are true?
+Statement P: ICT is an acronym that stands for Indian Classical Technology.
+Statement Q: Converging technologies that exemplify ICT include the merging of audio-visual, telephone and computer networks through a common cabling system.
+a) P only
+b) Q only
+c) P and Q
+d) Neither P nor Q
+ANS: b
+EXP: ICT stands for Information and Communication Technology, so P is false. Q describes convergence: voice, video and data carried over one network.
+
+N: 37
+U: 8
+T: Storage, solid state drive
+Q: A new laptop weighs less, is smaller and uses less power than earlier models. Which technology is most likely to have been used to achieve this?
+a) Universal Serial Bus mouse
+b) Faster Random Access Memory
+c) Blu-ray drive
+d) Solid State Hard Drive
+ANS: d
+EXP: A solid state drive has no spinning disk or motor, so it is lighter, smaller and uses less power. Faster RAM would raise speed, not cut weight.
+
+N: 38
+U: 8
+T: E-mail, Cc and Bcc
+Q: An email has these fields. Which addresses will "swami" be able to see on receiving the message?
+To: ram@test.com
+Cc: raj@test.com; ravi@test.com
+Bcc: swami@test.com; rama@test.com
+a) ram@test.com
+b) ram@test.com; raj@test.com; ravi@test.com
+c) ram@test.com; rama@test.com
+d) ram@test.com; rama@test.com; raj@test.com; ravi@test.com
+ANS: b
+EXP: Everyone sees the To and Cc lines. A Bcc (blind carbon copy) address is hidden from all other recipients, so swami cannot tell that rama was copied too.
+
+N: 39
+U: 8
+T: Memory units
+Q: Put these units of storage in order from the smallest to the largest: (a) kilobyte, (b) byte, (c) megabyte, (d) terabyte, (e) gigabyte, (f) bit.
+a) (f), (b), (a), (c), (d), (e)
+b) (f), (b), (a), (d), (e), (c)
+c) (f), (b), (a), (c), (e), (d)
+d) (f), (b), (a), (d), (c), (e)
+ANS: c
+EXP: Bit, byte, kilobyte, megabyte, gigabyte, terabyte. Eight bits make a byte, and each later unit is about a thousand (1024) times the one before.
+
+N: 40
+U: 8
+T: Computer memory, volatile
+Q: Which of these statements about computer memory is/are true?
+Statement P: Read Only Memory (ROM) is volatile memory.
+Statement Q: Random Access Memory (RAM) is volatile memory.
+Statement R: Secondary memory is volatile memory.
+a) P only
+b) Q only
+c) P and Q only
+d) P and R only
+ANS: b
+EXP: Volatile memory loses its contents when the power goes off, and this is true of RAM. ROM and secondary storage such as hard disks keep their data.
+
+N: 41
+U: 9
+T: Fly ash
+Q: The fly ash produced in thermal power plants is an eco-friendly resource for use in
+(a) agriculture as a micro-nutrient
+(b) wasteland development
+(c) dams and water-holding structures
+(d) the brick industry
+Choose the correct option.
+a) (a), (b) and (d) only
+b) (b), (c) and (d) only
+c) (a), (c) and (d) only
+d) (a), (b), (c) and (d)
+ANS: d
+EXP: Fly ash carries trace elements for soil, helps fill and restore waste land, replaces part of the cement in dams and is pressed into bricks. Using it also keeps the ash out of ponds and the air.
+
+N: 42
+U: 9
+T: Natural hazards, drought
+Q: Which type of natural disaster has no definite beginning and end?
+a) Earthquakes
+b) Landslides
+c) Hurricanes
+d) Droughts
+ANS: d
+EXP: Drought creeps in as rain stays low and fades slowly, so no exact start or end date can be given. The other three are sudden events.
+
+N: 43
+U: 9
+T: Air pollution, indoor
+Q: Assertion (A): Indoor air pollution is a serious health hazard.
+Reason (R): The dispersal of air pollutants is rather limited in an indoor environment.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) Both (A) and (R) are false.
+ANS: a
+EXP: Smoke from stoves and other fumes cannot spread out in a closed room, so people breathe them in high amounts. That is why indoor pollution does so much harm.
+
+N: 44
+U: 9
+T: Power generation in India
+Q: Which is the correct sequence of energy sources in terms of their contribution to the total power generation in India? Thermal Power Plants (TPP), Large Hydropower Projects (LHP), Nuclear Energy (NE), and Renewable Energy (RE), which includes solar, wind, biomass and small hydropower.
+a) TPP > RE > LHP > NE
+b) TPP > LHP > RE > NE
+c) LHP > TPP > RE > NE
+d) LHP > TPP > NE > RE
+ANS: a
+EXP: Thermal plants lead by far and nuclear is the smallest. Option a is the order of installed capacity in 2018, when renewables had passed large hydro. Check: in units actually generated in 2017-18, large hydro was still ahead of renewables, which would give option b.
+
+N: 45
+U: 9
+T: Water pollution, sewage
+Q: Which of these is considered a major source of pollution in the rivers of India?
+a) Unregulated small-scale industry
+b) Untreated sewage
+c) Agricultural run-off
+d) Thermal power plants
+ANS: b
+EXP: Cities produce far more sewage than their treatment plants can handle, and the rest flows into rivers. Industry adds more poisonous waste, but in smaller volume.
+
+N: 46
+U: 10
+T: Higher education system, size
+Q: India has the largest higher education system in the world after
+(a) the United States of America
+(b) Australia
+(c) China
+(d) the United Kingdom (UK)
+Choose the correct option.
+a) (a), (b), (c) and (d)
+b) (a), (b) and (c) only
+c) (a), (c) and (d) only
+d) (a) and (c) only
+ANS: d
+EXP: India's system was usually described as the third largest, after the USA and China. Australia and the UK have far fewer students.
+
+N: 47
+U: 10
+T: Prime Minister's Research Fellowship
+Q: The Prime Minister's Research Fellowship was for students pursuing a PhD programme in
+a) State and Central Universities
+b) Central Universities, IISc, IITs, NITs, IISERs and IIITs
+c) IISc, IITs, NITs, IISERs, IIITs, State and Central Universities
+d) IITs and IISc
+ANS: d
+EXP: As announced in 2018, bright graduates of IISc, IITs, NITs, IISERs and IIITs could apply, but the PhD itself had to be done in an IIT or IISc. Option b mixes up where students came from and where they went. More institutions were added later.
+
+N: 48
+U: 10
+T: Leader of the Opposition
+Q: The Leader of the Opposition is a member of the committees that select
+(a) the Central Information Commissioner
+(b) the Central Vigilance Commissioner
+(c) the Chairperson of the National Human Rights Commission
+(d) the Chairperson of the National Commission for Women
+Choose the correct option.
+a) (a), (b), (c) and (d)
+b) (a), (b) and (c) only
+c) (a), (c) and (d) only
+d) (a), (b) and (d) only
+ANS: b
+EXP: The laws on the CIC, the CVC and the NHRC each name a selection committee that includes the Leader of the Opposition. The chairperson of the National Commission for Women is simply nominated by the Central Government.
+
+N: 49
+U: 10
+T: Gender budgeting
+Q: Which statements about gender budgeting are correct?
+(a) It is a separate budget addressing the specific needs of women.
+(b) It assesses the impact of the government budget on women.
+(c) It is an accounting exercise.
+(d) It is another budgeting innovation.
+Choose the correct option.
+a) (b) and (d) only
+b) (a) and (d) only
+c) (a), (c) and (d) only
+d) (b), (c) and (d) only
+ANS: a
+EXP: Gender budgeting looks at the ordinary budget through its effect on women and men; India has published a gender budget statement since 2005-06. The common mistake is to think of it as a separate budget for women.
+
+N: 50
+U: 10
+T: Citizen-centric administration
+Q: Which of these are barriers to citizen-centric administration in India?
+(a) Wooden and inflexible attitude of the civil servants
+(b) Ineffective implementation of laws and rules
+(c) Awareness of rights and duties among citizens
+(d) Lack of job opportunities for the youth
+Choose the correct option.
+a) (a), (b), (c) and (d)
+b) (a), (b) and (c) only
+c) (a), (b) and (d) only
+d) (a) and (b) only
+ANS: d
+EXP: Rigid officials and weak enforcement stand between citizens and good service. Awareness of rights helps citizens (its lack would be the barrier), and jobs are a separate economic matter.

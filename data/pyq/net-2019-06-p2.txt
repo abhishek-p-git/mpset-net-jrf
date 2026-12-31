@@ -1,0 +1,1212 @@
+# id: net-2019-06-p2
+# title: UGC NET English, June 2019
+# exam: UGC NET
+# cycle: June 2019
+# short: June 2019
+# paper: 2
+# held: 26 June 2019, first shift
+# sort: 2019.06
+# key: NTA final key, as marked on EnglishFolio for the 69 questions its page let us read; the other 31 are as marked on two solved copies of the same paper that agree with each other.
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2019/
+# also: https://ntanetset.blogspot.com/2022/02/june-2019-english-paper.html and https://payyanurcollege.ac.in/wp-content/uploads/2024/09/JUNE-2019.pdf
+# complete: yes
+
+// Question numbers follow the order of the released paper (EnglishFolio prints the same questions in another order).
+
+N: 1
+U: 8
+T: Wordsworth, Preface to Lyrical Ballads
+Q: Which edition of *Lyrical Ballads* was the first to carry Wordsworth's Preface?
+a) 1798
+b) 1800
+c) 1802
+d) 1804
+ANS: b
+EXP: The 1798 edition had only a short Advertisement. The Preface came in 1800 and was enlarged in 1802, when the passage on "What is a Poet?" was added.
+
+N: 2
+U: 5
+T: Chomsky, deep and surface structure
+Q: In which paired terms can the relationship between the active and passive forms of a sentence best be established?
+a) Deep structure - Surface structure
+b) Signifier - Signified
+c) Metaphor - Metonymy
+d) Syntagmatic - Paradigmatic
+ANS: a
+EXP: In early generative grammar an active sentence and its passive share one deep structure, and transformations give them different surface structures. The other pairs come from Saussure and Jakobson.
+
+N: 3
+U: 5
+T: Trivium
+Q: The trivium of the medieval English university was the study of:
+a) Arithmetic, geometry, music
+b) Astronomy, music, logic
+c) Geometry, grammar, music
+d) Grammar, logic, rhetoric
+ANS: d
+EXP: The three arts of language made up the trivium. The quadrivium that followed was arithmetic, geometry, music and astronomy, from which the wrong options borrow.
+
+N: 4
+U: 9
+T: Critics and their works
+Q: Match the works with their authors.
+| A. *Image-Music-Text* | I. M. H. Abrams |
+| B. *Why Marx Was Right* | II. Raymond Williams |
+| C. *The Mirror and the Lamp* | III. Roland Barthes |
+| D. *Culture and Society* | IV. Terry Eagleton |
+a) A-I, B-II, C-IV, D-III
+b) A-IV, B-III, C-II, D-I
+c) A-II, B-I, C-III, D-IV
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Abrams's *The Mirror and the Lamp* (1953) is on Romantic theory, where the mind is a lamp and not a mirror. *Image-Music-Text* has "The Death of the Author", and Williams's *Culture and Society* is of 1958.
+
+N: 5
+U: 3
+T: American fiction, characters
+Q: Which novelists created Captain Ahab, Hester Prynne, Roderick Usher and Daisy Miller, in that order?
+a) Henry James, Edgar A. Poe, Nathaniel Hawthorne, Herman Melville
+b) Herman Melville, Nathaniel Hawthorne, Edgar A. Poe, Henry James
+c) Edgar A. Poe, Henry James, Nathaniel Hawthorne, Herman Melville
+d) Nathaniel Hawthorne, Edgar A. Poe, Henry James, Herman Melville
+ANS: b
+EXP: The works are *Moby-Dick*, *The Scarlet Letter*, "The Fall of the House of Usher" and *Daisy Miller*. Ahab alone settles it, since only option b starts with Melville.
+
+N: 6
+U: 7
+T: Key ideas and their originators
+Q: Match the ideas with the writers who first used or popularised them.
+| A. The Frontier Thesis | I. Raymond Williams |
+| B. The Lost Generation | II. Homi Bhabha |
+| C. Third Space | III. F. J. Turner |
+| D. Structure of Feeling | IV. Gertrude Stein |
+a) A-IV, B-I, C-II, D-III
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-I, B-III, C-IV, D-II
+ANS: c
+EXP: Turner argued in 1893 that the western frontier shaped the American character. Bhabha's Third Space is where cultures mix and meanings are renegotiated, and Williams's structure of feeling is the lived sense of a period.
+
+N: 7
+U: 10
+T: Eco, How to Write a Thesis
+Q: Who wrote *How to Write a Doctoral Thesis: The Humanistic Subjects*?
+a) Alain Robbe-Grillet
+b) Cesare Pavese
+c) Umberto Eco
+d) Leo Spitzer
+ANS: c
+EXP: Eco published this guide in Italian in 1977; the English translation is called *How to Write a Thesis*. He was also a semiotician and the author of *The Name of the Rose*.
+
+N: 8
+U: 3
+T: Wilde, The Picture of Dorian Gray
+Q: In *The Picture of Dorian Gray*, why does Gray break down when he sees his finished portrait?
+a) He is overwhelmed by the beauty of the portrait
+b) He is overjoyed that his beauty will be known to all
+c) He is distraught that his beauty will fade while the portrait stays beautiful
+d) He is distraught because the portrait is badly drawn
+ANS: c
+EXP: Lord Henry has just told him how short youth is, so Dorian wishes that the picture would grow old in his place. That wish drives the whole novel.
+
+N: 9
+U: 1
+T: Sophocles, Oedipus Rex
+Q: In the opening scene of *Oedipus Rex*, what does the Priest ask Oedipus to do?
+a) To free Thebes from the Sphinx
+b) To rid Thebes of the plague that afflicts its people
+c) To introduce newer forms of worship
+d) To send Creon to Delphi
+ANS: b
+EXP: The Priest reminds Oedipus that he once saved the city from the Sphinx and begs him to save it again, now from the plague. Oedipus has already sent Creon to Delphi, so d is not what is asked.
+
+N: 10
+U: 2
+T: Plath, "Mirror"
+Q: In Sylvia Plath's poem "Mirror", the mirror says that it has gazed so long at the wall opposite that the wall seems part of its heart, but that faces and darkness keep coming between them. Which technique describes this interplay of light and shade?
+a) Collage
+b) Flashback
+c) Montage
+d) Chiaroscuro
+ANS: d
+EXP: Chiaroscuro, from the Italian for "light" and "dark", is a painter's term for strong contrast of light and shade. Collage and montage are ways of putting separate pieces together.
+
+N: 11
+U: 6
+T: English studies in India
+Q: Which two titles deal with the institutionalization of English in post-independence India?
+A. *Provocations*
+B. *Professing Literature*
+C. *The Lie of the Land*
+D. *The Muse Unchained*
+a) A and D only
+b) A and C only
+c) B and C only
+d) C and D only
+ANS: b
+EXP: *The Lie of the Land: English Literary Studies in India* was edited by Rajeswari Sunder Rajan, and *Provocations* is on the teaching of English literature in India. Gerald Graff's *Professing Literature* is about the United States and Tillyard's *The Muse Unchained* about Cambridge.
+
+N: 12
+U: 9
+T: Foucault, power
+Q: According to Foucault, by which two processes does power operate?
+A. By right rather than technique
+B. By normalization rather than law
+C. By control rather than punishment
+D. By repression rather than agreement
+a) A and C only
+b) B and C only
+c) B and D only
+d) A and D only
+ANS: b
+EXP: In *The History of Sexuality* Foucault says modern power works by technique, not right, by normalization, not law, and by control, not punishment. D is the "repressive hypothesis" that he rejects.
+
+N: 13
+U: 4
+T: More, Utopia
+Q: Which book was written in Latin by an Englishman, added to by the Fleming Peter Giles, revised by the Dutchman Erasmus, printed at Louvain in 1516, and later illustrated with woodcuts by Holbein for the Basle edition?
+a) *The Golden Legend*
+b) *Confessio Amantis*
+c) *Utopia*
+d) *Erewhon*
+ANS: c
+EXP: Thomas More's *Utopia* was first translated into English by Ralph Robinson in 1551. *Confessio Amantis* has a Latin title, but it is Gower's English poem.
+
+N: 14
+U: 6
+T: Sadler Commission 1917-19
+Q: What was the Sadler Commission (1917-1919) appointed to do?
+a) To examine the Directorate of Public Instruction in Delhi
+b) To study the problems of Calcutta University
+c) To investigate language teaching methods in general
+d) To devise a three-language formula for Indian schools
+ANS: b
+EXP: Led by Michael Sadler, it is also called the Calcutta University Commission, and it asked for a better base of secondary education before the degree. The three-language formula belongs to the 1960s.
+
+N: 15
+U: 1
+T: Shakespeare, Julius Caesar
+Q: Who speaks these lines, and to whom?
+"If it be aught toward the general good,
+Set honor in one eye and death i' th' other"
+a) Octavius to Antony
+b) Hamlet to Claudius
+c) Brutus to Cassius
+d) Casca to Calpurnia
+ANS: c
+EXP: In Act I, scene ii Cassius is sounding Brutus out, and Brutus says he loves honour more than he fears death. The appeal to the "general good" is what draws him into the plot.
+
+N: 16
+U: 3
+T: Mistry, Tales from Firozsha Baag
+Q: Who wrote the short story "The Ghost of Firozsha Baag"?
+a) Vikram Seth
+b) V. S. Naipaul
+c) Kiran Desai
+d) Rohinton Mistry
+ANS: d
+EXP: It belongs to *Tales from Firozsha Baag* (1987), Mistry's linked stories about a Parsi apartment block in Bombay. The narrator of this one is Jaakaylee, an old Goan ayah.
+
+N: 17
+U: 9
+T: J. Hillis Miller, "The Critic as Host"
+Q: Which sociologist's ideas on giving and receiving gifts does J. Hillis Miller use in his essay "The Critic as Host"?
+a) Émile Durkheim
+b) Max Weber
+c) Marcel Mauss
+d) Daniel Bell
+ANS: c
+EXP: Mauss's essay *The Gift* shows that every gift brings a duty to give back. Miller uses the ties of host, guest and parasite to answer the charge that deconstruction is parasitic on the plain meaning of a text.
+
+N: 18
+U: 8
+T: Sidney, An Apology for Poetry
+Q: What is Sidney's main point in this passage?
+"Nature never set forth the earth in so rich tapestry as divers poets have done; neither with so pleasant rivers, fruitful trees, sweet-smelling flowers, nor whatsoever else may make the too-much-loved earth more lovely; her world is brazen, the poets only deliver a golden."
+a) Works of art are superior to the natural world they represent
+b) Works of art can often compete with the natural world
+c) Neither poets nor the natural world can equal nature's rich tapestry
+d) The natural world is far superior to art
+ANS: a
+EXP: Nature gives brass and poets give gold, so art does more than compete: it surpasses. Option b is too weak for "brazen" against "golden".
+
+N: 19
+U: 2
+T: T. S. Eliot, "The Love Song of J. Alfred Prufrock"
+Q: Which painter do the women talk of in T. S. Eliot's "The Love Song of J. Alfred Prufrock"?
+a) Da Vinci
+b) Raphael
+c) Michelangelo
+d) Donatello
+ANS: c
+EXP: "In the room the women come and go / Talking of Michelangelo" is a refrain in the poem. The great sculptor of heroic bodies makes the timid Prufrock look smaller.
+
+N: 20
+U: 8
+T: T. S. Eliot, "Hamlet and His Problems"
+Q: Which statement best describes T. S. Eliot's view that Shakespeare's *Hamlet* is an "artistic failure"?
+a) Hamlet's emotion is not adequately objectified
+b) Hamlet's feelings far outweigh the release of his emotions
+c) Hamlet's obsession should have stayed within representational limits
+d) Hamlet's indecisiveness slows the progress of the action
+ANS: a
+EXP: In this essay of 1919 Eliot says that Hamlet's emotion is "in excess of the facts as they appear". Without an objective correlative, a set of objects or events to carry it, the feeling cannot be expressed in art.
+
+N: 21
+U: 1
+T: Comedy, origin of the word
+Q: From which Greek word does "comedy" come, and what does the word mean?
+a) *Comedia*, largeness of heart
+b) *Komoidia*, revel-song
+c) *Commodios*, commodious
+d) *Komedieon*, light foolery
+ANS: b
+EXP: *Komos* is a band of revellers and *oide* a song, which links comedy with festivals of Dionysus. Tragedy in the same way comes from *tragoidia*, "goat-song".
+
+N: 22
+U: 1
+T: Beckett, Krapp's Last Tape
+Q: Which of these plays consists of one character talking to himself?
+a) *A Streetcar Named Desire*
+b) *Equus*
+c) *The Misanthrope*
+d) *Krapp's Last Tape*
+ANS: d
+EXP: In Beckett's play (1958) old Krapp listens to tapes of his younger self and comments on them. The other three have full casts.
+
+N: 23
+U: 3
+T: Austen, The Watsons
+Q: Which novel by Jane Austen was abandoned unfinished?
+a) *Northanger Abbey*
+b) *Persuasion*
+c) *The Watsons*
+d) *Emma*
+ANS: c
+EXP: Austen gave up *The Watsons* around 1805, the year her father died. *Northanger Abbey* and *Persuasion* came out after her death, but both were complete; her other unfinished novel is *Sanditon*.
+
+N: 24
+U: 3
+T: Dickens, characters
+Q: Match the characters with the novels.
+| A. Kate | I. *Great Expectations* |
+| B. Florence | II. *Nicholas Nickleby* |
+| C. Miss Havisham | III. *David Copperfield* |
+| D. Agnes | IV. *Dombey and Son* |
+a) A-I, B-III, C-IV, D-II
+b) A-II, B-IV, C-I, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-IV, B-II, C-III, D-I
+ANS: b
+EXP: Kate is Nicholas Nickleby's sister, Florence is the neglected Dombey daughter, and Agnes Wickfield becomes David Copperfield's second wife.
+
+N: 25
+U: 1
+T: Black humour
+Q: Black humour is a morbid and provocative treatment of:
+a) Old age and disease
+b) Youth and passionate love
+c) Death and disease
+d) Childhood and accident
+ANS: c
+EXP: Black humour draws laughter from what is usually treated with fear or silence, above all death. Joe Orton's *Loot*, with a corpse on stage, and Heller's *Catch-22* are standard examples.
+
+N: 26
+U: 8
+T: Leavis, The Great Tradition
+Q: Which critical text begins with the assertion "The great English novelists are Jane Austen, George Eliot, Henry James and Joseph Conrad"?
+a) Walter Allen, *The English Novel*
+b) Terry Eagleton, *The English Novel*
+c) F. R. Leavis, *The Great Tradition*
+d) Ian Watt, *The Rise of the Novel*
+ANS: c
+EXP: Leavis's book of 1948 judges novelists by their moral seriousness, and leaves Dickens out except for *Hard Times*. Watt's book is about Defoe, Richardson and Fielding.
+
+N: 27
+U: 5
+T: Daniel Jones, cardinal vowels
+Q: Who established and popularised the concept of cardinal vowels?
+a) A. S. Hornby
+b) E. V. Lucas
+c) Daniel Jones
+d) C. J. Dodson
+ANS: c
+EXP: Cardinal vowels are fixed reference points, eight primary and eight secondary, against which the vowels of any language can be described. Hornby is known for the learner's dictionary and Dodson for the bilingual method.
+
+N: 28
+U: 2
+T: Skelton, Skeltonics
+Q: What is the name of the poetic style with short, staccato rhymed lines, as in this example?
+"What can it avayle
+To dryve forth a snayle,
+Or to make a sayle
+Of an herynges tayle"
+a) Cranmerish
+b) Wolseyan
+c) Chaucerian
+d) Skeltonic
+ANS: d
+EXP: John Skelton uses lines of two or three stresses and lets one rhyme run on as long as it can. These lines open *Colyn Cloute*, his satire on the clergy; Wolsey was his target, not a poet.
+
+N: 29
+U: 2
+T: Wordsworth, "The Thorn"
+Q: What does Wordsworth describe in these lines from "The Thorn"?
+"I've measured it from side to side:
+'Tis three feet long, and two feet wide"
+a) A fallen bough
+b) A cradle
+c) A small cot
+d) An infant's grave
+ANS: d
+EXP: The poem hints that Martha Ray's dead child lies under a mossy mound beside the thorn, a heap "like an infant's grave in size". Coleridge used this poem to attack Wordsworth's flat style. Check: in the poem the measured thing is the "little muddy pond" near the mound, not the grave itself.
+
+N: 30
+U: 2
+T: Whitman, "O Captain! My Captain!"
+Q: Who is mourned in Walt Whitman's "O Captain! My Captain!"?
+a) R. W. Emerson
+b) John Keats
+c) P. B. Shelley
+d) Abraham Lincoln
+ANS: d
+EXP: Lincoln was shot in April 1865, just as the Civil War ended, so the captain dies when the ship is safe in port. Whitman's longer elegy for him is "When Lilacs Last in the Dooryard Bloom'd".
+
+N: 31
+U: 1
+T: T. S. Eliot, Murder in the Cathedral
+Q: In T. S. Eliot's *Murder in the Cathedral*, Becket calls the last temptation the greatest "treason": to do a right deed for a wrong reason. Why is this temptation a treason for him?
+a) It is only self-serving
+b) It is not intended
+c) It violates a norm
+d) It is conspiratorial
+ANS: a
+EXP: The Fourth Tempter offers Becket the glory of martyrdom. To die for his own fame and not for God's will would be spiritual pride, a service of the self.
+
+N: 32
+U: 4
+T: Orwell, "Inside the Whale"
+Q: Which work is reviewed in George Orwell's essay "Inside the Whale"?
+a) Henry Miller's *Tropic of Cancer*
+b) James Joyce's *Ulysses*
+c) D. H. Lawrence's *Lady Chatterley's Lover*
+d) Anaïs Nin's *Delta of Venus*
+ANS: a
+EXP: In this essay of 1940 Orwell praises Miller's acceptance of life and sets it against the political writers of the 1930s. To be inside the whale, like Jonah, is to give up trying to control events.
+
+N: 33
+U: 1
+T: Dramatic irony
+Q: Which is an accurate description of "dramatic irony"?
+a) A character's knowledge or expectation is contradicted by what the audience knows, or by the outcome of events
+b) The audience knows or expects something, but the events on stage turn out differently
+c) Ironic events and expectations converge, and the audience feels rewarded
+d) The dramatist's irony reinforces the actors' performance and fulfils the audience's expectations
+ANS: a
+EXP: The standard example is Oedipus cursing the killer of Laius when the audience knows that he is cursing himself. Option b wrongly puts the audience in the dark instead of the character.
+
+N: 34
+U: 2
+T: Pound, "In a Station of the Metro"
+Q: Which poetic programme is illustrated by the lines "The apparition of these faces in the crowd: / Petals on a wet, black bough"?
+a) The Movement
+b) Naturalism
+c) Symbolism
+d) Imagism
+ANS: d
+EXP: Pound's two-line poem of 1913 gives one exact image with no comment, as the Imagists asked. The Movement is the English group of the 1950s around Larkin and Amis.
+
+N: 35
+U: 7
+T: Gramsci, hegemony
+Q: What was Gramsci's term for the cultural consensus that supports capitalism?
+a) Monopoly
+b) Ideology
+c) Discourse
+d) Hegemony
+ANS: d
+EXP: Hegemony is rule by consent: people accept the outlook of the dominant class as common sense. Ideology is the tempting option, but Gramsci's own term stresses that consent has to be won again and again.
+
+N: 36
+U: 10
+T: Bibliography, ideal copy
+Q: Which textual copy is the standard that describes a book's physical details as its printer intended them at first issue?
+a) Real copy
+b) Ideal copy
+c) Initial copy
+d) Base copy
+ANS: b
+EXP: In descriptive bibliography the "ideal copy" is worked out by comparing many surviving copies. It means the complete and correct state of the printed book, not a perfect text free of misprints.
+
+N: 37
+U: 10
+T: Greg, copy-text
+Q: Who wrote the essay "The Rationale of Copy-Text"?
+a) Fredson Bowers
+b) W. W. Greg
+c) R. B. McKerrow
+d) Paul Maas
+ANS: b
+EXP: Greg separated "substantive" readings (the words) from "accidentals" (spelling and punctuation) and said that the copy-text should govern only the second. McKerrow first used the term "copy-text", and Bowers carried Greg's ideas further.
+
+N: 38
+U: 1
+T: Coleridge on Edmund Kean
+Q: Of which actor did Coleridge say that to see him act was "like reading Shakespeare by flashes of lightning"?
+a) David Garrick
+b) Richard Burbage
+c) John Philip Kemble
+d) Edmund Kean
+ANS: d
+EXP: The remark is in Coleridge's *Table Talk*. Kean was the fiery Romantic actor, known for sudden changes of mood, while Kemble was known for a stately and formal style.
+
+N: 39
+U: 8
+T: Shelley, A Defence of Poetry
+Q: Which of Plato's beliefs or acts was Shelley countering when he claimed that poets are "the unacknowledged legislators" of the world?
+a) The banishment of poets from the republic
+b) His distrust of poetry's value for mankind
+c) His preference for legislators over poets
+d) His description of poets as madmen
+ANS: c
+EXP: The word "legislators" is the clue: Plato valued lawgivers above poets, and Shelley makes poets the true lawgivers. The banishment of poets is the wider quarrel, so option a tempts, but it does not touch the word itself.
+
+N: 40
+U: 5
+T: Pidgin and creole
+Q: Which term names the language that results from contact between two mutually unintelligible language systems?
+a) Creole
+b) Dialect
+c) Colloquial
+d) Pidgin
+ANS: d
+EXP: A pidgin is a reduced contact language, often made for trade, with no native speakers. It becomes a creole only when a community begins to speak it as a mother tongue.
+
+N: 41
+U: 7
+T: Raymond Williams, "Culture is Ordinary"
+Q: Which book is the source of the statement "Culture is ordinary: that is the first fact"?
+a) *The Country and the City*
+b) *Resources of Hope*
+c) *The Long Revolution*
+d) *Keywords*
+ANS: b
+EXP: The essay "Culture is Ordinary" was written in 1958 and reprinted in *Resources of Hope* (1989). All four books are by Raymond Williams, which makes this a question about details.
+
+N: 42
+U: 4
+T: Hazlitt, "My First Acquaintance with Poets"
+Q: Which poet does Hazlitt call "Don Quixote-like" in "My First Acquaintance with Poets"?
+a) William Wordsworth
+b) Samuel Taylor Coleridge
+c) William Cowper
+d) Lord Byron
+ANS: a
+EXP: Hazlitt found Wordsworth "gaunt and Don Quixote-like" when they met in 1798. Coleridge is tempting because the essay is mostly about hearing him preach and talk.
+
+N: 43
+U: 6
+T: Wood's Despatch 1854
+Q: Which two points did Wood's Despatch (1854) emphasise?
+A. The teaching of English along with the study of the vernacular
+B. Compulsory teaching of Christianity
+C. Gradual withdrawal of support for Indian languages
+D. Female education
+a) A and D only
+b) A and B only
+c) A and C only
+d) B and C only
+ANS: a
+EXP: The Despatch wanted English for higher education and Indian languages at school level, supported education for girls, and led to the universities of Calcutta, Bombay and Madras (1857). It kept government schools secular.
+
+N: 44
+U: 3
+T: J. G. Farrell, The Lung
+Q: Which novel by J. G. Farrell is about a polio victim?
+a) *Troubles*
+b) *The Singapore Grip*
+c) *The Lung*
+d) *The Hill Station*
+ANS: c
+EXP: Farrell caught polio as a student at Oxford and spent time in an iron lung, which lies behind this early novel (1965). *Troubles* and *The Singapore Grip* belong to his Empire Trilogy with *The Siege of Krishnapur*.
+
+N: 45
+U: 3
+T: Anita Desai, Cry, the Peacock
+Q: In which novel by Anita Desai does an insane wife kill her husband?
+a) *Voices in the City*
+b) *In Custody*
+c) *Cry, the Peacock*
+d) *Baumgartner's Bombay*
+ANS: c
+EXP: Maya, haunted by an astrologer's prophecy that she or her husband will die, pushes Gautama from the roof. It was Desai's first novel (1963).
+
+N: 46
+U: 10
+T: Causality in social research
+Q: Assertion (A): Beliefs that trigger action in social life can make "causality" hard to determine.
+Reason (R): Beliefs may not produce logically appropriate actions, and actions often have unanticipated outcomes.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: If the same belief can lead to different acts, and acts to results nobody planned, the line from cause to effect is hard to draw. R therefore gives the reason for A.
+
+N: 47
+U: 7
+T: Raymond Williams, cultural materialism
+Q: According to Raymond Williams, which is the right description of the term "Cultural Materialism"?
+a) The cultural effect that religion has in social life
+b) The political effect that matter has in social lives
+c) The material effect that culture has in wider social life
+d) The effect of social life in cultural situations of uncertainty
+ANS: c
+EXP: Williams, in *Marxism and Literature*, treats culture as itself a material practice that shapes society, not a mere reflection of the economic base. Dollimore and Sinfield later used the name for their political readings of Shakespeare.
+
+N: 48
+U: 2
+T: Metrical feet
+Q: Which statement correctly relates the metrical feet?
+a) Anapaestic is to Dactylic as Trochaic is to Iambic
+b) Trochaic is to Anapaestic as Dactylic is to Iambic
+c) Iambic is to Trochaic as Anapaestic is to Dactylic
+d) Dactylic is to Trochaic as Iambic is to Anapaestic
+ANS: c
+EXP: Iambic (unstressed, stressed) and anapaestic (two unstressed, one stressed) rise to the stress; trochaic and dactylic are their mirror images and fall from it. Option a reverses the second pair, putting the falling foot first.
+
+P: "All in the world know the beauty of the beautiful, and in doing this they have (the idea of) what ugliness is; they all know the skill of the skilful, and in doing this they have (the idea of) what the want of skill is. So it is that existence and non-existence give birth the one to (the idea of) the other; that difficulty and ease produce the one (the idea of) the other; that length and shortness fashion out the one the figure of the other; that (the ideas of) height and lowness arise from the contrast of the one with the other; that the musical notes and tones become harmonious through the relation of one with another; and that being before and behind give the idea of one following another." (*Tao Te Ching*, chapter 2, translated by James Legge, 1891)
+
+N: 49
+U: 4
+T: Tao Te Ching
+Q: In the opening sentence of the passage, what does the phrase in brackets, "the idea of", mean?
+a) Prior knowledge
+b) Prior imagination
+c) Prior confirmation
+d) Prior rejection
+ANS: a
+EXP: To call one thing beautiful we must already know what is not beautiful, so each term rests on knowledge of its opposite. The brackets show words that the translator has added to make this clear.
+
+P: end
+
+N: 50
+U: 7
+T: Barthes, Mythologies
+Q: Who analysed the way connotative meanings are naturalized into myths?
+a) Michel Foucault
+b) Roman Ingarden
+c) J. Hillis Miller
+d) Roland Barthes
+ANS: d
+EXP: In *Mythologies* (1957) Barthes shows how things like wrestling, wine or a magazine cover carry second-level meanings that pass as natural fact. For him myth turns history into nature.
+
+N: 51
+U: 9
+T: Journals and their fields
+Q: Match the journals with their aims and scholarship.
+| A. *Obsidian* | I. Literature, history and the philosophy of history |
+| B. *Clio* | II. Literature and arts in the African diaspora |
+| C. *Interventions* | III. Feminist writing |
+| D. *Signs* | IV. Postcolonial writing |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-III, C-I, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-I, C-IV, D-II
+ANS: a
+EXP: Clio is the Greek muse of history, which gives away B. *Signs* is one of the oldest feminist journals, and *Interventions* is the *International Journal of Postcolonial Studies*.
+
+N: 52
+U: 9
+T: Foucault, power and the body
+Q: Who explored shifting and contested power relations, knowledge and the human body?
+a) Louis Althusser
+b) Clifford Geertz
+c) Jacques Lacan
+d) Michel Foucault
+ANS: d
+EXP: *Discipline and Punish* shows how prisons, schools and armies train "docile bodies", and Foucault calls this hold on life biopower. Althusser also wrote on power, but through ideology and state apparatuses.
+
+N: 53
+U: 1
+T: Drama terms
+Q: Match the terms with their descriptions.
+| A. Farce | I. Objects used on the stage |
+| B. Props | II. Drama meant to be read and not acted |
+| C. Music hall | III. Broad humour and slapstick |
+| D. Closet drama | IV. Variety entertainment of songs and comic turns in late nineteenth-century England |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-IV, D-II
+c) A-I, B-III, C-II, D-IV
+d) A-II, B-IV, C-III, D-I
+ANS: b
+EXP: Milton's *Samson Agonistes* and Shelley's *Prometheus Unbound* are well-known closet dramas. "Props" is short for "properties", things such as Yorick's skull that actors handle.
+
+N: 54
+U: 7
+T: Sardar, cultural studies
+Q: Ziauddin Sardar notes that cultural studies began as dissent outside academia but has become part of the academic establishment. Which term fits this change?
+a) Devolution
+b) Displacement
+c) Institutionalisation
+d) Dissension
+ANS: c
+EXP: A movement is institutionalised when it gains departments, degrees and journals of its own. The worry is that it may then lose its critical edge. Dissension describes where it began, not where it ended.
+
+N: 55
+U: 3
+T: Golding, Lord of the Flies
+Q: In William Golding's *Lord of the Flies*, who is the "beast" when the boys chant "Kill the beast! Cut his throat!" and carry out the killing?
+a) Ralph
+b) Piggy
+c) Simon
+d) Roger
+ANS: c
+EXP: Simon comes down the mountain to tell the others that the beast is only a dead parachutist, and the dancing boys kill him in the storm. Piggy also dies, but later, when Roger rolls a rock on him.
+
+N: 56
+U: 5
+T: Saussure, langue and parole
+Q: What is *langue* in the linguistics of Saussure?
+a) Individual speech acts
+b) An organised system of differences
+c) The dialectic between thought and speech
+d) Language in the abstract sense
+ANS: b/d
+EXP: The final key accepts two answers: *langue* is a system in which signs have value only through their differences, and it is language as an abstract whole apart from actual talk. Individual speech acts are *parole*.
+
+N: 57
+U: 5
+T: Saussure, langue and parole
+Q: Which term used by Ferdinand de Saussure corresponds to Noam Chomsky's "performance"?
+a) Difference
+b) Parole
+c) Paradigm
+d) Langue
+ANS: b
+EXP: Parole and performance both mean actual language use. *Langue* is matched with competence, though Saussure's term is social and Chomsky's is a knowledge in the mind of the speaker.
+
+N: 58
+U: 1
+T: Shakespeare, Macbeth
+Q: Which best describes the meaning of Macbeth's words "Life's but a walking shadow"?
+a) Life is devoid of light
+b) Life is devoid of substance
+c) Life is devoid of spirit
+d) Life is devoid of stability
+ANS: b
+EXP: A shadow has shape but nothing solid in it. "Shadow" was also a word for an actor, which leads to the next image, the "poor player" who struts for an hour and is heard no more.
+
+N: 59
+U: 9
+T: Hermeneutics
+Q: Which two names are associated with hermeneutics?
+A. Edmund Husserl
+B. E. D. Hirsch
+C. Martin Heidegger
+D. Stephen Greenblatt
+a) A and C only
+b) A and B only
+c) B and C only
+d) B and D only
+ANS: a
+EXP: Husserl's phenomenology and Heidegger's *Being and Time*, which makes understanding a basic part of human existence, lie behind Gadamer's hermeneutics. Greenblatt is a New Historicist. Check: Hirsch's *Validity in Interpretation* (1967) is directly on hermeneutics while Husserl is mainly a phenomenologist, so standard books would also support option c.
+
+N: 60
+U: 8
+T: T. S. Eliot, essays on Virgil
+Q: Why did T. S. Eliot assert that Virgil, and not Homer, is the poet of Europe?
+a) Because of some initial moral concerns in Virgil
+b) Because Virgil belongs to the Roman period
+c) Because Homer was a pagan renegade
+d) Because Virgil wrote in Latin and Homer in Greek
+ANS: a
+EXP: In "Virgil and the Christian World" Eliot finds in Virgil values such as *pietas*, labour and destiny that lead towards Christian Europe. In "What Is a Classic?" he calls Virgil the classic of all Europe for his maturity of mind, manners and language.
+
+N: 61
+U: 9
+T: Lacan, orders
+Q: Which stage comes between the imaginary and the symbolic stages in Lacan's theory?
+a) Middle stage
+b) Minor stage
+c) Medieval stage
+d) Intermediate stage
+ANS: x
+EXP: NTA dropped this question and gave the marks to everyone, because none of the options is a term of Lacan's. His three orders are the Imaginary, the Symbolic and the Real, and the mirror stage belongs to the Imaginary.
+
+N: 62
+U: 10
+T: Peer review
+Q: Which is the correct definition of peer review?
+a) A post-publication process in which work is submitted to a panel of reviewers for quality
+b) A pre-publication process in which submitted work is evaluated for quality by experts in the field
+c) A pre-publication process in which submitted work is accompanied by recommendations from other experts
+d) A post-publication process in which work is submitted for professional review
+ANS: b
+EXP: The editor sends the work to experts before deciding to publish it; in a double-blind review neither side knows the other's name. In option c the author brings the recommendations, which is not an independent check.
+
+N: 63
+U: 3
+T: Eighteenth-century novelists and publishers
+Q: Match the novelists with their publishers.
+| A. Laurence Sterne | I. Thomas Lowndes |
+| B. Henry Fielding | II. Andrew Millar |
+| C. Frances Burney | III. William Taylor |
+| D. Daniel Defoe | IV. Robert Dodsley |
+a) A-III, B-I, C-II, D-IV
+b) A-II, B-IV, C-I, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-II, B-III, C-IV, D-I
+ANS: c
+EXP: William Taylor published *Robinson Crusoe* (1719), Millar published *Tom Jones* (1749), and Lowndes published Burney's *Evelina* (1778). The Dodsley firm brought out the London edition of *Tristram Shandy*.
+
+N: 64
+U: 8
+T: Johnson, Preface to Shakespeare
+Q: Which two are correct statements from Samuel Johnson's criticism of Shakespeare?
+A. His Athenians are not sufficiently Greek and his kings not completely royal
+B. He sacrifices virtue to convenience and is more careful to please than to instruct
+C. He keeps strict chronology and gives each age only its own customs
+D. He sacrifices reason, propriety and truth to a poor and barren quibble
+a) A and B only
+b) A and C only
+c) C and D only
+d) B and D only
+ANS: d
+EXP: In the *Preface* Johnson lists the lack of moral purpose and the love of puns among Shakespeare's faults. A is close to the complaints of Dennis, Rymer and Voltaire, which Johnson rejects, and C is the opposite of his charge that Shakespeare mixes up times and places.
+
+N: 65
+U: 4
+T: Lyly, euphuism
+Q: What is "euphuism"?
+a) A eulogistic and adulatory style
+b) A discursive and hortatory style
+c) A pompous and affected style
+d) An exalted and grand style
+ANS: c
+EXP: The name comes from John Lyly's *Euphues* (1578), which is full of balanced clauses, alliteration and similes from natural history. Do not confuse it with "euphemism", a mild word for an unpleasant thing.
+
+N: 66
+U: 4
+T: Bacon, Essays
+Q: Which writer is the source of the pair of opposed sayings "He that is not with us is against us" and "He that is not against us is with us"?
+a) Charles Lamb
+b) Francis Bacon
+c) Samuel Johnson
+d) R. W. Emerson
+ANS: b
+EXP: Bacon sets the two sayings side by side in his essay "Of Unity in Religion", to show when a church should be strict and when tolerant. They go back to the words of Christ in the Gospels.
+
+N: 67
+U: 2
+T: Hardy, "The Darkling Thrush"
+Q: Which poem by Thomas Hardy was first titled "By the Century's Deathbed"?
+a) "The Minute Before Meeting"
+b) "Neutral Tones"
+c) "The Darkling Thrush"
+d) "The Oxen"
+ANS: c
+EXP: The poem came out at the end of December 1900 and sees the winter landscape as "The Century's corpse outleant". "Neutral Tones" is also bleak and wintry, but it is about the end of a love.
+
+N: 68
+U: 3
+T: Harlem Renaissance
+Q: What does the term "Harlem Renaissance" refer to?
+a) A scientific and rational ethos, free from superstition, in eighteenth-century Europe
+b) The flourishing of African American literature in the 1920s and 1930s
+c) A church system overseen by a hierarchy of courts and championed by the English Puritans
+d) The revelation of Christ to the Gentiles in the persons of the Magi
+ANS: b
+EXP: Langston Hughes, Zora Neale Hurston, Claude McKay and Countee Cullen are its main writers, and Alain Locke's anthology *The New Negro* (1925) is its key book. The wrong options describe the Enlightenment, Presbyterianism and the Epiphany.
+
+N: 69
+U: 6
+T: Indian English, phonology
+Q: Which combination describes the phonological system of Indian English in relation to Standard English?
+A. Absence of aspirated consonants
+B. A simplified vowel system
+C. A similar international pattern (as printed in the paper)
+D. Presence of voiced aspirated consonants
+a) A and B only
+b) B and D only
+c) C and A only
+d) B and C only
+ANS: b
+EXP: Indian English usually has fewer vowel contrasts than British English; for example the vowels of "cot" and "caught" often fall together. Voiced aspirates such as bh, dh and gh come in from Indian languages, often helped by spellings like "ghost".
+
+N: 70
+U: 4
+T: Carlyle, prose style
+Q: Which cluster of features matches the prose style known as "Carlylese"?
+a) Capital letters, exclamation marks, phrases in German
+b) Question marks, long sentences, phrases in French
+c) Frequent ellipses, Latin sayings, comic non sequiturs
+d) Biblical phrases, capital letters, missing letters
+ANS: a
+EXP: Carlyle was steeped in German writers, and *Sartor Resartus* and *The French Revolution* are full of capitals, exclamations and new compounds. Option d tempts because his tone is often that of a prophet.
+
+N: 71
+U: 9
+T: Critics and their works
+Q: Match the critics with their works.
+| A. Edward Said | I. *The Illusions of Postmodernism* |
+| B. Terry Eagleton | II. *Contemporary Marxist Literary Criticism* |
+| C. Francis Mulhern | III. *Theory into Practice* |
+| D. K. M. Newton | IV. *Culture and Imperialism* |
+a) A-IV, B-I, C-II, D-III
+b) A-IV, B-I, C-III, D-II
+c) A-II, B-I, C-IV, D-III
+d) A-I, B-II, C-III, D-IV
+ANS: a
+EXP: Mulhern edited the volume on Marxist criticism (1992) and Newton edited a reader in applied theory. Eagleton is also a Marxist critic, which makes d look possible, but his book here is his attack on postmodernism (1996).
+
+N: 72
+U: 5
+T: Branches of linguistics
+Q: Which paired term is correctly explained?
+a) Phonology: sound system
+b) Semiology: ordering of speech sounds
+c) Etymology: sign system
+d) Morphology: evolution of words
+ANS: a
+EXP: Phonology studies how sounds work as a system in a language. The other meanings are misplaced: semiology is the study of signs, etymology is the history of words, and morphology is the structure of words.
+
+N: 73
+U: 8
+T: Defences of poetry
+Q: Which two writers have written essays in defence of poetry?
+A. Sir Philip Sidney
+B. P. B. Shelley
+C. Matthew Arnold
+D. T. S. Eliot
+a) A and D only
+b) A and C only
+c) C and D only
+d) A and B only
+ANS: d
+EXP: Sidney's essay (published 1595) is known both as *An Apology for Poetry* and *The Defence of Poesy*, and Shelley wrote *A Defence of Poetry* in 1821. Shelley was replying to Peacock's "The Four Ages of Poetry".
+
+N: 74
+U: 1
+T: Shakespeare, Coriolanus
+Q: Apart from *Julius Caesar*, in which play is Shakespeare said to portray the Romans better than Roman writers did?
+a) *Troilus and Cressida*
+b) *Coriolanus*
+c) *Romeo and Juliet*
+d) *The Two Gentlemen of Verona*
+ANS: b
+EXP: It is the only play in the list set in ancient Rome, and it draws on Plutarch's *Lives* in North's translation. Pope in his Preface named *Coriolanus* and *Julius Caesar* together for their exact picture of Roman manners.
+
+N: 75
+U: 2
+T: Middle English and Scots poets, chronology
+Q: Which arrangement of these poets is in the correct chronological order?
+a) William Langland, William Dunbar, Layamon
+b) William Langland, Layamon, William Dunbar
+c) Layamon, William Langland, William Dunbar
+d) William Dunbar, Layamon, William Langland
+ANS: c
+EXP: Layamon wrote the *Brut* around 1200, Langland wrote *Piers Plowman* in the later fourteenth century, and Dunbar was a poet at the Scottish court around 1500.
+
+N: 76
+U: 1
+T: Shakespeare, King Lear
+Q: Who speaks these lines, and to whom?
+"O, look upon me, sir,
+And hold your hands in benediction o'er me.
+No, sir, you must not kneel."
+a) Kent to Lear
+b) Cordelia to Lear
+c) Goneril to Lear
+d) Regan to Kent
+ANS: b
+EXP: This is the reunion scene, Act IV, scene vii. Lear wakes, takes Cordelia for a spirit and tries to kneel to her, while she asks for his blessing.
+
+N: 77
+U: 5
+T: Dialect and language
+Q: Assertion (A): The dialects of English that arose from the regional separation of English-speaking communities have not gained the status of separate languages.
+Reason (R): Germanic dialects such as Dutch, English, German and Swedish became distinct languages through geographical dispersion.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: b
+EXP: Both are facts: British, American and other Englishes are still one language, while the old Germanic dialects grew apart into several. R shows that separation can create languages, so it cannot explain why the dialects of English have not become languages.
+
+N: 78
+U: 7
+T: T. S. Eliot, Notes Towards the Definition of Culture
+Q: In which book does the writer say that he has watched with growing anxiety the career of the word "culture" over the past six or seven years?
+a) F. R. Leavis, *Mass Civilisation and Minority Culture*
+b) T. S. Eliot, *Notes Towards the Definition of Culture*
+c) Raymond Williams, *Culture and Society*
+d) Stuart Hall, *Representation: Cultural Representations and Signifying Practices*
+ANS: b
+EXP: Eliot's book (1948) defends culture as the whole way of life of a people, tied to religion and to class. Williams answers him in *Culture and Society* (1958), which is why that option tempts.
+
+N: 79
+U: 9
+T: Critics and their works
+Q: Match the books with their authors.
+| A. *The Madwoman in the Attic* | I. Frantz Fanon |
+| B. *The Wretched of the Earth* | II. Stephen Greenblatt |
+| C. *Shakespearean Negotiations* | III. Stanley Fish |
+| D. *Is There a Text in This Class?* | IV. Sandra M. Gilbert and Susan Gubar |
+a) A-III, B-IV, C-I, D-II
+b) A-I, B-II, C-III, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-III, C-IV, D-I
+ANS: c
+EXP: Gilbert and Gubar take their title from Bertha Mason in *Jane Eyre*. Each book here stands for a school: feminist criticism, postcolonial theory, New Historicism and reader-response criticism.
+
+N: 80
+U: 9
+T: Greenblatt, cultural poetics
+Q: Which writer applied the term "cultural poetics" to his own critical work on literature and the arts as social practice?
+a) Stephen Greenblatt
+b) Mikhail Bakhtin
+c) Jonathan Dollimore
+d) Raymond Williams
+ANS: a
+EXP: Greenblatt came to prefer "a poetics of culture" to "New Historicism", the name that had become attached to his work. Dollimore and Williams belong to its British counterpart, cultural materialism.
+
+N: 81
+U: 3
+T: Murdoch, The Sea, the Sea
+Q: Which novel by Iris Murdoch follows an ageing theatre celebrity who withdraws from the world and writes a memoir?
+a) *The Sandcastle*
+b) *Under the Net*
+c) *The Sea, the Sea*
+d) *The Flight from the Enchanter*
+ANS: c
+EXP: Charles Arrowby, a retired theatre director, moves to a house by the sea and becomes obsessed with his first love. The novel won the Booker Prize in 1978.
+
+N: 82
+U: 3
+T: Maugham, Ashenden
+Q: In whose works does the character Ashenden appear many times?
+a) Dorothy Sayers
+b) Daniel Defoe
+c) D. H. Lawrence
+d) Somerset Maugham
+ANS: d
+EXP: Ashenden is the writer and spy of *Ashenden: Or the British Agent* (1928), based on Maugham's own secret service work, and he also narrates *Cakes and Ale*. Sayers's recurring hero is Lord Peter Wimsey.
+
+N: 83
+U: 3
+T: Dickens, Dombey and Son
+Q: Considering the story of the novel, what does the title *Dombey and Son* stand for?
+a) It suggests the choice between a son and a daughter
+b) It suggests the commercial aspect of life
+c) It suggests the opposition between a father and a son
+d) It suggests the importance of a dynasty
+ANS: a
+EXP: Mr. Dombey cares only for his son Paul and neglects Florence, yet Paul dies and it is the daughter who saves him, so "Dombey and Son" turns out to be a daughter after all. On the surface the title is the name of his firm, which is why b tempts.
+
+N: 84
+U: 6
+T: Charles Grant, Observations
+Q: Which proposition refers to the recommendations of Charles Grant?
+a) English as the medium of instruction in an Indian system including literature, art and craft
+b) English as the medium of instruction from the lower levels in a few states, as an experiment
+c) English as the medium of instruction in a Western system including literature, natural sciences and mechanical inventions
+d) English as the medium of instruction in regional-medium institutions, covering only literature
+ANS: c
+EXP: Grant's *Observations*, written in 1792, argued that English would open European literature, science and religion to Indians. He is often called the father of modern education in India, some forty years before Macaulay's Minute.
+
+N: 85
+U: 2
+T: Metrical feet
+Q: Which description fits a dactyl?
+a) One stressed syllable followed by three unstressed syllables
+b) One stressed syllable followed by two unstressed syllables
+c) Two stressed syllables followed by one unstressed syllable
+d) Two stressed syllables followed by two unstressed syllables
+ANS: b
+EXP: The word "dactyl" is Greek for finger, with one long joint and two short ones; "tenderly" is an example. Its mirror image, two unstressed and then one stressed, is the anapaest.
+
+N: 86
+U: 2
+T: Keats, "Lines on the Mermaid Tavern"
+Q: Who is celebrated in Keats's "Lines on the Mermaid Tavern"?
+a) Jack the Ripper
+b) Bryson of the Park
+c) Jack the Giant-Killer
+d) Robin Hood
+ANS: d
+EXP: Keats says the tavern's venison pies were fit for "bold Robin Hood" and his maid Marian. The poem is mainly about dead poets who once drank there, and Keats wrote a companion poem called "Robin Hood".
+
+N: 87
+U: 1
+T: Shakespeare, Macbeth
+Q: Who is being described in these lines?
+"You seem to understand me,
+By each at once her choppy finger laying
+Upon her skinny lips. You should be women,
+And yet your beards forbid me to interpret
+That you are so."
+a) The plebeians in *Coriolanus*
+b) The sisters in *King Lear*
+c) The witches in *Macbeth*
+d) The players in *Hamlet*
+ANS: c
+EXP: Banquo says this in Act I, scene iii, when he and Macbeth first meet the Weird Sisters. The beards show that they do not fit the normal order of nature.
+
+N: 88
+U: 10
+T: Parts of a book
+Q: Where does the copyright page of a book appear?
+a) Just after the cover
+b) Usually on the reverse of the title page
+c) Invariably on the reverse of the title page
+d) Just before the title page
+ANS: b
+EXP: The back of the title page (the verso) normally carries the copyright notice, publisher and year needed for a bibliography. "Invariably" is too strong, since some books print these details at the end.
+
+P: "It is an axiom in mental philosophy, that we can think of nothing which we have not perceived. When I say that we can think of nothing, I mean, we can imagine nothing, we can reason of nothing, we can remember nothing, we can foresee nothing. The most astonishing combinations of poetry, the subtlest deductions of logic and mathematics, are no other than combinations which the intellect makes of sensations according to its own laws. A catalogue of all the thoughts of the mind, and of all their possible modifications, is a cyclopedic history of the universe." (P. B. Shelley, "Speculations on Metaphysics")
+
+N: 89
+U: 4
+T: Shelley, "Speculations on Metaphysics"
+Q: According to the writer, perception is the basic epistemology. Which of these is the other accepted epistemology?
+a) Language
+b) Experience
+c) Inference
+d) Simile
+ANS: c
+EXP: Perception and inference are the two standard sources of knowledge: we either sense a thing or reason to it from what we have sensed. In the passage reasoning and logic are combinations made out of sensations, and "experience" is only another word for perception.
+
+N: 90
+U: 4
+T: Shelley, "Speculations on Metaphysics"
+Q: What does the writer mean by "a cyclopedic history of the universe"?
+a) Knowledge of the universe from its beginning to its possible end
+b) A catalogue of rivers, mountains and continents
+c) Statements about the universe based on logic and mathematics
+d) A published encyclopaedia of the universe
+ANS: a
+EXP: "Cyclopedic" here means all-embracing: a list of every possible thought would take in everything that can be known. Option d takes the word too literally, and c picks up only one part of the passage.
+
+P: end
+
+N: 91
+U: 3
+T: Updike, Bech books
+Q: Which two novels present the writer as a public figure, a celebrity and grist for the academic mill?
+a) *Rabbit Redux* and *Rabbit, Run*
+b) *Rabbit Is Rich* and *The Coup*
+c) *Of the Farm* and *The Centaur*
+d) *Bech: A Book* and *Bech Is Back*
+ANS: d
+EXP: Henry Bech is John Updike's comic alter ego, a blocked Jewish American novelist who is famous for being famous. All the books in the list are by Updike, but the Rabbit novels follow Harry Angstrom, a car salesman.
+
+N: 92
+U: 1
+T: Shaw, plays
+Q: Match the plays with their subject matter.
+| A. *The Doctor's Dilemma* | I. Flouting of stage conventions |
+| B. *You Never Can Tell* | II. Satire on military heroes |
+| C. *Candida* | III. Devaluation of social traditions |
+| D. *Arms and the Man* | IV. Mockery of physicians' ignorance |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-I, C-IV, D-II
+c) A-I, B-II, C-III, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: A and D are clear: *The Doctor's Dilemma* attacks the medical profession, and in *Arms and the Man* Bluntschli carries chocolate in place of cartridges. Only option d gives both A-IV and D-II.
+
+N: 93
+U: 5
+T: Language and meaning
+Q: Assertion (A): Language constructs meaning.
+Reason (R): Language structures meanings depending on the speaking subject's perception, the context and the auditor or auditors.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: If meaning changes with the speaker, the situation and the listener, it is made in language use and not simply found in the world. So the reason explains the assertion.
+
+N: 94
+U: 1
+T: University Wits
+Q: Which of these is one of the University Wits?
+a) Thomas Hooker
+b) Thomas Nashe
+c) Michael Drayton
+d) William Harvey
+ANS: b
+EXP: Nashe, a Cambridge man, wrote *The Unfortunate Traveller* and *Pierce Penniless*. Drayton was a poet who had not been to a university, and William Harvey discovered the circulation of the blood; Nashe's famous quarrel was with another Harvey, Gabriel.
+
+N: 95
+U: 10
+T: Scholars and their fields
+Q: Match the scholars with their areas of scholarship.
+| A. Edward Mendelson | I. John Milton |
+| B. Jerome McGann | II. Ezra Pound |
+| C. Stanley Fish | III. W. H. Auden |
+| D. Hugh Kenner | IV. Textual scholarship |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-III, C-II, D-I
+d) A-III, B-II, C-IV, D-I
+ANS: b
+EXP: Mendelson is Auden's literary executor, McGann wrote *A Critique of Modern Textual Criticism*, Fish made his name with *Surprised by Sin* on *Paradise Lost*, and Kenner wrote *The Pound Era*.
+
+N: 96
+U: 3
+T: Picaresque novel
+Q: Which word best describes the heroes of Cervantes's *Don Quixote*, Mark Twain's *The Adventures of Tom Sawyer* and Thomas Mann's *The Confessions of Felix Krull*?
+a) Ficelle
+b) Picaro
+c) Mannequin
+d) Philanderer
+ANS: b
+EXP: A picaro is a rogue who lives by his wits and moves from one adventure to the next; the first picaresque novel is the Spanish *Lazarillo de Tormes* (1554). "Ficelle" is Henry James's word for a character who exists only to serve the plot.
+
+P: (Passage summarised in our own words.) The poem is called "The Grocer's Children". It tells us what the children of a grocer eat at home: bread that is a day old, cakes and cheese with mould on them, soft black bananas, rice with weevils in it, wilted greens, meat that is "tainted", and surprise meals out of cans that have lost their labels. All of it is stock that can no longer be sold in the shop. The poem lists these foods one after another in a plain voice that speaks about the children and not as one of them. It ends by saying that the grocer's children never go hungry.
+
+N: 97
+U: 2
+T: Herbert Scott, "The Grocer's Children"
+Q: Whose point of view is stated in the poem?
+a) The grocer's
+b) The children's
+c) The narrator's
+d) The poet's
+ANS: c
+EXP: The poem speaks of the grocer and the children in the third person, so neither of them is the speaker. It is safer to call the voice in a poem the narrator or speaker than to treat it as the poet himself.
+
+N: 98
+U: 2
+T: Herbert Scott, "The Grocer's Children"
+Q: Which word best describes the last sentence of the poem?
+a) Ironic
+b) Paradoxical
+c) Pathetic
+d) Disdainful
+ANS: a
+EXP: The line sounds like good news, but we have just read a list of spoiled food, so its real meaning goes against its surface. A paradox would be a statement that contradicts itself, and this one does not.
+
+N: 99
+U: 2
+T: Herbert Scott, "The Grocer's Children"
+Q: What does the word "tainted" suggest in the poem?
+a) Tinctured
+b) Cooked
+c) Spoiled
+d) Boiled
+ANS: c
+EXP: Tainted meat is meat that has begun to go bad, and it fits with the mould, the weevils and the wilted greens. "Tinctured" is close to the word's older sense of coloured, but not to its use here.
+
+N: 100
+U: 2
+T: Herbert Scott, "The Grocer's Children"
+Q: How does the poem achieve its effect?
+a) It lists a number of grocery items that have no real nutritive benefit
+b) It presents a series of inedible fare in the face of the basic need to eat
+c) It moves away from a tongue-in-cheek beginning to state the obvious
+d) It suggests that there is a reasonable plan to relieve hunger
+ANS: b
+EXP: The force of the poem comes from piling up food that nobody would want beside the plain fact that children must eat. Option a misses the point, since the trouble with the food is that it is spoiled, not that it lacks nutrition.

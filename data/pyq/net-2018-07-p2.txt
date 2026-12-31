@@ -1,0 +1,836 @@
+# id: net-2018-07-p2
+# title: UGC NET English, July 2018
+# exam: UGC NET
+# cycle: July 2018
+# short: July 2018
+# paper: 2
+# held: 8 July 2018
+# key: the site's own key as marked on EnglishFolio, built from cited sources; the page says no public copy of CBSE's answer key for this session survives
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/july-2018/
+# complete: no, 70 of 100; questions 71-100 left out because the source page could be read only as far as question 70
+# sort: 2018.07
+
+N: 1
+U: 2
+T: Tennyson, Enoch Arden
+Q: Which narrative poem by Tennyson tells of a fisherman turned merchant sailor who is marooned on a desert island after a shipwreck?
+a) "Crossing the Bar"
+b) "Tithonus"
+c) "Enoch Arden"
+d) "Maud"
+ANS: c
+EXP: Enoch comes home after years on the island, finds his wife Annie married to his friend Philip, and keeps silent. "Crossing the Bar" also uses the sea, but it is a short lyric about death.
+
+N: 2
+U: 2
+T: Arnold, Memorial Verses
+Q: Which three poets are honoured in Matthew Arnold's "Memorial Verses"?
+a) Goethe, Shakespeare, Wordsworth
+b) Goethe, Shakespeare, Milton
+c) Shakespeare, Milton, Wordsworth
+d) Goethe, Wordsworth, Byron
+ANS: d
+EXP: Arnold wrote the poem on Wordsworth's death in April 1850 and set him beside Goethe, the wise physician of the age, and Byron, the poet of force. Wordsworth's special gift is his "healing power".
+
+N: 3
+U: 1
+T: Pinter, screenplays
+Q: Which English playwright wrote screenplays from novels by other writers, such as Proust's *In Search of Lost Time*, Fowles's *The French Lieutenant's Woman* and Atwood's *The Handmaid's Tale*?
+a) John Arden
+b) Edward Bond
+c) Harold Pinter
+d) David Hare
+ANS: c
+EXP: Pinter had a second career as a screenwriter; his Proust script was published but not filmed. David Hare is tempting because he also adapts novels, such as Michael Cunningham's *The Hours*.
+
+N: 4
+U: 4
+T: Commonwealth period
+Q: What are the years 1649 to 1660 called in English literary history?
+a) The Neoclassical period
+b) The Commonwealth period
+c) The Stuart period
+d) The Jacobean period
+ANS: b
+EXP: The Commonwealth, or Puritan Interregnum, runs from the execution of Charles I to the Restoration of Charles II. "Stuart" is too wide, since the dynasty begins in 1603, and "Jacobean" covers James I (1603-1625).
+
+N: 5
+U: 3
+T: Narayan, Swami and Friends
+Q: In R. K. Narayan's *Swami and Friends*, which game gives Swami his best emotional release from unpleasant circumstances?
+a) Cricket
+b) Football
+c) Tennis
+d) Hockey
+ANS: a
+EXP: Swami, Rajam and Mani form the Malgudi Cricket Club, and cricket is Swami's escape from school and home. The match against the Young Men's Union, which he misses, brings the crisis of the book.
+
+N: 6
+U: 8
+T: Blake, annotations to Reynolds
+Q: Complete William Blake's remark: "To Generalize is to be ______."
+a) an idiot
+b) a poet
+c) a dreamer
+d) a skunk
+ANS: a
+EXP: Blake wrote this in the margin of Sir Joshua Reynolds's *Discourses*, adding that to particularise is the only mark of merit. It is a Romantic reply to the neoclassical love of general nature.
+
+N: 7
+U: 5
+T: Old English, dialects
+Q: Which of these was not a dialect of Old English?
+a) Irish
+b) Northumbrian
+c) Mercian
+d) Kentish
+ANS: a
+EXP: The four dialects are Northumbrian, Mercian, Kentish and West Saxon, the last being the language of most surviving texts. Irish is a Celtic language, not a form of English.
+
+N: 8
+U: 3
+T: Burgess, A Dead Man in Deptford
+Q: Who is the dead man in Anthony Burgess's *A Dead Man in Deptford* (1993)?
+a) Sir Walter Raleigh
+b) Sir Philip Sidney
+c) Christopher Marlowe
+d) The Earl of Southampton
+ANS: c
+EXP: Marlowe was stabbed at Deptford on 30 May 1593, and the novel appeared four hundred years later. Sidney died of a wound from the battle of Zutphen, and Raleigh was beheaded.
+
+N: 9
+U: 4
+T: Literary history, chronology
+Q: Choose the correct chronological order.
+a) Caxton prints the first book in English, Shakespeare's First Folio, Milton's *Areopagitica*, *Tottel's Miscellany*
+b) *Tottel's Miscellany*, Shakespeare's First Folio, Caxton prints the first book in English, Milton's *Areopagitica*
+c) Caxton prints the first book in English, *Tottel's Miscellany*, Shakespeare's First Folio, Milton's *Areopagitica*
+d) Shakespeare's First Folio, Milton's *Areopagitica*, Caxton prints the first book in English, *Tottel's Miscellany*
+ANS: c
+EXP: Caxton's first English book dates from the early 1470s, *Tottel's Miscellany* from 1557, the First Folio from 1623 and *Areopagitica* from 1644. Caxton must come first, which already removes options b and d.
+
+N: 10
+U: 8
+T: Horace, Ars Poetica
+Q: What does Horace's phrase *ut pictura poesis* mean?
+a) "As in painting, so in poetry"
+b) "Poetry beggars pictorial description"
+c) "As in poetry, so in painting"
+d) "Picture above all poetry"
+ANS: a
+EXP: Painting (*pictura*) is the model and poetry (*poesis*) is compared to it, so option c has the order reversed. Lessing later questioned the parallel in his *Laocoon*.
+
+N: 11
+U: 4
+T: Goldsmith, The Bee
+Q: Who wrote "An Account of the Augustan Age of England" (1759)?
+a) John Gay
+b) William Hazlitt
+c) Oliver Goldsmith
+d) Samuel Johnson
+ANS: c
+EXP: The essay appeared in Goldsmith's periodical *The Bee*. It is an early use of "Augustan Age" for English literature, which Goldsmith placed around the reign of Queen Anne.
+
+N: 12
+U: 3
+T: Cervantes, Don Quixote
+Q: In how many parts did Cervantes publish *Don Quixote*?
+a) Three
+b) Five
+c) Two
+d) Twelve
+ANS: c
+EXP: The first part came out in 1605 and the second in 1615. In the second part the characters have read the first, and Cervantes answers a false sequel that had appeared under the name Avellaneda.
+
+N: 13
+U: 4
+T: Strachey, Eminent Victorians
+Q: Which list correctly names the subjects of Lytton Strachey's *Eminent Victorians*?
+a) Cardinal Manning, Florence Nightingale, Thomas Arnold, General Gordon
+b) A. E. W. Mason, Sir Arthur Quiller-Couch, Matthew Arnold, Robert Bridges
+c) E. F. Benson, Cardinal Manning, Lord Tennyson, Beatrice Webb
+d) George Harding, General Gordon, Robert Browning, Mrs Humphry Ward
+ANS: a
+EXP: Strachey's four ironic portraits (1918) changed biography by puncturing Victorian hero worship. Note that the Arnold is Thomas, the headmaster of Rugby, and not his son Matthew.
+
+N: 14
+U: 2
+T: Dryden, A Song for St. Cecilia's Day
+Q: Which statement about St Cecilia, honoured in Dryden's "A Song for St. Cecilia's Day", is incorrect?
+a) She was a Roman lady and an early Christian martyr.
+b) She was an Armenian devotee of the Christian faith.
+c) Her festival is celebrated on 22 November in England.
+d) She was a patroness of music and was fabled to have invented the organ.
+ANS: b
+EXP: Cecilia was Roman, not Armenian. Dryden wrote two odes for her feast, this one in 1687 and *Alexander's Feast* in 1697.
+
+N: 15
+U: 2
+T: Roberts (Michael), Faber Book of Modern Verse
+Q: Which statement about Michael Roberts's *Faber Book of Modern Verse* (1936) is not true?
+a) It helped to fix the canon of modern poetry and poets for several decades.
+b) It begins with the poems of Robert Bridges.
+c) Roberts left out the Georgian poets.
+d) Yeats, Eliot and Pound are included.
+ANS: b
+EXP: The anthology begins with Gerard Manley Hopkins, whom Roberts treats as a forerunner of the moderns. Bridges is the trap because he was the editor who first published Hopkins's poems in 1918.
+
+N: 16
+U: 7
+T: Baudrillard, hyperreality
+Q: Which thinker argued that the First Gulf War did not take place and was only a hyperreal spectacle made by the media?
+a) Richard Rorty
+b) Jean-François Lyotard
+c) Jean Baudrillard
+d) Umberto Eco
+ANS: c
+EXP: Baudrillard's essays of 1991 were collected as *The Gulf War Did Not Take Place*. He means that viewers met a flow of images and simulations, not that no one died. Eco also wrote on hyperreality, which makes option d tempting.
+
+N: 17
+U: 4
+T: Browne (Thomas), Urn Burial
+Q: What prompted Sir Thomas Browne to write *Urn Burial*?
+a) The discovery of ancient burial urns near Norwich
+b) Contemporary research on burial rites in Norway
+c) The death and burial of St Francis of Assisi
+d) The publication of the English Book of Common Prayer
+ANS: a
+EXP: *Hydriotaphia, Urn Burial* (1658) starts from urns dug up in Norfolk and becomes a meditation on death and the vanity of monuments. Browne was a physician in Norwich.
+
+N: 18
+U: 3
+T: War fiction
+Q: Which of these works cannot be called war fiction?
+(a) *A Modern Instance*
+(b) *Catch-22*
+(c) *The Age of Innocence*
+(d) *The Naked and the Dead*
+a) (a) and (d)
+b) (b) and (c)
+c) (a) and (c)
+d) (b) and (d)
+ANS: c
+EXP: W. D. Howells's *A Modern Instance* is about a failing marriage and Edith Wharton's *The Age of Innocence* about old New York society. Heller's and Mailer's novels are both set in the Second World War.
+
+N: 19
+U: 2
+T: The Movement
+Q: Which of these writers was not identified with The Movement of the 1950s in England?
+a) Roy Fuller
+b) Kingsley Amis
+c) Philip Larkin
+d) Donald Davie
+ANS: a
+EXP: Amis, Larkin and Davie all appear in Robert Conquest's anthology *New Lines* (1956), along with Elizabeth Jennings, Thom Gunn, John Wain, D. J. Enright and John Holloway. Roy Fuller, an older poet known for his Second World War verse, does not.
+
+N: 20
+U: 3
+T: Farah, Blood in the Sun trilogy
+Q: Which novel does not belong to Nuruddin Farah's Blood in the Sun trilogy?
+a) *Maps*
+b) *Knots*
+c) *Gifts*
+d) *Secrets*
+ANS: b
+EXP: *Maps*, *Gifts* and *Secrets* make up the trilogy. *Knots* is the middle book of his later Past Imperfect trilogy, between *Links* and *Crossbones*.
+
+N: 21
+U: 2
+T: Indian English poetry, poets and poems
+Q: Which option matches all four poets with their poems correctly?
+a) Nissim Ezekiel: "Poet, Lover, Birdwatcher"; A. K. Ramanujan: "Small-scale Reflections on a Great House"; Toru Dutt: "Sunset at Puri"; Jayanta Mahapatra: "Our Casuarina Tree"
+b) Nissim Ezekiel: "Sunset at Puri"; A. K. Ramanujan: "Small-scale Reflections on a Great House"; Toru Dutt: "Our Casuarina Tree"; Jayanta Mahapatra: "Poet, Lover, Birdwatcher"
+c) Nissim Ezekiel: "Poet, Lover, Birdwatcher"; A. K. Ramanujan: "Sunset at Puri"; Toru Dutt: "Our Casuarina Tree"; Jayanta Mahapatra: "Small-scale Reflections on a Great House"
+d) Nissim Ezekiel: "Poet, Lover, Birdwatcher"; A. K. Ramanujan: "Small-scale Reflections on a Great House"; Toru Dutt: "Our Casuarina Tree"; Jayanta Mahapatra: "Sunset at Puri"
+ANS: d
+EXP: "Our Casuarina Tree" is Toru Dutt's best-known poem, and Puri in Odisha is the landscape of Mahapatra, so these two facts settle the answer. The Mahapatra poem usually set for study is "Dawn at Puri", so the paper's "Sunset" is probably a slip.
+
+N: 22
+U: 5
+T: Saussure, langue and parole
+Q: Which observation about Saussure's *langue* and *parole* is incorrect?
+a) *Parole* is the particular language system learned in childhood and set down in grammars, and *langue* is the language-occasion, what A says to B.
+b) A language consists in the interrelationship between *langue* and *parole*.
+c) Saussure made the distinction in *A Course in General Linguistics* (1916).
+d) *Langue* is the system and *parole* is the language-occasion.
+ANS: a
+EXP: *Langue* is the shared system and *parole* the individual act of speech, so option a has them the wrong way round. Options a and d contradict each other, which shows that one of them must be the false statement.
+
+N: 23
+U: 1
+T: Heywood (John), The Four P's
+Q: Who are the "Four P's" in John Heywood's interlude *The Four P's*?
+a) A Palmer, a Pedlar, a Pothecary, a Packer
+b) A Printer, a Pedlar, a Pothecary, a Palmer
+c) A Pedlar, a Parson, a Palmer, a Pothecary
+d) A Palmer, a Pardoner, a Pothecary, a Pedlar
+ANS: d
+EXP: The Palmer (pilgrim), Pardoner and Pothecary (apothecary) hold a lying contest with the Pedlar as judge. The Palmer wins by saying that he has never seen a woman out of patience.
+
+N: 24
+U: 5
+T: Second language teaching, drills
+Q: In the mechanical drill method of second language acquisition:
+(a) the learner can choose freely from many responses.
+(b) the learner's response is totally controlled.
+(c) comprehension of the item is not required.
+(d) comprehension of the item is obligatory.
+a) (a) and (d)
+b) (a) and (c)
+c) (b) and (c)
+d) (b) and (d)
+ANS: c
+EXP: A mechanical drill has only one correct response and can be done without understanding the words. Meaningful drills need comprehension, and communicative drills add free choice.
+
+N: 25
+U: 2
+T: King (Henry), The Exequy
+Q: A widower speaks to his dead wife in Henry King's "The Exequy":
+Thou wilt not wake
+Till I thy fate shall overtake;
+Till age, or grief, or sickness must
+Marry my body to that dust
+It so much loves; and fill the room
+My heart keeps empty in thy Tomb.
+Stay for me there; I will not fail
+To meet thee in that hollow Vale.
+And think not much of my delay;
+I am already on the way.
+Which of these readings best suits the spirit of the lines?
+a) The lines are a formal matter: a silent "language within language" works in the gaps between them and is signalled by rhymed space.
+b) The husband speaks tenderly to his wife, and ageing and dying become almost willing steps towards joining her, as he imagines her thinking of him.
+c) The lyric voice feels the poem speaking back to it and must keep responding in order to move from one line to the next.
+d) A famous and contented man often forgets in dreams that his dear wife is dead and wanders back to the time of their shared happiness.
+ANS: b
+EXP: Homely phrases such as "Stay for me there" and "I am already on the way" turn death into a journey to a waiting wife. Option d is sad in a similar way, but it looks back to the past, while King looks forward to reunion.
+
+N: 26
+U: 3
+T: Postwar British writing, characters
+Q: Match the characters with the works.
+| (a) Arthur Seaton | (i) *Top Girls* |
+| (b) Marlene | (ii) *The Golden Notebook* |
+| (c) Anna Wulf | (iii) *The Swimming-Pool Library* |
+| (d) Beckwith | (iv) *Saturday Night and Sunday Morning* |
+a) (a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)
+b) (a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)
+c) (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)
+d) (a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)
+ANS: b
+EXP: Arthur Seaton is Alan Sillitoe's factory rebel, Marlene the career woman of Caryl Churchill's play, Anna Wulf the writer in Doris Lessing's novel, and Will Beckwith the narrator of Alan Hollinghurst's. Knowing Anna Wulf alone leaves two options.
+
+N: 27
+U: 3
+T: Joyce, A Portrait of the Artist
+Q: Which novel ends with diary entries that welcome life, speak of forging "in the smithy of my soul the uncreated conscience of my race", and call on an "Old father, old artificer"?
+a) *To the Lighthouse*
+b) *A Portrait of the Artist as a Young Man*
+c) *Maurice*
+d) *Almayer's Folly*
+ANS: b
+EXP: Stephen Dedalus writes this as he leaves Ireland. The "old artificer" is Daedalus, the maker of wings in Greek myth, from whom he takes his surname.
+
+N: 28
+U: 3
+T: Bacon, New Atlantis
+Q: Francis Bacon's *New Atlantis* describes a utopian state called ______.
+a) Asgard
+b) Avalon
+c) Bensalem
+d) Baltia
+ANS: c
+EXP: Bensalem is a Pacific island whose research college, Salomon's House, is seen as a model for the Royal Society. Avalon belongs to Arthurian legend and Asgard to Norse myth.
+
+N: 29
+U: 2
+T: The Movement
+Q: Which two little magazines came to be associated with The Movement of the 1950s?
+(a) *Departure*
+(b) *New Verse*
+(c) *The London Mercury*
+(d) *New Poems*
+a) (a) and (b)
+b) (c) and (d)
+c) (a) and (d)
+d) (b) and (d)
+ANS: c
+EXP: Dates help here: *New Verse*, Geoffrey Grigson's magazine, and *The London Mercury*, founded by J. C. Squire, had both closed by 1939. That leaves *Departure* and *New Poems*; the source page reaches its answer by this elimination.
+
+N: 30
+U: 8
+T: Wimsatt and Beardsley, intentional fallacy
+Q: Interpreting a literary work by evidence outside it, such as the author's design and purpose, is called ______.
+a) the affective fallacy
+b) the intentional fallacy
+c) the authorial fallacy
+d) the synecdochic fallacy
+ANS: b
+EXP: Wimsatt and Beardsley named the intentional fallacy in 1946 and held that the author's intention is neither available nor desirable as a standard. The affective fallacy is the opposite error, judging a poem by its effect on the reader.
+
+N: 31
+U: 2
+T: Wordsworth, The World Is Too Much with Us
+Q: A. R. Ammons's "Swoggled" parodies a famous poem by playing on its pagan and its old Triton with a wreathed horn. Which poet and poem does it parody?
+a) Keats, "On First Looking into Chapman's Homer"
+b) Milton, "On His Blindness"
+c) Wordsworth, "The World Is Too Much with Us"
+d) Elizabeth Barrett Browning, "How Do I Love Thee?"
+ANS: c
+EXP: Wordsworth's sonnet wishes to be "A Pagan suckled in a creed outworn" who might see Proteus or hear "old Triton blow his wreathèd horn". Keats's sonnet also turns to the Greek world, but it speaks of Homer and Cortez.
+
+N: 32
+U: 3
+T: Burney, Evelina
+Q: What is the subtitle of Fanny Burney's *Evelina*?
+a) or a Naive Lady's Entrance into the World
+b) or a Young Lady's Entrance into the World
+c) or a Young Lady's Exit from the World
+d) or a Bold Lady's Entrance into the Hall
+ANS: b
+EXP: The full title is *Evelina, or, the History of a Young Lady's Entrance into the World* (1778). "Entrance into the world" means a young woman's first steps in fashionable society, told here in letters.
+
+N: 33
+U: 8
+T: Sidney, A Defence of Poesie
+Q: What does Philip Sidney call the haters of poetry in *A Defence of Poesie*?
+a) misogynists
+b) misanthropes
+c) misnomers
+d) *mysomousoi*
+ANS: d
+EXP: The word is Greek for "haters of the Muses". Misogynists hate women and misanthropes hate mankind, so the prefix alone does not settle it.
+
+N: 34
+U: 2
+T: Walcott, A Far Cry from Africa
+Q: Which poet wrote the lines in which a divided speaker asks how to choose between Africa and the English tongue that he loves?
+a) Derek Walcott
+b) Louise Bennett
+c) Kamau Brathwaite
+d) Wole Soyinka
+ANS: a
+EXP: The lines come from "A Far Cry from Africa", set against the Mau Mau uprising in Kenya, where Walcott writes as a man of mixed African and European descent. Brathwaite also writes on Africa and the Caribbean, but he argues for a "nation language".
+
+N: 35
+U: 8
+T: Wimsatt and Beardsley, intentional fallacy
+Q: Two men, a critic and a philosopher, wrote both "The Intentional Fallacy" and "The Affective Fallacy". Who are they?
+(a) Cleanth Brooks
+(b) Monroe C. Beardsley
+(c) William K. Wimsatt Jr.
+(d) R. P. Blackmur
+a) (a) and (b)
+b) (b) and (d)
+c) (b) and (c)
+d) (c) and (d)
+ANS: c
+EXP: Wimsatt was the literary critic and Beardsley the philosopher; the essays are reprinted in Wimsatt's *The Verbal Icon* (1954). Brooks and Blackmur are New Critics, but they did not write these essays.
+
+N: 36
+U: 2
+T: Larkin, Sad Steps
+Q: Philip Larkin's "Sad Steps" describes the moon moving through clouds. To which work does the poem allude?
+a) Coleridge's "Dejection: An Ode"
+b) The moonlit scenes of *A Midsummer Night's Dream*
+c) Philip Sidney's *Astrophel and Stella*
+d) T. S. Eliot's "Morning at the Window"
+ANS: c
+EXP: Larkin's title comes from Sidney's Sonnet 31, "With how sad steps, O Moon, thou climb'st the skies". Coleridge's ode also has a moon, but that one comes from the ballad of Sir Patrick Spence.
+
+N: 37
+U: 2
+T: Modern poetry, opening lines
+Q: Match the opening lines with the poems.
+| (a) "I leant upon a coppice gate" | (i) "Thirteen Ways of Looking at a Blackbird" |
+| (b) "A sudden blow: the great wings beating still" | (ii) "Sympathy" |
+| (c) "Among twenty snowy mountains" | (iii) "The Darkling Thrush" |
+| (d) "I know what the caged bird feels, alas" | (iv) "Leda and the Swan" |
+a) (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)
+b) (a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)
+c) (a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)
+d) (a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)
+ANS: b
+EXP: The poets are Hardy, Yeats, Wallace Stevens and Paul Laurence Dunbar, and every poem has a bird in it. Dunbar's caged bird later gave Maya Angelou the title of her autobiography.
+
+N: 38
+U: 2
+T: Modernism, dates of publication
+Q: Which two of these titles were published in the 1920s?
+(a) *Look, Stranger!*
+(b) *The Tower*
+(c) *The Waste Land*
+(d) *The Road to Wigan Pier*
+a) (a) and (c)
+b) (b) and (c)
+c) (b) and (d)
+d) (c) and (d)
+ANS: b
+EXP: Eliot's *The Waste Land* is from 1922 and Yeats's *The Tower* from 1928. Auden's *Look, Stranger!* (1936) and Orwell's *The Road to Wigan Pier* (1937) belong to the politically minded thirties.
+
+N: 39
+U: 3
+T: James (Marlon), The Book of Night Women
+Q: Which novel is dedicated "To the railroad of bones" and has an epigraph from Christine Gelineau's "Inheritance"?
+a) *African Psycho* by Alain Mabanckou
+b) *The Chibok Girls* by Helon Habila
+c) *The Underground Railroad* by Colson Whitehead
+d) *The Book of Night Women* by Marlon James
+ANS: d
+EXP: The phrase recalls the enslaved Africans who died on the sea passage, and James's 2009 novel is about enslaved women on a Jamaican plantation. Whitehead's title is the obvious trap because it has the word "railroad" in it.
+
+N: 40
+U: 2
+T: Wordsworth, French Revolution
+Q: "Bliss was it in that dawn to be alive, / But to be young was very heaven!" Which poet wrote these lines, and what was the "dawn"?
+a) W. H. Auden; the Spanish Civil War
+b) Lord Tennyson; the Jubilee of Queen Victoria's reign
+c) William Wordsworth; the French Revolution
+d) William Blake; the Industrial Revolution
+ANS: c
+EXP: The lines recall the first hopes raised by the Revolution and also stand in *The Prelude*. Wordsworth was in France in the early 1790s and later lost faith in the Revolution after the Terror.
+
+N: 41
+U: 3
+T: Banville, Ghosts
+Q: Which novel by John Banville has travellers land on a small island and find the house of Professor Kreutznaer, who is linked with a painting called *The Golden World* by the fictional artist Vaublin?
+a) *Ghosts*
+b) *The Sea*
+c) *The Ark*
+d) *Eclipse*
+ANS: a
+EXP: *Ghosts* (1993) is the middle book of the trilogy that begins with *The Book of Evidence* and ends with *Athena*. *The Sea*, which won the Booker Prize in 2005, is the best known Banville title and so the likely wrong guess.
+
+N: 42
+U: 1
+T: Pinter, political plays
+Q: Which two plays are usually paired as critiques of the politics of language and of police-style interrogation?
+a) *Earthly Powers*, *The Wanting Seed*
+b) *Chicken Soup with Barley*, *Roots*
+c) *Left-handed Liberty*, *The Hero Rises*
+d) *One for the Road*, *Mountain Language*
+ANS: d
+EXP: These are Pinter's openly political plays of the 1980s: *One for the Road* (1984) shows an interrogator with his victims, and *Mountain Language* (1988) a people forbidden to speak its own tongue. The titles in option a are novels by Anthony Burgess.
+
+N: 43
+U: 9
+T: Semiotics, founders
+Q: Which two thinkers are the originators of semiotics?
+(a) Charles Sanders Peirce
+(b) Mikhail Bakhtin
+(c) Ferdinand de Saussure
+(d) Valentin Voloshinov
+a) (a) and (b)
+b) (b) and (c)
+c) (a) and (c)
+d) (c) and (d)
+ANS: c
+EXP: Working separately, Peirce in America set out icon, index and symbol, and Saussure in Geneva proposed "semiology" with its signifier and signified. Bakhtin and Voloshinov belong to a later Russian circle that stressed dialogue.
+
+N: 44
+U: 4
+T: Burton (Robert), The Anatomy of Melancholy
+Q: Robert Burton's *The Anatomy of Melancholy* appeared in 1621 and was expanded and altered in how many later editions?
+a) Two
+b) Four
+c) Six
+d) Five
+ANS: d
+EXP: The revised editions are those of 1624, 1628, 1632, 1638 and 1651. Burton died in 1640, so the last, with his final changes, came out after his death.
+
+N: 45
+U: 4
+T: Lewis (Wyndham), Blast
+Q: Which magazine gave the Vorticists, a group of painters, sculptors and writers, a self-conscious identity?
+a) *Blast*
+b) *The Egoist*
+c) *The Criterion*
+d) *The New Age*
+ANS: a
+EXP: Wyndham Lewis edited *Blast*, which ran for only two numbers (1914 and 1915) and printed the Vorticist manifesto in bold type. *The Egoist* is linked with Imagism and Joyce, and *The Criterion* was T. S. Eliot's review.
+
+N: 46
+U: 5
+T: Figures of speech, anaphora
+Q: Which figure repeats a word or group of words at the start of successive clauses, as in Blake's "In every cry of every Man, / In every Infant's cry of fear"?
+a) Apostrophe
+b) Anaphora
+c) Incremental repetition
+d) Alliteration
+ANS: b
+EXP: Anaphora is repetition at the beginning, while repetition at the end is epistrophe. Incremental repetition belongs to ballads, where a line returns each time with a small change.
+
+N: 47
+U: 2
+T: Spenser, The Faerie Queene
+Q: At whose command does the Redcrosse Knight set out on his quest in *The Faerie Queene*?
+a) Gloriana's
+b) Una's
+c) Duessa's
+d) Proserpine's
+ANS: a
+EXP: Gloriana, the Faerie Queene who stands for Elizabeth I, sends him to kill the dragon. Una asked the court for a champion and rides with him, but the order is the queen's.
+
+N: 48
+U: 4
+T: Ruskin, The Stones of Venice
+Q: In which city did John Ruskin find a paradigm for Victorian Britain?
+a) Vienna
+b) Venice
+c) Rome
+d) Paris
+ANS: b
+EXP: *The Stones of Venice* (1851-53) reads the city's rise and fall in its buildings and warns Britain, another sea power, of the same fate. Its chapter "The Nature of Gothic" is the part most often set.
+
+N: 49
+U: 3
+T: Ishiguro, A Pale View of Hills
+Q: Which novel by Kazuo Ishiguro is narrated by a Japanese widow living in England and draws on the destruction and rebuilding of Nagasaki?
+a) *An Artist of the Floating World*
+b) *The Unconsoled*
+c) *A Pale View of Hills*
+d) *When We Were Orphans*
+ANS: c
+EXP: Etsuko remembers postwar Nagasaki after the suicide of her elder daughter in Ishiguro's first novel (1982). *An Artist of the Floating World* is also about postwar Japan, but its narrator is the ageing painter Ono.
+
+N: 50
+U: 3
+T: Dickens, David Copperfield
+Q: Which novel opens with the narrator wondering whether he will turn out to be "the hero of my own life"?
+a) *Tristram Shandy*
+b) *Lady Audley's Secret*
+c) *David Copperfield*
+d) *Fitz-Boodle's Confessions*
+ANS: c
+EXP: David says that "these pages must show" whether he or someone else holds that place. *Tristram Shandy* also opens with its narrator's own life, but at his conception.
+
+N: 51
+U: 1
+T: Marlowe, Doctor Faustus
+Q: What traces of the morality plays are found in *Doctor Faustus*?
+a) Vernacular songs that adapt secular themes
+b) A soliloquising protagonist, the Good and Bad Angels, and the final moral
+c) Refrains from the Corpus Christi Carol and the Complaint of Christ
+d) Rhythmical prose and a larger narrative rhythm
+ANS: b
+EXP: The angels who fight for Faustus's soul, the parade of the Seven Deadly Sins and the closing warning all come from plays like *Everyman*. What is new is a learned individual who chooses his own ruin.
+
+N: 52
+U: 9
+T: Epistemology
+Q: Which branch of philosophy asks "How do we know what we know?"
+a) Ontology
+b) Epistemology
+c) Eschatology
+d) Phenomenology
+ANS: b
+EXP: Epistemology is the theory of knowledge (Greek *episteme*). Ontology asks what exists, and eschatology is about last things such as death and judgement.
+
+N: 53
+U: 4
+T: Eighteenth-century book trade
+Q: What was the eighteenth-century bookselling practice, midway between patronage and open sale, in which a reader paid half the price before publication and half on delivery and had their name printed in the preface?
+a) Subscription
+b) Contribution
+c) Pre-publication
+d) Remaindering
+ANS: a
+EXP: Pope's translation of the *Iliad* is the famous success of the subscription system and made him financially independent. Remaindering is the opposite end of the trade, selling off unsold copies cheaply.
+
+N: 54
+U: 3
+T: Premchand, translators
+Q: Which of these is not one of the translators of *The Oxford India Premchand*?
+a) David Rubin
+b) Alok Rai
+c) Gillian Wright
+d) Christopher King
+ANS: c
+EXP: The volume brings together translations by David Rubin, Alok Rai and Christopher King. Gillian Wright is known for other Hindi novels, such as Shrilal Shukla's *Raag Darbari*.
+
+N: 55
+U: 3
+T: Austen, Bath novels
+Q: Which two novels by Jane Austen use Bath as a main location?
+(a) *Emma*
+(b) *Pride and Prejudice*
+(c) *Northanger Abbey*
+(d) *Persuasion*
+a) (a) and (d)
+b) (b) and (c)
+c) (c) and (d)
+d) (a) and (b)
+ANS: c
+EXP: Catherine Morland enters society in Bath in *Northanger Abbey*, and Anne Elliot is reunited with Wentworth there in *Persuasion*. The two novels were published together after Austen's death. *Emma* never leaves the country around Highbury.
+
+N: 56
+U: 5
+T: Communicative language teaching
+Q: Which shifts take place in the communicative approach to English language teaching?
+(a) From form-based to meaning-based teaching
+(b) From an eclectic approach to a rigid method
+(c) From teacher-centred to learner-centred classes
+(d) From broad-based competence to specific needs
+a) (b) and (d)
+b) (a) and (d)
+c) (b) and (c)
+d) (a) and (c)
+ANS: d
+EXP: Communicative teaching puts use and meaning before grammatical form and gives the learners most of the talk. It moves away from rigid methods, so (b) is the reverse of the truth, and (d) describes English for Specific Purposes.
+
+N: 57
+U: 2
+T: Pope, Moral Essays
+Q: Which group contains the addressees of Pope's four *Moral Essays*?
+a) Timon, Newton, Martha Blount, Wellington
+b) Lord Cobham, Robert Walpole, Houghton Hall, Chandos
+c) Martha Blount, Lord Cobham, Bathurst, Burlington
+d) William III, John Haydn, Joseph Addison, John Dennis
+ANS: c
+EXP: The epistles are to Cobham (the characters of men), Martha Blount (the characters of women), Bathurst and Burlington (the use of riches). Timon is a figure of bad taste inside the epistle to Burlington, not an addressee.
+
+N: 58
+U: 1
+T: Brecht, Mother Courage
+Q: What is the real name of Mother Courage in Brecht's play?
+a) Paula Danckert
+b) Anna Fierling
+c) Jane Vanstone
+d) Jani Lauzon
+ANS: b
+EXP: Anna Fierling drags her canteen wagon through the Thirty Years War and loses all three of her children to the war she lives on. She earned the nickname by driving through gunfire to sell her bread.
+
+N: 59
+U: 5
+T: ELT journals
+Q: Which journal publishes articles on the teaching and learning of English as a second language?
+a) *University of Toronto Quarterly*
+b) *Agenda*
+c) *TESOL Quarterly*
+d) *English Language Notes*
+ANS: c
+EXP: TESOL stands for Teachers of English to Speakers of Other Languages. *English Language Notes* looks right from its title, but it is a journal of literary studies, and *Agenda* is a poetry magazine.
+
+N: 60
+U: 2
+T: Elegy, chronology
+Q: Arrange these elegies in chronological order.
+a) Gray's "Elegy Written in a Country Churchyard", *Adonais*, "Thyrsis", *In Memoriam*
+b) Gray's "Elegy Written in a Country Churchyard", *Adonais*, *In Memoriam*, "Thyrsis"
+c) Gray's "Elegy Written in a Country Churchyard", *In Memoriam*, *Adonais*, "Thyrsis"
+d) *Adonais*, Gray's "Elegy Written in a Country Churchyard", *In Memoriam*, "Thyrsis"
+ANS: b
+EXP: The dates are 1751 (Gray), 1821 (Shelley on Keats), 1850 (Tennyson on Hallam) and 1866 (Arnold on Clough). "Thyrsis" is the latest, which removes option a.
+
+N: 61
+U: 2
+T: Milton, Paradise Lost
+Q: Who is the only contemporary of Milton to be named in *Paradise Lost*?
+a) Francis Bacon
+b) Johannes Vermeer
+c) Galileo
+d) King Charles I
+ANS: c
+EXP: Galileo is named in Book V and appears in Book I as "the Tuscan artist" with his telescope. Milton says in *Areopagitica* that he visited the old astronomer in Italy.
+
+N: 62
+U: 3
+T: Maniam, The Return
+Q: Which two novels were written by the Malaysian writer K. S. Maniam?
+(a) *The Rice Mother*
+(b) *The Return*
+(c) *Touching Earth*
+(d) *Between Lives*
+a) (a) and (d)
+b) (b) and (c)
+c) (c) and (d)
+d) (b) and (d)
+ANS: d
+EXP: Maniam's *The Return* (1981) and *Between Lives* (2003) are about Tamil families in Malaysia. *The Rice Mother* and *Touching Earth* are by Rani Manicka, also of Malaysian Indian background.
+
+N: 63
+U: 2
+T: Percy, Reliques
+Q: What did Thomas Percy collect in his *Reliques*?
+a) Medieval folklore and lyrics of the Midlands
+b) Old songs, ballads and romances in English and Scots
+c) Highland lore, mostly the oral wisdom of the Scots
+d) Romantic idylls, sonnets and odes
+ANS: b
+EXP: *Reliques of Ancient English Poetry* (1765) made ballads such as "Sir Patrick Spence" respectable and fed the Romantic ballad revival. The paper prints "Bold" for "Old" in this option.
+
+N: 64
+U: 4
+T: Chaudhuri (Nirad), Autobiography of an Unknown Indian
+Q: How does the story of his life end, in the penultimate chapter of Nirad C. Chaudhuri's *The Autobiography of an Unknown Indian*?
+a) He marries his childhood sweetheart and moves from Calcutta to Delhi.
+b) He takes a job in the Military Accounts Department and gives it up because he finds it soul-destroying.
+c) He joins a Calcutta newspaper and is upset by the drudgery of a reporter's work.
+d) He hurries to his ancestral village, Bangram, on news of his uncle's death and recalls his past.
+ANS: b
+EXP: The book (1951) covers only his early life, to the point where he throws up a safe clerk's post in the 1920s. His later years in Delhi are told in the sequel, *Thy Hand, Great Anarch!* (1987).
+
+N: 65
+U: 2
+T: Gower, Confessio Amantis
+Q: In Gower's *Confessio Amantis*, Amans makes his confession to a priest named ______.
+a) Verito
+b) Genius
+c) Amor
+d) Phoebe
+ANS: b
+EXP: Genius is the priest of Venus, and he teaches the lover through tales arranged by the seven deadly sins. The figure comes down to Gower from the *Roman de la Rose*.
+
+N: 66
+U: 1
+T: Ionesco, The Chairs
+Q: In Ionesco's *The Chairs* the absurdity lies not so much in the banal words as in:
+a) the frightening stage props and lightning effects.
+b) the absurdist interpretation of the words by character after character.
+c) the fact that they are spoken to an ever-growing number of empty chairs.
+d) the fact that members of the audience speak them again and again.
+ANS: c
+EXP: An old couple welcome a crowd of invisible guests and fill the stage with chairs, so emptiness itself becomes visible. The Orator who is to deliver the old man's message turns out to be unable to speak.
+
+N: 67
+U: 2
+T: Coleridge, Kubla Khan
+Q: Whose work is *Purchas his Pilgrimage*, the book that sparked "Kubla Khan"?
+a) Robert Herrick's
+b) John Hakluyt's
+c) Samuel Purchas's
+d) Edward Purchas's
+ANS: c
+EXP: Coleridge says that he fell asleep over a sentence about Kubla's palace in Samuel Purchas's travel book (1613). Purchas carried on the work of Richard Hakluyt, whose surname makes option b tempting.
+
+N: 68
+U: 2
+T: Browning, Sordello
+Q: Which work by Browning, based on a thirteenth-century troubadour, was a notable failure?
+a) *Paracelsus*
+b) *Sordello*
+c) *The Ring and the Book*
+d) *Pauline*
+ANS: b
+EXP: *Sordello* (1840) became a byword for obscurity and damaged Browning's name for years. *Paracelsus* is about a Renaissance physician, and *The Ring and the Book* was his great success.
+
+N: 69
+U: 3
+T: Sterne, Tristram Shandy
+Q: Which statement is true of the Author's Preface in *Tristram Shandy*?
+a) It is sold to the highest bidder.
+b) It appears between chapters 13 and 14 of Volume II.
+c) It is printed in italics in all editions.
+d) It appears between chapters 10 and 11 of Volume I.
+ANS: x
+EXP: The source gives no answer and does not score this question, because no option is right: Tristram puts his preface in the middle of Volume III, when his characters are at last off his hands. Option a is a mix-up with the dedication, which he offers for sale in Volume I.
+
+N: 70
+U: 3
+T: Waugh, A Handful of Dust
+Q: Evelyn Waugh's most pessimistic novel was called ______, and he owed the title to ______.
+a) *Black Mischief*; "Sweeney among the Nightingales"
+b) *Scoop*; "Morning at the Window"
+c) *Prancing N-----*; *Ash Wednesday*
+d) *A Handful of Dust*; *The Waste Land*
+ANS: d
+EXP: Waugh's 1934 title comes from Eliot's line "I will show you fear in a handful of dust" in "The Burial of the Dead". The title in option c, with a racial slur masked here, is a novel by Ronald Firbank and not by Waugh.

@@ -1,0 +1,1266 @@
+# id: net-2025-06-p2
+# title: UGC NET English, June 2025
+# short: June 2025
+# exam: UGC NET
+# cycle: June 2025
+# paper: 2
+# held: 27 June 2025, second shift
+# sort: 2025.06
+# key: Questions 1-57: NTA final key, as marked on EnglishFolio. Questions 58-100: answers as marked by NerdSchool (notes.ugcnetenglish.in), not checked against the NTA key.
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2025/
+# source2: https://notes.ugcnetenglish.in/question-papers/ugc-net-english-june-2025/index.html
+# complete: yes
+// Numbers 58-100 follow the question IDs on the candidate response sheet of this shift.
+// Question 93: one NerdSchool page marks option 2, but its own explanation and its second page give option 3 (c), which we use.
+N: 1
+U: 9
+T: Feminism, key ideas
+Q: Which of these points about feminism and gender studies are correct?
+A. Feminism is concerned with the marginalisation of women in patriarchal culture.
+B. Feminist critics examine how literary texts reflect or challenge the subordination of women across races, classes and cultures.
+C. Mary Wollstonecraft defined four models of sexual difference.
+D. Feminist critics aim to expose patriarchal premises, revalue women's writing, and examine social and psychosexual contexts.
+E. Simone de Beauvoir preferred the word "womanism" to "feminism".
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) B, D and E only
+ANS: b
+EXP: The four models of difference (biological, linguistic, psychoanalytic, cultural) are Elaine Showalter's, not Wollstonecraft's. "Womanism" is Alice Walker's word, not Beauvoir's.
+N: 2
+U: 8
+T: Dryden, Essay of Dramatic Poesy
+Q: Who said: "Shakespeare was the Homer, or father of our dramatic poets; Johnson was the Vergil, the pattern of elaborate writing"?
+a) Matthew Arnold
+b) John Dryden
+c) Samuel Johnson
+d) Ben Johnson
+ANS: b
+EXP: The comparison is in Dryden's *Essay of Dramatic Poesy* (1668), which goes on: "I admire him, but I love Shakespeare". The "Johnson" of the quotation is the dramatist Ben Jonson, not Samuel Johnson.
+N: 3
+U: 3
+T: Modern novel, true statements
+Q: Which of these statements are correct?
+A. Patrick White, Christina Stead and Robertson Davies are Australian novelists.
+B. The idea of "civilized barbarity" was anticipated in Haggard's *Allan Quatermain* (1887).
+C. *The French Lieutenant's Woman*, *Midnight's Children* and *Waterland* unsettle traditional notions of history and subjectivity.
+D. O'Brien's *Country Girls* trilogy and McGahern's *The Dark*, both banned in Ireland, appeared in the 1950s.
+E. Mid-century trauma helps to explain the dystopian elements of *A Clockwork Orange*, *Lanark* and *The Handmaid's Tale*.
+a) A, C and D only
+b) A, B and D only
+c) B, C and E only
+d) B, C and D only
+ANS: c
+EXP: A fails because Robertson Davies is Canadian. D fails because the *Country Girls* books and *The Dark* came out in the 1960s, not the 1950s.
+N: 4
+U: 9
+T: Levinas, the trace
+Q: From whom did Jacques Lacan borrow the term "Trace", which refers to the trace of the other?
+a) Jacques Derrida
+b) Immanuel Levinas
+c) Sigmund Freud
+d) Christopher Norris
+ANS: b
+EXP: The "trace of the Other" is an idea of Emmanuel Levinas (printed "Immanuel" in the paper), for whom the other person can never be made fully present. Check: standard accounts say it was Derrida, not Lacan, who took the term over from Levinas.
+N: 5
+U: 8
+T: Neo-Platonists
+Q: Who tried to reconcile the differences between classical authors such as Plato and Aristotle, and between philosophy and poetry?
+a) Sir Philip Sidney
+b) Longinus
+c) The Neo-Platonists
+d) John Dryden
+ANS: c
+EXP: Neo-Platonists such as Plotinus and his followers read Plato and Aristotle as being in harmony and gave art a higher standing than Plato had. Sidney drew on such ideas, but much later.
+N: 6
+U: 5
+T: Phonetics, glides and diphthongs
+Q: If a glide is distinct enough to be heard, a vowel followed by that glide is treated as:
+a) A diphthong
+b) A monophthong
+c) A sequence of two vowels
+d) A sequence of two consonants
+ANS: c
+EXP: In a diphthong the movement from one quality to the other is felt as one vowel within one syllable. When the second element stands out clearly, the two are counted as separate vowels in sequence.
+N: 7
+U: 4
+T: Prose studies and their authors
+Q: Match the authors or editors with their works.
+| A. John Gross | I. *A History of English Prose Rhythm* |
+| B. Wendy Martin | II. *The Oxford Book of Essays* |
+| C. George Saintsbury | III. *Essays by Contemporary American Women* |
+| D. Richard A. Lanham | IV. *Analyzing Prose* |
+a) A-II, B-III, C-I, D-IV
+b) A-I, B-II, C-III, D-IV
+c) A-IV, B-III, C-I, D-II
+d) A-IV, B-II, C-I, D-III
+ANS: a
+EXP: Saintsbury, the historian of prosody, wrote the history of prose rhythm (1912), and Lanham, a scholar of rhetoric, wrote *Analyzing Prose*. John Gross edited the Oxford anthology of essays.
+N: 8
+U: 9
+T: Reader-response criticism, key texts
+Q: Match the critical texts with the critics.
+| A. *Surprised by Sin: The Reader in Paradise Lost* | I. Louise Rosenblatt |
+| B. *Five Readers Reading* | II. Stanley Fish |
+| C. *The Reader, the Text, the Poem* | III. Walter J. Slatoff |
+| D. *With Respect to Readers* | IV. Norman Holland |
+a) A-IV, B-I, C-II, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-II, B-I, C-III, D-IV
+d) A-III, B-II, C-I, D-IV
+ANS: b
+EXP: All four are reader-response books. Fish wrote on Milton's reader (1967), Holland studied five real readers through psychology, and Rosenblatt developed the transactional theory of reading.
+N: 9
+U: 3
+T: Indian English novels, chronology
+Q: Arrange these novels in order of publication.
+A. *The Serpent and the Rope*
+B. *Two Leaves and a Bud*
+C. *A Bend in the Ganges*
+D. *So Many Hungers!*
+E. *Waiting for the Mahatma*
+a) A, E, B, D, C
+b) B, A, C, E, D
+c) C, D, B, E, A
+d) B, D, E, A, C
+ANS: d
+EXP: *Two Leaves and a Bud* (Anand, 1937), *So Many Hungers!* (Bhattacharya, 1947), *Waiting for the Mahatma* (Narayan, 1955), *The Serpent and the Rope* (Raja Rao, 1960), *A Bend in the Ganges* (Malgonkar, 1964).
+N: 10
+U: 9
+T: Critical terms and their authors
+Q: Match the terms with the thinkers.
+| A. Thick description | I. Jacques Derrida |
+| B. Transcendental signified | II. I. A. Richards |
+| C. Vehicle and tenor | III. Bertolt Brecht |
+| D. Alienation effect | IV. Clifford Geertz |
+a) A-IV, B-I, C-II, D-III
+b) A-I, B-III, C-II, D-IV
+c) A-II, B-I, C-III, D-IV
+d) A-III, B-II, C-I, D-IV
+ANS: a
+EXP: Geertz made "thick description" famous in anthropology, taking the phrase from Gilbert Ryle. Richards split metaphor into tenor (the subject) and vehicle (the image).
+N: 11
+U: 1
+T: Canadian drama
+Q: Match the Canadian playwrights with their plays.
+| A. Lois Reynolds Kerr | I. *Dark Harvest* |
+| B. Dorothy Livesay | II. *Guest of Honour* |
+| C. Gwen Pharis Ringwood | III. *Red Emma* |
+| D. Carol Bolt | IV. *Joe Derry* |
+a) A-II, B-IV, C-I, D-III
+b) A-I, B-II, C-III, D-IV
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-II, C-III, D-I
+ANS: a
+EXP: *Red Emma*, on the anarchist Emma Goldman, is Carol Bolt's, and *Dark Harvest*, a prairie tragedy, is Ringwood's. Fixing these two leaves only option a.
+N: 12
+U: 2
+T: Famous lines and their poets
+Q: Match the lines with their authors.
+| A. "One day I wrote her name upon the strand" | I. Thomas Gray |
+| B. "Under the greenwood tree" | II. William Shakespeare |
+| C. "The curfew tolls the knell of parting day" | III. Ted Hughes |
+| D. A line recalling how "we picked the daffodils" | IV. Edmund Spenser |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: The lines come from Spenser's *Amoretti* 75, the song in *As You Like It*, Gray's *Elegy*, and Hughes's "Daffodils" in *Birthday Letters*.
+N: 13
+U: 6
+T: English in India, commissions
+Q: Arrange these events in the history of language policy in India in chronological order.
+A. Gokak Committee Report
+B. Acharya Ramamurti Commission
+C. All India Language Conference
+D. Kothari Commission
+E. The Official Languages Act
+a) B, E, D, C, A
+b) C, E, D, A, B
+c) A, B, D, C, E
+d) D, E, C, B, A
+ANS: b
+EXP: The Official Languages Act is of 1963, the Kothari Commission sat from 1964 to 1966, the Gokak report on Kannada came in the early 1980s, and the Ramamurti committee reported in 1990. The conference came before all of them.
+N: 14
+U: 8
+T: T. S. Eliot, The Frontiers of Criticism
+Q: Who described his own criticism as a "by-product" of his "private poetry-workshop" and "a prolongation of the thinking that went into the formation of my own verse"?
+a) S. T. Coleridge
+b) Matthew Arnold
+c) Ezra Pound
+d) T. S. Eliot
+ANS: d
+EXP: Eliot says this in "The Frontiers of Criticism" (1956), looking back on his early essays. He saw himself as a poet-critic whose essays served the kind of verse he was writing.
+N: 15
+U: 8
+T: I. A. Richards, Principles of Literary Criticism
+Q: Who wrote that "the two pillars upon which a theory of criticism must rest are an account of value and an account of communication"?
+a) William Empson
+b) I. A. Richards
+c) Ezra Pound
+d) J. C. Ransom
+ANS: b
+EXP: The sentence is from Richards's *Principles of Literary Criticism* (1924), where value means the ordering of our impulses. Empson was his pupil, which makes him the tempting wrong choice.
+N: 16
+U: 9
+T: Formalism and its opponents
+Q: Which schools of criticism strongly opposed the formalist view that ordinary language and literary language are sharply divided?
+A. Marxism
+B. Reader-response criticism
+C. Speech-act theory
+D. New Historicism
+E. Postcolonialism
+a) A, B and E only
+b) A, C and E only
+c) B, C and D only
+d) A, D and E only
+ANS: c
+EXP: Speech-act theory treats literature as one more use of ordinary language, reader-response critics place the difference in how we read, and New Historicists read literary and non-literary texts side by side.
+N: 17
+U: 10
+T: Discourse analysis, traditions
+Q: Which of these is not one of the distinct discourse-analytic research traditions named by Margaret Wetherell and others?
+a) Discursive psychology
+b) Bakhtinian research
+c) Saussurian research
+d) Foucauldian research
+ANS: c
+EXP: Discourse analysis studies language in use, while Saussure's linguistics studies the abstract system (langue). Discursive psychology, Bakhtinian research and Foucauldian research all appear in Wetherell's list of traditions.
+N: 18
+U: 9
+T: Barbara Johnson, The Critical Difference
+Q: Which of these statements are Barbara Johnson's?
+A. "Deconstruction is not synonymous with destruction."
+B. Deconstruction does not proceed by random doubt or arbitrary subversion.
+C. Deconstruction demonstrates that a text has already dismantled itself.
+D. What is destroyed in a deconstructive reading is the claim to unequivocal domination of one mode of signifying over another.
+E. Deconstruction works by entering each textual labyrinth carefully and circumspectly.
+a) A, B and D only
+b) A, C and E only
+c) B, C and D only
+d) A, D and E only
+ANS: a
+EXP: A, B and D come from Johnson's *The Critical Difference* (1980). C and E are J. Hillis Miller's well-known descriptions of deconstruction, and they are easy to confuse with hers.
+N: 19
+U: 9
+T: Feminist classics and their authors
+Q: Match the works with their authors.
+| A. *Thinking About Women* | I. Betty Friedan |
+| B. *The Female Eunuch* | II. Mary Ellmann |
+| C. *The Dialectic of Sex* | III. Shulamith Firestone |
+| D. *The Feminine Mystique* | IV. Germaine Greer |
+a) A-II, B-IV, C-III, D-I
+b) A-I, B-III, C-II, D-IV
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-II, C-I, D-IV
+ANS: a
+EXP: Friedan's book (1963) opened second-wave feminism. Ellmann followed in 1968, and Greer and Firestone both published in 1970.
+N: 20
+U: 9
+T: Deleuze and Guattari, territorialization
+Q: Who gave us the term "territorialization"?
+a) Gayatri C. Spivak
+b) Edward Said
+c) John Macleod
+d) Gilles Deleuze and Félix Guattari
+ANS: d
+EXP: Territorialization, deterritorialization and reterritorialization come from *Anti-Oedipus* (1972) and *A Thousand Plateaus* (1980). Postcolonial critics later borrowed the terms.
+N: 21
+U: 7
+T: Bentham, Panopticon
+Q: Who designed the "Panopticon" and described it as "a new mode of obtaining power of mind over mind"?
+a) Antony Easthope
+b) Jeremy Bentham
+c) Alan Sheridan
+d) Madan Sarup
+ANS: b
+EXP: Bentham planned the Panopticon as a prison in which inmates could always be watched. Foucault made it a model of modern power in *Discipline and Punish*, which Alan Sheridan translated.
+N: 22
+U: 4
+T: Victorian prose writers
+Q: Which of these statements about nineteenth-century prose writers are correct? (The options also mention a statement E, which the paper does not print.)
+A. Macaulay was a practical man of affairs.
+B. Ruskin was like a Hebrew prophet, crying "Woe to them that are at ease in Zion!"
+C. Arnold was like a cultivated Greek whose courteous manner leaves you feeling that you lack culture.
+D. Newman wrote prose as natural as the best French prose, so that his style goes unnoticed.
+a) A, B and C only
+b) A, C and D only
+c) B, C and E only
+d) C, D and E only
+ANS: b
+EXP: The image of the Hebrew prophet crying woe is a common description of Carlyle, not Ruskin, so B is the false one. The other three are the usual textbook portraits.
+N: 23
+U: 6
+T: Raja Rammohun Roy
+Q: Who described Raja Rammohun Roy as "the inaugurator of the modern age in India"?
+a) Rabindranath Tagore
+b) Cavelly Venkata Boriah
+c) Mahatma Gandhi
+d) Jyotiba Phule
+ANS: a
+EXP: Tagore honoured Roy in these words. Boriah is in the options because he wrote one of the earliest English prose pieces by an Indian.
+N: 24
+U: 7
+T: Frankfurt School
+Q: Which of these critics are associated with the Frankfurt School?
+A. Walter Benjamin
+B. Laura Mulvey
+C. Travis Henderson
+D. Max Horkheimer
+E. Leo Lowenthal
+a) A, D and E only
+b) C, D and E only
+c) B, C and D only
+d) A, C and E only
+ANS: a
+EXP: Horkheimer directed the Institute for Social Research, Lowenthal was a core member, and Benjamin was a close associate. Mulvey is the feminist film theorist of the "male gaze".
+N: 25
+U: 4
+T: English essays and their authors
+Q: Match the pieces with their authors.
+| A. "Liberty of the Press" | I. Thomas de Quincey |
+| B. "The Vision of Mirza: An Oriental Allegory" | II. John Ruskin |
+| C. "On the Knocking at the Gate in Macbeth" | III. John Milton |
+| D. "Mental Slavery of Modern Workmen" | IV. Joseph Addison |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-II, C-III, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Milton argues for a free press in *Areopagitica*, Addison's "Vision of Mirza" is a *Spectator* paper, and Ruskin attacks factory labour in *The Stones of Venice*.
+N: 26
+U: 2
+T: Coleridge, Frost at Midnight
+Q: Which poem contains the lines "My babe so beautiful! it thrills my heart / With tender gladness, thus to look at thee"?
+a) "A Prayer for My Daughter"
+b) "Frost at Midnight"
+c) "Lucy Gray"
+d) "Ode on Melancholy"
+ANS: b
+EXP: Coleridge speaks to his sleeping infant son Hartley in this conversation poem of 1798. Yeats's "A Prayer for My Daughter" also has a sleeping child, but the mood is anxious and stormy.
+N: 27
+U: 1
+T: Indian English drama
+Q: Which plays are correctly matched with their playwrights?
+A. *Hali*: Rabindranath Tagore
+B. *Tiger Claw*: Lakhan Deb
+C. *The Flute of Krishna*: P. A. Krishnaswami
+D. *Nalini*: Gurucharan Das
+E. *Hayavadana*: Girish Karnad
+a) B, C and E only
+b) A, D and E only
+c) A, C and D only
+d) B, C and D only
+ANS: a
+EXP: *Hali* is a prose-poem play by G. V. Desani, not Tagore. Gurcharan Das is known for *Larins Sahib* and *Mira*, so D is wrong too.
+N: 28
+U: 6
+T: Bentinck and English education
+Q: Who wrote to the Committee of Public Instruction about making English the official language of government and education?
+a) Robert Clive
+b) Warren Hastings
+c) William Bentinck
+d) Zachary Macaulay
+ANS: c
+EXP: Lord William Bentinck, the Governor-General, backed the English side in 1835. The trap is Zachary Macaulay: the Minute of 1835 was written by his son, Thomas Babington Macaulay.
+N: 29
+U: 5
+T: Sir William Jones, Sanskrit
+Q: Who praised Sanskrit as more perfect than Greek, more copious than Latin, and more refined than either?
+a) Sir William Jones
+b) Patsy M. Lightbown
+c) Ferdinand de Saussure
+d) Albert Sydney Hornby
+ANS: a
+EXP: Jones said this to the Asiatic Society in Calcutta in 1786. His claim that the three languages share a common source is seen as the start of comparative philology.
+N: 30
+U: 5
+T: Language deprivation, Akbar
+Q: Which Mughal ruler had newborn babies raised in silence, with the result that they produced no speech?
+a) Akbar
+b) Bahadur Shah Zafar
+c) Aurangzeb
+d) Babur
+ANS: a
+EXP: Akbar's experiment is cited in linguistics as early evidence that children need to hear language in order to acquire it.
+N: 31
+U: 6
+T: Curzon and education
+Q: Lord Curzon used the report of the 1902 Indian Universities Commission to:
+a) Decentralize school education
+b) Give Indians representation in policy-making
+c) Withdraw the Indian Universities Act of 1904
+d) Centralize school education under a Director-General of Education
+ANS: d
+EXP: Curzon's education policy tightened government control. The Indian Universities Act of 1904 was passed as a result of the report, not withdrawn.
+N: 32
+U: 9
+T: Feminist criticism, chronology
+Q: Arrange these works in chronological order.
+A. *The Female Imagination*
+B. *The Madwoman in the Attic*
+C. *A Literature of Their Own*
+D. *Women's Oppression Today*
+E. *Revolution in Poetic Language*
+a) E, D, B, C, A
+b) B, A, C, E, D
+c) E, A, C, B, D
+d) A, B, C, D, E
+ANS: c
+EXP: Kristeva 1974, Spacks (*The Female Imagination*) 1975, Showalter 1977, Gilbert and Gubar 1979, Michèle Barrett 1980.
+N: 33
+U: 5
+T: Sociolinguistic terms
+Q: Match the terms with their meanings.
+| A. Pidgin | I. The personal dialect of an individual |
+| B. Creole | II. Language defined by its social use, such as scientific, formal or religious |
+| C. Idiolect | III. A contact language drawing on two or more languages |
+| D. Register | IV. A term for peoples and languages of the former colonial tropics |
+a) A-I, B-IV, C-III, D-II
+b) A-II, B-III, C-I, D-IV
+c) A-IV, B-II, C-III, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Idiolect is one person's own variety and register is variety by use, which settles the match. A pidgin becomes a creole when it gains native speakers.
+N: 34
+U: 6
+T: English studies, institutional history
+Q: Which of these statements about the history of English studies are correct?
+A. English literature was taught at King's College, London, from 1831.
+B. English was first offered in England in 1828, at Oxford and Cambridge.
+C. English literature was taught in India from the 1850s but was not allowed at Oxford and Cambridge until the late nineteenth century.
+D. In 1931 English replaced Greek and Latin at Oxford and Cambridge.
+E. Until the late nineteenth century, literature at these universities meant the great books of the classical languages.
+a) A, C and E only
+b) B, C and D only
+c) A, B and C only
+d) B, D and E only
+ANS: a
+EXP: The 1828 beginning was at the new University of London, not at Oxford or Cambridge. English was thus an established subject in the colony before it was one at the old English universities.
+N: 35
+U: 3
+T: D. H. Lawrence, couples in the novels
+Q: Match the couples with the novels by D. H. Lawrence.
+| A. Ursula and Skrebensky | I. *Women in Love* |
+| B. Gudrun and Gerald | II. *Lady Chatterley's Lover* |
+| C. Connie and Mellors | III. *Sons and Lovers* |
+| D. Miriam and Paul | IV. *The Rainbow* |
+a) A-III, B-II, C-IV, D-I
+b) A-II, B-IV, C-I, D-III
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-IV, C-II, D-I
+ANS: c
+EXP: Ursula appears in both Brangwen novels: she loves Skrebensky in *The Rainbow* and marries Birkin in *Women in Love*, where her sister Gudrun is with Gerald Crich.
+N: 36
+U: 9
+T: Lévi-Strauss, bricolage
+Q: Who coined the term "bricolage" as a critical concept?
+a) Claude Lévi-Strauss
+b) Raymond Williams
+c) Martin Heidegger
+d) Michel Foucault
+ANS: a
+EXP: In *The Savage Mind* (1962) Lévi-Strauss contrasts the bricoleur, who makes do with whatever is at hand, with the engineer. Derrida discusses the idea in "Structure, Sign and Play".
+N: 37
+U: 2
+T: Yeats, titles of poems
+Q: Which set consists entirely of poems by W. B. Yeats?
+a) "The Second Coming", "Death of Sohrab", "Lapis Lazuli", "Easter 1916"
+b) "The Home-Coming", "Among School Children", "Byzantium", "When You Are Old"
+c) "Sailing to Byzantium", "Leda and the Swan", "The Second Coming", "The House of Life"
+d) "No Second Troy", "Lapis Lazuli", "Easter 1916", "When You Are Old"
+ANS: d
+EXP: Each wrong set hides one stranger. The death of Sohrab belongs to Arnold's *Sohrab and Rustum*, and *The House of Life* is D. G. Rossetti's sonnet sequence.
+N: 38
+U: 3
+T: William Cooper
+Q: Which of these works is not by William Cooper?
+a) *Scenes from Provincial Life*
+b) *Scenes from Married Life*
+c) *The Field Marshal's Memoirs*
+d) *Memoirs of a New Man*
+ANS: c
+EXP: *The Field-Marshal's Memoirs* is a novel by John Masters. William Cooper, the pen name of H. S. Hoff, is best known for the *Scenes* series, which began in 1950.
+N: 39
+U: 6
+T: Scheduled languages of India
+Q: According to the 1991 census, how many scheduled languages does India have?
+a) 17
+b) 18
+c) 20
+d) 22
+ANS: b
+EXP: Konkani, Manipuri and Nepali were added in 1992, making 18. The figure of 22 is the present one, after Bodo, Dogri, Maithili and Santali were added in the early 2000s.
+N: 40
+U: 3
+T: Kipling, Mrs Bathurst
+Q: Kipling's story "Mrs Bathurst" is set in:
+a) India
+b) South Africa
+c) Canada
+d) Australia
+ANS: b
+EXP: The story, collected in *Traffics and Discoveries* (1904), is told by men talking in a railway carriage near the Cape. India is the obvious but wrong guess for Kipling.
+N: 41
+U: 7
+T: Turner, ideology in cultural studies
+Q: Who holds that ideology is the most important conceptual category in cultural studies?
+a) James Carey
+b) Graeme Turner
+c) Raymond Williams
+d) Pavarotti
+ANS: b
+EXP: Graeme Turner says this in *British Cultural Studies: An Introduction*. Raymond Williams is the tempting choice, but his key category is culture as "a whole way of life".
+N: 42
+U: 8
+T: Aristotle, Poetics, order of ideas
+Q: Arrange these statements in the order in which they appear in Aristotle's *Poetics*.
+A. The plot is the end at which tragedy aims.
+B. A whole has a beginning, a middle and an end.
+C. If any one incident is moved or removed, the whole is disturbed.
+D. The tragic character stands between the extremes of virtue and vice.
+E. The poet describes what could happen according to probability or necessity.
+a) E, D, B, C, A
+b) B, A, C, E, D
+c) C, D, A, B, E
+d) A, B, C, E, D
+ANS: d
+EXP: Follow the chapters: plot as the end of tragedy (6), beginning, middle and end (7), unity of action (8), poetry against history (9), and the tragic hero (13).
+N: 43
+U: 9
+T: Foucault, What Is an Author?
+Q: Which essay says that the "notion of author" marks the privileged moment of individualization in the history of ideas?
+a) "The Death of the Author"
+b) "What is an Author"
+c) "Heirs of the Living Body"
+d) "What is New Formalism"
+ANS: b
+EXP: Foucault's 1969 essay treats the author as a function of discourse with a history of its own. "The Death of the Author" is Barthes's essay, which argues that meaning lies with the reader.
+N: 44
+U: 4
+T: Charles Lamb
+Q: Which of these statements about Charles Lamb are correct?
+A. He was a lifelong friend of Coleridge and a defender of Wordsworth's poetic creed.
+B. The crowds and pleasures of London never attracted him.
+C. He gave the best pen-portraits of Coleridge, Hazlitt, Landor and Hood.
+D. He wrote *Essays of Elia*, *Tales from Shakespeare* and *The Revolt of the Tartars*.
+E. He was fond of old writers and expressed new thought in their quaint idiom.
+a) A, B and C only
+b) B, C and D only
+c) A, C and E only
+d) C, D and E only
+ANS: c
+EXP: Lamb loved London, so B is false. *The Revolt of the Tartars* is by De Quincey, so D is false.
+N: 45
+U: 7
+T: Storey, chronology of works
+Q: Arrange these works by John Storey in chronological order.
+A. *Inventing Popular Culture*
+B. *Cultural Theory and Popular Culture*
+C. *What is Cultural Studies? A Reader*
+D. *Cultural Consumption and Everyday Life*
+E. *Culture and Power in Cultural Studies*
+a) B, C, D, A, E
+b) C, A, E, B, D
+c) E, D, A, C, B
+d) E, A, C, B, D
+ANS: a
+EXP: *Cultural Theory and Popular Culture*, the famous textbook, came first (1993), then 1996, 1999, 2003, and *Culture and Power* in 2010.
+N: 46
+U: 2
+T: Figures of speech and terms
+Q: Which of these statements on literary terms are correct?
+A. A mixed metaphor joins two or more clearly different metaphoric vehicles.
+B. In metonymy a part is used to signify the whole.
+C. To scan verse is to analyse its content, theme and diction line by line.
+D. A kenning is a descriptive phrase used in place of an ordinary name in old Germanic poetry.
+E. Figurative language is often divided into tropes and schemes.
+a) A, D and E only
+b) B, C and E only
+c) B, C and D only
+d) A, B and D only
+ANS: a
+EXP: Part for whole is synecdoche; metonymy names a thing by something associated with it. Scansion marks metre, not meaning.
+N: 47
+U: 10
+T: MLA style, dates and times
+Q: Which of these rules for dates and times in the text of a thesis are correct according to the *MLA Handbook*, 9th edition?
+A. In the month-day-year style, a comma follows the year unless another punctuation mark does.
+B. A comma is placed between month and year, or season and year.
+C. Decades may be written out or given in numerals.
+D. Centuries are spelled out in uppercase letters.
+E. Numerals are used for most times of day, generally with the twelve-hour clock in prose.
+a) A, B and C only
+b) B, C and D only
+c) A, C and E only
+d) C, D and E only
+ANS: c
+EXP: MLA writes "May 2024" with no comma, so B is false. Centuries are spelled out in lowercase, as in "the twentieth century", so D is false.
+N: 48
+U: 9
+T: Derrida, remainder
+Q: Who first used the term "Remainder"?
+a) Giorgio Agamben
+b) Guy Debord
+c) Jacques Derrida
+d) J. Habermas
+ANS: c
+EXP: In Derrida's work the remainder is what is left over and resists being absorbed into a complete system of meaning. Agamben is tempting because he writes about the "remnant".
+N: 49
+U: 2
+T: Pringle, South African poetry
+Q: Who is considered the "father of South African English poetry"?
+a) Rider Haggard
+b) Thomas Pringle
+c) John Buchan
+d) Percy Fitzpatrick
+ANS: b
+EXP: Pringle was a Scottish poet who settled at the Cape in 1820 and wrote "Afar in the Desert". The other three are known for prose fiction.
+N: 50
+U: 3
+T: Erziehungsroman
+Q: What does the term *Erziehungsroman* mean?
+a) A French term for "novel of manners"
+b) A Greek term for "novel of love"
+c) A Roman term for "novel of sentiments"
+d) A German term for "novel of education"
+ANS: d
+EXP: *Erziehung* is German for education or upbringing. The term is close to *Bildungsroman*, the novel of formation.
+N: 51
+U: 2
+T: Auden, Thomas, Betjeman, Larkin
+Q: Match the descriptions with the poets.
+| A. Turned his back on the "two decades of hypocrisy" | I. Dylan Thomas |
+| B. Brought Welsh traditions of the spoken word into his poetry | II. John Betjeman |
+| C. A representative middle-brow voice adjusting to the past | III. Philip Larkin |
+| D. Poetry that plays with and against the Romantic tradition | IV. W. H. Auden |
+a) A-I, B-III, C-II, D-IV
+b) A-II, B-IV, C-I, D-III
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-I, C-IV, D-II
+ANS: c
+EXP: Start with the sure pair: the Welsh voice is Dylan Thomas (B-I). Auden left England for America in 1939, turning away from the politics of the 1930s, which leaves Betjeman for C and Larkin for D.
+N: 52
+U: 3
+T: Theories of the novel
+Q: Which of these statements about the novel are correct?
+A. Bakhtin traces the roots of the novel to imperial Rome and Hellenistic romances.
+B. Henry James calls the novel the epic of a prosaic modern world.
+C. Margaret Anne Doody places the birth of the novel in the ancient Mediterranean cultures.
+D. F. R. Leavis defines the novel as "the one bright book of life".
+E. Lukács calls the novel "the epic of a world abandoned by God".
+a) A, C and E only
+b) A, B and D only
+c) B, C and D only
+d) C, D and E only
+ANS: a
+EXP: "The one bright book of life" is D. H. Lawrence's phrase; Leavis only admired Lawrence. The idea of the novel as the epic of a prosaic modern world comes from Hegel, not Henry James.
+N: 53
+U: 1
+T: Jacobean and Elizabethan plays
+Q: Match the plays with the playwrights.
+| A. *Cynthia's Revels* | I. Thomas Middleton |
+| B. *The Maid's Tragedy* | II. Ben Jonson |
+| C. *Women Beware Women* | III. Thomas Dekker |
+| D. *The Shoemaker's Holiday* | IV. Beaumont and Fletcher |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-II, C-III, D-I
+ANS: a
+EXP: *Cynthia's Revels* is one of Jonson's early satirical comedies, and *The Shoemaker's Holiday* (1599) is Dekker's cheerful London comedy. *The Maid's Tragedy* is a joint work of Beaumont and Fletcher.
+N: 54
+U: 6
+T: Early Indian English writing
+Q: Match the works with their authors.
+| A. *Poverty and Un-British Rule in India* | I. Romesh Chander Dutt |
+| B. *The Slave Girl of Agra* | II. Dadabhai Naoroji |
+| C. *Love Songs and Elegies* | III. Rabindranath Tagore |
+| D. *Gora* | IV. Manmohan Ghosh |
+a) A-II, B-I, C-IV, D-III
+b) A-I, B-II, C-III, D-IV
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-II, C-III, D-I
+ANS: a
+EXP: Naoroji's book sets out the "drain of wealth" argument. R. C. Dutt wrote an economic history too, but here he is present as a novelist.
+N: 55
+U: 6
+T: English in India, dates
+Q: Which of these events are matched with the correct year?
+A. Report of the Official Languages Commission: 1936
+B. First English Language Teaching Institute, Allahabad: 1954
+C. Central Institute of English and Foreign Languages, Hyderabad: 1958
+D. National Policy on Education: 1960
+E. New Education Policy and Programme of Action: 1986
+a) B, C and E only
+b) A, B and C only
+c) B, C and D only
+d) C, D and E only
+ANS: a
+EXP: The Official Language Commission reported in 1956, after Independence, and the first National Policy on Education was in 1968. The Hyderabad institute began in 1958 as the Central Institute of English and is now EFLU.
+N: 56
+U: 5
+T: Grammar and linguistics terms
+Q: Match the terms with their definitions.
+| A. Collocation | I. A term Chomsky borrowed from mathematics |
+| B. Inflected | II. The contrast between positive and negative |
+| C. Polarity | III. The habitual association between particular words |
+| D. Generative | IV. Of a word: taking various forms to show its grammatical role |
+a) A-I, B-II, C-III, D-IV
+b) A-III, B-IV, C-II, D-I
+c) A-I, B-III, C-IV, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: b
+EXP: "Heavy rain" is a collocation, "goes" and "went" are inflected forms of "go", and "is" and "is not" differ in polarity. A generative grammar is a set of rules that can produce all the sentences of a language.
+N: 57
+U: 9
+T: Metaphor and metre, chronology
+Q: Arrange these works of criticism in chronological order.
+A. *More than Cool Reason*
+B. *Death Is the Mother of Beauty*
+C. *Margins of Discourse*
+D. *Meter in English: A Critical Engagement*
+E. *The Rule of Metaphor*
+a) B, D, C, A, E
+b) C, A, E, D, B
+c) E, D, A, C, B
+d) E, A, C, B, D
+ANS: d
+EXP: Ricoeur's *The Rule of Metaphor* (English translation 1977) comes first and *Meter in English* (1996) last, and only option d has both ends right. Check: Turner's *Death Is the Mother of Beauty* (1987) came before Lakoff and Turner's *More than Cool Reason* (1989), so none of the printed orders is exact.
+N: 58
+U: 2
+T: Poets and their works
+Q: Which of these lists of works are correct for the author named?
+A. Chaucer: *The Canterbury Tales*, *Troilus and Criseyde*, *Legend of Good Women*
+B. Milton: *Masque of Comus*, *Astrophel and Stella*, *Paradise Lost*
+C. Coleridge: *The Rime of the Ancient Mariner*, *Christabel*, *The Curse of Kehama*
+D. Shakespeare: *Two Gentlemen of Verona*, *The Rape of Lucrece*, *Troilus and Cressida*
+E. Pope: *The Dunciad*, *The Rape of the Lock*, *Epistles*
+a) B, C and E only
+b) A, D and E only
+c) A, B and D only
+d) C, D and E only
+ANS: b
+EXP: One title spoils each wrong list: *Astrophel and Stella* is Sidney's sonnet sequence, and *The Curse of Kehama* is a long poem by Southey.
+N: 59
+U: 10
+T: Literary research, finding material
+Q: Arrange these steps for collecting material according to the hierarchy given by Correa and Owens in *The Handbook to Literary Research*.
+A. Identify your nearest major research library
+B. Visit your own university library
+C. Identify what is available online
+D. Visit your nearest major research library
+a) D, A, C, B
+b) A, B, C, D
+c) B, A, D, C
+d) C, B, A, D
+ANS: a
+EXP: The marked order ranks the steps from the richest source, a major research library, down to the nearest one, your own university library. Check: as a plan of work you would go the other way, online search and own library first (option d), and you cannot visit a library before you have identified it.
+N: 60
+U: 7
+T: Arnold, idea of culture
+Q: For Matthew Arnold, culture is:
+A. the ability to know what is best
+B. the ability to know what is worst
+C. the mental and spiritual application of what is best
+D. the pursuit of what is best
+E. the pursuit of what is worst
+a) A, C and E only
+b) B, C and E only
+c) B, C and D only
+d) A, C and D only
+ANS: d
+EXP: In *Culture and Anarchy* (1869) culture is the study of perfection and "the best which has been thought and said". Statements B and E simply turn this upside down.
+N: 61
+U: 9
+T: Postcolonial theory, chronology
+Q: Arrange these works of postcolonial criticism in chronological order.
+A. *In Other Worlds*
+B. *Postcolonial Literary Studies: The First Thirty Years*
+C. *Nation and Narration*
+D. *The Protestant Ethnic and the Spirit of Capitalism*
+E. *Modernity at Large*
+a) A, E, C, B, D
+b) C, A, E, B, D
+c) E, D, A, C, B
+d) A, C, E, D, B
+ANS: d
+EXP: Spivak 1987, Bhabha (as editor) 1990, Appadurai 1996, Rey Chow 2002. The survey of the "first thirty years" has to be last, since postcolonial studies is usually dated from Said's *Orientalism* (1978).
+N: 62
+U: 5
+T: Saussure, scope of linguistics
+Q: Which of these statements describe the scope of linguistics?
+A. To describe and trace the history of all observable languages
+B. To determine the forces that are permanently and universally at work in all languages
+C. To study only the manifestations of civilized speech
+D. To consider only correct speech and flowery language
+E. To delimit and define itself
+a) A, B and E only
+b) B, C and D only
+c) B, D and E only
+d) A, C and D only
+ANS: a
+EXP: These are the three tasks Saussure sets for linguistics in the *Course in General Linguistics*. The word "only" gives away C and D: linguistics studies every form of speech, not just the polished kind.
+N: 63
+U: 10
+T: Derrida, Archive Fever
+Q: Jacques Derrida's *Archive Fever: A Freudian Impression* is related to which research method?
+a) Archival method
+b) Biographical method
+c) Visual method
+d) Creative method
+ANS: a
+EXP: Derrida asks who has the power to keep, order and open an archive, so researchers using archival methods cite the book often. The word "Freudian" may tempt you towards biography.
+N: 64
+U: 5
+T: Saussure, speaking-circuit
+Q: According to Ferdinand de Saussure, what is the smallest number of people needed to complete the speaking-circuit?
+a) One
+b) Two
+c) Three
+d) Four
+ANS: b
+EXP: Saussure's circuit runs from a concept and sound-image in A's mind, through speech and hearing, to B's mind, and back again. It therefore needs at least two people.
+N: 65
+U: 2
+T: The ode, critical studies
+Q: Arrange these studies of the ode and of oral tradition in order of publication.
+A. Shuster, *The English Ode from Milton to Keats*
+B. Fry, *The Poet's Calling in the English Ode*
+C. Heath-Stubbs, *The Ode*
+D. Maddison, *Apollo and the Nine*
+E. Foley, *Oral Traditional Literature*
+a) C, A, D, E, B
+b) A, B, C, E, D
+c) A, D, C, B, E
+d) E, B, C, D, A
+ANS: c
+EXP: Shuster 1940, Maddison 1960, Heath-Stubbs 1969, Fry 1980, Foley 1981. Knowing that Shuster's is the oldest study removes two options.
+N: 66
+U: 3
+T: Conrad, Tales of Unrest
+Q: Which of these works was written by Joseph Conrad?
+a) *Tales of Unrest*
+b) *The Madonna of the Future and Other Tales*
+c) *The Two Magics*
+d) *The Spoils of Poynton*
+ANS: a
+EXP: *Tales of Unrest* (1898) was Conrad's first collection of stories. The other three are by Henry James; *The Two Magics* contains "The Turn of the Screw".
+N: 67
+U: 8
+T: Johnson, the dramatic unities
+Q: Since Samuel Johnson's "Preface to Shakespeare" (1765), which unities have English playwrights treated as optional devices for dramatic concentration?
+a) Unities of Time and Action
+b) Unities of Place and Action
+c) Unities of Place and Time
+d) Unity of Place only
+ANS: c
+EXP: Johnson argued that spectators always know they are in a theatre, so time and place may change freely. He kept only the unity of action as essential.
+N: 68
+U: 1
+T: Miller and Albee
+Q: Which of these statements are correct?
+A. Miller's *The Crucible* was first written in verse.
+B. Albee's *The American Dream* is a play about absurd situations and immediate realities.
+C. *The American Dream* is a novel by Ionesco about a middle-aged professional.
+D. Miller's *The Price* is set in a baroque palace in Eastern Europe.
+E. *The Price* explores how we invent our own history when we look back.
+a) A, C and D only
+b) B, D and E only
+c) B, C and D only
+d) A, B and E only
+ANS: d
+EXP: *The Price* (1968) takes place in a New York house where two brothers meet to sell the family furniture. *The American Dream* (1961) is a one-act play by Albee, not a novel by Ionesco.
+N: 69
+U: 2
+T: Georgian poets
+Q: Which group of poets is known as the Georgian Poets?
+a) Alfred Noyes, W. B. Yeats, W. H. Davies, W. W. Gibson
+b) Rupert Brooke, Walter de la Mare, John Drinkwater, James Elroy Flecker
+c) John Masefield, Roy Campbell, Robert Graves, Dylan Thomas
+d) W. B. Yeats, T. S. Eliot, Thomas Hardy, D. H. Lawrence
+ANS: b
+EXP: They are named after George V and the *Georgian Poetry* anthologies that Edward Marsh edited from 1912 to 1922. Each wrong list includes a poet who never belonged, such as Yeats or Dylan Thomas.
+N: 70
+U: 7
+T: Actor-Network Theory
+Q: Which theory holds that culture is not separate from nature, and that no hierarchy of actants gives humans a special privilege?
+a) Actor-Network Theory
+b) Posthumanism
+c) Cultural Materialism
+d) Adaptation Theory
+ANS: a
+EXP: "Actant" is the clue. In the work of Bruno Latour and others, people, objects and ideas all count as actants in a network. Posthumanism shares the doubt about human privilege but does not use this vocabulary as its base.
+N: 71
+U: 9
+T: Derrida, onto-theology
+Q: Who coined the term "Onto-Theology"?
+a) Jacques Derrida
+b) Félix Guattari
+c) Gilles Deleuze
+d) Ben Johnson
+ANS: a
+EXP: Derrida uses the word for the Western habit of grounding all being in one supreme presence, such as God. Check: the term is older than Derrida; it goes back to Kant and was made central by Heidegger, who is not among the options.
+N: 72
+U: 2
+T: Goldsmith, The Traveller
+Q: What is the subtitle of Oliver Goldsmith's semi-autobiographical poem *The Traveller*?
+a) *A Prospect of Society*
+b) *The Citizen of the World*
+c) *The Fashionable Lover*
+d) *An Ancient Epic Poem*
+ANS: a
+EXP: *The Traveller; or, A Prospect of Society* (1764) was the first work to carry Goldsmith's name. *The Citizen of the World* is also his, but it is a set of prose letters by an imaginary Chinese visitor.
+N: 73
+U: 4
+T: Radhakrishnan, chronology
+Q: Arrange these works of S. Radhakrishnan in chronological order.
+A. *The Heart of Hindustan*
+B. *Occasional Speeches and Writings*
+C. *Eastern Religions and Western Thought*
+D. *The Dhammapada* (printed "Dhamnutpada")
+E. *The Principal Upanishads*
+a) D, C, A, B, E
+b) C, A, E, B, D
+c) B, C, D, E, A
+d) A, C, D, E, B
+ANS: d
+EXP: *Eastern Religions and Western Thought* is of 1939, his edition of the *Dhammapada* of 1950 and *The Principal Upanishads* of 1953. *The Heart of Hindustan* is an early work, and the collected speeches came last.
+N: 74
+U: 10
+T: Latin abbreviations in citation
+Q: Match the terms with their meanings.
+| A. et seq. | I. the same |
+| B. idem | II. in the place cited |
+| C. loc. cit. | III. everywhere, throughout |
+| D. passim | IV. and the following |
+a) A-III, B-II, C-I, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-IV, C-III, D-II
+ANS: c
+EXP: The full Latin forms help: *et sequens* (and the following) and *loco citato* (in the place cited). *Passim* is used when a topic occurs in many places in a book.
+N: 75
+U: 5
+T: First-language acquisition, stages
+Q: Arrange these stages of first-language acquisition in order.
+A. Two-word stage
+B. Telegraphic speech
+C. One-word stage
+D. Cooing
+E. Babbling
+a) B, C, A, E, D
+b) C, A, B, E, D
+c) C, A, D, E, B
+d) D, E, C, A, B
+ANS: d
+EXP: Sounds come before words: cooing, then babbling. Words then grow from one, to two, to short sentences without grammatical words, as in "Daddy go work", which is telegraphic speech.
+N: 76
+U: 6
+T: Indian English poetry, institutions
+Q: Arrange these events in the history of Indian English writing in order.
+A. Nissim Ezekiel founds *Quest*
+B. *The Illustrated Weekly of India* sponsors a short story contest and prints Indian English poetry
+C. Writers Workshop starts publishing volumes of poetry
+D. C. R. Mandy becomes editor of *The Illustrated Weekly*
+a) A, C, B, D
+b) D, B, A, C
+c) B, C, A, D
+d) B, A, D, C
+ANS: b
+EXP: Mandy had to be editor before the magazine could support new poets, so D comes before B. *Quest* belongs to the mid-1950s, and P. Lal's Writers Workshop in Calcutta was founded in 1958.
+N: 77
+U: 4
+T: J. S. Mill, The Subjection of Women
+Q: Which of these statements are from J. S. Mill's *The Subjection of Women*?
+A. The husband was called the lord of the wife.
+B. A woman is the slave of any boy whose parents force a ring upon her finger.
+C. Wives are in general no better treated than slaves.
+D. The wife is the actual bondservant of her husband.
+E. If not all women are victims of rape, all are victims of its threat.
+a) A, B and C only
+b) A, C and D only
+c) B, C and D only
+d) B, D and E only
+ANS: b
+EXP: Mill's book (1869) compares the law of marriage with slavery. B is close to a sentence in Virginia Woolf's *A Room of One's Own*, and E belongs to twentieth-century feminism.
+N: 78
+U: 9
+T: Bakhtin, chronotope
+Q: Who coined the term "chronotope" for literary criticism?
+a) Mikhail Bakhtin
+b) Stephen Greenblatt
+c) Bertolt Brecht
+d) J. H. Miller
+ANS: a
+EXP: Chronotope means "time-space": the way a kind of novel joins time and place, as in the road of adventure stories. Bakhtin also gave us dialogism, heteroglossia and the carnivalesque.
+N: 79
+U: 10
+T: MLA style, core elements
+Q: Arrange these core elements of a Works Cited entry in the order given by the *MLA Handbook*, 9th edition.
+A. Publisher
+B. Title of source
+C. Author
+D. Title of container
+E. Publication date
+a) C, B, D, A, E
+b) C, D, B, E, A
+c) C, B, E, A, D
+d) C, B, D, E, A
+ANS: a
+EXP: The full list is author, title of source, title of container, contributor, version, number, publisher, publication date, location. Remember that the publisher comes just before the date.
+N: 80
+U: 4
+T: Prose works, chronology
+Q: Arrange these works in order of publication.
+A. *Characteristics of Men, Manners, Opinions, Times*
+B. *The Advancement of Learning*
+C. *An Inquiry into the Original of Our Ideas of Beauty and Virtue*
+D. *The Plan of a Dictionary of the English Language*
+a) A, C, D, B
+b) C, A, D, B
+c) D, B, A, C
+d) B, A, C, D
+ANS: d
+EXP: Bacon 1605, Shaftesbury 1711, Francis Hutcheson 1725, Samuel Johnson 1747. Only option d starts with Bacon.
+N: 81
+U: 4
+T: Woolf, A Room of One's Own
+Q: Which of these statements are Virginia Woolf's?
+A. Woman is born stupid and can only produce stupidity.
+B. Woman dominates the lives of kings and conquerors in fiction.
+C. Woman pervades poetry but is almost absent from history.
+D. Shakespeare is to be criticized for his harshness towards his female characters.
+E. In real life a woman could hardly read or spell and was the property of her husband.
+a) A, B and E only
+b) B, C and E only
+c) A, D and E only
+d) A, B and C only
+ANS: b
+EXP: In *A Room of One's Own* (1929) Woolf sets the splendid women of literature against the powerless women of history. She praised Shakespeare's mind as free of grievance, so D is false.
+N: 82
+U: 6
+T: Charles Grant, 1792
+Q: Who prepared the first blueprint for English education in India, in 1792?
+a) William Carey
+b) Charles Grant
+c) Lord Minto
+d) William Pitt
+ANS: b
+EXP: Grant, an East India Company official, set out the plan in his *Observations* on the state of society among the Company's Asiatic subjects. This was more than forty years before Macaulay's Minute.
+N: 83
+U: 3
+T: Novels and their subtitles
+Q: Match the novels with their subtitles.
+| A. *Silas Marner* | I. *The Modern Prometheus* |
+| B. *Sybil* | II. *The Parish Boy's Progress* |
+| C. *Frankenstein* | III. *The Two Nations* |
+| D. *Oliver Twist* | IV. *The Weaver of Raveloe* |
+a) A-II, B-I, C-IV, D-III
+b) A-I, B-IV, C-II, D-III
+c) A-III, B-II, C-IV, D-I
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: The "two nations" of Disraeli's *Sybil* (1845) are the rich and the poor. The subtitle of *Oliver Twist* echoes Bunyan's *The Pilgrim's Progress*.
+N: 84
+U: 10
+T: Oral history, cultural circuit
+Q: Who developed the concept of the "cultural circuit", which is important for studying how culture and memory interact in oral history research?
+a) Michael Holroyd and Roy Harrod
+b) Zygmunt Bauman and Robert Putnam
+c) Charles Taylor and Elizabeth Wilson
+d) Graham Dawson and Al Thomson
+ANS: d
+EXP: The cultural circuit is the two-way movement between private memories and public stories about the past. Alistair Thomson used it in his work on the memories of Australian Anzac soldiers.
+N: 85
+U: 5
+T: Definitions of language
+Q: Each statement pairs an idea about language with subfields of linguistics. Which pairings are correct?
+A. Symbols are mainly vocal but may be visual: phonetics, phonology, writing systems, orthography, nonverbal communication.
+B. Language is used for communication: sentence processing, pragmatics, discourse analysis, conversation analysis.
+C. Symbols have conventionalized meanings: universal grammar, innateness, emergentism, neurolinguistics, cross-cultural analysis.
+D. Language is a systematic means of communicating ideas or feelings through conventionalized signs, sounds, gestures or marks.
+E. Language has region-specific characteristics: phonetics, phonology, morphology, syntax, discourse analysis, lexical analysis.
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) B, D and E only
+ANS: b
+EXP: Conventional meanings are the business of semantics; universal grammar and innateness belong with the idea that language is a human faculty. Regional features would call for dialectology or sociolinguistics, so E is mismatched as well.
+N: 86
+U: 9
+T: Gender and queer theory, chronology
+Q: Arrange these works in chronological order.
+A. *Gender Trouble*
+B. *A History of Gay Literature: The Male Tradition*
+C. *The History of Sexuality*
+D. *New Lesbian Criticism*
+E. *Bodies That Matter*
+a) E, D, B, C, A
+b) B, A, C, E, D
+c) C, A, D, E, B
+d) C, B, A, D, E
+ANS: c
+EXP: Foucault began in 1976, Butler's *Gender Trouble* followed in 1990, Sally Munt's collection in 1992, Butler's *Bodies That Matter* in 1993 and Gregory Woods's history in 1998.
+N: 87
+U: 10
+T: Bibliography, analytical
+Q: Which type of bibliography closely analyses individual copies of books, using knowledge of how books were produced?
+a) Descriptive bibliography
+b) Analytical bibliography
+c) Enumerative bibliography
+d) Historical bibliography
+ANS: b
+EXP: Analytical bibliography studies the book as a physical object to find out how it was printed. Descriptive bibliography uses the results to record a book fully, while enumerative bibliography only lists books.
+N: 88
+U: 5
+T: Psycholinguistics
+Q: The study of how human beings acquire language and how they use it to speak and understand is called:
+a) Theoretical linguistics
+b) Sociolinguistics
+c) Applied linguistics
+d) Psycholinguistics
+ANS: d
+EXP: Psycholinguistics joins psychology and linguistics and covers acquisition, production and comprehension. Sociolinguistics looks at language in society, and applied linguistics at practical uses such as teaching.
+N: 89
+U: 3
+T: George Eliot, Middlemarch
+Q: In how many volumes was George Eliot's *Middlemarch* first published?
+a) Five separate volumes
+b) Eight separate volumes
+c) Seven separate volumes
+d) Ten separate volumes
+ANS: b
+EXP: *Middlemarch* came out in eight parts in 1871 and 1872, which match the eight books of the novel. This was different from the usual three-volume novel of the time.
+N: 90
+U: 10
+T: Kinds of literary research
+Q: Which of these is not a kind of literary research?
+a) Bibliography and textual criticism
+b) Biographical
+c) Experimental research
+d) Interpretive
+ANS: c
+EXP: Experimental research controls variables and measures their effects, which suits science and psychology. Literary research establishes, places and interprets texts.
+P: From Shakespeare, *Measure for Measure*, Act II, Scene ii. Angelo, the strict deputy of Vienna, is alone after Isabella has begged him to spare her brother's life.
+
+"Is this her fault or mine?
+The tempter or the tempted, who sins most?
+...
+Dost thou desire her foully for those things
+That make her good? O, let her brother live:
+Thieves for their robbery have authority
+When judges steal themselves. What, do I love her,
+That I desire to hear her speak again,
+And feast upon her eyes? What is't I dream on?
+O cunning enemy, that, to catch a saint,
+With saints dost bait thy hook! Most dangerous
+Is that temptation that doth goad us on
+To sin in loving virtue ...
+... this virtuous maid
+Subdues me quite. Even till now,
+When men were fond, I smiled and wonder'd how."
+N: 91
+U: 1
+T: Shakespeare, Measure for Measure
+Q: What inner conflict does the speaker express?
+a) A desire to become a monk
+b) Regret over a political decision
+c) A struggle between his virtue and his lust
+d) Fear of losing power
+ANS: c
+EXP: Angelo asks himself whether he desires Isabella "foully for those things / That make her good". He sees that his famous strictness is giving way to lust.
+N: 92
+U: 1
+T: Shakespeare, Measure for Measure
+Q: According to the speaker, how does temptation disguise itself?
+a) In riches and power
+b) As poverty and humility
+c) As a virtue
+d) In dreams
+ANS: c
+EXP: The "cunning enemy", the devil, catches a saint by using a saint as bait. "What is't I dream on?" only shows his amazement; it does not say that temptation comes in dreams.
+N: 93
+U: 1
+T: Shakespeare, Measure for Measure
+Q: What do the lines "Thieves for their robbery have authority / When judges steal themselves" imply?
+a) Society is just.
+b) Theft is always punishable.
+c) Corruption among judges is hypocritical.
+d) Judges are above the law.
+ANS: c
+EXP: If the judge commits the same crime, he loses the right to punish it and even gives the thief an excuse. Angelo is condemning himself, not claiming to be above the law.
+N: 94
+U: 1
+T: Shakespeare, Measure for Measure
+Q: What does the speaker feel at the end of the passage?
+a) Pride and joy
+b) Indifference
+c) Confusion and shame
+d) Joy only
+ANS: c
+EXP: He admits that a virtuous woman "subdues me quite", although he used to smile at men in love. The admission is full of surprise and self-reproach.
+N: 95
+U: 1
+T: Shakespeare, Measure for Measure
+Q: What kind of temptation does the speaker call the most dangerous?
+a) That which disguises itself as pleasure
+b) That which appears in dreams
+c) That which urges one to sin in loving virtue
+d) That which comes from enemies
+ANS: c
+EXP: The answer is almost word for word in the speech: "that temptation that doth goad us on / To sin in loving virtue". It is dangerous because the thing desired is itself good.
+P: From John Ruskin, *Modern Painters*, volume 1 (1843), on greatness in art. Given partly in our own words.
+
+Ruskin argues that painting, with all its technical skill, is a noble and expressive language: priceless as a vehicle of thought, but nothing by itself. A person who has learned to represent natural objects faithfully has only learned the language in which thoughts are to be expressed, just as a person who can write grammatically and melodiously is not yet a great poet. The language of painting is harder to learn than that of words, and "possesses more power of delighting the sense, while it speaks to the intellect"; still, it is only a language. He concludes: "It is not by the mode of representing and saying, but by what is represented and said, that the respective greatness either of the painter or the writer is to be finally determined."
+N: 96
+U: 4
+T: Ruskin, Modern Painters
+Q: What is the wider philosophical meaning of the statement "It is not by the mode of representing and saying, but by what is represented and said..."?
+a) Aesthetic techniques are irrelevant.
+b) Ethical and thematic depth are the ultimate measure of artistic value.
+c) Abstract art is superior to representational art.
+d) The audience determines the value of a work.
+ANS: b
+EXP: Ruskin ranks what is said above how it is said, so depth of thought decides greatness. Option a goes too far: he calls technique necessary, only not enough.
+N: 97
+U: 4
+T: Ruskin, Modern Painters
+Q: The author's main argument suggests that technical mastery in painting is:
+a) The only thing that defines artistic genius
+b) A deceptive illusion of greatness in art
+c) A necessary foundation but not the essence of true art
+d) More important than content in the painting
+ANS: c
+EXP: Skill gives the painter a language, as grammar gives one to the writer. Having a language is not the same as having something great to say in it.
+N: 98
+U: 4
+T: Ruskin, Modern Painters
+Q: What does the passage stress as the true measure of greatness in painting and writing?
+a) The material used
+b) The style and vocabulary
+c) The techniques applied
+d) The content expressed
+ANS: d
+EXP: The last sentence of the passage says it directly: greatness is decided "by what is represented and said". Style and technique belong to the "mode" of saying.
+N: 99
+U: 4
+T: Ruskin, Modern Painters
+Q: What does the phrase "possesses more power of delighting the sense, while it speaks to the intellect" imply about visual art?
+a) It is primarily sensual and lacks depth.
+b) It uniquely blends sensual pleasure with intellectual engagement.
+c) It fails to communicate abstract ideas.
+d) It relies too much on technique and spectacle.
+ANS: b
+EXP: The word "while" joins the two effects: a painting pleases the eye and addresses the mind at the same time. Options a, c and d turn praise into blame.
+N: 100
+U: 4
+T: Ruskin, Modern Painters
+Q: Which unstated assumption about language and expression lies under the argument of the passage?
+a) All forms of art must use written language to be effective.
+b) Expression without technical skill is more valuable.
+c) The medium of expression is secondary to the message conveyed.
+d) The value of grammar and melody lies in their aesthetic, not their communicative, power.
+ANS: c
+EXP: Calling painting a "language" already assumes that the medium exists to carry thought. Ruskin never says that skill is worthless, so b is wrong.

@@ -1,0 +1,1354 @@
+# id: net-2022-12-s1-p2
+# title: UGC NET English, December 2022, shift 1
+# exam: UGC NET
+# cycle: December 2022
+# short: Dec 2022 S1
+# paper: 2
+# held: 1 March 2023, first shift
+# sort: 2022.121
+# key: NTA final key, as marked on EnglishFolio, for questions 1-56. Questions 57-100 could not be read there: their text and answers come from a solved-paper book scan at payyanurcollege.ac.in with the same numbering, most of them compared with notes.ugcnetenglish.in
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2022-shift-1/
+# complete: yes
+
+// Second source, questions 57-100: https://payyanurcollege.ac.in/wp-content/uploads/2024/09/DECEMBER-2022-SHIFT-I.pdf
+// It says that NTA dropped questions 77 and 79. It does not say whether its other answers are NTA's final key.
+// Compared with: https://notes.ugcnetenglish.in/question-papers/ugc-net-english-dec-2022-shift-1/ (questions 58, 63-66, 78 and 88-90 could not be compared).
+// Question 87: the scan marks b, the website marks a.
+
+N: 1
+U: 2
+T: Dryden, Absalom and Achitophel
+Q: Identify the poem that contains these lines.
+"When nature prompted, and no law denied
+Promiscuous use of concubine and bride;
+Then Israel's monarch after Heaven's own heart,
+His vigorous warmth did variously impart"
+a) Absalom and Achitophel: A Poem
+b) MacFlecknoe
+c) A Song for St. Cecilia's Day
+d) Alexander's Feast
+ANS: a
+EXP: "Israel's monarch" is King David, who stands for Charles II and his many mistresses. All four options are poems by Dryden, but only this one tells a Bible story as political satire.
+
+N: 2
+U: 2
+T: Goldsmith, The Deserted Village
+Q: Which of these poems is written by Oliver Goldsmith?
+a) A Deserted Village
+b) A Deserted Villa
+c) The Deserted Village
+d) A Deserted City
+ANS: c
+EXP: *The Deserted Village* (1770) mourns "Sweet Auburn", emptied by enclosure and luxury. George Crabbe's *The Village* (1783) answered its gentle picture with a harsher one.
+
+N: 3
+U: 2
+T: Mamta Kalia, Tribute to Papa
+Q: *Tribute to Papa* is a book of poems by:
+a) Kamala Das
+b) Mamta Kalia
+c) Suniti Namjoshi
+d) Meena Alexander
+ANS: b
+EXP: Mamta Kalia, who writes in both Hindi and English, published it in 1970. The title poem is a daughter's cheeky revolt against her respectable father.
+
+N: 4
+U: 2
+T: Plath, poems
+Q: Which of these is NOT a poem by Sylvia Plath?
+a) Lady Lazarus
+b) Ariel
+c) Daddy
+d) To Ariel
+ANS: d
+EXP: "Ariel" is the title poem of her 1965 volume, named after a horse she rode. "To Ariel" is made up to look like it.
+
+N: 5
+U: 2
+T: Burns, life
+Q: Robert Burns was born in:
+a) Scotland
+b) England
+c) Ireland
+d) America
+ANS: a
+EXP: Burns was born in 1759 at Alloway in Ayrshire, and wrote much of his best work in Scots. His birthday, 25 January, is still kept as Burns Night.
+
+N: 6
+U: 2
+T: Shelley, Prometheus Unbound
+Q: Which character personifies necessity in Shelley's *Prometheus Unbound*?
+a) Prometheus
+b) Demogorgon
+c) Jove
+d) Jeus (as printed)
+ANS: b
+EXP: Demogorgon is the shapeless power that rises when the hour comes and pulls Jupiter (Jove) from his throne. Prometheus stands for the suffering and forgiving mind of humanity.
+
+N: 7
+U: 1
+T: Pepys on A Midsummer Night's Dream
+Q: Who, after watching *A Midsummer Night's Dream*, called it "the most insipid, ridiculous play that I ever saw in my life"?
+a) John Evelyn
+b) Samuel Pepys
+c) John Dryden
+d) Robert Greene
+ANS: b
+EXP: Pepys wrote this in his diary in 1662, and it shows how far Restoration taste was from Shakespeare's comedies. Greene also attacked Shakespeare, as the "upstart crow", but he died in 1592.
+
+N: 8
+U: 1
+T: Jonson, Epicoene
+Q: Who wrote the play *Epicoene, or The Silent Woman*?
+a) William Congreve
+b) Thomas Kyd
+c) Ben Jonson
+d) Thomas Farquhar
+ANS: c
+EXP: In Jonson's comedy of 1609 Morose, who hates noise, marries a "silent woman" who turns out to be a boy. Dryden analyses the play at length in his *Essay of Dramatic Poesy*.
+
+N: 9
+U: 1
+T: Kalidasa, Abhijnanasakuntalam
+Q: Which four languages does *Abhijnanasakuntalam* use?
+a) Sanskrit, Shauraseni, Tamil, Maharashtri
+b) Sanskrit, Shauraseni, Pali, Oriya
+c) Sanskrit, Brajabuli, Maharashtri, Magadhi
+d) Sanskrit, Shauraseni, Maharashtri, Magadhi
+ANS: d
+EXP: In Sanskrit drama kings and learned men speak Sanskrit, while women and lower characters speak Prakrits. Shauraseni is used for prose, Maharashtri for songs, and Magadhi by the fisherman and the policemen.
+
+N: 10
+U: 1
+T: Kitchen sink drama
+Q: Which combination names playwrights of Kitchen Sink Drama?
+a) John Osborne, Arnold Wesker, Shelagh Delaney and John Arden
+b) John Osborne, Arnold Wesker, Harold Pinter and Shelagh Delaney
+c) John Osborne, Arnold Wesker, Antonin Artaud and John Arden
+d) John Osborne, Harold Pinter, Shelagh Delaney and John Arden
+ANS: a
+EXP: These writers of the 1950s put working-class homes on the stage. Pinter began in the same years but is linked with the Absurd and the comedy of menace, and Artaud was the French theorist of the Theatre of Cruelty.
+
+N: 11
+U: 1
+T: Expressionism in American drama
+Q: Which combination names plays that made significant use of expressionist techniques?
+a) The Hairy Ape, Machinal, All My Sons, Waiting for Lefty
+b) The Hairy Ape, The Crucible, Rapid Transit, The Adding Machine
+c) The Hairy Ape, Rapid Transit, All My Sons, The Adding Machine
+d) The Hairy Ape, The Emperor Jones, Rapid Transit, The Adding Machine
+ANS: d
+EXP: O'Neill's *The Emperor Jones* and *The Hairy Ape* and Elmer Rice's *The Adding Machine* are the standard American examples of the 1920s. *All My Sons* is a realistic play in Ibsen's manner, which removes a and c.
+
+N: 12
+U: 1
+T: Epic theatre, influences
+Q: Apart from Bertolt Brecht, who influenced epic theatre?
+a) Erwin Piscator and Antonin Artaud
+b) Martin Esslin and Max Reinhardt
+c) Erwin Piscator and Max Reinhardt
+d) Constantin Stanislavski and Max Reinhardt
+ANS: c
+EXP: Piscator used film, placards and machinery for political theatre in Berlin, and Brecht worked with both him and Reinhardt. Stanislavski's method of living the part is what epic theatre reacts against.
+
+N: 13
+U: 4
+T: Hooker, Ecclesiastical Polity
+Q: Who wrote the theological treatise *Ecclesiastical Polity*?
+a) Richard Hakluyt
+b) Francis Bacon
+c) Raphael Holinshed
+d) Richard Hooker
+ANS: d
+EXP: Hooker's *Of the Laws of Ecclesiastical Polity* (from 1593) defends the Church of England against the Puritans. Hakluyt collected voyages and Holinshed wrote the *Chronicles* that Shakespeare used.
+
+N: 14
+U: 4
+T: Walton, The Compleat Angler
+Q: Who wrote *The Compleat Angler*, the popular manual on fishing?
+a) Izaak Walton
+b) Jeremy Taylor
+c) Richard Baxter
+d) Thomas Hobbes
+ANS: a
+EXP: Walton's book (1653) mixes advice on fishing with songs, dialogue and praise of the quiet life. He also wrote short *Lives* of Donne, Herbert and Hooker.
+
+N: 15
+U: 8
+T: Matthew Arnold, Hebraism and Hellenism
+Q: What does Matthew Arnold mean by "Hebraism" in *Culture and Anarchy*?
+a) Moral education
+b) Intellectual autonomy
+c) Rational outlook
+d) Pragmatic attitude
+ANS: a
+EXP: For Arnold Hebraism is "strictness of conscience", the drive to act rightly. Its partner Hellenism is "spontaneity of consciousness", the drive to see things as they are, which is closer to b and c.
+
+N: 16
+U: 8
+T: Leavis, Scrutiny
+Q: Who founded the journal *Scrutiny* in 1932?
+a) I. A. Richards
+b) F. R. Leavis
+c) Cleanth Brooks
+d) John Crowe Ransom
+ANS: b
+EXP: *Scrutiny* ran until 1953 and is always linked with Leavis, its chief editor, though L. C. Knights helped to start it. Ransom founded *The Kenyon Review* in America.
+
+N: 17
+U: 4
+T: Pepys, Diary
+Q: Samuel Pepys's claim to fame rests on his:
+a) Biography
+b) Autobiography
+c) Diary
+d) Speculative Fiction
+ANS: c
+EXP: Pepys kept his diary in shorthand from 1660 to 1669, and it describes the Plague and the Great Fire at first hand. It was not published until 1825.
+
+N: 18
+U: 3
+T: Goldsmith, The Vicar of Wakefield
+Q: In which novel is Dr Primrose a character?
+a) Nicholas Nickleby
+b) Adam Bede
+c) The Vicar of Wakefield
+d) Joseph Andrews
+ANS: c
+EXP: Dr Primrose is the kind and unworldly vicar who tells the story of his family's troubles. Parson Adams in *Joseph Andrews* is a similar good clergyman, which makes option d tempting.
+
+N: 19
+U: 3
+T: Hardy, Tess of the d'Urbervilles
+Q: From which novel is this passage taken?
+"So the baby was carried in a small deal box, under an ancient woman's shawl, to the churchyard that night, and buried by lantern-light, at the cost of a shilling and a pint of beer to the sexton, in that shabby corner of God's allotment where He lets the nettles grow, and where all unbaptized infants, notorious drunkards, suicides, and others of the conjecturally damned are laid."
+a) Wuthering Heights by Emily Brontë
+b) Tess by Thomas Hardy
+c) Great Expectations by Charles Dickens
+d) The Mill on the Floss by George Eliot
+ANS: b
+EXP: The baby is Tess's son Sorrow, whom she baptises herself because the parson has not been let in. The bitter phrase "conjecturally damned" is Hardy's attack on the Church.
+
+N: 20
+U: 3
+T: Patrick White, The Vivisector
+Q: Which of these novels is by Patrick White?
+a) Cry, the Beloved Country
+b) The Vivisector
+c) The Handmaid's Tale
+d) The Stone Angel
+ANS: b
+EXP: *The Vivisector* (1970) is about a painter who uses people for his art. White won the Nobel Prize in 1973, and the other novels are by Alan Paton, Margaret Atwood and Margaret Laurence.
+
+N: 21
+U: 3
+T: Markandaya, novels
+Q: Which of these was NOT written by Kamala Markandaya?
+a) Some Inner Fury
+b) The Nowhere Man
+c) A Time to be Happy
+d) The Golden Honeycomb
+ANS: c
+EXP: *A Time to Be Happy* (1958) is Nayantara Sahgal's first novel. Markandaya's own first novel is *Nectar in a Sieve* (1954).
+
+N: 22
+U: 7
+T: Hoggart and Raymond Williams
+Q: Who revalued "the masses" as sources and subjects of literature?
+a) Richard Hoggart and Raymond Williams
+b) Penny Summerfield and Gillian Rose
+c) Rachel Alsop and Catherine Belsey
+d) Jon Cook and Marilyn Deegan
+ANS: a
+EXP: Both came from working-class families and wrote about working-class culture with respect. Williams said that there are in fact no masses, only ways of seeing people as masses.
+
+N: 23
+U: 9
+T: Keen, narrative empathy
+Q: Which theorist has written on narrative empathy?
+a) Michael Ryan
+b) Suzanne Keen (printed as "Keane")
+c) Toni Morrison
+d) Sara Ahmed
+ANS: b
+EXP: Keen wrote *Empathy and the Novel* (2007), which asks whether novel reading really makes people kinder. Sara Ahmed also works on feeling, but on the cultural politics of emotion.
+
+N: 24
+U: 9
+T: Semiology
+Q: What is the science that systematically studies the function of signs called?
+a) semantics
+b) scriptoria
+c) seismography
+d) semiology
+ANS: d
+EXP: Saussure proposed *sémiologie* as a science of the life of signs in society, and Peirce called his version semiotics. Semantics is narrower, since it studies meaning in language.
+
+N: 25
+U: 9
+T: Schleiermacher, hermeneutics
+Q: Who first framed a theory of general hermeneutics?
+a) Wilhelm Dilthey
+b) Ferdinand de Saussure
+c) Friedrich Schleiermacher
+d) E. D. Hirsch
+ANS: c
+EXP: In the early nineteenth century Schleiermacher widened hermeneutics from the Bible and the classics to the understanding of any text. Dilthey, who came later, made it the basis of the human sciences.
+
+N: 26
+U: 9
+T: Barthes, Image-Music-Text
+Q: In which year was Roland Barthes's *Image, Music, Text* published?
+a) 1968
+b) 1977
+c) 1979
+d) 1969
+ANS: b
+EXP: Stephen Heath chose and translated these essays in 1977. The trap is 1968, the year usually given for "The Death of the Author", which is one of the essays in the book.
+
+N: 27
+U: 5
+T: Austin, speech acts
+Q: Who among these distinguished constatives from performatives?
+a) John Austin
+b) Judith Butler
+c) Stanley Fish
+d) Mary Louise Pratt
+ANS: a
+EXP: In *How to Do Things with Words* (1962) Austin says that constatives describe, while performatives do something, as in "I promise". Butler later built her idea of gender performativity partly on this.
+
+N: 28
+U: 7
+T: Thrift, soft capitalism
+Q: Who among these coined the phrase "soft capitalism"?
+a) Louis Althusser
+b) Slavoj Žižek
+c) Nigel Thrift
+d) Terry Eagleton
+ANS: c
+EXP: Nigel Thrift, a British geographer, used it for a capitalism that runs on knowledge, culture and flexible management. The three famous Marxist names are there to mislead.
+
+N: 29
+U: 7
+T: Geertz, thick description
+Q: To whom is the term "thick description" attributed?
+a) John Storey
+b) Clifford Geertz
+c) Deleuze and Guattari
+d) James Clifford
+ANS: b
+EXP: Geertz made it famous in *The Interpretation of Cultures* (1973), though he took the term from the philosopher Gilbert Ryle. New Historicists borrowed the method from him.
+
+N: 30
+U: 7
+T: Cultural studies, early subject matter
+Q: When Cultural Studies began as a "proto-discipline" in the 1960s, its subject matter was mainly:
+a) high culture
+b) popular culture
+c) subaltern history
+d) contemporary politics
+ANS: b
+EXP: The first studies at Birmingham took up magazines, television, music and youth styles. Subaltern history is a separate project, begun by Ranajit Guha in the 1980s.
+
+N: 31
+U: 7
+T: CCCS, Birmingham
+Q: What does the abbreviation CCCS stand for?
+a) Consortium of Cooperative Culture and Society
+b) Conference on Contemporary Culture and Society
+c) Centre for Contemporary Cultural Studies
+d) Conclave for Collective Consciousness and Socialisation
+ANS: c
+EXP: Richard Hoggart founded the Centre at the University of Birmingham in 1964, and Stuart Hall followed him as director. The university closed its successor department in 2002.
+
+N: 32
+U: 7
+T: Stuart Hall, hegemony
+Q: According to Stuart Hall, the concept of ____ has played a seminal role in Cultural Studies.
+a) interpellation
+b) dispositive
+c) hegemony
+d) society
+ANS: c
+EXP: Hall used Gramsci's hegemony to show how consent is won and lost through culture. Interpellation is Althusser's term for the way ideology addresses people as subjects.
+
+N: 33
+U: 9
+T: Cultural materialism, Political Shakespeare
+Q: Who jointly edited *Political Shakespeare: Essays in Cultural Materialism*?
+a) Gilles Deleuze and Félix Guattari
+b) Alan Sinfield and Jonathan Dollimore
+c) Bill Ashcroft and Helen Tiffin
+d) Theodor Adorno and Max Horkheimer
+ANS: b
+EXP: The book of 1985 launched cultural materialism, the British cousin of New Historicism. Ashcroft and Tiffin, with Gareth Griffiths, wrote *The Empire Writes Back*.
+
+N: 34
+U: 7
+T: Raymond Williams, works
+Q: Which of these works was NOT written by Raymond Williams?
+a) The Country and the City
+b) Culture and Society
+c) Modern Tragedy
+d) The Making of the English Working Class
+ANS: d
+EXP: *The Making of the English Working Class* (1963) is by the historian E. P. Thompson. *Modern Tragedy* (1966) is Williams's reply to George Steiner's *The Death of Tragedy*.
+
+N: 35
+U: 5
+T: Second language, definition
+Q: A second language is:
+a) the language that is second in importance for the learner
+b) the language of a second-generation learner
+c) any language other than the learner's native language or mother tongue
+d) the native language that is not the mother tongue
+ANS: c
+EXP: "Second" refers to the order of learning, not to importance, and a third or fourth language is often called an L2 too. Some writers keep "foreign language" for one that is not used in the learner's own society.
+
+N: 36
+U: 5
+T: Selinker, fossilization
+Q: What is it called when a learner's second language system stops developing at a stage that differs from the target language?
+a) Freezer
+b) Fossilization
+c) Language Learning Blockade
+d) Language Scaffolding
+ANS: b
+EXP: Larry Selinker used the term in 1972 along with "interlanguage", the learner's own in-between system. Scaffolding is the opposite idea: support that helps a learner to move ahead.
+
+N: 37
+U: 5
+T: Motivation, integrative
+Q: What does integrative motivation refer to?
+a) Learning a language for immediate goals
+b) Learning a language for practical goals
+c) Learning a language for personal growth and cultural enrichment
+d) None of these
+ANS: c
+EXP: Robert Gardner and Wallace Lambert contrasted integrative motivation, the wish to come close to the people and their culture, with instrumental motivation. Option b, for a job or an exam, is instrumental.
+
+N: 38
+U: 6
+T: English and Persian, 1835
+Q: Which language did English replace as the official language of the East India Company in 1835?
+a) Sanskrit
+b) Persian
+c) Arabic
+d) Hindi
+ANS: b
+EXP: Persian had been the language of courts and government since Mughal times. Sanskrit and Arabic are tempting because Macaulay's Minute of 1835 was about funds for learning in those two.
+
+N: 39
+U: 6
+T: Wood's Despatch
+Q: Which of these is known as the "Magna Carta" of education in colonial India?
+a) Missionary Clause of 1698
+b) Indian Education Commission of 1882
+c) Macaulay's Minute of 1835
+d) Wood's Education Despatch of 1854
+ANS: d
+EXP: Wood's Despatch laid out a whole system, from village schools to the universities founded at Calcutta, Bombay and Madras in 1857. The 1882 body is the Hunter Commission.
+
+N: 40
+U: 1
+T: Shakespeare in Bengali, Girish Ghosh
+Q: Which play by Shakespeare was translated into Bengali and directed by Girish Chandra Ghosh?
+a) The Tempest
+b) Hamlet
+c) Macbeth
+d) King Lear
+ANS: c
+EXP: Ghosh's *Macbeth* opened the new Minerva Theatre in Calcutta in 1893. It was praised for its faithful translation, but it did not draw large crowds.
+
+N: 41
+U: 1
+T: Browning, plays
+Q: Which of these works by Browning are pure dramas?
+A. Strafford
+B. "The Last Ride Together"
+C. A Blot in the 'Scutcheon
+D. Pippa Passes
+E. "Porphyria's Lover"
+a) A and C
+b) B and E
+c) C and D
+d) B and C
+ANS: a
+EXP: *Strafford* (1837) and *A Blot in the 'Scutcheon* (1843) were written for the stage and acted. *Pippa Passes* is a set of dramatic scenes meant for reading, and B and E are dramatic monologues.
+
+N: 42
+U: 2
+T: Australia, poets
+Q: Which of these poets have lived in Australia?
+A. Judith Wright
+B. Yusef Komunyakaa
+C. Kath Walker
+D. Thomas Kinsella
+E. T. S. Eliot
+a) A and B
+b) A, B and C
+c) A, B and D
+d) A and E
+ANS: b
+EXP: Wright and Kath Walker (Oodgeroo Noonuccal) were Australians, and the American Komunyakaa had ties with the country through his marriage to an Australian novelist. Kinsella was Irish.
+
+N: 43
+U: 8
+T: Pope, An Essay on Criticism
+Q: Which of these statements describe what Pope does in *An Essay on Criticism*?
+A. He analyses the causes of faulty criticism and praises the great critics of the past.
+B. He analyses the causes of faulty criticism and characterises the good critic.
+C. He analyses the structure of a good essay and praises the great critics of the past.
+D. He analyses the structure of a good essay and suggests how it could be turned into good criticism.
+E. He analyses the merits of Wordsworth's poetry and praises the great critics of the past.
+a) A and B
+b) A, B and C
+c) C, D and E
+d) A and D
+ANS: a
+EXP: The second part of the poem lists what spoils judgement, starting with pride, and the third draws the ideal critic and praises Aristotle, Horace and others. Pope's "essay" is a verse discussion, so C and D misread the title.
+
+N: 44
+U: 1
+T: Pinter, plays
+Q: Which of these plays were written by Harold Pinter?
+A. Family Voices
+B. A Moon for the Misbegotten
+C. The Room
+D. No Man's Land
+E. Krapp's Last Tape
+a) A, B and E
+b) B, C and D
+c) A, C and D
+d) C, D and E
+ANS: c
+EXP: *The Room* (1957) was Pinter's first play. *A Moon for the Misbegotten* is by Eugene O'Neill and *Krapp's Last Tape* by Samuel Beckett.
+
+N: 45
+U: 1
+T: Dattani, plays
+Q: Which of these were NOT written by Mahesh Dattani?
+A. Dance Like a Man
+B. The Fire and the Rain
+C. On a Muggy Night in Mumbai
+D. A Touch of Brightness
+E. Bravely Fought the Queen
+a) A and C
+b) B and D
+c) C and E
+d) B and E
+ANS: b
+EXP: *The Fire and the Rain* is by Girish Karnad, from the *Mahabharata* story of Yavakri. *A Touch of Brightness* is by Partap Sharma.
+
+N: 46
+U: 1
+T: Theatre of the Absurd
+Q: Which of these plays belong to the Theatre of the Absurd?
+A. The Birthday Party
+B. Endgame
+C. Mrs Warren's Profession
+D. Rhinoceros
+E. Riders to the Sea
+a) A, B and E
+b) B, C and D
+c) A, B and D
+d) C, D and E
+ANS: c
+EXP: The three are by Pinter, Beckett and Ionesco, all discussed in Martin Esslin's *The Theatre of the Absurd* (1961). Shaw's play is a problem play and Synge's a one-act tragedy of the Irish revival.
+
+N: 47
+U: 1
+T: Restoration and later comedy
+Q: Which playwrights are correctly matched with their works?
+A. William Wycherley: The Rivals
+B. Ben Jonson: Volpone, or the Fox
+C. William Congreve: The Country Wife
+D. Aphra Behn: The Dutch Lover
+E. Richard Sheridan: The School for Scandal
+a) C, D and E
+b) B, C and D
+c) A, C and E
+d) B, D and E
+ANS: d
+EXP: *The Rivals* is Sheridan's and *The Country Wife* is Wycherley's. Congreve is remembered for *The Way of the World*.
+
+N: 48
+U: 1
+T: Byron, plays
+Q: Choose the plays written by Lord Byron.
+A. Sardanapalus
+B. Hellas
+C. Cain
+D. The Two Foscari: An Historical Tragedy
+E. The Cenci
+a) A, B and C
+b) B, C and E
+c) A, B and D
+d) A, C and D
+ANS: d
+EXP: Byron published these three together in 1821. *Hellas* and *The Cenci* are verse dramas by Shelley, from almost the same years.
+
+N: 49
+U: 4
+T: Bunyan, works
+Q: Which of these works were written by John Bunyan?
+A. The Pilgrim's Progress
+B. Grace Abounding
+C. A Short View
+D. The Holy War
+E. Thoughts on Education
+a) A, B and C
+b) A, C and D
+c) A, D and E
+d) A, B and D
+ANS: d
+EXP: *Grace Abounding to the Chief of Sinners* (1666) is Bunyan's spiritual autobiography. *A Short View* is Jeremy Collier's attack on the stage, and *Some Thoughts Concerning Education* is by John Locke.
+
+N: 50
+U: 4
+T: De Quincey, works
+Q: Which of these works were written by Thomas De Quincey?
+A. Confessions of an English Opium Eater
+B. The French Revolution
+C. Hudibras
+D. Autobiography
+E. Suspiria de Profundis
+a) A, B and C
+b) A, C and D
+c) A, D and E
+d) A, B and D
+ANS: c
+EXP: De Quincey's memoirs appeared as *Autobiographic Sketches*, and *Suspiria de Profundis* continues the *Confessions*. *The French Revolution* is by Carlyle and *Hudibras* by Samuel Butler.
+
+N: 51
+U: 4
+T: Carlyle, works
+Q: Which of these works were written by Thomas Carlyle?
+A. On Heroes and Hero-Worship
+B. The French Revolution
+C. Of Human Bondage
+D. The Hour and the Man
+E. Hudibras
+a) A and B
+b) A and C
+c) A and D
+d) A and E
+ANS: a
+EXP: Carlyle had to rewrite the first volume of *The French Revolution* after the manuscript was burnt by accident while on loan to J. S. Mill. *Of Human Bondage* is Somerset Maugham's novel and *The Hour and the Man* is Harriet Martineau's.
+
+N: 52
+U: 9
+T: Kristeva, works
+Q: Which of these books were written by Julia Kristeva?
+A. Desire in Language: A Semiotic Approach to Literature and Art
+B. Illuminations
+C. Syntax and Semantics
+D. La révolution du langage poétique
+E. The Madwoman in the Attic
+a) A and C
+b) B and A
+c) A and D
+d) B and E
+ANS: c
+EXP: *Revolution in Poetic Language* (1974) sets the bodily "semiotic" against the orderly "symbolic". *Illuminations* is by Walter Benjamin and *The Madwoman in the Attic* by Gilbert and Gubar.
+
+N: 53
+U: 9
+T: New Historicism, debts
+Q: To which of these theories is New Historicism indebted?
+A. Marxism
+B. Formalism
+C. Reader-response theory
+D. Existentialism
+E. Hermeneutics
+a) A and C
+b) B and A
+c) A and E
+d) B and C
+ANS: a
+EXP: From Marxism it takes the tie between texts and power, and with reader-response theory it shares the view that a reader's own moment shapes the meaning. Formalism is the approach it reacts against, since formalism cuts the text off from history. Option c is the tempting rival, because interpreting the past is also a concern of hermeneutics.
+
+N: 54
+U: 3
+T: Cyberpunk
+Q: Which of these statements about cyberpunk are true?
+A. It is a kind of science fiction.
+B. It uses postmodernist techniques and posthumanist themes.
+C. Its events usually take place within virtual reality.
+D. It is a kind of fiction written using online platforms.
+E. The first cyberpunk was written by Thomas Sterne.
+a) A, B and D
+b) A, C and D
+c) A, B and C
+d) A, C and E
+ANS: c
+EXP: William Gibson's *Neuromancer* (1984) is the classic example, and the word itself comes from a story by Bruce Bethke. Statement D confuses writing about networks with writing on them.
+
+N: 55
+U: 3
+T: World novelists and works
+Q: Identify the correct pairs.
+A. Gabriel García Márquez: The Feast of the Goat
+B. Jorge Luis Borges: The Autumn of the Patriarch
+C. Salman Rushdie: The Enchantress of Florence
+D. E. L. Doctorow: Ragtime
+E. A. S. Byatt: Possession
+a) A, B and C
+b) A, B and E
+c) B, C and D
+d) C, D and E
+ANS: d
+EXP: *The Feast of the Goat* is by Mario Vargas Llosa and *The Autumn of the Patriarch* by García Márquez. Both are novels about a dictator, which is why they are easy to mix up.
+
+N: 56
+U: 3
+T: Adiga, works
+Q: Which of these books were written by Aravind Adiga?
+A. The Blue Bedspread
+B. Between the Assassinations
+C. The House of Blue Mangoes
+D. Last Man in Tower
+E. The White Tiger
+a) A, B and C
+b) B, D and E
+c) B, C and D
+d) A, C and D
+ANS: b
+EXP: Adiga won the Booker Prize in 2008 for *The White Tiger*. *The Blue Bedspread* is by Raj Kamal Jha and *The House of Blue Mangoes* by David Davidar.
+
+N: 57
+U: 3
+T: Writers and countries
+Q: Which of these pairs of writer and country are correct?
+A. J. M. Coetzee: South Africa
+B. Margaret Atwood: Canada
+C. Philip Roth: Australia
+D. Orhan Pamuk: Turkey
+E. Graham Swift: New Zealand
+a) A, B and C
+b) A, B and D
+c) B, C and E
+d) B, D and E
+ANS: b
+EXP: Philip Roth was American and Graham Swift is English. Coetzee later became an Australian citizen, but he was born in South Africa and most of his famous novels were written there.
+
+N: 58
+U: 3
+T: R. K. Narayan, works
+Q: Which of these statements about R. K. Narayan are correct?
+A. His novel The Guide is open-ended.
+B. Most of his characters come from the elite section of society.
+C. He wrote a short story called "The Martyr's Corner".
+D. He received the Booker Prize for The Vendor of Sweets.
+E. Malgudi is a real city in Karnataka.
+a) A, B and C
+b) A and C
+c) A, C and D
+d) A, C and E
+ANS: b
+EXP: *The Guide* ends without telling us whether the rain has come or whether Raju dies. Narayan never won the Booker, his people are mostly lower middle class, and Malgudi is an invented town.
+
+N: 59
+U: 8
+T: New Critics, works
+Q: Identify the correct pairs.
+A. J. C. Ransom: "Criticism, Inc."
+B. William Empson: Seven Types of Ambiguity
+C. Cleanth Brooks and R. P. Warren: Understanding Poetry
+D. R. P. Blackmur: In Search of the New Criticism
+E. Allen Tate: The New Apologists for Poetry
+a) A, B and C
+b) A, B and D
+c) B, C and E
+d) B, D and E
+ANS: a
+EXP: *Understanding Poetry* (1938) carried close reading into American classrooms. *The New Apologists for Poetry* (1956) is by Murray Krieger, not Tate.
+
+N: 60
+U: 8
+T: Rymer, poetic justice
+Q: Thomas Rymer coined the term "poetic justice". Which of these does it imply?
+A. Earthly rewards and punishments given out in proportion to the virtue or vice of the characters
+B. Literary work governed by decorum and morality
+C. Literary work guided by random chance, as things often happen in the actual world
+D. The metaphysical nature of poetic experience
+E. Poetry justified as an integral part of the ideal republic
+a) A and B
+b) B and C
+c) C and D
+d) D and E
+ANS: a
+EXP: Rymer used it in *The Tragedies of the Last Age* (1678): good and evil characters should end as they deserve, as a moral lesson. C describes real life, which Rymer thought poetry should improve on.
+
+N: 61
+U: 9
+T: Barthes, works
+Q: Which of these were written by Roland Barthes?
+A. Allegories of Reading
+B. Mythologies
+C. The Pleasure of the Text
+D. Some Versions of Pastoral
+E. "What Is an Author?"
+a) B and C
+b) A and C
+c) A, C and D
+d) A, C and E
+ANS: a
+EXP: "What Is an Author?" is Foucault's reply to the debate Barthes began with "The Death of the Author", so it is easy to confuse the two. *Allegories of Reading* is by Paul de Man and *Some Versions of Pastoral* by Empson.
+
+N: 62
+U: 9
+T: Theorists and works
+Q: Which of these are correctly matched?
+A. Jonathan Culler: Culture and Society
+B. Raymond Williams: Literary Theory: A Very Short Introduction
+C. Terry Eagleton: Criticism and Ideology
+D. Walter Benjamin: Illuminations
+E. Stanley Fish: The Implied Reader
+a) B, C and E
+b) C and D
+c) A, C and D
+d) B, C and D
+ANS: b
+EXP: A and B have their authors swapped, and *The Implied Reader* is by Wolfgang Iser. Fish's key phrase is "interpretive communities".
+
+N: 63
+U: 10
+T: Methods and methodologies
+Q: Which of these statements about methods and methodologies in literary research are true?
+A. Methods and methodologies are identical in nature.
+B. Methods are concerned with how one carries out a given piece of research.
+C. Methodologies are concerned with how one carries out a given piece of research.
+D. Methodologies are concerned with the perspectives one brings to one's work.
+E. Methods are concerned with the perspectives one brings to one's work.
+a) A, D and E
+b) B, C and E
+c) A and C
+d) B and C
+ANS: d
+EXP: Methods are the tools and steps, such as archival work, interviews or textual analysis. Methodologies are the viewpoints behind them, such as feminist or postcolonial. Check: by these definitions the true pair is B and D, so the last option as printed in the copy we read ("B and C") is probably a misprint for "B and D".
+
+N: 64
+U: 10
+T: Research skills for English
+Q: According to the report of the English Subject Centre, which skills are needed for postgraduate work in English?
+A. Library searching skills
+B. Editorial skills
+C. Bibliographic skills
+D. Peer management skills
+E. IT skills
+a) A, C and D
+b) B, C, D and E
+c) A, B and D
+d) A, B, C and E
+ANS: d
+EXP: Finding sources, editing texts, recording references and using computers all serve research directly. Peer management belongs to the workplace, and removing D leaves only one option.
+
+N: 65
+U: 10
+T: Research, topic to argument
+Q: Which of these are possible ways of turning a topic into an argument?
+A. An argument for or against an existing critic or critical position about the author or works studied
+B. An argument about the value of a new theoretical approach to a text or texts
+C. An argument about a historical or literary-historical aspect of literature
+D. An argument showing how a particular theme or concept is not at all related to a group of texts
+E. An argument about the significance of only well-known authors or works
+a) A, B and C
+b) B, C, D and E
+c) A, C and D
+d) A, B, C and D
+ANS: a
+EXP: A, B and C each give a claim that evidence can support or oppose. D would prove only that there is nothing to say, and E wrongly shuts out lesser-known writers.
+
+N: 66
+U: 2
+T: Indian English poets and works
+Q: Match List I with List II.
+| A. Sri Aurobindo | I. The Old Playhouse and Other Poems |
+| B. Kamala Das | II. Calcutta: A Long Poem |
+| C. P. Lal | III. A Sheaf Gleaned in French Fields |
+| D. Toru Dutt | IV. Savitri |
+a) A-III, B-II, C-I, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-II, B-III, C-IV, D-I
+d) A-II, B-III, C-I, D-IV
+ANS: b
+EXP: Toru Dutt's *A Sheaf Gleaned in French Fields* (1876) is a book of translations from French poetry. Do not mix up Aurobindo's epic *Savitri* with Toru Dutt's ballad on the same heroine.
+
+N: 67
+U: 2
+T: Modern poets and poems
+Q: Match List I with List II.
+| A. Walt Whitman | I. "Howl" |
+| B. A. D. Hope | II. "A Far Cry from Africa" |
+| C. Derek Walcott | III. "Beat! Beat! Drums!" |
+| D. Allen Ginsberg | IV. "Australia" |
+a) A-II, B-III, C-I, D-IV
+b) A-I, B-II, C-III, D-IV
+c) A-III, B-IV, C-II, D-I
+d) A-III, B-II, C-I, D-IV
+ANS: c
+EXP: Whitman's poem is about the start of the American Civil War, and Walcott's is about the Mau Mau rising in Kenya and his own divided loyalty. Hope's "Australia" is a harsh portrait of his country that ends in hope.
+
+// The first option of question 68 is garbled in the scan; it is taken from the comparison site.
+N: 68
+U: 1
+T: Shakespeare, tragedies by quotation
+Q: Match the lines in List I with the plays in List II.
+| A. "Come what come may, Time and the hour runs through the roughest day." | I. Othello |
+| B. "When sorrows come, they come not single spies, But in battalions!" | II. King Lear |
+| C. "I am a man more sinned against than sinning." | III. Macbeth |
+| D. "But I will wear my heart upon my sleeve For daws to peck at: I am not what I am." | IV. Hamlet |
+a) A-IV, B-III, C-II, D-I
+b) A-II, B-III, C-I, D-IV
+c) A-III, B-IV, C-II, D-I
+d) A-I, B-II, C-IV, D-III
+ANS: c
+EXP: The speakers are Macbeth after the witches' prophecy, Claudius on Ophelia's madness, Lear in the storm and Iago in the first scene.
+
+N: 69
+U: 1
+T: Modern drama by quotation
+Q: Match the lines in List I with the plays in List II.
+| A. "You can't eat the orange and throw the peel away - a man is not a piece of fruit." | I. Man and Superman |
+| B. "Liberty means responsibility. That is why most men dread it." | II. A Doll's House |
+| C. "Nobody thinks, nobody cares. No beliefs, no convictions and no enthusiasm." | III. Death of a Salesman |
+| D. "Our home has been nothing but a playroom. I have been your doll-wife ..." | IV. Look Back in Anger |
+a) A-I, B-III, C-II, D-I
+b) A-II, B-III, C-IV, D-I
+c) A-I, B-IV, C-II, D-III
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Willy Loman says A to the employer who is dismissing him, and Jimmy Porter says C on one more dull Sunday. "Doll-wife" gives D away, and B is from the "Maxims for Revolutionists" attached to Shaw's play.
+
+N: 70
+U: 9
+T: Theorists and concepts
+Q: Match List I with List II.
+| A. Anthropology | I. Edward Soja |
+| B. Postmodern Geography | II. Martin Heidegger |
+| C. Diaspora Space | III. Claude Lévi-Strauss |
+| D. Dasein | IV. Avtar Brah |
+a) A-III, B-II, C-I, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-III, B-I, C-IV, D-II
+d) A-II, B-III, C-I, D-IV
+ANS: c
+EXP: Avtar Brah sets out "diaspora space" in *Cartographies of Diaspora* (1996). *Dasein*, "being there", is Heidegger's word for human existence in *Being and Time*, and Soja is also known for "Thirdspace".
+
+N: 71
+U: 9
+T: Structuralist and reader theory, works
+Q: Match List I with List II.
+| A. The Poetics of Prose | I. Wolfgang Iser |
+| B. Structuralist Poetics | II. Tzvetan Todorov |
+| C. The Implied Reader | III. Stanley Fish |
+| D. Is There a Text in This Class? | IV. Jonathan Culler |
+a) A-II, B-III, C-I, D-IV
+b) A-II, B-IV, C-I, D-III
+c) A-III, B-IV, C-II, D-I
+d) A-III, B-II, C-I, D-IV
+ANS: b
+EXP: Todorov and Culler (*Structuralist Poetics*, 1975) look for the rules that make literature possible. Iser and Fish turn to the reader instead, Iser to gaps in the text and Fish to interpretive communities.
+
+N: 72
+U: 8
+T: Critics and works
+Q: Match List I with List II.
+| A. Plato | I. Rhetoric |
+| B. Aristotle | II. Symposium |
+| C. P. B. Shelley | III. Apology for Poetry |
+| D. Philip Sidney | IV. Defence of Poetry |
+a) A-I, B-II, C-III, D-IV
+b) A-III, B-II, C-IV, D-I
+c) A-IV, B-III, C-II, D-I
+d) A-II, B-I, C-IV, D-III
+ANS: d
+EXP: Sidney's work was printed in 1595 under two titles, *An Apology for Poetry* and *The Defence of Poesy*, so take care with Shelley's *Defence of Poetry* (written 1821).
+
+N: 73
+U: 8
+T: Critics and works
+Q: Match List I with List II.
+| A. Bertrand Russell | I. The Verbal Icon |
+| B. Thomas Stearns Eliot | II. The Well Wrought Urn |
+| C. W. K. Wimsatt | III. History of Western Philosophy |
+| D. Cleanth Brooks | IV. The Sacred Wood |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-II, C-I, D-IV
+d) A-III, B-I, C-II, D-IV
+ANS: a
+EXP: *The Verbal Icon* (1954) contains "The Intentional Fallacy" and "The Affective Fallacy", which Wimsatt wrote with Monroe Beardsley.
+
+N: 74
+U: 8
+T: Critical terms and critics
+Q: Match List I with List II.
+| A. "Negative Capability" | I. Matthew Arnold |
+| B. "Sweetness and Light" | II. Samuel Taylor Coleridge |
+| C. "Esemplastic" | III. T. S. Eliot |
+| D. "Dissociation of Sensibility" | IV. John Keats |
+a) A-II, B-IV, C-I, D-III
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-III, C-II, D-I
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Coleridge made up "esemplastic", from Greek, for the power of the imagination to shape many things into one. Eliot's phrase, from "The Metaphysical Poets" (1921), is about the split between thought and feeling after Donne's age.
+
+N: 75
+U: 3
+T: African novels, characters
+Q: Match the characters in List I with the novels in List II.
+| A. Munira | I. Things Fall Apart |
+| B. Nnu Ego | II. Petals of Blood |
+| C. Ikemefuna | III. July's People |
+| D. Maureen | IV. The Joys of Motherhood |
+a) A-II, B-IV, C-I, D-III
+b) A-III, B-II, C-IV, D-I
+c) A-IV, B-III, C-II, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: a
+EXP: The novels are by Achebe, Ngũgĩ wa Thiong'o, Nadine Gordimer and Buchi Emecheta. Ikemefuna is the boy hostage whom Okonkwo helps to kill, and Nnu Ego is Emecheta's heroine.
+
+N: 76
+U: 2
+T: English poetry, order of works
+Q: Arrange these texts in order of composition.
+A. "Lycidas"
+B. Hero and Leander
+C. Masque of Comus
+D. Paradise Lost
+E. The Waste Land
+a) A, B, D, E, C
+b) B, C, A, D, E
+c) B, A, E, C, D
+d) B, E, D, C, A
+ANS: b
+EXP: Marlowe died in 1593, and his poem was printed in 1598. Milton's *Comus* was performed in 1634, "Lycidas" was written in 1637 and *Paradise Lost* appeared in 1667. Eliot's poem is from 1922.
+
+N: 77
+U: 2
+T: English poets, birth order
+Q: Arrange these poets in order of their year of birth.
+A. Rudyard Kipling
+B. Robert Browning
+C. John Masefield
+D. A. E. Housman
+E. John Donne
+a) E, A, B, D, C
+b) E, B, A, C, D
+c) E, B, A, D, C
+d) A, D, B, C, E
+ANS: x
+EXP: NTA dropped this question because no option is right. The true order is E, B, D, A, C: Donne (1572), Browning (1812), Housman (1859), Kipling (1865) and Masefield (1878).
+
+N: 78
+U: 3
+T: Indian English novels, order
+Q: Arrange these works in chronological order.
+A. Rajmohan's Wife
+B. A Bend in the Ganges
+C. Kanthapura
+D. Untouchable
+E. Distant Drum
+a) A, B, C, D, E
+b) A, C, D, E, B
+c) A, D, C, B, E
+d) A, E, D, C, B
+ANS: c
+EXP: Bankim's *Rajmohan's Wife* (1864) is the first, and *Untouchable* (1935) comes three years before *Kanthapura* (1938). Check: Malgonkar's *Distant Drum* came out in 1960, before his *A Bend in the Ganges* (1964), so the true order is A, D, C, E, B, which no option gives.
+
+N: 79
+U: 3
+T: Dickens, order of novels
+Q: Arrange these novels by Charles Dickens in order of publication.
+A. Oliver Twist
+B. Dombey and Son
+C. Pickwick Papers
+D. Bleak House
+E. David Copperfield
+a) A, D, C, B, E
+b) D, E, B, C, A
+c) B, D, C, A, E
+d) C, A, B, D, E
+ANS: x
+EXP: NTA dropped this question because no option is right. The true order is C, A, B, E, D: *Pickwick* (1836-37), *Oliver Twist* (1837-39), *Dombey* (1846-48), *Copperfield* (1849-50) and *Bleak House* (1852-53).
+
+N: 80
+U: 1
+T: English plays, order
+Q: Arrange these plays in order of their staging or publication.
+A. A Woman Killed with Kindness
+B. John Bull's Other Island
+C. The Double Dealer
+D. The Shoemaker's Holiday
+E. The Conscious Lovers
+a) B, D, C, A, E
+b) D, A, C, E, B
+c) C, D, A, B, E
+d) E, B, D, C, A
+ANS: b
+EXP: Dekker's play is from 1599, Heywood's domestic tragedy from 1603, Congreve's comedy from the 1690s, Steele's sentimental comedy from 1722 and Shaw's play on Ireland from 1904.
+
+N: 81
+U: 1
+T: Drama criticism, order of works
+Q: Arrange these works in chronological order.
+A. The Theatre of Revolt by Robert Brustein
+B. The Theatre of the Absurd by Martin Esslin
+C. The Playwright as Thinker by Eric Bentley
+D. Modern American Drama by C. W. E. Bigsby
+E. Modern Drama in Theory and Practice by J. L. Styan
+a) A, D, C, D, E
+b) E, C, D, A, B
+c) B, D, A, E, C
+d) C, B, A, E, D
+ANS: d
+EXP: Bentley's book is from 1946, Esslin's from 1961, Brustein's from 1964 and Styan's three volumes from 1981. Bigsby's survey, which begins at 1945, came out in the 1990s.
+
+// The two copies print the last three letters of the second option of question 82 differently (scan: C, B, D; website: D, C, B). We follow the scan. The same option is the key in both.
+N: 82
+U: 9
+T: Theory texts, order
+Q: Arrange these texts in order of publication.
+A. Madness and Civilization
+B. The Archaeology of Knowledge
+C. The Language of the Self: The Function of Language in Psychoanalysis
+D. The Birth of the Clinic
+E. Culture and Anarchy
+a) E, B, D, C, A
+b) E, A, C, B, D
+c) E, B, D, A, C
+d) C, A, B, D, E
+ANS: b
+EXP: Arnold's book (1869) is first, and the others follow the dates of their English versions: *Madness and Civilization* (1965), Lacan's *The Language of the Self* (1968), *The Archaeology of Knowledge* (1972) and *The Birth of the Clinic* (1973). In French *The Birth of the Clinic* (1963) comes before the *Archaeology* (1969).
+
+N: 83
+U: 9
+T: Theory, order of movements
+Q: Arrange these theories in the order in which they appeared.
+A. Structuralism
+B. Psychoanalysis
+C. Ecocriticism
+D. Orientalism
+E. New Criticism
+a) E, B, D, C, A
+b) E, A, C, B, D
+c) B, E, D, A, C
+d) B, E, A, D, C
+ANS: d
+EXP: Freud's work began in the 1890s, New Criticism belongs to the 1930s and 1940s, and structuralism reached literary study in the 1950s and 1960s. Said's *Orientalism* is from 1978, and ecocriticism grew in the 1990s.
+
+N: 84
+U: 4
+T: English prose, order of works
+Q: Arrange these works in chronological order.
+A. Matthew Arnold's Culture and Anarchy
+B. Thomas Browne's The Anatomy of Melancholy (author as printed)
+C. Thomas Hobbes's Leviathan
+D. Walter Pater's Studies in the History of the Renaissance
+E. P. B. Shelley's Defence of Poetry (printed as "Defense of Poesie")
+a) B, C, E, A, D
+b) A, B, C, D, E
+c) C, D, E, A, B
+d) D, C, B, A, E
+ANS: a
+EXP: The dates are 1621, 1651, 1821 (Shelley's essay was written then and printed in 1840), 1869 and 1873. The paper has a slip: *The Anatomy of Melancholy* is by Robert Burton, while Thomas Browne wrote *Religio Medici*.
+
+// The two copies print the second and third letters of the second option of question 85 in a different order (scan: D, E; website: E, D). We follow the scan. The same option is the key in both.
+N: 85
+U: 9
+T: Structuralism and after, order of works
+Q: Arrange these works in chronological order.
+A. Structuralist Poetics
+B. Course in General Linguistics
+C. The Pursuit of Signs
+D. The Pleasure of the Text
+E. The Implied Reader
+a) A, C, D, E, B
+b) B, D, E, A, C
+c) C, D, A, B, E
+d) D, E, A, C, B
+ANS: b
+EXP: Saussure's *Course* is from 1916, Barthes's *Pleasure of the Text* from 1973 and Iser's *Implied Reader* from 1974 in English (1972 in German). Culler's two books, from 1975 and 1981, close the list.
+
+N: 86
+U: 1
+T: Brustein, The Theatre of Revolt
+Q: Consider the two statements.
+Statement I: *The Theatre of Revolt* was written by Robert Brustein.
+Statement II: *The Theatre of Revolt* is written in the context of the French Revolution.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true and Statement II is false
+d) Statement I is false and Statement II is true
+ANS: c
+EXP: Brustein's book (1964) studies modern dramatists from Ibsen to Genet as rebels against God, society and existence. The "revolt" is in their plays and has nothing to do with 1789.
+
+N: 87
+U: 1
+T: Stanislavski
+Q: Consider the two statements.
+Statement I: Constantin Stanislavski collaborated with Anton Chekhov to stage dramas.
+Statement II: *My Life in Art* was written by Stanislavski.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true and Statement II is false
+d) Statement I is false and Statement II is true
+ANS: b
+EXP: Stanislavski co-founded the Moscow Art Theatre, which made its name with Chekhov's plays. Check: standard sources support both statements, since he staged *The Seagull* and Chekhov's later plays and wrote *My Life in Art* (1924), so a looks like the right answer.
+
+N: 88
+U: 7
+T: Sex, gender and the body
+Q: Consider the two statements.
+Statement I: Human bodies, like those of other living organisms, are only "sexed" from a particular narrow perspective.
+Statement II: Most of the reproduction that we undertake in our lifetimes has nothing to do with "sex".
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: The statements reflect feminist writing on science, which points out that our cells renew themselves all the time without sex. In this view, dividing bodies into two sexes is one way of looking at them, not the whole truth.
+
+N: 89
+U: 5
+T: Cooperative learning
+Q: Consider the Assertion (A) and the Reason (R).
+Assertion (A): Cooperative learning activities require students to work together to complete a task or solve a problem.
+Reason (R): These techniques identify a weak learner and separate him or her from the group for special care.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: Cooperative learning keeps mixed-ability learners in one group so that they help each other. Taking the weak learner out would defeat its purpose.
+
+N: 90
+U: 5
+T: Second language learners, differences
+Q: Consider the Assertion (A) and the Reason (R).
+Assertion (A): In the same classroom, some second language learners move quickly through the early stages of learning, while others progress very slowly.
+Reason (R): Some learners never achieve a native-like command of a second language.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: b
+EXP: A is about the speed of learning and R is about the final level reached, so R does not explain A. Aptitude, motivation, age and personality are the usual explanations of A.
+
+P: (Passage summarised in our own words.) The poem is Philip Larkin's "Talking in Bed". The speaker considers a couple lying side by side. In his view conversation ought to come easily in this setting, since the shared bed is an old sign of closeness and stands for honesty between two people. In fact they say less and less, and the hours pass in silence. The scene outside is no comfort: a restless wind pushes the clouds about, and dark towns can be seen far off on the horizon. That world has no interest in the couple. The speaker can find no reason why, when two people are as near as this, it becomes so hard to say something that is honest and gentle at once, or that at least does not deceive or hurt.
+
+N: 91
+U: 2
+T: Larkin, Talking in Bed
+Q: Which statement is true according to the poem?
+a) Talking in bed is very easy
+b) Talking in bed is not very easy
+c) Talking in bed should be easy but it is not so
+d) Talking in bed can never be easy
+ANS: c
+EXP: The poem opens with what ought to be true and then shows that it is not. Option b leaves out the "ought", which carries the sadness of the poem.
+
+N: 92
+U: 2
+T: Larkin, Talking in Bed
+Q: The poet says that when two people are lying together they look like:
+a) two pure human beings
+b) two hypocrites
+c) two innocent fellows
+d) none of these
+ANS: a
+EXP: The poem makes the couple a sign of two people being honest, and "pure" is the option nearest to that. There is also a quiet pun on "lying", which hints at untruth.
+
+N: 93
+U: 2
+T: Larkin, Talking in Bed
+Q: How do the poet and his companion pass the time while lying in bed?
+a) By talking between themselves
+b) By observing the trees outside the window
+c) Silently
+d) By playing cards
+ANS: c
+EXP: The poem says that more and more time passes without a word. The view outside is of wind, clouds and towns, not trees.
+
+N: 94
+U: 2
+T: Larkin, Talking in Bed
+Q: Where are the poet and his companion?
+a) In a hotel in the middle of a town
+b) In a hotel room on the margin of a town
+c) In a hotel corridor far from the towns
+d) In a place away from the towns
+ANS: d
+EXP: The towns are seen massed on the horizon, so the couple are at a distance from them. The poem never mentions a hotel.
+
+N: 95
+U: 2
+T: Larkin, Talking in Bed
+Q: The poet says that when lying in bed with someone it is difficult to find words that are:
+a) at once honest and caring
+b) at once true and unkind
+c) at once pure and impure
+d) at once honest and touching
+ANS: a
+EXP: The poem asks for words that are true and kind together, which is "honest and caring". Its last lines lower the hope to words that are at least not false and not unkind.
+
+P: (Passage summarised in our own words.) The Marxist critic Christopher Caudwell compares poetry with the novel. Poetry bends language away from the outside world and towards the self. Through rhyme, assonance and alliteration it links words that have no logical connection, and it breaks lines at points that logic does not require. So it distorts the structure of reality to exalt the structure of the self. The novel works differently. It builds a complete "mock reality" that stands between the reader and the real world, and our feelings attach to this story and not to the single words. So rhythm, preciousness and style are foreign to the novel, and novels translate well. A novel, like a play, is made of scenes and actions, while a poem is made of words.
+
+N: 96
+U: 8
+T: Caudwell, poetry and the novel
+Q: What does Caudwell's statement that poetry distorts the structure of reality to exalt the structure of the self imply?
+a) A pragmatic function that reflects social reality through expressive language
+b) The capacity of poetry to draw attention to itself as an aesthetic object or artefact
+c) That poetry exalts the self by favouring the "egotistical sublime"
+d) A mimetic function that points to external reality in simple, clear language
+ANS: b
+EXP: Rhyme, sound and line breaks make us notice the words themselves, so the poem stands out as a made thing. Option c borrows Keats's phrase for Wordsworth, but Caudwell is speaking of all poetry, not of one poet's ego.
+
+N: 97
+U: 2
+T: Assonance
+Q: What does the word "assonance" mean?
+a) Repetition of identical or similar consonants
+b) Repetition of identical or similar vowels
+c) Repetition of identical or similar phrases
+d) Repetition of identical or similar clauses
+ANS: b
+EXP: Assonance repeats vowel sounds in nearby words, as in "deep green sea". Repetition of consonants is consonance, or alliteration when it comes at the start of words.
+
+N: 98
+U: 8
+T: Caudwell, poetry and the novel
+Q: What does Caudwell imply when he says that the novel puts a "mock reality" between the reader and reality?
+a) The reality of fiction has no existence apart from the words, and the reader's emotional responses are directed by the words
+b) The reality of fiction does not depend on the words, and feelings are not set off by the words
+c) The mock reality undermines external reality so openly that readers notice the writer's strategy
+d) The novel is metonymic in its linear progression, while poetry is metaphoric and favours the subject
+ANS: a
+EXP: The world of a novel exists only because the words build it, so the words guide what we feel about it. Check: the passage itself says that in a novel feeling attaches to the story and not to the words, which brings b closer to Caudwell's own point.
+
+N: 99
+U: 8
+T: Caudwell, poetry and the novel
+Q: What do you understand by "mock reality" in the passage?
+a) A reality contrived by novelists through a strategic use of words
+b) A reality evoked through figurative devices
+c) A quasi-reality created through poetic devices
+d) A reality approximate to external reality
+ANS: a
+EXP: "Mock" here means imitation: a whole made-up world put together by the novelist. Options b and c describe what poetry does, which is the other half of Caudwell's contrast.
+
+N: 100
+U: 8
+T: Caudwell, poetry and the novel
+Q: If rhythm, "preciousness" and style are alien to the novel, in which genre are they distinctive features?
+a) Drama
+b) Poetry
+c) Prose
+d) Non-fiction
+ANS: b
+EXP: The whole passage sets the novel against poetry, so what one lacks the other has. Drama is a trap: Caudwell puts it on the novel's side, since plays too are made of scenes and actions.
+P: end

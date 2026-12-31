@@ -1,0 +1,659 @@
+# id: net-2022-06-p1
+# title: UGC NET Paper 1, December 2021 and June 2022
+# exam: UGC NET
+# cycle: December 2021 and June 2022
+# short: June 2022
+# paper: 1
+# held: 13 October 2022, first shift
+# sort: 2022.06
+# key: Answer keys published by Human Peritus and by Vision JRF (coaching sites, not NTA); the two agree on all 50 answers
+# source: https://visionjrf.com/previous-year-papers/p1-2022-10-13-m
+# complete: yes
+
+P: The table gives the percentage share of five types of car, A to E, in all the cars made in two years. The total number of cars made was 4,50,000 in 2019 and 5,20,000 in 2020.
+|! Year | A | B | C | D | E |
+| 2019 | 15% | 25% | 30% | 10% | 20% |
+| 2020 | 10% | 30% | 25% | 25% | 10% |
+
+N: 1
+U: 7
+T: Percentage table, difference
+Q: What is the difference between the numbers of Type-C cars made in 2019 and in 2020?
+a) 5000
+b) 7500
+c) 8500
+d) 2500
+ANS: a
+EXP: 2019: 30% of 4,50,000 = 1,35,000. 2020: 25% of 5,20,000 = 1,30,000. The difference is 5,000.
+
+N: 2
+U: 7
+T: Percentage table, unsold stock
+Q: If 85% of the Type-E cars made in 2019 and 2020 taken together are sold, how many Type-E cars are left unsold?
+a) 21825
+b) 29100
+c) 25200
+d) 21300
+ANS: d
+EXP: Type-E cars: 20% of 4,50,000 = 90,000 and 10% of 5,20,000 = 52,000, together 1,42,000. Unsold = 15% of 1,42,000 = 21,300.
+
+N: 3
+U: 7
+T: Percentage table, changed share
+Q: If the number of Type-A cars made in 2020 had been the same as in 2019, what would have been their approximate percentage share of the total made in 2020?
+a) 11%
+b) 13%
+c) 15%
+d) 9%
+ANS: b
+EXP: Type-A cars in 2019 = 15% of 4,50,000 = 67,500. As a share of the 2020 total, 67,500 / 5,20,000 = 12.98%, about 13%. The trap is 15%, which forgets that the total has grown.
+
+N: 4
+U: 7
+T: Percentage table, ratio
+Q: What is the ratio of the number of Type-C cars made in 2019 to the number of Type-D cars made in 2020?
+a) 29 : 27
+b) 23 : 22
+c) 27 : 26
+d) 27 : 23
+ANS: c
+EXP: Type C in 2019 = 1,35,000 and Type D in 2020 = 25% of 5,20,000 = 1,30,000. The ratio 135 : 130 reduces to 27 : 26.
+
+N: 5
+U: 7
+T: Percentage table, changed share
+Q: If the percentage share of Type-B cars in 2020 had been the same as in 2019, how many Type-B cars would have been made in 2020?
+a) 112500
+b) 120000
+c) 130000
+d) 135000
+ANS: c
+EXP: The 2019 share is 25%, and 25% of the 2020 total of 5,20,000 is 1,30,000. Option a wrongly takes 25% of the 2019 total.
+
+P: end
+
+N: 6
+U: 1
+T: MOOC platforms, Open edX
+Q: IIT Bombay X is a non-profit MOOC platform that IIT Bombay developed by using the open source platform ______.
+a) Joomla
+b) Sakai
+c) Drupal
+d) Open edX
+ANS: d
+EXP: IITBombayX runs on Open edX, the open source version of the edX course platform. Joomla and Drupal are general systems for managing website content.
+
+N: 7
+U: 1
+T: MOOC platforms, Course Builder
+Q: The open source platform "Course Builder", on which NPTEL courses are seen, was created by
+a) Microsoft
+b) Google
+c) Oracle
+d) Wipro
+ANS: b
+EXP: Course Builder is Google's open source software for making and running online courses, and NPTEL built its online courses on it.
+
+N: 8
+U: 1
+T: Learner-centred teaching
+Q: In a learner-centred teaching environment, teachers
+a) recognise that all learners are unique and use different teaching styles
+b) do not provide structure and direction
+c) make the decisions about how and what learners will learn
+d) do not help learners in making their decisions
+ANS: a
+EXP: Learner-centred teaching starts from differences between learners and varies its methods to suit them. It still gives structure and guidance, so option b is wrong, and option c describes teacher-centred work.
+
+N: 9
+U: 1
+T: Kohlberg, moral development
+Q: Kohlberg's stages of moral development include
+A. Obedience orientation
+B. Intellectual disability orientation
+C. Rewards/Exchange orientation
+D. Law and order orientation
+E. Social contract orientation
+a) A, B, C and D only
+b) A, C, D and E only
+c) B, C, D and E only
+d) A, B, D and E only
+ANS: b
+EXP: Kohlberg moves from obedience and exchange (pre-conventional), through good relations and law and order (conventional), to social contract and universal principles (post-conventional). "Intellectual disability orientation" is not one of his stages.
+
+N: 10
+U: 1
+T: Adolescence, peer groups and identity
+Q: Match List I (Child development) with List II (Feature).
+|! List I | List II |
+| A. Cliques | I. Less intimate, more loosely organised groups |
+| B. Crowds | II. General sense of oneself, with all one's beliefs, emotions and attitudes |
+| C. Identity | III. Exploration with delay in commitment to personal and occupational choices |
+| D. Moratorium | IV. Relatively small groups based on friendship |
+a) A-III, B-IV, C-I, D-II
+b) A-II, B-III, C-IV, D-I
+c) A-I, B-II, C-III, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: A clique is a small circle of friends and a crowd a larger, looser group. Moratorium, in Marcia's account of identity, is the state of still exploring before any commitment is made.
+
+N: 11
+U: 2
+T: Survey methods, telephone
+Q: If a survey is carried out by telephone, which statement is true?
+a) It improves the quality of the data
+b) It improves the validity of the research
+c) It reduces the cost of collecting data
+d) It makes the participants comfortable
+ANS: c
+EXP: Telephone surveys save travel and time, so they cost less than face-to-face interviews. They do not by themselves make the data better or more valid, since people may refuse or answer briefly.
+
+N: 12
+U: 2
+T: Research approaches
+Q: Match List I (Form of research) with List II (Description).
+|! List I | List II |
+| A. Qualitative research | I. File drawer problem |
+| B. Quantitative research | II. Convergence of findings based on multiple methods |
+| C. Triangulation | III. Statistical analysis |
+| D. Meta-analysis | IV. Interpretive |
+a) A-III, B-II, C-IV, D-I
+b) A-IV, B-III, C-II, D-I
+c) A-I, B-IV, C-II, D-III
+d) A-II, B-III, C-IV, D-I
+ANS: b
+EXP: Qualitative work interprets meanings and quantitative work analyses numbers. Meta-analysis suffers from the file drawer problem: studies with no significant result stay unpublished, so the pooled result is biased.
+
+N: 13
+U: 2
+T: Experimental method, steps
+Q: Which of these activities belong to carrying out an experiment in social research?
+A. Controlling the experimental environment
+B. Pilot testing, revising and testing
+C. Empathy with the participants
+D. Praising the good qualities of the participants
+E. Specifying the treatment levels
+a) A, B and C only
+b) B, C and E only
+c) C, D and E only
+d) A, B and E only
+ANS: d
+EXP: An experimenter fixes the treatment levels, controls the setting and tries out the procedure first. Empathy suits qualitative fieldwork, and praising participants would bias the results.
+
+N: 14
+U: 2
+T: Test reliability, validity and norms
+Q: Two statements are given.
+Statement I: Making a psychological test longer improves both its reliability and its validity.
+Statement II: The score on a test can be interpreted without referring to its norm.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Adding good items makes a test more reliable (the Spearman-Brown formula), and higher reliability allows higher validity. A raw score on a psychological test means little until it is compared with the norm of the group.
+
+N: 15
+U: 2
+T: Experimental method, criticism
+Q: Which of these is a valid criticism of the experimental method in the social sciences?
+a) It is impossible to conduct in a social situation
+b) Laboratory conditions are artificial
+c) Good experiments are not available in the social sciences
+d) Social research problems cannot be studied by experiment
+ANS: b
+EXP: People may behave differently in a laboratory than in real life, which weakens external validity. The other options claim too much, since social scientists do run laboratory and field experiments.
+
+N: 16
+U: 4
+T: Meaning in communication
+Q: In communication, meanings refer to a person's
+a) Notions about the world
+b) Internal responses to a message
+c) Subsuming messages for suppression
+d) External responses only
+ANS: b
+EXP: Meaning is not in the words themselves but in the thoughts and feelings that a message sets off inside the receiver. This is why the same message can mean different things to different people.
+
+N: 17
+U: 4
+T: Mass communication
+Q: Which of these are true of mass communication?
+A. Messages are prepared by non-professionals.
+B. Messages are prepared by professionals.
+C. Messages are spread rapidly.
+D. Messages are supposed to be understood.
+E. Media audiences are homogeneous.
+a) A, B and C only
+b) C, D and E only
+c) B, C and D only
+d) A, D and E only
+ANS: c
+EXP: Trained professionals prepare mass media messages, which reach many people fast and are meant to be understood by all. The audience is large, scattered and mixed (heterogeneous), so E is wrong.
+
+N: 18
+U: 4
+T: Feedback in communication
+Q: Two statements are given.
+Statement I: The disadvantage of interpersonal communication is that immediate feedback is available.
+Statement II: The greatest advantage of mass communication is its delayed feedback.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: b
+EXP: The statements turn the facts round. Immediate feedback is a strength of interpersonal communication, and delayed feedback is a weakness of mass communication.
+
+N: 19
+U: 4
+T: Information processing
+Q: What is the correct sequence of information processing in communication?
+A. Input
+B. Output
+C. Data entry
+D. Processing
+E. Storage
+a) A, B, E, D, C
+b) B, D, E, A, C
+c) C, A, D, E, B
+d) A, C, D, E, B
+ANS: d
+EXP: Information comes in, is entered as data, is processed, is stored and is finally given out. Output has to come last, and the key puts input before data entry, which rules out option c.
+
+N: 20
+U: 4
+T: Media and their vehicles
+Q: Match List I (Medium) with List II (Vehicle used).
+|! List I | List II |
+| A. Newspaper | I. URSA mini pro |
+| B. Radio | II. Satellite dishes |
+| C. Television | III. Electromagnetic waves |
+| D. Film | IV. Rubber plate |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-II, C-I, D-IV
+c) A-II, B-I, C-IV, D-III
+d) A-I, B-II, C-III, D-IV
+ANS: a
+EXP: The URSA Mini Pro is a digital film camera made by Blackmagic Design, and rubber plates are used in printing. Radio travels by electromagnetic waves and television is received through satellite dishes.
+
+N: 21
+U: 5
+T: Percentages, test score
+Q: A test has 150 questions of 1 mark each. Rishab answered 80% of the first 75 questions correctly. What percentage of the other 75 questions must he answer correctly to score 60% in the whole test?
+a) 20
+b) 40
+c) 50
+d) 60
+ANS: b
+EXP: He needs 60% of 150 = 90 marks and already has 80% of 75 = 60. The remaining 30 marks out of 75 questions is 30 / 75 = 40%.
+
+N: 22
+U: 5
+T: Simple interest
+Q: The simple interest on a sum of money is 1/9 of the principal, and the number of years is equal to the rate per cent per annum. What is the rate per cent per annum?
+a) 3%
+b) 0.33%
+c) 3.33%
+d) 2.33%
+ANS: c
+EXP: With rate R and time R years, P x R x R / 100 = P / 9, so R squared = 100/9 and R = 10/3 = 3.33%.
+
+N: 23
+U: 5
+T: Ratio and fractions
+Q: Two statements are given.
+Statement I: One-fourth of sixty per cent of a number is equal to two-fifths of twenty per cent of another number. The ratio of the first number to the second is then 8:15.
+Statement II: A student studies from 11:00 am to 8:00 pm on weekdays and for one-third of that time on Saturday, and takes Sunday off. The student therefore studies for 3/7 of the week.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: 0.25 x 0.60 x A = 0.40 x 0.20 x B gives 0.15A = 0.08B, so A : B = 8 : 15. The student studies 5 x 9 + 3 = 48 hours out of 168, which is 2/7 and not 3/7.
+
+N: 24
+U: 5
+T: Profit, savings and percentages
+Q: Two statements are given.
+Statement I: A man sells goods at a profit of 10%. If he sold them at a profit of 15%, he would get ₹160 more. The cost price is therefore ₹4,200.
+Statement II: A man spends 80% of his earnings. When his earnings rise by 25% and his expenses by 20%, his savings rise by 45%.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: The extra 5% is worth ₹160, so the cost price is 160 / 0.05 = ₹3,200, not ₹4,200. If earnings are 100, savings go from 100 - 80 = 20 to 125 - 96 = 29, a rise of 9 / 20 = 45%.
+
+N: 25
+U: 5
+T: Speed in a stream
+Q: A man who can swim at 48 metres a minute in still water swims 200 metres against the current and 200 metres with it. The difference between the two times is 10 minutes. What is the speed of the current?
+a) 30 m/min
+b) 31 m/min
+c) 29 m/min
+d) 32 m/min
+ANS: d
+EXP: Try 32: against the current the speed is 48 - 32 = 16, so 200 / 16 = 12.5 minutes; with it the speed is 80, so 200 / 80 = 2.5 minutes. The difference is exactly 10 minutes.
+
+N: 26
+U: 6
+T: Deductive validity
+Q: An assertion and a reason are given.
+Assertion (A): A valid deductive argument with all true premises leads to a true conclusion.
+Reason (R): In a valid deductive argument the conclusion follows from the premises with absolute necessity.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: Because the conclusion of a valid argument follows necessarily, true premises cannot lead to a false conclusion. A valid argument with true premises is called sound.
+
+N: 27
+U: 6
+T: Square of opposition
+Q: Match List I (What is given in a square of opposition) with List II (What results).
+|! List I | List II |
+| A. "A" is given as true | I. "O" is undetermined |
+| B. "E" is given as true | II. "I" is undetermined |
+| C. "I" is given as true | III. "I" is true |
+| D. "O" is given as true | IV. "I" is false |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-I, C-III, D-II
+c) A-I, B-IV, C-II, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: A true A proposition makes its subaltern I true, and a true E makes its contradictory I false. I and O are subcontraries: both can be true, so the truth of one leaves the other undetermined.
+
+N: 28
+U: 6
+T: Syllogistic fallacies
+Q: Which formal fallacy is committed here? "All snakes are reptiles. Some snakes are poisonous creatures. Therefore, all poisonous creatures are reptiles."
+a) Illicit process of the major term
+b) Illicit process of the minor term
+c) Undistributed middle term
+d) Four terms
+ANS: b
+EXP: The minor term "poisonous creatures" covers its whole class in the conclusion, but the premise speaks of only some of them. The middle term "snakes" is distributed in the first premise, so option c does not apply.
+
+N: 29
+U: 6
+T: Nyaya, types of inference
+Q: Two statements are given.
+Statement I: An inference in which the middle term is only positively related to the major term is called Kevalanvayi.
+Statement II: In Kevalanvayi anumana, the knowledge of vyapti between the middle and major terms is reached through the method of agreement in absence.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: Kevalanvayi rests only on agreement in presence, because no negative example can be found. Agreement in absence alone is the mark of Kevalavyatireki, and Anvayavyatireki uses both.
+
+N: 30
+U: 6
+T: Nyaya, hetu
+Q: An assertion and a reason are given.
+Assertion (A): Sound is non-eternal, because it is caused.
+Reason (R): The middle term does not prove the eternality of sound but its non-eternality.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: "Being caused" is the middle term, and whatever is caused is non-eternal, like a pot. To use the same middle term to prove that sound is eternal would be the fallacy of viruddha, the contradictory reason.
+
+N: 31
+U: 8
+T: Open source software
+Q: When is software called open source?
+a) The company that developed it is open all day and all week
+b) Its source code is available to share, study and modify
+c) It can be downloaded from the Internet
+d) It is available free of cost
+ANS: b
+EXP: Open source is about access to the source code and the right to change and share it. Software that costs nothing (freeware) may still keep its code secret, which is why option d is wrong.
+
+N: 32
+U: 8
+T: Computer networks, LAN, MAN and WAN
+Q: Arrange these networks in descending order of the area they cover.
+A. MAN
+B. WAN
+C. LAN
+a) A, B, C
+b) B, C, A
+c) B, A, C
+d) C, A, B
+ANS: c
+EXP: A wide area network can cover countries, a metropolitan area network a city, and a local area network a building or campus.
+
+N: 33
+U: 8
+T: Storage and memory
+Q: Two statements are given.
+Statement I: A DVD-ROM is an optical storage medium and it can be written many times.
+Statement II: Software is loaded into secondary storage from RAM and is then executed by the CPU.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: b
+EXP: ROM means read-only memory, so a DVD-ROM cannot be rewritten; that is the job of a DVD-RW. Statement II has the direction reversed: software goes from secondary storage into RAM and then runs.
+
+N: 34
+U: 8
+T: File formats, video
+Q: Which of these file formats are suitable for distributing video files over the Internet?
+A. .FLA
+B. .MP3
+C. .WMA
+D. .AIF
+E. .AVI
+a) B and C only
+b) A and E only
+c) D and E only
+d) C and D only
+ANS: b
+EXP: MP3, WMA and AIF are audio formats, which removes every other option. AVI is a video format, and FLA is the working file of Adobe Flash, once common for video and animation on the web.
+
+N: 35
+U: 8
+T: File extensions
+Q: Match List I (File extension) with List II (Type of file).
+|! List I | List II |
+| A. mp3 | I. image |
+| B. xls | II. music |
+| C. jpeg | III. database |
+| D. mdb | IV. spreadsheet |
+a) A-I, B-IV, C-II, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-II, B-IV, C-III, D-I
+d) A-III, B-II, C-I, D-IV
+ANS: b
+EXP: xls is a Microsoft Excel spreadsheet and mdb a Microsoft Access database. mp3 holds sound and jpeg holds pictures.
+
+N: 36
+U: 9
+T: Noise pollution
+Q: Arrange these sources in increasing order of average noise level.
+A. City street corner
+B. Conversational speech
+C. Highway
+D. Aircraft during take-off
+E. Typical office
+a) B, A, E, C, D
+b) E, B, A, C, D
+c) B, E, A, C, D
+d) B, E, A, D, C
+ANS: b
+EXP: A usual table puts a typical office at about 50 dB and normal conversation at about 60 dB, with street corner, highway and aircraft take-off each louder in turn. The trap is to think that talk is quieter than an office.
+
+N: 37
+U: 9
+T: Biomass energy
+Q: An assertion and a reason are given.
+Assertion (A): Energy produced from biomass is considered "carbon neutral".
+Reason (R): Biomass does not add CO2 to the atmosphere.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: c
+EXP: Burning biomass does release CO2, so the reason is wrong. It is called carbon neutral because the plants took in about the same amount of CO2 while they were growing.
+
+N: 38
+U: 9
+T: Global warming potential
+Q: What is the correct order of the Global Warming Potential (GWP) of these gases?
+A. Chlorofluorocarbon (CFC)
+B. Methane (CH4)
+C. Carbon dioxide (CO2)
+D. Nitrous oxide (N2O)
+a) D > B > C > A
+b) C < B < D < A
+c) A > B > C > D
+d) A < C < D < B
+ANS: b
+EXP: CO2 is the yardstick with a GWP of 1. Over 100 years methane is a little under 30, nitrous oxide a little under 300, and CFCs run into thousands.
+
+N: 39
+U: 9
+T: Smog, classical and photochemical
+Q: Two statements are given.
+Statement I: Classical smog forms when oxides of nitrogen combine with particulate matter, especially in summer.
+Statement II: Classical smog greatly reduces visibility in the atmosphere.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: Classical (London) smog is a mix of smoke, fog and sulphur dioxide in cool, damp weather. Smog from nitrogen oxides in warm sunshine is photochemical (Los Angeles) smog. Both kinds cut visibility.
+
+N: 40
+U: 9
+T: Groundwater, arsenic
+Q: The source of arsenic pollution in ground water is
+a) Industrial effluents
+b) Deep underground formations
+c) Dyeing industries
+d) Agricultural wastes
+ANS: b
+EXP: In places such as the Ganga delta in West Bengal and Bangladesh, arsenic is present naturally in the sediments and dissolves into the water. It is therefore mainly a geological problem and not an industrial one.
+
+N: 41
+U: 10
+T: Ancient Indian education
+Q: In ancient Indian education, learners were trained in which of these occupations?
+A. Architecture
+B. Animal husbandry
+C. Agriculture
+D. Administration
+E. Dairy farming
+a) A, C and E only
+b) B, C and E only
+c) A, B, C and E only
+d) B, C, D and E only
+ANS: c
+EXP: The key counts the practical occupations (architecture, animal husbandry, agriculture and dairy farming) and leaves out administration. Options a and b each miss one of the practical fields.
+
+N: 42
+U: 10
+T: Kothari Commission
+Q: What did the Kothari Commission propose about language?
+a) Use of the mother tongue as the medium of instruction
+b) Use of Hindi as the medium of instruction
+c) Two-language formula
+d) Three-language formula
+ANS: d
+EXP: The Kothari Commission (1964-66) recommended a graded three-language formula, which the National Policy on Education of 1968 took up.
+
+N: 43
+U: 10
+T: NEP 2020, size of institutions
+Q: Under the National Education Policy 2020, all higher educational institutions will aim to have a student strength of ______ by 2040.
+a) 5000 or more
+b) 4000 or more
+c) 3000 or more
+d) 2500 or more
+ANS: c
+EXP: NEP 2020 wants every institution to become multidisciplinary by 2040, with student numbers preferably in the thousands. Its paragraph on institutional restructuring names 3,000 or more students as the aim.
+
+N: 44
+U: 10
+T: Universities and intellectual property
+Q: An assertion and a reason are given.
+Assertion (A): Universities and institutions of higher education are important foundations for the growth of any country.
+Reason (R): Intellectual property rights act as a shield against the misuse of inventions by third parties.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: b
+EXP: Both statements are true, but the legal protection of inventions does not explain why universities matter to a country's growth. They deal with two separate points.
+
+N: 45
+U: 10
+T: Vocational education, NSDC
+Q: In the field of vocational education, NSDC stands for
+a) National Skill Development Council
+b) National Skill Development Corporation
+c) National Skill Documentation Centre
+d) National Sector Development Corporation
+ANS: b
+EXP: The National Skill Development Corporation was set up in 2008 as a public-private partnership to fund and promote skill training. "Council" is the tempting slip.
+
+P: (Passage summarised in our own words.) Television is a cultural commodity in a capitalist economy, but that is only part of the story. It works in two linked economies. In the financial economy, where money circulates, a programme is made and sold to distributors. Once it is distributed, the programme stops being a mere product and becomes a producer: it produces an audience, which is sold to advertisers, so viewers are the new commodity. In the cultural economy, what circulates is meanings and pleasures. Here the audience refuses to be a commodity and becomes a producer, constantly making its own meanings and pleasures. The two economies do not work in the same way: viewing seems to be free, and how much people watch has no direct link with what they can pay.
+
+N: 46
+U: 3
+T: Passage: television as commodity
+Q: When television is considered as a product, it operates in a
+a) Deterministic cultural system
+b) Circulatory commercial system
+c) Audience power system
+d) Distributive pleasure system
+ANS: b
+EXP: As a product, television belongs to the financial economy, in which money circulates through sales to distributors and advertisers. Pleasure and audience power belong to the cultural economy.
+
+N: 47
+U: 3
+T: Passage: television as commodity
+Q: In distribution, television becomes
+a) A cultural commodity
+b) The producer of a new commodity
+c) A purveyor of textuality
+d) A source of theorisation
+ANS: b
+EXP: The passage says that the distributed programme turns from product into producer, and what it produces is an audience. Option a describes television in general, not the change that distribution brings.
+
+N: 48
+U: 3
+T: Passage: television as commodity
+Q: What are the ramifications of television as a commodity in the financial economy?
+a) Making huge profits
+b) Importance to distribution channels
+c) Audience for advertisers
+d) Enculturisation of the audience
+ANS: c
+EXP: In the financial economy the end result is an audience that can be sold to advertisers. The passage does not speak of the size of profits.
+
+N: 49
+U: 3
+T: Passage: television as commodity
+Q: How does viewing television in a cultural economy affect the audience?
+a) The audience takes on a new role
+b) The audience becomes a new commodity
+c) The audience cannot tell the financial economy from the cultural economy
+d) The audience restricts the circulation of meanings and pleasures
+ANS: a
+EXP: In the cultural economy viewers move from being a commodity to being producers of meanings and pleasures. Option b describes the financial economy and is the trap.
+
+N: 50
+U: 3
+T: Passage: television as commodity
+Q: What is unique about the television audience in a cultural economy?
+a) They are non-stop producers of meanings
+b) They cannot understand the finer points of the financial economy
+c) They do not pay for the content that they consume
+d) They can consume as much as they like, whatever they can afford
+ANS: a
+EXP: The passage gives the audience the role of constantly making meanings and pleasures. Free viewing without regard to what one can pay is mentioned too, but as a difference between the economies, not as the audience's special role.

@@ -1,0 +1,693 @@
+# id: net-2026-06-p1
+# title: UGC NET Paper 1, June 2026 (re-test)
+# exam: UGC NET
+# cycle: June 2026
+# short: June 2026
+# paper: 1
+# held: 9 September 2026, first shift
+# sort: 2026.06
+# key: Provisional answer key, as given with the paper by Vision JRF; NTA's final key may differ
+# source: https://visionjrf.com/previous-year-papers/p1-2026-09-09-m
+# complete: yes
+
+P: Runs made by five batters in 20 matches each of the T20 league WPL-2026. A dash means zero.
+|! Batter | Total runs in 20 matches | Highest score in a match | Matches with 100 or more runs | Matches with 50 to 99 runs | Matches with 0 runs |
+| A | 988 | 141 | 5 | 3 | 1 |
+| B | 752 | 130 | 1 | 8 | 2 |
+| C | 409 | 52 | - | 1 | 2 |
+| D | 653 | 94 | - | 4 | 1 |
+| E | 780 | 85 | - | 7 | - |
+
+N: 1
+U: 7
+T: Averages, table
+Q: M and N are the average runs per match of the two batters with the highest totals, leaving out the matches in which they scored 0. What is M - N?
+a) 11
+b) 7
+c) 5
+d) 13
+ANS: d
+EXP: The top two totals are A (988) and E (780). A has one zero, so M = 988/19 = 52; E has none, so N = 780/20 = 39. M - N = 13. B looks like the second batter because of the 100, but B's total is only 752.
+
+N: 2
+U: 7
+T: Averages, table
+Q: What is the average of batter C's runs if her zero-run matches and her highest-scoring match are left out?
+a) 21
+b) 22
+c) 19
+d) 17
+ANS: a
+EXP: Runs left: 409 - 52 = 357. Matches left: 20 - 2 - 1 = 17. 357/17 = 21. Option d is the number of matches, not the average.
+
+N: 3
+U: 7
+T: Totals, table
+Q: Taking all 20 matches together, by how much is the difference between the two highest totals less than the difference between the two lowest totals?
+a) 24
+b) 36
+c) 28
+d) 32
+ANS: b
+EXP: Two highest: 988 - 780 = 208. Two lowest: 653 - 409 = 244. 244 - 208 = 36.
+
+N: 4
+U: 7
+T: Counting from a table
+Q: P, Q, R, S and T are the numbers of matches in which batters A, B, C, D and E respectively scored from 1 to 49 runs. Which order is correct?
+a) P < Q < S < T < R
+b) T < Q < P < R < S
+c) S < Q < P < T < R
+d) Q < P < T < S < R
+ANS: d
+EXP: Subtract the matches with 100+, 50 to 99 and 0 from 20. A: 20 - 9 = 11; B: 20 - 11 = 9; C: 20 - 3 = 17; D: 20 - 5 = 15; E: 20 - 7 = 13. So Q (9) < P (11) < T (13) < S (15) < R (17).
+
+N: 5
+U: 7
+T: Averages, table
+Q: Batter B scored 402 runs in the 8 matches in which she made 50 to 99. What is her average per match if these 8 matches and her highest-scoring match are left out?
+a) 20
+b) 18
+c) 22
+d) 16
+ANS: a
+EXP: Runs left: 752 - 402 - 130 = 220. Matches left: 20 - 8 - 1 = 11. 220/11 = 20. The two zero-run matches stay in the count because the question does not remove them.
+
+P: end
+
+N: 6
+U: 1
+T: Bloom's taxonomy
+Q: What are the three domains of learning in Bloom's Taxonomy?
+a) Translation, Interpretation, Extrapolation
+b) Interpretation, Communication, Evaluation
+c) Affective, Psychomotor, Cognitive
+d) Learners, Content, Teaching Methods
+ANS: c
+EXP: Cognitive is about knowing, affective about feelings and values, and psychomotor about skills of the body. Option a lists the three parts of just one level, comprehension, inside the cognitive domain.
+
+N: 7
+U: 1
+T: Lesson plan, steps
+Q: What is the correct order of steps in a general lesson plan?
+A. Recapitulation
+B. Linking with previous knowledge
+C. Content selection
+D. Formulation of objectives
+E. Presentation
+a) E, C, B, A, D
+b) D, E, B, A, C
+c) D, C, B, E, A
+d) B, C, D, E, A
+ANS: c
+EXP: Objectives decide the content, the lesson opens by linking with what pupils already know, then the content is presented and finally summed up. Linking opens the classroom part, but planning (D and C) is done before it, so option d is wrong.
+
+N: 8
+U: 1
+T: Inclusive education, RPwD Act
+Q: Under the Rights of Persons with Disabilities (RPwD) Act 2016, inclusive education is a system in which
+A. disabled students are placed in separate classrooms.
+B. students with and without disabilities learn together.
+C. different curricula are prescribed for each group.
+D. teaching and learning are adapted to meet the needs of students with different disabilities.
+a) A, B and C only
+b) B and C only
+c) C and D only
+d) B and D only
+ANS: d
+EXP: The Act defines inclusive education by two ideas: learning together and adapting the teaching to the learner. Separate rooms and separate curricula (A and C) describe segregation, the opposite idea.
+
+N: 9
+U: 1
+T: Teaching aids, hardware
+Q: Which of these are simple hardware used by teachers in classroom instruction?
+A. Epidiascope
+B. Slide projector
+C. Teaching machine
+D. Television
+a) A and C only
+b) A and B only
+c) C and D only
+d) C and B only
+ANS: b
+EXP: The epidiascope (which shows both opaque pages and transparencies) and the slide projector are simple projecting tools. Teaching machines and television are classed as more complex hardware.
+
+N: 10
+U: 1
+T: Gagne, types of learning
+Q: Match the learning structure in List I with the teaching tactic in List II.
+| A. Signal learning | I. Provide opportunity for practice |
+| B. Chain learning | II. Make students see similarities and differences among stimuli |
+| C. Multiple discrimination learning | III. Ignore incorrect responses and reinforce correct ones |
+| D. Concept learning | IV. Ask students to give examples |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-I, C-II, D-IV
+c) A-I, B-II, C-III, D-IV
+d) A-II, B-III, C-IV, D-I
+ANS: b
+EXP: These are from Robert Gagne's eight types of learning, which rise from signal learning to problem solving. Discrimination means telling stimuli apart (II), a chain of actions needs practice (I), and a concept is checked by asking for examples (IV).
+
+N: 11
+U: 2
+T: Sampling
+Q: A researcher divided the subjects into two groups by gender and then picked members from each group for the sample. Which sampling method was used?
+a) Cluster
+b) Stratified
+c) Random
+d) Systematic
+ANS: b
+EXP: Dividing the population by a trait such as gender and drawing from every group is stratified sampling. In cluster sampling whole groups are picked and the rest are left out.
+
+N: 12
+U: 2
+T: Coefficient of variation
+Q: The standard deviation (S) and the mean of squares (MS) of the positive values of four populations are given. Work out the coefficient of variation (as a percentage) of each and arrange them in ascending order.
+A. S = 12, MS = 1044
+B. S = 9, MS = 981
+C. S = 20, MS = 2000
+D. S = 10, MS = 2600
+a) B, D, C, A
+b) D, B, A, C
+c) C, A, B, D
+d) D, C, A, B
+ANS: b
+EXP: Mean = square root of (MS - S squared), and CV = S/mean x 100. A: mean 30, CV 40%. B: mean 30, CV 30%. C: mean 40, CV 50%. D: mean 50, CV 20%. Ascending: D, B, A, C.
+
+N: 13
+U: 2
+T: Intelligence tests
+Q: Which aspects of intelligence are measured in an IQ test?
+A. Verbal
+B. Emotional
+C. Numerical
+D. Linguistic
+E. Spatial
+a) B, D and E only
+b) A and C only
+c) B, C and D only
+d) A, C and E only
+ANS: d
+EXP: Standard IQ tests check verbal, numerical and spatial reasoning. Emotional intelligence is a separate idea with its own tests, so every option with B is out.
+
+N: 14
+U: 2
+T: Positivism
+Q: Which of these are key features of the positivist approach to research?
+A. Reliance on qualitative techniques
+B. The hypothetico-deductive model
+C. Replicability
+D. Subjective analysis and interpretation
+a) B and C only
+b) C and D only
+c) A and D only
+d) A and B only
+ANS: a
+EXP: Positivism follows the natural sciences: state a hypothesis, test it with measurable data, and let others repeat the study. Qualitative techniques and subjective interpretation belong to the interpretivist approach.
+
+N: 15
+U: 2
+T: Research methods, types
+Q: Match the type of researcher in List I with the description in List II.
+| A. Ethnographic | I. Solves an immediate problem in a particular setting, often with others, such as improving classroom management |
+| B. Fundamental | II. Studies cultures and communities in their natural setting by living among them, often with qualitative methods |
+| C. Action | III. Collects and analyses numerical data to describe, predict or control variables |
+| D. Quantitative | IV. Mainly aims to test or build theories |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-I, C-II, D-III
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-I, C-IV, D-II
+ANS: c
+EXP: Ethnography is about culture, fundamental (basic) research about theory, action research about a problem here and now, and quantitative research about numbers. A-II alone points to the one correct option.
+
+N: 16
+U: 4
+T: Berlo
+Q: "Communication does not consist of the transmission of meaning." This view holds that only messages are transmitted and that meanings lie in the users of the message. Who said it?
+a) Denis McQuail
+b) Raymond Williams
+c) Berlo
+d) Harold D. Lasswell
+ANS: c
+EXP: David Berlo argued this in The Process of Communication (1960), and it is often shortened to "meanings are in people". He is also known for the SMCR model: Source, Message, Channel, Receiver.
+
+N: 17
+U: 4
+T: Communication models
+Q: What do we call a pictorial presentation that shows the structure of the communication process and how its elements are linked?
+a) Theory
+b) Press conference
+c) Model
+d) Propaganda
+ANS: c
+EXP: A model is a simplified picture of a process, often a diagram with boxes and arrows. A theory explains why something happens and need not be a picture.
+
+N: 18
+U: 4
+T: Communication models, order
+Q: Arrange these communication models from the earliest to the latest.
+A. Westley and Maclean
+B. Osgood
+C. Harold D. Lasswell
+D. George Gerbner
+E. Theodore M. Newcomb
+a) C, E, B, D, A
+b) A, B, C, D, E
+c) E, D, C, B, A
+d) D, B, A, C, E
+ANS: a
+EXP: Lasswell 1948, Newcomb 1953, Osgood 1954, Gerbner 1956, Westley and Maclean 1957. Lasswell first and Westley and Maclean last is the pattern to remember.
+
+N: 19
+U: 4
+T: Mass media, functions
+Q: According to Dominick's The Dynamics of Mass Communication (1990), which of these are main functions of the media?
+A. Surveillance
+B. Agriculture-based knowledge
+C. Interpretation
+D. Geo-climatic information
+E. Entertainment
+a) B and D only
+b) A, B and C only
+c) A, C and E only
+d) B, C and D only
+ANS: c
+EXP: Dominick lists surveillance, interpretation, linkage, transmission of values and entertainment. Farm knowledge and climate news are topics that the media may carry, not functions; both would come under surveillance.
+
+N: 20
+U: 4
+T: Communication theories, authors
+Q: Match the communication theory in List I with its originator in List II.
+| A. Cognitive dissonance | I. Denis McQuail |
+| B. Cultivation | II. Maxwell McCombs and Donald L. Shaw |
+| C. Agenda setting | III. George Gerbner |
+| D. Democratic-participant media | IV. L. A. Festinger |
+a) A-IV, B-III, C-II, D-I
+b) A-I, B-II, C-III, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: Festinger wrote on the discomfort of holding clashing beliefs, Gerbner on how heavy TV viewing shapes our picture of the world, and McCombs and Shaw on how the media tell us what to think about. McQuail added the democratic-participant theory to the older list of press theories.
+
+N: 21
+U: 5
+T: Percentages
+Q: In a college election between two candidates, one got 65% of the valid votes and 15% of the votes were invalid. If 18,000 votes were cast in all, how many valid votes did the other candidate get?
+a) 5355
+b) 5500
+c) 5300
+d) 5450
+ANS: a
+EXP: Valid votes = 85% of 18000 = 15300. The other candidate got 35% of them: 0.35 x 15300 = 5355.
+
+N: 22
+U: 5
+T: Averages
+Q: Which of these statements are correct?
+A. The average of the squares of the first seven natural numbers is 20.
+B. The average of the cubes of the first five natural numbers is 42.
+C. The average of the first n multiples of a number is the number x (n + 1).
+D. The average of the odd numbers 1, 3, 5, ..., 25 is 13.
+a) A, B and C only
+b) B, C and D only
+c) A, C and D only
+d) A and D only
+ANS: d
+EXP: A: 140/7 = 20, true. B: 225/5 = 45, not 42. C should be the number x (n + 1)/2. D: (1 + 25)/2 = 13, true.
+
+N: 23
+U: 5
+T: Areas, mensuration
+Q: Arrange these areas in descending order.
+A. Surface of a sphere of diameter 0.35 m
+B. Curved surface of a cylinder of length 1.0 m and radius 0.2 m
+C. A square of side 2.4 m
+D. A circular strip with inner radius 2.5 m and outer radius 3.5 m
+a) A, B, C, D
+b) C, D, B, A
+c) D, C, B, A
+d) B, A, D, C
+ANS: c
+EXP: A = 22/7 x 0.35 x 0.35 = 0.385 sq m. B = 2 x 22/7 x 0.2 x 1 = 1.26. C = 2.4 x 2.4 = 5.76. D = 22/7 x (12.25 - 6.25) = 18.86. So D, C, B, A.
+
+N: 24
+U: 5
+T: Coding and decoding
+Q: In a code, DEVELOPMENT is written as CFUFKPONDOS. How is REVOLUTION written in that code?
+a) QFUKPVJSNO
+b) QFKUPVJSNO
+c) QFUPKVSJNO
+d) QFPUKSVNJO
+ANS: c
+EXP: The letters move by -1 and +1 in turn: D to C, E to F, V to U, E to F and so on. REVOLUTION becomes R-Q, E-F, V-U, O-P, L-K, U-V, T-S, I-J, O-N, N-O, that is QFUPKVSJNO.
+
+N: 25
+U: 5
+T: Number series
+Q: Which number comes next in the series 1, 3/2, 2, 5/2, 3, 7/2, ?
+a) 5
+b) 6
+c) 7
+d) 4
+ANS: d
+EXP: Each term is 1/2 more than the one before it: 7/2 + 1/2 = 4. It is easy to see if you write every term with the denominator 2: 2/2, 3/2, 4/2, 5/2, 6/2, 7/2, 8/2.
+
+N: 26
+U: 6
+T: Nyaya and Aristotelian syllogism
+Q: Which of these statements are true?
+A. The Aristotelian syllogism is deductive and formal.
+B. The Nyāya syllogism is deductive-inductive.
+C. Nyāya philosophy regards deduction and induction as separate processes.
+D. Aristotelian logic has five propositions.
+a) A and B only
+b) B and C only
+c) A and C only
+d) B and D only
+ANS: a
+EXP: The Nyāya syllogism joins a general rule with an actual example, so deduction and induction work together in it; this makes C false. D mixes up the two: the Nyāya syllogism has five members, while Aristotle's has three propositions.
+
+N: 27
+U: 6
+T: Fallacies of relevance
+Q: In which of these fallacies are the premises simply not relevant to the conclusion?
+A. Ad hominem
+B. False cause
+C. Hasty generalisation
+D. Red herring
+a) A and D only
+b) B and C only
+c) A and C only
+d) B and D only
+ANS: a
+EXP: Attacking the person and changing the subject are fallacies of relevance. False cause and hasty generalisation have premises that are relevant but too weak to support the conclusion (weak induction).
+
+N: 28
+U: 6
+T: Hetvabhasa, fallacies
+Q: Match the fallacy in List I with the reason in List II.
+| A. Sādhāraṇa | I. The middle term is non-exclusive |
+| B. Svarūpāsiddha | II. The middle term is too wide |
+| C. Asādhāraṇa | III. The minor term is not real |
+| D. Anupasaṃhārī | IV. The middle term is too narrow |
+a) A-II, B-III, C-IV, D-I
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-III, B-II, C-I, D-IV
+ANS: a
+EXP: Sādhāraṇa means "common", so the middle is too wide; asādhāraṇa means "uncommon", so it is too narrow; anupasaṃhārī leaves nothing outside to compare with. For svarūpāsiddha most books say that the middle term is not found in the minor term; "minor term not real" is their gloss for āśrayāsiddha, but here it is the only match left.
+
+N: 29
+U: 6
+T: Fallacies, formal
+Q: Which fallacy is involved in this argument? "All household pets are animals. No unicorns are animals. Therefore, some unicorns are not household pets."
+a) Illicit minor
+b) Existential fallacy
+c) Exclusive premises
+d) Four terms
+ANS: b
+EXP: Both premises are universal and do not claim that unicorns exist, but the conclusion with "some" does. Drawing a particular conclusion from two universal premises is the existential fallacy. Exclusive premises would need two negative premises, and here only one is negative.
+
+N: 30
+U: 6
+T: Necessary and sufficient conditions
+Q: Which of these statements are true?
+A. A necessary condition is one in whose absence the event cannot occur.
+B. A sufficient condition is one in whose presence the event must occur.
+C. A necessary condition is one in whose presence the event must occur.
+D. A sufficient condition is one in whose absence the event cannot occur.
+a) B and C only
+b) B only
+c) C and D only
+d) A and B only
+ANS: d
+EXP: Oxygen is necessary for fire: without it there is no fire, but oxygen alone does not start one. A sufficient condition is enough by itself to bring about the event. C and D simply swap the two definitions.
+
+N: 31
+U: 8
+T: Seymour Cray, supercomputers
+Q: Seymour Cray is called the "Father of supercomputing" because he
+a) designed the first commercial microprocessor (Intel 4004) in 1971
+b) developed the first electronic, general-purpose digital computer (ENIAC) in 1945
+c) invented the basic technologies that let us navigate the Internet today
+d) designed a series of machines that remained the fastest in the world for over three decades, roughly 1964 to 1996
+ANS: d
+EXP: Cray designed the CDC 6600 (1964) and later the Cray-1 and its successors. ENIAC was the work of Eckert and Mauchly, the Intel 4004 came from Intel's own team, and the Web was invented by Tim Berners-Lee.
+
+N: 32
+U: 8
+T: Computer hardware
+Q: Which statements about computers are true?
+A. CPU stands for Computer Processing Unit, and the Control Unit is a part of the CPU.
+B. A Solid State Drive (SSD) is fast storage that uses flash memory and has no moving parts.
+C. A Hard Disk Drive (HDD) stores and retrieves data using spinning disks.
+D. A touch screen works as both an input and an output device.
+a) B, C and D only
+b) A, C and D only
+c) A and B only
+d) A, B, C and D
+ANS: a
+EXP: A is half right, which makes it false: the Control Unit is part of the CPU, but CPU stands for Central Processing Unit. The other three are correct.
+
+N: 33
+U: 8
+T: Digital platforms
+Q: Choose the order of platforms (A to D) that fits the actions I to IV.
+I. Attending a live department meeting and sharing my screen
+II. Writing a 1000-word tutorial on baking bread
+III. Updating my work experience to attract recruiters
+IV. Posting a 200-character thought on a trending news story
+Platforms: A. Twitter (X); B. Blog; C. MS-Teams; D. LinkedIn
+a) C, B, D, A
+b) D, C, A, B
+c) A, D, B, C
+d) B, A, C, D
+ANS: a
+EXP: Meetings with screen sharing need MS-Teams, a long article suits a blog, a job profile belongs on LinkedIn and a very short post on Twitter (X).
+
+N: 34
+U: 8
+T: ICT acronyms
+Q: Which acronyms are matched with their correct expansion?
+A. OCR: Optical Character Recognition
+B. GPS: Global Positioning Sensor
+C. GUI: Graphical User Interface
+D. RAM: Rapid Access Memory
+a) A, B and C only
+b) B, C and D only
+c) B and D only
+d) A and C only
+ANS: d
+EXP: GPS is Global Positioning System and RAM is Random Access Memory. In such questions one word is changed, so read every word of the expansion.
+
+N: 35
+U: 8
+T: Hardware and software
+Q: Match the item in List I with the description in List II.
+| A. CPU | I. System software |
+| B. Windows-11 | II. Brain of the computer |
+| C. Safari | III. Network traffic device |
+| D. Router | IV. Web browser |
+a) A-III, B-IV, C-II, D-I
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-II, C-III, D-I
+d) A-II, B-III, C-I, D-IV
+ANS: b
+EXP: The CPU carries out instructions, Windows 11 is an operating system (system software), Safari is Apple's web browser and a router directs data between networks.
+
+N: 36
+U: 9
+T: Millennium Development Goals
+Q: By how much did Millennium Development Goal 4 aim to reduce the under-five child mortality rate?
+a) 75%
+b) 50%
+c) 1/3
+d) 2/3
+ANS: d
+EXP: MDG 4 aimed to cut under-five deaths by two-thirds between 1990 and 2015. The 75% in option a tempts because MDG 5 aimed to cut maternal deaths by three-quarters.
+
+N: 37
+U: 9
+T: Greenhouse gases
+Q: Arrange these greenhouse gases in ascending order of their relative contribution to the rise in atmospheric temperature.
+A. Carbon dioxide
+B. Chlorofluorocarbons
+C. Methane
+D. Nitrous oxide
+a) B, D, C, A
+b) D, B, C, A
+c) D, C, B, A
+d) C, D, B, A
+ANS: b
+EXP: Textbooks usually give nitrous oxide about 6%, CFCs about 14%, methane about 20% and carbon dioxide about 60%. This is the total share; molecule for molecule, CFCs trap far more heat than carbon dioxide.
+
+N: 38
+U: 9
+T: pH values
+Q: Arrange these substances in increasing order of pH.
+A. Seawater
+B. Human blood
+C. Lemon juice
+D. Milk
+a) D, C, A, B
+b) C, D, B, A
+c) A, D, B, C
+d) A, B, D, C
+ANS: b
+EXP: Lemon juice is strongly acidic (about 2), milk slightly acidic (about 6.6), blood slightly alkaline (about 7.4) and seawater a little more so (about 8.1). A lower pH means more acidic.
+
+N: 39
+U: 9
+T: Biodiversity conservation
+Q: Which of these are not methods of in-situ conservation of biodiversity?
+A. Zoo
+B. National park
+C. Botanical garden
+D. Seed bank
+E. Wildlife sanctuary
+a) A, C and E only
+b) B, C and E only
+c) B and D only
+d) A, C and D only
+ANS: d
+EXP: In-situ means "in its own place", as in national parks and wildlife sanctuaries. Zoos, botanical gardens and seed banks keep species away from their natural home, which is ex-situ conservation.
+
+N: 40
+U: 9
+T: Diseases and vectors
+Q: Match the disease in List I with its vector in List II.
+| A. Malaria | I. Phlebotomus argentipes |
+| B. Dengue | II. Female Anopheles mosquito |
+| C. Encephalitis | III. Aedes aegypti |
+| D. Kala-azar | IV. Culex |
+a) A-II, B-IV, C-I, D-III
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-II, C-IV, D-I
+d) A-III, B-I, C-IV, D-II
+ANS: b
+EXP: Anopheles carries malaria, Aedes carries dengue, Culex carries Japanese encephalitis, and the sandfly Phlebotomus argentipes carries kala-azar. Kala-azar is the odd one because its vector is not a mosquito.
+
+N: 41
+U: 10
+T: Right to Education Act
+Q: Before NEP 2020, which Act gave the legal basis for achieving universal elementary education?
+a) Right to Education Act (2003)
+b) Right of Children to Free and Compulsory Education Act (2009)
+c) Right of Children to Compulsory Education Act (2000)
+d) Right of all Indians to Free and Compulsory Education Act (2010)
+ANS: b
+EXP: The RTE Act was passed in 2009 and came into force on 1 April 2010; it covers children from 6 to 14 years and gives effect to Article 21A. Option d uses the year it came into force to tempt you, but the title is wrong.
+
+N: 42
+U: 10
+T: Institutes of National Importance
+Q: What is an institute called if it "serves as a pivotal player in developing highly skilled personnel within the specified region"?
+a) Public University
+b) Private Aided Institution
+c) Deemed University
+d) Institute of National Importance
+ANS: d
+EXP: This is the usual description of an Institute of National Importance, a status given by an Act of Parliament to bodies such as the IITs, AIIMS and NITs. A deemed university gets its status from the Central Government on the advice of the UGC, under Section 3 of the UGC Act.
+
+N: 43
+U: 10
+T: NEP 2020, school stages
+Q: Match the stage of school education under NEP 2020 in List I with the age group in List II.
+| A. Secondary | I. 3-8 years |
+| B. Middle | II. 8-11 years |
+| C. Preparatory | III. 14-18 years |
+| D. Foundational | IV. 11-14 years |
+a) A-I, B-II, C-III, D-IV
+b) A-IV, B-III, C-II, D-I
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: This is the 5+3+3+4 design: Foundational 3-8, Preparatory 8-11, Middle 11-14 and Secondary 14-18. The age groups add up to 15 years of schooling, from age 3 to 18.
+
+N: 44
+U: 10
+T: Pre-colonial higher education
+Q: In which languages was higher education given in pre-colonial India?
+A. Arabic
+B. Punjabi
+C. Persian
+D. Hindi
+E. Sanskrit
+a) A, B and C only
+b) B, C and D only
+c) A, C and E only
+d) B, D and E only
+ANS: c
+EXP: Sanskrit was the language of the tols and pathshalas of higher learning, and Arabic and Persian were used in the madrasas. Regional languages such as Punjabi and Hindi were used in elementary schools.
+
+N: 45
+U: 10
+T: NEP 2020, autonomous colleges
+Q: According to NEP 2020, an Autonomous Degree-granting College is an institution that
+A. grants undergraduate degrees.
+B. is co-educational.
+C. has a good canteen.
+D. is mainly focused on undergraduate teaching.
+E. is smaller than a typical university.
+a) B, C and D only
+b) A, B and E only
+c) A, D and E only
+d) C, D and E only
+ANS: c
+EXP: NEP 2020 describes it as a large multidisciplinary institution that grants undergraduate degrees, focuses mainly on undergraduate teaching and is generally smaller than a university. Being co-educational or having a canteen is no part of the definition.
+
+P: (Passage summarised in our own words.) Perception feels direct, immediate and effortless, as if no work went on in the brain. It seems all the simpler because we believe that our perceptions are always correct: we rarely mistake a face or a voice, and others usually perceive what we do. In fact our perceptual world is built by great numbers of neurons doing complex work that we cannot see. Three facts show this. Much of the cerebral cortex, the most highly developed part of the brain, serves perception, and vision alone takes up more than half of its neurons. No general-purpose computer yet matches the perceptual skill of even an infant. And injury or disease of the brain damages perception in a few people.
+
+N: 46
+U: 3
+T: Passage: perception and the brain
+Q: On the surface, perception seems to be simple by nature because it is
+a) always complex
+b) always rapid
+c) always incorrect
+d) always accurate
+ANS: d
+EXP: The passage says that our belief in the constant accuracy of our perceptions makes them seem simple. Option b tempts because perception feels immediate, but "always accurate" is the reason the passage stresses; option a is the hidden truth, not the surface view.
+
+N: 47
+U: 3
+T: Passage: perception and the brain
+Q: The highly developed structure of the brain is called the
+a) neuron
+b) cerebral cortex
+c) vision
+d) perceptual proficiency
+ANS: b
+EXP: The passage names the cerebral cortex as the brain's most highly developed structure. Neurons are the single nerve cells of which it is made.
+
+N: 48
+U: 3
+T: Passage: perception and the brain
+Q: More than fifty percent of the neurons in the cortex are dedicated to
+a) emotions
+b) injury
+c) perception
+d) vision
+ANS: d
+EXP: Vision alone takes more than half of the neurons in the cortex. Option c is close, but the figure in the passage is given for vision, which is one part of perception.
+
+N: 49
+U: 3
+T: Passage: perception and the brain
+Q: Some persons have deficits in perception because of
+a) computers
+b) nutrition
+c) cultural background
+d) brain damage
+ANS: d
+EXP: The third fact in the passage is that injury or disease of the brain harms perception in a small number of people.
+
+N: 50
+U: 3
+T: Passage: perception and the brain
+Q: According to the passage, general-purpose computer systems do not have
+a) perceptual proficiency
+b) power to think
+c) any feelings
+d) vision
+ANS: a
+EXP: The passage compares computers with infants only in perceptual skill. It says nothing about thinking or feelings, so options b and c bring in outside ideas, however true they may seem.

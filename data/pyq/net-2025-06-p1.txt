@@ -1,0 +1,685 @@
+# id: net-2025-06-p1
+# title: UGC NET Paper 1, June 2025
+# exam: UGC NET
+# cycle: June 2025
+# short: June 2025
+# paper: 1
+# held: 27 June 2025, second shift
+# sort: 2025.06
+# key: Answer key given with the paper by Vision JRF, with the later changes shown in the key shared by humanperitus.in (question 21 dropped, two answers for question 47)
+# source: https://visionjrf.com/previous-year-papers/p1-2025-06-27-e
+# complete: yes
+
+// Second source: https://humanperitus.in/wp-content/uploads/2025/09/27-June-2025-Evening-Shift-Paper-1-Question-Paper.pdf
+// Its key (same address, ...-Answer-Key.pdf) counts the Mark I question as number 40, so its numbers 41 to 50 are our 40 to 49.
+// That key prints 1 for the Paris Agreement question (our 40); we keep the Vision JRF answer, 12 December 2015, which is the true date.
+
+P: Number of books sold by four shops.
+|! Shop | Hardbound | Paperback |
+| A | 3500 | 2000 |
+| B | 3900 | 5200 |
+| C | 4400 | 5500 |
+| D | 5500 | 6600 |
+
+N: 1
+U: 7
+T: Percentages, table
+Q: The total books (hardbound and paperback) sold by the shop with the highest sales is what percent higher than the total sold by the shop with the lowest sales?
+a) 50%
+b) 60%
+c) 120%
+d) 150%
+ANS: c
+EXP: Totals: A 5500, B 9100, C 9900, D 12100. (12100 - 5500)/5500 x 100 = 120%. The lowest shop, A, is the base because D is compared with it.
+
+N: 2
+U: 7
+T: Percentages, table
+Q: The hardbound books sold by shop A are about what percent less than the paperback books sold by shop C?
+a) 32
+b) 36
+c) 38
+d) 42
+ANS: b
+EXP: (5500 - 3500)/5500 x 100 = 36.4%, about 36%. Dividing by 3500 instead would give 57%, which is not even in the options.
+
+N: 3
+U: 7
+T: Ratio, table
+Q: What is the ratio of the hardbound books sold by shops C and D together to the paperback books sold by shop D?
+a) 2 : 1
+b) 5 : 4
+c) 3 : 2
+d) 9 : 7
+ANS: c
+EXP: 4400 + 5500 = 9900, and 9900 : 6600 = 3 : 2.
+
+N: 4
+U: 7
+T: Ratio, table
+Q: What is the ratio of the total sales of shops A and C together to the total sales of shops B and D together?
+a) 77 : 106
+b) 73 : 102
+c) 17 : 33
+d) 21 : 27
+ANS: a
+EXP: A + C = 5500 + 9900 = 15400 and B + D = 9100 + 12100 = 21200. Dividing both by 200 gives 77 : 106.
+
+N: 5
+U: 7
+T: Averages, table
+Q: What is the difference between the average number of hardbound books sold by shops A, B and D and the average number of paperback books sold by shops C and D?
+a) 267
+b) 400
+c) 1570
+d) 1750
+ANS: d
+EXP: (3500 + 3900 + 5500)/3 = 4300 and (5500 + 6600)/2 = 6050. The difference is 1750. Options c and d have the same digits, so read them carefully.
+
+P: end
+
+N: 6
+U: 2
+T: Research, nature
+Q: Which statement about research is false?
+a) Both inductive and deductive reasoning are used in the research process.
+b) The research process gives verifiable findings.
+c) Research is done to find answers to meaningful questions scientifically.
+d) Research necessarily improves the way the area in which it is done functions.
+ANS: d
+EXP: Research may lead to improvement, but it does not have to: basic research adds knowledge without changing practice at once. The word "necessarily" is what makes the statement false.
+
+N: 7
+U: 2
+T: Research problem, steps
+Q: Choose the correct order of steps for finalising a research problem.
+A. Defining the research problem
+B. Selecting the area of research
+C. Finding the research gap
+D. Studying reference material and reports of earlier research
+E. Identifying a research problem
+a) B, C, D, A, E
+b) D, B, C, E, A
+c) B, D, C, E, A
+d) D, B, A, C, E
+ANS: c
+EXP: You choose an area, read what has been done in it, see the gap, pick a problem from that gap and then define it exactly. The gap can only be seen after reading, so D must come before C.
+
+N: 8
+U: 2
+T: Research, characteristics
+Q: Which of these are characteristics of research?
+A. It always aims to develop a new theory.
+B. It has a scientific process.
+C. Logical reasoning is used in making decisions during research.
+D. A hypothesis is tested in every kind of research.
+E. It collects and analyses evidence to reach findings.
+a) B, C and D only
+b) A, B and C only
+c) B, C and E only
+d) C, D and E only
+ANS: c
+EXP: A and D are too strong. Applied and action research solve problems without a new theory, and historical, descriptive or exploratory work can go ahead without testing a hypothesis.
+
+N: 9
+U: 2
+T: Correlation, Pearson
+Q: In which conditions can Karl Pearson's coefficient of correlation be calculated?
+A. The means of both variables are equal.
+B. One variable is on an interval scale and the other on an ordinal scale.
+C. There is a linear relationship between the two variables.
+D. Data for both variables are on an interval or ratio scale.
+E. The direction of the relationship between the variables is known.
+a) C and D only
+b) C, D and E only
+c) B, D and E only
+d) A, C and E only
+ANS: a
+EXP: Pearson's r needs interval or ratio data and a straight-line relationship. The direction need not be known beforehand, since the sign of r tells it, and for ordinal data Spearman's rank correlation is used instead.
+
+N: 10
+U: 2
+T: Research methods, types
+Q: Match the research situation in List I with the method in List II.
+| A. The researcher goes on collecting and analysing data until satisfactory findings emerge | I. Survey |
+| B. Study of how students' emotional maturity changes with time | II. Experimental |
+| C. Study of the effect of one variable on another in a controlled situation | III. Developmental |
+| D. Study of social problems faced by working women | IV. Grounded theory |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-IV, B-III, C-II, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: c
+EXP: Collecting and analysing side by side until nothing new appears (saturation) is the mark of grounded theory. Change over time is developmental research, control of variables means experiment, and a wide social problem calls for a survey.
+
+N: 11
+U: 10
+T: UGC Act
+Q: Under which section of the UGC Act were the Inter-University Centres (IUCs) established?
+a) 12(ccc)
+b) 12(B)
+c) 12(a)
+d) 12(h)
+ANS: a
+EXP: Section 12(ccc) lets the UGC set up institutions that provide common facilities and services to a group of universities, such as the accelerator centre in New Delhi (IUAC). Section 12B is the well-known distractor: it is about which universities are fit to receive central grants.
+
+N: 12
+U: 10
+T: Rigveda
+Q: The Rigveda comprises how many hymns?
+a) 1028
+b) 10600
+c) 1064
+d) 11300
+ANS: a
+EXP: The Rigveda has 1028 hymns (suktas) arranged in ten books (mandalas). The figure of about 10,600 is close to the number of its verses, so it is the trap.
+
+N: 13
+U: 10
+T: Digital initiatives, order
+Q: Arrange these digital initiatives in the order in which they were established.
+A. National Digital Library (NDL)
+B. Shodhganga
+C. Academic Bank of Credit (ABC)
+D. Diksha
+a) C, D, B, A
+b) D, B, C, A
+c) B, D, A, C
+d) B, C, A, D
+ANS: c
+EXP: Shodhganga, the store of Indian theses run by INFLIBNET, is the oldest. Diksha was launched in 2017, the National Digital Library was dedicated to the nation in 2018, and the Academic Bank of Credit followed NEP 2020, in 2021.
+
+N: 14
+U: 10
+T: NPE 1986
+Q: Which of these were major thrusts of the National Policy on Education (NPE), 1986?
+A. State-level planning and coordination through a state council for higher education
+B. Expansion of open universities and distance education
+C. Establishment of the National Assessment Centre, PARAKH
+D. Autonomous status for selected colleges
+E. Two Multidisciplinary Education and Research Universities (MERUs) in each state
+a) A, C and D only
+b) C, D and E only
+c) A, B and D only
+d) B, C, D and E only
+ANS: c
+EXP: PARAKH and MERUs belong to NEP 2020, so every option with C or E is out. The 1986 policy pushed state councils of higher education, open learning (IGNOU had just begun in 1985) and autonomous colleges.
+
+N: 15
+U: 10
+T: Institutes of National Importance, Acts
+Q: Match the Act in List I with the year it was enacted in List II.
+| A. National Institute of Technology Act | I. 2017 |
+| B. Indian Institute of Management Act | II. 1961 |
+| C. Indian Institutes of Information Technology Act | III. 2007 |
+| D. Institutes of Technology Act | IV. 2014 |
+a) A-III, B-I, C-IV, D-II
+b) A-II, B-III, C-IV, D-I
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-IV, C-I, D-III
+ANS: a
+EXP: IITs 1961, NITs 2007, IIITs 2014, IIMs 2017. The IITs came under their Act first and the IIMs last, and these two facts alone settle the option.
+
+N: 16
+U: 8
+T: ARPANET
+Q: What is the full form of ARPANET?
+a) Advanced Research Project Agency Network
+b) Advanced Resource Project Agency Network
+c) Applied Research Project Agency Network
+d) American Research Project Agency Network
+ANS: a
+EXP: ARPANET (Advanced Research Projects Agency Network) was funded by the US Department of Defense and began in 1969. It was the forerunner of the Internet.
+
+N: 17
+U: 4
+T: Communication process
+Q: Which of these is not an element of the communication process cycle?
+a) Channel
+b) Receiver
+c) Sender
+d) Time
+ANS: d
+EXP: The usual elements are sender, message, channel, receiver, feedback and noise. Time affects communication, but it is not counted as an element of the cycle.
+
+N: 18
+U: 4
+T: Listening, steps
+Q: Arrange the steps of the model of listening in sequence.
+A. Interpreting
+B. Responding
+C. Remembering
+D. Hearing
+E. Understanding
+a) E, C, A, B, D
+b) D, E, C, A, B
+c) D, A, B, C, E
+d) A, B, D, E, C
+ANS: b
+EXP: The order follows Judi Brownell's HURIER model: Hearing, Understanding, Remembering, Interpreting, Evaluating, Responding. Hearing must come first and responding last.
+
+N: 19
+U: 4
+T: Communication media, selection
+Q: Which factors should be kept in mind when selecting a medium of communication?
+A. There is no need to think about the receiver
+B. Reliability
+C. It should be costly
+D. Confidentiality
+E. Availability
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) B, D and E only
+ANS: d
+EXP: A good medium is reliable, available and safe for private matter. A is the opposite of good practice because the receiver comes first, and cost should be reasonable, not high.
+
+N: 20
+U: 4
+T: Communication barriers
+Q: Match the situation in List I with the type of barrier in List II.
+| A. The receiver cannot see the source because of geographical distance | I. Technical barriers |
+| B. Individual differences, motivation, attitude, anxiety and prejudice among people | II. Linguistic barriers |
+| C. Faulty expression, poor translation, ambiguous words | III. Psychological barriers |
+| D. Poor audio and video signals, so that the message may not reach the target group | IV. Physical barriers |
+a) A-IV, B-III, C-II, D-I
+b) A-IV, B-I, C-III, D-II
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-II, C-I, D-IV
+ANS: a
+EXP: Distance is physical, states of mind are psychological, faults of wording are linguistic and poor signals are technical. Fix C-II and D-I first; only one option has both.
+
+N: 21
+U: 5
+T: Series, sum of squares
+Q: What is the sum of the first 15 terms of the series: square of 2, square of 3, square of 4, square of 5, ...?
+a) 1261
+b) 1240
+c) 1239
+d) 1495
+ANS: x
+EXP: This question is marked as dropped in the later key. The working is still useful: the terms run from 2 squared to 16 squared, so the sum is 16 x 17 x 33 / 6 - 1 = 1496 - 1 = 1495, which was option d in the earlier key. Option b, 1240, is the sum from 1 squared to 15 squared.
+
+N: 22
+U: 5
+T: Compound interest
+Q: Rs. 10,000 is invested for two and a half years at 8% interest compounded annually. What is the amount on maturity?
+a) Rs. 12520.50
+b) Rs. 12024.62
+c) Rs. 12130.56
+d) Rs. 11664.48
+ANS: c
+EXP: After two years: 10000 x 1.08 x 1.08 = 11664. For the last half year the rate is 4%, so 11664 x 1.04 = 12130.56. Option d is close to the two-year amount, for those who forget the half year.
+
+N: 23
+U: 5
+T: Areas, mensuration
+Q: Arrange these areas in descending order.
+A. Curved surface area of a cylindrical wire of radius 1.0 mm and length 3.5 cm
+B. Surface area of a spherical ball of radius 3.5 mm
+C. Area of a rhombus with diagonals 1.5 cm and 1.8 cm
+D. Area of a circle of diameter 7.0 mm
+a) D, B, C, A
+b) A, B, C, D
+c) B, A, C, D
+d) C, A, B, D
+ANS: b
+EXP: In square cm: A = 2 x 22/7 x 0.1 x 3.5 = 2.2; B = 4 x 22/7 x 0.35 x 0.35 = 1.54; C = 1.5 x 1.8 / 2 = 1.35; D = 22/7 x 0.35 x 0.35 = 0.385. Change every length to cm before you compare.
+
+N: 24
+U: 5
+T: Numerical statements
+Q: Which of these statements are correct?
+A. If 2 to the power x = 256 divided by the square root of 2, then x = 15/2.
+B. One-third of 50% of 150 is greater than the square root of 576.
+C. A student who is 5th from the top in a merit list of 20 students is 15th from the bottom.
+D. In a class of 30 students, the average weight of 20 students is 45 kg and that of the rest is 40 kg, so the class average is 42.5 kg.
+a) A, B and C only
+b) B, C and D only
+c) A, B and D only
+d) A and B only
+ANS: d
+EXP: A: 256 is 2 to the power 8, so x = 8 - 1/2 = 15/2. B: one-third of 75 is 25, and 25 is more than 24. C is wrong because the place from the bottom is 20 - 5 + 1 = 16; D is wrong because the average is (900 + 400)/30 = 43.33 kg.
+
+N: 25
+U: 5
+T: Fractions
+Q: Match the problem in List I with its answer in List II.
+| A. When the numerator of a fraction is raised by 25% and its denominator by 50%, it becomes 5/3. The original fraction | I. 1/10 |
+| B. 4 1/3 - 3 1/2 | II. 2/5 |
+| C. The fraction equal to 40% | III. 5/6 |
+| D. 0.064 divided by (3.25 x 3.20 - 3.20 x 3.05) | IV. 2 |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-II, C-IV, D-I
+c) A-IV, B-III, C-I, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: d
+EXP: A: 5/3 x 1.5/1.25 = 2. B: 13/3 - 7/2 = 5/6. C: 40/100 = 2/5. D: 3.20 x (3.25 - 3.05) = 0.64, and 0.064/0.64 = 1/10. Start with C, the easiest, and only one option is left.
+
+N: 26
+U: 6
+T: Vyapti
+Q: What does vyāpti mean in Indian logic?
+a) Logical contradiction
+b) Direct perception
+c) Invariable concomitance
+d) Verbal testimony
+ANS: c
+EXP: Vyāpti is the unfailing connection between the reason and what is to be proved, as smoke always goes with fire. It is the base of inference (anumana). Direct perception is pratyaksha and verbal testimony is shabda.
+
+N: 27
+U: 6
+T: Categorical proposition
+Q: In a categorical proposition, what connects the subject and the predicate?
+a) A question
+b) A fallacy
+c) A copula
+d) A mood
+ANS: c
+EXP: The copula is a form of the verb "to be" (is, are, is not) that joins the subject term to the predicate term. Mood belongs to a whole syllogism: it is the set of its three proposition types, such as AAA.
+
+N: 28
+U: 6
+T: Deductive argument, evaluation
+Q: Arrange the steps for evaluating a deductive argument in order.
+A. Assess the truth of the premises
+B. Identify the premises and the conclusion
+C. Test the logical structure
+D. Determine soundness
+a) A, B, C, D
+b) A, C, B, D
+c) B, C, A, D
+d) D, B, A, C
+ANS: c
+EXP: First find the parts, then check validity (structure), then check whether the premises are true. Soundness comes last because a sound argument is one that is valid and also has true premises.
+
+N: 29
+U: 6
+T: Fallacies of relevance
+Q: Which of these are fallacies of relevance?
+A. Ad hominem
+B. False cause
+C. Straw man
+D. Red herring
+a) A and D only
+b) B and C only
+c) A, C and D only
+d) A, B and C only
+ANS: c
+EXP: Attacking the person, attacking a distorted version of the view and changing the subject all bring in matter that has no bearing on the conclusion. False cause is grouped with fallacies of weak induction, because the premises are relevant but do not give enough support.
+
+N: 30
+U: 6
+T: Hetvabhasa, fallacies
+Q: Match the fallacy in List I with its meaning in List II.
+| A. Asiddha | I. Irrelevant middle term |
+| B. Badhita | II. Unproven middle term |
+| C. Viruddha | III. Contrary middle term |
+| D. Savyabhichara | IV. Contradicted middle term |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-IV, C-III, D-I
+c) A-II, B-III, C-I, D-IV
+d) A-III, B-IV, C-II, D-I
+ANS: b
+EXP: Asiddha means "not established", viruddha "opposed" (it proves the contrary) and badhita "set aside" by a stronger source of knowledge. Savyabhichara is the irregular or inconclusive middle, called "irrelevant" in this list.
+
+N: 31
+U: 1
+T: Dewey, reflection
+Q: To get the educational value of an experience, one must extract its net meaning through
+a) reflections
+b) communication
+c) consequences
+d) decisions
+ANS: a
+EXP: The idea is John Dewey's: in Experience and Education he says that to reflect is to look back over what has been done and draw out its net meaning. An experience teaches only when it is thought about, not just undergone.
+
+N: 32
+U: 1
+T: Constructivism
+Q: The study of how the mind creates knowledge has led to what is now called the ____ view of education.
+a) pragmatic
+b) idealistic
+c) metacognitive
+d) constructive
+ANS: d
+EXP: Constructivism holds that learners build knowledge actively from what they already know; Piaget and Vygotsky are its best-known names. Metacognition is narrower: it means thinking about and controlling one's own thinking.
+
+N: 33
+U: 1
+T: Teaching innovations, order
+Q: Arrange these in the order in which they were introduced, in increasing order of the age of the students.
+A. Taxonomy of Educational Objectives
+B. Team Teaching
+C. Personalised System of Instruction
+D. Concept of the interaction model of teaching
+a) A, D, B, C
+b) B, A, D, C
+c) C, A, D, B
+d) C, D, A, B
+ANS: b
+EXP: Team teaching is usually dated to about 1955 in the USA, Bloom's taxonomy to 1956, Flanders's work on classroom interaction to about 1960 and Keller's Personalised System of Instruction to the later 1960s. The words about the age of students seem to be a slip in the paper; the key fits the dates.
+
+N: 34
+U: 1
+T: Bilingualism, myths
+Q: Which combinations are right?
+A. Learning a second language takes little time and effort: Myth
+B. All bilinguals easily maintain both languages: True
+C. Learning a second language takes little time and effort: True
+D. All bilinguals easily maintain both languages: Myth
+a) A and D only
+b) B and C only
+c) A and B only
+d) C and D only
+ANS: a
+EXP: Both statements are myths. Real command of a second language takes years, and a language that is not used gets weaker, so keeping both alive needs effort.
+
+N: 35
+U: 1
+T: Teaching technology
+Q: Match the feature in List I with the kind of technology in List II.
+| A. Goals are decided in the context of the needs of a nation | I. Modern teaching technology |
+| B. Feedback is obtained at the local level | II. Traditional teaching technology |
+| C. Team teaching | III. Instructional technology |
+| D. The time to complete a task is the same for all students | IV. Educational technology |
+a) A-IV, B-II, C-I, D-III
+b) A-IV, B-III, C-I, D-II
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-I, C-IV, D-II
+ANS: b
+EXP: Educational technology is the widest term and works at the level of national goals, while instructional technology works at the level of the lesson, where feedback is local. A fixed time for everyone marks traditional teaching, and team teaching is a modern practice.
+
+N: 36
+U: 8
+T: IP address
+Q: An IP address consists of a
+a) 16-bit integer
+b) 32-bit integer
+c) 64-bit integer
+d) 96-bit integer
+ANS: b
+EXP: An IPv4 address has 32 bits, written as four numbers from 0 to 255, such as 192.168.1.1. The newer IPv6 uses 128 bits, but that is not among the options.
+
+N: 37
+U: 8
+T: ICT acronyms
+Q: What does CD-ROM stand for?
+a) Compressed Disk Read Only Memory
+b) Compact Device for Reading out Messages
+c) Compact Device for Read/Write Over Mobiles
+d) Compact Disk Read Only Memory
+ANS: d
+EXP: CD-ROM is Compact Disk Read Only Memory: its data can be read but not changed. Option a is the close distractor, with "Compressed" in place of "Compact".
+
+N: 38
+U: 8
+T: Programming languages
+Q: Which of these statements are wrong?
+A. Machine language is a low-level language.
+B. FORTRAN is a high-level language.
+C. C is a low-level language.
+D. SQL is a low-level language.
+a) A and B only
+b) B and C only
+c) A and C only
+d) C and D only
+ANS: d
+EXP: Only machine language and assembly language are low-level. C is a high-level language (some call it middle-level because it can reach the hardware), and SQL is a high-level query language for databases.
+
+N: 39
+U: 8
+T: Software, types
+Q: Which of these statements are correct?
+A. MS-Word saves files in .doc format.
+B. SQL Server is a local network server.
+C. MATLAB is mathematical software.
+D. The bootstrap loader is an example of entertainment software.
+a) A and B only
+b) A and C only
+c) C and D only
+d) A and D only
+ANS: b
+EXP: SQL Server is a database management system, not a network server, and the bootstrap loader is the small program that starts loading the operating system. Word used .doc for years; since 2007 the default has been .docx.
+
+N: 40
+U: 9
+T: Paris Agreement
+Q: When was the Paris Agreement adopted?
+a) 5 October 2020
+b) 12 December 2015
+c) 7 November 2018
+d) 8 July 1998
+ANS: b
+EXP: The Paris Agreement on climate change was adopted at COP21 in Paris on 12 December 2015 and came into force on 4 November 2016. It aims to keep warming well below 2 degrees C and to try for 1.5 degrees C.
+
+N: 41
+U: 9
+T: Millennium Development Goals
+Q: How many Millennium Development Goals (MDGs) did the United Nations adopt?
+a) 8
+b) 7
+c) 5
+d) 10
+ANS: a
+EXP: There were 8 MDGs with a target year of 2015. They were followed by the 17 Sustainable Development Goals, which run to 2030.
+
+N: 42
+U: 9
+T: Life cycle analysis
+Q: Arrange the phases of life cycle analysis, which studies the environmental effects of products, from first to last.
+A. Inventory
+B. Initiation
+C. Impact
+D. Improvement
+a) A, B, D, C
+b) C, D, A, B
+c) D, C, B, A
+d) B, A, C, D
+ANS: d
+EXP: First the goal and scope are set (initiation), then inputs and outputs are listed (inventory), their effects are judged (impact) and ways to reduce them are found (improvement). Impact cannot be judged before the inventory is made.
+
+N: 43
+U: 9
+T: Disaster management
+Q: Which processes must be adopted for disaster management?
+A. Training
+B. Migration
+C. Mitigation
+D. Response
+E. Detection
+a) B and C only
+b) B and E only
+c) A, B and C only
+d) A, C, D and E only
+ANS: d
+EXP: Detection and training prepare people, mitigation lowers the harm and response deals with the event. Migration may be a result of a disaster, but it is not a management process, so every option with B is out.
+
+N: 44
+U: 9
+T: Biogeographic realms
+Q: Match the region in List I with its biogeographic realm in List II.
+| A. Eurasia | I. Neotropical realm |
+| B. South and South East Asia | II. Palearctic realm |
+| C. North America | III. Nearctic realm |
+| D. South America | IV. Oriental realm |
+a) A-II, B-IV, C-III, D-I
+b) A-II, B-I, C-III, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-III, C-IV, D-I
+ANS: a
+EXP: "Arctic" realms are northern: Palearctic for the Old World and Nearctic for North America. "Neo" means new, so Neotropical is the tropical New World, and the Oriental realm covers India and South East Asia.
+
+P: (Passage summarised in our own words.) A person who forms his own beliefs owes the majority nothing for his conclusions. A genuine lover of truth, who wants to see things as they are, needs no agreement from those around him. Acting on those beliefs in practical life is another matter; there he should be less rigid. Society is an old and mixed growth. The opinions and customs he rejects did not arise by chance: they began in some supposed fitness and are still rooted in part of the present generation, though they may no longer agree logically. Even the keenest propaganda cannot reach them. People speak of a generation as if all in it were alike. It is a whole, but always changing, and really many generations.
+
+N: 45
+U: 3
+T: Passage: beliefs and a generation
+Q: A genuine lover of truth will
+a) appreciate the quality of food
+b) make compromises with the situation
+c) criticise what he does not like
+d) be wholly independent of the assent of those around him
+ANS: d
+EXP: The passage says the lover of truth needs nobody's agreement for his conclusions. Compromise (option b) belongs to the later part, about practical life, not to the search for truth.
+
+N: 46
+U: 3
+T: Passage: beliefs and a generation
+Q: According to the passage, customs and traditions originate from
+a) conflicts of life
+b) ignorance
+c) the old generation
+d) beliefs
+ANS: c
+EXP: The passage calls society an old growth and says its customs grew out of something that once seemed fit, so they come down from earlier people. It clearly denies that they arose by chance or without reason, which rules out ignorance.
+
+N: 47
+U: 3
+T: Passage: beliefs and a generation
+Q: According to the author, a generation is a whole but it is always
+a) constant
+b) knowing
+c) homogeneous
+d) heterogeneous
+ANS: b/d
+EXP: The author says a generation is really many generations whose parts keep changing, so it is mixed, or heterogeneous. "Homogeneous" is the popular view that he rejects. The later key also accepts "knowing", which looks like a misprint in the paper.
+
+N: 48
+U: 3
+T: Passage: beliefs and a generation
+Q: One's position is usually different when a person
+a) turns a deaf ear to what others say
+b) pays attention to what people say
+c) proceeds to apply his beliefs in the practical conduct of life
+d) remains ignorant of what happens around him
+ANS: c
+EXP: The passage turns on this contrast: in forming beliefs one may ignore the majority, but in acting on them one lives among other people and must take them into account.
+
+N: 49
+U: 3
+T: Passage: beliefs and a generation
+Q: According to the author, the attitude of a self-opinionated person in practical social life should be
+a) flexible
+b) rigid
+c) indifferent
+d) proactive
+ANS: a
+EXP: The passage asks for less rigidity in practical life, because old customs have deep roots and do not yield to argument. Less rigid means flexible.
+
+P: end
+
+N: 50
+U: 8
+T: Computers, early models
+Q: Match the computer in List I with its year or period in List II.
+| A. The Mark I computer | I. 1951 |
+| B. IBM-701 | II. 1953 |
+| C. IBM-650 | III. 1937-44 |
+| D. UNIVAC-I | IV. 1952 |
+a) A-III, B-IV, C-II, D-I
+b) A-II, B-III, C-I, D-IV
+c) A-I, B-II, C-IV, D-III
+d) A-IV, B-I, C-II, D-III
+ANS: a
+EXP: Howard Aiken's Mark I at Harvard was built with IBM between 1937 and 1944, UNIVAC-I came in 1951, the IBM 701 in 1952 and the IBM 650 in 1953. The only period in List II, 1937-44, must go with the oldest machine.

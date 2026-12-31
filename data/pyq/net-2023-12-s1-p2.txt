@@ -1,0 +1,515 @@
+# id: net-2023-12-s1-p2
+# title: UGC NET English, December 2023, shift 1
+# exam: UGC NET
+# cycle: December 2023
+# short: Dec 2023 S1
+# paper: 2
+# held: 6 December 2023, first shift
+# key: NTA final key, as marked on EnglishFolio
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2023-shift-1/
+# complete: no, 44 of 100; questions 45-100 left out because the source page could be read only as far as question 44
+# sort: 2023.121
+
+N: 1
+U: 3
+T: Dickens, A Tale of Two Cities
+Q: Which two cities are the setting of Dickens's *A Tale of Two Cities*?
+a) Paris and Venice
+b) Venice and Florence
+c) London and Paris
+d) London and Birmingham
+ANS: c
+EXP: The novel (1859) moves between London and Paris before and during the French Revolution. Dickens drew on Carlyle's history *The French Revolution*.
+
+N: 2
+U: 3
+T: Poe, theory of the short story
+Q: How did Edgar Allan Poe define "the prose tale"?
+a) A narrative that can be read at one sitting, from half an hour to two hours
+b) A narrative that can be read within five minutes or less
+c) A narrative that can be read at one sitting, from one to four hours
+d) A narrative that is concluded in less than half an hour
+ANS: a
+EXP: Poe gives this measure in his 1842 review of Hawthorne's *Twice-Told Tales*. One sitting matters because a break would spoil the "unity of effect" he asks of a tale.
+
+N: 3
+U: 9
+T: Bakhtin, Discourse in the Novel
+Q: Who wrote the essay "Discourse in the Novel"?
+a) E. M. Forster
+b) Mikhail Bakhtin
+c) Dostoevsky
+d) Edgar Allan Poe
+ANS: b
+EXP: The essay was written in the 1930s and reached English readers in *The Dialogic Imagination* (1981). It explains heteroglossia, the many social voices inside a novel. Dostoevsky is Bakhtin's great example, not the author.
+
+N: 4
+U: 3
+T: Austen, Persuasion
+Q: Which of these is not a character in Jane Austen's *Persuasion*?
+a) Sir Walter Elliot
+b) Lady Russell
+c) Miss Crawford
+d) Frederick Wentworth
+ANS: c
+EXP: Mary Crawford belongs to *Mansfield Park*. In *Persuasion* Lady Russell persuades Anne, Sir Walter Elliot's daughter, to give up Wentworth, and the couple meet again eight years later.
+
+N: 5
+U: 3
+T: Behn, Oroonoko
+Q: Which of these texts are prose romances?
+a) *The Pilgrim's Progress* and *The Spectator*
+b) *Oroonoko* and *The Fair Jilt*
+c) *Pamela* and *Clarissa*
+d) *Amelia* and *Ferdinand Count Fathom*
+ANS: b
+EXP: Both are short prose works by Aphra Behn, published in 1688, with exotic settings and extreme passions. *Pamela* and *Clarissa* are Richardson's novels in letters, and *The Spectator* is a periodical.
+
+N: 6
+U: 2
+T: Kamala Das, An Introduction
+Q: What kind of work is Kamala Das's "An Introduction"?
+a) A short story about people's rights and freedom
+b) An introduction to her autobiography *My Story*
+c) A poem of resistance and protest
+d) An essay on gender rights
+ANS: c
+EXP: The poem, from *Summer in Calcutta* (1965), defends her right to write in English and refuses the roles set for women. The title misleads: it introduces the poet herself, not a book.
+
+N: 7
+U: 4
+T: Emerson, Nature
+Q: Which text is taken as a short treatise on Transcendentalism?
+a) Emerson's *Nature*
+b) Thoreau's *Walden*
+c) Whitman's *Leaves of Grass*
+d) Thoreau's *Civil Disobedience*
+ANS: a/b
+EXP: The final key accepts both *Nature* and *Walden*. Emerson's *Nature* (1836) is the short founding statement of the movement, while *Walden* (1854) is a much longer record of Transcendentalist ideas put into practice.
+
+N: 8
+U: 7
+T: Gramsci, Prison Notebooks
+Q: What does Antonio Gramsci's *Prison Notebooks* mainly deal with?
+a) The pain of a prisoner under colonial rule
+b) Recollections of love and romance
+c) Philosophy, culture, literature and the role of intellectuals
+d) The exploitation of Black people under colonialism
+ANS: c
+EXP: Gramsci wrote the notebooks in a Fascist prison in Italy. They hold his ideas of hegemony and of the "organic intellectual", which became central to cultural studies.
+
+N: 9
+U: 7
+T: Foucault, panopticism
+Q: Who coined the term "panopticism"?
+a) Antonio Gramsci
+b) Michel Foucault
+c) Slavoj Žižek
+d) Roland Barthes
+ANS: b
+EXP: Foucault uses it in *Discipline and Punish* (1975) for a society in which people watch themselves because they may be watched. The Panopticon itself, a model prison, was designed by Jeremy Bentham.
+
+N: 10
+U: 4
+T: Thoreau, Walden
+Q: Who wrote that there is no more encouraging fact than "the unquestionable ability of man to elevate his life by a conscious endeavor"?
+a) Henry David Thoreau
+b) Ralph Waldo Emerson
+c) Henry James
+d) Emily Dickinson
+ANS: a
+EXP: The sentence comes from the chapter "Where I Lived, and What I Lived For" in *Walden* (1854). Emerson, his friend and mentor, is the natural wrong choice.
+
+N: 11
+U: 4
+T: Bacon, Novum Organum
+Q: Which work by Francis Bacon sets out the new logic, or inductive method?
+a) *Apophthegms*
+b) *The History of Henry VII*
+c) *Novum Organum*
+d) *De Augmentis Scientiarum*
+ANS: c
+EXP: *Novum Organum* (1620) means "new instrument" and is meant to replace Aristotle's logic, the *Organon*. *De Augmentis* is the enlarged Latin version of *The Advancement of Learning*.
+
+N: 12
+U: 3
+T: Tolstoy, Anna Karenina
+Q: Which novel opens with the line "All happy families are alike; every unhappy family is unhappy in its own way"?
+a) *Anna Karenina*
+b) *War and Peace*
+c) *Nineteen Eighty-Four*
+d) *Jane Eyre*
+ANS: a
+EXP: The line opens Tolstoy's *Anna Karenina* and leads straight into the troubled Oblonsky household. *War and Peace* opens at a St Petersburg party, with talk of Napoleon.
+
+N: 13
+U: 3
+T: Hardy, Jude the Obscure
+Q: Which novel by Thomas Hardy was first published in a shortened form as *Hearts Insurgent*?
+a) *The Mayor of Casterbridge*
+b) *Jude the Obscure*
+c) *Far from the Madding Crowd*
+d) *The Return of the Native*
+ANS: b
+EXP: A cut version ran as a serial in Harper's in 1894-95, and the full novel followed in 1895. The attacks on it helped turn Hardy from fiction to poetry.
+
+N: 14
+U: 3
+T: Tolstoy, Anna Karenina
+Q: Which statement about *Anna Karenina* is not true?
+a) It was published in 1872.
+b) It is written in eight parts.
+c) It follows two major characters, Anna and Konstantin Levin.
+d) It is revolutionary in its treatment of women.
+ANS: a
+EXP: The novel came out as a serial from 1875 to 1877 and as a book in 1878. Levin's story runs beside Anna's, and the eighth part comes after her death.
+
+N: 15
+U: 3
+T: Dostoevsky, Notes from Underground
+Q: Which work opens with the words "I am a sick man... I am a spiteful man"?
+a) Gabriel García Márquez's *Love in the Time of Cholera*
+b) Dostoevsky's *Notes from Underground*
+c) Albert Camus's *The Plague*
+d) Daniel Defoe's *A Journal of the Plague Year*
+ANS: b
+EXP: The nameless Underground Man introduces himself this way in the novella of 1864, often read as a forerunner of existentialism. The other three titles are there because they mention disease.
+
+N: 16
+U: 5
+T: Word formation, blending
+Q: What is a portmanteau word?
+a) A word that sounds the same as another but has a different meaning
+b) A word formed by blending two or more words or parts of words
+c) A new word made without using any existing word parts
+d) A word copied from one language into another
+ANS: b
+EXP: "Brunch" (breakfast plus lunch) and "smog" (smoke plus fog) are examples. Lewis Carroll's Humpty Dumpty gave the word this sense. Option (a) is a homophone and (d) a loan word.
+
+N: 17
+U: 1
+T: Bharata, Natyasastra
+Q: How many major forms of drama does Bharata describe in his manual of dramaturgy?
+a) Seven
+b) Three
+c) Four
+d) Ten
+ANS: d
+EXP: The *Natyasastra* lists ten types of play, the *dasarupaka*, with *nataka* and *prakarana* as the chief ones. Dhananjaya's later treatise takes its title, *Dasarupa*, from this number.
+
+N: 18
+U: 1
+T: Bhasa
+Q: Who is the earliest Indian dramatist among these?
+a) Bhavabhuti
+b) Kalidasa
+c) Bhasa
+d) Rajashekhara
+ANS: c
+EXP: Kalidasa himself mentions Bhasa as an established playwright, so Bhasa must be earlier. *Svapnavasavadattam* is the best known of the plays credited to him.
+
+N: 19
+U: 1
+T: Interlude
+Q: What came immediately before the drama proper in England?
+a) The interlude
+b) The morality play
+c) The miracle play
+d) The liturgical play
+ANS: a
+EXP: The usual line of growth runs from liturgical play to miracle play, morality play and interlude, and then to regular comedy and tragedy. Interludes were short, often comic pieces; John Heywood is the main name.
+
+N: 20
+U: 1
+T: University Wits
+Q: Which of these was not needed for the heroic treatment found in the plays of the University Wits?
+a) Splendid descriptions
+b) Long swelling speeches
+c) The handling of violent incidents and emotions
+d) The lives of common figures
+ANS: d
+EXP: The University Wits, such as Marlowe, Kyd, Greene and Peele, liked great heroes, high language and violent action. *Tamburlaine* is the model: a conqueror, not an ordinary man.
+
+N: 21
+U: 1
+T: Goldsmith, She Stoops to Conquer
+Q: Which statement about *She Stoops to Conquer* is not correct?
+a) It has an ingenious and lively plot.
+b) It does not have excellent characters.
+c) It has a vivacious and delightful style.
+d) It lacks the grossness of Restoration comedy.
+ANS: b
+EXP: Tony Lumpkin, Mr Hardcastle and Kate are among the best loved characters in English comedy. Goldsmith's play (1773) brought back "laughing comedy" against the sentimental kind, without Restoration coarseness.
+
+N: 22
+U: 9
+T: Said, Orientalism
+Q: What does the phrase "being a White Man" signify in Edward Said's discussion?
+a) A dominating man
+b) A megalomaniac
+c) A man with double consciousness
+d) A form of colonial authority
+ANS: d
+EXP: In *Orientalism* Said treats the "White Man" of Kipling's time as an idea and a role, a way of speaking and acting that carried authority over others. "Double consciousness" is W. E. B. Du Bois's term for the experience of Black Americans.
+
+N: 23
+U: 8
+T: Shairp, Aspects of Poetry
+Q: Which book contains the question "Did not Shakespeare hate and despise Iago and Edmund?"
+a) *An Apology for Poetry*
+b) *Kings of Norway*
+c) *The Fool of Quality*
+d) *Aspects of Poetry*
+ANS: d
+EXP: *Aspects of Poetry* (1881) collects the Oxford lectures of J. C. Shairp. Sidney's *Apology* was written before Shakespeare's great plays, *Kings of Norway* is Carlyle's and *The Fool of Quality* is a novel by Henry Brooke.
+
+N: 24
+U: 9
+T: Showalter, gynocriticism
+Q: What does gynocriticism refer to?
+a) Feminist consciousness
+b) Writings on women produced by men
+c) The analysis of texts written by men
+d) The production and analysis of writing by women about women
+ANS: d
+EXP: Elaine Showalter used the term for criticism that studies women as writers: their history, themes and forms. Reading male texts for their image of women, option (c), is what she calls the "feminist critique".
+
+N: 25
+U: 3
+T: Amitav Ghosh, The Calcutta Chromosome
+Q: Who wrote *The Calcutta Chromosome* (1995)?
+a) Rabindranath Tagore
+b) Amitav Ghosh
+c) Raja Rao
+d) Mulk Raj Anand
+ANS: b
+EXP: Ghosh's novel mixes science fiction, mystery and the history of Ronald Ross's malaria research. It won the Arthur C. Clarke Award.
+
+N: 26
+U: 9
+T: Deleuze and Guattari, minor literature
+Q: According to Gilles Deleuze, what defines minor literature?
+a) The deconstruction of material reality
+b) The deterritorialisation of language
+c) Heteroglossia
+d) Metanarrative
+ANS: b
+EXP: Deleuze and Guattari take Kafka, a Prague Jew writing in German, as their model in *Kafka: Toward a Minor Literature* (1975). A minority uses a major language and pulls it away from its home ground. Heteroglossia is Bakhtin's term.
+
+N: 27
+U: 4
+T: Woolf, The Leaning Tower
+Q: In which work does Virginia Woolf argue that all writers since Chaucer have come from the middle class and have had good, or at least expensive, education?
+a) *Mrs. Dalloway*
+b) *To the Lighthouse*
+c) "The Leaning Tower"
+d) *A Room of One's Own*
+ANS: c
+EXP: "The Leaning Tower" (1940) pictures the writer on a tower of class and education that began to lean after 1914. *A Room of One's Own* is tempting, but its argument is about women, money and a room.
+
+N: 28
+U: 9
+T: Cultural materialism
+Q: Who among these is not associated with what the paper calls "Cultural Imperialism"?
+a) Jonathan Dollimore
+b) Alan Sinfield
+c) Raymond Williams
+d) Stanley Fish
+ANS: d
+EXP: The question seems to mean cultural materialism: Dollimore and Sinfield edited *Political Shakespeare*, and the term comes from Raymond Williams. Stanley Fish belongs to reader-response criticism, with his "interpretive communities".
+
+N: 29
+U: 7
+T: British Cultural Studies
+Q: Which of these authors is not associated with British Cultural Studies?
+a) I. A. Richards
+b) Richard Hoggart
+c) Raymond Williams
+d) Stuart Hall
+ANS: a
+EXP: Richards is the Cambridge critic of *Practical Criticism*. Hoggart founded the Birmingham Centre for Contemporary Cultural Studies in 1964, Hall led it after him, and Williams wrote *Culture and Society*.
+
+N: 30
+U: 1
+T: Boulton, The Anatomy of Drama
+Q: Who described a true play as three-dimensional, as "literature that walks and talks before our eyes"?
+a) Marjorie Boulton
+b) Allardyce Nicoll
+c) G. B. Shaw
+d) Arthur Miller
+ANS: a
+EXP: The phrase is from Marjorie Boulton's *The Anatomy of Drama*. Her point is that a play is written for performance, not only for reading. She also wrote *The Anatomy of Poetry* and *The Anatomy of Prose*.
+
+N: 31
+U: 7
+T: Raymond Williams, culture
+Q: Which statement is not true of Raymond Williams's views on culture?
+a) Culture is ordinary.
+b) Culture is a whole way of life.
+c) The masses do not take part in creating cultural values.
+d) At any time there are at least three layers of culture: dominant, residual and emergent.
+ANS: c
+EXP: Williams argued the opposite: ordinary people make culture, and "masses" is only a way of seeing other people. The three layers come from *Marxism and Literature* (1977).
+
+N: 32
+U: 8
+T: Ezra Pound
+Q: Who declared in 1920 that "there is no longer any intellectual life in England"?
+a) Dorothy Richardson
+b) Virginia Woolf
+c) Ezra Pound
+d) T. S. Eliot
+ANS: c
+EXP: Pound was tired of literary London and soon left for Paris. His poem *Hugh Selwyn Mauberley* (1920) is his farewell to the city. Eliot stayed and made his career there.
+
+N: 33
+U: 4
+T: Literary magazines
+Q: Which of these is not a literary journal or magazine?
+a) *The Egoist*
+b) *The Criterion*
+c) *The English Review*
+d) *The Hundred and One Dalmatians*
+ANS: d
+EXP: *The Hundred and One Dalmatians* (1956) is a children's novel by Dodie Smith. *The Egoist* printed Joyce, Eliot edited *The Criterion* and Ford Madox Ford founded *The English Review*.
+
+N: 34
+U: 2
+T: Keats, Ode to Psyche
+Q: In Greek mythology, who is Psyche, the subject of Keats's "Ode to Psyche"?
+a) A mortal woman
+b) Cupid
+c) An immortal woman
+d) Venus
+ANS: a/c
+EXP: The final key accepts both. Psyche is born a mortal princess, and after her trials she is made immortal so that she can stay married to Cupid. Venus is the jealous goddess who sets the trials.
+
+N: 35
+U: 4
+T: Autobiographies, sport
+Q: Which of these books was not written by a sportsperson?
+a) *Open: An Autobiography*
+b) *Unbreakable: An Autobiography*
+c) *Playing It My Way: My Autobiography*
+d) *A Country Called Childhood: A Memoir*
+ANS: d
+EXP: *A Country Called Childhood* is by the actor Deepti Naval. The others are by the tennis player Andre Agassi, the boxer Mary Kom and the cricketer Sachin Tendulkar.
+
+N: 36
+U: 2
+T: Clare
+Q: Name the poet who wrote all of these poems: "The Skylark", "The Badger", "The Gypsy Camp" and "First Love".
+a) P. B. Shelley
+b) John Clare
+c) Lord Byron
+d) Robert Burns
+ANS: b
+EXP: John Clare, the "Northamptonshire Peasant Poet", wrote closely observed poems of country life. Shelley's poem is "To a Skylark", which makes him the trap.
+
+N: 37
+U: 6
+T: NEP 2020, language policy
+Q: Which statement about the National Education Policy 2020 is not true?
+a) It recommends high-quality learning and print material in Indian languages.
+b) It recommends early implementation of the three-language formula.
+c) It recommends English as the only medium of instruction at the elementary level.
+d) It recommends teaching in the local language wherever possible.
+ANS: c
+EXP: NEP 2020 asks for the home language or mother tongue as the medium of instruction at least until Grade 5, wherever possible. English as the only medium is the opposite of that.
+
+N: 38
+U: 2
+T: Byron, When We Two Parted
+Q: Which of these poems was not written by P. B. Shelley?
+a) "To Wordsworth"
+b) "Mutability"
+c) "Hymn to Intellectual Beauty"
+d) "When We Two Parted"
+ANS: d
+EXP: "When We Two Parted" is Byron's poem of a secret love that ended in silence and tears. In "To Wordsworth" Shelley regrets that the older poet gave up his radical views.
+
+N: 39
+U: 2
+T: Blake, Songs of Innocence
+Q: Name the poet who wrote all of these poems: "The Divine Image", "Holy Thursday", "The Little Boy Lost" and "The Little Boy Found".
+a) William Shakespeare
+b) William Blake
+c) William Collins
+d) Samuel Johnson
+ANS: b
+EXP: All four are in Blake's *Songs of Innocence* (1789). "Holy Thursday" has a darker partner poem with the same title in *Songs of Experience* (1794).
+
+N: 40
+U: 10
+T: Research methodology
+Q: Which term means the use of the broader principles of research, supported by philosophical reasons?
+a) Research methods
+b) Research tools
+c) Research techniques
+d) Research methodology
+ANS: d
+EXP: Methodology is the reasoning behind the choice of methods. Methods are the ways of working, such as survey or textual analysis, and tools are the instruments used, such as a questionnaire.
+
+N: 41
+U: 3
+T: Lawrence, Sons and Lovers
+Q: Which statements about D. H. Lawrence's *Sons and Lovers* are not true?
+A. It is a semi-autobiographical novel.
+B. It is a psychological study of the relationships in a working-class family.
+C. A film version was directed by Jack Cardiff.
+D. It traces three generations of the Brangwen family.
+E. Paul Morel's love for his beloved is stronger than his bond with his mother.
+a) A and C
+b) B and D
+c) D and E
+d) C and E
+ANS: c
+EXP: The Brangwens belong to *The Rainbow*; this novel (1913) is about the Morels. Paul's bond with his mother overshadows his love for Miriam and Clara, so E turns the story round. Cardiff's film came out in 1960.
+
+N: 42
+U: 3
+T: Emily Brontë, Wuthering Heights
+Q: Which statements about Emily Brontë's *Wuthering Heights* are true?
+A. It was published in 1847.
+B. It was published under the pseudonym Ellis Bell.
+C. Lockwood and Catherine Linton are the main narrators.
+D. It is unusual for its structure and its lack of authorial intrusion.
+E. It was Emily Brontë's third novel.
+a) B, C and D
+b) A, B and C
+c) A, B and D
+d) C, D and E
+ANS: c
+EXP: The two narrators are Lockwood and the housekeeper Nelly Dean, so C is false. It was Emily Brontë's only novel, so E is false as well.
+
+N: 43
+U: 4
+T: Periodicals
+Q: Which of these are titles of periodicals?
+A. Dickens's *Household Words*
+B. Coleridge's *The Friend*
+C. Richard Steele's *The Guardian*
+D. Kafka's *The Metamorphosis*
+E. Leigh Hunt's *The Indicator*
+a) A and B
+b) B and C
+c) A, B, C and E
+d) C, D and E
+ANS: c
+EXP: *The Metamorphosis* (1915) is a novella, so any option with D is out. Steele's *Guardian* ran in 1713, soon after *The Spectator*, and has nothing to do with the modern newspaper.
+
+N: 44
+U: 3
+T: Partition fiction
+Q: Which of these writers are known for Partition narratives?
+A. Krishna Sobti
+B. Shashi Deshpande
+C. Saros Cowasjee
+D. Bharati Mukherjee
+E. Rahi Masoom Raza
+a) A, B and C
+b) B, C and D
+c) A, C and E
+d) C, D and E
+ANS: c
+EXP: Sobti wrote the story "Sikka Badal Gaya", Raza the novel *Aadha Gaon*, and Cowasjee edited collections of Partition stories. Deshpande writes about middle-class women's lives, and Mukherjee about immigrants in North America.

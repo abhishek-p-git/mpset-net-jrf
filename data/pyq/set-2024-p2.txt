@@ -1,0 +1,1108 @@
+# id: set-2024-p2
+# title: MP SET English, 2024
+# exam: MP SET
+# cycle: SET 2024
+# short: 2024
+# paper: 2
+# held: 15 December 2024
+# sort: 2024.121
+# key: Worked out by us; we could not open MPPSC's final key.
+# source: https://www.adda247.com/jobs/wp-content/uploads/sites/13/2024/12/02152122/MP-SET-2024-Question-Paper-English.pdf
+# complete: no, question 95 left out because none of its printed options is the standard answer and we could not check the key
+
+// Booklet Set A, subject code 05. Printed numbers 51-150 are written here as 1-100.
+N: 1
+U: 1
+T: Bharata, Natyashastra
+Q: How many types of language in drama does Bharatamuni distinguish in the *Natyashastra*?
+a) 4
+b) 3
+c) 5
+d) 6
+ANS: a
+EXP: Bharata names four: the language of the gods (atibhasha), of kings (aryabhasha), of ordinary people (jatibhasha) and of animals and birds (yonyantari).
+
+// The name in (b) is damaged in the scan ("MsccXoiviQ"). It starts with M and fits Marlowe, and only a wrong pair there leaves one correct option.
+N: 2
+U: 1
+T: Playwrights and plays
+Q: Identify the correct pairs.
+(a) Shakespeare: *As You Like It*
+(b) Marlowe: *Everyman in His Humour*
+(c) Dryden: *The Indian Queen*
+(d) Harold Pinter: *The Birthday Party*
+(e) G. B. Shaw: *Dream on Monkey Mountain*
+a) (a), (c) and (d) only
+b) (b), (a) and (e) only
+c) (a), (b) and (c) only
+d) (c), (d) and (e) only
+ANS: a
+EXP: *Every Man in His Humour* is by Ben Jonson and *Dream on Monkey Mountain* is by Derek Walcott, so every option with (b) or (e) falls. Dryden wrote *The Indian Queen* with Sir Robert Howard.
+
+N: 3
+U: 1
+T: Tennessee Williams, plays
+Q: Which of these plays was NOT written by Tennessee Williams?
+a) *Cat on a Hot Tin Roof*
+b) *A Streetcar Named Desire*
+c) *The Hairy Ape*
+d) *The Glass Menagerie*
+ANS: c
+EXP: *The Hairy Ape* (1922) is an expressionist play by Eugene O'Neill about Yank, a ship's stoker. The other three are Williams's best-known plays.
+
+N: 4
+U: 1
+T: T. S. Eliot, Murder in the Cathedral
+Q: Eliot's verse play *Murder in the Cathedral* is based on the martyrdom of:
+a) St Thomas Becket
+b) St Thomas More
+c) St Paul
+d) St Augustine
+ANS: a
+EXP: Becket, Archbishop of Canterbury, was killed in his cathedral by Henry II's knights in 1170, and the play was written for the Canterbury Festival of 1935. Thomas More is the hero of Robert Bolt's *A Man for All Seasons*.
+
+N: 5
+U: 1
+T: Pinter, Nobel Prize
+Q: Which English dramatist, the author of *The Caretaker* and *The Homecoming*, won the Nobel Prize for Literature in 2005?
+a) Arthur Adamov
+b) Samuel Beckett
+c) Harold Pinter
+d) Eugene O'Neill
+ANS: c
+EXP: Pinter won in 2005. Beckett (1969) and O'Neill (1936) were also Nobel winners, but one was Irish and the other American.
+
+N: 6
+U: 1
+T: Congreve, The Way of the World
+Q: Where is the opening scene of Congreve's *The Way of the World* set?
+a) Green House
+b) Chocolate House
+c) Yellow Room
+d) Candy House
+ANS: b
+EXP: Act I opens in a chocolate house, where Mirabell and Fainall rise from a game of cards. Chocolate houses were fashionable meeting places for men in Restoration London.
+
+N: 7
+U: 1
+T: Ibsen
+Q: Henrik Ibsen was:
+a) a Norwegian playwright
+b) an American theatre director
+c) a British dramatist
+d) an Irish poet
+ANS: a
+EXP: Ibsen, the author of *A Doll's House*, *Ghosts* and *Hedda Gabler*, was Norwegian and is often called the father of modern realistic drama.
+
+N: 8
+U: 1
+T: Badal Sircar, Third Theatre
+Q: The term "Third Theatre" is linked with:
+a) Mahesh Dattani
+b) Girish Karnad
+c) Badal Sircar
+d) R. N. Tagore
+ANS: c
+EXP: Badal Sircar wanted a third way beside rural folk theatre and the urban proscenium stage: low-cost, portable plays performed close to the audience.
+
+N: 9
+U: 1
+T: Shakespeare, King Lear
+Q: A father says these lines to his daughter in a play: "We two alone will sing like birds i' the cage: / When thou dost ask me blessing, I'll kneel down, / And ask of thee forgiveness". Name the play and the speakers.
+a) *Hamlet*: Polonius to Ophelia
+b) *Oedipus Rex*: Oedipus to Antigone
+c) *King Lear*: Lear to Cordelia
+d) *The Tempest*: Prospero to Miranda
+ANS: c
+EXP: Lear says this in Act V, scene iii, as he and Cordelia are led away to prison. The request for forgiveness points to him, because he had wronged her in the opening scene.
+
+N: 10
+U: 1
+T: Manjula Padmanabhan, Harvest
+Q: Manjula Padmanabhan's play *Harvest* deals with issues related to:
+a) Organ trade
+b) Agricultural growth
+c) Communalism
+d) International conspiracy
+ANS: a
+EXP: In this futuristic play a jobless man in Mumbai agrees to sell his organs to a rich buyer in the West. The title is about harvesting bodies, not crops, which is the trap in option b.
+
+N: 11
+U: 4
+T: Milton, Areopagitica
+Q: In which year was Milton's *Areopagitica* published?
+a) 1641
+b) 1654
+c) 1644
+d) 1649
+ANS: c
+EXP: Milton published it in November 1644 against the Licensing Order of 1643. The year 1649 belongs to *Eikonoklastes* and *The Tenure of Kings and Magistrates*.
+
+N: 12
+U: 2
+T: Cavalier poets
+Q: Which of these is a Cavalier poet?
+a) Richard Lovelace
+b) Andrew Marvell
+c) John Milton
+d) Sir Philip Sidney
+ANS: a
+EXP: Lovelace, Suckling, Carew and Herrick are the usual Cavalier names, loyal to Charles I. Marvell is placed with the Metaphysical poets and Milton supported Parliament.
+
+N: 13
+U: 2
+T: Metre, feet
+Q: Which definition of a metrical foot is correct?
+a) Iambic: a stressed syllable followed by an unstressed syllable
+b) Dactylic: two unstressed syllables followed by a stressed syllable
+c) Trochaic: an unstressed syllable followed by a stressed syllable
+d) Spondee: two successive stressed syllables
+ANS: d
+EXP: Only the spondee is described correctly. Options a and c have the iamb and the trochee the wrong way round, and option b describes the anapaest, not the dactyl.
+
+N: 14
+U: 2
+T: Occasional poetry
+Q: Which of these is NOT an occasional poem?
+a) *Lycidas*
+b) *Epithalamion*
+c) *The Love Song of J. Alfred Prufrock*
+d) *The Charge of the Light Brigade*
+ANS: c
+EXP: An occasional poem marks a real event. *Lycidas* mourns Edward King, *Epithalamion* celebrates Spenser's wedding and Tennyson's poem honours a charge at Balaclava, while Prufrock is an invented speaker.
+
+N: 15
+U: 2
+T: Graveyard poets
+Q: Who is a "Graveyard Poet"?
+a) John Keats
+b) Edward Young
+c) William Blake
+d) Matthew Prior
+ANS: b
+EXP: Young wrote *Night Thoughts*, a long meditation on death. Thomas Gray, Robert Blair and Thomas Parnell are the other main names of the group. Blake illustrated Young's poem but was not one of them.
+
+N: 16
+U: 2
+T: Stanza forms
+Q: Which of these is NOT correctly matched?
+a) Ottava rima: eight lines
+b) Rhyme royal: seven lines
+c) Terza rima: three lines
+d) Spenserian stanza: ten lines
+ANS: d
+EXP: The Spenserian stanza has nine lines, eight iambic pentameters and a final alexandrine, rhyming ababbcbcc. The other three are right.
+
+N: 17
+U: 8
+T: Shelley, A Defence of Poetry
+Q: Who defined poetry as the record of the best and happiest moments of the best and happiest minds?
+a) William Wordsworth
+b) Matthew Arnold
+c) P. B. Shelley
+d) S. T. Coleridge
+ANS: c
+EXP: The words are from Shelley's *A Defence of Poetry*. Wordsworth's definition is the "spontaneous overflow of powerful feelings", and Arnold's is a "criticism of life".
+
+N: 18
+U: 2
+T: T. S. Eliot, Four Quartets
+Q: Which of these is NOT part of T. S. Eliot's *Four Quartets*?
+a) *Ash Wednesday*
+b) *East Coker*
+c) *Burnt Norton*
+d) *The Dry Salvages*
+ANS: a
+EXP: *Ash-Wednesday* (1930) is a separate poem written after Eliot joined the Church of England. The fourth quartet is *Little Gidding*.
+
+N: 19
+U: 2
+T: Dylan Thomas, Fern Hill
+Q: Who wrote the poem "Fern Hill"?
+a) Ted Hughes
+b) Thom Gunn
+c) Philip Larkin
+d) Dylan Thomas
+ANS: d
+EXP: Thomas recalls his childhood holidays on his aunt's farm in Wales. The poem appeared in *Deaths and Entrances* (1946).
+
+N: 20
+U: 2
+T: Figures of speech, synecdoche
+Q: Which figure of speech uses the part for the whole or the whole for the part?
+a) Metonymy
+b) Prosopopoeia
+c) Synecdoche
+d) Litotes
+ANS: c
+EXP: "All hands on deck" is synecdoche, with hands for sailors. Metonymy uses something closely linked, such as "the crown" for the king, and not a part of the thing itself.
+
+N: 21
+U: 3
+T: Novel, origin of the word
+Q: The English word "novel" comes from the Italian word:
+a) Novela
+b) Novala
+c) Novelia
+d) Novella
+ANS: d
+EXP: Italian *novella* meant a short new tale, like those in Boccaccio's *Decameron*. Option a is the Spanish spelling.
+
+N: 22
+U: 3
+T: Galsworthy, The Forsyte Saga
+Q: Who wrote *The Forsyte Saga*?
+a) John Maxwell
+b) John Galsworthy
+c) John Milton
+d) John Osborne
+ANS: b
+EXP: Galsworthy's series, which begins with *The Man of Property* (1906), follows a wealthy upper-middle-class family. He won the Nobel Prize in 1932.
+
+N: 23
+U: 3
+T: R. K. Narayan, Swami and Friends
+Q: In which year was R. K. Narayan's *Swami and Friends* published?
+a) 1925
+b) 1930
+c) 1935
+d) 1940
+ANS: c
+EXP: It came out in 1935 with the help of Graham Greene. It was Narayan's first novel and the first set in Malgudi.
+
+N: 24
+U: 3
+T: Arun Joshi, The Foreigner
+Q: Who wrote the novel *The Foreigner*?
+a) John Galsworthy
+b) R. K. Narayan
+c) Mulk Raj Anand
+d) Arun Joshi
+ANS: d
+EXP: *The Foreigner* (1968) is Joshi's first novel, about the rootless Sindi Oberoi, who feels at home nowhere.
+
+N: 25
+U: 3
+T: Maugham
+Q: William Somerset Maugham is known for his:
+a) plays and poems
+b) essays and stories
+c) poems and essays
+d) plays, novels and short stories
+ANS: d
+EXP: Maugham was successful in all three: plays such as *The Circle*, novels such as *Of Human Bondage*, and short stories such as "Rain". He is not known as a poet, which rules out options a and c.
+
+N: 26
+U: 3
+T: Hemingway, The Old Man and the Sea
+Q: Santiago, the main character of Hemingway's *The Old Man and the Sea*, is:
+a) a French soldier
+b) a Cuban fisherman
+c) a British knight
+d) a Russian captain
+ANS: b
+EXP: Santiago is an old fisherman who goes 84 days without a catch and then hooks a giant marlin in the Gulf Stream off Cuba.
+
+N: 27
+U: 3
+T: Fielding, father of the novel
+Q: Who called Henry Fielding the "Father of the English Novel"?
+a) Dr Johnson
+b) Sir Walter Scott
+c) Thomas Carlyle
+d) Thomas Hardy
+ANS: b
+EXP: Scott gave him the title in his writing on the lives of the novelists. Dr Johnson is an unlikely choice, because he preferred Richardson and thought poorly of Fielding.
+
+N: 28
+U: 3
+T: Fielding, Tom Jones
+Q: What is the fuller title of Fielding's *Tom Jones*?
+a) *The History of Tom Jones*
+b) *The Story of Tom Jones, the Squire*
+c) *The History of Tom Jones, a Foundling*
+d) *The Tragic History of Tom Jones*
+ANS: c
+EXP: The 1749 title page has *The History of Tom Jones, a Foundling*, since Tom is found as a baby in Squire Allworthy's bed. Option a leaves out the key word.
+
+N: 29
+U: 3
+T: Forster, Aspects of the Novel
+Q: E. M. Forster calls a story a "narrative of events arranged in their time-sequence". A plot, by contrast, arranges events according to:
+a) a sense of causality
+b) the choice of the protagonist
+c) the destiny of the heroine
+d) the desire of the writer
+ANS: a
+EXP: Forster's example is "The king died and then the queen died" (story) against "The king died, and then the queen died of grief" (plot). The added cause makes the plot.
+
+N: 30
+U: 3
+T: Orwell, Nineteen Eighty-Four
+Q: George Orwell's novel *Nineteen Eighty-Four* is the writer's:
+a) response to winning the Nobel Prize
+b) reply to the British Prime Minister
+c) warning against totalitarianism
+d) advice to his children
+ANS: c
+EXP: The novel (1949) shows a state that controls truth, language and thought through Big Brother and the Party. Orwell never won the Nobel Prize.
+
+N: 31
+U: 4
+T: Raleigh, History of the World
+Q: Which prose writer wrote the *History of the World* while he was a prisoner in the Tower for twelve and a half years?
+a) Walter Raleigh
+b) Philip Sidney
+c) Roger Ascham
+d) George Gascoigne
+ANS: a
+EXP: James I kept Raleigh in the Tower from 1603 to 1616, and the unfinished *History* was published in 1614.
+
+N: 32
+U: 5
+T: Euphemism
+Q: What do we call a mild expression used in place of a blunt one that is felt to be unpleasant or embarrassing?
+a) Anapaestic
+b) Allusion
+c) Euphuism
+d) Euphemism
+ANS: d
+EXP: "Passed away" for "died" is a euphemism. Euphuism is the look-alike: the ornate, balanced prose style named after Lyly's *Euphues*.
+
+N: 33
+U: 4
+T: Proverb
+Q: What do we call short, pithy statements of widely accepted truths about everyday life?
+a) Apologue
+b) Trickster
+c) Alazon
+d) Proverbs
+ANS: d
+EXP: Proverbs are brief, popular and anonymous. An apologue is a moral fable, and an alazon is the boastful character type of Greek comedy.
+
+N: 34
+U: 4
+T: Bacon
+Q: Who, with regard to his work as a whole, is known as "a bell-ringer who is up first to call others to church"?
+a) Philip Sidney
+b) Francis Bacon
+c) William Hazlitt
+d) Walter Raleigh
+ANS: b
+EXP: Bacon used this image of himself: he did not complete the new science but called other minds to the work, as in *The Advancement of Learning* and *Novum Organum*.
+
+N: 35
+U: 4
+T: Lamb, on Hazlitt
+Q: Who paid Hazlitt this compliment: "I think I shall go to my grave without finding, or expecting to find, such another companion"?
+a) Goldsmith
+b) Addison
+c) Charles Lamb
+d) Richard Steele
+ANS: c
+EXP: Lamb wrote this in his open letter to Southey in 1823, standing by his friend Hazlitt. The other three had all died before Hazlitt was born in 1778.
+
+N: 36
+U: 4
+T: De Quincey, Confessions
+Q: Which of these works by Thomas De Quincey is autobiographical in nature?
+a) *Literary Reminiscences*
+b) "On the Knocking at the Gate in *Macbeth*"
+c) *Confessions of an Opium Eater*
+d) "Murder Considered as One of the Fine Arts"
+ANS: c
+EXP: *Confessions of an English Opium-Eater* (1821) tells of his early wanderings and his addiction. *Literary Reminiscences* is the tempting choice, but it is mainly about other writers such as Wordsworth, Coleridge and Lamb, and histories of literature list it with his critical prose.
+
+N: 37
+U: 4
+T: Burton, The Anatomy of Melancholy
+Q: Who is the author of *The Anatomy of Melancholy*?
+a) Robert Burton
+b) John Selden
+c) Thomas Browne
+d) Thomas Fuller
+ANS: a
+EXP: Burton published this huge, learned study of melancholy in 1621 under the name Democritus Junior. Browne, who wrote *Religio Medici*, is the usual confusion.
+
+N: 38
+U: 4
+T: Hazlitt, On Going a Journey
+Q: In which essay do these lines occur: "From the point of yonder rolling cloud I plunge into my past being, and revel there, as the sun-burnt Indian plunges headlong into the wave that wafts him to his native shore"?
+a) "National Prejudices"
+b) "On Going a Journey"
+c) "Old China"
+d) "Imperfect Sympathies"
+ANS: b
+EXP: Hazlitt is describing the freedom of walking alone, when the mind can go back over its own past. "Old China" and "Imperfect Sympathies" are essays by Lamb, and "National Prejudices" is by Goldsmith.
+
+N: 39
+U: 4
+T: Ruskin, prose works
+Q: Which of these is NOT a work by Ruskin?
+a) *Unto This Last*
+b) *Munera Pulveris*
+c) *The Crown of Wild Olive*
+d) *Apologia Pro Vita Sua*
+ANS: d
+EXP: The *Apologia* (1864) is John Henry Newman's defence of his religious life, written in answer to Charles Kingsley. The other three contain Ruskin's social and economic thought.
+
+N: 40
+U: 4
+T: Priestley, On Doing Nothing
+Q: Who wrote the essay "On Doing Nothing"?
+a) Francis Bacon
+b) J. B. Priestley
+c) A. G. Gardiner
+d) Robert Lynd
+ANS: b
+EXP: Priestley's light essay praises lazy days on the moors and argues that the world would be better if busy people did nothing more often. Gardiner and Lynd wrote in the same familiar style, which makes them tempting.
+
+N: 41
+U: 6
+T: Radhakrishnan Commission
+Q: Which of these recommended that Hindi should be India's federal language?
+a) Radhakrishnan Commission
+b) Mudaliar Commission
+c) Kothari Commission
+d) Gokhale Committee Report
+ANS: a
+EXP: The University Education Commission under Radhakrishnan (1948-49) spoke of three languages, the regional language, the federal language and English, and "federal language" is its own term. The Mudaliar (1952-53) and Kothari (1964-66) commissions came after the Constitution had already settled Hindi as the official language of the Union.
+
+N: 42
+U: 5
+T: Audio-lingual tradition
+Q: Which of these is an outcome of the Army Specialised Training Programme?
+a) Communicative Language Teaching
+b) Audio-Visual Methods
+c) Total Physical Response
+d) The National Approach
+ANS: b
+EXP: This American wartime programme of the 1940s taught soldiers to speak languages through intensive listening and oral drill. The "Army Method" led to audio-lingual and audio-visual teaching with tapes, pictures and language laboratories. Communicative teaching and Total Physical Response arose later from other ideas.
+
+N: 43
+U: 5
+T: Hymes, communicative competence
+Q: Who coined the term "communicative competence"?
+a) Noam Chomsky
+b) Michael Halliday
+c) Dell Hymes
+d) Henry Widdowson
+ANS: c
+EXP: Hymes used it for knowing when, where and how to use language, not only how to form sentences. It was his answer to Chomsky's narrower idea of linguistic competence, so option a is the trap.
+
+N: 44
+U: 5
+T: Testing, reliability
+Q: What is "reliability" in a test?
+a) The test measures what it is designed to measure
+b) The test has no learner-centred assessment
+c) Rubrics are used during testing
+d) The results are consistent for a given group of learners over time
+ANS: d
+EXP: A reliable test gives similar results when it is repeated under the same conditions. Option a is the definition of validity, the usual confusion.
+
+N: 45
+U: 6
+T: Central Institute of Indian Languages
+Q: Where is the headquarters of the Central Institute of Indian Languages?
+a) Madras
+b) Shimla
+c) Mysore
+d) Delhi
+ANS: c
+EXP: The CIIL was set up in Mysore (Mysuru) in 1969. Hyderabad, home of the English and Foreign Languages University, is the other language centre to remember.
+
+N: 46
+U: 6
+T: Hastings, Orientalist translation
+Q: Which British Governor started the translation of the *Bhagavad Gita* and the *Mahabharata* into English?
+a) Sir William Jones
+b) Warren Hastings
+c) Richard Williams
+d) Major Rennell
+ANS: b
+EXP: As Governor-General, Hastings supported Charles Wilkins, whose English *Gita* appeared in 1785 with a letter by Hastings in front. Jones was a judge and translator of *Shakuntala*, not a governor.
+
+N: 47
+U: 5
+T: Saussure, langue and parole
+Q: Who made the distinction between "langue" and "parole"?
+a) Ferdinand de Saussure
+b) Noam Chomsky
+c) Michael Halliday
+d) Dell Hymes
+ANS: a
+EXP: For Saussure *langue* is the shared system of a language and *parole* is the individual act of speaking. Chomsky's competence and performance is a similar but later pair.
+
+N: 48
+U: 5
+T: Krashen, second language acquisition
+Q: Who wrote *Principles and Practice in Second Language Acquisition*?
+a) David Nunan
+b) Peter Roach
+c) George Yule
+d) Stephen D. Krashen
+ANS: d
+EXP: Krashen's 1982 book sets out his five hypotheses, including the input hypothesis and the affective filter. Roach is known for work on English phonetics and Yule for *The Study of Language*.
+
+N: 49
+U: 5
+T: Esperanto
+Q: Who invented Esperanto, the most successful artificial auxiliary language?
+a) C. K. Ogden
+b) Ludwig Zamenhof
+c) Johann M. Schleyer
+d) Bronislaw Malinowski
+ANS: b
+EXP: Zamenhof, an eye doctor from Bialystok, published it in 1887. Schleyer invented the rival Volapük, and Ogden made Basic English.
+
+N: 50
+U: 5
+T: Morphology
+Q: ______ is the study of the internal construction of words.
+a) Phonology
+b) Semantics
+c) Semiotics
+d) Morphology
+ANS: d
+EXP: Morphology looks at how words are built from morphemes, as in un-friend-ly. Phonology studies sound systems, semantics meaning and semiotics signs in general.
+
+N: 51
+U: 6
+T: Charter Act of 1813
+Q: Which Act was a major turning point in the spread of English education in India?
+a) The Regulation Act of 1773
+b) The Charter Act of 1813
+c) The Indian Councils Act of 1935
+d) The Government of India Act of 1935
+ANS: b
+EXP: The Charter Act of 1813 made the East India Company set aside one lakh rupees a year for education and opened India to missionaries, which began the debate that led to Macaulay's Minute of 1835. The 1935 Act dealt with the structure of government.
+
+N: 52
+U: 3
+T: Raja Rao, Kanthapura
+Q: Which work by Raja Rao is seen as his major picture of Gandhi's non-violent movement in a small South Indian village?
+a) *Kanthapura*
+b) *The Serpent and the Rope*
+c) *The Cat and Shakespeare*
+d) *Comrade Kirillov*
+ANS: a
+EXP: *Kanthapura* (1938) is told by an old village woman, Achakka, and follows young Moorthy, who brings Gandhi's ideas to the village. *The Serpent and the Rope* is a philosophical novel set largely in Europe.
+
+N: 53
+U: 3
+T: Raja Rao, The Cat and Shakespeare
+Q: Which of his own books did Raja Rao call "a book of prayer"?
+a) *Kanthapura*
+b) *The Serpent and the Rope*
+c) *The Cat and Shakespeare*
+d) *Comrade Kirillov*
+ANS: c
+EXP: The phrase is attached to *The Cat and Shakespeare* (1965), a comic and mystical tale in which Govindan Nair teaches surrender to the divine, as a kitten lets its mother carry it. *The Serpent and the Rope* deals with the path of knowledge rather than surrender.
+
+N: 54
+U: 6
+T: Raja Ram Mohan Roy, letter of 1823
+Q: Raja Ram Mohan Roy's letter of 11 December 1823 is an important document in the introduction of bilingualism in the Indian subcontinent. To whom was it addressed?
+a) Lord Amherst
+b) Lord Macaulay
+c) Charles Grant
+d) Lord Castlereagh
+ANS: a
+EXP: Roy wrote to the Governor-General, Lord Amherst, asking for teaching in mathematics, science and other Western knowledge in place of a new Sanskrit college. Macaulay reached India only in 1834.
+
+N: 55
+U: 3
+T: R. K. Narayan, The Vendor of Sweets
+Q: In *The Vendor of Sweets*, what business does Jagan's son Mali propose?
+a) A sweet shop in America
+b) A story-writing machine
+c) A shop for traditional Indian artifacts
+d) An import-export cloth shop
+ANS: b
+EXP: Mali comes back from America with a plan to make and sell story-writing machines and wants his father to invest. The clash shows Gandhian tradition against borrowed modernity.
+
+N: 56
+U: 2
+T: Kamala Das, An Introduction
+Q: Who wrote the poem in which the speaker is told, "Don't write in English", because it is not her mother tongue?
+a) Kamala Das
+b) Toru Dutt
+c) Sarojini Naidu
+d) Eunice de Souza
+ANS: a
+EXP: The words are from "An Introduction", in *Summer in Calcutta* (1965), where Das answers her critics by claiming English as her own, half Indian and honest.
+
+N: 57
+U: 2
+T: Toru Dutt
+Q: With which poet did Indian English poetry move from imitation to authenticity?
+a) R. N. Tagore
+b) Toru Dutt
+c) Sri Aurobindo
+d) Ram Sharma
+ANS: b
+EXP: This is a well-known judgement on Toru Dutt, whose *Ancient Ballads and Legends of Hindustan* (1882) uses Indian myth and personal memory, as in "Our Casuarina Tree". Earlier poets had mostly copied the English Romantics.
+
+N: 58
+U: 3
+T: Chaman Nahal, Azadi
+Q: Lala Kanshi Ram is a character in which work?
+a) Arun Joshi's *The Strange Case of Billy Biswas*
+b) Kiran Desai's *The Inheritance of Loss*
+c) Chaman Nahal's *Azadi*
+d) R. K. Narayan's *The Guide*
+ANS: c
+EXP: Kanshi Ram is the grain merchant of Sialkot whose family is forced to leave for India at Partition. *Azadi* (1975) won the Sahitya Akademi Award.
+
+N: 59
+U: 6
+T: Alphonso-Karkala, Indo-Anglian
+Q: Who said that the term "Indo-Anglian" suggests a "relation between two countries (India and England) rather than a country and a language"?
+a) M. K. Srinivas
+b) Alphonso-Karkala
+c) M. K. Naik
+d) S. K. Desai
+ANS: b
+EXP: John B. Alphonso-Karkala made the point in *Indo-English Literature in the Nineteenth Century* (1970), where he preferred "Indo-English". M. K. Naik, the historian of the field, is tempting, but he chose the name "Indian English literature".
+
+N: 60
+U: 6
+T: Hinglish
+Q: Who edited *Chutnefying English: The Phenomenon of Hinglish*?
+a) Yamuna Kachru and B. B. Kachru
+b) B. B. Kachru and Rupert Snell
+c) Rita Kothari and Yamuna Kachru
+d) Rita Kothari and Rupert Snell
+ANS: d
+EXP: Kothari and Snell edited this 2011 collection on the mixing of Hindi and English in film, advertising and daily talk. The Kachrus are known for work on World Englishes, which makes the other options tempting.
+
+N: 61
+U: 7
+T: Raymond Williams, Culture and Society
+Q: In which year was Raymond Williams's *Culture and Society* published?
+a) 1956
+b) 1958
+c) 1960
+d) 1962
+ANS: b
+EXP: It came out in 1958, one year after Hoggart's *The Uses of Literacy*, and *The Long Revolution* followed in 1961. The three are founding texts of British cultural studies.
+
+N: 62
+U: 7
+T: Tylor, definition of culture
+Q: Who defined culture as the complex whole that includes knowledge, belief, art, morals, law, custom and other habits acquired by a person as a member of society?
+a) Edward Tylor
+b) John Storey
+c) Donna Haraway
+d) Antonio Gramsci
+ANS: a
+EXP: This is the famous opening definition of Tylor's *Primitive Culture* (1871), a starting point of anthropology. Storey writes textbooks on popular culture, and Gramsci is known for hegemony.
+
+N: 63
+U: 9
+T: Hayden White, The Burden of History
+Q: Who wrote "The Burden of History" (1966)?
+a) Walter Benjamin
+b) Henri Lefebvre
+c) Frantz Fanon
+d) Hayden White
+ANS: d
+EXP: White's essay argues that history has fallen behind both modern science and modern art, and it prepares for his *Metahistory* (1973). Benjamin wrote the "Theses on the Philosophy of History".
+
+N: 64
+U: 9
+T: Butler, Gender Trouble
+Q: Which of these is considered a founding text of Queer Theory?
+a) Judith Butler's *Gender Trouble* (1999)
+b) Simone de Beauvoir's *The Second Sex* (1949)
+c) Virginia Woolf's *A Room of One's Own* (1929)
+d) None of these
+ANS: a
+EXP: Butler's argument that gender is performative helped to start Queer Theory. The book first came out in 1990; the paper gives the date of the second edition. The other two are classics of feminism.
+
+// Option b is damaged in the scan ("On Hme!"), read as "On Time!".
+N: 65
+U: 7
+T: Film genres
+Q: Which of these belongs to the genre of horror films?
+a) *Stella*
+b) *On Time!*
+c) *Halloween*
+d) *Back Street*
+ANS: c
+EXP: John Carpenter's *Halloween* (1978) set the pattern for the slasher film. *Stella* and *Back Street* are melodramas about suffering women.
+
+N: 66
+U: 7
+T: Hoggart, The Uses of Literacy
+Q: Who wrote *The Uses of Literacy*?
+a) Michel Foucault
+b) Roland Barthes
+c) Edward Thompson
+d) Richard Hoggart
+ANS: d
+EXP: Hoggart's 1957 book studies working-class culture in northern England and the effect of mass media on it. He later founded the Birmingham Centre for Contemporary Cultural Studies. E. P. Thompson wrote *The Making of the English Working Class*.
+
+N: 67
+U: 7
+T: Ngugi wa Thiong'o
+Q: Ngugi wa Thiong'o is a writer and cultural theorist from:
+a) Uganda
+b) Nigeria
+c) Kenya
+d) South Africa
+ANS: c
+EXP: The Kenyan author of *A Grain of Wheat* and *Decolonising the Mind* gave up English for Gikuyu in his creative work. He studied at Makerere in Uganda, which makes option a tempting.
+
+N: 68
+U: 7
+T: Sembène, films
+Q: Which of these films was NOT directed by Ousmane Sembène?
+a) *Niaye* (1964)
+b) *In Search of Famine* (1980)
+c) *Xala* (1974)
+d) *Moolaadé* (2004)
+ANS: b
+EXP: *In Search of Famine* (*Akaler Sandhane*) is by the Indian director Mrinal Sen. Sembène, from Senegal, is often called the father of African film.
+
+N: 69
+U: 7
+T: Baudrillard, simulacra
+Q: Who wrote "The Precession of Simulacra"?
+a) Mark Poster
+b) C. T. Mohanty
+c) Jean Baudrillard
+d) Richard Dyer
+ANS: c
+EXP: It is the first essay of Baudrillard's *Simulacra and Simulation* (1981) and argues that the map now comes before the territory. Mark Poster edited Baudrillard's selected writings in English.
+
+N: 70
+U: 7
+T: Film terms, mise-en-scène
+Q: Which film term covers everything placed in front of the camera, such as setting, props, lighting, costume, make-up and the action of the characters?
+a) Montage
+b) Mise-en-scène
+c) Editing
+d) Diegesis
+ANS: b
+EXP: The French phrase means "putting on stage". Montage and editing are about joining shots, and diegesis is the world of the story.
+
+N: 71
+U: 8
+T: Pater, The Renaissance
+Q: "To feel the virtue of the poet or the painter, to disengage it, to set it forth, these are the three stages of the critic's duty." Who said this?
+a) John Dryden
+b) Walter Pater
+c) Matthew Arnold
+d) I. A. Richards
+ANS: b
+EXP: The sentence is from the Preface to Pater's *Studies in the History of the Renaissance* (1873), which bases criticism on the critic's own impression. Arnold wanted to see the object "as in itself it really is".
+
+N: 72
+U: 8
+T: Dryden, An Essay of Dramatic Poesy
+Q: In Dryden's *An Essay of Dramatic Poesy*, who stands for Dryden himself?
+a) Eugenius
+b) Crites
+c) Lisideius
+d) Neander
+ANS: d
+EXP: Neander, "the new man", defends English drama and rhyme. Crites speaks for the ancients, Eugenius for the moderns and Lisideius for the French.
+
+N: 73
+U: 8
+T: Coleridge, Biographia Literaria
+Q: In which year was *Biographia Literaria* published?
+a) 1817
+b) 1820
+c) 1821
+d) 1822
+ANS: a
+EXP: Coleridge's book came out in 1817, the same year as his *Sibylline Leaves*. It contains the theory of imagination and the criticism of Wordsworth's views on poetic diction.
+
+N: 74
+U: 8
+T: Cleanth Brooks, The Well Wrought Urn
+Q: Who wrote the essay collection *The Well Wrought Urn*?
+a) I. A. Richards
+b) Cleanth Brooks
+c) T. S. Eliot
+d) William Empson
+ANS: b
+EXP: Brooks's 1947 book of New Criticism includes "The Language of Paradox" and "The Heresy of Paraphrase". The title comes from Donne's "The Canonization".
+
+N: 75
+U: 8
+T: Coleridge, imagination
+Q: Complete Coleridge's statement: "______ dissolves, diffuses, dissipates, in order to recreate."
+a) Primary Imagination
+b) Secondary Imagination
+c) Fancy
+d) Emotion
+ANS: b
+EXP: The secondary imagination is the poet's conscious creative power, which breaks up what we perceive and makes it new. The primary imagination is the basic power of perception, and fancy only rearranges ready-made images.
+
+N: 76
+U: 8
+T: T. S. Eliot, objective correlative
+Q: In which essay is the term "objective correlative" used?
+a) "Tradition and the Individual Talent"
+b) "The Frontiers of Criticism"
+c) "Hamlet and His Problems"
+d) "The Fine Art of Reading"
+ANS: c
+EXP: In this 1919 essay Eliot says that *Hamlet* fails because the hero's emotion has no set of objects, situation or events that matches it. "Tradition and the Individual Talent" is known for the theory of impersonality.
+
+N: 77
+U: 8
+T: Richards, two uses of language
+Q: According to I. A. Richards, what are the two uses of language?
+a) The referential or scientific, and the emotive
+b) The fanciful and the superlative
+c) The ideational and the imitative
+d) None of these
+ANS: a
+EXP: In *Principles of Literary Criticism* Richards separates language used to point to facts from language used to stir feelings and attitudes. Poetry belongs to the second kind.
+
+N: 78
+U: 8
+T: Bharata, rasa theory
+Q: How many sthayi bhavas are there in Bharata's *Natyashastra*?
+a) Eight
+b) Six
+c) Nine
+d) Ten
+ANS: a
+EXP: Bharata lists eight permanent emotions, which match his eight rasas. The number nine is tempting because later critics such as Abhinavagupta accept shanta as a ninth rasa.
+
+N: 79
+U: 8
+T: Bharata, rasa theory
+Q: The sthayi bhava krodha (anger) gives rise to which rasa?
+a) Vira, the heroic
+b) Raudra, the furious
+c) Bibhatsa, the loathsome
+d) Adbhuta, the marvellous
+ANS: b
+EXP: Krodha leads to raudra. The heroic comes from utsaha (energy), the loathsome from jugupsa (disgust) and the marvellous from vismaya (wonder).
+
+N: 80
+U: 8
+T: Leavis, New Bearings in English Poetry
+Q: Who wrote *New Bearings in English Poetry*?
+a) T. S. Eliot
+b) F. R. Leavis
+c) I. A. Richards
+d) Edith Sitwell
+ANS: b
+EXP: Leavis's 1932 book presents Hopkins, Pound and Eliot as the poets who gave English verse a new direction.
+
+N: 81
+U: 9
+T: Yale School
+Q: Which critic does NOT belong to the Yale School?
+a) Paul de Man
+b) Gérard Genette
+c) J. Hillis Miller
+d) Geoffrey Hartman
+ANS: b
+EXP: Genette was a French structuralist, known for *Narrative Discourse*. The Yale group of deconstructive critics was de Man, Miller, Hartman and Harold Bloom.
+
+N: 82
+U: 9
+T: Derrida, metaphysics of presence
+Q: Which critic undermines the "metaphysics of presence"?
+a) Freud
+b) Saussure
+c) Derrida
+d) Bakhtin
+ANS: c
+EXP: Derrida uses the phrase for the Western habit of trusting a fixed centre or origin, such as the living voice, as the guarantee of meaning. In *Of Grammatology* he finds the same habit in Saussure, who prefers speech to writing.
+
+N: 83
+U: 9
+T: Friedan, The Feminine Mystique
+Q: Which book can be taken to mark the beginning of "second wave" feminism in America in the 1960s?
+a) Virginia Woolf's *A Room of One's Own*
+b) Betty Friedan's *The Feminine Mystique*
+c) Mary Ellmann's *Thinking About Women*
+d) Kate Millett's *Sexual Politics*
+ANS: b
+EXP: Friedan's 1963 book named the unhappiness of suburban housewives as "the problem that has no name". Ellmann (1968) and Millett (1970) came later in the same wave, and Woolf's essay is from 1929.
+
+N: 84
+U: 9
+T: Kristeva, intertextuality
+Q: In which essays does Julia Kristeva draw on Bakhtin and the Russian Formalists to propose "intertextuality"?
+a) "The Revolution in Poetic Language" and "Desire in Language"
+b) "The Bounded Text" and "Word, Dialogue and Novel"
+c) "Critical and Clinical" and "Proust and Signs"
+d) "Beyond Formalism" and "The Fate of Reading"
+ANS: b
+EXP: Both essays are from the late 1960s and introduce the idea that any text is a mosaic of quotations. Option a names two of her books, the pair in option c is by Deleuze and the pair in option d is by Hartman.
+
+N: 85
+U: 9
+T: Spivak, Reading The Satanic Verses
+Q: Who wrote the essay "Reading *The Satanic Verses*"?
+a) Edward Said
+b) Northrop Frye
+c) Mary Gillespie
+d) Gayatri Chakravorty Spivak
+ANS: d
+EXP: Spivak's essay, reprinted in *Outside in the Teaching Machine* (1993), reads Rushdie's novel together with the uses that were made of the affair. Said defended Rushdie publicly, which makes him tempting.
+
+N: 86
+U: 7
+T: Adorno and Horkheimer, culture industry
+Q: The term "culture industry" is associated with:
+a) Aijaz Ahmad
+b) Michèle Barrett
+c) Gayatri Chakravorty Spivak
+d) Adorno and Horkheimer
+ANS: d
+EXP: The two Frankfurt School thinkers used it in *Dialectic of Enlightenment* (1944) for mass-produced film, radio and magazines that keep people passive.
+
+N: 87
+U: 7
+T: Benjamin, The Work of Art
+Q: Which critic argued that technical inventions such as television, radio and cinema have changed the status of the "work of art"?
+a) Fredric Jameson
+b) Walter Benjamin
+c) Roland Barthes
+d) Stuart Hall
+ANS: b
+EXP: In "The Work of Art in the Age of Mechanical Reproduction" (1936) Benjamin says that copying destroys the "aura" of the single original and opens art to politics.
+
+N: 88
+U: 9
+T: Iser, reception theory
+Q: Which critic is known as an exponent of "reception theory"?
+a) Roland Barthes
+b) Paul de Man
+c) Wolfgang Iser
+d) Harold Bloom
+ANS: c
+EXP: Iser and Hans Robert Jauss led the Constance School. Iser's key ideas are the implied reader and the gaps that a reader fills in. Barthes also writes on the reader, but as a poststructuralist.
+
+N: 89
+U: 9
+T: Butler, Gender Trouble
+Q: Which critic describes gender as "the repeated stylization of the body"?
+a) Julia Kristeva
+b) Barbara Kruger
+c) Kate Millett
+d) Judith Butler
+ANS: d
+EXP: The phrase is from *Gender Trouble* and sums up performativity: repeated acts create the effect of a natural gender. Millett explains gender through patriarchy and power instead.
+
+N: 90
+U: 9
+T: Žižek, fantasy and the Real
+Q: Which critic argues that "Reality is a fantasy construction that enables us to mask the Real of our desire"?
+a) Žižek
+b) Freud
+c) Lacan
+d) Hegel
+ANS: a
+EXP: The sentence is from *The Sublime Object of Ideology* (1989). The "Real" is Lacan's term, so option c is the trap, but Žižek is the one who applies it to ideology in these words.
+
+N: 91
+U: 10
+T: Impact factor
+Q: Who introduced the term "impact factor" in the late 1950s?
+a) Kitsakom
+b) Eugene Garfield
+c) Charles Mansfield
+d) Chenija
+ANS: b
+EXP: Garfield, the founder of the Institute for Scientific Information, proposed the idea in the 1950s. It measures how often, on average, the recent articles of a journal are cited.
+
+N: 92
+U: 10
+T: MLA style, title of paper
+Q: Which statement about the title of a research paper is correct in MLA style?
+a) It must be centred
+b) It must be italicized
+c) It must be underlined
+d) It must be typed in all capital letters
+ANS: a
+EXP: MLA asks for the title in the centre of the page in ordinary type, with no italics, underlining, bold or full capitals. Italics are only for titles of works mentioned inside it.
+
+N: 93
+U: 10
+T: MLA style, capitalization
+Q: Which capitalization is standard when a title is copied into the works-cited list?
+a) KISS OF the SPIDER WOMAN (only "the" in small letters)
+b) KISS of THE SPIDER WOMAN (only "of" in small letters)
+c) Kiss of the spider woman (first word only)
+d) Kiss of the Spider Woman (all main words)
+ANS: d
+EXP: MLA uses title case: the first word, the last word and all main words take capitals, while articles and prepositions in the middle do not. Option c is the sentence case used in APA reference lists.
+
+N: 94
+U: 10
+T: Plagiarism
+Q: What do we call presenting another person's ideas, words or whole work as one's own?
+a) Editing
+b) Plagiarism
+c) Copyright
+d) Intellectual inspiration
+ANS: b
+EXP: Plagiarism is using a source without giving credit. Copyright is a legal right over a work, so a person can plagiarise even a text that is out of copyright.
+
+N: 96
+U: 10
+T: Word processing
+Q: What is Microsoft Word?
+a) A word processing package
+b) An imaging process
+c) A PowerPoint presentation
+d) A project presentation process
+ANS: a
+EXP: Word is used to write, edit and format documents. PowerPoint is a separate Microsoft program for slides.
+
+N: 97
+U: 10
+T: Research paper, title
+Q: Which statement about the title and subtitle of a research paper or report is INCORRECT?
+a) They should not be too long or obscure
+b) They must reflect the concept
+c) They must focus on the key aspects of the text
+d) They must contain aspects that the text does not deal with
+ANS: d
+EXP: A title is a promise about the content, so anything the paper does not discuss must stay out of it. The other three are ordinary good practice.
+
+N: 98
+U: 10
+T: MLA style, capitalization
+Q: In MLA style, which part of speech inside a title is NOT capitalized?
+a) Noun
+b) Preposition
+c) Verb
+d) Adjective
+ANS: b
+EXP: MLA keeps prepositions in lower case unless they are the first or last word, as in *The Old Man and the Sea* and *Heart of Darkness*. Articles and coordinating conjunctions follow the same rule.
+
+N: 99
+U: 10
+T: Primary data
+Q: What do we call data that is produced by planning and carrying out a sample survey?
+a) Secondary data
+b) Individual data
+c) Primary data
+d) Efficiency data
+ANS: c
+EXP: Primary data is collected first hand for the study itself, by survey, interview or experiment. Secondary data already exists, for example in census reports.
+
+N: 100
+U: 10
+T: Psychographic inventory
+Q: What do we call a battery of statements designed to capture a consumer's personality, interests, attitudes, beliefs and values?
+a) Psychographic inventory
+b) Personal study
+c) Academic study
+d) Industrial acumen
+ANS: a
+EXP: Psychographics describes people by their inner traits and lifestyle, where demographics uses facts such as age and income. An inventory is a set of statements that people rate.

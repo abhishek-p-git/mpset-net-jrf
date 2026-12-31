@@ -1,0 +1,877 @@
+# id: net-2017-11-p3
+# title: UGC NET English, November 2017, Paper 3
+# exam: UGC NET
+# cycle: November 2017
+# short: Nov 2017 P3
+# paper: 2
+# held: 5 November 2017
+# key: the site's own key as marked on EnglishFolio, built from cited sources; the page says no public copy of CBSE's answer key for this session survives
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/november-2017-paper-3/
+# complete: yes
+# sort: 2017.112
+
+N: 1
+U: 2
+T: Byron, Beppo
+Q: In which work by Byron does a wife believe that her husband is lost at sea and take a lover, after which the husband returns and everyone behaves agreeably? The verse mixes colloquial and formal registers.
+a) *Manfred*
+b) *Don Juan*
+c) *Beppo*
+d) *The Bride of Abydos*
+ANS: c
+EXP: *Beppo* (written in 1817) is set in the Venetian Carnival and is Byron's first comic poem in ottava rima, a trial run for *Don Juan*. *Manfred* is a gloomy verse drama and *The Bride of Abydos* a tragic Eastern tale.
+
+N: 2
+U: 2
+T: Dutt (Toru), Our Casuarina Tree
+Q: Who wrote "Our Casuarina Tree"?
+a) Sarojini Naidu
+b) Toru Dutt
+c) Rabindranath Tagore
+d) Kamala Das
+ANS: b
+EXP: The tree in the family garden at Baugmaree recalls the poet's dead brother and sister. The poem was published in *Ancient Ballads and Legends of Hindustan* (1882), after Toru Dutt's own death at twenty-one.
+
+N: 3
+U: 1
+T: Middleton, A Game at Chess
+Q: Which Jacobean political satire shows the Black King (Spain and the Jesuits) checkmated by the White Knight, Prince Charles? It drew crowds to the Globe until the Spanish ambassador protested and James I stopped it.
+a) *The Wonderful Yeare*
+b) *A Game at Chess*
+c) *A King and No King*
+d) *The Knight of the Burning Pestle*
+ANS: b
+EXP: Thomas Middleton's play ran for nine days in August 1624, a remarkable run for the time. *A King and No King* (Beaumont and Fletcher) and *The Knight of the Burning Pestle* (Beaumont) sound close because they have a king and a knight in the title.
+
+N: 4
+U: 9
+T: Jameson, Postmodernism
+Q: Fredric Jameson associates postmodern culture with ______ capitalism.
+a) market
+b) monopoly
+c) imperialist
+d) multinational
+ANS: d
+EXP: Following Ernest Mandel, Jameson pairs market capitalism with realism, monopoly or imperialist capitalism with modernism, and multinational ("late") capitalism with postmodernism. Options b and c are two names for the same second stage.
+
+N: 5
+U: 3
+T: Waugh, A Handful of Dust
+Q: In Evelyn Waugh's *A Handful of Dust*, John Andrew hears from the stable manager, Ben, about a mule in the First World War that drank its company's rum ration and died. What was the mule called?
+a) Peppermint
+b) Dopey
+c) Dynamo
+d) Pookey
+ANS: a
+EXP: Peppermint's story, which the little boy retells to his father on the way to church, is comic on the surface. It also prepares for the sudden death of John Andrew himself in a riding accident.
+
+N: 6
+U: 10
+T: Oxford English Dictionary
+Q: In which year did the *Oxford English Dictionary* appear in twelve volumes under its present title?
+a) 1928
+b) 1930
+c) 1933
+d) 1915
+ANS: c
+EXP: The first edition was finished in 1928 as *A New English Dictionary on Historical Principles*. The 1933 reissue in twelve volumes with a supplement took the name *Oxford English Dictionary*, so 1928 is the trap.
+
+N: 7
+U: 3
+T: Sterne, Tristram Shandy
+Q: Tristram Shandy is notorious for digression. In which volume does he at last reach the account of his own birth?
+a) Volume III
+b) Volume V
+c) Volume VIII
+d) Volume IX
+ANS: a
+EXP: Tristram starts from his conception in Volume I and is born only in Volume III, where Dr Slop's forceps crush his nose. The joke is that telling a life takes longer than living it.
+
+N: 8
+U: 3
+T: Cervantes, Don Quixote
+Q: Cervantes's *Don Quixote* looks forward to metafiction when the novelist:
+(a) says that the first chapters come from the archives of La Mancha.
+(b) says that the work is a faithful Spanish rendering of a Catalan text.
+(c) says that part of it was translated from the Arabic of the Moorish author Cide Hamete Benengeli.
+(d) says that he is rewriting the history of a medieval knight, mixing the heroic with the farcical.
+a) (a) and (b)
+b) (b) and (c)
+c) (a) and (c)
+d) (b) and (d)
+ANS: c
+EXP: The narrator pretends to be an editor who runs out of archive material in Chapter 8 and then finds the rest in an Arabic manuscript by Cide Hamete, which a Morisco translates for him. The language of the manuscript is Arabic, not Catalan.
+
+N: 9
+U: 8
+T: Plato, Republic
+Q: Plato argues that art is imitation. Which object does he use as his example?
+a) Cloud
+b) Chair
+c) Tree
+d) River
+ANS: b
+EXP: The argument needs a made object with three levels: the Form made by God, the thing made by the carpenter, and the painter's copy of it. Clouds, trees and rivers are not made by a craftsman, so only the chair fits. Check: in *Republic* X Plato's own examples are a bed (couch) and a table, not a chair.
+
+N: 10
+U: 6
+T: Wilkins (Charles), Bhagvat-Geeta
+Q: William Jones thought that the English translation of the *Bhagvat-Geeta* made in 1784 gave readers for the first time a reliable impression of Indian literature. Who was the translator?
+a) Charles Wilkins
+b) H. J. Colebrooke
+c) Rammohan Roy
+d) Nathaniel Halhed
+ANS: a
+EXP: Wilkins's translation, with a preface by Warren Hastings, was printed in London in 1785. Halhed is known for *A Code of Gentoo Laws* and a Bengali grammar, and Colebrooke for later Sanskrit scholarship.
+
+N: 11
+U: 1
+T: Wakefield Master, The Second Shepherds' Play
+Q: In which medieval play do Coll, Gib, Dan (Daw) and Mak appear?
+a) *Everyman*
+b) *The Castle of Perseverance*
+c) *The Second Shepherds' Play*
+d) *The Marshals*
+ANS: c
+EXP: Mak steals a sheep and hides it in a cradle as a baby, a comic parallel to the birth of Christ that ends the play. It is a mystery play from the Towneley cycle, while options a and b are moralities whose characters are abstractions.
+
+N: 12
+U: 3
+T: Kundera, The Unbearable Lightness of Being
+Q: In Milan Kundera's *The Unbearable Lightness of Being*, which terrible dreams does Tereza have because of Tomas's infidelities?
+(a) Cats are attacking her.
+(b) Wolves are attacking her.
+(c) She is dead and buried in a common grave with the corpses of strangers.
+(d) She is dead, stripped of her clothes and surrounded by other naked corpses.
+a) (a) and (c)
+b) (a) and (d)
+c) (b) and (c)
+d) (b) and (d)
+ANS: b
+EXP: Tereza's dreams come in cycles: cats that dig their claws into her, naked women marching round a pool, and herself dead among other corpses. Nakedness and being one body among many stand for her fear that she is only one of Tomas's women.
+
+N: 13
+U: 2
+T: Coleridge, The Mad Monk
+Q: Wordsworth's "Immortality Ode" begins by recalling a time when "meadow, grove, and stream" seemed celestial. In which poem does Coleridge have similar lines, about a time when earth, sea and skies were bright?
+a) "Fears in Solitude"
+b) "The Mad Monk"
+c) "To William Wordsworth"
+d) "Dejection: An Ode"
+ANS: b
+EXP: "The Mad Monk" (1800) has the phrase "There was a time when earth, and sea, and skies", before Wordsworth began his ode in 1802. "Dejection" is the better-known partner of the ode and also has "There was a time", but it goes on to speak of joy and distress and not of a landscape.
+
+N: 14
+U: 2
+T: Rossetti (Christina), Goblin Market
+Q: Which statement about Christina Rossetti's *Goblin Market* is NOT true?
+a) Laura buys the fruit with a golden lock of hair and a tear.
+b) Jeanie, who ate the fruit, pines away and looks for the goblins by night and day.
+c) When Laura goes back to the market she cannot see the goblins and only hears their cry.
+d) Laura's hair grows thin and grey and she fades towards decay.
+ANS: c
+EXP: Once she has eaten the fruit Laura can neither see nor hear the goblins; it is Lizzie who still hears the cry. Lizzie then faces the goblins and brings back the juice that cures her sister.
+
+N: 15
+U: 3
+T: Defoe, Moll Flanders
+Q: In which prison was Defoe's Moll Flanders born?
+a) Gatehouse
+b) King's Bench
+c) Newgate
+d) Ludgate
+ANS: c
+EXP: Moll's mother is a convicted thief in Newgate, whose sentence is put off because she is pregnant and who is then transported. Moll returns there as a prisoner late in the novel, so the plot comes full circle.
+
+N: 16
+U: 2
+T: Wright (Judith), Bora Ring
+Q: In which poem, beginning "The song is gone; the dance", does Judith Wright lament the lost culture of the Aboriginal people?
+a) "The Five Senses"
+b) "Legend"
+c) "Bullocky"
+d) "Bora Ring"
+ANS: d
+EXP: A bora ring is a ceremonial ground used in Aboriginal initiation. "Bullocky" is also from *The Moving Image* (1946), but it is about a white pioneer who drives a team of bullocks.
+
+N: 17
+U: 3
+T: Orwell, Nineteen Eighty-Four
+Q: In the early part of Orwell's *Nineteen Eighty-Four*, what evidence of the Party's dishonesty has Winston once held in his hands?
+a) Goldstein's confession that he works for the Party
+b) O'Brien's diary, which hints that Big Brother does not exist
+c) A photograph proving that accused men were abroad at the time of their supposed crime
+d) A colleague's statement that Inner Party members destroy records and forge documents
+ANS: c
+EXP: The newspaper photograph shows Jones, Aaronson and Rutherford in New York on the date when they had confessed to being on enemy soil. Winston drops it into the memory hole, and O'Brien uses the same picture against him later in the Ministry of Love.
+
+N: 18
+U: 1
+T: Dryden, The Indian Queen
+Q: What is *The Indian Queen*?
+a) A heroic tragedy in rhymed couplets by John Dryden
+b) A long free-verse poem by Keki Daruwalla
+c) The autobiography of an Indian princess in exile
+d) A fictional account of the life of Maharani Gayatri Devi
+ANS: a
+EXP: Dryden wrote it with his brother-in-law Sir Robert Howard, and it was staged in 1664. "Indian" here means the peoples of Mexico and Peru, and Dryden's *The Indian Emperour* is its sequel.
+
+N: 19
+U: 3
+T: Coetzee, Disgrace
+Q: In J. M. Coetzee's *Disgrace*, David Lurie is writing an opera about the last years in Italy of which Romantic poet?
+a) Blake
+b) Shelley
+c) Byron
+d) Coleridge
+ANS: c
+EXP: The opera is about Byron and his mistress Teresa Guiccioli, and Lurie, himself a seducer, at first identifies with Byron. In time his sympathy moves to the ageing Teresa. Shelley also died in Italy, which makes him the close distractor.
+
+N: 20
+U: 9
+T: Derrida, Structure, Sign and Play
+Q: Read the assertion and the reason.
+Assertion (A): There is no unity or absolute source of the myth.
+Reason (R): The source of the myth consists of shadows and virtualities that are elusive and nonexistent, so it is a mistake to look for a unity in myth.
+a) Both A and R are true, and R is the correct explanation of A.
+b) Both A and R are true, but R is not the correct explanation of A.
+c) A is true, but R is false.
+d) A is false, but R is true.
+ANS: a
+EXP: This is Derrida's comment on Lévi-Strauss in "Structure, Sign, and Play in the Discourse of the Human Sciences" (1966). Because no original version of a myth can be found, myth shows a structure without a centre, so R does explain A.
+
+N: 21
+U: 2
+T: Hughes (Ted), landscape
+Q: Which English landscape is prominent in the poetry of Ted Hughes?
+a) The cliffs of Cornwall
+b) The moors of Dorset
+c) The Yorkshire moors
+d) Chesil Beach
+ANS: c
+EXP: Hughes grew up at Mytholmroyd in the Calder Valley, the ground of poems such as "Wind" and the book *Remains of Elmet*. Dorset belongs to Hardy, whose Egdon Heath makes option b tempting.
+
+N: 22
+U: 4
+T: Chagla, Roses in December
+Q: What is the title of M. C. Chagla's autobiography?
+a) *Memoirs of My Working Life*
+b) *Without Fear or Favour*
+c) *Roses in December*
+d) *The Pen as My Sword*
+ANS: c
+EXP: Chagla was Chief Justice of the Bombay High Court and later a Union minister. *Without Fear or Favour* sounds right for a judge, since the words come from the judicial oath, but his book of 1973 is *Roses in December*.
+
+N: 23
+U: 4
+T: King James Bible, phrases
+Q: From which source did English get the expression "a leopard can't change its spots"?
+a) The King James Bible
+b) Chaucer
+c) Shakespeare
+d) The Royal Society
+ANS: a
+EXP: Jeremiah 13:23 asks, "Can the Ethiopian change his skin, or the leopard his spots?" Shakespeare also gave English many idioms, but biblical ones such as this and "the salt of the earth" spread through the 1611 translation.
+
+N: 24
+U: 3
+T: Camus, The Plague
+Q: Which statement about Camus's *The Plague* is NOT true?
+a) Dr Rieux describes the dying rats in terms of disease, especially bubonic plague.
+b) Father Paneloux, in his first sermon, reads the plague as a sign of the Apocalypse.
+c) M. Michel is the first victim of the plague.
+d) Tarrou thinks of the plague as a symbol of human indifference.
+ANS: b
+EXP: Paneloux's first sermon calls the plague God's punishment for the sins of Oran, not a sign of the end of the world. His second sermon is less certain, because in between he has watched a child die.
+
+N: 25
+U: 2
+T: Lydgate, The Siege of Thebes
+Q: John Lydgate's *The Siege of Thebes* is meant as a companion piece to which of Chaucer's tales?
+a) The Pardoner's Tale
+b) The Wife of Bath's Tale
+c) The Knight's Tale
+d) The Miller's Tale
+ANS: c
+EXP: In his prologue Lydgate joins the pilgrims at Canterbury and tells his story on the way home. It covers the war at Thebes that comes just before the events of the Knight's Tale, whose heroes Palamon and Arcite are Theban princes.
+
+N: 26
+U: 5
+T: Krashen
+Q: Which of these is NOT one of Stephen Krashen's hypotheses about second language acquisition?
+a) Input Hypothesis
+b) Affective Filter Hypothesis
+c) Monitor Hypothesis
+d) Writing Hypothesis
+ANS: d
+EXP: Krashen's five hypotheses are acquisition-learning, monitor, natural order, input (i+1) and affective filter. There is no writing hypothesis among them.
+
+N: 27
+U: 1
+T: Walcott, Pantomime
+Q: Which play by Derek Walcott explores colonial relations through the story of Robinson Crusoe?
+a) *Pantomime*
+b) *Dream on Monkey Mountain*
+c) *Ti-Jean and His Brothers*
+d) *The Charlatan*
+ANS: a
+EXP: In this two-character play (1978) a white hotel owner in Tobago and his Black employee swap the parts of Crusoe and Friday. *Dream on Monkey Mountain* also deals with colonial identity, but through the visions of the charcoal burner Makak.
+
+N: 28
+U: 9
+T: Anti-foundationalism
+Q: What does anti-foundationalism hold?
+a) Every theory asks different questions, so what counts as "fact" and "truth" differs in each case.
+b) All truth claims can be judged true or false, usually against empirical facts.
+c) Causal statements about dependent and independent variables can be made.
+d) Truth is the foundation of all representational experience.
+ANS: a
+EXP: Anti-foundationalists such as Richard Rorty and Stanley Fish deny that knowledge rests on a neutral ground outside our theories. Options b and c describe positivism, and option d is a foundationalist claim.
+
+N: 29
+U: 5
+T: Long (Michael), interaction hypothesis
+Q: Who is usually credited with the interaction hypothesis, which holds that face-to-face interaction promotes language proficiency?
+a) David Nunan
+b) Michael Long
+c) Alastair Pennycook
+d) Claire Kramsch
+ANS: b
+EXP: Long argued that when speakers negotiate meaning by checking and rephrasing, the input becomes comprehensible. This builds on Krashen's input hypothesis. Nunan is known for task-based teaching and Kramsch for culture in language teaching.
+
+N: 30
+U: 1
+T: Pinter, The Birthday Party
+Q: In Pinter's *The Birthday Party* two visitors terrorise Stanley. Who are they?
+(a) McGrath
+(b) Goldberg
+(c) McCann
+(d) Robinson
+a) (a) and (b)
+b) (b) and (c)
+c) (a) and (d)
+d) (b) and (d)
+ANS: b
+EXP: Goldberg does the smooth talking and McCann the menace, and together they break Stanley down with absurd questions and take him away. Their employer is never named, which is typical of the "comedy of menace".
+
+N: 31
+U: 2
+T: Keats, odes
+Q: Match the phrases with the poems by Keats.
+| (a) "beechen green" | (i) "Ode on a Grecian Urn" |
+| (b) gathering swallows | (ii) "Ode on Melancholy" |
+| (c) globed peonies | (iii) "Ode to a Nightingale" |
+| (d) green altar | (iv) "To Autumn" |
+a) (a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)
+b) (a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)
+c) (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)
+d) (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)
+ANS: d
+EXP: The nightingale sings in a plot "of beechen green", "gathering swallows twitter" in the last line of "To Autumn", and the melancholy man should feed his sorrow on "globed peonies". The green altar is the place of sacrifice on the urn.
+
+N: 32
+U: 4
+T: Dickens, letters
+Q: Which nineteenth-century novelist wrote, after the Indian Mutiny of 1857, that he wished to "exterminate the Race"?
+a) William Makepeace Thackeray
+b) Charles Dickens
+c) George Eliot
+d) Anthony Trollope
+ANS: b
+EXP: Dickens wrote this in a private letter to Angela Burdett-Coutts in October 1857. Thackeray, born in Calcutta, is tempting because of his Indian link. The letter is often cited in postcolonial studies of Victorian literature.
+
+N: 33
+U: 3
+T: Bunyan, The Pilgrim's Progress
+Q: In the second part of Bunyan's *The Pilgrim's Progress*, who are Christiana's companion and her guide?
+(a) Patience
+(b) Tenderheart
+(c) Mercy
+(d) Greatheart
+a) (c) and (d)
+b) (b) and (c)
+c) (a) and (d)
+d) (b) and (d)
+ANS: a
+EXP: Christiana sets out with her four sons and her young neighbour Mercy, and Great-heart leads and defends them. The second part (1684) shows a group on the road, unlike Christian's lonely journey in the first (1678).
+
+N: 34
+U: 1
+T: Ionesco, Amédée
+Q: In which play by Ionesco does a corpse keep growing until its huge leg thrusts onto the stage?
+a) *The Bald Soprano*
+b) *Amédée, or How to Get Rid of It*
+c) *Exit the King*
+d) *The Lesson*
+ANS: b
+EXP: The corpse in the next room of Amédée and Madeleine's flat grows with the dead feeling between the couple. Things that multiply or swell are typical of Ionesco, like the chairs in *The Chairs* and the animals in *Rhinoceros*.
+
+N: 35
+U: 3
+T: Johnson, Rasselas
+Q: Which character learns that complete happiness is hard to find, and hears the warning that "while you are making the choice of life, you neglect to live"?
+a) Lovelace in Richardson's *Clarissa*
+b) Rasselas in Johnson's *Rasselas*
+c) Matthew Bramble in Smollett's *Humphry Clinker*
+d) Harley in Mackenzie's *The Man of Feeling*
+ANS: b
+EXP: The poet Imlac says this to the prince, who has left the Happy Valley to study different ways of living. The last chapter is a "conclusion, in which nothing is concluded".
+
+N: 36
+U: 3
+T: Victorian literature, chronology
+Q: Which option gives the works in the order of their publication?
+a) *In Memoriam*, *A Christmas Carol*, *Men and Women*, *Henry Esmond*
+b) *A Christmas Carol*, *In Memoriam*, *Men and Women*, *Henry Esmond*
+c) *A Christmas Carol*, *In Memoriam*, *Henry Esmond*, *Men and Women*
+d) *In Memoriam*, *A Christmas Carol*, *Henry Esmond*, *Men and Women*
+ANS: c
+EXP: The dates are 1843 (Dickens), 1850 (Tennyson), 1852 (Thackeray) and 1855 (Browning). Options b and c differ only in the last two, so the pair to remember is *Esmond* before *Men and Women*.
+
+N: 37
+U: 3
+T: Munro, The Bear Came Over the Mountain
+Q: Which story by Alice Munro shows the effects of Alzheimer's disease on a household?
+a) "Dear Life"
+b) "Runaway"
+c) "The Bear Came Over the Mountain"
+d) "Dance of the Happy Shades"
+ANS: c
+EXP: Fiona goes into a care home, forgets her husband Grant and grows attached to another patient. Sarah Polley filmed the story as *Away from Her* (2006).
+
+N: 38
+U: 3
+T: Malory, Le Morte d'Arthur
+Q: Which work opens with the words "It befell in the days of Uther Pendragon"?
+a) *Sir Gawain and the Green Knight*
+b) *Le Morte d'Arthur*
+c) *Confessio Amantis*
+d) *Piers Plowman*
+ANS: b
+EXP: Uther is Arthur's father, so Malory's prose cycle begins with the story of Arthur's birth. Caxton printed it in 1485. *Sir Gawain* is also Arthurian, but it opens with the fall of Troy.
+
+N: 39
+U: 1
+T: Currimbhoy, Inquilab
+Q: What is the subject of Asif Currimbhoy's play *Inquilab*?
+a) The Naxalite movement
+b) The Freedom movement
+c) The Non-Cooperation movement
+d) The Khilafat movement
+ANS: a
+EXP: *Inquilab* deals with the Naxalite unrest in Bengal around 1970. The title means "revolution", a word known from the freedom struggle's slogan, which makes option b the trap. *Goa* and *The Doldrummers* are other plays by Currimbhoy.
+
+N: 40
+U: 1
+T: Stoppard, Rosencrantz and Guildenstern Are Dead
+Q: In Tom Stoppard's *Rosencrantz and Guildenstern Are Dead*, who says that death brings only silence and some second-hand clothes?
+a) Rosencrantz
+b) Guildenstern
+c) The Player
+d) Hamlet
+ANS: b
+EXP: Guildenstern is angry with the Player, whose actors die on stage every night and then get up for applause. He stabs the Player to make his point, but the knife turns out to be a stage prop.
+
+N: 41
+U: 3
+T: Thakazhi, Chemmeen
+Q: Who translated the Malayalam novel *Chemmeen* into English?
+a) A. K. Ramanujan
+b) Anita Nair
+c) Nandini Nopany
+d) Gita Krishnankutty
+ANS: b
+EXP: Thakazhi Sivasankara Pillai's novel (1956) about a fishing community was translated by the novelist Anita Nair in 2011. An earlier English version was made by Narayana Menon. Ramanujan translated from Kannada and Tamil.
+
+N: 42
+U: 2
+T: Browning (Elizabeth Barrett), The Dead Pan
+Q: Which Victorian poet wrote "God Himself is the best Poet, / And the Real is His song"?
+a) Lord Tennyson
+b) Robert Browning
+c) Matthew Arnold
+d) Elizabeth Barrett Browning
+ANS: d
+EXP: The lines come at the end of "The Dead Pan" (1844), in which the old gods give way to Christian truth and the poet is told to sing of real things. Robert Browning is the obvious distractor because of the shared name.
+
+N: 43
+U: 2
+T: Spender, Auden's Funeral
+Q: A poem on the death of a fellow poet says that he has become his words and that his listeners see the poems they hear written on his face. Who wrote it, and about whom?
+a) T. S. Eliot; Robert Frost
+b) Siegfried Sassoon; Wilfred Owen
+c) Stephen Spender; W. H. Auden
+d) Dylan Thomas; Robert Bridges
+ANS: c
+EXP: The lines are from "Auden's Funeral", Spender's elegy for his friend, who died in 1973. The heavily lined face of the older Auden is part of the point. It can be read beside Auden's own elegy for Yeats, who "became his admirers".
+
+N: 44
+U: 2
+T: Ginsberg, Howl
+Q: To whom is Allen Ginsberg's "Howl" dedicated?
+a) Lucien Carr
+b) Carl Solomon
+c) Herbert Huncke
+d) Jack Kerouac
+ANS: b
+EXP: Ginsberg met Solomon as a fellow patient in a psychiatric hospital, and the third part of the poem repeats "I'm with you in Rockland" to him. The whole book, *Howl and Other Poems*, has a wider dedication that includes Kerouac.
+
+N: 45
+U: 8
+T: Johnson, Preface and notes to Shakespeare
+Q: On which ground does Samuel Johnson NOT object to the death of Cordelia in *King Lear*?
+a) It is contrary to the natural ideas of justice.
+b) It is contrary to the Neoplatonic idea of decorum.
+c) It is contrary to the hope of the reader.
+d) It is contrary to the faith of the chronicles.
+ANS: b
+EXP: Johnson names justice, the reader's hope and the old chronicles, in which Cordelia survives to win the battle. He admits that he was too shocked to reread the last scenes until he had to edit them, and he defends Nahum Tate's happy ending.
+
+N: 46
+U: 1
+T: Hare, state-of-the-nation trilogy
+Q: Which play by David Hare is NOT part of his trilogy about British institutions?
+a) *The Absence of War*
+b) *Racing Demon*
+c) *The Power of Yes*
+d) *Murmuring Judges*
+ANS: c
+EXP: The trilogy of the early 1990s covers the Church (*Racing Demon*), the law (*Murmuring Judges*) and the Labour Party (*The Absence of War*). *The Power of Yes* (2009) is a later play about the financial crisis.
+
+N: 47
+U: 3
+T: Adichie, Americanah
+Q: What is the subject of the blog that makes Ifemelu successful in Chimamanda Ngozi Adichie's *Americanah*?
+a) Poverty
+b) Development
+c) Race
+d) Religion
+ANS: c
+EXP: Ifemelu says that she became Black only when she came to America, and her blog looks at American race relations as a Nigerian outsider. Posts from it are placed between the chapters of the 2013 novel.
+
+N: 48
+U: 3
+T: Joyce, A Portrait of the Artist
+Q: Why does Father Dolan punish Stephen with the pandybat in *A Portrait of the Artist as a Young Man*?
+a) Stephen is asking another student for a Latin answer.
+b) Stephen has not done his work because his glasses are broken.
+c) Stephen is looking out of the window towards the infirmary.
+d) Stephen is lost in memories of his mother and does not hear his name.
+ANS: b
+EXP: Stephen's glasses were broken on the cinder path, but Dolan calls it a trick and beats his hands. Stephen's complaint to the rector is his first stand against authority, and the end of Chapter 1.
+
+N: 49
+U: 3
+T: Silko, Ceremony
+Q: Which American novel uses non-linear narration to follow a Second World War veteran who is healed through Laguna myths and rituals?
+a) *Dred*
+b) *Beloved*
+c) *Ceremony*
+d) *End Zone*
+ANS: c
+EXP: Leslie Marmon Silko's *Ceremony* (1977) mixes Tayo's story with Laguna Pueblo poems and legends. *Beloved* is also non-linear and about trauma, but its subject is slavery.
+
+N: 50
+U: 1
+T: Chekhov, The Cherry Orchard
+Q: What illusion does Lyubov Ranevsky have when she looks at the orchard in Chekhov's *The Cherry Orchard*?
+a) She sees it gleaming with a bluish aura.
+b) She sees her dead mother walking through it.
+c) She sees it full of ripe fruit with no leaves.
+d) She sees her childhood friends playing in it.
+ANS: b
+EXP: In Act I she takes a white, bending tree for her mother in a white dress. The orchard stands for her childhood and a vanished way of life, which is why she cannot agree to Lopakhin's plan to cut it down.
+
+N: 51
+U: 2
+T: Swift (Jonathan), Verses on the Death of Dr. Swift
+Q: What prompted Jonathan Swift to write "Verses on the Death of Dr. Swift"?
+a) A conversation with John Gay
+b) Reading a maxim by La Rochefoucauld
+c) A walk near St James's graveyard in Dublin
+d) Reading Burton's *The Anatomy of Melancholy*
+ANS: b
+EXP: The maxim says that in the troubles of our best friends we find something that does not displease us. Swift tests it by imagining how his own friends will take the news of his death.
+
+N: 52
+U: 5
+T: French loanwords
+Q: Which two of these words were borrowed from French after the Norman Conquest?
+(a) mutton
+(b) pork
+(c) sheep
+(d) swine
+a) (a) and (b)
+b) (a) and (c)
+c) (b) and (d)
+d) (c) and (d)
+ANS: a
+EXP: The animals kept their Old English names (sheep, swine, cow), while the meat on the table took French ones (mutton, pork, beef). Walter Scott makes the same point through Wamba the jester in *Ivanhoe*.
+
+N: 53
+U: 1
+T: Aeschylus, Oresteia
+Q: Which statement about the *Oresteia* of Aeschylus is NOT true?
+a) Cassandra, cursed by Apollo, foretells Agamemnon's death, but no one believes her.
+b) Aegisthus hates Agamemnon because the two were rivals for Clytemnestra's hand.
+c) Orestes meets Clytemnestra, pretends to be a stranger and tells her that Orestes is dead.
+d) Orestes escapes from the Furies while they sleep, and Clytemnestra's ghost wakes them.
+ANS: b
+EXP: Aegisthus wants revenge for his father Thyestes, who was tricked by Agamemnon's father Atreus into eating his own children. Statement c is from *The Libation Bearers* and statement d from *The Eumenides*.
+
+N: 54
+U: 1
+T: Shakespeare, The Two Gentlemen of Verona
+Q: In which play by Shakespeare does a female character, played by a boy actor, first disguise herself as a man?
+a) *The Two Gentlemen of Verona*
+b) *As You Like It*
+c) *Twelfth Night*
+d) *A Midsummer Night's Dream*
+ANS: a
+EXP: Julia follows Proteus dressed as the page Sebastian in this early comedy. Rosalind and Viola are the more famous examples, but their plays came later, and no woman dresses as a man in *A Midsummer Night's Dream*.
+
+N: 55
+U: 8
+T: Coleridge, Biographia Literaria
+Q: For Coleridge, our power to perceive symbols in the world around us is related to:
+a) the primary imagination
+b) the secondary imagination
+c) fancy
+d) intuition
+ANS: a
+EXP: Coleridge calls the primary imagination "the living Power and prime Agent of all human Perception", so perceiving belongs to it. The secondary imagination is its conscious echo in the poet, which dissolves and recreates, and fancy only rearranges fixed images.
+
+N: 56
+U: 6
+T: English in India, official status
+Q: After independence English, though not an Indian language, was given the status of an ______ in India.
+a) additional language
+b) ancillary language
+c) associate language
+d) administrative language
+ANS: c
+EXP: The Constitution allowed English for fifteen years from 1950, and the Official Languages Act of 1963 let it continue beside Hindi. It is therefore called the associate official language of the Union.
+
+N: 57
+U: 4
+T: Steele, The Tatler
+Q: Which English journal announced that it was meant for "politick persons" but then amused its readers with accounts of gallantry, pleasure and entertainment?
+a) *The Spectator*
+b) *The Tatler*
+c) *The Daily Courant*
+d) *The Review*
+ANS: b
+EXP: Richard Steele wrote as Isaac Bickerstaff in *The Tatler* (1709-11) and dated his reports from different coffee houses. *The Spectator* followed in 1711 and gave up news altogether, while *The Review* was Defoe's political paper.
+
+N: 58
+U: 5
+T: Grammar-translation method
+Q: Which of these is NOT a feature of the grammar-translation method?
+a) A focus on grammar rules
+b) Learning vocabulary by heart
+c) Inductive teaching
+d) A focus on the written language
+ANS: c
+EXP: Grammar-translation is deductive: the rule comes first and the learner applies it by translating sentences. In inductive teaching, which the direct method prefers, learners work out the rule from examples.
+
+N: 59
+U: 3
+T: Markandaya, Nectar in a Sieve
+Q: Who is the narrator of Kamala Markandaya's *Nectar in a Sieve*?
+a) Premala
+b) Saroja
+c) Rukmani
+d) Mira
+ANS: c
+EXP: Rukmani, a poor farmer's wife married at twelve to Nathan, looks back on hunger, drought and the coming of the tannery in the 1954 novel. The title is from Coleridge's line "Work without Hope draws nectar in a sieve". Mira is the narrator of *Some Inner Fury*.
+
+N: 60
+U: 9
+T: New Historicism
+Q: How would a New Historicist understand Derrida's statement that "there is nothing outside the text"?
+a) Critics should confine themselves to literary works.
+b) Language shapes what we perceive, so it is a prison with no reality beyond it.
+c) Meaning exists only within the text, against the mimetic view of literature.
+d) "Literature" covers all cultural artefacts and the values and power relations in them, so nothing lies outside the text in this broad sense.
+ANS: d
+EXP: New Historicists read a play, a law and a travel report side by side as parts of one culture, the "textuality of history" in Louis Montrose's phrase. Option c is closer to a formalist or strict textual reading.
+
+N: 61
+U: 3
+T: Austen, heroines
+Q: Which two heroines of Jane Austen judge rightly from the start but are neglected, and are later valued by the people who had belittled them?
+(a) Elizabeth Bennet
+(b) Fanny Price
+(c) Emma Woodhouse
+(d) Anne Elliot
+a) (a) and (c)
+b) (b) and (d)
+c) (c) and (d)
+d) (a) and (d)
+ANS: b
+EXP: Fanny (*Mansfield Park*) and Anne (*Persuasion*) are the quiet heroines whose families overlook them. Elizabeth and Emma are lively and admired, and their plots turn on learning that they have been wrong.
+
+N: 62
+U: 5
+T: English as a lingua franca
+Q: What is English called when it is used between speakers who do not share a first language?
+a) English for specific purposes
+b) English for basic purposes
+c) English as a lingua franca
+d) English as a language tool
+ANS: c
+EXP: A lingua franca is any common language used between people with different mother tongues. English for specific purposes (ESP) means courses shaped by a job or subject, such as English for nurses.
+
+N: 63
+U: 3
+T: Melville, Billy Budd
+Q: For the opera of which story did E. M. Forster write the libretto?
+a) *Heart of Darkness*
+b) *The Man Who Would Be King*
+c) *Billy Budd*
+d) *Death in Venice*
+ANS: c
+EXP: Forster and Eric Crozier wrote the libretto of Benjamin Britten's *Billy Budd* (1951) from Melville's novella. Britten also made an opera of *Death in Venice* (1973), but that libretto is by Myfanwy Piper.
+
+N: 64
+U: 3
+T: Premchand, translators
+Q: Which of these translators did NOT translate Premchand's *Godaan*?
+a) Jai Ratan
+b) P. Lal
+c) Gordon C. Roadarmel
+d) Christopher R. King
+ANS: d
+EXP: Jai Ratan and P. Lal worked together on a version of 1957, and Roadarmel's *The Gift of a Cow* appeared in 1968. King translated another Premchand novel, *Gaban*.
+
+N: 65
+U: 3
+T: George Eliot, Middlemarch
+Q: Why is Fred Vincy in debt in George Eliot's *Middlemarch*?
+a) He took a large loan to woo Mary Garth.
+b) He is an inveterate gambler.
+c) He is paying off a blackmailer.
+d) He ran a charity that failed.
+ANS: b
+EXP: Fred's debt of 160 pounds comes from horses and billiards, and his failure to pay it falls on Caleb Garth, who had signed the bill. Blackmail in this novel belongs to Raffles and Bulstrode. Check: the novel itself says that Fred "was not a gambler" in the full sense, so this option is only the nearest fit.
+
+N: 66
+U: 2
+T: Blake, Songs of Innocence and of Experience
+Q: Match the phrases with the poems by Blake.
+| (a) "mind-forg'd manacles" | (i) "The Tyger" |
+| (b) "eternal winter" | (ii) "The Sick Rose" |
+| (c) "fearful symmetry" | (iii) "London" |
+| (d) "crimson joy" | (iv) "Holy Thursday" |
+a) (a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)
+b) (a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)
+c) (a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)
+d) (a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)
+ANS: c
+EXP: All four are from *Songs of Experience*. There are two "Holy Thursday" poems, and "eternal winter" is in the Experience one, which protests at poor children in "a rich and fruitful land".
+
+N: 67
+U: 2
+T: The Owl and the Nightingale
+Q: Who is chosen as the judge of the debate in *The Owl and the Nightingale*?
+a) Master Henry of Shrewsbury
+b) Master William of Hereford
+c) Master Freeman of Stamford
+d) Master Nicholas of Guildford
+ANS: d
+EXP: The birds agree to take their quarrel to Nicholas, but the poem ends before he gives a verdict. The praise of his wisdom has made some readers think that he was the author of this early Middle English debate poem.
+
+N: 68
+U: 1
+T: Goethe, Faust
+Q: What stops Faust from killing himself in Goethe's *Faust*?
+a) The archangel Gabriel intervenes.
+b) His assistant Wagner persuades him.
+c) He hears the Easter bells.
+d) Mephistopheles offers him magic powers.
+ANS: c
+EXP: As he lifts the cup of poison the bells and the Easter choir bring back the faith of his childhood. Mephistopheles comes to him only after this, first in the shape of a poodle.
+
+N: 69
+U: 3
+T: Conrad, The Shadow-Line
+Q: In which novel by Conrad is a young captain, like the Ancient Mariner, haunted on a becalmed ship with a sick crew and troubled by a sense of his own unworthiness?
+a) *Under Western Eyes*
+b) *The Shadow-Line*
+c) *Victory*
+d) *The Rescue*
+ANS: b
+EXP: The shadow line (1917) is the border between youth and maturity that the narrator crosses in his first command. The mate believes that the dead former captain is holding the ship back.
+
+N: 70
+U: 2
+T: Larkin, An Arundel Tomb
+Q: Which poem by Philip Larkin ends with the line "What will survive of us is love"?
+a) "This Be the Verse"
+b) "An Arundel Tomb"
+c) "High Windows"
+d) "Next, Please"
+ANS: b
+EXP: The poem looks at the stone figures of an earl and countess holding hands. The famous last line is hedged by the words before it, which call it an "almost-instinct almost true".
+
+N: 71
+U: 1
+T: Congreve, The Way of the World
+Q: The epilogue to Congreve's *The Way of the World* warns those who hunt for real people behind the characters. What does the warning mean?
+a) Critics should not be ill-natured.
+b) Critics should not look for portraits of real people, and should remember that the play is a social satire.
+c) Critics should avoid malicious reviews for fear of a libel suit.
+d) Critics should find the real-life model for each character.
+ANS: b
+EXP: Congreve says that satire draws types from many people, as a painter joins the beauties of many faces in one portrait. Reading it as an attack on one person turns satire into libel, which is why the word "libel" in option c is a trap.
+
+N: 72
+U: 2
+T: Donne, Holy Sonnets
+Q: Which poem is an elegy on John Donne's wife, who died in 1617?
+a) "Death, be not proud"
+b) "Thou hast made me"
+c) Holy Sonnet 17
+d) "At the round earth's imagined corners"
+ANS: c
+EXP: It begins "Since she whom I loved hath paid her last debt" and turns from grief for Anne More to the love of God. The other three are also Holy Sonnets, but they are about Donne's own death and judgement.
+
+P: (Passage summarised in our own words.) Questions 73 to 75 are on the poem "Bored" by Margaret Atwood. The speaker remembers the many times she was bored while she helped a man with outdoor work. She held the log while he sawed it, held the string and marked the rows of the garden, and sat in the car or the boat while he drove and steered. It was not even boredom, she says, but looking hard and close at small details: rock, moss, his fingers and nails. She uses the word "minutiae" for these things. Now she remembers those days as sunny, although it often rained. Then she could hardly wait to get away. Now she wonders whether boredom is happier. It is for dogs or groundhogs. Now, she says, she would know too much.
+
+N: 73
+U: 2
+T: Atwood, Bored
+Q: Where do the memories introduced by "All those times" place the speaker?
+a) In a city suburb
+b) At a mountain resort
+c) In a natural environment
+d) At a highway motel
+ANS: c
+EXP: Logs, garden rows, boats, rock and moss all belong to life outdoors. Nothing in the poem suggests a holiday, which rules out the resort and the motel.
+
+N: 74
+U: 2
+T: Atwood, Bored
+Q: Which two words best describe the repetitive quality of the speaker's life?
+(a) details
+(b) the car
+(c) the wood
+(d) the minutiae
+a) (a) and (b)
+b) (a) and (d)
+c) (b) and (c)
+d) (c) and (d)
+ANS: b
+EXP: "Details" and "minutiae" (tiny matters) are general words that sum up the routine. The car and the wood are only single examples of it.
+
+N: 75
+U: 2
+T: Atwood, Bored
+Q: Which statement best gives the theme of the poem?
+a) Dogs and groundhogs live better lives than people.
+b) The boring rhythm of repeated tasks in human life cannot be escaped, wherever one is.
+c) Living in nature makes a person short-sighted.
+d) Knowledge is a cure for boredom.
+ANS: b
+EXP: The poem builds its rhythm from a list of repeated chores, and that supports b. Option a takes one image too literally, and option d reverses the end, where knowing more has not made the speaker happier.
+P: end

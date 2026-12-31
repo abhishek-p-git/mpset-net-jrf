@@ -1,0 +1,631 @@
+# id: net-2023-12-s2-p2
+# title: UGC NET English, December 2023, shift 2
+# exam: UGC NET
+# cycle: December 2023
+# short: Dec 2023 S2
+# paper: 2
+# held: 14 December 2023, second shift
+# key: NTA final key, as marked on EnglishFolio
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2023-shift-2/
+# complete: no, 51 of 100; questions 52-100 left out because the source page could be read only as far as question 51
+# sort: 2023.122
+
+N: 1
+U: 8
+T: Leavis
+Q: Which of these is not a book by F. R. Leavis?
+a) *Education and the University* (1943)
+b) *Culture and Practical Reason* (1976)
+c) *English Literature in Our Time and the University* (1969)
+d) *Revaluation* (1936)
+ANS: b
+EXP: *Culture and Practical Reason* is by the anthropologist Marshall Sahlins. Leavis's interest in English as the centre of the university explains the titles in (a) and (c).
+
+N: 2
+U: 1
+T: Shaw, Mrs Warren's Profession
+Q: Which of these texts is not about disability?
+a) Madeleine Ryan's *A Room Called Earth*
+b) Gabrielle Zevin's *Tomorrow, and Tomorrow, and Tomorrow*
+c) G. B. Shaw's *Mrs Warren's Profession*
+d) Julia Heaberlin's *We Are All the Same in the Dark*
+ANS: c
+EXP: Shaw's play deals with prostitution and the money behind respectable society. The other three are recent novels in which autism or physical disability is important.
+
+N: 3
+U: 5
+T: Pidgin and creole
+Q: Which statement defines a pidgin?
+a) A shared lingua franca that is nobody's native language
+b) A language with many varieties and dialects all over the world
+c) An African language that native people use to display their culture
+d) A language with a structured grammar and sound system spoken in Australia
+ANS: a
+EXP: A pidgin is a simplified language that grows up between groups with no common tongue, often for trade. When children learn it as their first language and it expands, it becomes a creole.
+
+N: 4
+U: 5
+T: Saussure, synchronic and diachronic
+Q: What is the study of language across time, such as the history of its changes, called?
+a) Diachronic
+b) Synchronic
+c) Syntagmatic
+d) Paradigmatic
+ANS: a
+EXP: *Dia* means "through" and *chronos* "time". Synchronic study looks at a language at one moment. Syntagmatic and paradigmatic name relations between signs, not kinds of study in time.
+
+N: 5
+U: 5
+T: Homonyms
+Q: Which statement correctly defines homonyms?
+a) Morphemes that sound different but mean the same
+b) Morphemes that sound the same but mean different things
+c) Morphemes that are added to other morphemes
+d) Morphemes that sound the same but are spelled differently
+ANS: b
+EXP: "Bank" of a river and "bank" for money are homonyms. Option (a) describes synonyms and (c) affixes. Option (d) is too narrow, since homonyms may share their spelling.
+
+N: 6
+U: 5
+T: Pragmatics
+Q: Which statement correctly defines pragmatics?
+a) The study of the units of meaning and their patterns of occurrence
+b) The study of meaning
+c) The study of meaning in context
+d) The study of sounds
+ANS: c
+EXP: Pragmatics asks what a speaker means in a situation: "It's cold in here" may be a request to shut the window. Meaning without the context of use is semantics, option (b).
+
+N: 7
+U: 5
+T: Chomsky, Universal Grammar
+Q: Which statement does not fit Universal Grammar?
+a) It holds that some aspects of syntax are universal.
+b) It holds that all languages share the same categories and relations.
+c) It was proposed by Edward Sapir.
+d) It rests on the idea that the human brain has an innate mental grammar.
+ANS: c
+EXP: Universal Grammar is linked with Noam Chomsky. Sapir is known for the Sapir-Whorf hypothesis, which points the other way and stresses how languages differ and shape thought.
+
+N: 8
+U: 5
+T: Grammar, inversion
+Q: Which statement defines inversion?
+a) An auxiliary or other verb comes at the end of the sentence.
+b) An auxiliary or other verb comes before its subject.
+c) An auxiliary can be left out without changing the meaning.
+d) An auxiliary is essential.
+ANS: b
+EXP: Inversion turns the normal subject and verb order round, as in "Are you ready?" or "Never have I seen such rain".
+
+N: 9
+U: 5
+T: Grammar, split infinitive
+Q: Which statement defines a split infinitive?
+a) An adverb comes between "to" and the rest of the infinitive.
+b) An adjective comes between "to" and the rest of the infinitive.
+c) An adjective comes before a bare infinitive.
+d) An adverb follows a to-infinitive.
+ANS: a
+EXP: "To boldly go" is the famous example: "boldly" splits "to go". Older grammar books forbid it, but it is widely accepted today.
+
+N: 10
+U: 5
+T: Saussure, langue and parole
+Q: Which statement about Saussure's *Course in General Linguistics* is not true?
+a) It was published after his death, in 1915.
+b) It discusses *langue* and *parole*.
+c) *Langue* means the actual oral and written communication of members of a speech community.
+d) Saussure argued for the synchronic study of language.
+ANS: c
+EXP: Actual speech and writing is *parole*. *Langue* is the shared system that makes it possible. Check: the *Course* came out in 1916, not 1915, so statement (a) is not accurate either.
+
+N: 11
+U: 3
+T: Transgender narratives
+Q: Which of these texts is not based on transgender issues?
+a) Dayanita Singh's *Myself Mona Ahmed*
+b) Arundhati Roy's *The Ministry of Utmost Happiness*
+c) Anil Menon's *The Beast with Nine Billion Feet*
+d) Hoshang Merchant's *The Man Who Would Be Queen*
+ANS: c
+EXP: Anil Menon's book is science fiction for young readers, set in a future Pune. Roy's novel has Anjum, a hijra, at its centre, and Dayanita Singh's photo book follows the life of her friend Mona Ahmed.
+
+N: 12
+U: 9
+T: Nkrumah, Neo-Colonialism
+Q: Who called neo-colonialism the worst form of imperialism, because it gives power without responsibility to those who practise it and exploitation without redress to those who suffer it?
+a) Robert J. C. Young
+b) Edward W. Said
+c) Kwame Nkrumah
+d) Ngũgĩ wa Thiong'o
+ANS: c
+EXP: Nkrumah, Ghana's first president, says this in *Neo-Colonialism: The Last Stage of Imperialism* (1965). His title echoes Lenin's *Imperialism, the Highest Stage of Capitalism*.
+
+N: 13
+U: 6
+T: NEP 2020, Indian languages
+Q: Which statement about the National Education Policy 2020 is not true?
+a) It recommends an Indian Institute of English Literature and Interpretation.
+b) It recommends high-quality programmes in translation and interpretation.
+c) It recommends academies for each language in the Eighth Schedule.
+d) It recommends that proficiency in Indian languages should count towards qualification for employment.
+ANS: a
+EXP: The body that NEP 2020 proposes is the Indian Institute of Translation and Interpretation (IITI). The false option keeps part of the name but swaps "Translation" for "English Literature".
+
+N: 14
+U: 4
+T: Thomas Wilson, The Arte of Rhetorique
+Q: Who wrote *The Art of Rhetoric*?
+a) Cleanth Brooks
+b) Sir Thomas Wilson
+c) Sir John Cheke
+d) Raymond Williams
+ANS: b
+EXP: Wilson's *The Arte of Rhetorique* (1553) is an early full treatment of rhetoric in English. It is known for its attack on "inkhorn terms", needlessly learned borrowed words.
+
+N: 15
+U: 8
+T: Sidney, An Apology for Poetry
+Q: Which poet said that poetry has fallen from almost the highest regard of learning to be the laughing-stock of children?
+a) William Wordsworth
+b) Sir Philip Sidney
+c) William Blake
+d) George Gascoigne
+ANS: b
+EXP: Sidney says this at the start of *An Apology for Poetry* (published 1595) to explain why "poor Poetry" needs a defence. The essay is often seen as an answer to Stephen Gosson's attack.
+
+N: 16
+U: 9
+T: Derrida, bricolage
+Q: What does "bricolage" mean in Derrida's usage?
+a) Borrowing concepts from various sources and reshaping them for one's own purposes
+b) The endless play of signifiers
+c) Deconstructing concepts to arrive at truth
+d) *Différance*
+ANS: a
+EXP: Derrida takes the word from Lévi-Strauss in "Structure, Sign and Play" and says that every discourse is bricolage, since all of us work with borrowed tools. A *bricoleur* is a handyman who uses whatever is to hand.
+
+N: 17
+U: 9
+T: Anthropocene
+Q: How does Paul J. Crutzen describe the Anthropocene?
+a) As a new world order
+b) As a post-political spirit of the age
+c) As a decisive human impact on the environment and biosphere of the Earth
+d) As an aporia of grand narratives in a post-globalised world
+ANS: c
+EXP: Crutzen, a Nobel-winning chemist, and Eugene Stoermer put the term forward in 2000 for an age in which humans change the planet itself. It is now a key word in ecocriticism.
+
+N: 18
+U: 3
+T: Abdulrazak Gurnah, Nobel Prize
+Q: Who received the Nobel Prize in Literature for 2021?
+a) Louise Glück
+b) Annie Ernaux
+c) Abdulrazak Gurnah
+d) Peter Handke
+ANS: c
+EXP: Gurnah, born in Zanzibar, writes about colonialism and refugees in novels such as *Paradise* and *Afterlives*. Handke won for 2019, Glück for 2020 and Ernaux for 2022.
+
+N: 19
+U: 8
+T: Shklovsky, defamiliarisation
+Q: Who defined defamiliarisation (*ostranenie*) as an artistic technique that renews our perception?
+a) Viktor Shklovsky
+b) Roman Jakobson
+c) Jacques Derrida
+d) Vladimir Propp
+ANS: a
+EXP: In "Art as Technique" (1917) Shklovsky says that art exists to make the stone stony, that is, to make us see things afresh. Jakobson gave the related idea of "literariness", and Propp studied folktales.
+
+N: 20
+U: 9
+T: Sartre and Camus
+Q: What is the core of Sartre's response to Camus's *The Rebel*?
+a) The rejection of spiritual elements
+b) The charge that Camus gives up historical responsibility and commitment
+c) An ethics of narrative
+d) The problem of bad faith
+ANS: b
+EXP: Camus's book (1951) condemned revolutionary violence, and a hostile review in Sartre's journal *Les Temps modernes* led to an open quarrel in 1952. Sartre held that Camus had stepped out of history. "Bad faith" is Sartre's own concept, but not the issue here.
+
+N: 21
+U: 2
+T: Donne
+Q: Name the poet who wrote all of these: "A Hymn to God the Father", "Elegy on Mistress Bulstrode", "Hymn to God, My God, in My Sickness" and "A Valediction: Of Weeping".
+a) William Shakespeare
+b) Christopher Marlowe
+c) John Donne
+d) Ben Jonson
+ANS: c
+EXP: "Valediction" poems and hymns that argue with God are marks of Donne. Ben Jonson is the trap, because he too has a poem called "A Hymn to God the Father".
+
+N: 22
+U: 3
+T: Speculative fiction
+Q: Who coined the term "speculative fiction"?
+a) Hugo Gernsback
+b) Robert A. Heinlein
+c) Dan Bloom
+d) John Stuart Mill
+ANS: b
+EXP: Heinlein used it in a 1947 essay on writing science fiction and is usually given the credit. Gernsback is linked with "scientifiction", and Dan Bloom with "cli-fi", climate fiction.
+
+N: 23
+U: 2
+T: Marvell, The Definition of Love
+Q: Which poem opens with these lines?
+"My love is of a birth as rare
+As 'tis for object strange and high;
+It was begotten by Despair
+Upon Impossibility."
+a) "The Garden"
+b) "An Horatian Ode"
+c) "The Definition of Love"
+d) "To His Coy Mistress"
+ANS: c
+EXP: Marvell defines a perfect love that can never be fulfilled, and compares it to parallel lines that never meet. All four options are poems by Marvell, so the lines themselves must be known.
+
+N: 24
+U: 3
+T: Mary Shelley, The Last Man
+Q: Who wrote the pandemic novel *The Last Man*?
+a) Mary Shelley
+b) José Saramago
+c) Ahmed Ali
+d) Gabriel García Márquez
+ANS: a
+EXP: *The Last Man* (1826) imagines a plague that wipes out humanity in the twenty-first century. Saramago's novel of an epidemic is *Blindness*, and García Márquez's is *Love in the Time of Cholera*.
+
+N: 25
+U: 2
+T: Burns, A Red, Red Rose
+Q: Who composed "A Red, Red Rose"?
+a) Joanna Baillie
+b) Robert Burns
+c) William Wordsworth
+d) Samuel Taylor Coleridge
+ANS: b
+EXP: Burns wrote it in Scots in 1794 and drew on traditional songs. The opening "O my Luve's like a red, red rose" is a stock example of simile.
+
+N: 26
+U: 2
+T: Byron, She Walks in Beauty
+Q: In which year did Lord Byron compose "She Walks in Beauty"?
+a) 1788
+b) 1824
+c) 1815
+d) 1814
+ANS: d
+EXP: Byron wrote it in June 1814 after seeing a cousin by marriage in a black mourning dress. The trap is 1815, when it was published in *Hebrew Melodies*. He was born in 1788 and died in 1824.
+
+N: 27
+U: 2
+T: Shakespeare, The Phoenix and the Turtle
+Q: Who composed the poem "The Phoenix and the Turtle"?
+a) William Blake
+b) William Shakespeare
+c) William Cowper
+d) Robert Burns
+ANS: b
+EXP: Shakespeare's short allegorical poem on perfect love appeared in Robert Chester's *Love's Martyr* (1601). The "turtle" is a turtledove, the symbol of faithful love.
+
+N: 28
+U: 4
+T: Paine and Wollstonecraft
+Q: Mary Wollstonecraft wrote *A Vindication of the Rights of Woman*. Who wrote *A Vindication of the Rights of Man*, as the paper gives the title?
+a) J. S. Mill
+b) Thomas Paine
+c) John Braine
+d) Kingsley Amis
+ANS: b
+EXP: The key means Paine's *Rights of Man* (1791-92), his reply to Burke's *Reflections on the Revolution in France*. Check: Paine's title has no "Vindication" in it; *A Vindication of the Rights of Men* (1790) is also by Wollstonecraft.
+
+N: 29
+U: 9
+T: Frye, reputation
+Q: Who said of Northrop Frye that he did not shut literature up in an ivory tower but stressed its part in making a civilised and humane society?
+a) Philip Wheelwright
+b) Margaret Atwood
+c) Ernest Jones
+d) Richard Chase
+ANS: b
+EXP: Atwood was Frye's student at Victoria College, Toronto, and often wrote about his influence. Wheelwright and Chase are myth critics like Frye, which makes them tempting.
+
+N: 30
+U: 3
+T: Scott, criticism of his novels
+Q: Which of these is not one of the "positive evils", or faults, found in Scott as a novelist?
+a) His great haste in composing his stories
+b) His haphazard financial methods, which led to overproduction
+c) His haste in building his plots
+d) His sensitive ear for rhythm and melody
+ANS: d
+EXP: A good ear is a virtue, not a fault, so (d) stands apart from the rest. Scott wrote very fast, above all after the crash of 1826, when he worked to pay off huge debts.
+
+N: 31
+U: 7
+T: Manovich, cultural analytics
+Q: What does "cultural analytics" mean according to Lev Manovich?
+a) The study of culture to work out the power relations that prevail in society
+b) The use of computational methods to examine contemporary digital media
+c) A schizoanalysis of culture to locate conflict among ideological formations
+d) An archaeological approach to the study of power and knowledge
+ANS: b
+EXP: Manovich, author of *The Language of New Media*, uses computers to study very large sets of images and other media. Option (d) describes Foucault, and (c) borrows a word from Deleuze and Guattari.
+
+N: 32
+U: 7
+T: Foucault, panopticism
+Q: What does the "Panopticon" stand for in Michel Foucault's work?
+a) A metaphor for modern disciplinary society
+b) An example of a totalitarian society
+c) A metaphor for a pre-modern society marked by equality
+d) A device for giving corporal punishment
+ANS: a
+EXP: In Bentham's prison design one unseen guard can watch every cell, so prisoners learn to control themselves. For Foucault, schools, hospitals and factories work in the same way. This replaces corporal punishment, so (d) is the reverse of his point.
+
+N: 33
+U: 9
+T: Deleuze and Guattari, schizoanalysis
+Q: What is the goal of schizoanalysis?
+a) To study schizophrenia in the light of neoliberal theories
+b) To reassess the effect of materialist thought on human action
+c) To analyse the unconscious from a transcendentalist point of view
+d) To examine the specific nature of libidinal investments in the economic and political sphere
+ANS: d
+EXP: Deleuze and Guattari offer schizoanalysis in *Anti-Oedipus* (1972) in place of Freud's family drama. Desire, they say, works directly in society, money and politics.
+
+N: 34
+U: 3
+T: Tribal narratives
+Q: Which statement about tribal narratives and their writers is not correct?
+a) *Escaping the Land* is by Mamang Dai.
+b) *Kocharethi* is by Narayan.
+c) *Amrutara Santana* is by Pratibha Ray.
+d) *A Motherland Being Deserted* is by Salge Hansda.
+ANS: c
+EXP: *Amrutara Santana*, an Odia novel about the Kondh people, is by Gopinath Mohanty. Pratibha Ray wrote *Adibhumi*, about the Bonda tribe, which explains the mix-up. *Kocharethi* is a Malayalam novel by Narayan, a tribal writer.
+
+N: 35
+U: 8
+T: Pope, An Essay on Criticism
+Q: Which literary critic wrote "A little learning is a dangerous thing"?
+a) De Quincey
+b) Alexander Pope
+c) William Shakespeare
+d) Samuel Johnson
+ANS: b
+EXP: The line is from Pope's *An Essay on Criticism* (1711) and goes on: "Drink deep, or taste not the Pierian spring". The same poem gives us "To err is human, to forgive, divine".
+
+N: 36
+U: 8
+T: Gosson, The School of Abuse
+Q: Who denounced literary works as works of the devil?
+a) F. R. Leavis
+b) T. S. Eliot
+c) Stephen Gosson
+d) William Ponsonby
+ANS: c
+EXP: Gosson's Puritan attack on poets and players, *The School of Abuse* (1579), was dedicated to Sidney without his leave. Ponsonby was the publisher of Sidney and Spenser.
+
+N: 37
+U: 8
+T: Coleridge, Biographia Literaria
+Q: Who wrote that the poet, "described in ideal perfection, brings the whole soul of man into activity"?
+a) William Wordsworth
+b) John Keats
+c) Samuel Taylor Coleridge
+d) P. B. Shelley
+ANS: c
+EXP: The sentence is in chapter 14 of *Biographia Literaria* (1817), just before Coleridge says that imagination balances opposite qualities. Wordsworth's own definition is of the poet as "a man speaking to men".
+
+N: 38
+U: 9
+T: Phenomenology
+Q: Which modern philosophical tendency stresses the role of the perceiver in deciding meaning?
+a) Ontology
+b) Epistemology
+c) Phenomenology
+d) Facticity
+ANS: c
+EXP: Phenomenology, begun by Edmund Husserl, studies things as they appear to consciousness. It led to the reader-centred criticism of Wolfgang Iser. Epistemology is the general theory of knowledge.
+
+N: 39
+U: 7
+T: Hebdige, Subculture
+Q: Who wrote *Subculture: The Meaning of Style* (1979)?
+a) Stephen Greenblatt
+b) Stuart Hall
+c) Dick Hebdige
+d) Max Weber
+ANS: c
+EXP: Hebdige reads the style of punks, mods and Teddy boys as a form of resistance to the dominant culture. He came out of the Birmingham Centre that Stuart Hall led, so Hall is the tempting choice.
+
+N: 40
+U: 9
+T: Ashcroft, Griffiths and Tiffin, The Empire Writes Back
+Q: In which year was *The Empire Writes Back* published?
+a) 1989
+b) 1988
+c) 1987
+d) 1990
+ANS: a
+EXP: The book, by Bill Ashcroft, Gareth Griffiths and Helen Tiffin, came out in 1989 and helped set up postcolonial studies. Its title plays on Salman Rushdie's phrase about the Empire writing back to the centre.
+
+N: 41
+U: 3
+T: Kipling
+Q: Which statements about Rudyard Kipling are true?
+A. He was born on 30 December 1865 in Bombay, India.
+B. He was awarded the Nobel Prize in 1907.
+C. *The Jungle Books* consist of four collections of stories.
+D. He originally used the Shivalik hills as the background of *The Jungle Book*.
+E. *The Jungle Book* was published in 1894.
+a) A, B and C
+b) B, C and D
+c) C, D and E
+d) A, B and E
+ANS: d
+EXP: There are two *Jungle Books* (1894 and 1895), not four collections, and the Mowgli stories are set in the Seonee hills of central India. Kipling was the first English-language writer to win the Nobel Prize.
+
+N: 42
+U: 9
+T: Ngugi, Decolonising the Mind
+Q: Which statements about Ngũgĩ wa Thiong'o's *Decolonising the Mind* are true?
+A. Its full title is *Decolonising the Mind: The Politics of Language in African Literature*.
+B. It was first published in 1886, during a short visit to London for a conference.
+C. It discusses how the choice of language is central to the way people define themselves.
+D. Its Nigerian author defends English as a tool of progress.
+E. It says that in the colonial school the language of his education was no longer the language of his culture.
+a) A, B and C
+b) B, C and D
+c) C, D and E
+d) A, C and E
+ANS: d
+EXP: Ngũgĩ was Kenyan, not Nigerian, and he argues against English: the book (1986, not 1886) was his farewell to writing in it. He then turned to Gikuyu. Chinua Achebe, a Nigerian, took the other side.
+
+N: 43
+U: 9
+T: Postcolonial theory, texts
+Q: Which statements about postcolonial theory and literature are true?
+A. *The Empire Writes Back* is a non-fictional text on postcolonialism.
+B. *Black Skin, White Masks* is a fictional text that gives a multidisciplinary analysis of the effects of colonialism on its protagonist.
+C. *A Critique of Postcolonial Reason* was written by Gayatri Chakravorty Spivak.
+D. Edward W. Said wrote the autobiography *In Place* to reflect on his love-hate relationship with the West.
+E. Postcolonialism takes up questions that arise after the colonial masters have left.
+a) A, C and E
+b) B, C and D
+c) A, D and E
+d) C, D and E
+ANS: a
+EXP: Fanon's *Black Skin, White Masks* (1952) is a psychological study, not fiction. Said's memoir is called *Out of Place* (1999), so *In Place* is a trap.
+
+N: 44
+U: 9
+T: Négritude
+Q: Which statements about Négritude are not true?
+A. It was started by French-speaking African and Caribbean writers in Paris.
+B. It examined Western values critically and reassessed African culture.
+C. It was against British colonial rule and colonisation.
+D. A leading figure was Léopold Sédar Senghor.
+E. It was influenced by Art for Art's Sake.
+a) A and B
+b) B and C
+c) C and E
+d) D and E
+ANS: c
+EXP: The movement grew up in Paris in the 1930s around Senghor, Aimé Césaire and Léon Damas, and its target was French colonialism. It was committed and political, the opposite of Art for Art's Sake.
+
+N: 45
+U: 9
+T: Feminism, history
+Q: Which statements about the feminist movement are not true?
+A. Wollstonecraft's *A Vindication of the Rights of Woman* challenges the idea that women exist only to please men.
+B. Women's suffrage dominated international feminism for more than fifty years.
+C. *The Female Eunuch* was written by the African writer Sarah Millin.
+D. Kate Millett's *Sexual Politics* widened "politics" to cover all power-structured relationships.
+E. The second wave of feminism was led by Generation Xers.
+a) A and B
+b) B and C
+c) C and E
+d) D and E
+ANS: c
+EXP: *The Female Eunuch* (1970) is by the Australian Germaine Greer. The second wave belongs to the 1960s and 1970s, when Generation X were children; they are linked with the third wave of the 1990s.
+
+N: 46
+U: 3
+T: Booker Prize
+Q: Which statements about the Booker Prize are not true?
+A. The International Booker Prize for 2023 went to *Tomb of Sand* by Geetanjali Shree, translated by Daisy Rockwell.
+B. The prize is awarded each year to the best sustained work of fiction written in English.
+C. The International Booker Prize was set up in 2002.
+D. The Booker Prize is given to the best sustained work of fiction written in English and published in the UK and Ireland.
+E. The International Booker Prize is given to a single work of fiction from anywhere in the world, translated into English.
+a) A and B
+b) A and C
+c) C and E
+d) D and E
+ANS: b
+EXP: *Tomb of Sand* won in 2022; the 2023 winner was *Time Shelter* by Georgi Gospodinov. The international prize was first awarded in 2005, for a writer's whole work, and has gone to a single translated book since 2016.
+
+N: 47
+U: 7
+T: Harlem Renaissance
+Q: Which of these are key features of the Harlem Renaissance?
+A. It called for freedom from Victorian moral values.
+B. It emerged in the early nineteenth century.
+C. It started in Harlem, New York City.
+D. Magazines such as *The Crisis*, *Opportunity* and *The Messenger* were crucial to it.
+E. Harlem was formerly a Black district that became almost entirely White.
+a) A, B and C
+b) B, C and D
+c) C, D and E
+d) A, C and D
+ANS: d
+EXP: The movement belongs to the 1920s, not the nineteenth century. Harlem changed the other way round, from White to Black, as African Americans moved north in the Great Migration.
+
+N: 48
+U: 4
+T: Slave narratives
+Q: Which of these are not slave narratives?
+A. *Black Boy* by Richard Wright
+B. *An Untamed State* by Roxane Gay
+C. *Behind the Scenes* by Elizabeth Keckley
+D. *The Nature of Blood* by Caryl Phillips
+E. *Up from Slavery* by Booker T. Washington
+a) B and D
+b) C and E
+c) A and B
+d) B and C
+ANS: a
+EXP: Gay's and Phillips's books are modern novels, while Keckley and Washington were born into slavery and wrote about their own lives. Check: *Black Boy* (1945) is the memoir of a man born in 1908, long after slavery ended, so it is not a slave narrative either and (c) could also be defended.
+
+N: 49
+U: 5
+T: Phonetics, articulation
+Q: Which of these definitions are wrong?
+A. A fricative involves a close approximation of two articulators.
+B. Stops involve a closure of the articulators that blocks the airflow.
+C. Raising the front of the tongue as a secondary articulation is velarisation.
+D. A trill occurs when a loosely held articulator vibrates against another.
+E. Raising the back of the tongue during another articulation is palatalisation.
+a) A and B
+b) B and C
+c) C and E
+d) D and E
+ANS: c
+EXP: The two terms have been swapped. Raising the front of the tongue towards the hard palate is palatalisation, and raising the back towards the velum is velarisation, as in the "dark l" of "full".
+
+N: 50
+U: 3
+T: Aboriginal Australian writers
+Q: Which of these are Australian Aboriginal texts?
+A. *Their Eyes Were Watching God* by Zora Neale Hurston
+B. *Terra Nullius* by Claire G. Coleman
+C. *My Place* by Sally Morgan
+D. *The Bondwoman's Narrative* by Hannah Bond
+E. *Follow the Rabbit-Proof Fence* by Doris Pilkington
+a) A, B and C
+b) B, C and E
+c) C, D and E
+d) A, C and D
+ANS: b
+EXP: Hurston and Hannah Bond, who wrote as Hannah Crafts, are African American writers, so A and D are out. Pilkington tells how her mother and two other girls walked home along the fence after being taken from their families.
+
+N: 51
+U: 3
+T: Indian diaspora fiction
+Q: Which of these texts are not written by an Indian diaspora novelist?
+A. *Darkness*
+B. *Moth Smoke*
+C. *Whereabouts*
+D. *The Reluctant Fundamentalist*
+E. *Clear Light of Day*
+a) A and B
+b) B and C
+c) B and D
+d) D and E
+ANS: c
+EXP: *Moth Smoke* and *The Reluctant Fundamentalist* are by the Pakistani novelist Mohsin Hamid. The others are by Bharati Mukherjee (*Darkness*), Jhumpa Lahiri (*Whereabouts*) and Anita Desai (*Clear Light of Day*).

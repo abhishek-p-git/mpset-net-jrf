@@ -1,0 +1,656 @@
+# id: net-2023-06-p1
+# title: UGC NET Paper 1, June 2023
+# exam: UGC NET
+# cycle: June 2023
+# short: June 2023
+# paper: 1
+# held: 14 June 2023, first shift
+# sort: 2023.06
+# key: Answer keys published by Human Peritus and by Vision JRF (coaching sites, not NTA); the two agree on all 50 answers
+# source: https://humanperitus.in/wp-content/uploads/2023/12/UGC-NET-Paper-1-14-June-2023-Morning-Shift.pdf
+# complete: yes
+
+// Second source for wording: https://visionjrf.com/previous-year-papers/p1-2023-06-14-m
+
+P: Population of two towns, X and Y, from 2018 to 2022 (in thousands).
+|! Year | Town X, males | Town X, females | Town Y, males | Town Y, females |
+| 2018 | 50 | 49 | 53 | 50 |
+| 2019 | 52 | 49 | 54 | 52 |
+| 2020 | 55 | 52 | 55 | 54 |
+| 2021 | 53 | 53 | 58 | 56 |
+| 2022 | 55 | 52 | 62 | 55 |
+
+N: 1
+U: 7
+T: Averages and ratio, table
+Q: What is the ratio of the average number of males in Town X to the average number of males in Town Y over the years 2018 to 2022?
+a) 269 : 282
+b) 265 : 281
+c) 265 : 283
+d) 265 : 282
+ANS: d
+EXP: Both averages cover five years, so the ratio of the totals is enough. X: 50 + 52 + 55 + 53 + 55 = 265. Y: 53 + 54 + 55 + 58 + 62 = 282.
+
+N: 2
+U: 7
+T: Percentage growth, table
+Q: For Town Y, in which year was the percentage increase in the number of females over the previous year the largest?
+a) 2022
+b) 2021
+c) 2020
+d) 2019
+ANS: d
+EXP: The rise is 2 thousand in each of 2019, 2020 and 2021, but on a growing base: 2/50 = 4%, 2/52 = 3.85%, 2/54 = 3.70%. The smallest base gives the largest percentage, so 2019. In 2022 the number fell.
+
+N: 3
+U: 7
+T: Percentages, table
+Q: The combined population of Town X in 2018 and 2019 is approximately what percentage of the combined population of Town Y in 2021 and 2022?
+a) 86.6
+b) 89.6
+c) 81.6
+d) 84.5
+ANS: a
+EXP: X: 50 + 49 + 52 + 49 = 200. Y: 58 + 56 + 62 + 55 = 231. 200/231 x 100 = 86.6%.
+
+N: 4
+U: 7
+T: Averages, table
+Q: In how many years was the number of females below its own five-year average in Town X and in Town Y, respectively?
+a) One, two
+b) Two, two
+c) Three, two
+d) Two, one
+ANS: b
+EXP: Town X average = 255/5 = 51, and 2018 and 2019 (49 each) are below it. Town Y average = 267/5 = 53.4, and 2018 (50) and 2019 (52) are below it. So two years in each town.
+
+N: 5
+U: 7
+T: Differences, table
+Q: In which pair of years is the difference between males and females the largest for Town Y and the smallest for Town X, respectively?
+a) 2018 and 2021
+b) 2022 and 2018
+c) 2022 and 2021
+d) 2020 and 2022
+ANS: c
+EXP: Town Y differences by year are 3, 2, 1, 2 and 7, so the largest is in 2022. Town X differences are 1, 3, 3, 0 and 3, so the smallest is in 2021.
+
+P: end
+
+N: 6
+U: 1
+T: Online learning
+Q: What is a major advantage of online learning over offline learning?
+a) Limited access
+b) Flexibility
+c) High cost
+d) Interactivity
+ANS: b
+EXP: Online learning lets students choose the time, place and pace of study, which is flexibility. Interactivity is tempting, but a face-to-face class is usually just as interactive or more so.
+
+N: 7
+U: 1
+T: Collaborative learning
+Q: Which of these are benefits of a collaborative learning environment?
+A. Improved communication skills
+B. Decreased understanding of different perspectives
+C. More opportunities for personal feedback
+D. Enhanced problem-solving abilities
+a) B, C and D only
+b) A and E only
+c) A, C and D only
+d) A, B and D only
+ANS: c
+EXP: Working in groups builds communication, feedback and problem solving. B is wrong because collaboration increases, not decreases, the understanding of other points of view, so every option with B goes out. (Option b names an item E that the paper does not list.)
+
+N: 8
+U: 1
+T: Effective teaching
+Q: Which of these are basic requirements of effective teaching?
+A. Teaching only what is in the curriculum
+B. Good communication skills
+C. A rigid approach to teaching
+D. Excellent teaching knowledge
+E. The ability to connect with students
+a) A and C only
+b) C and E only
+c) B, D and E only
+d) A, C and D only
+ANS: c
+EXP: Effective teaching rests on communication, knowledge and rapport with learners. A and C describe a narrow and inflexible teacher, so any option with A or C can be struck out.
+
+N: 9
+U: 1
+T: Choice Based Credit System
+Q: Read the two statements about the Choice Based Credit System (CBCS).
+Statement I: CBCS has been adopted only in the central universities of India.
+Statement II: CBCS assigns credits on the basis of the learning outcomes of a course.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: The word "only" makes Statement I false, since state and other universities follow CBCS as well. The key accepts Statement II, which links credits to what the learner is expected to achieve in the course.
+
+N: 10
+U: 1
+T: Moodle and Mentimeter
+Q: Read the two statements.
+Statement I: Moodle is an example of a Learning Management System (LMS).
+Statement II: Mentimeter is a tool for creating online surveys.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: Moodle is a widely used open-source LMS for hosting courses, assignments and quizzes. Mentimeter collects live responses from an audience through polls, surveys, word clouds and quizzes.
+
+N: 11
+U: 2
+T: Steps of research
+Q: Arrange these steps of research in the correct order.
+A. Collecting data
+B. Reviewing the literature
+C. Reporting the research outcome
+D. Identifying a research problem
+E. Analysing and interpreting the data
+a) A, D, B, E, C
+b) D, A, B, C, E
+c) B, D, A, E, C
+d) D, B, A, E, C
+ANS: d
+EXP: Research starts with a problem (D), then reviews what is known (B), collects data (A), analyses it (E) and reports it (C). Option c is the trap, because it puts the literature review before the problem has been identified.
+
+N: 12
+U: 2
+T: Experimental research
+Q: Assertion (A): Experimental research makes it possible to remove the influence of many extraneous factors.
+Reason (R): In experimental research the variables are actively manipulated and the environment is controlled as far as possible.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: a
+EXP: Manipulation and control are exactly what allow an experimenter to keep outside factors away from the result, so R explains A. This is also why experiments have strong internal validity.
+
+N: 13
+U: 2
+T: External validity
+Q: When the results of a study apply beyond the particular sample observed in a single research setting, the data are said to have:
+a) Internal validity
+b) Convergent validity
+c) Divergent validity
+d) External validity
+ANS: d
+EXP: External validity is about generalising to other people, places and times. Internal validity is the tempting wrong option, but it asks whether the cause and effect found inside the study is genuine.
+
+N: 14
+U: 2
+T: Blind study
+Q: Read the two statements.
+Statement I: The purpose of a blind study is to keep the participants from working out what the experimenter wants.
+Statement II: Interaction between the experimenter and the participants is always beneficial in social science research.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: Blinding hides the purpose or the condition from participants so that they do not adjust their behaviour. Statement II fails on the word "always", because contact with the experimenter can itself bias the responses.
+
+N: 15
+U: 2
+T: Significance level
+Q: A researcher calculated the correlation coefficients r1, r2, r3 and r4 from four samples. Their p-values were 0.99, 0.999, 0.05 and 0.005 respectively. Which coefficient is significant at the 1% level?
+a) r1
+b) r2
+c) r3
+d) r4
+ANS: d
+EXP: A result is significant at the 1% level when p is 0.01 or less, and only 0.005 meets this. r3 (p = 0.05) is significant only at the 5% level, and the large p-values of r1 and r2 show no significance at all.
+
+N: 16
+U: 4
+T: Television, Zworykin
+Q: Vladimir Zworykin is associated with the invention of:
+a) Colour printing
+b) Radio
+c) Television
+d) The Internet
+ANS: c
+EXP: Zworykin developed the iconoscope, an early television camera tube, and the kinescope picture tube. Radio is linked with Marconi, among others.
+
+N: 17
+U: 4
+T: Feedback
+Q: Feedback is immediate in which kind of communication?
+a) Print
+b) Broadcast
+c) Top-down
+d) Face-to-face
+ANS: d
+EXP: In face-to-face communication the listener answers at once with words, expressions and gestures. In print and broadcast media the feedback is delayed.
+
+N: 18
+U: 4
+T: Digital media
+Q: Which of these are advantages of digital media?
+A. Network communication is avoided
+B. People can create and distribute media content
+C. The end product can be delivered in real time
+D. Reproducing and distributing information products is less expensive
+E. Online political involvement is of no importance
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, B and E only
+ANS: b
+EXP: Digital media let ordinary users make and share content, instantly and at low cost. A is false because digital media depend on networks, and E is not an advantage at all.
+
+N: 19
+U: 4
+T: Mediated persuasion
+Q: Which of these factors affect mediated persuasion?
+A. Extended media reach
+B. Round-the-clock communication
+C. Differences between media
+D. Audience fragmentation
+E. Message characteristics
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, B and E only
+ANS: c
+EXP: How far a mediated message persuades depends on the medium used, on how the audience is split up, and on the message itself. A and B describe how widely and how long media operate, not what makes them persuasive.
+
+N: 20
+U: 4
+T: Propaganda
+Q: Read the two statements.
+Statement I: Propagandistic communication at the national level is supposed to recognise that truth need not be separated from falsehood.
+Statement II: The mediated propaganda process blurs truth and falsehood in order to be persuasive.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: Statement II describes how propaganda works: facts and falsehoods are mixed so that the audience cannot easily tell them apart. Statement I is marked false because it turns this practice into an accepted principle for national communication.
+
+N: 21
+U: 5
+T: Number series
+Q: What should replace the question mark?
+1.5, 4, 7.5, 12, 17.5, 24, 31.5, ?
+a) 55.5
+b) 38
+c) 40
+d) 45
+ANS: c
+EXP: The differences are 2.5, 3.5, 4.5, 5.5, 6.5 and 7.5, so the next difference is 8.5. 31.5 + 8.5 = 40.
+
+N: 22
+U: 5
+T: Ratio and percentages
+Q: A man divides Rs. 20,000 among three shares in the ratio 2 : 3 : 5. They pay dividends of 10%, 30% and 20% respectively. What is his total dividend income?
+a) Rs. 4200
+b) Rs. 4500
+c) Rs. 4800
+d) Rs. 5000
+ANS: a
+EXP: The parts are Rs. 4,000, Rs. 6,000 and Rs. 10,000. The dividends are 400 + 1,800 + 2,000 = Rs. 4,200.
+
+N: 23
+U: 5
+T: Simple and compound interest
+Q: The simple interest on a certain principal for 4 years at 10% per annum is half the compound interest on Rs. 1000 for 2 years at 20% per annum. What is the principal?
+a) Rs. 500
+b) Rs. 450
+c) Rs. 650
+d) Rs. 550
+ANS: d
+EXP: Compound interest = 1000 x 1.2 x 1.2 - 1000 = Rs. 440, and half of it is Rs. 220. Simple interest = P x 0.10 x 4 = 0.4P, so P = 220/0.4 = Rs. 550.
+
+N: 24
+U: 5
+T: Coding and decoding
+Q: In a certain code language:
+A. "Best way to win" is written as "bau mau shau sa"
+B. "The way to hell" is written as "tau mau sa hau"
+C. "Win of the day" is written as "shau fau tau dau"
+What is the code for "hell"?
+a) hau
+b) mau
+c) shau
+d) tau
+ANS: a
+EXP: "Way" and "to" are common to A and B, so they are mau and sa. "The" is common to B and C, so it is tau. The only code left in B is hau, which must be "hell".
+
+N: 25
+U: 5
+T: Speed, time and distance
+Q: A man who travels from home to his office at 4 km/h arrives 30 minutes late. If he travels at 6 km/h, he arrives 5 minutes early. How far is his office?
+a) 8.5 km
+b) 7 km
+c) 8 km
+d) 9 km
+ANS: b
+EXP: The two journeys differ by 30 + 5 = 35 minutes. d/4 - d/6 = d/12 = 35/60, so d = 7 km. The usual slip is to subtract 5 from 30 instead of adding.
+
+N: 26
+U: 6
+T: Nyaya, abhava (non-existence)
+Q: Read the two statements about non-existence (abhava) in Indian logic.
+Statement I: "The jar does not exist" is common to all kinds of non-existence.
+Statement II: "The jar will exist" refers to previous non-existence.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: Every kind of abhava can be put in the form "the jar does not exist". Before the jar is made we say "it will exist", which is prior non-existence (pragabhava), while non-existence after it is destroyed is called dhvamsabhava.
+
+N: 27
+U: 6
+T: Validity of arguments
+Q: Which of these statements about reasoning and argument is or are incorrect?
+A. An invalid argument can have any combination of true or false premises and conclusion.
+B. No valid argument can have true premises and a false conclusion.
+C. Deductive arguments can be "almost valid".
+D. Valid does not mean true.
+a) A and B
+b) B and C
+c) C only
+d) D only
+ANS: c
+EXP: A deductive argument is either valid or invalid, so "almost valid" has no meaning. Degrees belong to inductive arguments, which can be stronger or weaker. A, B and D are standard facts about validity.
+
+N: 28
+U: 6
+T: Fallacies, begging the question
+Q: Identify the fallacy: "Capital punishment is morally wrong because it is ethically impermissible to inflict death as punishment for crime."
+a) Two wrongs make a right
+b) Look who is talking
+c) Begging the question
+d) Scare tactics
+ANS: c
+EXP: The reason only repeats the conclusion in other words, since "ethically impermissible" means "morally wrong". Using the conclusion as its own support is begging the question, or circular reasoning.
+
+N: 29
+U: 6
+T: Kinds of argument
+Q: Match List I with List II.
+|! List I | List II |
+| A. Argument | I. A deductive argument that is invalid or has at least one false premise |
+| B. Strong argument | II. An inductive argument whose conclusion does not probably follow from its premises |
+| C. Unsound argument | III. An inductive argument whose conclusion probably follows from its premises |
+| D. Weak argument | IV. A set of statements in which a conclusion is supported by reasons (premises) |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-IV, C-III, D-I
+c) A-III, B-I, C-II, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: Strong and weak describe inductive arguments, while sound and unsound describe deductive ones. An unsound argument is invalid, or has a false premise, or both.
+
+N: 30
+U: 6
+T: Samkhya, meaning of words
+Q: According to the Samkhya school, what does a word signify?
+a) Vyakti (the individual)
+b) Akriti (the form)
+c) Jati (the class)
+d) Vyakti, akriti and jati together
+ANS: a
+EXP: In this old debate the Samkhya view is that a word stands for the individual thing (vyakti). The Mimamsa view favours the class (jati), and option d, all three together, is the Nyaya position.
+
+N: 31
+U: 8
+T: Computer memory
+Q: A computer processor works fastest when the data it needs is in the:
+a) Cache memory
+b) Hard disk
+c) Optical disk
+d) Main memory
+ANS: a
+EXP: Cache is a small, very fast memory in or next to the processor. Main memory (RAM) is the tempting option, but it is slower than cache, and disks are much slower still.
+
+N: 32
+U: 8
+T: Binary numbers
+Q: What is the binary equivalent of the decimal number 85.125?
+a) 1001001.111
+b) 1010101.101
+c) 1100101.001
+d) 1010101.001
+ANS: d
+EXP: 85 = 64 + 16 + 4 + 1 = 1010101, and 0.125 = 1/8 = .001. Option b has the right whole part, but .101 is 0.625.
+
+N: 33
+U: 8
+T: Shareware and freeware
+Q: Read the two statements.
+Statement I: Shareware can be used for a trial period before the user is charged.
+Statement II: Freeware can be downloaded free of cost, but its source code cannot be modified in any way.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: Shareware is "try before you buy". Freeware costs nothing but is normally closed to changes, and that is what separates it from open-source software, whose code may be modified.
+
+N: 34
+U: 8
+T: LED display
+Q: Which of these statements about an LED display are true?
+A. It is a flat panel display.
+B. It creates images using red, green and blue diodes.
+C. It is not very energy efficient and gives off heat.
+D. It can be used in mobile devices such as smartphones and tablets.
+E. It is always a front-lit display.
+a) A, B and D only
+b) A, C and E only
+c) B, D and E only
+d) A, B, D and E only
+ANS: a
+EXP: LED displays are flat, use red, green and blue light-emitting diodes, and suit portable devices. They are known for saving energy, so C is false, and they give out light from behind or from the diodes themselves, so E is false.
+
+N: 35
+U: 8
+T: Transmission modes
+Q: Match List I with List II.
+|! List I | List II |
+| A. Simplex | I. Data is sent and received at the same time |
+| B. Duplex | II. Data can only be sent or only be received |
+| C. Half-duplex | III. Data is sent and received, but not at the same time |
+a) A-III, B-I, C-II
+b) A-I, B-II, C-III
+c) A-II, B-III, C-I
+d) A-II, B-I, C-III
+ANS: d
+EXP: Simplex is one way only, as in a radio broadcast. Half-duplex takes turns, as in a walkie-talkie, and duplex works both ways at once, as in a phone call.
+
+N: 36
+U: 9
+T: Volatile organic compounds
+Q: Read the two statements.
+Statement I: Volatile organic compounds (VOCs) are emitted by vehicles.
+Statement II: VOCs are emitted by some trees.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: VOCs come from vehicle exhaust and fuel vapour, and also from plants: some trees give off isoprene and similar compounds. It is easy to reject Statement II by assuming that VOCs are only man-made.
+
+N: 37
+U: 9
+T: Light water reactors
+Q: Light water reactors (LWRs) are nuclear reactors that:
+a) Use heavy water as the coolant
+b) Use a graphite rod as the moderator
+c) Use ordinary water as the moderator
+d) Use steam as the moderator
+ANS: c
+EXP: "Light water" is ordinary water, which acts as both moderator and coolant in these reactors. Heavy water is used in pressurised heavy water reactors, the main type in India.
+
+N: 38
+U: 9
+T: Biomagnification
+Q: Read the two statements.
+Statement I: Biomagnification occurs when the toxic burden of a large number of organisms accumulates at a higher trophic level.
+Statement II: The effects of toxins are magnified in the environment through food webs.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: Food webs do magnify toxins: a predator eats many smaller organisms, so substances such as DDT become more concentrated at each step up. The key accepts this general statement and rejects Statement I. Check: Statement I, as printed, is close to the standard textbook description of biomagnification, which would make both statements true (option a).
+
+N: 39
+U: 9
+T: Noise pollution
+Q: Read the two statements.
+Statement I: Noise pollution adversely affects a person's physiological health.
+Statement II: Noise pollution adversely affects a person's psychological health.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: Long exposure to noise can damage hearing and raise blood pressure, which are physiological effects. It also causes stress, irritation and loss of sleep and concentration, which are psychological effects.
+
+N: 40
+U: 9
+T: International Solar Alliance
+Q: Most countries of the International Solar Alliance lie:
+a) Above the Tropic of Cancer
+b) Below the Tropic of Cancer
+c) Between the Tropic of Cancer and the Tropic of Capricorn
+d) In the Southern Hemisphere
+ANS: c
+EXP: India and France launched the alliance in 2015 for "sunshine countries" lying wholly or partly between the two tropics, where sunlight is strong all year. Membership was later opened to other UN member states.
+
+N: 41
+U: 10
+T: Ancient Indian education, upanayana
+Q: Read the two statements about education in ancient India.
+Statement I: The upanayana ceremony, which initiated a child into Vedic study, was performed for both boys and girls.
+Statement II: Both boys and girls were educated in ashrams and gurukuls.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: In the early Vedic period girls too could be initiated and could study, and women scholars such as Gargi and Maitreyi are remembered from the Upanishads. The restriction of upanayana to boys belongs to later times.
+
+N: 42
+U: 10
+T: NEP 2020, research and teacher education
+Q: Read the two statements about the National Education Policy (NEP) 2020.
+Statement I: According to NEP 2020, investment in research and innovation in India is at present below 1% of GDP.
+Statement II: NEP 2020 recommends a national curriculum framework for teacher education.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: The policy puts research and innovation spending at only 0.69% of GDP. It also asks for a National Curriculum Framework for Teacher Education, to be drawn up by the NCTE.
+
+N: 43
+U: 10
+T: Education Commission, three-language formula
+Q: The first Education Commission in India adhered to:
+a) The one-language formula
+b) The two-language formula
+c) The three-language formula
+d) The four-language formula
+ANS: c
+EXP: The three-language formula is linked with the Education Commission of 1964-66, chaired by D. S. Kothari, and it entered the National Policy on Education of 1968. NEP 2020 keeps the formula in a more flexible form.
+
+N: 44
+U: 10
+T: Indian Universities Act 1904
+Q: Which of these are incorrect about the changes made to the existing universities by the Indian Universities Act of 1904?
+A. The functions of the universities were enlarged.
+B. A new principle of election to the senate was introduced.
+C. The conditions for affiliating colleges were made easier.
+D. The territorial units of the universities were defined.
+E. The size of the university senate was increased.
+a) A and B
+b) A and D
+c) B and D
+d) C and E
+ANS: d
+EXP: Lord Curzon's Act tightened control: affiliation became stricter, not easier, and the senate was made smaller, not larger. The other three were real changes under the Act.
+
+N: 45
+U: 10
+T: NEP 2020, internationalisation
+Q: Read the two statements about NEP 2020.
+Statement I: High-performing Indian universities will be encouraged to set up campuses in other countries.
+Statement II: Selected universities from the top 500 in the world will be facilitated to operate in India.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: The policy speaks of selected universities from among the top 100 in the world, not the top 500, so Statement II is false. A changed number is a common trap in questions on NEP 2020.
+
+P: (Passage summarised in our own words.) After independence India went through a wide cultural revival in which artists turned back to tradition and discovered it afresh. The search for roots and for identity lay behind this return, and it was part of a larger effort to free ways of living, values, institutions and art forms from colonial influence. Modern theatre felt the need most sharply, because colonial stage practice had cut it off from its own path. The directors B. V. Karanth, K. N. Panikkar and Ratan Thiyam reversed that direction and joined contemporary theatre again to the Natyashastra tradition. Their work looks like a paradox: beside conventional realistic theatre it is avant-garde, yet it belongs to the old Indian tradition of the Natyashastra.
+
+N: 46
+U: 3
+T: Passage, Indian theatre
+Q: According to the passage, the post-independence cultural renaissance in Indian theatre focused on:
+a) The development of Western theatre
+b) A return to traditional Western theatre
+c) The search for traditional Indian theatre
+d) Modern Western theatre
+ANS: c
+EXP: The passage speaks of theatre finding its way back to its own tradition after colonial practice had cut it off. The other three options all point to Western theatre, which is what the movement turned away from.
+
+N: 47
+U: 3
+T: Passage, Indian theatre
+Q: According to the passage, the return to and rediscovery of tradition after independence was inspired by:
+A. The search for values
+B. The search for roots
+C. The search for realism
+D. The search for identity
+a) A and B only
+b) D and C only
+c) B, C and D only
+d) B and D only
+ANS: d
+EXP: The passage names two motives, roots and identity. Values are mentioned only as one of the things to be freed from colonial influence, and realism is the style these directors moved away from.
+
+N: 48
+U: 3
+T: Passage, Indian theatre
+Q: The most significant contribution of the directors B. V. Karanth, K. N. Panikkar and Ratan Thiyam was:
+a) Making Indian theatre totally traditional
+b) Making Indian theatre backward
+c) Dislocating Indian theatre from its traditional roots
+d) Amalgamating the Indian theatrical tradition with Western realistic theatre
+ANS: d
+EXP: Options b and c contradict the passage, and "totally" in option a goes too far, because their work was also avant-garde. That leaves option d, a joining of old and new, although the passage stresses the return to the Natyashastra more than any blend with realism.
+
+N: 49
+U: 3
+T: Passage, Natyashastra
+Q: In the passage, the Natyashastra tradition refers to:
+a) The colonial tradition
+b) Avant-garde theatre
+c) Conventional realistic theatre
+d) The Indian theatrical tradition
+ANS: d
+EXP: The passage uses the name for the native Indian tradition of theatre, set against colonial and realistic practice. The Natyashastra itself is the ancient Sanskrit treatise on drama ascribed to Bharata.
+
+N: 50
+U: 3
+T: Passage, decolonisation
+Q: Decolonisation is the process of:
+a) Becoming independent from
+b) Becoming dependent on
+c) Relying on
+d) Learning from
+ANS: a
+EXP: The prefix "de-" marks the undoing of colonial control, so the word means becoming free of it. In the passage it covers culture and values as well as politics.

@@ -1,0 +1,1207 @@
+# id: net-2024-06-s1-p2
+# title: UGC NET English, June 2024, shift 1
+# short: June 2024 S1
+# exam: UGC NET
+# cycle: June 2024
+# paper: 2
+# held: 21 August 2024, first shift
+# sort: 2024.061
+# key: Questions 1-46: NTA final key, as marked on EnglishFolio. Questions 47-100: answers as marked by NerdSchool (notes.ugcnetenglish.in). The count of each answer letter, by question type, matches NTA's final key, but the exact question numbers are not confirmed.
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2024-shift-1/
+# source2: https://notes.ugcnetenglish.in/question-papers/ugc-net-english-aug-2024-shift-1/index.html
+# complete: no, 97 of 100; questions 55, 56 and 73 left out because an option or a statement could not be read
+// Numbers 47-100: the order inside each block (chronology 47-55, statements 56-75, match the list 76-90, passages 91-100) is ours,
+// chosen so that every answer agrees with the letter in NTA's final key (question IDs 342123407 to 342123462) for that number.
+N: 1
+U: 2
+T: Epithet
+Q: Which statement rightly defines an "epithet"?
+a) An adjective or phrase that condemns the protagonist of a story or novel
+b) An adjective or phrase that describes a characteristic quality of a person or thing
+c) An adjective or phrase suited for inscription on a tomb or memorial
+d) A figure in which the same word is repeated at the end of successive lines
+ANS: b
+EXP: Homer's "wine-dark sea" is the classic example. Option c describes an epitaph, and option d describes epistrophe, two words that are easily mixed up with epithet.
+N: 2
+U: 2
+T: Hopkins, inscape and instress
+Q: Who invented the terms "inscape" and "instress"?
+a) I. A. Richards
+b) W. K. Wimsatt
+c) William Faulkner
+d) G. M. Hopkins
+ANS: d
+EXP: Inscape is the unique inner pattern of a thing, and instress is the force that holds it together and strikes the observer. Hopkins drew support for the idea from the medieval thinker Duns Scotus.
+N: 3
+U: 5
+T: Palindrome
+Q: What is a "palindrome"?
+a) A recantation in song or verse
+b) A play on words made by altering letters
+c) A word or sentence that reads the same backwards and forwards
+d) A sequence of clauses with a symmetrical structure
+ANS: c
+EXP: "Madam" and "level" are palindromes. Option a is a palinode, which sounds similar and is the trap.
+N: 4
+U: 9
+T: Lyotard, The Postmodern Condition
+Q: In *The Postmodern Condition* Lyotard announced the eclipse of all grand narratives. Which one's death did he above all seek to declare?
+a) Keynesian Equilibrium
+b) Christian Redemption
+c) Classical Socialism
+d) Hegelian Spirit
+ANS: c
+EXP: Lyotard defined the postmodern as "incredulity toward metanarratives". A former Marxist activist himself, he aimed most of all at the story of emancipation through socialism.
+N: 5
+U: 7
+T: Indentured labour, Fatel Razack
+Q: Which ship was the first to carry indentured labourers from India to Trinidad and Tobago, in 1845?
+a) *Duchess of Argyle*
+b) *Futtle Rozack*
+c) *Bangalore*
+d) *Duke of Bedford*
+ANS: b
+EXP: The ship, now usually spelled *Fatel Razack*, reached Trinidad on 30 May 1845, a date marked there as Indian Arrival Day. This history lies behind the writing of the Indo-Caribbean diaspora.
+N: 6
+U: 2
+T: Milton, life
+Q: Who was known as "The Lady of Christ's" during his college days at Cambridge?
+a) Richard Lovelace
+b) Alexander Pope
+c) John Milton
+d) Sir John Suckling
+ANS: c
+EXP: Milton studied at Christ's College and got the nickname for his fair looks and strict morals. Pope, a Roman Catholic, could not attend a university at all.
+N: 7
+U: 4
+T: Browne, Vulgar Errors
+Q: Sir Thomas Browne's longest work, *Vulgar Errors*, is about:
+a) The mistaken beliefs of the poorly educated
+b) The vulgarity prevailing in the aristocratic class
+c) The vulgar beliefs and practices of the time
+d) The use of vulgar language in literary works
+ANS: a
+EXP: *Pseudodoxia Epidemica* (1646) examines popular false beliefs, for example about animals. "Vulgar" here means common, not rude. Check: Browne also blames learned authorities for such errors, so "poorly educated" is narrower than the book itself.
+N: 8
+U: 1
+T: Gorboduc
+Q: Thomas Norton wrote the first three acts of *Gorboduc*. Who wrote the other two?
+a) Thomas Kyd
+b) John Lyly
+c) Thomas Sackville
+d) Nicholas Udall
+ANS: c
+EXP: *Gorboduc* (acted 1561) by Norton and Sackville is the first regular English tragedy and the first English play in blank verse. Udall wrote the early comedy *Ralph Roister Doister*.
+N: 9
+U: 4
+T: Tyndale, Bible translation
+Q: Which translator of the Bible into English was burnt to death for his beliefs but is remembered for his translation?
+a) John Wycliffe
+b) William Tyndale
+c) Miles Coverdale
+d) King James
+ANS: b
+EXP: Tyndale was executed in 1536, and much of his wording lives on in the Authorized Version of 1611. Wycliffe is the trap: he died a natural death, and only his bones were burnt later.
+N: 10
+U: 2
+T: Spenser, The Faerie Queene
+Q: How many knights feature in Spenser's *The Faerie Queene*?
+a) 10
+b) 12
+c) 13
+d) 11
+ANS: b
+EXP: Spenser planned twelve books with twelve knights, each standing for one virtue. He completed only six: Holiness, Temperance, Chastity, Friendship, Justice and Courtesy.
+N: 11
+U: 8
+T: Pope, An Essay on Criticism
+Q: In which work of Alexander Pope does the line "A little knowledge is a dangerous thing" appear?
+a) *Essay on Criticism*
+b) *The Dunciad*
+c) *Essay on Man*
+d) *The Rape of the Lock*
+ANS: a
+EXP: Pope's actual words are "A little learning is a dangerous thing; / Drink deep, or taste not the Pierian spring." The same poem (1711) has "To err is human, to forgive, divine".
+N: 12
+U: 1
+T: Everyman
+Q: Which friend of Everyman stays with him when he leaves the world to face Death?
+a) Beauty
+b) Knowledge
+c) Good Deeds
+d) Strength
+ANS: c
+EXP: Beauty, Strength and the rest leave at the grave. Knowledge goes with him nearly to the end, which makes it the tempting choice, but only Good Deeds enters the grave with him.
+N: 13
+U: 10
+T: MLA style, journal article
+Q: Which citation of a journal article follows the *MLA Handbook*, 9th edition?
+a) 2016 Boggs, Colleen Glenney. Public Reading and the Civil War Draft Lottery. American Periodicals, vol. 26, no. 2, 2016, pp. 149-66.
+b) Public Reading and the Civil War Draft Lottery. American Periodicals, vol. 26, no. 2, 2016, P. 149-66.
+c) Boggs, Colleen Glenney, American Periodicals, Public Reading and the Civil War Draft Lottery. vol. 26, no. 2, 2016, pp. 149-66.
+d) Boggs, Colleen Glenney. "Public Reading and the Civil War Draft Lottery." *American Periodicals*, vol. 26, no. 2, 2016, pp. 149-66.
+ANS: d
+EXP: The MLA order is author, "title of article," *title of journal*, volume, number, year, pages. The wrong options put the year first, leave out the author, or place the journal before the article.
+N: 14
+U: 10
+T: MLA style, block quotation
+Q: When is a block quotation used in prose?
+a) When the quotation runs to more than four lines
+b) When the quotation runs to more than five lines
+c) When the quotation runs to more than three lines
+d) When the quotation runs to more than two lines
+ANS: a
+EXP: In MLA style, prose of more than four lines is set as an indented block without quotation marks. The limit of three lines is the rule for verse, so read the word "prose" carefully.
+N: 15
+U: 10
+T: MLA style, foreign words
+Q: How do you write words from a language other than English in a research paper?
+a) In bold letters
+b) In italics
+c) Underlined
+d) In capital letters
+ANS: b
+EXP: Foreign words are italicised in an English text, unless they have become ordinary English words. Underlining was the substitute in the days of the typewriter.
+N: 16
+U: 10
+T: MLA Handbook, mechanics of prose
+Q: According to the *MLA Handbook*, the mechanics of prose include:
+a) Spelling, punctuation, grammar, capitalization
+b) Spelling, punctuation, capitalization, style of numbering
+c) Spelling, punctuation, capitalization, content
+d) Spelling, capitalization, style of numbering, linguistics
+ANS: b
+EXP: The chapter on mechanics deals with how things are written down, including numbers. Grammar, content and linguistics fall outside it, which rules out the other three.
+N: 17
+U: 8
+T: Ransom, The New Criticism
+Q: Who published a series of essays titled *The New Criticism*?
+a) John Crowe Ransom
+b) W. K. Wimsatt Jr.
+c) Monroe C. Beardsley
+d) Allen Tate
+ANS: a
+EXP: Ransom's book of 1941 gave the movement its name. Wimsatt and Beardsley wrote together on the intentional and affective fallacies, and Tate gave us the term "tension".
+N: 18
+U: 8
+T: Wilde, The Critic as Artist
+Q: Who observed that "the artistic critic, like the mystic, is an antinomian always"?
+a) Walter Pater
+b) Oscar Wilde
+c) Edgar Allan Poe
+d) E. M. Forster
+ANS: b
+EXP: The line is from Wilde's dialogue "The Critic as Artist" in *Intentions*. An antinomian rejects fixed moral law. Pater was Wilde's teacher in aestheticism, so he is the close distractor.
+N: 19
+U: 2
+T: Lake Poets
+Q: Who was not associated with the Lake School of Poetry?
+a) S. T. Coleridge
+b) Robert Southey
+c) William Blake
+d) William Wordsworth
+ANS: c
+EXP: The three Lake Poets lived in the Lake District, and Francis Jeffrey of the *Edinburgh Review* made the label common. Blake was a Londoner of an older generation.
+N: 20
+U: 1
+T: Angry Young Men
+Q: Who did not belong to the generation of the "Angry Young Men"?
+a) Kingsley Amis
+b) John Osborne
+c) Colin Wilson
+d) J. B. Priestley
+ANS: d
+EXP: The label belongs to the 1950s, after Osborne's *Look Back in Anger* (1956). Priestley was an established writer by the 1930s.
+N: 21
+U: 3
+T: Stream of consciousness
+Q: Who coined the term "stream of consciousness" in a literary context?
+a) Virginia Woolf
+b) Marcel Proust
+c) May Sinclair
+d) James Joyce
+ANS: c
+EXP: May Sinclair applied it in 1918 when reviewing Dorothy Richardson's novels. The phrase itself was known from the psychologist William James. Woolf and Joyce used the technique but did not name it.
+N: 22
+U: 3
+T: Rhys, novels
+Q: Which of these is not a novel by Jean Rhys?
+a) *Quartet*
+b) *Good Morning, Midnight*
+c) *Voyage in the Dark*
+d) *Golden Child*
+ANS: d
+EXP: Rhys's other novels are *After Leaving Mr Mackenzie* and *Wide Sargasso Sea*. *Golden Child* is a much later novel by the Trinidadian writer Claire Adam.
+N: 23
+U: 3
+T: Wollstonecraft, Mary
+Q: What is the title of Mary Wollstonecraft's autobiographical novel?
+a) *Maria; or, The Wrongs of Woman*
+b) *Mary: A Fiction*
+c) *Wives and Daughters*
+d) *The Well of Loneliness*
+ANS: b
+EXP: *Mary: A Fiction* (1788) draws on Wollstonecraft's own friendships and early life. *Maria* is also hers, but it was left unfinished and published after her death.
+N: 24
+U: 3
+T: Alcott, Little Women
+Q: Which text is the sequel to Louisa May Alcott's *Little Women*?
+a) *Little Men*
+b) *Good Wives*
+c) *Jo's Boys*
+d) *An Old-Fashioned Girl*
+ANS: a/c
+EXP: NTA's final key accepts both a and c, because *Little Men* (1871) and *Jo's Boys* (1886) both continue the story. *Good Wives* is the British title for the second part of *Little Women* itself.
+N: 25
+U: 4
+T: Angelou, autobiography
+Q: Who is the author of *I Know Why the Caged Bird Sings*?
+a) Toni Morrison
+b) Chimamanda Ngozi Adichie
+c) Ama Ata Aidoo
+d) Maya Angelou
+ANS: d
+EXP: This is the first of Angelou's seven volumes of autobiography (1969). The title comes from a poem by Paul Laurence Dunbar.
+N: 26
+U: 9
+T: Iser, reader-response
+Q: Who wrote *The Implied Reader* and *The Act of Reading*?
+a) Roland Barthes
+b) Wolfgang Iser
+c) Stanley Fish
+d) Hans Robert Jauss
+ANS: b
+EXP: Iser holds that a text has gaps which the reader fills. Jauss, his colleague at Constance, is known for the "horizon of expectations", and Fish for "interpretive communities".
+N: 27
+U: 9
+T: Lacan, three orders
+Q: Which of these is not one of the orders or states of the human mind described by Lacan?
+a) The Historical Order
+b) The Imaginary Order
+c) The Symbolic Order
+d) The Real
+ANS: a
+EXP: Lacan's three orders are the Imaginary (images, the mirror stage), the Symbolic (language and law) and the Real (what cannot be put into words).
+N: 28
+U: 3
+T: George Eliot, Adam Bede
+Q: Which novelist remarked that falsehood is easy and truth difficult?
+a) Charles Dickens
+b) George Eliot
+c) William Makepeace Thackeray
+d) Thomas Carlyle
+ANS: b
+EXP: "Falsehood is so easy, truth so difficult" comes from chapter 17 of *Adam Bede* (1859), where Eliot pauses the story to defend realism.
+N: 29
+U: 4
+T: Emerson, Nature
+Q: Who wrote that "the true philosopher and the true poet are one", and that beauty and truth are the aim of both?
+a) Edgar Allan Poe
+b) Philip Sidney
+c) Ralph Waldo Emerson
+d) John Keats
+ANS: c
+EXP: The sentence is from Emerson's *Nature* (1836). Keats is tempting because of "Beauty is truth, truth beauty", but he set poetry against "cold philosophy".
+N: 30
+U: 4
+T: Addison and Steele, periodicals
+Q: Which periodical did Addison and Steele start after *The Spectator* closed in 1712?
+a) *Tatler*
+b) *Guardian*
+c) *Gentleman's Magazine*
+d) *Athenian Mercury*
+ANS: b
+EXP: Steele launched *The Guardian* in 1713 and Addison wrote for it. *The Tatler* (1709) came before *The Spectator* (1711), so the order is Tatler, Spectator, Guardian.
+N: 31
+U: 8
+T: Johnson on Dryden
+Q: Who called Dryden "the father of English criticism" and held that modern English prose began with his *Essay of Dramatic Poesy*?
+a) Alexander Pope
+b) Jonathan Swift
+c) Samuel Johnson
+d) Charles Lamb
+ANS: c
+EXP: The famous title comes from Johnson's life of Dryden in the *Lives of the Poets*. Johnson praised him as the first to teach the English to judge a work by principles.
+N: 32
+U: 3
+T: Bloomsbury Group
+Q: Who was not associated with the Bloomsbury Group?
+a) Virginia Woolf
+b) John Maynard Keynes
+c) Lytton Strachey
+d) Edmund Husserl
+ANS: d
+EXP: Husserl was the German founder of phenomenology. Keynes, the economist, was a true member, though he is often wrongly picked because he was not a literary writer.
+N: 33
+U: 8
+T: Jakobson, literariness
+Q: Who said that the object of literary science is not literature but "literariness"?
+a) Viktor Shklovsky
+b) Roman Jakobson
+c) Cleanth Brooks
+d) Allen Tate
+ANS: b
+EXP: Jakobson meant what makes a given work a literary work. Shklovsky, a fellow Russian Formalist, is remembered for defamiliarization (*ostranenie*).
+N: 34
+U: 8
+T: Sidney, An Apology for Poetry
+Q: What immediately moved Sir Philip Sidney to write his *Apologie for Poetrie*?
+a) The emphasis on history in Holinshed's *Chronicles*
+b) The philosophical questions raised in Thomas More's *Utopia*
+c) The attack on poetry in Stephen Gosson's *The School of Abuse*
+d) The exposure of human follies in Erasmus's *In Praise of Folly*
+ANS: c
+EXP: Gosson, a Puritan, dedicated his attack of 1579 to Sidney without asking him. Sidney's reply was printed only in 1595, after his death.
+N: 35
+U: 2
+T: Coleridge, France: An Ode
+Q: Who wrote "France: An Ode"?
+a) William Wordsworth
+b) S. T. Coleridge
+c) William Blake
+d) Robert Southey
+ANS: b
+EXP: Coleridge wrote it in 1798, when France invaded Switzerland and ended his faith in the Revolution. Wordsworth's response to France is in *The Prelude*.
+N: 36
+U: 8
+T: Addison, taste
+Q: Who defined taste as "that faculty of the soul, which discerns the beauties of an author with pleasure, and the imperfections with dislike"?
+a) Joseph Addison
+b) Samuel Johnson
+c) Richard Steele
+d) Daniel Defoe
+ANS: a
+EXP: Addison gives this definition in *The Spectator* (no. 409), just before his papers on "The Pleasures of the Imagination".
+N: 37
+U: 2
+T: Wordsworth, The Prelude
+Q: In which work do these lines appear: "There is / One great society alone on earth: / The noble Living and the noble Dead"?
+a) *Biographia Literaria*
+b) *The Prelude*
+c) *The Excursion*
+d) *Lyrical Ballads*
+ANS: b
+EXP: The lines are from the later books of *The Prelude*, on France, where Wordsworth finds comfort in the company of great minds. *The Excursion* is the other long blank-verse poem and so the main distractor.
+N: 38
+U: 3
+T: Eponymous character
+Q: What does "an eponymous character" mean?
+a) A character who is essentially devilish in nature
+b) A character who gives his or her name to the title of the work
+c) A character who is intriguing in nature
+d) A character who is superfluous in the plot
+ANS: b
+EXP: Jane Eyre, Hamlet and Emma are eponymous characters. The word is from Greek: *epi* (upon) and *onoma* (name).
+N: 39
+U: 1
+T: O'Neill, plays
+Q: Which of these is not a play by Eugene O'Neill?
+a) *Anna Christie*
+b) *Strange Interlude*
+c) *The Plough and the Stars*
+d) *All God's Chillun Got Wings*
+ANS: c
+EXP: *The Plough and the Stars* (1926) is by the Irish dramatist Sean O'Casey and deals with the Easter Rising.
+N: 40
+U: 4
+T: Invective
+Q: Which statement rightly defines "an invective"?
+a) Denunciatory, abusive or vituperative speech or writing
+b) Speech or writing that eulogises a person
+c) Speech or writing that establishes belief in God
+d) Speech or writing that is essentially appreciative of a person
+ANS: a
+EXP: Invective is direct attack in words. Satire attacks as well, but by wit and indirect means. Options b and d describe an encomium or eulogy, the opposite.
+N: 41
+U: 7
+T: Williams, chronology
+Q: Arrange these works by Raymond Williams in order of publication.
+A. *Keywords*
+B. *Culture and Society*
+C. *The Long Revolution*
+D. *The Country and the City*
+E. *Modern Tragedy*
+a) A, C, B, E, D
+b) B, C, E, D, A
+c) C, B, D, A, E
+d) E, A, D, B, C
+ANS: b
+EXP: *Culture and Society* 1958, *The Long Revolution* 1961, *Modern Tragedy* 1966, *The Country and the City* 1973, *Keywords* 1976.
+N: 42
+U: 4
+T: Ambedkar, chronology
+Q: Arrange these works by B. R. Ambedkar in order of publication.
+A. *Mr Gandhi and the Emancipation of the Untouchables*
+B. *The Annihilation of Caste*
+C. *The Problem of the Rupee*
+D. *Federation versus Freedom*
+E. *The Buddha and His Dhamma*
+a) A, B, D, E, C
+b) C, B, A, D, E
+c) C, B, D, A, E
+d) B, C, A, D, E
+ANS: c
+EXP: The economics thesis came first (1923), then *Annihilation of Caste* (1936), *Federation versus Freedom* (1939) and the book on Gandhi (1943). *The Buddha and His Dhamma* (1957) appeared after his death.
+N: 43
+U: 9
+T: Theorists by birth
+Q: Arrange these theorists in order of birth.
+A. Simone de Beauvoir
+B. Walter Benjamin
+C. Jean Baudrillard
+D. Mikhail Bakhtin
+E. Roland Barthes
+a) B, D, A, E, C
+b) A, B, E, C, D
+c) D, A, B, C, E
+d) E, C, A, B, D
+ANS: a
+EXP: Benjamin 1892, Bakhtin 1895, Beauvoir 1908, Barthes 1915, Baudrillard 1929. Placing Benjamin first and Baudrillard last is enough.
+N: 44
+U: 6
+T: Indian English writers by birth
+Q: Arrange these Indian writers in order of birth.
+A. R. K. Narayan
+B. Raja Rao
+C. Sri Aurobindo
+D. K. S. Venkataramani
+E. Sarojini Naidu
+a) B, A, E, C, D
+b) D, E, C, B, A
+c) C, E, D, A, B
+d) A, B, C, E, D
+ANS: c
+EXP: Aurobindo 1872, Naidu 1879, Venkataramani 1891, Narayan 1906, Raja Rao 1908. Anand (1905), Narayan and Raja Rao came within about three years of one another.
+N: 45
+U: 3
+T: Indian English novels, chronology
+Q: Arrange these novels in order of publication.
+A. *So Many Hungers!*
+B. *All About H. Hatterr*
+C. *Music for Mohini*
+D. *Waiting for the Mahatma*
+E. *Kanthapura*
+a) B, E, D, C, A
+b) A, D, B, E, C
+c) E, A, B, C, D
+d) C, D, A, B, E
+ANS: c
+EXP: *Kanthapura* 1938, *So Many Hungers!* 1947, *All About H. Hatterr* 1948, *Music for Mohini* 1952, *Waiting for the Mahatma* 1955.
+N: 46
+U: 1
+T: Shaw, chronology
+Q: Arrange these plays by G. B. Shaw in chronological order.
+A. *Pygmalion*
+B. *Man and Superman*
+C. *Arms and the Man*
+D. *Too True to Be Good*
+E. *Saint Joan*
+a) B, C, A, E, D
+b) C, B, A, E, D
+c) A, C, B, D, E
+d) B, A, C, D, E
+ANS: b
+EXP: *Arms and the Man* belongs to the 1890s, *Man and Superman* to 1903, *Pygmalion* to just before the First World War, *Saint Joan* to 1923 and *Too True to Be Good* to the early 1930s.
+N: 47
+U: 3
+T: Christie, chronology
+Q: Arrange these novels by Agatha Christie in order of publication.
+A. *Death on the Nile*
+B. *Murder on the Orient Express*
+C. *Sparkling Cyanide*
+D. *The Mysterious Affair at Styles*
+E. *The Murder of Roger Ackroyd*
+a) E, B, D, A, C
+b) D, A, E, B, C
+c) E, D, A, C, B
+d) D, E, B, A, C
+ANS: d
+EXP: *Styles* (1920) was Christie's first novel and introduced Poirot. Then come *Roger Ackroyd* (1926), *Orient Express* (1934), *Death on the Nile* (1937) and *Sparkling Cyanide* (1945).
+N: 48
+U: 3
+T: Children's books, chronology
+Q: Arrange these books for children and young adults in order of publication.
+A. *The Goblet of Fire* (J. K. Rowling)
+B. *Northern Lights* (Philip Pullman)
+C. *The Lion, the Witch and the Wardrobe* (C. S. Lewis)
+D. *The Hobbit* (J. R. R. Tolkien)
+E. *Lord of the Flies* (William Golding)
+a) D, C, E, B, A
+b) E, D, B, C, A
+c) C, D, E, A, B
+d) A, B, D, E, C
+ANS: x
+EXP: NTA dropped four questions of this paper, and going by the answer counts in its key we take this to be one of them. The dates themselves give order a: 1937, 1950, 1954, 1995, 2000.
+N: 49
+U: 8
+T: Dhananjaya, Dasarupaka, five sandhis
+Q: Arrange the five *sandhis* (junctures of the plot) in the order given in Dhananjaya's *Dasarupaka*.
+A. Avamarsa
+B. Mukha
+C. Pratimukha
+D. Upasamhriti
+E. Garbha
+a) D, B, A, E, C
+b) B, C, E, A, D
+c) A, E, D, B, C
+d) C, D, B, A, E
+ANS: b
+EXP: The plot opens (*mukha*, "face"), progresses (*pratimukha*), develops in the womb (*garbha*), pauses in doubt (*avamarsa*) and concludes (*upasamhriti*, also called *nirvahana*).
+N: 50
+U: 2
+T: English classics, chronology
+Q: Arrange these works in chronological order.
+A. *The Pilgrim's Progress*
+B. *Beowulf*
+C. *Endymion*
+D. *The Faerie Queene*
+E. *Paradise Lost*
+a) A, B, D, C, E
+b) B, D, A, E, C
+c) B, D, E, A, C
+d) D, B, E, A, C
+ANS: c
+EXP: *Beowulf* is Old English, *The Faerie Queene* belongs to the 1590s, *Paradise Lost* to 1667, *The Pilgrim's Progress* to 1678 and Keats's *Endymion* to 1818. The close pair is Milton and Bunyan.
+N: 51
+U: 3
+T: South Asian fiction, chronology
+Q: Arrange these South Asian works of fiction in order of publication.
+A. *Kartography*
+B. *The Namesake*
+C. *The Last Queen*
+D. *Desirable Daughters*
+E. *The Inheritance of Loss*
+a) A, B, C, D, E
+b) A, C, B, E, D
+c) E, D, C, A, B
+d) A, D, B, E, C
+ANS: d
+EXP: Kamila Shamsie's *Kartography* and Bharati Mukherjee's *Desirable Daughters* are both of 2002, Jhumpa Lahiri's *The Namesake* of 2003, Kiran Desai's novel of 2006 and Chitra Banerjee Divakaruni's *The Last Queen* of 2021.
+N: 52
+U: 3
+T: Campus novel, chronology
+Q: Arrange these campus novels in order of publication.
+A. *Disgrace* (J. M. Coetzee)
+B. *The History Man* (Malcolm Bradbury)
+C. *The Groves of Academe* (Mary McCarthy)
+D. *Brideshead Revisited* (Evelyn Waugh)
+E. *The Human Stain* (Philip Roth)
+a) E, B, C, D, A
+b) D, C, B, A, E
+c) A, D, E, C, B
+d) B, A, D, E, C
+ANS: b
+EXP: Waugh 1945, McCarthy 1952, Bradbury 1975, Coetzee 1999, Roth 2000. *Brideshead* counts here because of its Oxford chapters.
+N: 53
+U: 9
+T: French theory, chronology
+Q: Arrange these works of theory in order of publication.
+A. *The Archaeology of Knowledge* (Foucault)
+B. *Mythologies* (Barthes)
+C. *Of Grammatology* (Derrida)
+D. *Écrits* (Lacan)
+E. *The Postmodern Condition* (Lyotard)
+a) D, E, B, C, A
+b) A, B, C, D, E
+c) B, D, C, A, E
+d) B, C, D, E, A
+ANS: c
+EXP: By the French originals: Barthes 1957, Lacan 1966, Derrida 1967, Foucault 1969, Lyotard 1979.
+N: 54
+U: 3
+T: Indian novels, chronology
+Q: Arrange these works in order of publication.
+A. *Twilight in Delhi*
+B. *Azadi*
+C. *A Distant Dream*
+D. *Untouchable*
+E. *Tomorrow is Ours*
+a) D, A, E, C, B
+b) A, C, B, E, D
+c) D, B, C, A, E
+d) E, A, D, B, C
+ANS: x
+EXP: NTA dropped four questions of this paper, and going by the answer counts in its key we take this to be one of them. Dates worth knowing: *Untouchable* (Anand) 1935, *Twilight in Delhi* (Ahmed Ali) 1940, *Azadi* (Chaman Nahal) 1975.
+N: 57
+U: 1
+T: Beaumont and Fletcher
+Q: Which of these plays did John Fletcher write together with Francis Beaumont?
+A. *The Faithful Shepherdess*
+B. *The Loyal Subject*
+C. *Cupid's Revenge*
+D. *The Pilgrim*
+E. *The Maid's Tragedy*
+a) C and E only
+b) A and D only
+c) B and C only
+d) D and E only
+ANS: a
+EXP: The other three are Fletcher's own. *The Faithful Shepherdess* matters most, because its preface gives his well-known definition of tragicomedy.
+N: 58
+U: 3
+T: Utopia and dystopia
+Q: Which of these statements about utopia and dystopia are right?
+A. More's *Utopia* (1516) is an essay in four books.
+B. More was the first to apply the word "utopia" to a literary genre, by giving that name to his imaginary republic.
+C. *Utopia* was originally written in English.
+D. *Nineteen Eighty-Four* and *Brave New World* are dystopian texts.
+E. Ralph Robinson translated *Utopia* into French, German and Spanish.
+a) A, C and D only
+b) C and E only
+c) B and D only
+d) D and E only
+ANS: c
+EXP: More wrote *Utopia* in Latin and in two books. Ralph Robinson made the first English translation (1551), so A, C and E are all false.
+N: 59
+U: 3
+T: Science fiction
+Q: Which of these works are classed as science fiction?
+A. *The Wind-Up Bird Chronicle* (Haruki Murakami)
+B. *A Mango-Shaped Space* (Wendy Mass)
+C. *Travels in Hyperreality* (Umberto Eco)
+D. *The Swarm* (Frank Schätzing)
+E. *Never Let Me Go* (Kazuo Ishiguro)
+a) A, C and E only
+b) B, C and D only
+c) B, C and E only
+d) A, B and C only
+ANS: x
+EXP: NTA dropped four questions of this paper, and going by its key and the faulty options we take this to be one of them. *The Swarm* and *Never Let Me Go* are the science fiction here, but no option pairs D with E; Eco's book is a set of essays.
+N: 60
+U: 2
+T: Chaucer, The Canterbury Tales
+Q: Which of these statements about *The Canterbury Tales* are true?
+A. The General Prologue describes twenty-nine pilgrims who meet at the Tabard Inn.
+B. The Parson's Tale is the introductory tale, on the seven virtues.
+C. The work is written in prose and in verse of various metres.
+D. Only twenty-three pilgrims tell stories, and there are twenty-four stories in all.
+E. The Prioress's Tale is about a child who murders its mother.
+a) B, D and E only
+b) A, C and D only
+c) A, D and E only
+d) A, B and E only
+ANS: b
+EXP: The Parson's Tale closes the work and is a prose treatise on penitence and the deadly sins. In the Prioress's Tale it is the child who is murdered.
+N: 61
+U: 3
+T: Disability in the nineteenth-century novel
+Q: Which of these nineteenth-century works portray disabled characters?
+A. *Crime and Punishment*
+B. *Madame Bovary*
+C. *Pride and Prejudice*
+D. *A Christmas Carol*
+E. *Moby-Dick*
+a) A, D and E only
+b) B, D and E only
+c) C, B and E only
+d) A, D and B only
+ANS: b
+EXP: Think of Hippolyte with his club foot in Flaubert, Tiny Tim with his crutch in Dickens, and Captain Ahab with his whalebone leg in Melville.
+N: 62
+U: 4
+T: Nirad C. Chaudhuri, autobiography
+Q: Which of these statements about *The Autobiography of an Unknown Indian* are true?
+A. It was written by Nirad C. Chaudhuri.
+B. It is a work of Partition literature.
+C. The author's love of England made it controversial.
+D. It was published in 1951.
+E. It mainly raises questions of communal conflict.
+a) A, C and D only
+b) B, D and E only
+c) C, B and A only
+d) A, B and E only
+ANS: a
+EXP: The book tells of Chaudhuri's boyhood in East Bengal and youth in Calcutta. Its dedication to the memory of the British Empire in India angered many readers soon after Independence.
+N: 63
+U: 1
+T: Shakespeare, history plays
+Q: Which of these historical plays were not written by Shakespeare? (*Richard the Second* appears twice in the list as we read it.)
+A. *Henry the Third*
+B. *Richard the Third*
+C. *Richard the Second*
+D. *Richard the Second*
+E. *Henry the Fifth*
+F. *Richard the Fifth*
+a) A and C only
+b) C and E only
+c) D and B only
+d) A and F only
+ANS: d
+EXP: Shakespeare wrote no play on Henry III, and England has never had a Richard V. His histories cover King John, Richard II, Henry IV, V and VI, Richard III and Henry VIII.
+N: 64
+U: 3
+T: Nobel Prize in Literature
+Q: Who among these are recipients of the Nobel Prize in Literature?
+A. Orhan Pamuk
+B. Somerset Maugham
+C. Harold Pinter
+D. Margaret Atwood
+E. Herta Müller
+a) A, B and C only
+b) A, C and D only
+c) C, D and E only
+d) A, C and E only
+ANS: d
+EXP: Pinter won in 2005, Pamuk in 2006 and Müller in 2009. Atwood has won the Booker Prize twice but not the Nobel; the Canadian laureate is Alice Munro (2013).
+N: 65
+U: 3
+T: Graphic narratives
+Q: Which of these are graphic narratives?
+A. *A Feast of Roses*
+B. *Bhimayana*
+C. *Munnu: A Boy from Kashmir*
+D. *A Fine Balance*
+E. *This Side, That Side*
+a) B, C and E only
+b) A, B and C only
+c) D, C and E only
+d) A, D and C only
+ANS: a
+EXP: *Bhimayana* tells Ambedkar's life in Gond art, *Munnu* is by Malik Sajad, and *This Side, That Side* collects graphic stories of Partition. *A Fine Balance* is Rohinton Mistry's prose novel.
+N: 66
+U: 3
+T: Panchatantra
+Q: Which of these statements about the *Panchatantra* are true?
+A. It descends from the *Hitopadesha*.
+B. It teaches wise conduct to the sons of a king.
+C. Book One features a tortoise, a deer and a cow.
+D. The *Tantrakhyayika* is among its oldest versions.
+E. It has five parts.
+a) A, B and C only
+b) A, C and D only
+c) B, D and E only
+d) A, C and E only
+ANS: c
+EXP: *Pancha* means five. The *Hitopadesha* is the later work and borrows from the *Panchatantra*, not the other way round. Book One is about a lion, a bull and two jackals.
+N: 67
+U: 6
+T: Aboriginal writing, Australia
+Q: Which of these writers played a significant role in the Australian Aboriginal movements?
+A. Judith Wright
+B. Oodgeroo Noonuccal
+C. Jack Davis
+D. David Malouf
+E. Kevin Gilbert
+a) B, C and E only
+b) A, B and C only
+c) B, C and D only
+d) D, E and B only
+ANS: a
+EXP: The three are Aboriginal writers and activists; Oodgeroo Noonuccal was earlier known as Kath Walker. Judith Wright is tempting because she supported Aboriginal rights, but she was a white Australian poet.
+N: 68
+U: 1
+T: Bhavabhuti, Uttararamacharita
+Q: Which of these statements about Bhavabhuti's *Uttararamacharita* are true?
+A. It has two broad sections.
+B. Act I covers only the birth and childhood of Rama.
+C. It is based on the *Ramayana*.
+D. Its theme comes from the last canto of the *Ramayana*.
+E. In Act II, Sita seeks refuge with the sage Visvamitra.
+a) B, C and E only
+b) A, B and E only
+c) B, C and D only
+d) A, C and D only
+ANS: d
+EXP: *Uttara* means "later": the play is about Rama's later life, from the *Uttarakanda*, when he sends Sita away. In the tradition Sita finds shelter with Valmiki, not Visvamitra.
+N: 69
+U: 9
+T: Terms and who coined them
+Q: Which of these statements are correct?
+A. "Performativity" was coined by Derrida.
+B. "Meme" was coined by Richard Dawkins.
+C. "Culture industry" was coined by Adorno and Horkheimer.
+D. "Ideological State Apparatus" was coined by Bakhtin.
+E. "Womanism" was coined by Alice Walker.
+a) A, B and C only
+b) D, E and A only
+c) B, C and D only
+d) B, C and E only
+ANS: d
+EXP: "Ideological State Apparatus" is Althusser's term. The performative goes back to J. L. Austin's speech-act theory, and Judith Butler made performativity central to gender studies.
+N: 70
+U: 3
+T: Partition stories
+Q: Which of these stories deal with the Partition of India?
+A. "Thanda Gosht"
+B. "Gharwali"
+C. "Jila-Watan"
+D. "Lajwanti"
+E. "Rudali"
+a) A, B and D only
+b) B, C and E only
+c) A, C and D only
+d) A, C and E only
+ANS: c
+EXP: They are by Saadat Hasan Manto, Qurratulain Hyder and Rajinder Singh Bedi. "Gharwali" is by Ismat Chughtai and "Rudali" by Mahasweta Devi, and neither is about Partition.
+N: 71
+U: 9
+T: Critical terms, true statements
+Q: Which of these statements are correct?
+A. "Nation language" was coined by Derek Walcott.
+B. "Poetic justice" was coined by Thomas Rymer.
+C. "Neo-colonialism" was coined by Ngugi wa Thiong'o.
+D. "Nihilism" was invented by Turgenev in *Fathers and Sons*.
+E. Caxton, in his preface to Malory's *Le Morte d'Arthur*, listed the nine heroes of late medieval literature.
+a) B, D and E only
+b) A, B and C only
+c) B, C and D only
+d) A, C and D only
+ANS: a
+EXP: "Nation language" is Kamau Brathwaite's term for Caribbean English. "Neo-colonialism" is linked above all with Kwame Nkrumah. Turgenev made "nihilism" famous, though the word itself is older than his novel.
+N: 72
+U: 2
+T: Harlem Renaissance
+Q: Which of these writers were associated with the Harlem Renaissance?
+A. Leslie Jamison
+B. Stephen King
+C. Alain Locke
+D. Langston Hughes
+E. Zora Neale Hurston
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) D, A and E only
+ANS: c
+EXP: Locke edited *The New Negro* (1925), Hughes was the movement's leading poet, and Hurston wrote *Their Eyes Were Watching God* (1937). Jamison and King are contemporary writers.
+N: 74
+U: 10
+T: MLA Handbook, inclusive language
+Q: Which principles does the chapter "Principles of Inclusive Language" in the *MLA Handbook*, 9th edition, stress?
+A. Avoid judging the experiences of others negatively.
+B. Use a dictionary to check for offensive terms.
+C. Make extensive use of pronouns.
+D. Use any format for capitalization and styling.
+E. Mention a person's identity when it is relevant.
+a) C, D and E only
+b) B, C and A only
+c) A, B and E only
+d) A, D and E only
+ANS: c
+EXP: The chapter was new in the 9th edition (2021). It asks writers to be thoughtful with pronouns and consistent with styling, so "extensive use" and "any format" are both wrong.
+N: 75
+U: 9
+T: Critical terms, true statements
+Q: Which of these statements are correct?
+A. Plato used "diegesis" to mean statement, and Aristotle used it to mean narration.
+B. Foucault's "biopolitics" refers to the attempts of governments to rationalize problems of population and life.
+C. A hypertext is a literature of the second degree, derived from a hypotext.
+D. "Desiring machines" were introduced by Antonio Gramsci.
+E. The dream work turns the raw material of a dream into its manifest content.
+a) A, B and D only
+b) B, C and D only
+c) C, D and E only
+d) B, C and E only
+ANS: d
+EXP: "Desiring machines" come from Deleuze and Guattari's *Anti-Oedipus*, so every option with D falls. The hypertext and hypotext pair is Gérard Genette's, and the dream work is Freud's.
+N: 76
+U: 1
+T: Restoration comedy
+Q: Match the comedies with the dramatists.
+| A. *The Man of Mode* | I. Sir John Vanbrugh |
+| B. *The Country Wife* | II. William Congreve |
+| C. *The Old Bachelor* | III. William Wycherley |
+| D. *The Provoked Wife* | IV. Sir George Etherege |
+a) A-I, B-IV, C-III, D-II
+b) A-IV, B-III, C-II, D-I
+c) A-III, B-II, C-I, D-IV
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: Etherege's play (1676) has the rake Dorimant, and Wycherley's (1675) has Horner. *The Old Bachelor* (1693) was Congreve's first success. Vanbrugh was also an architect.
+N: 77
+U: 3
+T: Indian myth retellings
+Q: Match the modern retellings of myth with their authors.
+| A. *Shyam: An Illustrated Retelling of the Bhagavata* | I. Anand Neelakantan |
+| B. *War of Lanka* | II. Kavita Kané |
+| C. *Ahalya's Awakening* | III. Devdutt Pattanaik |
+| D. *Ajaya: Epic of the Kaurava Clan* | IV. Amish Tripathi |
+a) A-IV, B-II, C-III, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-I, C-III, D-II
+ANS: b
+EXP: *War of Lanka* is part of Amish's Ram Chandra series. Neelakantan tells the epics from the losing side, and Kané from the side of neglected women.
+N: 78
+U: 2
+T: Victorian poets
+Q: Match the works with the poets.
+| A. *The Idylls of the King* | I. Elizabeth Barrett Browning |
+| B. *Dramatic Lyrics* | II. A. C. Swinburne |
+| C. *Sonnets from the Portuguese* | III. Alfred Tennyson |
+| D. *Poems and Ballads* | IV. Robert Browning |
+a) A-III, B-II, C-I, D-IV
+b) A-IV, B-III, C-II, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: c
+EXP: *Dramatic Lyrics* (1842) contains "My Last Duchess". *Sonnets from the Portuguese* are not translations: they are Elizabeth Barrett's love poems to Browning.
+N: 79
+U: 3
+T: Women novelists
+Q: Match the women novelists with their novels.
+| A. Fanny Burney | I. *Agnes Grey* |
+| B. Anne Brontë | II. *The Good Earth* |
+| C. Pearl Buck | III. *My Son's Story* |
+| D. Nadine Gordimer | IV. *Evelina* |
+a) A-II, B-I, C-III, D-IV
+b) A-III, B-II, C-IV, D-I
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-III, C-IV, D-II
+ANS: c
+EXP: *Evelina* (1778) is a novel in letters, *Agnes Grey* (1847) draws on Anne Brontë's work as a governess, and *The Good Earth* (1931) is set in rural China. Buck and Gordimer are both Nobel laureates.
+N: 80
+U: 3
+T: Literary prizes, starting years
+Q: Match the prizes and posts with the year in which each began.
+| A. Booker Prize | I. 1917 |
+| B. Pulitzer Prize (USA) | II. 1901 |
+| C. Nobel Prize | III. 1668 |
+| D. Poet Laureate (UK) | IV. 1968 |
+a) A-II, B-III, C-IV, D-I
+b) A-I, B-IV, C-III, D-II
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Dryden became the first official Poet Laureate in 1668. The Booker Prize was set up in 1968 and first awarded in 1969, a detail that often causes confusion.
+N: 81
+U: 3
+T: Aboriginal women writers, Australia
+Q: Match the Australian Aboriginal authors with their texts.
+| A. Sally Morgan | I. *Karobran* |
+| B. Monica Clare | II. *Caprice: A Stockman's Daughter* |
+| C. Nugi Garimara (Doris Pilkington) | III. *My Place* |
+| D. Alexis Wright | IV. *Plains of Promise* |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-II, C-IV, D-I
+ANS: b
+EXP: *My Place* (1987) is Sally Morgan's well-known family history. Doris Pilkington Garimara also wrote *Follow the Rabbit-Proof Fence*, and Alexis Wright later wrote *Carpentaria*.
+N: 82
+U: 4
+T: African and Caribbean prose
+Q: Match the authors with their works.
+| A. Ngugi wa Thiong'o | I. *Toward the African Revolution* |
+| B. Aimé Césaire | II. *There Was a Country* |
+| C. Frantz Fanon | III. *The Language of Languages* |
+| D. Chinua Achebe | IV. *Discourse on Colonialism* |
+a) A-II, B-I, C-III, D-IV
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-III, C-IV, D-II
+ANS: b
+EXP: *There Was a Country* (2012) is Achebe's memoir of the Biafran war. *Discourse on Colonialism* (1950) is by Césaire, who was Fanon's teacher in Martinique.
+N: 83
+U: 3
+T: Novelists and their sayings
+Q: Match the sayings with the novelists.
+| A. "Happiness is but the occasional episode in a general drama of pain." | I. D. H. Lawrence |
+| B. "Be still when you have nothing to say..." | II. Charles Dickens |
+| C. Eternity is said to be an absence of time, not an extension of it. | III. Thomas Hardy |
+| D. "Vices are sometimes only virtues carried to excess." | IV. Graham Greene |
+a) A-II, B-III, C-I, D-IV
+b) A-IV, B-II, C-III, D-I
+c) A-III, B-I, C-IV, D-II
+d) A-I, B-IV, C-II, D-III
+ANS: c
+EXP: The gloomy first line is close to the end of Hardy's *The Mayor of Casterbridge*, which fixes option c at once. The thought about eternity is from Greene's *The End of the Affair*.
+N: 84
+U: 6
+T: Dalit writers and languages
+Q: Match the Dalit writers with the languages in which they write.
+| A. Lal Singh Dil | I. Hindi |
+| B. Urmila Pawar | II. Kannada |
+| C. Tulsi Ram | III. Punjabi |
+| D. Devanur Mahadeva | IV. Marathi |
+a) A-I, B-IV, C-III, D-II
+b) A-II, B-I, C-IV, D-III
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: Urmila Pawar wrote *Aaydan* (*The Weave of My Life*) in Marathi, Tulsi Ram *Murdahiya* in Hindi, and Devanur Mahadeva *Kusumabale* in Kannada.
+N: 85
+U: 7
+T: Cultural critics and their works
+Q: Match the thinkers with their works.
+| A. Raymond Williams | I. *Postmodernism, or, The Cultural Logic of Late Capitalism* |
+| B. Herbert Marcuse | II. *Preface to Film* |
+| C. Fredric Jameson | III. *One-Dimensional Man* |
+| D. Richard Hoggart | IV. *The Uses of Literacy* |
+a) A-I, B-II, C-III, D-IV
+b) A-III, B-I, C-IV, D-II
+c) A-II, B-III, C-I, D-IV
+d) A-IV, B-II, C-III, D-I
+ANS: c
+EXP: *Preface to Film* (1954, with Michael Orrom) is where Williams first used "structure of feeling". Marcuse belonged to the Frankfurt School, and Hoggart founded the Birmingham Centre.
+N: 86
+U: 3
+T: Diaspora writers
+Q: Match the writers with their works.
+| A. Vikram Seth | I. *Knife* |
+| B. V. S. Naipaul | II. *The Lowland* |
+| C. Salman Rushdie | III. *The Masque of Africa* |
+| D. Jhumpa Lahiri | IV. *From Heaven Lake* |
+a) A-I, B-IV, C-II, D-III
+b) A-II, B-I, C-III, D-IV
+c) A-III, B-II, C-IV, D-I
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: *Knife* (2024) is Rushdie's account of the attack on him in 2022. *From Heaven Lake* is Seth's travel book about hitchhiking home from China through Tibet.
+N: 87
+U: 5
+T: Literary and linguistic terms
+Q: Match the terms with their definitions.
+| A. Epigram | I. A follower who is inferior to a more distinguished writer |
+| B. Epigone | II. The slurring or dropping of a vowel sound or syllable |
+| C. Diegesis | III. A short, witty poem or a condensed witty statement in prose |
+| D. Elision | IV. In modern narratology, the level of the events narrated, as distinct from the narration |
+a) A-II, B-III, C-I, D-IV
+b) A-IV, B-II, C-III, D-I
+c) A-I, B-IV, C-II, D-III
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: "O'er" for "over" is an elision. Do not confuse the epigram (witty saying) with the epigraph (a quotation at the head of a work) or the epitaph (words on a tomb).
+N: 88
+U: 1
+T: Theatres and theatre movements
+Q: Match the theatres or movements with the figure linked to each.
+| A. Abbey Theatre | I. Martin Esslin |
+| B. Theatre of the Absurd | II. W. B. Yeats |
+| C. Hope Theatre | III. Jean-Jacques Bernard |
+| D. Theatre of Silence | IV. Philip Henslowe |
+a) A-II, B-I, C-IV, D-III
+b) A-II, B-III, C-I, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-II, C-IV, D-I
+ANS: a
+EXP: Yeats and Lady Gregory founded the Abbey in Dublin (1904). Esslin did not found a theatre: he named the movement in his book *The Theatre of the Absurd* (1961). Henslowe was an Elizabethan theatre owner.
+N: 89
+U: 9
+T: Critical terms and their authors
+Q: Match the terms with the thinkers.
+| A. Culture industry | I. Raymond Williams |
+| B. Anxiety of influence | II. Adorno and Horkheimer |
+| C. Cultural materialism | III. Mikhail Bakhtin |
+| D. Dialogism | IV. Harold Bloom |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-I, C-IV, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-II, C-III, D-I
+ANS: c
+EXP: Bloom's *The Anxiety of Influence* (1973) sees strong poets as struggling against their forerunners. Williams used "cultural materialism" for his own Marxist approach to culture.
+N: 90
+U: 5
+T: Words and language terms
+Q: Match the terms with their meanings.
+| A. Portmanteau word | I. The study of how languages developed over time |
+| B. Philology | II. Language used to create an atmosphere and convey feelings rather than ideas |
+| C. Phatic language | III. A word formed by combining two or more words |
+| D. Phantom word | IV. A word that exists because of an error by a scribe, printer or lexicographer |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-II, C-IV, D-I
+d) A-I, B-III, C-II, D-IV
+ANS: b
+EXP: "Brunch" is a portmanteau word, a sense we owe to Lewis Carroll. Small talk such as "Nice day, isn't it?" is phatic, a term from the anthropologist Malinowski.
+P: (Passage summarised in our own words.) The passage is the poem "Words" by Kamala Das. The opening line repeats the word "words" three times. The speaker feels surrounded by words, which grow on her as leaves grow on a tree, coming without end from a silent place deep inside her. She warns herself that words are a nuisance and can be dangerous. She compares them to several things: a chasm that brings running feet to a stop, a sea with paralysing waves, a blast of burning air, and a knife ready to cut the throat of one's best friend. Even so, the words keep coming. The poem has no regular rhyme or metre, and its lines run on like speech.
+N: 91
+U: 2
+T: Kamala Das, Words
+Q: A major theme of the poem can best be summed up as:
+a) Words may exist independently of human existence
+b) The growth or flow of words cannot be restricted
+c) Words can grow on trees
+d) Words originate from nature
+ANS: b
+EXP: The poem ends as it begins, with words still coming, although the speaker calls them a nuisance. Option c takes a simile literally.
+N: 92
+U: 2
+T: Kamala Das, Words
+Q: Which of these images in the poem shows the destructive character of words?
+a) The words never seem to stop growing
+b) The words are a "blast of burning air"
+c) The words grow on the speaker like leaves on a tree
+d) The words come from a silence deep within
+ANS: b
+EXP: Burning air injures, like the sea and the knife in the same list. The other three images are about growth and origin.
+N: 93
+U: 2
+T: Kamala Das, Words
+Q: Which of these is not used as a metaphor for words in the poem?
+a) A knife
+b) A sea
+c) A tree
+d) A throat
+ANS: d
+EXP: The throat is what the knife may cut, so it stands for the victim, not for words. Knife, sea and tree all belong to the images through which words are described.
+N: 94
+U: 2
+T: Kamala Das, Words
+Q: Which poetic device is used in the opening line of the poem, where the word "words" is repeated?
+a) Foregrounding
+b) Anaphora
+c) Metonymy
+d) Hyperbole
+ANS: b
+EXP: The effect comes from repetition, and anaphora is the only device of repetition on the list. Check: strictly, anaphora repeats a word at the start of successive lines or clauses, so plain "repetition" would describe the line better.
+N: 95
+U: 2
+T: Kamala Das, Words
+Q: In style and form the poem is most similar to:
+a) Occasional verse
+b) Open verse
+c) Sonnet
+d) Ode
+ANS: b
+EXP: Open or free verse has no fixed metre or rhyme, like this poem. A sonnet has fourteen lines in a set pattern, and an ode is formal and elaborate.
+P: (Passage summarised in our own words.) The author, M. K. Gandhi, does not believe that children are born mischievous. If parents behave well before and after a child's birth, the child will follow the law of truth and love by instinct. He says that he has learned more from children than from learned people, and that the greatest lessons of life come to us if we stoop and humble ourselves before the young. He quotes the saying of Jesus that wisdom comes out of the mouths of babes. He believes in God's providence and tries to obey his will. Real peace, and "a real war against war", must begin with children: if they grow up in natural innocence, there will be no need for fruitless resolutions, and love and peace will spread over the world.
+N: 96
+U: 4
+T: Gandhi, on children and peace
+Q: What does "a real war" mean in the phrase "a real war against war"?
+a) A war with your elders and parents
+b) A socio-cultural war
+c) A political war
+d) A war against self-conceit and prejudices
+ANS: d
+EXP: Gandhi wants change inside people, not another fight between them. Humbling ourselves before children means giving up conceit, which is why d fits best.
+N: 97
+U: 4
+T: Gandhi, on children and peace
+Q: Which phrase best sums up the central message of the passage?
+a) Only a fool learns from his own mistakes; the wise man learns from the mistakes of others
+b) Even the wisest can learn incalculably much from children
+c) It is a wise child that knows its father
+d) A burnt child dreads the fire
+ANS: b
+EXP: The passage turns the usual roles round: adults are the pupils and children the teachers. Options c and d mention children but are proverbs on other subjects.
+N: 98
+U: 4
+T: Gandhi, on children and peace
+Q: Which "will of God" does the author mean when he says that he tries to obey His will?
+a) To stoop before grown-ups and be taught by them
+b) To have faith in the Divinity and follow the scriptures blindly
+c) To spend time praying and performing rituals properly
+d) To turn towards children in humility and innocence in order to learn wisdom
+ANS: d
+EXP: In the passage God's will is tied to learning from children. Ritual and blind obedience to scripture are never mentioned, and option a names the wrong teachers.
+N: 99
+U: 4
+T: Gandhi, on children and peace
+Q: According to the passage, what is needed to spread peace and love in the world?
+a) Society should be socially disciplined
+b) Preservation of natural innocence
+c) Multilateral conferences and seminars on peace and love
+d) Studies on peace and love at school and college
+ANS: b
+EXP: The passage says that peace will follow if children grow up in their natural innocence. It calls resolutions fruitless, which rules out conferences.
+N: 100
+U: 4
+T: Gandhi, on children and peace
+Q: What kind of passage is this?
+a) Expository
+b) Persuasive
+c) Descriptive
+d) Analytical
+ANS: b
+EXP: The author states a belief and urges the reader to share it, so the passage is persuasive. Expository writing would explain a subject without taking a side.

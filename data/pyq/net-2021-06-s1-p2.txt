@@ -1,0 +1,1340 @@
+# id: net-2021-06-s1-p2
+# title: UGC NET English, December 2020 and June 2021, shift 1
+# exam: UGC NET
+# cycle: December 2020 and June 2021
+# short: June 2021 S1
+# paper: 2
+# held: 1 December 2021, first shift
+# sort: 2021.061
+# key: NTA final key as marked on EnglishFolio (questions 1-42); key printed with the paper by Loreto College (questions 43-100)
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2020-june-2021-shift-1/
+# source2: https://docs.aglasem.com/view/88b22d48-a142-11ec-b11a-0a5e36bc6706
+# source3: https://www.loretocollege.edu.in/uploads/1770637545_2021_UGC_NET_English_QP.pdf
+# complete: no, question 64 left out because its marked answer could not be confirmed
+// Questions 43-100 were read in the NTA paper on AglaSem Docs, which has the same order as EnglishFolio.
+// The Loreto key agrees with EnglishFolio on 41 of questions 1-42; the other one, 40, was dropped by NTA.
+// Question 47: the Loreto key gives "The Poison Tree"; the answer used here is the one marked on notes.ugcnetenglish.in.
+// The passage texts and summaries for questions 1-10 were written from general knowledge of the works, not copied from the source page; compare the line limits if they matter.
+
+P: (Passage summarised in our own words.) The passage is from Harold Bloom's essay "The Use of Poetry". Bloom asks what use there can be in a poetry whose only true subject is the poet's own self. In the West, he says, poetry was traditionally meant to teach by giving delight. What it taught were the shared truths, or shared deceptions, of a society, and its pleasure lay in meeting expectations built on past joys of the same kind. A single mind, however, has its own accidents, which it needs to call truths, and it needs to recognise itself. For this it wants the pleasure of being original, even when that pleasure depends on a kind of lying against time and against what past writers have achieved.
+
+N: 1
+U: 9
+T: Bloom, The Use of Poetry
+Q: Suppose a poetry has no true subject except the poet's own selfhood. Which statement is then closest to being true?
+a) There can be no use of poetry.
+b) Poetry can have no true subject.
+c) Man may be the true subject of poetry.
+d) The poet himself may be the subject.
+ANS: d
+EXP: The poet's selfhood is the one exception that the sentence allows, so the poet is the subject. Option c widens this to mankind in general, which Bloom does not say.
+
+N: 2
+U: 9
+T: Bloom, The Use of Poetry
+Q: What is meant in the passage by the "traditional use of poetry"?
+a) Promoting serious ideas
+b) Promoting doubtful pleasure
+c) Promoting joyous expectations
+d) Promoting social honesty in life
+ANS: c
+EXP: Bloom describes the old aim as instruction through delight, where pleasure meets expectations founded on past joys. Social honesty is ruled out because he says that the teaching could be of common deceptions as well as truths.
+
+N: 3
+U: 9
+T: Bloom, The Use of Poetry
+Q: If the poet's selfhood is the subject of poetry, where does originality spring from?
+a) Some truth of untruths
+b) Truth of self-recognition
+c) Creating ideal pleasures
+d) Re-living the past joys
+ANS: a
+EXP: The self calls its accidents truths, and its originality depends on a kind of lying against time, so its truth is made out of untruths. Self-recognition is the need that drives the poet, not the source of originality.
+
+P: Gerard Manley Hopkins, sonnet written about 1885, first published in 1918:
+"No worst, there is none. Pitched past pitch of grief,
+More pangs will, schooled at forepangs, wilder wring.
+Comforter, where, where is your comforting?
+Mary, mother of us, where is your relief?
+My cries heave, herds-long; huddle in a main, a chief
+Woe, world-sorrow; on an age-old anvil wince and sing -
+Then lull, then leave off. Fury had shrieked 'No ling-
+ering! Let me be fell: force I must be brief.'
+O the mind, mind has mountains; cliffs of fall
+Frightful, sheer, no-man-fathomed. Hold them cheap
+May who ne'er hung there. Nor does long our small
+Durance deal with that steep or deep. Here! creep,
+Wretch, under a comfort serves in a whirlwind: all
+Life death does end and each day dies with sleep."
+
+N: 4
+U: 2
+T: Hopkins, No worst, there is none
+Q: Which of these best describes the meaning of the words "No worst, there is none"?
+a) It is not worst because there is nothing.
+b) Nothing can be so much bad as this.
+c) No, it is worst as nothing is there.
+d) It is very bad as no one is there.
+ANS: b
+EXP: The speaker says that no point can be called the worst, because grief can always go further, and that his present state is beyond comparison. The words are simply the opening of the sonnet, which Hopkins left without a title.
+
+N: 5
+U: 2
+T: Hopkins, No worst, there is none
+Q: According to the poem, what can there be beyond the intensity of known grief?
+a) No grief other than being experienced.
+b) Only a new pain more painful.
+c) Only the twisted known pains.
+d) The griefs beyond limits of pain.
+ANS: c
+EXP: The key reads "schooled at forepangs, wilder wring" as the old pains wrung harder, since "wring" means to twist. Check: "More pangs" and "wilder" also support option b, and the source page accepts it as well.
+
+N: 6
+U: 2
+T: Hopkins, No worst, there is none
+Q: Which two statements are true of the poem?
+A. Not all know the intensity or depth of suffering.
+B. Death does not put an end to our sufferings.
+C. Suffering is seen as winds that hinder comfort.
+D. Suffering's intensity or depth is in the mind.
+a) A and B only
+b) C and D only
+c) A and D only
+d) B and D only
+ANS: c
+EXP: "Hold them cheap may who ne'er hung there" gives A, and "the mind has mountains" gives D. Statement B is the opposite of the last line, which says that death does end all life.
+
+P: From Thomas Hardy, *Tess of the d'Urbervilles* (1891), the closing paragraph:
+"'Justice' was done, and the President of the Immortals, in Aeschylean phrase, had ended his sport with Tess. And the d'Urberville knights and dames slept on in their tombs unknowing. The two speechless gazers bent themselves down to the earth, as if in prayer, and remained thus a long time, absolutely motionless: the flag continued to wave silently. As soon as they had strength, they arose, joined hands again, and went on."
+
+N: 7
+U: 3
+T: Hardy, Tess of the d'Urbervilles
+Q: How did the "sport with Tess" end?
+a) She was hanged.
+b) She was expelled from Wintoncester.
+c) The tormentor married her.
+d) She died an untimely death.
+ANS: a
+EXP: The black flag raised over the prison at Wintoncester shows that Tess has been hanged for the murder of Alec. Option d is true in a loose sense, but option a says exactly what happened.
+
+N: 8
+U: 3
+T: Hardy, Tess of the d'Urbervilles
+Q: Who are the "two speechless gazers"?
+a) Reverend James Clare and Mrs Brooks
+b) 'Liza-Lu and Angel Clare
+c) Tess's two parents
+d) Parson Tringham and Mrs d'Urberville
+ANS: b
+EXP: Angel Clare and Tess's sister 'Liza-Lu watch the flag from the hill. Tess had asked Angel at Stonehenge to look after 'Liza-Lu and marry her.
+
+P: From Shakespeare, *The Tempest*, Act 4, Scene 1:
+"These our actors,
+As I foretold you, were all spirits and
+Are melted into air, into thin air:
+And, like the baseless fabric of this vision,
+The cloud-capp'd towers, the gorgeous palaces,
+The solemn temples, the great globe itself,
+Yea, all which it inherit, shall dissolve
+And, like this insubstantial pageant faded,
+Leave not a rack behind. We are such stuff
+As dreams are made on, and our little life
+Is rounded with a sleep."
+
+N: 9
+U: 1
+T: Shakespeare, The Tempest
+Q: What does "this insubstantial pageant" refer to?
+a) The shutdown of the Globe theatre
+b) A non-real performance
+c) The destroyed mother earth
+d) An enactment with support structure
+ANS: b
+EXP: Prospero has just ended the masque that his spirits performed for Ferdinand and Miranda, so the pageant is a show without substance. "The great globe" may pun on the theatre, but the pageant is the masque.
+
+N: 10
+U: 1
+T: Shakespeare, The Tempest
+Q: What do the words "We are such stuff as dreams are made on" mean?
+a) Human life is full of imaginary colours.
+b) Our life is a text of what happened.
+c) We are a bundle of past reality.
+d) There is no substance to human life.
+ANS: d
+EXP: Prospero moves from the vanished masque to human life, which is as unsubstantial and as short as a dream. "Rounded with a sleep" means finished or surrounded by the sleep of death.
+
+P: end
+
+N: 11
+U: 8
+T: Sidney, An Apology for Poetry
+Q: In *An Apology for Poetry*, Sidney compares the teaching function of poetry with that of philosophy and which other subject?
+a) Religion
+b) Aesthetics
+c) History
+d) Ethics
+ANS: c
+EXP: The philosopher gives only the precept and the historian only the example, while the poet joins the two. History is tied to what did happen, so it cannot always show virtue rewarded.
+
+N: 12
+U: 8
+T: Longinus, On the Sublime
+Q: According to Longinus, which two qualities belong to great poetry?
+A. It must be the work of genius, an inspired person.
+B. It must cause melancholy in the reader.
+C. It must employ devices of rhetoric.
+D. It must please selectively, on special occasions.
+a) A and B only
+b) A and C only
+c) B and D only
+d) C and D only
+ANS: b
+EXP: Longinus names five sources of the sublime. Great thoughts and strong passion are mostly inborn, while figures, noble diction and dignified arrangement come from art. He also says that the truly great pleases all people at all times, which rules out D.
+
+N: 13
+U: 8
+T: T. S. Eliot, The Function of Criticism
+Q: In "The Function of Criticism", T. S. Eliot attacked Middleton Murry and similar critics as devotees of what?
+a) "the Inner Voice"
+b) "the Romantic Impulse"
+c) "the Symbol Hunt"
+d) "the Muse's Mystery"
+ANS: a
+EXP: Murry defended the Inner Voice of the individual against outside authority. Eliot, on the side of Classicism and tradition, mocked it as a licence to do as one likes.
+
+N: 14
+U: 8
+T: Shelley, A Defence of Poetry
+Q: Who compared "the mind in creation" to "a fading coal"?
+a) Wordsworth
+b) Coleridge
+c) Shelley
+d) Keats
+ANS: c
+EXP: The image is from *A Defence of Poetry*, written in 1821 and published in 1840. The glow of inspiration comes and goes like a breath of wind on a coal, so the poem on paper is only a faint shadow of the first conception.
+
+N: 15
+U: 8
+T: Cleanth Brooks, The Well Wrought Urn
+Q: Who considered paraphrase "a heresy"?
+a) Percy Lubbock
+b) Edmund Wilson
+c) I. A. Richards
+d) Cleanth Brooks
+ANS: d
+EXP: "The Heresy of Paraphrase" is a chapter of Brooks's *The Well Wrought Urn* (1947). He argues that a poem's meaning lies in its whole structure and cannot be reduced to a prose statement.
+
+N: 16
+U: 5
+T: Empiricist linguistics
+Q: What is empiricist linguistics concerned with?
+a) Investigation of the human mind
+b) Directly observable sense-data
+c) Reason as a determinant of enquiry
+d) Innate language knowledge
+ANS: b
+EXP: Empiricists such as Bloomfield accept only what can be observed, that is, recorded speech. The other three options describe the rationalist or mentalist position of Chomsky.
+
+N: 17
+U: 5
+T: Chomsky, generative grammar
+Q: Which two features in Chomsky's definition of grammar are drawn from mathematics?
+A. Complexity
+B. Abstraction
+C. Transformation
+D. Generation
+a) A and B only
+b) A and C only
+c) B and D only
+d) C and D only
+ANS: d
+EXP: To generate is to define a set by explicit rules, and a transformation is an operation that maps one structure on to another. Both terms came into linguistics from mathematics, as in "transformational-generative grammar".
+
+N: 18
+U: 5
+T: Loan words, potato
+Q: From which language did English borrow the word "potato" in the sixteenth century?
+a) Spanish
+b) French
+c) German
+d) Norwegian
+ANS: a
+EXP: Potato comes from Spanish *patata*, itself taken from the Taino word *batata* for the sweet potato. Tomato, chocolate and tobacco also came into English through Spanish contact with the Americas.
+
+N: 19
+U: 5
+T: Kachru, three circles
+Q: Who represented the global spread of English as three concentric circles?
+a) David Crystal
+b) Jenny Cheshire
+c) Braj B. Kachru
+d) Salikoko Mufwene
+ANS: c
+EXP: Kachru's Inner, Outer and Expanding Circles date from 1985, and India belongs to the Outer Circle. David Crystal uses the model in *English as a Global Language*, which makes him the tempting option.
+
+N: 20
+U: 5
+T: Quirk, Survey of English Usage
+Q: Who founded the Survey of English Usage?
+a) Randolph Quirk
+b) Henry Watson Fowler
+c) Michael Swan
+d) Bryan Garner
+ANS: a
+EXP: Quirk founded the Survey in 1959 and it has long been based at University College London. It was the basis for *A Comprehensive Grammar of the English Language*. Fowler, Swan and Garner wrote usage guides.
+
+N: 21
+U: 3
+T: Gordimer, Beethoven Was One-Sixteenth Black
+Q: Who wrote the short story "Beethoven Was One-Sixteenth Black"?
+a) J. M. Coetzee
+b) Nadine Gordimer
+c) André Brink
+d) Bessie Head
+ANS: b
+EXP: It is the title story of Gordimer's 2007 collection. She won the Nobel Prize in 1991, and Coetzee, the other South African laureate here, won it in 2003.
+
+N: 22
+U: 9
+T: Feminism, chronology of texts
+Q: Arrange these texts in the chronological order of publication.
+A. *This Bridge Called My Back*
+B. *Sexual Politics*
+C. *Gender Trouble*
+D. *The Feminine Mystique*
+a) B, D, A, C
+b) D, B, A, C
+c) D, A, B, C
+d) B, D, C, A
+ANS: b
+EXP: Betty Friedan's *The Feminine Mystique* is from 1963, Kate Millett's *Sexual Politics* from 1970, *This Bridge Called My Back* (edited by Moraga and Anzaldúa) from 1981 and Judith Butler's *Gender Trouble* from 1990.
+
+N: 23
+U: 4
+T: Orwell, Lear, Tolstoy and the Fool
+Q: Who wrote the essay "Lear, Tolstoy and the Fool"?
+a) Aldous Huxley
+b) George Orwell
+c) Virginia Woolf
+d) Somerset Maugham
+ANS: b
+EXP: Orwell answers Tolstoy's pamphlet against Shakespeare in this 1947 essay. He suggests that Tolstoy disliked *King Lear* because Lear's story was so close to his own.
+
+N: 24
+U: 2
+T: Robert Browning, Bishop Blougram's Apology
+Q: Which poem by Robert Browning contains these lines: "Our interest's on the dangerous edge of things. / The honest thief, the tender murderer..."?
+a) "A Death in the Desert"
+b) "Count Gismond"
+c) "Bishop Blougram's Apology"
+d) "Love Among the Ruins"
+ANS: c
+EXP: The worldly bishop speaks these lines to the journalist Gigadibs in the monologue from *Men and Women* (1855). Graham Greene said that they could stand as an epigraph to all his novels.
+
+N: 25
+U: 4
+T: Thackeray, The Cornhill Magazine
+Q: Who edited *The Cornhill Magazine*?
+a) Charles Dickens
+b) Lewis Carroll
+c) William Makepeace Thackeray
+d) Anthony Trollope
+ANS: c
+EXP: Thackeray was the first editor when the magazine began in 1860. Trollope's *Framley Parsonage* was serialised in it from the first number, and Dickens edited *Household Words* and *All the Year Round*.
+
+N: 26
+U: 3
+T: Maugham, The Razor's Edge
+Q: Which novel takes its epigraph from the Katha Upanishad?
+a) *The Island of Doctor Moreau* by H. G. Wells
+b) *The Razor's Edge* by Somerset Maugham
+c) *Point Counter Point* by Aldous Huxley
+d) *A Room with a View* by E. M. Forster
+ANS: b
+EXP: The title itself comes from the epigraph, which says that the sharp edge of a razor is hard to pass over, and so the path to salvation is hard. The hero, Larry Darrell, looks for that path in India.
+
+N: 27
+U: 9
+T: Hirsch, What Isn't Literature
+Q: Who wrote the essay "What Isn't Literature?"
+a) E. D. Hirsch Jr.
+b) Paul Ricoeur
+c) Hans-Georg Gadamer
+d) Terry Eagleton
+ANS: a
+EXP: Hirsch is best known for *Validity in Interpretation* (1967), which defends the author's meaning. Eagleton asks "What is Literature?" at the start of *Literary Theory: An Introduction*, and so he is the trap.
+
+N: 28
+U: 8
+T: Auerbach, Mimesis
+Q: Erich Auerbach's *Mimesis* (1946) ends with a chapter on which work?
+a) Virginia Woolf's *To the Lighthouse*
+b) Wyndham Lewis's *The Apes of God*
+c) James Joyce's *Ulysses*
+d) George Eliot's *Middlemarch*
+ANS: a
+EXP: The last chapter, "The Brown Stocking", reads a passage in which Mrs Ramsay measures a stocking against her son's leg. The first chapter, "Odysseus' Scar", sets Homer against the Bible.
+
+N: 29
+U: 9
+T: Kristeva, the semiotic
+Q: Which group of words is associated with what Julia Kristeva calls the "semiotic"?
+a) Authority, order and patriarchy
+b) Displacement, slippage and condensation
+c) Repression, control and normalcy
+d) Logic, reason and power
+ANS: b
+EXP: The semiotic is the pre-verbal flow of drives and rhythms linked with the mother's body. The other three groups belong to the "symbolic", the order of law, grammar and the father.
+
+N: 30
+U: 1
+T: Aphra Behn
+Q: Which two works are by Aphra Behn?
+A. *The Rover*
+B. *Oroonoko*
+C. *The Soldier's Fortune*
+D. *The Princess of Cleve*
+a) A and B only
+b) B and C only
+c) B and D only
+d) A and C only
+ANS: a
+EXP: *The Rover* (1677) is a comedy and *Oroonoko* (1688) is a prose tale of an enslaved African prince. *The Soldier's Fortune* is by Thomas Otway and *The Princess of Cleve* is by Nathaniel Lee.
+
+N: 31
+U: 3
+T: Flaubert
+Q: Which two works are by Gustave Flaubert?
+A. *The Temptation of Saint Anthony*
+B. *Old Goriot*
+C. *Thérèse Raquin*
+D. *Sentimental Education*
+a) A and C only
+b) B and C only
+c) A and D only
+d) B and D only
+ANS: c
+EXP: *Sentimental Education* came out in 1869 and *The Temptation of Saint Anthony* in 1874. *Old Goriot* is by Balzac and *Thérèse Raquin* is by Zola.
+
+N: 32
+U: 8
+T: Liberal humanism
+Q: Which two statements fit liberal humanist thought?
+A. Literature transcends the limits of the age of its origin and so is timeless.
+B. Literature is untouched by the essential human nature which is unchanging.
+C. Literature is devoid of any purpose to enhance life or promote human values.
+D. Identity is a unique essence unaffected by environment and society.
+a) A and C only
+b) B and C only
+c) A and D only
+d) B and D only
+ANS: c
+EXP: Liberal humanists believe in timeless literature and in an essential self that exists before society. They also hold that literature expresses unchanging human nature and enhances life, so B and C say the opposite of what they think.
+
+N: 33
+U: 9
+T: Frye, Anatomy of Criticism
+Q: Which two pairs fit Northrop Frye's typology of literature?
+A. Mythos of spring: Comedy
+B. Mythos of summer: Satire
+C. Mythos of autumn: Tragedy
+D. Mythos of winter: Romance
+// Options b and d are printed as the same words ("B and D only") in the paper.
+a) A and B only
+b) B and D only
+c) A and C only
+d) B and D only (printed twice in the paper)
+ANS: c
+EXP: In *Anatomy of Criticism* (1957) spring is comedy, summer is romance, autumn is tragedy and winter is irony and satire. B and D have simply exchanged summer and winter.
+
+N: 34
+U: 2
+T: A. D. Hope, A Book of Answers
+Q: Which two writers does A. D. Hope address through his poetic replies in *A Book of Answers*?
+A. Tolstoy
+B. Dostoevsky
+C. Mallarmé
+D. Goethe
+a) A and D only
+b) B and C only
+c) B and D only
+d) A and C only
+ANS: d
+EXP: In this 1978 collection the Australian poet replies in verse to other writers, and the key names Tolstoy and Mallarmé among them.
+
+N: 35
+U: 10
+T: MLA Handbook, 8th edition
+Q: Which two statements are true according to the eighth edition of the MLA Handbook?
+A. If the title page of a book gives both an imprint and a publisher's name, omit the imprint and use the publisher's name.
+B. When giving a URL, copy it from the browser but omit "http://" or "https://".
+C. A quotation of more than five lines is set off as a block, indented an inch from the left margin.
+D. A long title is abbreviated by typing the first letter of each key word in capitals, with no space between them.
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: a
+EXP: C is wrong because MLA sets off prose that runs to more than four lines, and verse of more than three. A long title is shortened to its first noun phrase, not to initials.
+
+N: 36
+U: 9
+T: Greenblatt, New Historicism
+Q: Which two of these does Stephen Greenblatt highlight in relation to specific historical moments?
+A. Crisis of meaning
+B. Circulation of meaning
+C. Production of meaning
+D. Deferral of meaning
+a) A and B only
+b) B and C only
+c) C and D only
+d) B and D only
+ANS: b
+EXP: Greenblatt studies how a culture produces and circulates meanings, which he calls the "circulation of social energy". Deferral of meaning belongs to Derrida's *différance*.
+
+N: 37
+U: 8
+T: Chicago School of critics
+Q: Which two belong to the Chicago School of critics?
+A. R. S. Crane
+B. E. M. W. Tillyard
+C. Elder Olson
+D. Allen Tate
+a) A and C only
+b) A and D only
+c) B and C only
+d) B and D only
+ANS: a
+EXP: Crane and Olson led the Chicago critics, or neo-Aristotelians, who were interested in plot and genre. Allen Tate was one of the New Critics they argued against, and Tillyard was a Cambridge scholar.
+
+N: 38
+U: 2
+T: Donne, A Valediction: Forbidding Mourning
+Q: Which poem contains Donne's conceit that compares two lovers to the legs of a compass?
+a) "Negative Love"
+b) "Lovers Infinitenesse"
+c) "A Valediction: Forbidding Mourning"
+d) "A Valediction: Of Weeping"
+ANS: c
+EXP: The fixed foot leans after the one that travels and brings it back to complete the circle. "A Valediction: Of Weeping" is built on a different conceit, in which tears are coins, globes and seas.
+
+N: 39
+U: 8
+T: Critical essays, chronology
+Q: Arrange these essays in the chronological order of publication.
+A. T. S. Eliot, "The Function of Criticism"
+B. Edgar Allan Poe, "The Philosophy of Composition"
+C. Henry James, "The Art of Fiction"
+D. Virginia Woolf, "Modern Fiction"
+a) C, B, A, D
+b) C, B, D, A
+c) B, C, D, A
+d) B, C, A, D
+ANS: c
+EXP: Poe's essay is from 1846, James's from 1884, and Eliot's from 1923. Woolf's first appeared as "Modern Novels" in 1919. Check: under the title "Modern Fiction" it was printed in 1925, which would give option d, and the source page accepts both.
+
+N: 40
+U: 4
+T: Periodicals of the 18th century, chronology
+Q: Arrange these periodicals in the order in which they started publication.
+A. *The Tatler*
+B. *The Examiner*
+C. *The Review*
+D. *The Spectator*
+a) A, D, C, B
+b) B, A, D, C
+c) C, A, B, D
+d) C, A, D, B
+ANS: x
+EXP: NTA dropped this question from the final key. Defoe's *Review* began in 1704, *The Tatler* in 1709, the Tory *Examiner* in 1710 and *The Spectator* in 1711, which gives option c. But another *Examiner*, that of the Hunt brothers, began in 1808, and with that one option d would fit.
+
+N: 41
+U: 9
+T: Postmodern narrative
+Q: Read the assertion and the reason.
+Assertion A: Postmodern narratives focus on the indeterminate and unstable nature of textuality and subjectivity.
+Reason R: Postmodern narrative acts regard narratives and characters as tentative representations of writing and identity.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: a
+EXP: If stories and characters are only provisional constructions, then texts and selves will look unstable. R therefore gives the ground for A.
+
+N: 42
+U: 1
+T: Beckett, Waiting for Godot
+Q: Read the two statements on *Waiting for Godot*.
+Statement I: It is Vladimir who questions the Boy who comes from Godot towards the end of the two Acts.
+Statement II: It is Estragon who says, "Nothing happens, nobody comes, nobody goes, it's awful."
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: Vladimir leads the talk with the Boy in both acts, since he is the one who remembers and hopes. Estragon makes his famous complaint in Act I, after Lucky's dance and before the great speech.
+
+N: 43
+U: 9
+T: New Historicism
+Q: Read the two statements.
+Statement I: New Historicism stipulates that teleological connotations of history have to be eschewed.
+Statement II: New Historicism neither denies nor accepts totalizing explanations of historical events.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: New Historicists refuse the idea that history moves towards a goal. They are not neutral about grand explanations either: they reject them and prefer local, contested and partial accounts.
+
+N: 44
+U: 1
+T: Shakespeare, Hamlet
+Q: What was poor Yorick in *Hamlet*?
+a) Jester
+b) Actor
+c) Soldier
+d) Gravedigger
+ANS: a
+EXP: Yorick was the king's jester, whom Hamlet knew as a child and calls "a fellow of infinite jest". The gravedigger is the man who throws up his skull in Act V.
+
+N: 45
+U: 5
+T: Phonestheme
+Q: Which word refers to a sound that is associated with a particular meaning?
+a) phoneme
+b) phonic substance
+c) phonestheme
+d) phonemoid
+ANS: c
+EXP: A phonestheme is a sound or cluster that suggests a meaning, as *gl-* suggests light in glitter, gleam and glow. A phoneme separates words but has no meaning of its own.
+
+N: 46
+U: 3
+T: Dickens, A Christmas Carol
+Q: Which of these characters from Dickens appears as a ghost?
+a) Daniel Quilp
+b) Dora Spenlow
+c) Esther Summerson
+d) Jacob Marley
+ANS: d
+EXP: Marley, Scrooge's dead partner, drags his chain into Scrooge's room in *A Christmas Carol*. Quilp is from *The Old Curiosity Shop*, Dora from *David Copperfield* and Esther from *Bleak House*.
+
+N: 47
+U: 3
+T: Woolf, Orlando
+Q: Virginia Woolf's *Orlando* opens in 1588, when Orlando, a boy of sixteen, writes a poem. What is it called?
+a) "The Evergreen Tree"
+b) "The Poison Tree"
+c) "The Oak Tree"
+d) "The Magic Tree"
+ANS: c
+EXP: Orlando works on "The Oak Tree" for more than three centuries, as a man and then as a woman, and at last sees it published. "A Poison Tree" is a poem by Blake.
+
+N: 48
+U: 6
+T: English in India, link language
+Q: In India stable bilinguals use English as a "link language", along with a first language, in well-defined social contexts. Which function of English does this show?
+a) complementary
+b) supplementary
+c) auxiliary
+d) equative
+ANS: a
+EXP: The two languages divide the work between them, so English completes the first language. An equative function would mean that English could do everything that the first language does.
+
+N: 49
+U: 9
+T: Baudrillard, the Gulf War
+Q: Who is said to have believed that the Persian Gulf War (1990-91) never happened?
+a) Zygmunt Bauman
+b) Jean Baudrillard
+c) Jacques Derrida
+d) Jürgen Habermas
+ANS: b
+EXP: Baudrillard's essays *The Gulf War Did Not Take Place* argue that what the world saw was a media simulation, not a war in the usual sense. The claim follows from his ideas of simulacra and hyperreality.
+
+N: 50
+U: 9
+T: Nietzsche, nihilism
+Q: Which nineteenth-century philosophical term of Russian origin did Friedrich Nietzsche use for the disintegration of traditional morality in western society?
+a) absolutism
+b) cynicism
+c) nihilism
+d) anarchism
+ANS: c
+EXP: The word became popular in Russia through Turgenev's novel *Fathers and Sons* (1862). Nietzsche used it for the loss of all higher values that follows the "death of God".
+
+N: 51
+U: 6
+T: UGC working group, 1978
+Q: Which statement is true of the working group set up by the University Grants Commission in 1978 to study the medium of instruction in higher education?
+a) It recommended a quicker switchover of the medium from English to Indian languages.
+b) It observed that English need not be displaced, although regional languages were ready to take over its functions.
+c) It argued that English, as a highly developed language, was best suited for India's industrial and scientific progress.
+d) It asserted that English could further polarise an already divided nation along socio-economic and intellectual lines.
+ANS: c
+EXP: The key credits the group with the view that English served India's industrial and scientific progress best. Options a and d state arguments from the other side of this debate: a quick change to Indian languages, and the fear that English divides the nation.
+
+N: 52
+U: 5
+T: Syncope
+Q: Which term refers to the deletion of a vowel within a word?
+a) Aphaeresis
+b) Equi-deletion
+c) Paradigm
+d) Syncope
+ANS: d
+EXP: Syncope is loss from the middle of a word, as in *o'er* for *over*. Aphaeresis is loss from the beginning, as in *'tis*, and apocope is loss from the end.
+
+N: 53
+U: 9
+T: Eagleton on literature
+Q: Which statement best describes Terry Eagleton's view of literature?
+a) It is involved in the reproduction of the dominant social order.
+b) Its raison d'être is to reflect social reality directly.
+c) Its primary purpose is to produce beauty and pleasure.
+d) It is closely allied to religion in its significance and seriousness.
+ANS: a
+EXP: As a Marxist, Eagleton treats literature as part of ideology, which helps a ruling order to keep going. He does say that English studies took over the social work of religion in Victorian times, but he says this as a criticism, so option d is a trap.
+
+N: 54
+U: 5
+T: Chomsky, competence and performance
+Q: Which two statements are true of "performance" in linguistic theory?
+A. It is analogous to the Saussurean concept of langue.
+B. It refers to the specific utterances of individual native speakers in actual situations.
+C. It is an innate grammar which suggests a universal human ability to use language.
+D. It includes hesitations and unfinished structures that arise from psychological difficulties.
+a) A and B only
+b) B and C only
+c) A and C only
+d) B and D only
+ANS: d
+EXP: Performance is the actual use of language with all its slips and pauses, so it is close to Saussure's parole. The innate grammar of statement C belongs with competence.
+
+N: 55
+U: 3
+T: Gissing
+Q: Which two works are by George Gissing?
+A. *New Grub Street*
+B. *Agnes Grey*
+C. *The Odd Women*
+D. *Mary Barton*
+a) A and C only
+b) B and D only
+c) A and B only
+d) C and D only
+ANS: a
+EXP: *New Grub Street* (1891) is about writers in a commercial literary world and *The Odd Women* (1893) about unmarried women. *Agnes Grey* is by Anne Brontë and *Mary Barton* is by Elizabeth Gaskell.
+
+N: 56
+U: 3
+T: McEwan
+Q: Which two novels are by Ian McEwan?
+A. *Atonement*
+B. *The Man with Two Left Feet*
+C. *The Child in Time*
+D. *The Rachel Papers*
+a) A and C only
+b) B and D only
+c) C and D only
+d) D and A only
+ANS: a
+EXP: *The Child in Time* is from 1987 and *Atonement* from 2001. *The Rachel Papers* is by Martin Amis and *The Man with Two Left Feet* is by P. G. Wodehouse.
+
+N: 57
+U: 2
+T: Ezekiel, Indian English poems
+Q: Which poems by Nissim Ezekiel mock the way Indians use English?
+A. "Goodbye Party for Miss Pushpa T.S."
+B. "Philosophy"
+C. "Very Indian Poem in Indian English"
+D. "Jewish Wedding in Bombay"
+E. "Poet, Lover, Birdwatcher"
+a) A and C only
+b) B and D only
+c) A, B and D only
+d) A, C and E only
+ANS: a
+EXP: Both poems are spoken by a character whose English is full of the present continuous and literal translation. "Poet, Lover, Birdwatcher" is a serious poem on patience in love and art.
+
+N: 58
+U: 1
+T: British dramatists and plays
+Q: Match the authors in List I with their texts in List II.
+| A. Sean O'Casey | I. *I'm Talking About Jerusalem* |
+| B. Dylan Thomas | II. *The Winslow Boy* |
+| C. Terence Rattigan | III. *Juno and the Paycock* |
+| D. Arnold Wesker | IV. *In the Shadow of the Glen* |
+| E. J. M. Synge | V. *Under Milk Wood* |
+a) A-II, B-I, C-III, D-V, E-IV
+b) A-V, B-IV, C-II, D-I, E-III
+c) A-III, B-V, C-II, D-I, E-IV
+d) A-IV, B-II, C-III, D-V, E-I
+ANS: c
+EXP: *I'm Talking About Jerusalem* is the last play of Wesker's trilogy, after *Chicken Soup with Barley* and *Roots*. *Juno and the Paycock* belongs to O'Casey's Dublin trilogy, and *Under Milk Wood* is Dylan Thomas's play for voices.
+
+N: 59
+U: 2
+T: Victorian poets, first lines
+Q: Match the first lines in List I with the poets in List II.
+| A. "Courage!" he said, and pointed toward the land | I. G. M. Hopkins |
+| B. "I am poor brother Lippo, by your leave!" | II. Alfred Tennyson |
+| C. "I caught this morning morning's minion" | III. D. G. Rossetti |
+| D. "Look in my face; my name is Might-have-been" | IV. Matthew Arnold |
+| E. "The sea is calm tonight" | V. Robert Browning |
+a) A-II, B-III, C-I, D-V, E-IV
+b) A-IV, B-V, C-I, D-III, E-II
+c) A-III, B-IV, C-V, D-I, E-II
+d) A-II, B-V, C-I, D-III, E-IV
+ANS: d
+EXP: In order the poems are "The Lotos-Eaters", "Fra Lippo Lippi", "The Windhover", "A Superscription" from *The House of Life*, and "Dover Beach".
+
+N: 60
+U: 3
+T: 20th-century novels, characters
+Q: Match the characters in List I with the novels in List II.
+| A. Winston Smith | I. *Sons and Lovers* |
+| B. Paul Morel | II. *Ulysses* |
+| C. "whiskey priest" | III. *Nineteen Eighty-Four* |
+| D. Leopold Bloom | IV. *Decline and Fall* |
+| E. Paul Pennyfeather | V. *The Power and the Glory* |
+a) A-III, B-I, C-V, D-II, E-IV
+b) A-I, B-V, C-II, D-III, E-IV
+c) A-IV, B-III, C-V, D-II, E-I
+d) A-V, B-I, C-IV, D-II, E-III
+ANS: a
+EXP: The authors are Orwell, Lawrence, Graham Greene, Joyce and Evelyn Waugh. Take care with the two Pauls: Morel is Lawrence's hero and Pennyfeather is Waugh's.
+
+N: 61
+U: 5
+T: Neurolinguistics, brain areas
+Q: Arrange these brain areas in the order in which they are involved in hearing, understanding and then saying a word.
+A. arcuate fasciculus
+B. anterior speech cortex
+C. motor cortex
+D. posterior speech cortex
+a) A, C, D, B
+b) B, A, D, C
+c) C, B, A, D
+d) D, A, B, C
+ANS: d
+EXP: The word is understood in Wernicke's area (posterior), passes along the arcuate fasciculus to Broca's area (anterior), where the utterance is planned, and the motor cortex then moves the speech organs.
+
+N: 62
+U: 3
+T: Women novelists, chronology of books
+Q: Arrange these books in the chronological order of publication.
+A. *The Handmaid's Tale* (Margaret Atwood)
+B. *The Color Purple* (Alice Walker)
+C. *The Golden Notebook* (Doris Lessing)
+D. *The Bluest Eye* (Toni Morrison)
+a) A, B, D, C
+b) B, A, D, C
+c) C, D, B, A
+d) D, C, B, A
+ANS: c
+EXP: The dates are 1962 for Lessing, 1970 for Morrison's first novel, 1982 for Walker and 1985 for Atwood.
+
+N: 63
+U: 9
+T: Theory terms, chronology
+Q: Arrange these terms in the chronological order of their use in literary theory.
+A. gynesis
+B. scriptible
+C. negritude
+D. paratext
+a) D, A, C, B
+b) A, B, C, D
+c) C, A, D, B
+d) B, C, D, A
+ANS: c
+EXP: Negritude, from Césaire and Senghor in the 1930s, is the oldest term, and only option c puts it first. Check: Barthes used *scriptible* in *S/Z* (1970), before Alice Jardine's *Gynesis* (1985) and Genette's work on the paratext, so it should come second, but no option gives that order.
+
+N: 65
+U: 5
+T: Linguistics, nature of
+Q: Read the two statements.
+Statement I: Linguists, being primarily interested in the scientific study of language, approach language dispassionately.
+Statement II: Linguists are necessarily polyglots who bring their own biases to the study of language.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Linguistics describes language objectively and does not judge it. A linguist does not have to speak many languages, although people often confuse the linguist with the polyglot.
+
+N: 66
+U: 1
+T: Theatre of the Absurd
+Q: Which of these are features of the Theatre of the Absurd?
+A. Emphasis on the central role of God in the universe
+B. Presentation of futile actions devoid of any goal
+C. Situations that point to the meaningfulness of life
+D. Lack of conflict and dramatic tension
+E. Presentation of the players in a stasis or drift without definite roles
+a) A, C and E only
+b) B, D and E only
+c) A, B and D only
+d) B, C and D only
+ANS: b
+EXP: Absurd drama shows a world without God or purpose, so A and C can be struck out at once. That leaves pointless action, no real plot and characters who drift, as in *Waiting for Godot*. The name was given by Martin Esslin.
+
+N: 67
+U: 1
+T: Karnad, Yakshagana
+Q: Who is known to have used elements of the Yakshagana tradition in his theatre?
+a) Badal Sircar
+b) Girish Karnad
+c) Mohan Rakesh
+d) Mahesh Dattani
+ANS: b
+EXP: Yakshagana is a folk theatre of Karnataka, and Karnad used its masks, chorus and Bhagavata (narrator) in *Hayavadana*. Badal Sircar is known for the Third Theatre in Bengal.
+
+N: 68
+U: 6
+T: Early Indian English writing
+Q: Match the writers in List I with the books in List II.
+| A. Bankimchandra Chatterjee | I. *Untouchable* |
+| B. Mulk Raj Anand | II. *Rajmohan's Wife* |
+| C. Panchkouree Khan | III. *Stories from Indian Christian Life* |
+| D. Kamala Sathianadhan | IV. *The Revelations of an Orderly* |
+a) A-II, B-I, C-IV, D-III
+b) A-I, B-III, C-II, D-IV
+c) A-III, B-IV, C-II, D-I
+d) A-IV, B-I, C-II, D-III
+ANS: a
+EXP: *Rajmohan's Wife* (1864) was Bankim's only novel in English, and *Untouchable* (1935) was Anand's first. The two known pairs, A-II and B-I, are enough to reach option a.
+
+N: 69
+U: 7
+T: Birmingham Centre (CCCS)
+Q: Which university in the United Kingdom saw the first institutional incorporation of Cultural Studies?
+a) Bath Spa University
+b) Oxford University
+c) University of Birmingham
+d) Cambridge University
+ANS: c
+EXP: Richard Hoggart founded the Centre for Contemporary Cultural Studies at Birmingham in 1964, and Stuart Hall later directed it. The centre was closed in 2002.
+
+N: 70
+U: 2
+T: Yeats, When You Are Old
+Q: Which poet wrote the poem that inspired W. B. Yeats to write "When You Are Old"?
+a) François Villon
+b) Pierre de Ronsard
+c) Edmund Spenser
+d) Heinrich Heine
+ANS: b
+EXP: Yeats freely adapts Ronsard's sonnet "Quand vous serez bien vieille" from the *Sonnets pour Hélène* (1578). Ronsard ends by urging the lady to gather the roses of life, while Yeats ends with love hidden among the stars.
+
+N: 71
+U: 6
+T: Mukherjee, The Perishable Empire
+Q: Which two does Meenakshi Mukherjee propose as the possible target readership of the early Indian English novel?
+A. A pan-Indian readership
+B. A localized Indian readership
+C. A British readership
+D. The colonial administrator in India
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: c
+EXP: The early novels often explain Indian customs, as if for an outsider, which points to readers in Britain and British officials in India. Options with A or B suppose a wide Indian public for novels in English.
+
+N: 72
+U: 2
+T: World poets and their languages
+Q: Match the poets in List I with the languages in List II.
+| A. Charles Baudelaire | I. French |
+| B. Heinrich Heine | II. German |
+| C. Sylvia Plath | III. English |
+| D. José Martí | IV. Spanish |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: a
+EXP: José Martí was the poet and national hero of Cuba, so his language is Spanish. Heine wrote in German, although he lived in Paris for many years.
+
+N: 73
+U: 3
+T: Upamanyu Chatterjee, English, August
+Q: Which two are preoccupations of the protagonist of Upamanyu Chatterjee's *English, August*?
+A. Marijuana
+B. Magic
+C. Monotheism
+D. Marcus Aurelius
+a) A and B only
+b) A and D only
+c) B and C only
+d) B and D only
+ANS: b
+EXP: Agastya Sen, a young IAS trainee posted to the small town of Madna, passes his time with marijuana and the *Meditations* of Marcus Aurelius. The novel came out in 1988.
+
+N: 74
+U: 7
+T: Popular culture, journal of
+Q: Which journal, brought out from Bowling Green University in 1969, published essays on amusement parks, comics and detective films?
+a) *Journal of Mass Culture*
+b) *Journal of Popular Culture*
+c) *Journal of Public Culture*
+d) *Journal of Culture Studies*
+ANS: b
+EXP: Ray Browne founded the *Journal of Popular Culture* and made Bowling Green in Ohio a centre for the study of popular culture in America.
+
+N: 75
+U: 3
+T: Selvadurai, Funny Boy
+Q: Which description best fits Shyam Selvadurai's *Funny Boy*?
+a) Novel of manners
+b) Sentimental novel
+c) Coming-of-age novel
+d) Picaresque novel
+ANS: c
+EXP: *Funny Boy* (1994) follows Arjie, a Tamil boy in Colombo, as he comes to understand that he is gay while Sri Lanka moves towards the violence of 1983.
+
+N: 76
+U: 7
+T: Cultural Studies, questions of
+Q: Which questions would Cultural Studies be most interested in asking about an artifact?
+A. Who decides what is produced?
+B. Who can afford the artifact?
+C. How is the artifact marketed?
+D. What is the register of speech in the artifact?
+a) A, B and C only
+b) A, C and D only
+c) B, C and D only
+d) A, B and D only
+ANS: a
+EXP: Cultural Studies looks at production, consumption and circulation, and at the power behind them. The register of speech is a question for stylistics or linguistics.
+
+N: 77
+U: 7
+T: Bourdieu, cultural intermediaries
+Q: Who played the most significant role in developing the concept of "cultural intermediaries"?
+a) Louis Althusser
+b) Karl Marx
+c) Pierre Bourdieu
+d) Jürgen Habermas
+ANS: c
+EXP: In *Distinction* Bourdieu used the term for workers in media, advertising and the arts who present goods and shape taste. They stand between the producer and the consumer.
+
+N: 78
+U: 9
+T: Spivak, the subaltern
+Q: From whom did Gayatri Chakravorty Spivak borrow the term "subaltern"?
+a) Karl Marx
+b) Friedrich Engels
+c) Louis Althusser
+d) Antonio Gramsci
+ANS: d
+EXP: Gramsci used the word in his *Prison Notebooks* for groups kept outside power. Ranajit Guha's Subaltern Studies group took it up, and Spivak developed it in "Can the Subaltern Speak?" (1988).
+
+N: 79
+U: 9
+T: Subaltern Studies
+Q: Which two claims does the Subaltern Studies project make?
+A. Traditional historiography celebrated the role of subalterns.
+B. The traditional history of the freedom movement celebrates select icons.
+C. Traditional historiography highlights the dominant strands of the freedom struggle.
+D. Subaltern Studies historiography highlights the dominant strands of the freedom struggle.
+a) A and B only
+b) B and C only
+c) A and C only
+d) B and D only
+ANS: b
+EXP: The group says that both colonial and nationalist histories tell the story of elites and leave out peasants and workers. Statements A and D turn this claim upside down.
+
+N: 80
+U: 6
+T: Wood's Despatch, 1854
+Q: Which two aims did Wood's Despatch of 1854 seek to promote?
+A. Imparting Western knowledge to Indians
+B. Restricting access to English learning in India
+C. Educating British officers in Sanskrit and Persian
+D. Creating a class of public servants
+a) A and B only
+b) B and C only
+c) A and C only
+d) A and D only
+ANS: d
+EXP: The Despatch wanted to spread European knowledge and to supply the government with trustworthy and able servants. It led to the universities of Calcutta, Bombay and Madras in 1857.
+
+N: 81
+U: 4
+T: Periodicals of the 18th century, chronology
+Q: Arrange these periodicals in the order in which they began publication.
+A. *The Spectator*
+B. *The Tatler*
+C. *The Rambler*
+D. *The Critical Review*
+a) A, B, C, D
+b) B, A, C, D
+c) B, C, D, A
+d) A, D, B, C
+ANS: b
+EXP: Steele's *Tatler* began in 1709, *The Spectator* of Addison and Steele in 1711, Johnson's *Rambler* in 1750 and *The Critical Review* in 1756.
+
+N: 82
+U: 4
+T: García Márquez, Nobel lecture
+Q: Which two people does Gabriel García Márquez name at the start of his Nobel Prize address?
+A. Ferdinand Magellan
+B. Christopher Columbus
+C. Marco Polo
+D. Antonio Pigafetta
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: d
+EXP: "The Solitude of Latin America" (1982) opens with Pigafetta, the Italian who sailed with Magellan round the world and left an account full of marvels.
+
+N: 83
+U: 1
+T: Aeschylus, Oresteia
+Q: Which set is the only trilogy that survives from ancient Greek tragedy?
+a) The Oedipus plays: *King Oedipus*, *Oedipus at Colonus*, *Antigone*
+b) *Agamemnon*, *Choephori*, *The Eumenides*
+c) *Agamemnon*, *Orestes*, *The Eumenides*
+d) *King Oedipus*, *Orestes*, *Antigone*
+ANS: b
+EXP: This is the *Oresteia* of Aeschylus, first performed in 458 BC. The three Theban plays of Sophocles were written years apart for different festivals, so they are not a true trilogy.
+
+N: 84
+U: 2
+T: Greek authors and forms
+Q: Match the authors in List I with the forms in List II.
+| A. Pindar | I. Epinicia |
+| B. Menander | II. Old Comedy |
+| C. Sappho | III. Lyric poetry |
+| D. Aristophanes | IV. New Comedy |
+a) A-I, B-III, C-II, D-IV
+b) A-I, B-IV, C-III, D-II
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: b
+EXP: Epinicia are odes for winners at the games, Pindar's special form. Aristophanes wrote Old Comedy, with its political satire, and Menander wrote New Comedy, with its domestic plots.
+
+N: 85
+U: 7
+T: Dorfman and Mattelart, How to Read Donald Duck
+Q: Which element does *How to Read Donald Duck* identify in its analysis of imperialist ideology in the Disney comic book?
+a) Impoverished royalty
+b) Noble savage
+c) Scientific magic
+d) Heartless civilisation
+ANS: b
+EXP: Dorfman and Mattelart (Chile, 1971) show that people of poor countries appear in the comics as childlike noble savages who gladly hand over their riches.
+
+N: 86
+U: 1
+T: Modern dramatists and plays
+Q: Match the playwrights in List I with their plays in List II.
+| A. Brecht | I. *Cat on a Hot Tin Roof* |
+| B. Tennessee Williams | II. *Life of Galileo* |
+| C. Václav Havel | III. *Miss Julie* |
+| D. Strindberg | IV. *Temptation* |
+a) A-I, B-II, C-IV, D-III
+b) A-III, B-II, C-I, D-IV
+c) A-IV, B-III, C-I, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: d
+EXP: *Miss Julie* (1888) is Strindberg's naturalist tragedy, and *Temptation* is the Faust play by Havel, who later became President of Czechoslovakia.
+
+N: 87
+U: 1
+T: Karnad, Hayavadana
+Q: Which play by Girish Karnad shares its theme with Thomas Mann's *The Transposed Heads*?
+a) *Hayavadana*
+b) *Yayati*
+c) *Nagamandala*
+d) *Tale-Danda*
+ANS: a
+EXP: Both retell the old tale of two friends whose heads are exchanged, which Mann took from the *Vetala* stories. Karnad adds the subplot of the horse-headed man who gives the play its title.
+
+N: 88
+U: 9
+T: Ngũgĩ wa Thiong'o, Decolonising the Mind
+Q: With which phrase is Ngũgĩ wa Thiong'o generally associated?
+a) Decolonising the State
+b) Decolonising the Mind
+c) Decolonising the Body
+d) Decolonising the Polity
+ANS: b
+EXP: *Decolonising the Mind* (1986) argues that African writers should use African languages. Ngũgĩ himself turned from English to Gikuyu.
+
+N: 89
+U: 3
+T: World novels and authors
+Q: Match the novels in List I with their authors in List II.
+| A. *Don Quixote* | I. Machado de Assis |
+| B. *The Sorrows of Young Werther* | II. Balzac |
+| C. *Lost Illusions* | III. Goethe |
+| D. *Epitaph of a Small Winner* | IV. Cervantes |
+a) A-I, B-III, C-II, D-IV
+b) A-II, B-I, C-III, D-IV
+c) A-IV, B-III, C-II, D-I
+d) A-III, B-I, C-IV, D-II
+ANS: c
+EXP: *Epitaph of a Small Winner* is an English title for *The Posthumous Memoirs of Brás Cubas* by the Brazilian novelist Machado de Assis, told by a dead narrator. A-IV alone is enough to pick option c.
+
+N: 90
+U: 4
+T: Lamb, Essays of Elia
+Q: In which periodical did Charles Lamb write under the pseudonym "Elia"?
+a) *London Magazine*
+b) *The Edinburgh Review*
+c) *The Quarterly Review*
+d) *Athenaeum*
+ANS: a
+EXP: The essays appeared in the *London Magazine* from 1820 and were collected as *Essays of Elia* in 1823. Hazlitt and De Quincey also wrote for that magazine.
+
+N: 91
+U: 8
+T: Woolf, Mr Bennett and Mrs Brown
+Q: What does Virginia Woolf do in "Mr Bennett and Mrs Brown"?
+a) She responds to E. M. Forster's remarks on character in fiction.
+b) She criticises the book-buying habits of the educated English class.
+c) She contrasts two generations of writers to analyse the state of modern fiction.
+d) She presents modernity as a stable project that unites all artists.
+ANS: c
+EXP: Woolf sets the Edwardians (Bennett, Wells, Galsworthy) against the Georgians (Joyce, Lawrence, Eliot and others). Her answer was to Arnold Bennett, who had doubted the younger writers' power to create character, and not to Forster.
+
+N: 92
+U: 4
+T: Orwell, Politics and the English Language
+Q: Which two are named as bad habits in Orwell's "Politics and the English Language"?
+A. obsolete words
+B. pretentious diction
+C. dying metaphors
+D. false modifiers
+a) A and B only
+b) B and C only
+c) B and D only
+d) C and D only
+ANS: b
+EXP: Orwell's four headings are dying metaphors, operators or verbal false limbs, pretentious diction and meaningless words. "False modifiers" only sounds like "verbal false limbs".
+
+N: 93
+U: 4
+T: Essayists and their essays
+Q: Match the essays in List I with the essayists in List II.
+| A. "The Tory Fox-Hunter" | I. Francis Bacon |
+| B. "What I Believe" | II. Joseph Addison |
+| C. "The Death of the Moth" | III. E. M. Forster |
+| D. "Of Ambition" | IV. Virginia Woolf |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-II, B-III, C-IV, D-I
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: Forster's "What I Believe" holds the famous wish that he should have the courage to betray his country rather than his friend. "Of" at the start of a title is a good sign of Bacon.
+
+N: 94
+U: 1
+T: English plays, characters in order
+Q: Arrange these characters in the order of their first appearance on the stage.
+A. Mirabell
+B. Shylock
+C. Jimmy Porter
+D. Sir Epicure Mammon
+a) D, B, A, C
+b) B, D, A, C
+c) D, B, C, A
+d) B, D, C, A
+ANS: b
+EXP: Shylock is from *The Merchant of Venice* (about 1596), Sir Epicure Mammon from Jonson's *The Alchemist* (1610), Mirabell from *The Way of the World* (1700) and Jimmy Porter from *Look Back in Anger* (1956).
+
+N: 95
+U: 9
+T: Jameson, postmodernism
+Q: Which two concepts are used in Fredric Jameson's work?
+A. pastiche
+B. hyperreal
+C. schizophrenia
+D. habitus
+a) A and B only
+b) C and D only
+c) B and D only
+d) A and C only
+ANS: d
+EXP: Jameson describes postmodern culture through pastiche, or blank parody, and schizophrenia, a broken sense of time that he takes from Lacan. The hyperreal is Baudrillard's term and habitus is Bourdieu's.
+
+N: 96
+U: 1
+T: Modern British plays, chronology
+Q: Arrange these plays in chronological order.
+A. *Sergeant Musgrave's Dance*
+B. *The Playboy of the Western World*
+C. *Look Back in Anger*
+D. *Man and Superman*
+a) D, B, A, C
+b) B, D, A, C
+c) D, B, C, A
+d) B, D, C, A
+ANS: c
+EXP: Shaw's *Man and Superman* was published in 1903, Synge's *Playboy* staged in 1907, Osborne's *Look Back in Anger* in 1956 and John Arden's *Sergeant Musgrave's Dance* in 1959.
+
+N: 97
+U: 7
+T: Cultural Studies, authors and texts
+Q: Match the texts in List I with the authors in List II.
+| A. *Modernity at Large* | I. J. Urry |
+| B. *The Tourist Gaze* | II. E. W. Said |
+| C. *Culture and Imperialism* | III. C. L. R. James |
+| D. *The Black Jacobins* | IV. A. Appadurai |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-II, B-III, C-IV, D-I
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Appadurai's book gives the five "scapes" of globalisation, and *The Black Jacobins* (1938) is C. L. R. James's history of the Haitian Revolution. Options a and d differ only in Urry and James.
+
+N: 98
+U: 2
+T: Shakespeare, Sonnet 123
+Q: In a Shakespearean sonnet the speaker tells Time, "I will be true, despite thy scythe and thee". Which two meanings fit?
+A. Time preserves human life.
+B. With time comes change.
+C. Time creates opportunities.
+D. Time removes human life.
+a) A and B only
+b) C and D only
+c) B and D only
+d) A and C only
+ANS: c
+EXP: The scythe is the sign of Time as the reaper, who cuts down life, and the vow to stay true makes sense only because time changes everything else. This is the last line of Sonnet 123.
+
+N: 99
+U: 1
+T: Pinter, The Birthday Party
+Q: Which two stage directions come from Harold Pinter's *The Birthday Party*?
+A. A living-room in a house in a seaside town
+B. A garbage pail beside the porch steps
+C. A light upstairs, with the lower-floor windows dark
+D. A character hangs a drum round his neck and marches round the table beating it
+a) A and D only
+b) C and D only
+c) B and C only
+d) A and C only
+ANS: a
+EXP: The play is set in Meg and Petey's seaside boarding house, and Act I ends when Stanley beats the toy drum that Meg has given him, more and more savagely. Porch steps and a garbage pail suggest an American setting.
+
+N: 100
+U: 2
+T: Poetry, lines in order
+Q: Arrange these lines of poetry in chronological order.
+A. "An aged man is but a paltry thing"
+B. "The world is too much with us"
+C. "Daddy, I have had to kill you"
+D. "After great pain, a formal feeling comes"
+a) B, D, A, C
+b) D, B, A, C
+c) D, B, C, A
+d) B, D, C, A
+ANS: a
+EXP: Wordsworth's sonnet was printed in 1807, Emily Dickinson wrote her poem about 1862, Yeats's "Sailing to Byzantium" is from the late 1920s and Plath's "Daddy" was written in 1962.

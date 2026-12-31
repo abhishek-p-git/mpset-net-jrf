@@ -1,0 +1,747 @@
+# id: net-2017-01-p1
+# title: UGC NET Paper 1, January 2017
+# exam: UGC NET
+# cycle: January 2017
+# short: Jan 2017
+# paper: 1
+# held: 22 January 2017
+# sort: 2017.01
+# key: Answers as marked in the solved copy at librarianshipstudies.com (2020), which prints another set and does not say whose key it is; matched to Set W by question and option text. CBSE's own key could not be read
+# source: https://www.ugcnetonline.in/question_papers/Jan%202017/Paper%20I/JA-0017_P1_Set-W.pdf
+# complete: yes
+// The paper had 60 questions, of which candidates answered any 50. Question numbers follow Set W.
+// Key read at https://www.librarianshipstudies.com/2020/06/ugc-net-library-and-information-science_6.html
+
+N: 1
+U: 2
+T: Action research
+Q: The principal of a school interviews teachers and students to explore how their participation in school programmes can be increased. To which type of research does this effort relate?
+a) Evaluation research
+b) Fundamental research
+c) Action research
+d) Applied research
+ANS: c
+EXP: A practitioner is studying a problem at his or her own workplace in order to act on it, which is action research. Applied research is broader and does not aim at one school's immediate problem.
+
+N: 2
+U: 2
+T: Action research
+Q: What is the usual sequence of steps in doing action research?
+a) Reflect, observe, plan, act
+b) Plan, act, observe, reflect
+c) Plan, reflect, observe, act
+d) Act, observe, plan, reflect
+ANS: b
+EXP: You plan a change, try it, watch what happens and think about it; then a new cycle begins. The same point was asked again in July 2018.
+
+N: 3
+U: 2
+T: Research steps
+Q: Which sequence of research steps is logical?
+a) Problem formulation, analysis, development of research design, hypothesis making, collection of data, arriving at generalisations and conclusions
+b) Development of research design, hypothesis making, problem formulation, data analysis, arriving at conclusions and data collection
+c) Problem formulation, hypothesis making, development of a research design, collection of data, data analysis, formulation of generalisations and conclusions
+d) Problem formulation, deciding about the sample and tools, formulation of hypothesis, collection and interpretation of research evidence
+ANS: c
+EXP: The problem comes first, the hypothesis answers it for the time being, and the design is made to test that hypothesis. In option d the sample and tools are chosen before the hypothesis, which is the wrong way round.
+
+N: 4
+U: 2
+T: Research methods and tools
+Q: Match Set I (research methods) with Set II (data collection tools).
+|! Set I | Set II |
+| (a) Experimental method | (i) Using primary and secondary sources |
+| (b) Ex post-facto method | (ii) Questionnaire |
+| (c) Descriptive survey method | (iii) Standardised tests |
+| (d) Historical method | (iv) Typical characteristic tests |
+a) (a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)
+b) (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)
+c) (a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)
+d) (a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)
+ANS: b
+EXP: Historical research works with primary and secondary sources, and surveys with questionnaires. These two sure pairs leave only option b.
+
+N: 5
+U: 2
+T: Research ethics
+Q: At which stage of research may the issue of research ethics be considered pertinent?
+a) At the stage of problem formulation and its definition
+b) At the stage of defining the population of research
+c) At the stage of data collection and interpretation
+d) At the stage of reporting the findings
+ANS: c
+EXP: Consent, privacy and honest reading of evidence all come up while data are collected and interpreted. Check: later UGC NET papers (November 2017 and July 2018) tie the same idea to the reporting of findings, which is option d here, so read the options with care.
+
+N: 6
+U: 2
+T: Thesis format
+Q: In which of these is the reporting format formally prescribed?
+a) Doctoral level thesis
+b) Conference of researchers
+c) Workshops and seminars
+d) Symposia
+ANS: a
+EXP: Universities lay down rules for a thesis: order of chapters, length, citation style and binding. Talks at conferences and seminars are much freer in form.
+
+P: (Passage summarised in our own words.) The last great war had little direct effect on Indian literature, except that it made people hate violence more and doubt the Western world's claims to be humane. Tagore said so in his last testament, *Crisis in Civilisation*. Indian intellectuals were torn: they felt for England's dogged courage and for Russia and China, yet British troops held India and Subhas Bose fought on the other side. Such divided loyalty does not help creative work. Freedom in 1947 released creative energy, but the agony of partition soon drowned it. Kashmir and Bangladesh also brought moving writing. The confidence that survived went mostly into national reconstruction. Still, great literature has often come out of chains of convulsions, and Indian literature is now richer than ever.
+
+N: 7
+U: 3
+T: Passage, war and Indian literature
+Q: What was the impact of the last great war on Indian literature?
+a) It had no impact.
+b) It aggravated popular revulsion against violence.
+c) It shook the foundations of literature.
+d) It offered eloquent support to the Western World.
+ANS: b
+EXP: The passage says there was little direct effect except a stronger hatred of violence and a loss of faith in the West. "No impact" ignores that exception.
+
+N: 8
+U: 3
+T: Passage, war and Indian literature
+Q: What did Tagore articulate in his last testament?
+a) He offered support to Subhas Bose.
+b) He exposed the humane pretensions of the Western World.
+c) He expressed loyalty to England.
+d) He encouraged the liberation of countries.
+ANS: b
+EXP: *Crisis in Civilisation*, his address of 1941, records his loss of faith in the moral claims of Western civilisation. Bose is mentioned in the passage, but not as someone Tagore supported there.
+
+N: 9
+U: 3
+T: Passage, war and Indian literature
+Q: What was the stance of the Indian intelligentsia during the great war?
+a) Indifference to Russia's plight
+b) They favoured Japanese militarism.
+c) They prompted creativity out of confused loyalties.
+d) They expressed sympathy for England's dogged courage.
+ANS: d
+EXP: The passage says that they felt for England, Russia and China. Option c turns the text round: divided loyalty is said to be bad for creative work.
+
+N: 10
+U: 3
+T: Passage, war and Indian literature
+Q: Which factor was responsible for the submergence of creative energy in Indian literature?
+a) Military occupation of one's own soil
+b) Resistance to colonial occupation
+c) The great agony of partition
+d) The victory of the Allies
+ANS: c
+EXP: Freedom released creative energy, and partition drowned it soon after. The military occupation came earlier, before that release.
+
+N: 11
+U: 3
+T: Passage, war and Indian literature
+Q: What was the aftermath that survived the tragedies in Kashmir and Bangladesh?
+a) Suspicion of other countries
+b) Continuance of rivalry
+c) The menace of war
+d) National reconstruction
+ANS: d
+EXP: The passage says that the enthusiasm and confidence that survived went into national reconstruction. The other options may be true of history but are not in the text.
+
+N: 12
+U: 3
+T: Passage, war and Indian literature
+Q: What is the message of the passage?
+a) Disasters are inevitable.
+b) Great literature emerges out of chains of convulsions.
+c) Indian literature does not have a marked landscape.
+d) Literature has no relation with war and independence.
+ANS: b
+EXP: The closing thought is that times of upheaval have always given great literature. The whole passage links writing with war and freedom, so option d is its opposite.
+
+P: end
+
+N: 13
+U: 4
+T: Effective communication
+Q: Effective communication presupposes
+a) non-alignment
+b) domination
+c) passivity
+d) understanding
+ANS: d
+EXP: Sender and receiver must share enough meaning for a message to work. Domination and passivity each shut out one side.
+
+N: 14
+U: 4
+T: Non-verbal communication
+Q: When verbal and non-verbal messages are contradictory, it is said that most people believe in
+a) indeterminate messages
+b) verbal messages
+c) non-verbal messages
+d) aggressive messages
+ANS: c
+EXP: Tone, face and posture are harder to fake than words, so people trust them more. Albert Mehrabian's studies of mixed messages are the usual reference.
+
+N: 15
+U: 4
+T: Classroom communication, lecture
+Q: The typical feature of an information-rich classroom lecture is that it is
+a) sedentary
+b) staggered
+c) factual
+d) sectoral
+ANS: c
+EXP: A lecture meant to inform is packed with facts. "Sedentary" describes how the listeners sit, not the lecture.
+
+N: 16
+U: 4
+T: Expressive communication
+Q: Expressive communication is driven by
+a) passive aggression
+b) the personality characteristics of the encoder
+c) external clues
+d) an encoder-decoder contract
+ANS: b
+EXP: Expressive communication lets out the sender's own feelings and attitudes, so it comes from the sender's personality. It needs neither an outside cue nor an agreement with the receiver.
+
+N: 17
+U: 4
+T: Classroom communication
+Q: Positive classroom communication leads to
+a) coercion
+b) submission
+c) confrontation
+d) persuasion
+ANS: d
+EXP: When students feel respected they are won over by reasons, which is persuasion. The other three are results of force or conflict.
+
+N: 18
+U: 4
+T: Classroom communication
+Q: Classroom communication is the basis of
+a) social identity
+b) external inanities
+c) biased passivity
+d) group aggression
+ANS: a
+EXP: By talking and working with others in class, students learn who they are in a group. The remaining options are negative outcomes that no one would call a basis.
+
+N: 19
+U: 5
+T: Number series
+Q: Find the missing term in the series 1, 4, 27, 16, ?, 36, 343, ...
+a) 30
+b) 49
+c) 125
+d) 81
+ANS: c
+EXP: Odd numbers are cubed and even numbers are squared: 1 cubed, 2 squared, 3 cubed, 4 squared, so the next is 5 cubed = 125, then 6 squared = 36 and 7 cubed = 343.
+
+N: 20
+U: 5
+T: Letter series
+Q: Find the next term in the series YEB, WFD, UHG, SKI, ...
+a) TLO
+b) QOL
+c) QLO
+d) GQP
+ANS: b
+EXP: First letters go back by 2: Y, W, U, S, Q. Second letters go on by 1, 2, 3, 4: E, F, H, K, O. Third letters go on by 2, 3, 2, 3: B, D, G, I, L.
+
+N: 21
+U: 5
+T: Coding, substitution
+Q: If A is coded as C, M as I, N as P, S as O, I as A, P as N, E as M, O as E and C as S, what will be the code of COMPANIES?
+a) SPEINMOAC
+b) NCPSEIOMA
+c) SMOPIEACN
+d) SEINCPAMO
+ANS: d
+EXP: Replace letter by letter: C-S, O-E, M-I, P-N, A-C, N-P, I-A, E-M, S-O, which gives SEINCPAMO. The first two letters S and E already settle it.
+
+N: 22
+U: 2
+T: Data, continuous and discrete
+Q: Which of these is a continuous type of data?
+a) Number of languages a person speaks
+b) Number of children in a household
+c) Population of cities
+d) Weight of students in a class
+ANS: d
+EXP: Weight is measured and can take any value, such as 52.37 kg. The other three are counted in whole numbers, so they are discrete, however large the count.
+
+N: 23
+U: 5
+T: Linear equations
+Q: Ali buys a glass, a pencil box and a cup and pays Rs 21. Rakesh buys a cup, two pencil boxes and a glass and pays Rs 28. Preeti buys two glasses, a cup and two pencil boxes and pays Rs 35. What is the cost of 10 cups?
+a) Rs 40
+b) Rs 60
+c) Rs 80
+d) Rs 70
+ANS: d
+EXP: Rakesh minus Ali gives one pencil box = 7. Preeti minus Rakesh gives one glass = 7. So a cup = 21 - 14 = 7 and 10 cups cost Rs 70.
+
+N: 24
+U: 6
+T: Classification, odd one out
+Q: Three of these four cities are alike in some way while one is different. Which is the odd one?
+a) Lucknow
+b) Rishikesh
+c) Allahabad
+d) Patna
+ANS: a
+EXP: Rishikesh, Allahabad and Patna stand on the Ganga; Lucknow stands on the Gomti. Being a state capital does not work as the link, since Patna is one too.
+
+N: 25
+U: 6
+T: Deductive reasoning
+Q: Which of these is not a characteristic of deductive reasoning?
+a) The conclusion must be based on observation and experiment.
+b) The conclusion should be supported by the premise or premises.
+c) The conclusion must follow from the premise or premises necessarily.
+d) The argument may be valid or invalid.
+ANS: a
+EXP: Observation and experiment are the ground of induction. Deduction needs only that the conclusion follow necessarily from the premises, whether or not they were observed.
+
+N: 26
+U: 6
+T: Square of opposition, contradictories
+Q: Two standard-form categorical propositions have the same subject and predicate, and are such that if one is undetermined the other must be undetermined too. What is their relation?
+a) Contrary
+b) Subcontrary
+c) Contradictory
+d) Sub-altern
+ANS: c
+EXP: Contradictories always have opposite truth values, so knowing one settles the other, and not knowing one leaves the other open. In the other relations one can be known while its partner stays undetermined.
+
+N: 27
+U: 6
+T: Reasoning, analogical
+Q: "Men and women may have different reproductive strategies, but neither can be considered inferior or superior to the other, any more than a bird's wings can be considered superior or inferior to a fish's fins." What type of argument is this?
+a) Biological
+b) Physiological
+c) Analogical
+d) Hypothetical
+ANS: c
+EXP: The point about men and women is supported by comparison with wings and fins. "Biological" describes the subject matter, not the form of argument.
+
+N: 28
+U: 6
+T: Square of opposition, contraries
+Q: Which two propositions cannot both be true but can both be false?
+(a) Every student is attentive.
+(b) Some students are attentive.
+(c) Students are never attentive.
+(d) Some students are not attentive.
+Choose the correct option.
+a) (a) and (b)
+b) (a) and (c)
+c) (b) and (c)
+d) (c) and (d)
+ANS: b
+EXP: "Every" (A) and "never" (E) are contraries: both are false when some students attend and some do not. (b) and (c) are contradictories, so one of them is always true.
+
+N: 29
+U: 6
+T: Syllogism
+Q: Which conclusions are validly drawn from the premises, taken singly or jointly?
+Premises: (a) Untouchability is a curse. (b) All hot pans are untouchable.
+(i) All hot pans are curses.
+(ii) Some untouchable things are hot pans.
+(iii) All curses are untouchability.
+(iv) Some curses are untouchability.
+Choose the correct option.
+a) (i) and (ii)
+b) (ii) and (iii)
+c) (iii) and (iv)
+d) (ii) and (iv)
+ANS: d
+EXP: Each premise can be converted into a "some" statement, which gives (iv) and (ii). Conclusion (i) is the trap: "untouchability" (a social practice) and "untouchable" (too hot to touch) are different terms, so nothing links the premises.
+
+N: 30
+U: 6
+T: Propositions, exclusive
+Q: If the statement "None but the brave wins the race" is false, which of these can be claimed to be true?
+a) All brave persons win the race.
+b) Some persons who win the race are not brave.
+c) Some persons who win the race are brave.
+d) No person who wins the race is brave.
+ANS: b
+EXP: "None but the brave wins" means "All winners are brave". If that is false, its contradictory is true: some winners are not brave. Option d claims too much.
+
+P: The table gives the sales revenue (in Rs lakh) from three items from 2012 to 2015.
+|! Items | 2012 | 2013 | 2014 | 2015 |
+| Journals | 46 | 47 | 45 | 44 |
+| Magazines | 31 | 39 | 46 | 51 |
+| Books | 73 | 77 | 78 | 78 |
+
+N: 31
+U: 7
+T: Table, percentage
+Q: In 2015, about what percentage of the total revenue came from books?
+a) 45%
+b) 55%
+c) 35%
+d) 25%
+ANS: a
+EXP: Total for 2015 = 44 + 51 + 78 = 173, and 78/173 = 45.1%.
+
+N: 32
+U: 7
+T: Table, increase by category
+Q: In how many years was there an increase in revenue from at least two categories?
+a) 0
+b) 1
+c) 2
+d) 3
+ANS: c
+EXP: 2013: all three rose. 2014: magazines and books rose. 2015: only magazines rose, as books stayed at 78. So there are 2 such years.
+
+N: 33
+U: 7
+T: Table, growth projection
+Q: If 2016 were to show the same growth in total revenue as 2015 showed over 2014, what would the revenue in 2016 be, approximately?
+a) Rs 194 lakh
+b) Rs 187 lakh
+c) Rs 172 lakh
+d) Rs 177 lakh
+ANS: d
+EXP: Totals: 169 in 2014 and 173 in 2015, a growth of 4/169 = 2.4%. 173 x 1.024 = 177.
+
+P: A professor kept data on MCA students by performance and gender, but part of the data was lost. Only these numbers could be recovered:
+|! Gender | Average | Good | Excellent | Total |
+| Male | lost | lost | 10 | lost |
+| Female | lost | lost | lost | 32 |
+| Total | lost | 30 | lost | lost |
+An expert committee took three facts as self-evident: (a) half the students were either excellent or good; (b) 40% of the students were female; (c) one-third of the male students were average.
+
+N: 34
+U: 7
+T: Table, missing data
+Q: How many female students are excellent?
+a) 0
+b) 8
+c) 16
+d) 32
+ANS: a
+EXP: 32 females are 40%, so there are 80 students and 48 males. Half of 80, that is 40, are good or excellent; 30 are good, so 10 are excellent, and all 10 are male.
+
+N: 35
+U: 7
+T: Table, missing data
+Q: What proportion of the female students are good?
+a) 0
+b) 0.25
+c) 0.50
+d) 0.75
+ANS: b
+EXP: Average students = 80 - 40 = 40. Average males = 48/3 = 16, so average females = 24. Good females = 32 - 24 - 0 = 8, and 8/32 = 0.25.
+
+N: 36
+U: 7
+T: Table, missing data
+Q: What proportion of the good students are male, approximately?
+a) 0
+b) 0.73
+c) 0.43
+d) 0.27
+ANS: b
+EXP: Good students are 30 and good females 8, so good males are 22, and 22/30 = 0.73. The value 0.27 is the share of females.
+
+P: end
+
+N: 37
+U: 8
+T: Number systems
+Q: Which of these statements is/are true?
+S1: The decimal number 11 is larger than the hexadecimal number 11.
+S2: In the binary number 1110.101, the fractional part has the decimal value 0.625.
+a) S1 only
+b) S2 only
+c) Both S1 and S2
+d) Neither S1 nor S2
+ANS: b
+EXP: Hexadecimal 11 = 16 + 1 = 17, so S1 is false. Binary .101 = 1/2 + 0 + 1/8 = 0.625, so S2 is true.
+
+N: 38
+U: 8
+T: ICT, software licence
+Q: Which of these statements is/are correct?
+I: Information and Communication Technology (ICT) is considered a subset of Information Technology (IT).
+II: The "right to use" a piece of software is termed copyright.
+a) Both I and II
+b) Neither I nor II
+c) II only
+d) I only
+ANS: b
+EXP: ICT is the wider term: IT plus communication. The right to use software is a licence; copyright is the author's right to control copying.
+
+N: 39
+U: 8
+T: Computer memory, speed
+Q: Which list gives the types of computer memory from the highest to the lowest speed?
+a) Secondary storage; main memory (RAM); cache memory; CPU registers
+b) CPU registers; cache memory; secondary storage; main memory (RAM)
+c) CPU registers; cache memory; main memory (RAM); secondary storage
+d) Cache memory; CPU registers; main memory (RAM); secondary storage
+ANS: c
+EXP: The nearer the memory is to the processor, the faster and smaller it is. Registers sit inside the CPU, cache beside it, then RAM, then disks. Option a is the order of capacity.
+
+N: 40
+U: 8
+T: Web 2.0
+Q: Which of these is a characteristic of Web 2.0 applications?
+a) Multiple users schedule their time to use Web 2.0 applications one by one.
+b) Web 2.0 applications focus on the ability of people to collaborate and share information online.
+c) Web 2.0 applications provide users with content rather than helping them to create it.
+d) Web 2.0 applications use only static pages.
+ANS: b
+EXP: Blogs, wikis and social networks let users make and share content, which is the mark of Web 2.0. Static pages that are only read belong to the earlier Web 1.0.
+
+N: 41
+U: 8
+T: Word processing, mail merge
+Q: In word processing, the process of combining the static information of a publication with the variable information of a data source to create one merged document is called
+a) electronic mail
+b) data sourcing
+c) mail merge
+d) spam mail
+ANS: c
+EXP: Mail merge prints the same letter for many people with a different name and address in each. The letter is the static part and the address list is the data source.
+
+N: 42
+U: 8
+T: DVD
+Q: DVD technology uses an optical medium to store digital data. DVD is an acronym for
+a) Digital Vector Disc
+b) Digital Volume Disc
+c) Digital Versatile Disc
+d) Digital Visualization Disc
+ANS: c
+EXP: It was first called Digital Video Disc and became Digital Versatile Disc, since it can hold any kind of data.
+
+N: 43
+U: 9
+T: Sustainable development
+Q: Assertion (A): Sustainable development is critical to the well-being of human society.
+Reason (R): Environmentally sound policies do not harm the environment or deplete natural resources.
+a) Both (A) and (R) are correct, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are correct, but (R) is not the correct explanation of (A).
+c) (A) is true and (R) is false.
+d) (A) is false and (R) is true.
+ANS: b
+EXP: Both statements hold, but (R) only says what sound policies are like. It does not say why human well-being depends on sustainable development, for example that future generations need the same resources.
+
+N: 44
+U: 9
+T: Air pollution, nitrogen oxides
+Q: The dominant source of pollution by oxides of nitrogen (NOx) in urban areas is
+a) road transport
+b) the commercial sector
+c) energy use in industry
+d) power plants
+ANS: a
+EXP: Engines burn fuel at high temperature, which makes nitrogen and oxygen of the air combine, and city traffic does this at street level. Power plants are large sources too but mostly stand outside cities.
+
+N: 45
+U: 9
+T: Waterborne diseases
+Q: Which of these is not a waterborne disease?
+a) Typhoid
+b) Hepatitis
+c) Cholera
+d) Dengue
+ANS: d
+EXP: Dengue is spread by the Aedes mosquito. The mosquito breeds in standing water, but people do not catch the disease by drinking it, unlike typhoid, cholera and hepatitis A.
+
+N: 46
+U: 9
+T: Renewable energy targets
+Q: The Government of India's target for power production from small hydro projects by the year 2022 is
+a) 1 Giga-Watt
+b) 5 Giga-Watt
+c) 10 Giga-Watt
+d) 15 Giga-Watt
+ANS: b
+EXP: The target of 175 GW of renewable power by 2022 was made up of 100 GW solar, 60 GW wind, 10 GW biomass and 5 GW small hydro. The figure 10 is the one for biomass.
+
+N: 47
+U: 9
+T: Kigali Amendment
+Q: In which country was the recent international agreement on phasing out hydrofluorocarbons (HFCs) signed?
+a) Rwanda
+b) Morocco
+c) South Africa
+d) Algeria
+ANS: a
+EXP: This is the Kigali Amendment of October 2016 to the Montreal Protocol. Morocco is tempting because the climate conference of November 2016 was held in Marrakech.
+
+N: 48
+U: 9
+T: Natural hazards, tsunami
+Q: Which of these natural hazards is not hydro-meteorological?
+a) Snow avalanche
+b) Sea erosion
+c) Tropical cyclone
+d) Tsunami
+ANS: d
+EXP: Most tsunamis start with an undersea earthquake, so they are classed as geological hazards even though they arrive as water. Avalanches, erosion and cyclones come from weather and water.
+
+N: 49
+U: 10
+T: Globalisation of higher education
+Q: Which of these are demerits of the globalisation of higher education?
+(a) Exposure to a global curriculum
+(b) Promotion of elitism in education
+(c) Commodification of higher education
+(d) Increase in the cost of education
+Choose the correct option.
+a) (a) and (d)
+b) (a), (c) and (d)
+c) (b), (c) and (d)
+d) (a), (b), (c) and (d)
+ANS: c
+EXP: Contact with a global curriculum is a gain. Elitism, education sold as a product and rising fees are the costs.
+
+N: 50
+U: 10
+T: Deemed universities
+Q: Which statements about deemed universities are correct?
+(a) The Governor of the State is the chancellor of deemed universities.
+(b) They can design their own syllabus and course work.
+(c) They can frame their own guidelines on admission and fees.
+(d) They can grant degrees.
+Choose the correct option.
+a) (a), (b) and (c)
+b) (b), (c) and (d)
+c) (a), (c) and (d)
+d) (a), (b), (c) and (d)
+ANS: b
+EXP: Deemed universities get their status from the Central Government on the advice of the UGC (Section 3 of the UGC Act) and choose their own chancellor. The Governor is chancellor of state universities.
+
+N: 51
+U: 10
+T: Value education
+Q: The purpose of value education is best served by focusing on
+a) cultural practices prevailing in the society
+b) norms of conduct laid down by a social group
+c) concern for human values
+d) religious and moral practices and instructions
+ANS: c
+EXP: Human values such as truth, care and justice are shared by all. Customs, group norms and religious practice differ from group to group and can divide.
+
+N: 52
+U: 10
+T: Rajya Sabha
+Q: Which of these statements are correct?
+(a) Rajya Sabha is a permanent House which can be dissolved only during a national emergency.
+(b) Rajya Sabha does not represent the local interests of the States.
+(c) Members of the Rajya Sabha are not bound to vote at the dictates of the States they represent.
+(d) No Union Territory has a representative in the Rajya Sabha.
+Choose the correct option.
+a) (a) and (d)
+b) (b) and (c)
+c) (b), (c) and (d)
+d) (a), (b), (c) and (d)
+ANS: b
+EXP: The Rajya Sabha can never be dissolved; one-third of its members retire every two years. Delhi and Puducherry have seats in it, so (d) is false. Members vote as they or their party decide, not on orders from a State.
+
+N: 53
+U: 10
+T: President's Rule
+Q: Which of these are not necessarily the immediate consequences of the proclamation of President's Rule in a State?
+(a) Dissolution of the State Assembly
+(b) Removal of the Council of Ministers in the State
+(c) Taking over of the State administration by the Union Government
+(d) Appointment of a new Chief Secretary
+Choose the correct option.
+a) (a) and (d)
+b) (a), (b) and (c)
+c) (a), (b), (c) and (d)
+d) (b) and (c)
+ANS: a
+EXP: Under Article 356 the ministry goes and the Union takes over at once. The Assembly may only be suspended at first (the Bommai judgment of 1994 says it should not be dissolved before Parliament approves), and the Chief Secretary can stay.
+
+N: 54
+U: 10
+T: Constitutional posts, tenure
+Q: Instead of holding office during the pleasure of the President, who among the following hold office during good behaviour?
+(a) Governor of a State
+(b) Attorney General of India
+(c) Judges of the High Court
+(d) Administrator of a Union Territory
+Choose the correct option.
+a) (a) only
+b) (c) only
+c) (a) and (c)
+d) (a), (b), (c) and (d)
+ANS: b
+EXP: Judges can be removed only for proved misbehaviour or incapacity, through Parliament, which protects their independence. The other three serve during the President's pleasure.
+
+N: 55
+U: 1
+T: Teaching and learning
+Q: Which set of statements represents acceptable propositions about the relation of teaching and learning?
+(i) When students fail in a test, it is the teacher who fails.
+(ii) Every teaching must aim at ensuring learning.
+(iii) There can be teaching without learning taking place.
+(iv) There can be no learning without teaching.
+(v) A teacher teaches but learns also.
+(vi) Real learning implies rote learning.
+Choose the correct option.
+a) (ii), (iii), (iv) and (v)
+b) (i), (ii), (iii) and (v)
+c) (iii), (iv), (v) and (vi)
+d) (i), (ii), (v) and (vi)
+ANS: b
+EXP: People learn a great deal without being taught, so (iv) is false, and rote learning is the opposite of real learning, so (vi) is false. Only option b leaves out both.
+
+N: 56
+U: 1
+T: Lifelong learning
+Q: Assertion (A): Learning is a lifelong process.
+Reason (R): Learning, to be useful, must be linked with life processes.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: a
+EXP: Life keeps bringing new situations, and since useful learning is tied to them, it has to go on all through life. That link is why the key takes (R) as the explanation; option b is the close rival.
+
+N: 57
+U: 1
+T: Effective teaching
+Q: The effectiveness of teaching has to be judged in terms of
+a) course coverage
+b) students' interest
+c) learning outcomes of students
+d) use of teaching aids in the classroom
+ANS: c
+EXP: The aim of teaching is learning, so its test is what students can do afterwards. Coverage, interest and aids are means to that end.
+
+N: 58
+U: 1
+T: Teaching methods, project method
+Q: In which teaching method is the participation of the learner made optimal and proactive?
+a) Discussion method
+b) Buzz session method
+c) Brainstorming session method
+d) Project method
+ANS: d
+EXP: In a project (the method of W. H. Kilpatrick) learners choose, plan, carry out and judge a real task. In the other three they mostly talk, for a short time and on a topic often set by the teacher.
+
+N: 59
+U: 1
+T: Effective teaching
+Q: One of the most powerful factors affecting the effectiveness of teaching is related to
+a) the social system of the country
+b) the economic status of the society
+c) the prevailing political system
+d) the educational system
+ANS: d
+EXP: Curriculum, class size, examinations and teacher training all belong to the educational system and act on teaching directly. The other three act through it.
+
+N: 60
+U: 1
+T: Evaluation, formative
+Q: Assertion (A): Formative evaluation tends to accelerate the pace of learning.
+Reason (R): As against summative evaluation, formative evaluation is highly reliable.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: c
+EXP: Quick feedback lets learners correct mistakes early, so learning speeds up. Formative checks are short and informal, so they are usually less reliable than a planned summative test.

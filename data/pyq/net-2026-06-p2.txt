@@ -1,0 +1,1210 @@
+# id: net-2026-06-p2
+# title: UGC NET English, June 2026 (re-test)
+# exam: UGC NET
+# cycle: June 2026
+# short: June 2026
+# paper: 2
+# held: 9 September 2026, the re-test that replaced the cancelled paper
+# sort: 2026.06
+# key: NTA released its final key only inside the candidate login. Questions 1 to 32: EnglishFolio's own answers, worked out from cited sources. Questions 33 to 100: the key given by UG English, which says it follows the official key.
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2026/
+# complete: yes
+# note: Questions 33 to 100 were read at ugenglish.in and numbered in the order given by limitlessliterature.com, which is also EnglishFolio's order for questions 1 to 32.
+
+N: 1
+U: 10
+T: MLA, full form
+Q: In literary studies, what does MLA stand for?
+a) Modern Literary Authority
+b) Modern Language Association
+c) Modern Linguistics Association
+d) Modern Library Authority
+ANS: b
+EXP: The Modern Language Association of America was founded in 1883 and publishes the *MLA Handbook* and the journal *PMLA*. The current handbook is the 9th edition (2021).
+
+N: 2
+U: 2
+T: Dickinson, poems
+Q: Which of these is not a poem by Emily Dickinson?
+a) "Because I could not stop for Death"
+b) "Remember me when I am gone away"
+c) "Success is counted sweetest"
+d) "I like a look of Agony"
+ANS: b
+EXP: "Remember me when I am gone away" opens Christina Rossetti's sonnet "Remember". Both poets write about death, which is what makes the option tempting.
+
+N: 3
+U: 1
+T: Heywood and Dekker, chronology
+Q: Arrange these plays in order of publication.
+A. *A Woman Killed with Kindness*
+B. *The Shoemaker's Holiday*
+C. *The Honest Whore*
+D. *Old Fortunatus*
+a) A, B, D, C
+b) B, D, A, C
+c) B, D, C, A
+d) C, B, A, D
+ANS: c
+EXP: Dekker's *Shoemaker's Holiday* and *Old Fortunatus* were printed in 1600, *The Honest Whore* in 1604 and Heywood's *A Woman Killed with Kindness* in 1607. Check: NTA's own key is reported to give option b (B, D, A, C), which fits the dates of performance, since Heywood's play was staged in 1603.
+
+N: 4
+U: 10
+T: Research process
+Q: Arrange these stages of research in the right order.
+A. Research design
+B. Objective
+C. Analysis
+D. Hypothesis
+E. Feedback
+a) D, B, A, C, E
+b) C, D, B, E, A
+c) B, D, A, C, E
+d) E, C, B, D, A
+ANS: c
+EXP: First decide what you want to find out (objective), then the tentative answer (hypothesis), then the plan (design), then the analysis of what you collect, and last the feedback.
+
+N: 5
+U: 10
+T: Bibliography, edition
+Q: In bibliography, what is an "edition"?
+a) All the books published in a year
+b) All the books sold
+c) All the books owned by the author
+d) All the copies printed from one setting of type
+ANS: d
+EXP: An edition is every copy printed, at any time, from substantially one setting of type. An impression or printing is the group of copies made at one time.
+
+N: 6
+U: 9
+T: Gilbert and Gubar
+Q: Which work is by Sandra Gilbert and Susan Gubar?
+a) *The Madwoman in the Attic*
+b) *The Female Imagination*
+c) *Women's Oppression Today: Problems in Marxist Feminist Analysis*
+d) *The Second Sex*
+ANS: a
+EXP: The 1979 study takes its title from Bertha Mason in *Jane Eyre*. The others are by Patricia Meyer Spacks, Michèle Barrett and Simone de Beauvoir.
+
+N: 7
+U: 1
+T: Congreve, The Mourning Bride
+Q: Which text has the lines "Heaven has no rage, like love to hatred turned, / Nor hell a fury, like a woman scorned"?
+a) *The Country Wife*
+b) *The Old Bachelor*
+c) *The Mourning Bride*
+d) *The Way of the World*
+ANS: c
+EXP: The lines close Act III of *The Mourning Bride* (1697), Congreve's only tragedy. Options b and d are his comedies, and *The Country Wife* is by Wycherley.
+
+N: 8
+U: 1
+T: Tendulkar, film versions
+Q: Which play by Vijay Tendulkar was made into a film that won the National Film Award for Best Marathi Film?
+a) *Gidhade*
+b) *Sakharam Binder*
+c) *Shantata! Court Chalu Aahe*
+d) *Ghashiram Kotwal*
+ANS: c
+EXP: The play, known in English as *Silence! The Court Is in Session*, was filmed by Satyadev Dubey in 1971. It shows a mock trial that turns into a real attack on Leela Benare.
+
+N: 9
+U: 8
+T: Objective correlative
+Q: Who coined the term "objective correlative"?
+a) Washington Allston
+b) I. A. Richards
+c) T. S. Eliot
+d) F. R. Leavis
+ANS: a
+EXP: The American painter and poet Washington Allston used the phrase in his lectures on art. T. S. Eliot made it famous in "Hamlet and His Problems" (1919), so read the verb: coined is Allston, popularised is Eliot.
+
+N: 10
+U: 3
+T: Nabokov, Lolita
+Q: Which of these novels was written by Vladimir Nabokov?
+a) *The Brothers Karamazov*
+b) *Crime and Punishment*
+c) *Lolita*
+d) *Anna Karenina*
+ANS: c
+EXP: Nabokov wrote *Lolita* (1955) in English. The first two are by Dostoevsky and the last is by Tolstoy.
+
+N: 11
+U: 5
+T: Language teaching, audiolingual method
+Q: Which method of language teaching uses the systematic presentation of second-language structures, oral drills and language-laboratory repetition, and was used in intensive courses for military personnel?
+a) Audiolingual Method
+b) Grammar-Translation Method
+c) Communicative Approach
+d) Task-Based Learning
+ANS: a
+EXP: It grew out of the American army's wartime language courses and rests on behaviourist habit formation. The communicative approach later replaced drills with meaningful use.
+
+N: 12
+U: 7
+T: Amar Chitra Katha
+Q: Who founded the comic series *Amar Chitra Katha*?
+a) Dharamveer Bharti
+b) Satyajit Ray
+c) Anant Pai
+d) R. K. Narayan
+ANS: c
+EXP: Anant Pai, known as Uncle Pai, began the series in 1967 to retell Indian myth and history. He also started the children's magazine *Tinkle*.
+
+N: 13
+U: 2
+T: Byron, She Walks in Beauty
+Q: Which poet wrote "One shade the more, one ray the less, / Had half impaired the nameless grace"?
+a) Lord Byron
+b) P. B. Shelley
+c) John Keats
+d) William Blake
+ANS: a
+EXP: The lines open the second stanza of "She Walks in Beauty", printed in *Hebrew Melodies* (1815). The poem praises a balance of dark and light.
+
+N: 14
+U: 3
+T: Arundhati Roy, Booker Prize
+Q: Which Indian book won the Booker Prize in 1997?
+a) *A Suitable Boy*
+b) *Midnight's Children*
+c) *The God of Small Things*
+d) *Tomb of Sand*
+ANS: c
+EXP: Arundhati Roy won in 1997. *Midnight's Children* won in 1981, *Tomb of Sand* won the International Booker in 2022, and *A Suitable Boy* did not win it.
+
+N: 15
+U: 8
+T: Arnold, touchstone method
+Q: Who uses the "touchstone method" in writing about poetry?
+a) Robert Browning
+b) D. G. Rossetti
+c) Matthew Arnold
+d) Alfred Tennyson
+ANS: c
+EXP: In "The Study of Poetry" (1880) Arnold advises keeping in mind lines from Homer, Dante, Shakespeare and Milton and testing other poetry against them.
+
+N: 16
+U: 2
+T: Pope, The Rape of the Lock
+Q: Which poet wrote "Oh, say what stranger cause, yet unexplored, / Could make a gentle belle reject a lord?"
+a) Andrew Marvell
+b) John Donne
+c) Alexander Pope
+d) William Shakespeare
+ANS: c
+EXP: The couplet is from the opening of *The Rape of the Lock*, where Pope mimics the epic question to the Muse. The heroic couplet and the mock-heroic tone point to him.
+
+N: 17
+U: 1
+T: Marlowe and Shakespeare, birth year
+Q: Which two writers were born in the same year?
+a) George Bernard Shaw and Henrik Ibsen
+b) W. B. Yeats and T. S. Eliot
+c) Christopher Marlowe and William Shakespeare
+d) Philip Sidney and John Milton
+ANS: c
+EXP: Both were born in 1564, Marlowe about two months earlier. Ibsen (1828) was a generation older than Shaw (1856), and Yeats (1865) than T. S. Eliot (1888).
+
+N: 18
+U: 8
+T: Woolf, Modern Fiction
+Q: Who says that "life is not a series of gig lamps symmetrically arranged"?
+a) Virginia Woolf
+b) James Joyce
+c) Henry James
+d) George Eliot
+ANS: a
+EXP: The sentence is in Woolf's essay "Modern Fiction", which calls life "a luminous halo". She is attacking the "materialists" Bennett, Wells and Galsworthy.
+
+N: 19
+U: 2
+T: Cilappatikaram
+Q: Which character does not appear in the *Cilappatikaram*?
+a) Kovalan
+b) Manimekalai
+c) Vasantasena
+d) Madhavi
+ANS: c
+EXP: Vasantasena is the courtesan of Shudraka's Sanskrit play *Mricchakatika*. Manimekalai, the daughter of Kovalan and Madhavi, is also the heroine of the sequel that carries her name.
+
+N: 20
+U: 1
+T: Shakespeare, Hamlet
+Q: In which play does the phrase "Frailty, thy name is woman" occur?
+a) *'Tis Pity She's a Whore*
+b) *Romeo and Juliet*
+c) *A Doll's House*
+d) *Hamlet*
+ANS: d
+EXP: Hamlet says it in his first soliloquy (Act I, scene ii) about his mother's quick remarriage.
+
+N: 21
+U: 2
+T: Ramayana and Mahabharata
+Q: Who appears in both the *Ramayana* and the *Mahabharata*?
+a) Dronacharya
+b) Ved Vyasa
+c) Parshurama
+d) Durvasa
+ANS: c
+EXP: Parshurama challenges Rama after Sita's wedding and later teaches Bhishma, Drona and Karna. Check: the sage Durvasa also appears in both epics, so option d can be defended too.
+
+N: 22
+U: 1
+T: Indian playwrights
+Q: Match the playwrights with their plays.
+| A. Mahesh Dattani | I. *Harvest* |
+| B. Makarand Deshpande | II. *Final Solutions* |
+| C. Manjula Padmanabhan | III. *Mukta-Dhara* |
+| D. Rabindranath Tagore | IV. *Manushya* |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-I, C-III, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-II, C-IV, D-I
+ANS: c
+EXP: *Final Solutions* deals with communal riots, *Harvest* with the sale of organs from the poor to the rich, and *Mukta-Dhara* with a dam that is broken to free a river.
+
+N: 23
+U: 9
+T: Cixous, écriture féminine
+Q: Which statements are true of *écriture féminine*?
+A. A loose English translation is "feminine writing".
+B. It is a feminine style marked by disruptions in the text, such as gaps, silences, puns and rhythms.
+C. It is comprehensible, consistent and easy to read.
+D. It is political.
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A and D only
+ANS: b
+EXP: The term comes from Hélène Cixous's "The Laugh of the Medusa" (1975). It breaks the orderly logic of male discourse on purpose, so C describes what it resists.
+
+N: 24
+U: 1
+T: Shakespeare, comedies
+Q: Which of these is not a Shakespearean comedy?
+a) *Love's Labour's Lost*
+b) *The Taming of the Shrew*
+c) *The Merry Wives of Windsor*
+d) *Coriolanus*
+ANS: d
+EXP: *Coriolanus* is a late Roman tragedy taken from Plutarch, like *Julius Caesar* and *Antony and Cleopatra*.
+
+N: 25
+U: 8
+T: Wordsworth, Preface to Lyrical Ballads
+Q: Who defined poetry as "the spontaneous overflow of powerful feelings"?
+a) William Wordsworth
+b) S. T. Coleridge
+c) John Keats
+d) Lord Byron
+ANS: a
+EXP: The phrase is in the Preface to *Lyrical Ballads* (1800). Wordsworth adds that poetry takes its origin from "emotion recollected in tranquillity".
+
+N: 26
+U: 6
+T: Tagore, Nobel Prize
+Q: In which year did Rabindranath Tagore win the Nobel Prize in Literature?
+a) 1920
+b) 1913
+c) 1956
+d) 1930
+ANS: b
+EXP: The prize followed the English *Gitanjali* (1912), which has an introduction by W. B. Yeats. Tagore was the first Asian Nobel laureate.
+
+N: 27
+U: 3
+T: Nineteenth-century novel, chronology
+Q: Arrange these works in order of publication.
+A. *Heart of Darkness*
+B. *Emma*
+C. *Sense and Sensibility*
+D. *Far from the Madding Crowd*
+E. *A Tale of Two Cities*
+a) B, C, D, A, E
+b) C, E, B, D, A
+c) B, D, C, E, A
+d) C, B, E, D, A
+ANS: d
+EXP: *Sense and Sensibility* 1811, *Emma* 1815, *A Tale of Two Cities* 1859, *Far from the Madding Crowd* 1874, *Heart of Darkness* 1899.
+
+N: 28
+U: 3
+T: American novel
+Q: Which of these works is not by an American writer?
+a) *Kindred*
+b) *Beloved*
+c) *Possession*
+d) *The Age of Innocence*
+ANS: c
+EXP: *Possession* (1990) is by the English novelist A. S. Byatt and won the Booker Prize. The others are by Octavia Butler, Toni Morrison and Edith Wharton.
+
+N: 29
+U: 1
+T: Early Tudor drama
+Q: Match the plays with their plots.
+| A. *Magnificence* | I. A conceited fop loves a widow who is already engaged |
+| B. *Gammer Gurton's Needle* | II. A story like that of King Lear, in the first blank-verse play |
+| C. *Gorboduc* | III. The fall and repentance of a worldly prince among allegorical figures |
+| D. *Ralph Roister Doister* | IV. A domestic comedy of peasant life |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-III, C-II, D-I
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: Skelton's *Magnificence* is a morality play; *Gorboduc* (1561), by Sackville and Norton, shows a king who divides his realm between his sons. Udall's Ralph is the fop who courts Dame Custance.
+
+N: 30
+U: 5
+T: Speech acts, Austin
+Q: In speech-act theory, which definition fits the illocutionary act?
+a) Producing an utterance with a certain structure, meaning and reference
+b) An act that depends on producing a specific effect
+c) An act performed in saying something, not by means of the effect of saying it
+d) The person who produces an utterance
+ANS: c
+EXP: J. L. Austin separates the locutionary act (saying, option a), the illocutionary act (what is done in saying it, such as promising) and the perlocutionary act (the effect produced, option b).
+
+N: 31
+U: 3
+T: Kiran Nagarkar, Cuckold
+Q: Who won the Sahitya Akademi Award in 2000 for the novel *Cuckold*?
+a) Amitav Ghosh
+b) Amit Chaudhuri
+c) Vikram Seth
+d) Kiran Nagarkar
+ANS: d
+EXP: *Cuckold* (1997) is told mainly by the Maharaj Kumar, the husband of the poet-saint Mirabai. Nagarkar wrote in both Marathi and English.
+
+N: 32
+U: 2
+T: Figures of speech
+Q: Which of these is not a figure of speech?
+a) Anaphora
+b) Enjambment
+c) Metonymy
+d) Elegy
+ANS: d
+EXP: An elegy is a kind of poem, a lament, not a device of language. Check: enjambment is a matter of line endings and is often not counted as a figure of speech either, so the question has been disputed.
+
+N: 33
+U: 2
+T: Metre, feet
+Q: Match the measures with their descriptions.
+| A. Trochaic | I. An accented syllable is followed by an unaccented one |
+| B. Iambic | II. The first syllable is unaccented and the second accented |
+| C. Dactylic | III. One accented syllable is followed by two unaccented ones |
+| D. Amphibrachic | IV. The middle syllable is accented and the other two are unaccented |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: a
+EXP: Sample words help: *garden* is a trochee, *delay* an iamb, *merrily* a dactyl and *eternal* an amphibrach.
+
+N: 34
+U: 3
+T: Indian English novel, chronology
+Q: Arrange these novels in order of publication.
+A. *The Dark Room* (R. K. Narayan)
+B. *Untouchable* (Mulk Raj Anand)
+C. *The Serpent and the Rope* (Raja Rao)
+D. *Azadi* (Chaman Nahal)
+E. *Train to Pakistan* (Khushwant Singh)
+a) D, C, A, B, E
+b) A, B, C, E, D
+c) B, C, E, D, A
+d) C, D, B, E, A
+ANS: b
+EXP: The dates to learn are *Untouchable* 1935, *The Dark Room* 1938, *Train to Pakistan* 1956, *The Serpent and the Rope* 1960 and *Azadi* 1975. Check: these dates give B, A, E, C, D, which is not among the options, although the official key is reported as option b.
+
+N: 35
+U: 5
+T: Grammar, adjunct
+Q: What is an adjunct in grammar?
+a) An optional part of a sentence that adds information about place, time or manner
+b) A new word made from the first letters of other words
+c) A bound morpheme such as *un-* or *-ed*
+d) Words in different languages that are alike in form and meaning
+ANS: a
+EXP: In "She sang beautifully in the hall", the last two parts are adjuncts and can be dropped. Option b defines an acronym, c an affix and d cognates.
+
+N: 36
+U: 10
+T: Research presentation
+Q: What is the first element of a research presentation?
+a) Methodology
+b) Literature Review
+c) Objective
+d) Analysis
+ANS: c
+EXP: The audience must first know what the study sets out to do. Literature review, methodology and analysis follow from the objective.
+
+N: 37
+U: 1
+T: Shakespeare, problem plays
+Q: Which critic coined the term "problem plays" for some of Shakespeare's dramas?
+a) A. C. Bradley
+b) John Palmer
+c) Frederick S. Boas
+d) William Hazlitt
+ANS: c
+EXP: Boas used it in *Shakspere and His Predecessors* (1896) for *All's Well*, *Measure for Measure*, *Troilus and Cressida* and *Hamlet*. He borrowed the word from the drama of Ibsen's time.
+
+N: 38
+U: 9
+T: Critical approaches and theorists
+Q: Match the approaches with the thinkers.
+| A. Psychoanalytic Criticism | I. Wolfgang Iser |
+| B. Reader-Response Theory | II. J. L. Austin |
+| C. Speech Act Theory | III. Sigmund Freud |
+| D. Archetypal Criticism | IV. Carl Jung |
+a) A-I, B-II, C-III, D-IV
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-III, C-I, D-II
+d) A-II, B-III, C-IV, D-I
+ANS: b
+EXP: Iser gave reader-response criticism the implied reader, and Jung's collective unconscious is the base of archetypal criticism. Do not swap Freud and Jung.
+
+N: 39
+U: 9
+T: Disability studies
+Q: Which statement is not true of Disability Studies?
+a) It challenges the notion of the normal.
+b) It gives a broad view of the experience of disability.
+c) It promotes ableism as a way of life.
+d) It studies disability within its social and cultural context.
+ANS: c
+EXP: Ableism is the prejudice that treats the able body as the standard. Disability Studies exists to criticise it.
+
+N: 40
+U: 9
+T: Bhabha, hybridity
+Q: Which statement is not true of hybridity?
+a) As a concept it was popularised by the postcolonial critic Homi K. Bhabha.
+b) It is the creation of new cultural forms and identities as a result of the postcolonial encounter.
+c) In postcolonial societies it can take the form of reviving a pre-colonial past.
+d) It lets the postcolonial writer deal with the dangers of cultural binarism.
+ANS: b
+EXP: Bhabha's idea, developed in *The Location of Culture* (1994), is that colonial contact opens a "third space" where cultures mix and fixed opposites break down. Check: option b is close to the standard textbook definition of hybridity, so the key is doubtful here.
+
+N: 41
+U: 3
+T: Gothic novel
+Q: Match the authors with their works.
+| A. Horace Walpole | I. *Vathek* |
+| B. M. G. Lewis | II. *The Castle of Otranto* |
+| C. William Beckford | III. *The Mysteries of Udolpho* |
+| D. Ann Radcliffe | IV. *The Monk* |
+a) A-IV, B-I, C-II, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-I, B-IV, C-III, D-II
+d) A-III, B-II, C-IV, D-I
+ANS: b
+EXP: In order of date: *Otranto* 1764, *Vathek* 1786, *Udolpho* 1794, *The Monk* 1796. Radcliffe explains her ghosts away in the end, while Lewis does not.
+
+N: 42
+U: 3
+T: Modernism, features
+Q: Which statements describe literary modernism?
+A. There is a sense of continuity, not separation, between the worlds of subject and object.
+B. Time is conceived in a static way.
+C. The conventional linear narrative that follows the Aristotelian model has been adapted.
+D. Poetry tends to be fragmented.
+E. There is self-consciousness about the process of literary composition.
+a) A, B and C only
+b) A, C and D only
+c) A, D and E only
+d) C, D and E only
+ANS: c
+EXP: Modernist time is fluid and private, as in Bergson's idea of duration, so B is false. Modernists broke up the straight Aristotelian plot and did not simply adapt it, so the key rejects C too; only option c leaves both out.
+
+N: 43
+U: 9
+T: Feminist criticism, phallocentric criticism
+Q: Fill in the blank: the feminist practice of reading male authors in order to expose their masculine bias became known as ______.
+a) biological criticism
+b) gynocriticism
+c) phallocentric criticism
+d) psychoanalysis
+ANS: c
+EXP: The tempting choice is gynocriticism, but that is Elaine Showalter's word for the study of women as writers. Her own name for the study of male texts is "feminist critique", which is not offered here.
+
+N: 44
+U: 5
+T: Word classes, content and function words
+Q: Which word class does not consist of content words?
+a) Verb
+b) Adjective
+c) Preposition
+d) Adverb
+ANS: c
+EXP: Prepositions, like articles, pronouns and conjunctions, are function words and form a closed class. Nouns, verbs, adjectives and adverbs are open classes that keep gaining new members.
+
+N: 45
+U: 4
+T: Henry Mackenzie, La Roche
+Q: Who wrote the essay "Tale of La Roche"?
+a) G. B. Shaw
+b) George Eliot
+c) Henry Mackenzie
+d) Jonathan Swift
+ANS: c
+EXP: Mackenzie, author of *The Man of Feeling*, published it in his periodical *The Mirror*. It is a sentimental tale of a Swiss clergyman and a philosopher modelled on David Hume.
+
+N: 46
+U: 4
+T: Leigh Hunt, Of Dreams
+Q: Which essay has the sentence that begins "We were about to say that, being writers, we are of necessity dreamers"?
+a) "Shaking Hands"
+b) "Of Dreams"
+c) "Deaths of Little Children"
+d) "A Tale for a Chimney Corner"
+ANS: b
+EXP: Leigh Hunt wrote "Of Dreams" for his weekly *The Indicator*. The other titles are also essays of his, so the subject of the sentence has to decide.
+
+N: 47
+U: 3
+T: Vikram Chandra
+Q: Who wrote *Red Earth and Pouring Rain*?
+a) R. K. Narayan
+b) Urvashi Butalia
+c) Vikram Chandra
+d) Amit Chaudhuri
+ANS: c
+EXP: The 1995 novel has a typing monkey, once a poet, who tells stories to stay alive. Its title comes from A. K. Ramanujan's translation of a classical Tamil love poem.
+
+N: 48
+U: 3
+T: Suniti Namjoshi
+Q: Which genre has been a constant in Suniti Namjoshi's writing?
+a) Science
+b) Folktales
+c) Mythology
+d) History
+ANS: b
+EXP: Namjoshi rewrites fables and folk tales from a feminist and lesbian point of view, as in *Feminist Fables* (1981). Myth also appears in her work, but the short fable is her signature form.
+
+N: 49
+U: 2
+T: Metre, iambic pentameter
+Q: How many feet are there in a line of iambic pentameter?
+a) 4
+b) 6
+c) 3
+d) 5
+ANS: d
+EXP: *Penta* means five, so the line has five iambs and usually ten syllables. Three feet make a trimeter, four a tetrameter and six a hexameter.
+
+N: 50
+U: 9
+T: Cultural materialism
+Q: Which statement is not true of Cultural Materialism?
+a) It describes how economic forces and modes of production shape cultural products.
+b) It is a British movement in literary theory that looks for the material basis of culture.
+c) It uses textual evidence and all kinds of contextual evidence.
+d) The term was first used by Pierre Bourdieu.
+ANS: d
+EXP: In literary studies the term is Raymond Williams's, and Dollimore and Sinfield made it known through *Political Shakespeare* (1985). Bourdieu's own terms are habitus, field and cultural capital.
+
+N: 51
+U: 8
+T: Spingarn, New Criticism
+Q: Who coined the term "New Criticism"?
+a) T. S. Eliot
+b) Ezra Pound
+c) Joel Spingarn
+d) I. A. Richards
+ANS: c
+EXP: J. E. Spingarn gave a lecture called "The New Criticism" in 1910. The name stuck to the American school only after John Crowe Ransom's book *The New Criticism* (1941).
+
+N: 52
+U: 4
+T: Dalit autobiography
+Q: Which of these is not a Dalit autobiography?
+a) Kumud Pawde's *Antasphot*
+b) Sharankumar Limbale's *Akkarmashi*
+c) Akhila Naik's *Bheda*
+d) Bama's *Karukku*
+ANS: c
+EXP: *Bheda* is an Odia novel about Dalit life, not a life story. *Antasphot* and *Akkarmashi* are in Marathi and *Karukku* is in Tamil.
+
+N: 53
+U: 1
+T: Drama, chronology of movements
+Q: Arrange these kinds of drama in chronological order.
+A. Theatre of the Absurd
+B. Miracle plays
+C. Epic Theatre
+D. Jacobean drama
+E. Senecan tragedies
+a) D, C, A, B, E
+b) E, C, D, B, A
+c) E, B, D, C, A
+d) C, E, D, B, A
+ANS: c
+EXP: Seneca wrote in the first century AD, miracle plays are medieval, Jacobean drama belongs to 1603-1625, Brecht's Epic Theatre to the 1920s and the Theatre of the Absurd to the 1950s.
+
+N: 54
+U: 5
+T: Grammar, phrases
+Q: What kind of phrase is "at three o'clock"?
+a) Noun phrase
+b) Prepositional phrase
+c) Adjective phrase
+d) Adverb phrase
+ANS: b
+EXP: A phrase is named after its head, here the preposition *at*. It does the work of an adverbial of time, which is why option d tempts, but function and form are different things.
+
+N: 55
+U: 5
+T: Saussure, synchronic approach
+Q: Fill in the blanks: Saussure proposed a ____ approach, which treats language as a ____ that can be studied as a whole at one point in time.
+a) historical, web
+b) philological, rule
+c) diachronic, utterance
+d) synchronic, structure
+ANS: d
+EXP: Synchronic means at one moment, diachronic means through time. Nineteenth-century philology was diachronic, and Saussure's change of direction founded structuralism.
+
+N: 56
+U: 4
+T: Writers and their partners
+Q: Match the persons with those they were associated with.
+| A. Nora Barnacle | I. Rajendra Yadav |
+| B. Frieda Weekley | II. Jean-Paul Sartre |
+| C. Mannu Bhandari | III. D. H. Lawrence |
+| D. Simone de Beauvoir | IV. James Joyce |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-II, C-I, D-IV
+ANS: a
+EXP: Joyce set *Ulysses* on 16 June 1904, the day linked with his first outing with Nora. Mannu Bhandari and Rajendra Yadav, both Hindi writers, wrote the novel *Ek Inch Muskan* together.
+
+N: 57
+U: 2
+T: Romantic poets
+Q: Which of these poets is the odd one out?
+a) William Wordsworth
+b) William Blake
+c) John Keats
+d) Walt Whitman
+ANS: d
+EXP: Whitman is American and wrote in free verse in the later nineteenth century (*Leaves of Grass*, 1855). The other three are English Romantic poets.
+
+N: 58
+U: 3
+T: Namita Gokhale
+Q: Which book was not written by Namita Gokhale?
+a) *Paro*
+b) *A Himalayan Love Story*
+c) *Things to Leave Behind*
+d) *The Golden Honeycomb*
+ANS: d
+EXP: *The Golden Honeycomb* (1977) is a historical novel about a princely state by Kamala Markandaya.
+
+N: 59
+U: 3
+T: R. K. Narayan, novels
+Q: Which of these was not written by R. K. Narayan?
+a) *The Financial Expert*
+b) *The Vendor of Sweets*
+c) *The Guide*
+d) *A Bend in the Ganges*
+ANS: d
+EXP: *A Bend in the Ganges* (1964) is Manohar Malgonkar's novel of the freedom struggle and Partition. The other three are Malgudi novels.
+
+N: 60
+U: 4
+T: Newman, Oxford Movement
+Q: Who was one of the leading figures of the Oxford Movement?
+a) Charles Kingsley
+b) Cardinal Newman
+c) George Stephenson
+d) Benjamin Disraeli
+ANS: b
+EXP: Newman led it with Keble and Pusey, and it was also called Tractarian after *Tracts for the Times*. Kingsley was his opponent: his attack drew out Newman's *Apologia Pro Vita Sua* (1864).
+
+N: 61
+U: 3
+T: Victorian novel, 1847
+Q: Which novel did not come out in 1847?
+a) *Vanity Fair*
+b) *Wuthering Heights*
+c) *Hard Times*
+d) *Jane Eyre*
+ANS: c
+EXP: *Hard Times* appeared in 1854. *Vanity Fair* began its run in monthly parts in 1847, the year in which both Brontë novels were published.
+
+N: 62
+U: 8
+T: Johnson, Preface to Shakespeare
+Q: Which statement is not true of Johnson's "Preface to Shakespeare"?
+a) Johnson defends Shakespeare against John Dennis, Thomas Rymer and Voltaire.
+b) Johnson says that the plays are not, in the strict critical sense, either tragedies or comedies.
+c) Johnson criticises Shakespeare's critics and clears Shakespeare of all faults.
+d) Johnson notes that the plays were first "edited" in 1623.
+ANS: c
+EXP: Johnson lists many faults, such as weak endings, loose plots, love of the quibble and writing without a moral purpose. He praises and blames in the same essay, which is the point to remember.
+
+N: 63
+U: 3
+T: Indian mythological fiction
+Q: Match the authors with their works.
+| A. Kavita Kané | I. *Ganga: The Constant Goddess* |
+| B. Chitra Banerjee Divakaruni | II. *Asura: Tale of the Vanquished* |
+| C. Anuja Chandramouli | III. *The Palace of Illusions* |
+| D. Anand Neelakantan | IV. *Menaka's Choice* |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-III, C-I, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-III, B-I, C-IV, D-II
+ANS: b
+EXP: *The Palace of Illusions* retells the *Mahabharata* through Draupadi, and *Asura* tells the *Ramayana* from Ravana's side.
+
+N: 64
+U: 4
+T: Essay titles, authors
+Q: Match the essays with their authors.
+| A. "Of Jesting" | I. Abraham Cowley |
+| B. "Of Solitude" | II. Ben Jonson |
+| C. "Fortuna" | III. Thomas Fuller |
+| D. "Of Toleration" | IV. Sir Thomas Browne |
+a) A-I, B-II, C-III, D-IV
+b) A-IV, B-III, C-II, D-I
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: d
+EXP: Jonson gave Latin headings to the notes in his *Timber, or Discoveries*, so "Fortuna" is his. "Of Solitude" is one of Cowley's best-known essays.
+
+N: 65
+U: 4
+T: Ruskin, essays
+Q: Which of these pieces is not by John Ruskin?
+a) "The Open Sky"
+b) "Autumn"
+c) "Grass"
+d) "A Sea Boat"
+ANS: b
+EXP: The other three are descriptive passages from Ruskin's longer works, printed in anthologies under these titles. His subject in them is exact, reverent looking at nature.
+
+N: 66
+U: 10
+T: Plagiarism
+Q: What is plagiarism in research?
+a) Paraphrasing a source with acknowledgement
+b) Copying and pasting from a source
+c) Quoting from a source
+d) Reading a source
+ANS: b
+EXP: Plagiarism is passing off another person's words or ideas as your own. Quoting and paraphrasing are honest as long as the source is named.
+
+N: 67
+U: 10
+T: Research gap
+Q: What does the expression "research gap" mean?
+a) A gap year taken by the researcher
+b) The moderate ability of the researcher
+c) What has been left unexplored in a research subject
+d) The researcher's faulty understanding of the research
+ANS: c
+EXP: A literature review shows the gap, that is, the question earlier studies have not asked or answered. The new study is justified by filling it.
+
+N: 68
+U: 3
+T: Joyce, A Portrait of the Artist
+Q: What is the most important reason why Stephen Dedalus leaves Ireland in *A Portrait of the Artist as a Young Man*?
+a) Search for a livelihood
+b) Strained family relations
+c) Dissatisfaction with Ireland as a nation
+d) The break-up with E. C.
+ANS: c
+EXP: Stephen speaks of nationality, language and religion as nets he must fly past in order to become an artist. Family and E. C. trouble him, but they are parts of this larger refusal.
+
+N: 69
+U: 6
+T: Edgerton, Panchatantra
+Q: Who called the *Panchatantra* "the most translated literary product of India"?
+a) E. M. Forster
+b) Franklin Edgerton
+c) Rudyard Kipling
+d) William Jones
+ANS: b
+EXP: Edgerton, an American Sanskritist, reconstructed the text of the *Panchatantra* in 1924. Jones is tempting, but his great translation is of Kalidasa's *Sakuntala* (1789).
+
+N: 70
+U: 5
+T: Phonetics, bilabial plosives
+Q: Which of these is a voiceless bilabial plosive?
+a) /m/
+b) /p/
+c) /t/
+d) /f/
+ANS: b
+EXP: /p/ is made with both lips, a full closure and no voice; its voiced partner is /b/. /m/ is bilabial but nasal, /t/ is alveolar and /f/ is a labiodental fricative.
+
+N: 71
+U: 9
+T: Feminist theorists, works
+Q: Match the writers with their works.
+| A. Germaine Greer | I. *Sexual Anarchy* |
+| B. Elaine Showalter | II. *Bodies That Matter* |
+| C. Judith Butler | III. *Epistemology of the Closet* |
+| D. Eve Kosofsky Sedgwick | IV. *The Female Eunuch* |
+a) A-IV, B-I, C-II, D-III
+b) A-I, B-III, C-IV, D-II
+c) A-II, B-III, C-IV, D-I
+d) A-III, B-IV, C-II, D-I
+ANS: a
+EXP: Greer's book is from 1970. *Epistemology of the Closet* (1990) is a founding text of queer theory, and *Bodies That Matter* (1993) follows Butler's *Gender Trouble*.
+
+N: 72
+U: 9
+T: Disability studies, critics
+Q: Match the critics with the concepts.
+| A. Rosemarie Garland-Thomson | I. Narrative prosthesis |
+| B. David Mitchell and Sharon Snyder | II. Disability rights and bioethics |
+| C. David Bolt | III. Disability and gender |
+| D. Tom Shakespeare | IV. Cultural disability studies |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-II, C-III, D-I
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Mitchell and Snyder's *Narrative Prosthesis* (2000) argues that stories lean on disability as a crutch. Garland-Thomson, author of *Extraordinary Bodies*, joined feminist theory to disability studies.
+
+N: 73
+U: 5
+T: Phonetics, fricatives
+Q: Which consonants are made with a very narrow gap between the articulators, so that the air causes friction?
+a) Plosives
+b) Fricatives
+c) Nasals
+d) Liquids
+ANS: b
+EXP: English has nine fricatives, among them /f/, /v/, /s/ and /z/. In plosives the closure is complete, and in nasals the air leaves through the nose.
+
+N: 74
+U: 2
+T: Kolatkar, bilingual poetry
+Q: Which of these is a bilingual poet?
+a) Nissim Ezekiel
+b) Eunice de Souza
+c) Arun Kolatkar
+d) Arun Joshi
+ANS: c
+EXP: Kolatkar wrote in both Marathi and English; his English sequence *Jejuri* won the Commonwealth Poetry Prize. Arun Joshi is a novelist.
+
+N: 75
+U: 2
+T: Kamala Das
+Q: Which Indian poet wrote *Summer in Calcutta*?
+a) Shashi Deshpande
+b) Nissim Ezekiel
+c) Arun Joshi
+d) Kamala Das
+ANS: d
+EXP: *Summer in Calcutta* (1965) was Kamala Das's first collection in English and contains "An Introduction". She wrote in Malayalam as Madhavikutty.
+
+N: 76
+U: 3
+T: Indian novels, authors
+Q: Match the novels with their authors.
+| A. *Small Remedies* | I. Rohinton Mistry |
+| B. *Maila Aanchal* | II. Dharamvir Bharati |
+| C. *Suraj Ka Satvan Ghoda* | III. Shashi Deshpande |
+| D. *Family Matters* | IV. Phanishwar Nath Renu |
+a) A-III, B-IV, C-II, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-II, C-I, D-III
+ANS: a
+EXP: *Maila Aanchal* (1954) is the classic Hindi regional novel. Bharati, who also wrote the verse play *Andha Yug*, is the author of the short novel filmed by Shyam Benegal.
+
+N: 77
+U: 8
+T: Sanskrit poetics, authors
+Q: Match the works with their authors.
+| A. *Dhvanyaloka* | I. Kuntaka |
+| B. *Vakyapadiya* | II. Bhartrihari |
+| C. *Vakroktijivita* | III. Anandavardhana |
+| D. *Dasarupa* | IV. Dhananjaya |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-IV, C-III, D-I
+c) A-III, B-II, C-I, D-IV
+d) A-III, B-I, C-IV, D-II
+ANS: c
+EXP: The titles name the theory: *dhvani* (suggestion) is Anandavardhana's, *vakrokti* (oblique speech) Kuntaka's. *Vakyapadiya* is on the philosophy of language, and *Dasarupa* on the ten kinds of drama.
+
+N: 78
+U: 10
+T: Citation
+Q: What is a citation in literary research?
+a) A reference to a particular source of research
+b) A paraphrase of a source
+c) The making of a bibliography
+d) A referral to the supervisor
+ANS: a
+EXP: A citation points the reader to the exact source of a word, fact or idea. The bibliography or works-cited list then gives the full details of each source.
+
+N: 79
+U: 10
+T: Paraphrase
+Q: What is paraphrasing?
+a) Copying the author's words
+b) Analysing the author's words
+c) Putting the author's words in quotation marks
+d) Giving the author's meaning in one's own language
+ANS: d
+EXP: A paraphrase restates the whole passage at about the same length, while a summary shortens it. Both still need a citation.
+
+N: 80
+U: 3
+T: Swift, Gulliver's Travels
+Q: Who wrote "Undoubtedly philosophers are in the right when they tell us that nothing is great or little otherwise than by comparison"?
+a) Richard Steele
+b) William Congreve
+c) Jonathan Swift
+d) Alexander Pope
+ANS: c
+EXP: Gulliver thinks this when he finds himself tiny in Brobdingnag, in Part II of *Gulliver's Travels*. The whole satire of the first two parts rests on this change of scale.
+
+N: 81
+U: 5
+T: Phonetics, dental fricatives
+Q: Which three-term label describes the English sound /ð/?
+a) Voiced, velar, nasal
+b) Voiceless, plosive, affricate
+c) Voiced, dental, fricative
+d) Voiceless, alveolar, plosive
+ANS: c
+EXP: /ð/ is the first sound of *this*; the voiceless dental fricative /θ/ begins *thin*. A three-term label always gives voice, place and manner.
+
+N: 82
+U: 5
+T: Phonetics, affricates
+Q: Which features do not belong to an affricate?
+A. There is a complete closure at some point in the mouth.
+B. After the closure the air pressure is released slowly.
+C. The air pressure is released explosively.
+D. The soft palate is raised.
+E. The soft palate is lowered.
+a) A and B
+b) B and D
+c) C and E
+d) A and D
+ANS: c
+EXP: In /tʃ/ and /dʒ/ the closure is let go slowly, which gives friction. Explosive release makes a plosive, and a lowered soft palate makes a nasal.
+
+N: 83
+U: 9
+T: Foucault, genealogy
+Q: Which statements about Foucault's ideas are right?
+A. Genealogy embraces objectivity and dismisses the transforming, resistant "effective" historian.
+B. Genealogy presupposes heterogeneity, discontinuity, singularity and the intensification of power-knowledge.
+C. Foucault sees the author-function as a critical device of the modern Western institution of criticism.
+D. Looking for another site of resistance, Foucault turns to classical Greek self-fashioning.
+a) A, B and C only
+b) B, C and D only
+c) A, C and D only
+d) A, B and D only
+ANS: b
+EXP: "Nietzsche, Genealogy, History" praises "effective" history and distrusts the claim to objectivity, so A is reversed. C comes from "What Is an Author?" and D from the later volumes of *The History of Sexuality*.
+
+N: 84
+U: 4
+T: Disability life writing
+Q: Which of these is not an autobiography by a person with a disability?
+a) *The Other Senses*
+b) *No Looking Back*
+c) *Animal's People*
+d) *Face to Face*
+ANS: c
+EXP: *Animal's People* (2007) is Indra Sinha's novel about a survivor of a gas disaster modelled on Bhopal. *Face to Face* is Ved Mehta's account of growing up blind.
+
+N: 85
+U: 9
+T: Lévi-Strauss, bricolage
+Q: Which French term, close to "do-it-yourself", did Claude Lévi-Strauss use in structuralist thought?
+a) Cathexis
+b) Dasein
+c) Facticity
+d) Bricolage
+ANS: d
+EXP: In *The Savage Mind* the bricoleur makes new things from whatever is at hand, as myth does. *Dasein* is Heidegger's German term, and cathexis comes from the English translation of Freud.
+
+N: 86
+U: 8
+T: Dryden, Of Dramatic Poesy
+Q: In Dryden's *Of Dramatic Poesy*, which speaker is the "new man" who represents Dryden himself?
+a) Eugenius
+b) Crites
+c) Lisideius
+d) Neander
+ANS: d
+EXP: *Neander* is Greek for "new man", and he defends the English stage and rhyme. Crites speaks for the ancients, Eugenius for the moderns and Lisideius for the French.
+
+N: 87
+U: 8
+T: T. S. Eliot, Tradition and the Individual Talent
+Q: Who wrote "In English writing we seldom speak of tradition, though we occasionally apply its name in deploring its absence"?
+a) W. H. Auden
+b) Roland Barthes
+c) Kenneth Burke
+d) T. S. Eliot
+ANS: d
+EXP: It is the opening sentence of "Tradition and the Individual Talent" (1919). The essay goes on to the historical sense and the impersonality of the poet.
+
+N: 88
+U: 3
+T: Science fiction, origin of the term
+Q: Which work first used the term "Science-Fiction"?
+a) William Wilson's *A Little Earnest Book upon a Great Old Subject*
+b) Matthew Arnold's *Culture and Anarchy*
+c) Samuel Johnson's *The History of Rasselas, Prince of Abissinia*
+d) Elizabeth Eisenstein's *The Printing Press as an Agent of Change*
+ANS: a
+EXP: Wilson used it in 1851 for writing that conveys the truths of science through a story. The word became common only in the 1920s, through Hugo Gernsback's American magazines.
+
+N: 89
+U: 5
+T: Chomsky, competence
+Q: Which term did Noam Chomsky use in *Aspects of the Theory of Syntax* for a native speaker's unspoken, inborn knowledge of the language?
+a) Constative
+b) Communicative action
+c) Collocation
+d) Competence
+ANS: d
+EXP: Chomsky (1965) sets competence, what the speaker knows, against performance, what the speaker actually says. Hymes later widened the idea to communicative competence.
+
+N: 90
+U: 7
+T: Dalit Panthers
+Q: Who among these was not part of the Dalit Panthers movement?
+a) Namdeo Dhasal
+b) Sharankumar Limbale
+c) J. V. Pawar
+d) Raja Dhale
+ANS: b
+EXP: Dhasal, Pawar and Dhale were among those who formed the group in Bombay in 1972, after the example of the Black Panthers. Limbale came to notice later, as a writer and critic.
+
+P: (Passage summarised in our own words.) The lines are the opening of Sylvia Plath's "Lady Lazarus". A woman says that she has done "it" again, something she manages once in every ten years, and calls herself a kind of walking miracle. She then describes her body piece by piece. Her skin is as bright as a lampshade made by the Nazis, her right foot is a paperweight, and her face is a smooth piece of fine Jewish linen. She tells her enemy to peel off the napkin that covers her and asks whether she frightens him, with her nose, eye sockets and full set of teeth. The sour breath, she adds, will be gone in a day.
+
+N: 91
+U: 2
+T: Plath, Lady Lazarus
+Q: Which imagery is predominant in the lines?
+a) Water
+b) Disease
+c) Suicide
+d) Holocaust
+ANS: d
+EXP: The Nazi lampshade and the Jewish linen set the tone of the whole extract. Suicide is what the poem is about, but the images it uses are those of the death camps.
+
+N: 92
+U: 2
+T: Plath, Lady Lazarus
+Q: Which work do the lines come from?
+a) "Because I could not stop for Death"
+b) "Lady Lazarus"
+c) "Daddy"
+d) *The Bell Jar*
+ANS: b
+EXP: "Lady Lazarus" and "Daddy" were both written in October 1962 and printed in *Ariel* (1965), and both use Holocaust images. The body described piece by piece as an exhibit belongs to "Lady Lazarus".
+
+N: 93
+U: 2
+T: Plath, Lady Lazarus
+Q: Which of these is the Holocaust image in the lines?
+a) Napkin
+b) Skin
+c) Sour breath
+d) Paperweight
+ANS: b
+EXP: The skin is compared to a Nazi lampshade, which recalls the reports of objects made from the skin of camp prisoners. The napkin and the breath suggest a corpse, not the camps.
+
+N: 94
+U: 2
+T: Plath, Lady Lazarus
+Q: Which of these words is used as a metaphor in the lines?
+a) Enemy
+b) Miracle
+c) Paperweight
+d) Foot
+ANS: c
+EXP: The foot is said to be a paperweight, with no "like" or "as", so it is a metaphor; the skin "bright as" a lampshade is a simile. Some teachers also defend "miracle", since the speaker calls herself one.
+
+N: 95
+U: 2
+T: Plath, Lady Lazarus
+Q: Which word in the title is a biblical reference?
+a) Lady
+b) Enemy
+c) Linen
+d) Lazarus
+ANS: d
+EXP: In the Gospel of John, Jesus raises Lazarus of Bethany from the dead. Plath's speaker raises herself, and that is the bitter turn she gives the story.
+
+P: (Passage summarised in our own words.) The passage describes Gandhi's views on education. He was against the English system and against English as the medium of teaching, and he preferred the mother tongue. He asked for free and compulsory education for boys and girls from seven to fourteen. For him education was one integrated process that trained the body, the mind and the character together. He separated learning from education, knowledge from wisdom, and literacy from the lessons of life, and said "Literacy in itself is no education." Education should set the learner on the way to wisdom and enlightenment, and is more than a road to a career or a place in society. He also wanted the Hindu scriptures to be taught, because they give discipline and self-restraint.
+
+N: 96
+U: 4
+T: Gandhi, views on education
+Q: Which statement is wrong according to the passage?
+a) Education should be specialised for the full development of the personality.
+b) Gandhi asked for free and compulsory education for boys and girls between 7 and 14.
+c) "Literacy in itself is no education."
+d) Gandhi separated learning from education, knowledge from wisdom, and literacy from the lessons of life.
+ANS: a
+EXP: Gandhi wants an integrated education of body, mind and character, which is the opposite of specialisation. The rest of option a sounds right, so the one wrong word is easy to miss.
+
+N: 97
+U: 4
+T: Gandhi, views on education
+Q: What type of narrator does the passage use?
+a) First person
+b) Second person
+c) Third person
+d) Fallible
+ANS: c
+EXP: The writer speaks about Gandhi as "he" and is not a character in the text. A fallible narrator is one whose account the reader has reason to doubt.
+
+N: 98
+U: 4
+T: Gandhi, views on education
+Q: Why did Gandhi want the Hindu scriptures to be part of education?
+a) He believed that they teach discipline and self-restraint.
+b) He was opposed to the English system of education.
+c) He was opposed to English as the medium of instruction.
+d) He wanted education in the vernacular.
+ANS: a
+EXP: Options b, c and d are true of Gandhi in the passage, but they are separate views. The question asks for the reason given for the scriptures.
+
+N: 99
+U: 4
+T: Gandhi, views on education
+Q: According to the passage, education should serve as a means to which of these?
+A. Social status
+B. A career
+C. Enlightenment
+D. Literacy
+a) A, B and C only
+b) B, C and D only
+c) C, D and A only
+d) B, D and A only
+ANS: a
+EXP: "Literacy in itself is no education" rules out D, and option a is the only choice without it. Check: as our source reports the passage, it sets enlightenment above status and career, so C alone would be the natural answer, but that is not offered.
+
+N: 100
+U: 4
+T: Gandhi, views on education
+Q: Which kind of writing is the passage an example of?
+a) Subjective
+b) Memoir
+c) Reflective
+d) Scientific
+ANS: c
+EXP: The passage thinks over ideas about education and weighs them. A memoir would tell the writer's own memories, and scientific writing would report data and method.

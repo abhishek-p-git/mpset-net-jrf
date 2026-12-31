@@ -1,0 +1,647 @@
+# id: net-2020-06-p1
+# title: UGC NET Paper 1, June 2020
+# exam: UGC NET
+# cycle: June 2020
+# short: June 2020
+# paper: 1
+# held: 1 October 2020, first shift
+# sort: 2020.06
+# key: Answer key published by Vision JRF (a coaching site, not NTA)
+# source: https://visionjrf.com/previous-year-papers/p1-2020-10-01-m (the text of questions 25 and 39 from https://samagracs.com/ugc-net-paper-1-1-october-2020-shift-morning-question-with-solution/)
+# complete: yes
+
+P: The table shows the number of students who appeared (A) and passed (P) in an examination from four zones, K, L, M and N, in six years.
+|! Year | K: A | K: P | L: A | L: P | M: A | M: P | N: A | N: P |
+| 2014 | 782 | 360 | 612 | 310 | 720 | 410 | 1020 | 802 |
+| 2015 | 804 | 472 | 608 | 324 | 728 | 480 | 1135 | 840 |
+| 2016 | 720 | 448 | 636 | 298 | 680 | 390 | 1084 | 864 |
+| 2017 | 750 | 360 | 655 | 305 | 695 | 396 | 1096 | 766 |
+| 2018 | 824 | 504 | 640 | 346 | 712 | 424 | 1180 | 752 |
+| 2019 | 850 | 496 | 600 | 315 | 740 | 464 | 1165 | 780 |
+
+N: 1
+U: 7
+T: Zone table, totals
+Q: For Zone K, what is the difference between the total number of students who appeared and the total number who passed in all six years taken together?
+a) 2060
+b) 2070
+c) 2080
+d) 2090
+ANS: d
+EXP: Appeared: 782 + 804 + 720 + 750 + 824 + 850 = 4,730. Passed: 360 + 472 + 448 + 360 + 504 + 496 = 2,640. The difference is 2,090.
+
+N: 2
+U: 7
+T: Zone table, average
+Q: What is the average number of students who passed from all four zones in 2015?
+a) 528
+b) 529
+c) 530
+d) 531
+ANS: b
+EXP: (472 + 324 + 480 + 840) / 4 = 2,116 / 4 = 529.
+
+N: 3
+U: 7
+T: Zone table, pass percentage
+Q: For which zone was the percentage of students who passed, out of those who appeared, the lowest in 2019?
+a) K
+b) L
+c) M
+d) N
+ANS: b
+EXP: K: 496/850 = 58.4%. L: 315/600 = 52.5%. M: 464/740 = 62.7%. N: 780/1165 = 67.0%. Zone L is the lowest.
+
+N: 4
+U: 7
+T: Zone table, ratio
+Q: What is the ratio of the number of students who passed from Zone K in 2017 to the number who passed from Zone K in 2018?
+a) 7 : 5
+b) 3 : 5
+c) 5 : 7
+d) 5 : 3
+ANS: c
+EXP: 360 : 504 divides by 72 to give 5 : 7. Option a is the same ratio taken the wrong way round.
+
+N: 5
+U: 7
+T: Zone table, pass percentage
+Q: The total number of students who passed from Zone M in all six years is about what percentage of the total number who appeared from Zone M?
+a) 56%
+b) 58%
+c) 60%
+d) 64%
+ANS: c
+EXP: Passed: 410 + 480 + 390 + 396 + 424 + 464 = 2,564. Appeared: 720 + 728 + 680 + 695 + 712 + 740 = 4,275. 2,564 / 4,275 = 59.98%, about 60%.
+
+P: end
+
+N: 6
+U: 1
+T: Learner-centred teaching
+Q: Which of these teaching strategies are learner-centred?
+A. Cooperative learning
+B. Team teaching
+C. Laboratory-based projects
+D. Pair-share discussions
+E. Lecturing with PowerPoint presentations
+a) A, B and C only
+b) B, C and D only
+c) A, C and D only
+d) C, D and E only
+ANS: c
+EXP: In cooperative learning, projects and pair-share work the learners themselves are active. Team teaching only means that several teachers share a class, and a lecture with slides is still a lecture.
+
+N: 7
+U: 1
+T: Levels of teaching
+Q: Reflective-level teaching differs from memory-level teaching because the pattern of communication in reflective-level teaching is basically
+a) Linear
+b) Bottom-up
+c) Interactional
+d) Transactional
+ANS: d
+EXP: At the reflective level teacher and students think through a problem together, and both send and receive at the same time, which is the transactional pattern. Memory-level teaching is mostly linear, from teacher to student.
+
+N: 8
+U: 1
+T: Indirect instruction
+Q: Which features go with indirect instructional strategies?
+A. Guided student practice
+B. Focus on learning concepts through question-answer sessions
+C. Presenting the material in small, easy steps
+D. Problem-based presentation
+E. Stress on participatory and collaborative moves
+a) B, D and E only
+b) A, B and C only
+c) B, C and D only
+d) C, D and E only
+ANS: a
+EXP: Indirect instruction lets learners reach ideas through questions, problems and work with others. Small steps and guided practice are typical of direct instruction, as in Rosenshine's model.
+
+N: 9
+U: 1
+T: Formative assessment
+Q: Which kind of assessment is carried out while a teaching-learning session is in progress?
+a) Summative
+b) Formative
+c) Norm-referenced
+d) Criterion-referenced
+ANS: b
+EXP: Formative assessment takes place during teaching and gives feedback to improve it, while summative assessment comes at the end. Norm- and criterion-referenced describe how a score is interpreted, not when the test is given.
+
+N: 10
+U: 1
+T: ICT and assessment in teaching
+Q: Two statements are given.
+Statement I: Using ICT in organising university teaching-learning programmes can optimise learning outcomes.
+Statement II: Formative assessment helps to improve the quality of teaching-learning sessions.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: a
+EXP: ICT widens access to material and ways of learning, and formative assessment shows teacher and learner what to improve while there is still time. "Can" in Statement I keeps the claim modest.
+
+N: 11
+U: 2
+T: Probability sampling
+Q: Which sampling procedures give the units an equal and independent chance of being selected?
+A. Quota sampling
+B. Stratified sampling
+C. Dimensional sampling
+D. Random sampling
+E. Systematic sampling
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) B, D and E only
+ANS: d
+EXP: Stratified, random and systematic sampling are the probability methods in the list. Quota and dimensional sampling are non-probability methods, in which the researcher chooses who fills each category.
+
+N: 12
+U: 2
+T: Qualitative and quantitative paradigms
+Q: Two statements are given.
+Statement I: The qualitative research paradigm stresses the perspectives of participants and uses an empirico-inductive approach.
+Statement II: In the same research project it is neither possible nor desirable to use both qualitative and quantitative paradigms.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Qualitative research works upwards from data to ideas and values the participants' own views. Mixed methods research joins the two paradigms in one project, so Statement II is wrong.
+
+N: 13
+U: 2
+T: Experimental method
+Q: Which method concentrates on establishing causal relationships, with controls, among independent, moderator and dependent variables?
+a) Ex post facto method
+b) Survey method
+c) Case study method
+d) Experimental method
+ANS: d
+EXP: Only in an experiment does the researcher change the independent variable and control the others. Ex post facto research also looks for causes, but after the event and without such control.
+
+N: 14
+U: 2
+T: Quantitative paradigm
+Q: Which are characteristic features of the quantitative paradigm?
+A. It is hypothetico-deductive
+B. It focuses on natural settings
+C. It stresses generalisation to the characteristics of a population
+D. It emphasises numerical data from a large number of people
+E. It says that the review of literature plays a minor role but justifies the problem
+a) A, C and D only
+b) A, B and C only
+c) B, C and D only
+d) C, D and E only
+ANS: a
+EXP: Quantitative research tests hypotheses with numbers from large samples and generalises to a population. Natural settings and a smaller role for the literature review belong to the qualitative paradigm.
+
+N: 15
+U: 2
+T: Scientific method, steps
+Q: What is the usual sequence of steps in the scientific method?
+A. Making hypotheses by identifying variables
+B. Felt need that creates the problem
+C. Identifying the difficulty and formulating the problem statement
+D. Analysing and interpreting data
+E. Collecting data with appropriate tools
+a) A, C, B, D, E
+b) B, C, A, E, D
+c) C, D, E, B, A
+d) B, A, C, E, D
+ANS: b
+EXP: The order follows Dewey's steps of reflective thinking: a felt need, defining the problem, framing hypotheses, collecting data, then analysing them. Option d goes wrong by putting the hypothesis before the problem.
+
+N: 16
+U: 4
+T: Context in communication
+Q: In communication, the interpretation of a message depends upon
+a) The context
+b) The speed of transmission
+c) The associated noise
+d) The efficiency of the channel
+ANS: a
+EXP: The same words can mean different things in different situations, so context guides meaning. Speed, noise and channel affect how well the message arrives, not mainly how it is understood.
+
+N: 17
+U: 4
+T: Framing, priming and immediacy
+Q: Which factors are important in communication?
+A. Slang
+B. Cynical attitude
+C. Framing
+D. Priming
+E. Immediacy
+a) A, B and C only
+b) B, C and D only
+c) A, D and E only
+d) C, D and E only
+ANS: d
+EXP: Framing is the angle from which a subject is presented, priming prepares the audience to judge in a certain way, and immediacy is the sense of closeness that a speaker creates. Slang and cynicism get in the way.
+
+N: 18
+U: 4
+T: Cultural institutions
+Q: What is the sequence of cultural institutions in communication?
+A. Family
+B. School
+C. Religion
+D. Mass media
+a) A, B, C, D
+b) B, C, D, A
+c) C, D, A, B
+d) D, A, B, C
+ANS: a
+EXP: A child first learns to communicate in the family, then at school, and then through religion and the mass media. Only one option starts with the family.
+
+N: 19
+U: 4
+T: Classroom communication
+Q: An assertion and a reason are given.
+Assertion (A): Giving orders to students in the classroom is a specific form of communication.
+Reason (R): The manner of the orders depends upon the cultural background of the students involved.
+a) Both (A) and (R) are true and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true but (R) is not the correct explanation of (A)
+c) (A) is true but (R) is false
+d) (A) is false but (R) is true
+ANS: a
+EXP: The key treats an order as a form of communication that is specific because it has to be shaped to the students' culture. The reason is therefore read as explaining the word "specific" in the assertion.
+
+N: 20
+U: 4
+T: Verbal and non-verbal communication
+Q: Match List I with List II.
+|! List I | List II |
+| A. Meaningless sounds and words | I. Polysemy |
+| B. Traffic light signals | II. Dyadic communication |
+| C. Words with different meanings | III. Paralinguistic |
+| D. Two persons exchanging greetings | IV. Non-verbal communication |
+a) A-I, B-II, C-IV, D-III
+b) A-II, B-III, C-I, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: Polysemy means that one word has several related meanings, and a dyad is a pair of people. Sounds such as "um" or a sigh are paralinguistic, and traffic lights speak without words.
+
+N: 21
+U: 5
+T: Problems on ages
+Q: The product of the ages of Sagun and Srishti is 240. Twice Srishti's age is 4 years more than Sagun's age. What is Srishti's age in years?
+a) 15
+b) 12
+c) 10
+d) 20
+ANS: b
+EXP: Let Srishti be S. Sagun is 2S - 4, so S(2S - 4) = 240, or S squared - 2S - 120 = 0, which gives S = 12. Sagun is then 20, and 12 x 20 = 240; option d is Sagun's age.
+
+N: 22
+U: 5
+T: Number series
+Q: Complete the series 9, 11, 15, 23, 39, ______.
+a) 71
+b) 65
+c) 44
+d) 68
+ANS: a
+EXP: The differences double each time: 2, 4, 8, 16, so the next is 32 and 39 + 32 = 71.
+
+N: 23
+U: 5
+T: Triangles
+Q: Two statements are given.
+Statement I: The sum of the angles of a triangle is 180°.
+Statement II: The sum of any two sides of a triangle is greater than the third side.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: Both are basic facts of plane geometry. The second is the triangle inequality: if two sides together were not longer than the third, they could not meet to close the figure.
+
+N: 24
+U: 5
+T: Averages
+Q: Three sets of numbers are given: A = {2, 5, 9}, B = {1, 6, 10} and C = {3, 4, 8}. Which option gives the ascending order of their averages?
+a) C < A < B
+b) B < C < A
+c) B < A < C
+d) C < B < A
+ANS: a
+EXP: Each set has three numbers, so comparing the sums is enough: A = 16, B = 17 and C = 15. The order is C < A < B.
+
+N: 25
+U: 5
+T: Ratio and percentages
+Q: If 30% of A = 0.25 of B = one-fifth of C, then A : B : C is equal to
+a) 10 : 11 : 12
+b) 10 : 15 : 12
+c) 10 : 12 : 15
+d) 10 : 11 : 15
+ANS: c
+EXP: Let 0.30A = 0.25B = 0.20C = 3. Then A = 10, B = 12 and C = 15.
+
+N: 26
+U: 6
+T: Circular seating arrangement
+Q: A, B, C, D, E and F are standing in a circle and facing the centre. Only D is between A and B. Only F is between A and C. E is just to the left of B. Who is the only one standing between E and F?
+a) A
+b) B
+c) D
+d) C
+ANS: d
+EXP: D between A and B, and F between A and C, give the chain B, D, A, F, C. The sixth person, E, stands next to B and closes the circle, so the order is B, D, A, F, C, E and only C is between F and E.
+
+N: 27
+U: 6
+T: Nyaya, types of inference
+Q: Which type of inference in Indian logic is this an example of? "All things which have smoke have fire; this hill has smoke; therefore this hill has fire. No non-fiery things have smoke; this hill has smoke; therefore this hill is not non-fiery."
+a) Purvavat
+b) Anvayavyatireki
+c) Kevalanvayi
+d) Kevalavyatireki
+ANS: b
+EXP: The link of smoke with fire is shown both by presence (anvaya) and by absence (vyatireka), hence anvaya-vyatireki. Kevalanvayi uses only the positive link and kevalavyatireki only the negative one. The paper prints "the hill has smoke" as the first conclusion, a slip for "has fire".
+
+N: 28
+U: 6
+T: Nyaya, hetvabhasa
+Q: The fallacy of asiddha is committed when the middle term is
+a) Unproved
+b) Too wide
+c) Too narrow
+d) Non-exclusive
+ANS: a
+EXP: Asiddha means "not established": the middle term does not really belong to the subject, as in "Sound is a quality because it is visible", when sound cannot be seen. The other three options are forms of savyabhichara, the irregular middle.
+
+N: 29
+U: 6
+T: Analogies
+Q: Match the pairs in List I with the pairs in List II that show the same relation.
+|! List I | List II |
+| A. Assign : Allot | I. Code : Password |
+| B. Length : Metre | II. Clerk : Office |
+| C. Doctor : Hospital | III. Mend : Repair |
+| D. Lock : Key | IV. Mass : Kilogram |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-II, C-III, D-I
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-III, C-II, D-I
+ANS: a
+EXP: Assign and allot are synonyms, like mend and repair. Length is measured in metres as mass is in kilograms, and a doctor works in a hospital as a clerk does in an office.
+
+N: 30
+U: 6
+T: Direction sense
+Q: A man is facing south-west. He turns 90° anticlockwise and then 135° clockwise. Which direction is he facing now?
+a) West
+b) North-West
+c) North-East
+d) East
+ANS: a
+EXP: The net turn is 135 - 90 = 45° clockwise, and 45° clockwise from south-west is west.
+
+N: 31
+U: 8
+T: RAM
+Q: RAM is placed on the
+a) Hard Disk
+b) Extension board
+c) Motherboard
+d) USB
+ANS: c
+EXP: RAM modules fit into slots on the motherboard, so the processor can reach them quickly. The hard disk is separate, permanent storage.
+
+N: 32
+U: 8
+T: Digital initiatives of India
+Q: Which statements are correct?
+A. NKN stands for New Knowledge Network.
+B. MOOCs are offline courses.
+C. The National Supercomputing Mission is an initiative of the Government of India.
+D. The clock rate of a CPU is measured in gigabytes.
+E. Param Shivay is a supercomputer.
+a) C and E only
+b) B and C only
+c) C and D only
+d) A and E only
+ANS: a
+EXP: NKN is the National Knowledge Network, MOOCs are online courses, and clock rate is measured in gigahertz. Param Shivay, at IIT (BHU) Varanasi, was the first machine built under the National Supercomputing Mission.
+
+N: 33
+U: 8
+T: Cache memory
+Q: Two statements are given.
+Statement I: Cache memory is faster than random access memory.
+Statement II: Random access memory is closer to the processor than cache memory.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Cache sits in or right next to the processor and holds the data used most often. From fastest to slowest the order is registers, cache, RAM and secondary storage.
+
+N: 34
+U: 8
+T: Web browsers
+Q: Which of these is NOT a web browser?
+a) Firefox
+b) Facebook
+c) Chrome
+d) Safari
+ANS: b
+EXP: Facebook is a social networking site that is opened in a browser. Firefox (Mozilla), Chrome (Google) and Safari (Apple) are browsers.
+
+N: 35
+U: 8
+T: URL
+Q: URL stands for
+a) Universal Resource Location
+b) Universal Response Locator
+c) Unified Response Location
+d) Uniform Resource Locator
+ANS: d
+EXP: A Uniform Resource Locator is the address of a page or file on the web, such as https://www.ugc.gov.in. "Universal" is the common mistake.
+
+N: 36
+U: 9
+T: Wind energy potential
+Q: Arrange these states of India in order of increasing wind energy potential.
+A. Gujarat
+B. Rajasthan
+C. Madhya Pradesh
+D. Tamil Nadu
+a) D, C, B, A
+b) B, D, C, A
+c) C, B, D, A
+d) B, C, D, A
+ANS: c
+EXP: In the official estimates Gujarat has the highest potential of the four, followed by Tamil Nadu, Rajasthan and Madhya Pradesh. Tamil Nadu tempts as the top answer because it has long had many working wind farms. Another solved copy of this paper notes that marks were given to all for this question.
+
+N: 37
+U: 9
+T: Dissolved oxygen
+Q: Dissolved oxygen (DO), an important measure of water quality, is essential for the survival of
+a) Humans
+b) Animals
+c) Fish
+d) Crops and vegetables
+ANS: c
+EXP: Fish breathe the oxygen dissolved in water through their gills and die when it falls too low. Humans and land animals take their oxygen from the air.
+
+N: 38
+U: 9
+T: Sewage sludge
+Q: Which of these elements is typically the most abundant in dried sewage sludge?
+a) Total nitrogen
+b) Total sulphur
+c) Calcium
+d) Total phosphorus
+ANS: c
+EXP: The key gives calcium, which can be high in sludge, especially where lime is used in treatment. Nitrogen is the tempting choice because sludge is valued as a nitrogen and phosphorus fertiliser.
+
+N: 39
+U: 9
+T: Greenhouse gas emissions by sector
+Q: Arrange these sectors in increasing order of their share of global emissions, as given in the IPCC (2014) report.
+A. Electricity and heat production
+B. Buildings
+C. Transportation
+D. Industry
+a) B, C, D, A
+b) B, C, A, D
+c) B, D, C, A
+d) B, D, A, C
+ANS: a
+EXP: The IPCC's Fifth Assessment Report gives direct shares of about 6% for buildings, 14% for transport, 21% for industry and 25% for electricity and heat production.
+
+N: 40
+U: 9
+T: Millennium Development Goals
+Q: Goal 2 of the Millennium Development Goals was to ensure that by 2015 children everywhere, boys and girls alike, would be able to complete a full course of
+a) Primary education
+b) Secondary education
+c) Tertiary education
+d) Skill based education
+ANS: a
+EXP: MDG 2 was universal primary education. SDG 4 went further and set the aim of free primary and secondary education for all by 2030.
+
+N: 41
+U: 10
+T: Deemed to be universities
+Q: Two statements are given.
+Statement I: A deemed to be university is a non-affiliating university.
+Statement II: The teacher-student ratio in a deemed to be university must not be less than 1:10.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: A deemed to be university teaches in its own departments and constituent units and cannot affiliate other colleges. The key treats the ratio of 1:10 in Statement II as incorrect.
+
+N: 42
+U: 9
+T: UNEP and environmental education
+Q: When did the United Nations Environmental Program (UNEP) and the International Program in Environmental Education (IEEP) come into existence?
+a) 1972
+b) 1975
+c) 1982
+d) 1992
+ANS: a
+EXP: UNEP was set up in 1972, after the Stockholm Conference on the Human Environment. Check: the IEEP was launched by UNESCO and UNEP in 1975, and another solved copy of this paper marks 1975.
+
+N: 43
+U: 10
+T: Census 2011, graduates
+Q: According to the Census of 2011, which state or union territory had the most graduates in proportion to its population?
+a) Uttar Pradesh
+b) Kerala
+c) Daman and Diu
+d) Chandigarh
+ANS: d
+EXP: Chandigarh is a small, almost wholly urban territory with many colleges and government offices, so graduates form a large share of its people. Kerala leads in literacy, which is a different measure.
+
+N: 44
+U: 10
+T: NEAT scheme
+Q: The full form of NEAT, a scheme launched by the MHRD, Government of India, is
+a) National Engineering Aptitude Test
+b) National Educational Alliance for Technology
+c) National Education Alliance for testing
+d) National English Aptitude Test
+ANS: b
+EXP: NEAT, announced in 2019, is a public-private partnership that brings educational technology products, such as adaptive learning tools, to students in higher education. It is not a test, whatever the letters suggest.
+
+N: 45
+U: 10
+T: Inter-University Centre for Yogic Sciences
+Q: In which state has the University Grants Commission set up an Inter-University Centre for Yogic Sciences?
+a) Karnataka
+b) Madhya Pradesh
+c) Uttarakhand
+d) Himachal Pradesh
+ANS: a
+EXP: The Inter-University Centre for Yogic Sciences is in Bengaluru, Karnataka. Uttarakhand tempts because of Rishikesh and Haridwar.
+
+P: (Passage summarised in our own words.) Skinner holds that reinforcement works automatically. In what he calls superstitious behaviour, a reinforcer comes now and then, without regularity and without regard to what the subject is doing. If the subject is active, which factors such as deprivation make more likely, the response that happened just before the reinforcer is strengthened and occurs more often. The subject then acts as if that response had brought the reward, even when a mechanical device that takes no notice of behaviour delivers it. Shaping rests on the same principle. An observer who quickly gives a reinforcer can strengthen any response already in the subject's repertoire. Responses not in the repertoire can be built up by arranging suitable conditions in the environment and by reinforcing successive approximations.
+
+N: 46
+U: 3
+T: Passage: Skinner on reinforcement
+Q: According to Skinner, the superstitious behaviour of individuals results from
+a) Constant exposure to an event
+b) Exposure to an event without regularity
+c) Occasional exposure to an event
+d) Natural exposure to an event
+ANS: b
+EXP: The passage says that the reinforcer comes irregularly and has no link with what the subject does. "Occasional" gives only part of this, since it leaves out the lack of any pattern.
+
+N: 47
+U: 3
+T: Passage: Skinner on reinforcement
+Q: According to the passage, the effect of delivering the reinforcer is strengthened by
+a) The subject's involvement in the event
+b) An increase in the rate of reinforcement
+c) Factors such as deprivation
+d) The use of a mechanical device
+ANS: c
+EXP: Deprivation makes the subject active, so that some response is there to be strengthened when the reinforcer comes. The mechanical device is only an example of delivery that ignores behaviour.
+
+N: 48
+U: 3
+T: Passage: Skinner on reinforcement
+Q: The example of a mechanical device that reinforces the subject's behaviour shows
+a) The automatic effect of reinforcement
+b) The illusion of reinforcement
+c) The discrepancy in the subject's behaviour
+d) The belief that every reaction is an act of reinforcement
+ANS: a
+EXP: The device pays no attention to behaviour, and yet the response just before the reward grows stronger. This shows that reinforcement works by itself, without anyone intending it.
+
+N: 49
+U: 3
+T: Passage: Skinner on shaping
+Q: The procedure of shaping a subject's behaviour is related to
+A. The subject's susceptibility
+B. The subject's desire for reinforcement
+C. Responses already in the subject's repertoire
+D. Responses reinforced by approximation techniques
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: c
+EXP: The passage names two bases for shaping: strengthening what the subject already does, and building new responses by successive approximation. Susceptibility and desire are not mentioned.
+
+N: 50
+U: 3
+T: Passage: Skinner on shaping
+Q: Responses that are not in a subject's emission list can be observed by
+a) Coercive measures
+b) Creating suitable environmental conditions
+c) Inhibiting the subject's natural emission behaviour
+d) Using mechanical devices for reinforcement
+ANS: b
+EXP: The passage says that missing responses are brought about by arranging the environment and reinforcing successive approximations. It says nothing of force or of holding back natural behaviour.

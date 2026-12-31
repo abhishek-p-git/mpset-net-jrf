@@ -1,0 +1,1331 @@
+# id: net-2024-06-s2-p2
+# title: UGC NET English, June 2024, shift 2
+# exam: UGC NET
+# cycle: June 2024
+# short: June 2024 S2
+# paper: 2
+# held: 21 August 2024, second shift
+# key: NTA final key, as marked on EnglishFolio, for questions 1-56; questions 57-100 as answered on public copies of the paper, not checked against the NTA key
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2024-shift-2/
+# source-57-100: https://limitlessliterature.com/ugc-net-english-literature-2024-detailed-breakdown-evening-shift/ compared with https://www.abhijitdas.in/2025/11/august-2024-paper-2-conducted-on-21st.html and https://www.ugenglish.in/2024/09/ugc-nta-net-paper-ii-english-aug-2024.html
+# complete: no, 98 of 100; questions 59 and 95 left out because the copies we could read disagree on the answer
+# sort: 2024.062
+// Questions 1-56 carry EnglishFolio's numbers. EnglishFolio could not be read past question 56, so 57-100
+// follow the paper's order of types (statement lists, match lists, passages); the numbers inside that part are ours.
+
+N: 1
+U: 1
+T: Villiers, The Rehearsal
+Q: Which play makes fun of the Restoration drama of Dryden and Thomas Otway?
+a) *The Beggar's Opera* by John Gay
+b) *Tom Thumb* by Henry Fielding
+c) *The Critic* by R. B. Sheridan
+d) *The Rehearsal* by George Villiers
+ANS: d
+EXP: *The Rehearsal* (1671), by George Villiers, Duke of Buckingham, mocks the heroic play through the vain playwright Bayes, a figure for Dryden. *The Critic* (1779) uses the same rehearsal device but belongs to the next century.
+
+N: 2
+U: 4
+T: Bacon, Advancement of Learning
+Q: Which essayist wrote: "If a man will begin with certainties, he shall end in doubts; but if he will be content to begin with doubts, he shall end in certainties"?
+a) Richard Hooker
+b) Sir Francis Bacon
+c) Sir Richard Steele
+d) Joseph Addison
+ANS: b
+EXP: The sentence is from Bacon's *The Advancement of Learning* (1605). It sums up his inductive method: start by questioning, then build up to secure knowledge.
+
+N: 3
+U: 2
+T: Milton, Paradise Lost
+Q: The epigraph of *Frankenstein*, in which Adam complains to God ("Did I request thee, Maker, from my clay / To mould me Man..."), comes from which book of *Paradise Lost*?
+a) Book I
+b) Book II
+c) Book X
+d) Book XII
+ANS: c
+EXP: Adam speaks these lines in Book X, after the Fall, when he laments his condition. Mary Shelley uses them because the Creature makes the same complaint against Victor Frankenstein.
+
+N: 4
+U: 3
+T: Thackeray, Men's Wives
+Q: What is the title of W. M. Thackeray's three satirical stories about unhappy marriage and exploitation?
+a) *Men's Wives*
+b) *Wives' Husbands*
+c) *Wife and Husband*
+d) *Wife without a Husband*
+ANS: a
+EXP: *Men's Wives* appeared in Fraser's Magazine in 1843, a few years before *Vanity Fair* made Thackeray famous. The other three titles are inventions.
+
+N: 5
+U: 8
+T: Hazlitt, On Poetry in General
+Q: Who wrote that poetry is the stuff of which our life is made?
+a) Mary Shelley
+b) Charles Lamb
+c) William Hazlitt
+d) S. T. Coleridge
+ANS: c
+EXP: Hazlitt says this in "On Poetry in General", the first of his *Lectures on the English Poets* (1818). He treats poetry as part of all human feeling, not only as verse in books.
+
+N: 6
+U: 3
+T: Austen, Plan of a Novel
+Q: Who wrote "Plan of a Novel"?
+a) E. M. Forster
+b) D. H. Lawrence
+c) Jane Austen
+d) Thomas Hardy
+ANS: c
+EXP: Jane Austen wrote this short comic piece around 1816, making fun of the advice people gave her about what to write. Forster is the tempting choice because of *Aspects of the Novel*.
+
+N: 7
+U: 8
+T: Dryden, Of Dramatick Poesie
+Q: In Dryden's *Of Dramatick Poesie*, whom does Neander represent?
+a) Alexander Pope
+b) John Dryden
+c) Sir Robert Howard
+d) Charles Sackville
+ANS: b
+EXP: Neander ("new man") speaks for Dryden himself and defends English drama. Crites is Sir Robert Howard, Eugenius is Charles Sackville and Lisideius is Sir Charles Sedley.
+
+N: 8
+U: 2
+T: Oodgeroo Noonuccal, We Are Going
+Q: Which book is regarded as the first book of poetry published by an Aboriginal author?
+a) Tracey Moffatt's *Night Cries: A Rural Tragedy*
+b) David Unaipon's *Native Legends*
+c) Oodgeroo Noonuccal's *We Are Going*
+d) Doris Pilkington Garimara's *Caprice: A Stockman's Daughter*
+ANS: c
+EXP: *We Are Going* (1964) was published under the name Kath Walker, which the poet later changed to Oodgeroo Noonuccal. Unaipon's *Native Legends* came earlier, but it is prose; *Night Cries* is a film.
+
+N: 9
+U: 3
+T: Science fiction magazines
+Q: Which magazine, created by Hugo Gernsback, is known as the first science fiction magazine?
+a) *Time and the Conways*
+b) *Henceforward...*
+c) *New Worlds*
+d) *Amazing Stories*
+ANS: d
+EXP: Gernsback launched *Amazing Stories* in 1926. *Time and the Conways* is a play by J. B. Priestley, *Henceforward...* a play by Alan Ayckbourn, and *New Worlds* a later British magazine.
+
+N: 10
+U: 2
+T: Clifton, Poem in Praise of Menstruation
+Q: Who wrote "Poem in Praise of Menstruation"?
+a) Gloria Steinem
+b) Seamus Heaney
+c) Francis Thompson
+d) Lucille Clifton
+ANS: d
+EXP: Lucille Clifton, the African American poet, often celebrated the female body, as in "homage to my hips". Gloria Steinem is tempting because of her essay "If Men Could Menstruate".
+
+N: 11
+U: 1
+T: Tennessee Williams, Cat on a Hot Tin Roof
+Q: Big Daddy is a character in which work?
+a) George Orwell's *Nineteen Eighty-Four*
+b) Tennessee Williams's *Cat on a Hot Tin Roof*
+c) John Osborne's *Look Back in Anger*
+d) Aldous Huxley's *Brave New World*
+ANS: b
+EXP: Big Daddy Pollitt is the dying plantation owner in *Cat on a Hot Tin Roof* (1955). Do not confuse him with Big Brother in *Nineteen Eighty-Four*.
+
+N: 12
+U: 3
+T: Godwin, Caleb Williams
+Q: *Things as They Are; or, The Adventures of Caleb Williams* was written as a call to end which abuse?
+a) The abuse of workers by industrialists
+b) The abuse of the masses by the Church
+c) The abuse of power by a tyrannical government
+d) The abuse of tenants by landlords
+ANS: c
+EXP: William Godwin's novel (1794) puts into fiction the ideas of his *Political Justice*: law and government let the powerful crush the innocent. A cruel landlord does appear in the plot, but he is one example of the larger system.
+
+N: 13
+U: 3
+T: Faulkner, Absalom, Absalom!
+Q: What is *Absalom, Absalom!*?
+a) A novel by William Faulkner
+b) A satirical poem by John Dryden
+c) A play by G. B. Shaw
+d) A poem by P. B. Shelley
+ANS: a
+EXP: *Absalom, Absalom!* (1936) is Faulkner's novel about Thomas Sutpen and the American South. Dryden's satire is *Absalom and Achitophel* (1681).
+
+N: 14
+U: 3
+T: Conan Doyle, A Study in Scarlet
+Q: In which work by Arthur Conan Doyle did Sherlock Holmes first appear?
+a) *The Strand Magazine*
+b) *A Study in Scarlet*
+c) *The Adventures of Sherlock Holmes*
+d) *The Case-Book of Sherlock Holmes*
+ANS: b
+EXP: Holmes and Watson first appear in the novel *A Study in Scarlet* (1887). *The Strand Magazine* published the later short stories, from 1891.
+
+N: 15
+U: 4
+T: Arnold, Friendship's Garland
+Q: *Friendship's Garland* (1871) is a sequel to which work by Matthew Arnold?
+a) *Culture and Anarchy*
+b) *Essays in Criticism*
+c) *On the Study of Celtic Literature*
+d) *Literature and Dogma*
+ANS: a
+EXP: *Friendship's Garland* carries on the satire of the English middle class, the "Philistines", from *Culture and Anarchy* (1869). It takes the form of comic letters.
+
+N: 16
+U: 3
+T: Forster, Maurice
+Q: Which novel by E. M. Forster is about homosexual love?
+a) *Howards End*
+b) *A Room with a View*
+c) *Maurice*
+d) *Where Angels Fear to Tread*
+ANS: c
+EXP: Forster wrote *Maurice* in 1913-14 but did not publish it in his lifetime. It came out in 1971, a year after his death.
+
+N: 17
+U: 1
+T: Ibsen, Ghosts
+Q: Which play by Ibsen was attacked as an "open sewer"?
+a) *A Doll's House*
+b) *An Enemy of the People*
+c) *Ghosts*
+d) *The Wild Duck*
+ANS: c
+EXP: *Ghosts* shocked reviewers with its treatment of inherited venereal disease and of a hypocritical marriage. Its London performance in 1891 brought a storm of abuse in the press.
+
+N: 18
+U: 3
+T: Lawrence, Women in Love
+Q: *Women in Love* is a sequel to which novel by D. H. Lawrence?
+a) *Lady Chatterley's Lover*
+b) *The White Peacock*
+c) *Sons and Lovers*
+d) *The Rainbow*
+ANS: d
+EXP: *The Rainbow* (1915) follows three generations of the Brangwen family. *Women in Love* (1920) continues the story of the sisters Ursula and Gudrun Brangwen.
+
+N: 19
+U: 9
+T: Postmodernism, history of the term
+Q: In 1917 the German philosopher Rudolf Pannwitz used the term "postmodern" to describe what?
+a) The nihilism of twentieth-century Western culture
+b) Communism as a system of governance
+c) The decline of oligarchies
+d) Epistemic violence
+ANS: a
+EXP: Pannwitz, writing under Nietzsche's influence, used the word for the nihilism of modern Western culture. "Epistemic violence" is a later term linked with Foucault and Spivak.
+
+N: 20
+U: 9
+T: Lyotard, grand narratives
+Q: Lyotard announced the eclipse of all grand narratives. Which one did he above all want to declare dead?
+a) Hegelian Spirit
+b) Christian Redemption
+c) Keynesian Equilibrium
+d) Classical Socialism
+ANS: d
+EXP: Lyotard, a former Marxist activist, aimed his argument in *The Postmodern Condition* (1979) mainly at the socialist story of emancipation. Hegelian Spirit is also one of his grand narratives, but not the chief target.
+
+N: 21
+U: 3
+T: Bankim Chandra Chatterjee, Rajmohan's Wife
+Q: Which is considered the first Indian novel in English?
+a) Bankim Chandra Chatterjee's *Rajmohan's Wife*
+b) Toru Dutt's *The Young Zamindar*
+c) K. K. Sinha's *Samjogita*
+d) K. K. Sinha's *The Star of Sikri*
+ANS: a
+EXP: *Rajmohan's Wife* was serialised in 1864. Bankim then turned to Bengali, in which he wrote the rest of his fiction.
+
+N: 22
+U: 7
+T: Raymond Williams, The Long Revolution
+Q: In *The Long Revolution*, Raymond Williams studied about 350 canonical writers taken from the *Oxford Introduction to English Literature*. Which period did they cover?
+a) 1789-1950
+b) 1764-1939
+c) 1450-1914
+d) 1470-1920
+ANS: d
+EXP: In the chapter on the social history of English writers, Williams looks at the family background and education of writers born between 1470 and 1920. The book came out in 1961.
+
+N: 23
+U: 7
+T: Bourdieu, cultural intermediaries
+Q: Which statement about "cultural intermediaries" is not true?
+a) The term was introduced by the French theorist Pierre Bourdieu.
+b) Cultural intermediaries mediate between the production of cultural events and their consumers.
+c) Promotional materials do not constitute cultural intermediaries.
+d) Fan clubs are cultural intermediaries.
+ANS: a/c
+EXP: Cultural intermediaries work between makers and audiences, so publicity material and fan clubs both count, which makes (c) false. The final key accepts (a) as well. Check: standard accounts do credit Bourdieu with the term, in *Distinction* (1979), so (c) is the clear answer.
+
+N: 24
+U: 8
+T: Abhinavagupta, santa rasa
+Q: Who defended *santa rasa* by saying that the eight rasas are like eight gods and *santa* is like Siva, their highest centre?
+a) Bharata
+b) Anandavardhana
+c) Dandin
+d) Abhinavagupta
+ANS: d
+EXP: Abhinavagupta, in his commentary on the *Natyasastra*, treats *santa* (peace) as the ground from which the other rasas arise. Bharata's own list is normally taken to have eight rasas, without *santa*.
+
+N: 25
+U: 1
+T: Shakespeare, The Comedy of Errors
+Q: Which is not a screen adaptation of Shakespeare's *The Comedy of Errors*?
+a) *The Boys from Syracuse*
+b) *Angoor*
+c) *Do Dooni Char*
+d) *Love in a Wood*
+ANS: d
+EXP: *Love in a Wood* (1916) is a silent film based on *As You Like It*. *Angoor* (1982) and *Do Dooni Char* (1968) are Hindi versions of *The Comedy of Errors*, and *The Boys from Syracuse* is the musical version.
+
+N: 26
+U: 4
+T: Limbale, Akkarmashi
+Q: *Akkarmashi* (*The Outcaste*) is the autobiography of which Dalit writer?
+a) Annabhau Sathe
+b) Sharankumar Limbale
+c) Anand Teltumbde
+d) Baby Kamble
+ANS: b
+EXP: Limbale's Marathi autobiography (1984) tells of growing up as the child of a Dalit mother and an upper-caste father. Baby Kamble's autobiography is *Jina Amucha* (*The Prisons We Broke*).
+
+N: 27
+U: 2
+T: Rita Dove
+Q: Who was the first Black American to be made Poet Laureate Consultant in Poetry at the Library of Congress?
+a) Kyra Davis
+b) Meri Nana-Ama Danquah
+c) Rita Frances Dove
+d) Lucille Clifton
+ANS: c
+EXP: Rita Dove held the post from 1993 to 1995 and won the Pulitzer Prize for *Thomas and Beulah*. Robert Hayden and Gwendolyn Brooks served earlier, when the post was only called Consultant in Poetry.
+
+N: 28
+U: 3
+T: Sahitya Akademi Award, English
+Q: Which English novel received the Sahitya Akademi Award for 2023?
+a) *Requiem in Raga Janki* by Neelum Saran Gour
+b) *All the Lives We Never Lived* by Anuradha Roy
+c) *The Blind Lady's Descendants* by Anees Salim
+d) *Chronicle of a Corpse Bearer* by Cyrus Mistry
+ANS: a
+EXP: *Requiem in Raga Janki*, about the singer Janki Bai of Allahabad, won for 2023. The others are also winners: Roy for 2022, Salim for 2018 and Mistry for 2015.
+
+N: 29
+U: 3
+T: Chetan Bhagat, film adaptations
+Q: *Kai Po Che!* is the screen adaptation of which novel by Chetan Bhagat?
+a) *The 3 Mistakes of My Life*
+b) *Five Point Someone*
+c) *Half Girlfriend*
+d) *2 States*
+ANS: a
+EXP: *Kai Po Che!* (2013), directed by Abhishek Kapoor, adapts *The 3 Mistakes of My Life*. *Five Point Someone* was the basis for *3 Idiots*.
+
+N: 30
+U: 3
+T: Perumal Murugan
+Q: Which is not one of Perumal Murugan's Dalit narratives?
+a) *Tirukkural: The Book of Desire*
+b) *Poonachi*
+c) *One Part Woman*
+d) *Pyre*
+ANS: a
+EXP: *The Book of Desire* is Meena Kandasamy's translation of the love section of the classical Tamil *Tirukkural*. The other three are novels by Perumal Murugan.
+
+N: 31
+U: 4
+T: Shantabai Kamble
+Q: Which woman wrote the first autobiography by a Dalit woman?
+a) Sharmila Rege
+b) Urmila Pawar
+c) Shantabai Krushnaji Kamble
+d) Meena Kandasamy
+ANS: c
+EXP: Shantabai Kamble's Marathi *Majya Jalmachi Chittarkatha* is usually named as the first autobiography by a Dalit woman. Urmila Pawar's *Aaydan* (*The Weave of My Life*) came later, and Sharmila Rege is a scholar who wrote about such testimonies.
+
+N: 32
+U: 5
+T: Saussure, synchronic study
+Q: Who said that language is a system of signs whose parts can and must be considered in their synchronic solidarity?
+a) Saussure
+b) Bloomfield
+c) Roman Jakobson
+d) Sigmund Freud
+ANS: a
+EXP: This is Saussure's position in the *Course in General Linguistics*: signs get their value from the system as it stands at one moment. The word "synchronic" is the clue.
+
+N: 33
+U: 10
+T: Hypothesis, types
+Q: A hypothesis made during or after the research work is known as what?
+a) Inductive hypothesis
+b) Deductive hypothesis
+c) Null hypothesis
+d) Internal hypothesis
+ANS: b
+EXP: The key gives deductive hypothesis. A null hypothesis is a different thing: it states that there is no relation between the variables. Check: standard texts say a deductive hypothesis is drawn from theory before testing, while one built from the data during or after the work is inductive.
+
+N: 34
+U: 5
+T: Alexander Murray, History of the European Languages
+Q: Who wrote *The History of European Languages*?
+a) Alexander Murray
+b) A. S. Diamond
+c) William Jones
+d) Bloomfield
+ANS: a
+EXP: Alexander Murray (1775-1813) was a Scottish philologist whose *History of the European Languages* was published in 1823, after his death. William Jones is tempting because he pointed out the kinship of Sanskrit, Greek and Latin in 1786.
+
+N: 35
+U: 10
+T: Plagiarism, self-plagiarism
+Q: When a manuscript overlaps with earlier papers by the same author or authors, what is this called?
+a) Plagiarism
+b) Self-plagiarism
+c) Intertextuality
+d) Multiple references
+ANS: b
+EXP: Reusing your own published work without saying so is self-plagiarism, also called text recycling. Plagiarism in the ordinary sense means using someone else's work.
+
+N: 36
+U: 10
+T: Reliability and validity
+Q: What do we call the property by which research gives the same results again when the same technique is used?
+a) Validity
+b) Reliability
+c) Relevance
+d) Coherence
+ANS: b
+EXP: Reliability means consistency when a measurement is repeated. Validity asks a different question: whether the tool measures what it claims to measure.
+
+N: 37
+U: 8
+T: Pope, originality
+Q: Who said that an author has no claim to original thought, but only to the apt presentation of what others already think?
+a) Alexander Pope
+b) Ezra Pound
+c) Max Müller
+d) Harold Bloom
+ANS: a
+EXP: This is the neoclassical view, close to Pope's line about "What oft was thought, but ne'er so well expressed" in *An Essay on Criticism*. Pound's slogan was the opposite: "Make it new".
+
+N: 38
+U: 10
+T: Quantitative research
+Q: Which kind of research treats the physical and social world as objects and relies on standardised data?
+a) Empirical
+b) Action
+c) Quantitative
+d) Qualitative
+ANS: c
+EXP: Quantitative research measures things in a standard, countable form. Qualitative research works with meanings and experience, and action research tries to improve a practice while studying it.
+
+N: 39
+U: 10
+T: Research methods
+Q: The key principles of research design brought together in material on measurement, sampling, case study, survey and experimentation are termed what?
+a) Research methodology
+b) Research methods
+c) Research techniques
+d) Research designs
+ANS: b
+EXP: Survey, case study and experiment are methods, that is, ways of collecting and handling evidence. Methodology is the wider reasoning about why those methods suit the question.
+
+N: 40
+U: 3
+T: Booker Prize
+Q: Which statement about the Booker Prize is not correct?
+a) It is a prestigious British award given annually to a full-length novel.
+b) Eligible writers must belong to the UK and the Commonwealth.
+c) It was established in 1968 by Booker McDonald, a multinational company.
+d) It was established as a counterpart to the Prix Goncourt.
+ANS: b/c
+EXP: Two statements are wrong, and the final key accepts both. The founding company was Booker McConnell, not "Booker McDonald", and since 2014 the prize has been open to writers of any nationality who write in English and are published in the UK or Ireland.
+
+N: 41
+U: 1
+T: Shakespeare, chronology of plays
+Q: Arrange these plays by Shakespeare in the order of their production or publication.
+A. *Twelfth Night*
+B. *The Taming of the Shrew*
+C. *Much Ado About Nothing*
+D. *Romeo and Juliet*
+E. *The Winter's Tale*
+a) D, C, B, A, E
+b) B, D, A, E, C
+c) A, D, C, B, E
+d) B, D, C, A, E
+ANS: d
+EXP: *The Taming of the Shrew* is an early comedy (about 1590-92), then come *Romeo and Juliet* (about 1595), *Much Ado About Nothing* (about 1598), *Twelfth Night* (about 1601) and the late romance *The Winter's Tale* (about 1610).
+
+N: 42
+U: 10
+T: Printing, early history
+Q: Arrange these events in chronological order.
+A. Caxton printed Malory's *Morte Darthur*
+B. Caxton set up his printing press
+C. Gutenberg printed the Bible at Mainz in Germany
+D. Caxton's *History of Troy*, the first book printed in English
+E. John Wycliffe's translation of the Bible into English
+a) B, E, D, C, A
+b) C, B, E, A, D
+c) E, C, D, B, A
+d) D, A, B, C, E
+ANS: c
+EXP: The Wycliffite Bible belongs to the 1380s, Gutenberg's Bible to about 1455, Caxton's Troy book to about 1473-74, his Westminster press to 1476 and *Morte Darthur* to 1485. The trap is D before B: the Troy book was printed abroad, before Caxton set up in England.
+
+N: 43
+U: 3
+T: African American writers, birth order
+Q: Arrange these Black American writers in the order of their birth.
+A. Maya Angelou
+B. Toni Morrison
+C. Alice Walker
+D. Langston Hughes
+E. James Baldwin
+a) D, A, E, C, B
+b) D, E, A, B, C
+c) E, A, D, B, C
+d) E, A, B, C, D
+ANS: b
+EXP: Hughes was born at the start of the century (1901 or 1902), then Baldwin (1924), Angelou (1928), Morrison (1931) and Walker (1944).
+
+N: 44
+U: 3
+T: Dostoevsky, chronology
+Q: Arrange these works by Dostoevsky in order of publication.
+A. *Notes from Underground*
+B. *Crime and Punishment*
+C. *The Idiot*
+D. *The Brothers Karamazov*
+E. *Poor Folk*
+a) B, C, E, A, D
+b) E, A, B, C, D
+c) A, B, C, D, E
+d) C, A, D, B, E
+ANS: b
+EXP: *Poor Folk* (1846) was his first novel. Then come *Notes from Underground* (1864), *Crime and Punishment* (1866), *The Idiot* (1868-69) and *The Brothers Karamazov* (1879-80).
+
+N: 45
+U: 3
+T: Atwood, chronology
+Q: Arrange these novels by Margaret Atwood in chronological order.
+A. *The Edible Woman*
+B. *The Handmaid's Tale*
+C. *The Blind Assassin*
+D. *Lady Oracle*
+E. *The Robber Bride*
+a) B, C, A, E, D
+b) D, B, C, A, E
+c) E, A, D, C, B
+d) A, D, B, E, C
+ANS: d
+EXP: The dates are *The Edible Woman* 1969, *Lady Oracle* 1976, *The Handmaid's Tale* 1985, *The Robber Bride* 1993 and *The Blind Assassin* 2000, which won the Booker Prize.
+
+N: 46
+U: 2
+T: Indian English poets, birth order
+Q: Arrange these Indian writers in English in the order of their birth.
+A. Sarojini Naidu
+B. Michael Madhusudan Dutt
+C. Manmohan Ghose
+D. Henry Derozio
+E. Toru Dutt
+a) C, E, A, B, D
+b) D, B, E, C, A
+c) B, D, C, E, A
+d) A, E, B, D, E
+ANS: b
+EXP: The birth years are Derozio 1809, Madhusudan Dutt 1824, Toru Dutt 1856, Manmohan Ghose 1869 and Sarojini Naidu 1879. Derozio comes first and Naidu last, which is enough to pick the option.
+
+N: 47
+U: 3
+T: R. K. Narayan, chronology
+Q: Arrange these works of fiction by R. K. Narayan in chronological order.
+A. *The Vendor of Sweets*
+B. *The Bachelor of Arts*
+C. *The English Teacher*
+D. *The Guide*
+E. *The Financial Expert*
+a) A, D, B, E, C
+b) C, B, D, A, E
+c) B, C, E, D, A
+d) E, A, B, C, D
+ANS: c
+EXP: The order is *The Bachelor of Arts* 1937, *The English Teacher* 1945, *The Financial Expert* 1952, *The Guide* 1958 and *The Vendor of Sweets* 1967.
+
+N: 48
+U: 4
+T: Renaissance and Reformation, chronology
+Q: Arrange these works in chronological order.
+A. Ariosto's *Orlando Furioso*
+B. Martin Luther's Ninety-five Theses at Wittenberg
+C. The first *Book of Common Prayer* by Thomas Cranmer
+D. Thomas More's *Utopia*
+E. Machiavelli's *The Prince*
+a) E, D, B, A, C
+b) A, C, B, E, D
+c) E, B, C, A, D
+d) D, A, B, C, E
+ANS: a
+EXP: The key takes *The Prince* by its date of writing (1513), then *Utopia* (1516), Luther's theses (1517), the final version of *Orlando Furioso* (1532) and the prayer book (1549). Note that *The Prince* was printed only in 1532 and *Orlando* first appeared in 1516, so the dates chosen matter here.
+
+N: 49
+U: 3
+T: Achebe, chronology
+Q: Arrange these novels by Chinua Achebe in order of publication.
+A. *A Man of the People*
+B. *Things Fall Apart*
+C. *Arrow of God*
+D. *Anthills of the Savannah*
+E. *No Longer at Ease*
+a) C, B, E, D, A
+b) B, C, E, A, D
+c) B, E, C, A, D
+d) A, B, D, E, C
+ANS: c
+EXP: The dates are *Things Fall Apart* 1958, *No Longer at Ease* 1960, *Arrow of God* 1964, *A Man of the People* 1966 and *Anthills of the Savannah* 1987.
+
+N: 50
+U: 1
+T: Indian English playwrights, birth order
+Q: Arrange these Indian playwrights in the order of their birth.
+A. Asif Currimbhoy
+B. Nissim Ezekiel
+C. Cyrus Mistry
+D. Mahesh Dattani
+E. Gurcharan Das
+a) A, D, E, C, B
+b) D, B, C, E, A
+c) A, E, D, B, C
+d) B, A, E, C, D
+ANS: d
+EXP: Ezekiel (1924) and Currimbhoy (1928) belong to the older generation. Gurcharan Das was born in 1943, Cyrus Mistry in 1956 and Mahesh Dattani in 1958.
+
+N: 51
+U: 3
+T: Morrison, chronology
+Q: Arrange these novels by Toni Morrison in order of publication.
+A. *Jazz*
+B. *Beloved*
+C. *The Bluest Eye*
+D. *Song of Solomon*
+E. *Tar Baby*
+a) A, E, C, D, B
+b) D, C, E, B, A
+c) C, D, E, B, A
+d) E, D, A, B, C
+ANS: c
+EXP: *The Bluest Eye* (1970) was her first novel, then *Song of Solomon* (1977), *Tar Baby* (1981), *Beloved* (1987) and *Jazz* (1992).
+
+N: 52
+U: 3
+T: Rushdie, chronology
+Q: Arrange these novels by Salman Rushdie in order of publication.
+A. *Fury*
+B. *Midnight's Children*
+C. *The Ground Beneath Her Feet*
+D. *The Moor's Last Sigh*
+E. *Grimus*
+a) B, C, A, D, E
+b) E, B, D, C, A
+c) A, E, B, C, D
+d) D, C, B, E, A
+ANS: b
+EXP: *Grimus* (1975) was his first novel, before the fame of *Midnight's Children* (1981). Then come *The Moor's Last Sigh* (1995), *The Ground Beneath Her Feet* (1999) and *Fury* (2001).
+
+N: 53
+U: 7
+T: Partition films
+Q: Arrange these films about Partition in the order of their release or production.
+A. *Garm Hawa*
+B. *Tamas*
+C. *Khamosh Pani*
+D. *Chinnamul*
+E. *Subarnarekha*
+a) D, E, A, B, C
+b) E, D, B, A, C
+c) A, B, D, E, C
+d) A, D, E, B, C
+ANS: a
+EXP: *Chinnamul* (1950) is the earliest, followed by Ritwik Ghatak's *Subarnarekha* (1960s), M. S. Sathyu's *Garm Hawa* (1973), Govind Nihalani's *Tamas* (1988) and Sabiha Sumar's *Khamosh Pani* (2003).
+
+N: 54
+U: 1
+T: American drama, chronology
+Q: Arrange these plays in order of publication.
+A. *Death of a Salesman*
+B. *The Glass Menagerie*
+C. *Who's Afraid of Virginia Woolf?*
+D. *The Iceman Cometh*
+E. *Twelve Angry Men*
+a) A, D, E, B, C
+b) A, C, B, E, D
+c) D, C, B, A, E
+d) D, B, A, E, C
+ANS: x
+EXP: NTA dropped this question. By first performance the order is *The Glass Menagerie* (1944), *The Iceman Cometh* (1946), *Death of a Salesman* (1949), *Twelve Angry Men* (1954, as a television play) and *Who's Afraid of Virginia Woolf?* (1962), and no option gives that order.
+
+N: 55
+U: 3
+T: World literature, chronology
+Q: Arrange these works in ascending order of their year of publication.
+A. *Diamond Dust* (Anita Desai)
+B. "Breast-Giver" (Mahasweta Devi)
+C. *Death and the King's Horseman* (Wole Soyinka)
+D. *Dream on Monkey Mountain* (Derek Walcott)
+E. *Exile and the Kingdom* (Albert Camus)
+a) A, B, C, D, E
+b) E, D, C, B, A
+c) D, B, C, A, E
+d) B, C, A, D, E
+ANS: b
+EXP: Camus's stories date from 1957, Walcott's play from the late 1960s and Soyinka's play from 1975. "Breast-Giver" is known in English through Gayatri Spivak's translation of the 1980s, and *Diamond Dust* came out in 2000.
+
+N: 56
+U: 8
+T: Plato, view of poetry
+Q: Plato viewed poetry as:
+A. An imitation of reality
+B. A self-subsistent entity
+C. Distant from reality
+D. A manifestation of reality
+E. Life as experienced in reality
+a) A and C only
+b) B and D only
+c) D and E only
+d) A and E only
+ANS: a
+EXP: For Plato the physical world already copies the Ideas, so poetry is a copy of a copy, twice removed from the truth (*Republic*, Book X). That makes it both an imitation and distant from reality.
+
+// From here on: read on public copies of the paper, not on EnglishFolio. See the header.
+// 68: two copies answer A, C and D, one answers A, B and D; the majority answer is used.
+// 77 and 80 were found with full options in one copy only (limitlessliterature.com).
+// Passages for 91-94 and 96-100 are summarised from the named poem and essay, not from the printed extract.
+
+N: 57
+U: 8
+T: Hellenistic philosophy
+Q: Which of these are main tendencies of Hellenistic philosophy?
+A. Cynicism
+B. Epicureanism
+C. Stoicism
+D. Surrealism
+E. Expressionism
+a) A, B and D only
+b) A, B and C only
+c) A, D and E only
+d) A, B and E only
+ANS: b
+EXP: Cynics, Epicureans and Stoics were schools of the Greek world around and after Alexander the Great. Surrealism and Expressionism are art movements of the twentieth century.
+
+N: 58
+U: 8
+T: Abrams, The Mirror and the Lamp
+Q: Which statements about M. H. Abrams's *The Mirror and the Lamp* are correct?
+A. It describes eighteenth-century English literature as a "mirror".
+B. It describes nineteenth-century English literature as a "lamp".
+C. It describes nineteenth-century English literature as a "mirror".
+D. The mirror stands for literature as a cool, intellectual reflection of outward reality.
+E. The mirror stands for literature as a light shed by artists on their inner and outer worlds.
+a) C, D and E only
+b) C, D and A only
+c) A, B and D only
+d) A, B and E only
+ANS: c
+EXP: The mirror is the older mimetic idea: art reflects the world. The lamp is the Romantic, expressive idea: the poet's mind throws its own light, so statement E describes the lamp, not the mirror.
+
+N: 60
+U: 7
+T: Cultures of space
+Q: Which statements about cultures of space are not true?
+A. Space is about power to control access, representation and use.
+B. Space is simply land or a built-up area.
+C. Space influences social relations and communities.
+D. Space is socially constructed through social relations.
+E. Space has nothing to do with the everyday activities of people.
+a) A, B and C only
+b) D and E only
+c) B and E only
+d) A and E only
+ANS: c
+EXP: Cultural studies, following Henri Lefebvre, treats space as something produced by social life and power. Calling it "simply land" or cutting it off from daily life denies that, so B and E are false.
+
+N: 61
+U: 9
+T: Lesbian and gay studies
+Q: Who among these are not associated with lesbian and gay studies?
+A. Jane Rule
+B. Jonathan Dollimore
+C. John Wain
+D. Elizabeth Jennings
+E. Richard Dyer
+a) A and E only
+b) C and D only
+c) B and C only
+d) D and E only
+ANS: b
+EXP: John Wain and Elizabeth Jennings are known as writers of the 1950s Movement. Jane Rule wrote *Lesbian Images*, Dollimore wrote *Sexual Dissidence* and Dyer writes on gay representation in film.
+
+N: 62
+U: 9
+T: Standpoint theory
+Q: Which assumptions are not true of the theory of standpoint (the paper links it with Lacan)?
+A. Social position can give a privileged view of some relations and kinds of knowledge.
+B. Marginalised or oppressed groups may have insights that the dominant group lacks.
+C. It refers to a situation in which the oppressed class is bound to lose its class consciousness.
+D. The perspectives of those on the margins cannot help us understand social dynamics.
+E. Social contradictions and political struggle can shape counter-hegemonic norms.
+a) A and C only
+b) D and E only
+c) B and C only
+d) C and D only
+ANS: d
+EXP: Standpoint theory says that life on the margins can give a clearer view of power, so C and D contradict it. The theory is in fact linked with feminist thinkers such as Nancy Hartsock and Sandra Harding, not with Lacan.
+
+N: 63
+U: 4
+T: Metaphysical Society
+Q: Who among these were associated with the Metaphysical Society, founded in 1869 by Sir James Knowles?
+A. Robert Browning
+B. T. H. Huxley
+C. Alfred Tennyson
+D. Matthew Arnold
+E. William Gladstone
+a) A, B and C only
+b) B, D and E only
+c) C, D and E only
+d) B, C and E only
+ANS: d
+EXP: The society brought believers and sceptics together to debate faith and science, and Huxley, Tennyson and Gladstone were members. Huxley is said to have coined "agnostic" in this setting. Browning and Arnold did not join.
+
+N: 64
+U: 8
+T: Polis
+Q: What does the Greek word *polis* refer to?
+A. Social structure
+B. Political structure
+C. Legal structure
+D. City-state
+E. Barbarians
+a) B and D only
+b) A and B only
+c) B and C only
+d) D and E only
+ANS: a
+EXP: The *polis* was the Greek city-state and its political community, which gives us "politics" and "police". "Barbarians" were the outsiders who did not speak Greek.
+
+N: 65
+U: 4
+T: Kit-Cat Club
+Q: Who among these were not associated with the Kit-Cat Club?
+A. George Etherege
+B. Richard Steele
+C. Samuel Johnson
+D. William Congreve
+E. Joseph Addison
+a) B and D only
+b) B and E only
+c) A and C only
+d) D and E only
+ANS: c
+EXP: The Kit-Cat was a Whig club of the late seventeenth and early eighteenth centuries, with Steele, Addison and Congreve as members. Etherege belongs to the earlier Restoration court, and Johnson, born in 1709, had his own Literary Club much later.
+
+N: 66
+U: 9
+T: Bakhtin, The Dialogic Imagination
+Q: Which statements about Mikhail Bakhtin's *The Dialogic Imagination* are correct, according to the paper?
+A. It develops the theory of polyphony.
+B. It postulates that language is imaginary.
+C. It postulates that language evolves dynamically.
+D. It argues that language is affected by the culture that produces it, as it also helps to shape that culture.
+E. It develops a theory of imaginative language.
+a) B, D and E only
+b) A, C and D only
+c) A, B and D only
+d) C, D and E only
+ANS: b
+EXP: Bakhtin sees language as living, social and always changing, so C and D fit, and B and E are ruled out. Polyphony, many independent voices in one novel, is worked out most fully in his book on Dostoevsky.
+
+N: 67
+U: 5
+T: Phonetics
+Q: What does phonetics refer to?
+A. The production of speech sounds
+B. The reception of speech sounds
+C. The transmission of speech sounds
+D. The pattern of speech sounds
+E. Word formation
+a) A and C only
+b) B and D only
+c) D and E only
+d) A and D only
+ANS: a
+EXP: Phonetics studies speech sounds as physical events: how they are made, carried and heard. The pattern of sounds in a language is phonology, and word formation is morphology. Reception also belongs to phonetics, but no option joins it with A and C.
+
+N: 68
+U: 2
+T: Virgil, Aeneid
+Q: Which statements about Virgil's Latin epic the *Aeneid* are correct?
+A. It brings together various legends of Aeneas and makes him the founder of Roman greatness.
+B. It tells the story of the legendary founding of Rome.
+C. It tells the story of the legendary founding of Lavinium.
+D. Its first six books tell of the journey of Aeneas and are patterned on Homer's *Odyssey*.
+E. Its last six books tell of the journey of Aeneas and are patterned on Homer's *Odyssey*.
+a) A, C and D only
+b) A, B and D only
+c) A, D and E only
+d) A, C and E only
+ANS: a
+EXP: Aeneas founds Lavinium; Rome itself is founded generations later by Romulus, so B is the trap. The wanderings of Books 1-6 follow the *Odyssey* and the wars of Books 7-12 follow the *Iliad*.
+
+N: 69
+U: 8
+T: Jung, collective unconscious
+Q: Which statements about the term "collective unconscious" are correct?
+A. It was introduced by Sigmund Freud.
+B. It was introduced by Carl Jung.
+C. It contains archetypes, or universal primordial images and ideas.
+D. It contains stereotypes and individual experiences stored in the unconscious.
+E. It describes an unconscious common to all humanity that comes from the inherited structure of the brain.
+a) A, C and E only
+b) B, C and E only
+c) B, D and E only
+d) C, D and E only
+ANS: b
+EXP: Jung separated the collective unconscious, shared and made of archetypes, from the personal unconscious, which holds individual experience. Statement D describes the personal kind.
+
+N: 70
+U: 8
+T: Neo-Platonism
+Q: Who among these founded Neo-Platonism, according to the paper?
+A. Plato
+B. Plotinus
+C. Porphyry
+D. Aristotle
+E. Pythagoras
+a) A and B only
+b) C and D only
+c) B and C only
+d) D and E only
+ANS: c
+EXP: Plotinus, in the third century CE, is the founder, and his pupil Porphyry edited his *Enneads* and spread the teaching. Plato supplied the ideas centuries earlier but did not found this school.
+
+N: 71
+U: 2
+T: Sitwell, abstract poem
+Q: Which statements about the term "abstract poem" are correct?
+A. It was coined by Edith Sitwell.
+B. It refers to a poem in which words are chosen for how they sound.
+C. It refers to a poem in which words are chosen for imagery and symbolism.
+D. It was coined by W. H. Auden.
+E. It refers to a poem in which words are not used mainly for their sense or meaning.
+a) B, C and D only
+b) A, B and E only
+c) A, C and E only
+d) C, D and E only
+ANS: b
+EXP: Edith Sitwell used the term for poems built from patterns of sound, as abstract painting is built from colour and shape. Her *Façade* is the usual example.
+
+N: 72
+U: 7
+T: Graphic narratives, wordless
+Q: Who among these are writers of wordless graphic narratives?
+A. Roy Fuller
+B. Orijit Sen
+C. Anthony Hecht
+D. George Mathen (Appupen)
+E. George Monbiot
+a) A and C only
+b) B and C only
+c) B and D only
+d) D and E only
+ANS: c
+EXP: Orijit Sen, who made *River of Stories*, and Appupen, who made *Moonward*, are Indian comics artists. Fuller and Hecht are poets and Monbiot is a journalist on the environment.
+
+N: 73
+U: 5
+T: Saussure and Durkheim
+Q: Who used the terms "social fact" and "collective consciousness" in the context of language?
+A. Franz Boas
+B. Bloomfield
+C. Émile Durkheim
+D. Noam Chomsky
+E. Saussure
+a) C and E only
+b) A and B only
+c) B and C only
+d) B and D only
+ANS: a
+EXP: "Social fact" and "collective consciousness" are Durkheim's terms from sociology. Saussure's *langue*, a system shared by the whole community and not owned by any one speaker, is often explained as a social fact in this sense.
+
+N: 74
+U: 4
+T: Wollstonecraft
+Q: Which of these texts were not written by Mary Wollstonecraft?
+A. *The Wrongs of Man*
+B. *Vindication of the Rights of Man*
+C. *Thoughts on the Education of Sons*
+D. *Vindication of the Rights of Woman*
+E. *The Wrongs of Woman*
+a) B and D only
+b) B and E only
+c) D and E only
+d) A and C only
+ANS: d
+EXP: Her real titles are *Thoughts on the Education of Daughters* (1787), *A Vindication of the Rights of Men* (1790), *A Vindication of the Rights of Woman* (1792) and the unfinished novel *Maria: or, The Wrongs of Woman*. A and C are changed versions of these.
+
+N: 75
+U: 5
+T: Wittgenstein, limits of language
+Q: What does Wittgenstein's idea that the limits of language define the limits of thought mean?
+A. The structure of language defines its meaning.
+B. The intended meaning defines the structure of language.
+C. What can be meaningfully defined can be thought.
+D. Structure and meaning are independent of each other.
+E. Thought precedes language.
+a) A and C only
+b) A and B only
+c) D and E only
+d) C and D only
+ANS: a
+EXP: In the *Tractatus* Wittgenstein says "The limits of my language mean the limits of my world". Thought is bound by what language can state, so any claim that thought comes first (E) or that structure does not matter (D) goes against him.
+
+N: 76
+U: 5
+T: Saussure, langue and parole
+Q: Match the terms with their meanings.
+| A. *Langue* | I. Meaning conveyed |
+| B. *Parole* | II. Socially shared language |
+| C. Signifier | III. Speech |
+| D. Signified | IV. Word |
+a) A-II, B-III, C-IV, D-I
+b) A-I, B-IV, C-III, D-II
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-III, C-II, D-I
+ANS: a
+EXP: *Langue* is the shared system and *parole* the individual act of speech. The signifier is the sound or written form, and the signified is the concept it calls up.
+
+N: 77
+U: 9
+T: Translation theories
+Q: Match each theory or concept of translation with the person who developed it.
+| A. Polysystem theory | I. Ernst-August Gutt |
+| B. Relevance theory | II. Hans J. Vermeer |
+| C. Skopos theory | III. Itamar Even-Zohar |
+| D. Covert translation | IV. Juliane House |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-I, C-II, D-IV
+c) A-I, B-IV, C-III, D-II
+d) A-IV, B-II, C-I, D-III
+ANS: b
+EXP: Even-Zohar sees literature as a system of systems, and Vermeer judges a translation by its purpose (*skopos* is Greek for aim). Gutt applied Sperber and Wilson's relevance theory to translation, and House contrasts overt with covert translation.
+
+N: 78
+U: 3
+T: Aboriginal Australian writers
+Q: Match the Australian Aboriginal texts with their authors.
+| A. *Wahngin Country* | I. Alexis Wright |
+| B. *Plains of Promise* | II. Jack Davis |
+| C. *My Place* | III. Anita Heiss |
+| D. *Not Meeting Mr Right* | IV. Sally Morgan |
+a) A-IV, B-III, C-II, D-I
+b) A-I, B-IV, C-III, D-II
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-II, C-I, D-IV
+ANS: c
+EXP: *My Place* (1987) is Sally Morgan's life story and *Plains of Promise* (1997) is Alexis Wright's first novel. These two pairs alone settle the option; Wright later wrote *Carpentaria*.
+
+N: 79
+U: 7
+T: Indigenous rights, Australia
+Q: Match the events with their years.
+| A. International Year of the World's Indigenous People | I. 1998 |
+| B. The Australian Parliament formally apologised to the Stolen Generations | II. 1993 |
+| C. Formal end of the White Australia Policy | III. 1973 |
+| D. The first National Sorry Day | IV. 2008 |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-II, C-I, D-III
+d) A-II, B-IV, C-III, D-I
+ANS: d
+EXP: Prime Minister Kevin Rudd made the apology in February 2008. The first Sorry Day was held in May 1998, a year after the *Bringing Them Home* report on the Stolen Generations.
+
+N: 80
+U: 3
+T: Nobel Prize in Literature
+Q: Match the writers with the year of their Nobel Prize, as listed in the paper.
+| A. Wole Soyinka | I. 1991 |
+| B. Nadine Gordimer | II. 1993 |
+| C. Derek Walcott | III. 2003 |
+| D. J. M. Coetzee | IV. 1986 |
+a) A-II, B-IV, C-III, D-I
+b) A-III, B-II, C-IV, D-I
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-III, C-IV, D-II
+ANS: c
+EXP: Soyinka won in 1986, the first Black African laureate, Gordimer in 1991 and Coetzee in 2003, so Walcott takes the year that is left. Check: Walcott's prize was in 1992; the 1993 prize went to Toni Morrison.
+
+N: 81
+U: 3
+T: Indian English fiction, authors
+Q: Match the works with their authors.
+| A. *Delinquent Chacha* | I. Rohinton Mistry |
+| B. *Tales from Firozsha Baag* | II. Ved Parkash Mehta |
+| C. *Beethoven Among the Cows* | III. Githa Hariharan |
+| D. *The Thousand Faces of Night* | IV. Rukun Advani |
+a) A-I, B-III, C-II, D-IV
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-II, C-III, D-I
+d) A-III, B-IV, C-II, D-I
+ANS: b
+EXP: *Tales from Firozsha Baag* (1987) is Mistry's story collection about a Parsi housing block in Bombay. *The Thousand Faces of Night* (1992), Hariharan's first novel, won a Commonwealth Writers' Prize.
+
+N: 82
+U: 3
+T: Disability narratives
+Q: Match these narratives about disability with their authors.
+| A. *A Room Called Earth* | I. Won-pyung Sohn |
+| B. *Tomorrow, and Tomorrow, and Tomorrow* | II. Padma Venkatraman |
+| C. *A Time to Dance* | III. Madeleine Ryan |
+| D. *Almond* | IV. Gabrielle Zevin |
+a) A-II, B-III, C-I, D-IV
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-IV, C-II, D-I
+d) A-I, B-II, C-IV, D-III
+ANS: c
+EXP: *A Time to Dance* follows a Bharatanatyam dancer who loses a leg, and *Almond* a Korean boy who cannot feel emotions. Ryan's heroine is autistic, and one of Zevin's game designers lives with a damaged foot.
+
+N: 83
+U: 2
+T: Nursery rhymes
+Q: Match the nursery rhymes with their authors.
+| A. "Twinkle, Twinkle, Little Star" | I. William Miller |
+| B. "Wee Willie Winkie" | II. Jane and Ann Taylor |
+| C. "Mary Had a Little Lamb" | III. Sarah Catherine Martin |
+| D. "Old Mother Hubbard" | IV. Sarah Josepha Hale |
+a) A-I, B-III, C-II, D-IV
+b) A-II, B-IV, C-III, D-I
+c) A-III, B-II, C-I, D-IV
+d) A-II, B-I, C-IV, D-III
+ANS: d
+EXP: "Twinkle, Twinkle" comes from Jane Taylor's poem "The Star" (1806), published with her sister Ann. William Miller was a Scottish poet and Sarah Josepha Hale an American editor.
+
+N: 84
+U: 9
+T: Literary terms
+Q: Match the terms with their meanings.
+| A. Heteroglossia | I. Deliberate foolishness or nonsense for effect |
+| B. Homosociality | II. Diversity of languages used in epics |
+| C. Mathnavi | III. Same-sex relationships that are not necessarily sexual |
+| D. Morology | IV. Long narrative epic or heroic poem in rhyming couplets |
+a) A-IV, B-I, C-III, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-III, C-IV, D-I
+d) A-I, B-II, C-III, D-IV
+ANS: c
+EXP: The roots help: *hetero* plus *glossa* is "different tongues", and *moros* is Greek for "foolish". Bakhtin used heteroglossia mainly for the novel, and Eve Sedgwick made homosocial desire a key term in *Between Men*.
+
+N: 85
+U: 5
+T: Language, texts and terms
+Q: Match the texts and descriptions about language with the right name or term.
+| A. *The Language Instinct* | I. Steven Pinker |
+| B. *Reflections on Language* | II. Noam Chomsky |
+| C. A variety of language that serves a specialised function in a multilingual community | III. Creole or creolisation |
+| D. A common variety of language that exists for people of different cultures | IV. Diglossia |
+a) A-I, B-II, C-IV, D-III
+b) A-III, B-IV, C-II, D-I
+c) A-I, B-II, C-III, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: a
+EXP: In diglossia a community uses a "high" and a "low" variety for different purposes. A creole grows out of contact between people of different languages and becomes a mother tongue. The choice is really between (a) and (c), which swap these two.
+
+N: 86
+U: 3
+T: Indian English writing, authors
+Q: Match the works with their authors.
+| A. *On a Muggy Night in Mumbai* | I. R. Raj Rao |
+| B. *The Golden Gate* | II. Mahesh Dattani |
+| C. *The Boyfriend* | III. Vikram Chandra |
+| D. *Love and Longing in Bombay* | IV. Vikram Seth |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-III, C-II, D-I
+c) A-I, B-II, C-IV, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: a
+EXP: Dattani's work is a play, Seth's *The Golden Gate* (1986) a novel in verse, R. Raj Rao's *The Boyfriend* (2003) a gay novel set in Bombay and Chandra's book a set of linked stories.
+
+N: 87
+U: 9
+T: Postcolonial terms
+Q: Match the postcolonial terms with the thinkers who coined or used them.
+| A. Othering | I. Robert Young |
+| B. Ecological imperialism | II. Gayatri Spivak |
+| C. Colonial desire | III. Alfred W. Crosby |
+| D. Third Space | IV. Homi K. Bhabha |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-IV, D-II
+c) A-I, B-III, C-II, D-IV
+d) A-II, B-III, C-I, D-IV
+ANS: d
+EXP: Crosby's *Ecological Imperialism* (1986) shows how European plants, animals and diseases helped colonisation. Young's *Colonial Desire* (1995) studies hybridity and race, and the Third Space is Bhabha's name for the in-between site of culture.
+
+N: 88
+U: 8
+T: German philosophy, authors and works
+Q: Match the texts with their authors.
+| A. *Critique of Judgement* | I. Martin Heidegger |
+| B. *The Phenomenology of Spirit* | II. Sigmund Freud |
+| C. *Group Psychology and the Analysis of the Ego* | III. Immanuel Kant |
+| D. *The Role of the University in the New Reich* | IV. G. W. F. Hegel |
+a) A-III, B-I, C-IV, D-II
+b) A-I, B-II, C-III, D-IV
+c) A-II, B-III, C-IV, D-I
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: Kant's third *Critique* (1790) deals with beauty and the sublime, and Hegel's *Phenomenology* came out in 1807. Heidegger's text belongs to 1933, when he supported the Nazi regime as head of Freiburg University.
+
+N: 89
+U: 1
+T: Parts of a play
+Q: Match the dramatic terms with their meanings.
+| A. Catastrophe | I. The introductory part of a play or narrative poem |
+| B. Epitasis | II. The final action that completes the unravelling of the plot, especially in a tragedy |
+| C. Protasis | III. The dramatic complication just before the climax of a play |
+| D. Catastasis | IV. The part that develops the main action and leads to the catastrophe |
+a) A-IV, B-II, C-III, D-I
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-IV, C-I, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: The classical order is protasis (opening), epitasis (rising action), catastasis (the height before the fall) and catastrophe (the end). *Pro* means "before", which fixes C-I and so leaves only (b) and (c).
+
+N: 90
+U: 2
+T: Indian English poetry, authors
+Q: Match the poems with the Indian poets who wrote them.
+| A. "Night of the Scorpion" | I. Kamala Das |
+| B. "Unfinished Poem" | II. A. K. Ramanujan |
+| C. "The Looking Glass" | III. Eunice de Souza |
+| D. "To a Friend Far Away" | IV. Nissim Ezekiel |
+a) A-III, B-II, C-IV, D-I
+b) A-II, B-I, C-III, D-IV
+c) A-IV, B-III, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: c
+EXP: Ezekiel's "Night of the Scorpion" is the best known, and only option (c) pairs A with IV. "The Looking Glass" is a frank love poem by Kamala Das.
+
+P: (Passage summarised in our own words.) The passage is the love poem "Leaning into the Afternoons" by Pablo Neruda, in English translation. The speaker, alone at the end of the day, bends over the water like a fisherman and throws sad nets towards the eyes of the woman he loves, eyes that he calls oceanic and also absent. His loneliness blazes up like a fire and he sends signals towards her across the distance, but only darkness comes back. The sea, the beach, night birds, the first stars and night riding over the land carry the feeling, which stays one of longing without an answer.
+
+N: 91
+U: 2
+T: Neruda, Leaning into the Afternoons
+Q: What type of imagery does the poem use?
+a) Natural imagery
+b) War imagery
+c) Urban imagery
+d) Metaphysical imagery
+ANS: a
+EXP: Sea, shore, birds, stars and night are all taken from nature. The signals may suggest war, but in the poem they belong to a man calling across the sea.
+
+N: 92
+U: 2
+T: Neruda, Leaning into the Afternoons
+Q: What is the central theme of the poem?
+a) Search for self
+b) Love and longing
+c) Self-fulfilment
+d) Fate and destiny
+ANS: b
+EXP: Everything the speaker does is an attempt to reach a woman who stays distant. The poem comes from Neruda's *Twenty Love Poems and a Song of Despair* (1924).
+
+N: 93
+U: 2
+T: Neruda, Leaning into the Afternoons
+Q: What is the mood of the poem?
+a) Sombre
+b) Sarcastic
+c) Exhilarating
+d) Nostalgic
+ANS: a
+EXP: Sad nets, loneliness and falling night make the mood dark and heavy. "Nostalgic" is tempting, but the speaker aches for someone now and does not look back fondly on the past.
+
+N: 94
+U: 2
+T: Neruda, Leaning into the Afternoons
+Q: The phrases "oceanic eyes" and "absent eyes" are examples of what?
+a) Parallelism
+b) Consonance
+c) Anaphora
+d) Dissonance
+ANS: a
+EXP: Both phrases have the same grammatical pattern, an adjective followed by "eyes", and that repeated structure is parallelism. Anaphora would need the same words repeated at the start of lines or clauses.
+
+P: (Passage summarised in our own words.) The passage is from Francis Bacon's essay "Of Suspicion". Suspicions, Bacon says, are like bats that fly at twilight. They should be put down, or at least well guarded, because they cloud the mind, lose us friends and hold up business. They push kings towards tyranny and husbands towards jealousy. Even bold natures have them, as Henry VII of England shows, but there they do little harm because they are examined before they are let in; in fearful natures they spread fast. The cure is to find out more and to talk openly with the person suspected. Bacon ends with an Italian saying that links suspicion and faith, and adds that suspicion ought to stir good faith into proving itself.
+
+N: 96
+U: 4
+T: Bacon, Of Suspicion
+Q: Which of these is true in the context of the passage?
+a) Henry VII ruled ruthlessly for a long time.
+b) Suspicion is a stepping stone to faith.
+c) Suspicion kills the human spirit.
+d) Rulers should suppress suspicion of every form.
+ANS: b
+EXP: Bacon closes by linking suspicion with faith, which is what the paper is after. Henry VII is named as a man both suspicious and brave, not as a ruthless ruler, so (a) adds something the passage does not say.
+
+N: 97
+U: 4
+T: Bacon, Of Suspicion
+Q: According to the passage, what helps to remove suspicion?
+a) A stout physique
+b) Discussion and knowledge
+c) Observation
+d) Eternal alliance
+ANS: b
+EXP: Bacon says that people suspect much because they know little, so they should learn more and speak frankly to the person they suspect. "Stout" in the essay means brave, not strong in body.
+
+N: 98
+U: 4
+T: Bacon, Of Suspicion
+Q: What does the word "guarded" mean in the passage?
+a) To protect
+b) To possess
+c) To keep under control
+d) A military exercise
+ANS: c
+EXP: Suspicions are to be "repressed, or at the least well guarded", that is, held in check. The common meaning, to protect, is the trap: nobody wants to protect a suspicion.
+
+N: 99
+U: 4
+T: Bacon, Of Suspicion
+Q: What is the main theme of the passage?
+a) The challenges of keeping supremacy
+b) The importance of personal relationships
+c) Putting suspicion in perspective
+d) The contrast between fearful and stout people
+ANS: c
+EXP: The whole passage weighs suspicion: what it does, whom it harms and how to deal with it. The contrast of fearful and stout natures is only one step in that argument.
+
+N: 100
+U: 4
+T: Bacon, Of Suspicion
+Q: Which tone does the passage mainly convey?
+a) Nostalgic and sentimental
+b) Urgent and alarmed
+c) Detached and reflective
+d) Suspenseful and dramatic
+ANS: c
+EXP: Bacon writes in cool, balanced, aphoristic sentences and gives advice without showing feeling. That is the usual manner of his *Essays*.

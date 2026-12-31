@@ -1,0 +1,585 @@
+# id: net-2017-11-p2
+# title: UGC NET English, November 2017, Paper 2
+# exam: UGC NET
+# cycle: November 2017
+# short: Nov 2017 P2
+# paper: 2
+# held: 5 November 2017
+# key: the site's own key as marked on EnglishFolio, built from cited sources; the page says no public copy of CBSE's answer key for this session survives
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/november-2017-paper-2/
+# complete: yes
+# sort: 2017.111
+
+N: 1
+U: 3
+T: Burney, Evelina
+Q: In Frances Burney's *Evelina*, in which two places does the heroine come out in society?
+(a) Bath
+(b) Bristol
+(c) Leeds
+(d) London
+a) (a) and (b)
+b) (b) and (c)
+c) (a) and (d)
+d) (b) and (d)
+ANS: d
+EXP: Evelina meets fashionable life in London and later at Bristol Hotwells, a spa where people went to drink the waters. Bath is the tempting choice because it is the usual spa of Austen's novels.
+
+N: 2
+U: 3
+T: Woolf, Mrs Dalloway
+Q: Which line from Shakespeare is repeated several times in Virginia Woolf's *Mrs Dalloway*?
+a) "If music be the food of love, play on"
+b) "Fear no more the heat o' the sun, / Nor the furious winter's rages"
+c) "Those are pearls that were his eyes"
+d) "There is a tide in the affairs of men"
+ANS: b
+EXP: Clarissa reads this line of the dirge from *Cymbeline* in a shop window, and it later comes to Septimus too, which links the two characters. "Those are pearls that were his eyes" is the Shakespeare line that recurs in *The Waste Land*.
+
+N: 3
+U: 1
+T: Elizabethan theatres
+Q: Which of these were important Elizabethan theatres?
+(a) Peacock
+(b) Globe
+(c) Swan
+(d) Grand
+a) (a) and (b)
+b) (b) and (c)
+c) (b) and (d)
+d) (a) and (d)
+ANS: b
+EXP: The Globe (1599) and the Swan (about 1595) both stood on the Bankside. The Swan is known from a visitor's sketch, the only surviving drawing of the inside of an Elizabethan public playhouse.
+
+N: 4
+U: 2
+T: Arnold, Stanzas from the Grande Chartreuse
+Q: In which poem by Matthew Arnold does the speaker describe himself as "Wandering between two worlds, one dead, / The other powerless to be born"?
+a) "Self-Dependence"
+b) "Stanzas from the Grande Chartreuse"
+c) "To a Republican Friend"
+d) "Dover Beach"
+ANS: b
+EXP: Arnold visits a Carthusian monastery and feels caught between the old faith and a new age that has not yet arrived. "Dover Beach" has the same loss of faith, but its image is the withdrawing sea.
+
+N: 5
+U: 4
+T: Hemingway, on Huckleberry Finn
+Q: Who said that all modern American literature comes from one book by Mark Twain called *Huckleberry Finn*?
+a) Henry James
+b) William Faulkner
+c) Jack London
+d) Ernest Hemingway
+ANS: d
+EXP: Hemingway says it in *Green Hills of Africa* (1935), and he had Twain's use of plain spoken American in mind. Henry James, with his complex style, stands at the other end of American prose.
+
+N: 6
+U: 2
+T: Quarles, Emblems
+Q: Who made emblem poetry popular with his *Emblems* (1635)?
+a) Robert Southwell
+b) Francis Quarles
+c) John Davies
+d) Joseph Sylvester
+ANS: b
+EXP: An emblem joins a picture, a motto and a short poem that explains them, and Quarles's religious *Emblems* sold widely in the seventeenth century. Sylvester is known for translating Du Bartas.
+
+N: 7
+U: 2
+T: Byron, Don Juan
+Q: Which work by Byron begins "I want a hero: an uncommon want"?
+a) *Beppo*
+b) *Cain*
+c) *Manfred*
+d) *Don Juan*
+ANS: d
+EXP: The opening stanza of the mock epic rejects the heroes of the newspapers and picks "our ancient friend Don Juan". *Beppo* is in the same ottava rima and comic tone, but it opens on the Venetian Carnival.
+
+N: 8
+U: 4
+T: Browne (Thomas), Religio Medici
+Q: What does the title of Sir Thomas Browne's *Religio Medici* mean?
+a) Religion of a Doctor
+b) Religion of a Magician
+c) Religion of Divinity
+d) Religion of Meditation
+ANS: a
+EXP: *Medicus* is Latin for a physician, and Browne, a doctor in Norwich, sets out his personal faith alongside his science. "Meditation" is a trap based on sound.
+
+N: 9
+U: 3
+T: Shamsie, Home Fire
+Q: Which recent novel retells the *Antigone* of Sophocles?
+a) Kamila Shamsie, *Home Fire*
+b) Fiona Mozley, *Elmet*
+c) Zadie Smith, *Swing Time*
+d) Mohsin Hamid, *Exit West*
+ANS: a
+EXP: In *Home Fire* (2017) Aneeka plays the part of Antigone, demanding the return of her brother's body against the ruling of the Home Secretary. The other novels are close in date, and *Exit West* shares the theme of migration but not the Greek plot.
+
+N: 10
+U: 9
+T: De Man, Blindness and Insight
+Q: Which two are important works by Paul de Man?
+(a) *Blindness and Insight*
+(b) *Allegories of Reading*
+(c) *Theoretical Essays*
+(d) *Criticism and Ideology*
+a) (a) and (b)
+b) (a) and (c)
+c) (b) and (c)
+d) (b) and (d)
+ANS: a
+EXP: De Man, the leading Yale deconstructor, published these books in 1971 and 1979. *Criticism and Ideology* (1976) is by the Marxist critic Terry Eagleton.
+
+N: 11
+U: 8
+T: Johnson, Life of Cowley
+Q: In which poet's biography in the *Lives of the Poets* does Johnson write of "a race of writers that may be termed the metaphysical poets"?
+a) John Dryden
+b) Thomas Parnell
+c) Abraham Cowley
+d) Alexander Pope
+ANS: c
+EXP: The "Life of Cowley" holds Johnson's famous attack on wit in which unlike ideas are "yoked by violence together". Dryden is a likely wrong guess, because he had earlier said that Donne "affects the metaphysics".
+
+N: 12
+U: 5
+T: Figures of speech, litotes
+Q: "The terms of the contract are not disagreeable to me" is an example of which figure?
+a) Enumeratio
+b) Litotes
+c) Anaphora
+d) Metonymy
+ANS: b
+EXP: Litotes affirms something by denying its opposite, so "not disagreeable" means fairly pleasing. It is a form of understatement and is common in Old English verse.
+
+N: 13
+U: 2
+T: Blake, Auguries of Innocence
+Q: Who wrote the lines that begin "To see a World in a Grain of Sand"?
+a) Thomas Gray
+b) William Blake
+c) William Collins
+d) William Cowper
+ANS: b
+EXP: They open Blake's "Auguries of Innocence", which finds the infinite in the smallest things. The other three are eighteenth-century poets of sensibility whose verse has none of this visionary paradox.
+
+N: 14
+U: 3
+T: Lawrence, Women in Love
+Q: What is the name of Winifred's Pekinese dog in D. H. Lawrence's *Women in Love*?
+a) Bismarck
+b) Looloo
+c) Lucky
+d) Buddy
+ANS: b
+EXP: Winifred Crich draws Looloo with Gudrun as her art teacher. Bismarck is her large rabbit, whose violent struggle draws Gudrun and Gerald together, so option a is the close distractor.
+
+N: 15
+U: 8
+T: Brooks (Cleanth), The Well Wrought Urn
+Q: Which New Critic introduced the "heresy of paraphrase", the error of reducing a poem to its paraphrasable content?
+a) Allen Tate
+b) Cleanth Brooks
+c) W. K. Wimsatt
+d) Monroe C. Beardsley
+ANS: b
+EXP: It is the title of the last chapter of *The Well Wrought Urn* (1947), where Brooks says that a poem's meaning lies in its whole structure of tensions. Tate's own term is "tension", and Wimsatt and Beardsley are known for the two fallacies.
+
+N: 16
+U: 2
+T: Spenser, Colin Clouts Come Home Againe
+Q: Edmund Spenser's *Colin Clouts Come Home Againe* (1595) is a fine example of which form?
+a) Carpe diem
+b) Sonnet sequence
+c) Georgic poetry
+d) Pastoral eclogue
+ANS: d
+EXP: Colin, Spenser's shepherd name for himself, tells his fellow shepherds about his visit to Elizabeth's court. The georgic is about farm work, while the pastoral eclogue is a dialogue of idealised shepherds. His sonnet sequence is *Amoretti*.
+
+N: 17
+U: 8
+T: Dryden, An Essay of Dramatic Poesy
+Q: In *An Essay of Dramatic Poesy*, which dramatist does Dryden call the most learned and judicious writer that any theatre ever had?
+a) John Webster
+b) Christopher Marlowe
+c) Ben Jonson
+d) William Shakespeare
+ANS: c
+EXP: The phrase belongs to Jonson, whose *The Silent Woman* Dryden then examines as a model play. Shakespeare is the one with "the largest and most comprehensive soul", and Dryden says that he admires Jonson but loves Shakespeare.
+
+N: 18
+U: 2
+T: Wright (Judith), The Moving Image
+Q: Which Australian poet, raised in New South Wales, published her first book of poems in 1946 and helped to found the Wildlife Preservation Society of Queensland in 1962?
+a) Dorothy Hewett
+b) Nettie Palmer
+c) Judith Wright
+d) Amy Witting
+ANS: c
+EXP: Wright's first book was *The Moving Image*. Her poetry, her campaigns for the environment and her support for Aboriginal land rights belong together.
+
+N: 19
+U: 3
+T: Behn, Oroonoko
+Q: Where is Aphra Behn's *Oroonoko* set?
+a) Surinam
+b) Abyssinia
+c) Egypt
+d) Assyria
+ANS: a
+EXP: The story (1688) moves from Coramantien in West Africa to the sugar colony of Surinam in South America, where the prince Oroonoko is enslaved and killed. Abyssinia is the starting point of Johnson's *Rasselas*.
+
+N: 20
+U: 2
+T: Hopkins, first edition
+Q: Who published the first collected edition of the poems of Gerard Manley Hopkins in 1918?
+a) Robert Bridges
+b) Coventry Patmore
+c) John Betjeman
+d) Stephen Spender
+ANS: a
+EXP: Bridges, a friend from Oxford and by then Poet Laureate, brought out the poems nearly thirty years after Hopkins died in 1889. Patmore was also a correspondent of Hopkins, but he died in 1896.
+
+N: 21
+U: 3
+T: Richardson, Pamela
+Q: Samuel Richardson took the name Pamela for his heroine from a character in which work?
+a) Spenser's *The Faerie Queene*
+b) Shakespeare's *Venus and Adonis*
+c) Sidney's *Arcadia*
+d) Chaucer's *Canterbury Tales*
+ANS: c
+EXP: Pamela and Philoclea are the princess sisters of Sidney's romance, and Sidney seems to have made up the name. Giving it to a servant girl hints at the social rise that made *Pamela* (1740) controversial.
+
+N: 22
+U: 1
+T: Pinter, the pause
+Q: Harold Pinter said that he first understood the dramatic power of the pause by watching a popular American comedian. Who was the comedian?
+a) Bob Hope
+b) W. C. Fields
+c) Jack Benny
+d) Charlie Chaplin
+ANS: c
+EXP: Benny was famous for the long silence before his punch line. Chaplin's art was silent film, so it does not depend on a pause between spoken words. The source page notes that its evidence for this answer is thin.
+
+N: 23
+U: 3
+T: Dickens, Bleak House
+Q: Which English institution does Dickens's *Bleak House* criticise most sharply?
+a) The Privy Council
+b) The Court of Appeal
+c) The Court of Chancery
+d) The military courts
+ANS: c
+EXP: The endless case of Jarndyce and Jarndyce eats up the estate it is meant to settle, and the fog of the opening pages gathers round the Lord Chancellor. In *Little Dorrit* the target is the civil service, as the Circumlocution Office.
+
+N: 24
+U: 3
+T: More (Thomas), Utopia
+Q: Which statement is NOT true of the ideal state in Thomas More's *Utopia*?
+a) Private property, money and vice are effectively abolished.
+b) The root causes of crime, ambition and political conflict are removed.
+c) There is only one religion, guided by a benevolent Supreme Being.
+d) The priesthood, which includes some women, is limited in number.
+ANS: c
+EXP: Utopia has several religions and allows them all, although most people believe in one supreme power. Only those who deny the soul's immortality or divine providence are kept out of public office.
+
+N: 25
+U: 2
+T: Coleridge, Christabel
+Q: Which character in Coleridge's *Christabel* tells of being seized by five warriors and carried off on a white palfrey?
+a) Geraldine
+b) Christabel
+c) Christabel's mother
+d) The maid in Christabel's dream
+ANS: a
+EXP: Geraldine tells this story when Christabel finds her under the oak at midnight, and the poem makes us doubt it. Her trouble in crossing the threshold is one of several hints that she is an evil spirit.
+
+N: 26
+U: 3
+T: Hardy, The Return of the Native
+Q: Which novel by Hardy opens with a sombre description of Egdon Heath?
+a) *Jude the Obscure*
+b) *The Return of the Native*
+c) *Far from the Madding Crowd*
+d) *Under the Greenwood Tree*
+ANS: b
+EXP: The whole first chapter of the 1878 novel is given to the heath, which acts almost as a character. Eustacia Vye hates it, while Clym Yeobright comes home to it.
+
+N: 27
+U: 2
+T: Gower, Confessio Amantis
+Q: What is the metrical form of Gower's *Confessio Amantis*?
+a) Iambic pentameter
+b) Anapaestic trimeter
+c) Octosyllabic couplets
+d) Trochaic tetrameter
+ANS: c
+EXP: Gower uses smooth eight-syllable rhyming couplets, as Chaucer does in *The Book of the Duchess*. Iambic pentameter couplets are the metre of most of *The Canterbury Tales*.
+
+N: 28
+U: 2
+T: Pope, The Rape of the Lock
+Q: What happens to the lock of hair at the end of Pope's *The Rape of the Lock*?
+a) It is returned to its owner.
+b) It is preserved in a monument.
+c) It turns into a star.
+d) It is presented to the poet.
+ANS: c
+EXP: The lock rises to the heavens as a new star, seen only by the "quick, poetic eyes" of the Muse. Pope follows the classical story of Berenice's hair, which became a constellation.
+
+N: 29
+U: 5
+T: Figures of speech, antonomasia
+Q: "The Bard", "The Iron Lady" and "The King" are examples of which figure?
+a) Anacoluthon
+b) Aposiopesis
+c) Asyndeton
+d) Antonomasia
+ANS: d
+EXP: Antonomasia puts an epithet or title in place of a proper name, here Shakespeare, Margaret Thatcher and Elvis Presley. Aposiopesis is breaking off in mid-sentence, and asyndeton is leaving out conjunctions.
+
+N: 30
+U: 3
+T: Atwood, Alias Grace
+Q: Which novel by Margaret Atwood is a fictional account of the notorious murders of 1843 in Canada West?
+a) *The Blind Assassin*
+b) *Alias Grace*
+c) *Cat's Eye*
+d) *Oryx and Crake*
+ANS: b
+EXP: The servant Grace Marks was convicted for the killing of Thomas Kinnear, and his housekeeper Nancy Montgomery died with him. The 1996 novel leaves her guilt open.
+
+N: 31
+U: 2
+T: Yeats, Sailing to Byzantium
+Q: In which poem does Yeats turn away from the world of the senses towards "the artifice of eternity"?
+a) "Under Ben Bulben"
+b) "Among School Children"
+c) "Sailing to Byzantium"
+d) "After Long Silence"
+ANS: c
+EXP: The old speaker leaves the country of the young and wants to become a golden bird, a work of art outside nature. "Among School Children" also deals with age, but it ends with the image of the dancer and the dance.
+
+N: 32
+U: 3
+T: Melville, Moby-Dick
+Q: In *Moby-Dick*, which character leaps from a whaleboat, is left alone in the sea, and is insane by the time he is rescued?
+a) Pip
+b) Queequeg
+c) Starbuck
+d) Tashtego
+ANS: a
+EXP: Pip is the Black cabin boy whose madness makes him a kind of wise fool to Captain Ahab. Tashtego, a harpooner, also has a fall, but into the head of a sperm whale, and Queequeg saves him.
+
+N: 33
+U: 2
+T: Heaney, Widgeon
+Q: Which poem by Seamus Heaney is dedicated to the Irish poet Paul Muldoon?
+a) "The Loaning"
+b) "The Sandpit"
+c) "A Migration"
+d) "Widgeon"
+ANS: d
+EXP: "Widgeon" is a very short poem in *Station Island* (1984). A man plucking a shot duck blows through its voice box and makes the bird's cry, an image of one poet's voice passing through another.
+
+N: 34
+U: 3
+T: Golding, Lord of the Flies
+Q: Which character in William Golding's *Lord of the Flies* is put to death?
+a) Piggy
+b) Ralph
+c) Simon
+d) Jack
+ANS: a/c
+EXP: Roger levers a rock onto Piggy, which is a deliberate killing, while Simon is beaten to death by the frenzied boys, who take him for the beast. The source marks a and also accepts c. Ralph and Jack are both alive when the naval officer arrives.
+
+N: 35
+U: 2
+T: Chaucer, General Prologue
+Q: Which of Chaucer's pilgrims has a red face full of sores?
+a) The Summoner
+b) The Shipman
+c) The Yeoman
+d) The Reeve
+ANS: a
+EXP: The Summoner has a "fyr-reed cherubynnes face" with pimples that no ointment can cure, and children are afraid of him. His diseased skin mirrors his corrupt work for the church courts.
+
+N: 36
+U: 5
+T: Phonetics, tempo
+Q: What is the term for the pace of speech?
+a) Syllable
+b) Loudness
+c) Tempo
+d) Pitch
+ANS: c
+EXP: Tempo is the speed at which we speak. Together with pitch, loudness and rhythm it belongs to the prosodic or suprasegmental features of speech.
+
+N: 37
+U: 9
+T: Feminist criticism, titles and authors
+Q: Match the titles with their authors.
+| (a) *Sexual Politics* | (i) Mary Ellmann |
+| (b) *A Literature of Their Own* | (ii) Elaine Showalter |
+| (c) *Thinking About Women* | (iii) Hélène Cixous |
+| (d) *The Laugh of the Medusa* | (iv) Kate Millett |
+a) (a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)
+b) (a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)
+c) (a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)
+d) (a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)
+ANS: b
+EXP: Ellmann (1968) and Millett (1970) study images of women in writing by men, while Showalter (1977) turns to a tradition of women writers. Cixous's essay calls for *écriture féminine*, a writing of the female body.
+
+N: 38
+U: 2
+T: Tennyson, The Charge of the Light Brigade
+Q: Which historical event is behind Tennyson's "The Charge of the Light Brigade"?
+a) The Battle of Hastings
+b) The Wars of the Roses
+c) The Battle of Waterloo
+d) The Crimean War
+ANS: d
+EXP: The poem was written in 1854, soon after a mistaken order sent the cavalry against Russian guns at Balaclava. Tennyson wrote it as Poet Laureate after reading newspaper reports.
+
+N: 39
+U: 9
+T: Frye, Anatomy of Criticism
+Q: Which of these is NOT one of the four essays in Northrop Frye's *Anatomy of Criticism*?
+a) "Archetypal Criticism: Theory of Myths"
+b) "Typological Criticism: Theory of Types"
+c) "Historical Criticism: Theory of Modes"
+d) "Ethical Criticism: Theory of Symbols"
+ANS: b
+EXP: The four essays (1957) are Historical (Modes), Ethical (Symbols), Archetypal (Myths) and Rhetorical (Genres). The missing one here is "Rhetorical Criticism: Theory of Genres".
+
+N: 40
+U: 2
+T: Browning, Andrea del Sarto
+Q: With which painter does Andrea NOT compare himself in Browning's "Andrea del Sarto"?
+a) Michelangelo
+b) Leonardo da Vinci
+c) Rembrandt
+d) Raphael
+ANS: c
+EXP: Andrea, the "faultless painter", measures himself against "Rafael", "Agnolo" and "Leonard". Rembrandt was a Dutch painter born in 1606, long after Andrea's death.
+
+N: 41
+U: 3
+T: Swift (Jonathan), Gulliver's Travels
+Q: How does Gulliver refer to the explorer William Dampier?
+a) As his master
+b) As his brother
+c) As his cousin
+d) As his uncle
+ANS: c
+EXP: In the letter to his "cousin Sympson" printed before the *Travels*, Gulliver speaks of "my cousin Dampier" and his book *A Voyage round the World*. Swift is mocking the claims to truth made by popular travel books.
+
+N: 42
+U: 3
+T: Austen, Pride and Prejudice
+Q: Who is NOT a character in *Pride and Prejudice*?
+a) Mr Darcy
+b) Miss Bingley
+c) Miss Bates
+d) Mr Collins
+ANS: c
+EXP: Miss Bates is the talkative poor spinster of *Emma*, whom Emma insults on Box Hill. Her name looks close to "Miss Bingley" and "Bennet", which is the trap.
+
+N: 43
+U: 1
+T: Shakespeare, As You Like It
+Q: Which character speaks the lines that begin "All the world's a stage"?
+a) Jaques
+b) Celia
+c) Rosalind
+d) Touchstone
+ANS: a
+EXP: The melancholy Jaques describes the seven ages of man in Act II, Scene vii. Touchstone is the court fool, whose humour is witty and not melancholy.
+
+N: 44
+U: 2
+T: Marvell, To His Coy Mistress
+Q: Which two rivers are mentioned in Marvell's "To His Coy Mistress"?
+a) The Thames and the Rhine
+b) The Thames and the Ganges
+c) The Ganges and the Humber
+d) The Thames and the Humber
+ANS: c
+EXP: If there were time enough, the lady could look for rubies by the Ganges while the lover complained by the Humber. The Humber flows past Hull, Marvell's home town.
+
+N: 45
+U: 5
+T: Figures of speech, ploce
+Q: "The truth, the whole truth, and nothing but the truth" is an example of which figure of speech?
+a) Ploce
+b) Epizeuxis
+c) Plurisignation
+d) Diaeresis
+ANS: a
+EXP: Ploce repeats a word with other words in between. Epizeuxis repeats it with nothing in between, as in "Never, never, never", and that is the option to separate from it.
+
+N: 46
+U: 2
+T: Auden, In Memory of W. B. Yeats
+Q: Which image is NOT found in Auden's "In Memory of W. B. Yeats"?
+a) Mercury sinking in the mouth of the dying day
+b) Wolves running through evergreen forests
+c) Silence invading the suburbs
+d) Memory scattering like beads
+ANS: d
+EXP: The first part of the elegy sets the poet's death in a frozen landscape where nature carries on, with thermometers, wolves and suburbs. No beads appear in it, although "scattered among a hundred cities" makes the word "scattering" sound right.
+
+N: 47
+U: 2
+T: Crashaw, Steps to the Temple
+Q: Who wrote *Steps to the Temple*?
+a) John Donne
+b) Richard Crashaw
+c) George Herbert
+d) Henry Vaughan
+ANS: b
+EXP: Crashaw's title (1646) pays tribute to Herbert's *The Temple* (1633), so Herbert is the trap. Crashaw became a Roman Catholic, and his style is the most baroque of the metaphysicals.
+
+N: 48
+U: 3
+T: Angry Young Men, characters
+Q: Match the characters with the works of the Angry Young Men.
+| (a) Jim Dixon | (i) *Room at the Top* |
+| (b) Jimmy Porter | (ii) *Hurry on Down* |
+| (c) Joe Lampton | (iii) *Look Back in Anger* |
+| (d) Charles Lumley | (iv) *Lucky Jim* |
+a) (a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)
+b) (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)
+c) (a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)
+d) (a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)
+ANS: a
+EXP: The authors are Kingsley Amis (*Lucky Jim*), John Osborne (*Look Back in Anger*), John Braine (*Room at the Top*) and John Wain (*Hurry on Down*). Do not mix up the two Jims: Dixon is the young lecturer in Amis, Porter the rebel in Osborne's play.
+
+N: 49
+U: 2
+T: Wordsworth, The Prelude
+Q: Which two words complete Wordsworth's line about his childhood in *The Prelude*, Book I: "Fostered alike by ______ and by ______"?
+(a) nature
+(b) fear
+(c) imagination
+(d) beauty
+a) (a) and (c)
+b) (d) and (b)
+c) (d) and (c)
+d) (a) and (d)
+ANS: b
+EXP: "Fair seed-time had my soul, and I grew up / Fostered alike by beauty and by fear." The boat-stealing episode that follows is the best example of the teaching by fear.
+
+N: 50
+U: 3
+T: Ngũgĩ, Petals of Blood
+Q: From which poem by Derek Walcott does Ngũgĩ wa Thiong'o take the title of his novel *Petals of Blood*?
+a) "A Far Cry from Africa"
+b) "The Swamp"
+c) "Goats and Monkeys"
+d) "Midsummer"
+ANS: b
+EXP: Ngũgĩ quotes Walcott's "The Swamp" as an epigraph to the 1977 novel about corruption in independent Kenya. "A Far Cry from Africa" is the tempting choice because it deals with Kenya and the Mau Mau.

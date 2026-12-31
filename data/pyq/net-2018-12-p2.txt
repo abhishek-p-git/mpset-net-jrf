@@ -1,0 +1,856 @@
+# id: net-2018-12-p2
+# title: UGC NET English, December 2018
+# exam: UGC NET
+# cycle: December 2018
+# short: Dec 2018
+# paper: 2
+# held: December 2018, computer-based test (the source page gives no exact date or shift)
+# key: the site's own key as marked on EnglishFolio, built from cited sources; the page says no public copy of NTA's answer key for this session survives
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2018/
+# complete: no, 71 of 100; questions 72-100 left out because the source page could be read only as far as question 71
+# sort: 2018.12
+
+N: 1
+U: 4
+T: Renaissance prose, authors and works
+Q: Match the writers with their works.
+| A. George Puttenham | i. *Leviathan* |
+| B. Thomas Sprat | ii. *The Practice of Piety* |
+| C. Lewis Bayly | iii. *The Art of English Poesy* |
+| D. Thomas Hobbes | iv. *The History of the Royal Society* |
+a) A-iii, B-iv, C-i, D-ii
+b) A-iii, B-iv, C-ii, D-i
+c) A-iv, B-iii, C-ii, D-i
+d) A-iii, B-ii, C-iv, D-i
+ANS: b
+EXP: Puttenham wrote the Elizabethan poetics *The Arte of English Poesie* (1589), Bayly a best-selling Puritan devotional manual, Hobbes *Leviathan* (1651), and Sprat the *History of the Royal Society* (1667), which praises a plain prose style.
+
+N: 2
+U: 3
+T: Sealy, The Trotter-Nama
+Q: Allan Sealy's *The Trotter-Nama* is the chronicle of the Anglo-Indian Trotter family, told by the seventh Trotter. Who is this narrator?
+a) A forger of Indian miniatures
+b) An accountant in the Indian army
+c) A quack in the Indian outback
+d) A collector of rare manuscripts
+ANS: a
+EXP: Eugene, the Seventh Trotter, forges Indian miniature paintings, so the family history comes from a professional faker. That makes the 1988 novel a playful comment on how unreliable chronicles can be.
+
+N: 3
+U: 3
+T: Swift (Graham), Waterland
+Q: Which postmodern novel undercuts the truth claims of history writing with a narrator who says that "Reality is that nothing happens" and who calls history a fabrication and a diversion that hides reality?
+a) Michael Ondaatje's *The English Patient*
+b) A. S. Byatt's *Possession*
+c) John Fowles's *The French Lieutenant's Woman*
+d) Graham Swift's *Waterland*
+ANS: d
+EXP: The speaker is Tom Crick, the history teacher who narrates *Waterland* (1983) and tells his class stories instead of the syllabus. All four novels question history, but only this one has a teacher lecturing on what history is.
+
+N: 4
+U: 5
+T: Old English, plural forms
+Q: The *-en* plural in words such as *oxen*, *children* and *brethren* has survived from which source?
+a) An odd Middle English habit of pronouncing plurals
+b) The Anglo-Norman way of making plural nouns
+c) Middle English hymnals and chants in English parishes
+d) The Old English practice of making plural nouns
+ANS: d
+EXP: Old English weak nouns made their plural in *-an*, as in *oxa*, *oxan*, and this became *-en*. *Children* and *brethren* took the same ending later by analogy, while most nouns went over to *-s*.
+
+N: 5
+U: 8
+T: Pater, Style
+Q: Walter Pater described which kind of writing as "the special and opportune art of the modern world"?
+a) The lyric
+b) Comic drama
+c) Nonfiction prose
+d) The novel
+ANS: c/d
+EXP: In his essay "Style" (1888) Pater says this of "imaginative prose", which he thinks suits the variety and complexity of modern life better than verse. His phrase covers both artistic nonfiction and the novel, so the source marks c and also accepts d.
+
+N: 6
+U: 1
+T: Congreve, The Way of the World
+Q: Which of these statements about *The Way of the World* is true?
+a) It failed on the stage at first.
+b) Millamant and Mirabell fail to get the consent of Millamant's aunt.
+c) It was performed and published in 1702.
+d) A heroine pretends to love an older man.
+ANS: a
+EXP: Congreve's comedy was coolly received in 1700 and he wrote no more comedies of his own. Lady Wishfort does consent in the end, and it is Mirabell who had pretended to love her in order to hide his love for Millamant.
+
+N: 7
+U: 3
+T: Godwin, Caleb Williams
+Q: Which work had the alternative title *Things as They Are*?
+a) Mary Shelley's *Frankenstein*
+b) Walter Scott's *Waverley*
+c) William Godwin's *Caleb Williams*
+d) Horace Walpole's *The Castle of Otranto*
+ANS: c
+EXP: Godwin's 1794 novel appeared as *Things as They Are; or, The Adventures of Caleb Williams*, a title that points to its attack on class power and unjust law. Other subtitles to know are "The Modern Prometheus" (*Frankenstein*) and "'Tis Sixty Years Since" (*Waverley*).
+
+N: 8
+U: 1
+T: Marlowe, Doctor Faustus
+Q: In Marlowe's *Doctor Faustus*, which books does Valdes recommend to Faustus for conjuring?
+(i) The works of Bacon and Albanus
+(ii) The Hebrew Psalter and the New Testament
+(iii) The works of Ovid and Homer
+(iv) The works of Baxter and Horst
+a) (ii) and (iii)
+b) (i) and (iv)
+c) (i) and (ii)
+d) (i) and (iii)
+ANS: c
+EXP: Valdes tells Faustus to carry "wise Bacon's and Albanus' works, The Hebrew Psalter, and New Testament" to a solitary grove. Holy books were used in ritual magic because their sacred names were thought to have power over spirits.
+
+N: 9
+U: 2
+T: Hughes (Langston), Harlem
+Q: Which poem supplies the epigraph to Lorraine Hansberry's play *A Raisin in the Sun*?
+a) "The Big Sea"
+b) "I, Too, Sing America"
+c) "The Negro Speaks of Rivers"
+d) "Harlem (A Dream Deferred)"
+ANS: d
+EXP: The play's title comes from Langston Hughes's "Harlem", which asks whether a deferred dream dries up like a raisin in the sun. The other titles are also by Hughes, and *The Big Sea* is his autobiography, not a poem.
+
+N: 10
+U: 4
+T: Wycliffe and the Lollards
+Q: Followers of the fourteenth-century movement linked with preaching in the vernacular, an English translation of the New Testament and challenges to the authority of the clergy were called:
+a) Lollards
+b) Levellers
+c) Deists
+d) Agnostics
+ANS: a
+EXP: The Lollards followed John Wycliffe, whose circle produced the first complete English Bible in the 1380s. The Levellers belong to the 1640s, Deists to the seventeenth and eighteenth centuries, and "agnostic" is T. H. Huxley's Victorian coinage.
+
+N: 11
+U: 9
+T: Iser, implied reader
+Q: What is an "implied reader"?
+a) A reader who has all the predispositions a literary work needs in order to have its effect
+b) The ideal audience that the author had in mind
+c) An ideal reader approached over time by generations of actual readers
+d) An ideal "average" reader who comes to the work without preconceptions
+ANS: a
+EXP: Wolfgang Iser defines the implied reader as a role built into the text itself, the set of predispositions the work needs in order to work. It is not a real person or the audience the author imagined, which is why option b is wrong.
+
+N: 12
+U: 2
+T: Larkin, A Study of Reading Habits
+Q: Which poet ends a poem with the claim that "Books are a load of crap"?
+a) Philip Larkin
+b) Craig Raine
+c) Thom Gunn
+d) Ted Hughes
+ANS: a
+EXP: This is the close of Larkin's "A Study of Reading Habits" from *The Whitsun Weddings* (1964). The voice is a disappointed reader of escapist fiction, not the librarian poet himself.
+
+N: 13
+U: 2
+T: Clare, peasant poet
+Q: Which of these writers exemplified the figure of the "peasant poet"?
+(i) John Clare
+(ii) John Keats
+(iii) William Cobbett
+(iv) Robert Burns
+a) (i) and (ii)
+b) (iii) and (iv)
+c) (i) and (iv)
+d) (ii) and (iii)
+ANS: c
+EXP: Clare was marketed as the "Northamptonshire Peasant Poet" and Burns was hailed as the "Heaven-taught ploughman". Keats was a Londoner trained in medicine, and Cobbett is known for prose such as *Rural Rides*.
+
+N: 14
+U: 4
+T: Prince (Mary), slave narrative
+Q: Name the author and title of the first narrative of the life of a Black enslaved woman to be published in England, in 1831, a book that influenced the British abolition movement.
+a) Harriet Jacobs, *Incidents in the Life of a Slave Girl*
+b) Mattie Jane Jackson, *The Story of Mattie J. Jackson*
+c) Mary Prince, *The History of Mary Prince*
+d) Elizabeth, *Memoir of Old Elizabeth, a Coloured Woman*
+ANS: c
+EXP: *The History of Mary Prince* (1831) was dictated by a woman born into slavery in Bermuda and published through the Anti-Slavery Society's circle. Jacobs's better-known book is American and appeared in 1861.
+
+N: 15
+U: 2
+T: Chaucer, iambic pentameter
+Q: Fill in the blank: ______ is a flexible five-foot line that Chaucer introduced into English in the fourteenth century and that later became the commonest line in English poetry.
+a) Iambic
+b) Pentameter
+c) Trochaic
+d) Hexameter
+ANS: b
+EXP: "Penta" means five, so a five-foot line is a pentameter. "Iambic" and "trochaic" name the kind of foot, not the number of feet, and a hexameter has six.
+
+N: 16
+U: 2
+T: Spender, The Pylons
+Q: Which poet of the Auden generation, briefly a member of the Communist Party, wrote "The Pylons", the poem that gave the "Pylon Poets" their name?
+a) Stephen Spender
+b) Cecil Day Lewis
+c) Louis MacNeice
+d) Christopher Isherwood
+ANS: a
+EXP: Spender's "The Pylons" (1933) gave a nickname to the 1930s poets who used industrial and technological images. Day Lewis was also a Party member for a time, but the poem is Spender's.
+
+N: 17
+U: 2
+T: Milton, Lycidas
+Q: Who are the Amaryllis and Neaera mentioned in Milton's "Lycidas"?
+a) Amaryllis is a shepherdess in Shakespeare's romantic comedies, and Neaera is a minor character in *Love's Labour's Lost*.
+b) Both were at one time lovers of Lycidas, the dead shepherd.
+c) They were goddesses of love and war in Greek pastoral poetry.
+d) Amaryllis is a shepherdess of ancient pastoral poetry, notably Virgil's *Eclogues*, and Neaera is a nymph who also appears in the *Eclogues*.
+ANS: d
+EXP: Both names are stock names from classical pastoral. Milton uses them for the easy pleasures ("To sport with Amaryllis in the shade") that a poet gives up for hard study and uncertain fame.
+
+N: 18
+U: 3
+T: Burney, Evelina
+Q: How was *Evelina* published in 1778?
+a) Posthumously
+b) Under a pseudonym
+c) Under the name Fanny Burney
+d) Anonymously
+ANS: d
+EXP: Burney brought out *Evelina* with no name on it and kept the secret even from her father at first. Anonymous means that no name is given, while a pseudonym is a false name.
+
+N: 19
+U: 2
+T: Scottish Chaucerians
+Q: Which of these poets are called the "Scottish Chaucerians"?
+(i) Thomas Hoccleve
+(ii) Robert Henryson
+(iii) John Lydgate
+(iv) William Dunbar
+a) (iii) and (iv)
+b) (i) and (ii)
+c) (ii) and (iii)
+d) (ii) and (iv)
+ANS: d
+EXP: Henryson (*The Testament of Cresseid*) and Dunbar (*The Thrissil and the Rois*) are the main Scottish Chaucerians, along with James I and Gavin Douglas. Hoccleve and Lydgate are the English followers of Chaucer.
+
+N: 20
+U: 3
+T: Kafka, The Castle
+Q: To which count does the castle that K. tries in vain to reach belong in Kafka's *The Castle*?
+a) Count Aloofwest
+b) Count Strangewest
+c) Count Westwest
+d) Count Eastwest
+ANS: c
+EXP: The castle is Count Westwest's, a name mentioned at the start and then almost forgotten. The doubled "west" is often read as a hint of sunset and decline.
+
+N: 21
+U: 2
+T: Coleridge, Dejection: An Ode
+Q: From which ballad is the epigraph of Coleridge's "Dejection: An Ode" taken?
+a) "The Ballad of Sir Patrick Spence"
+b) "The Ballad of the Goodly Fere"
+c) "The Ballad of the Gibbet"
+d) "La Belle Dame sans Merci"
+ANS: a
+EXP: The epigraph is the stanza that begins "Late, late yestreen I saw the new Moon", in which the moon's shape warns of a storm. The "Goodly Fere" and "Gibbet" ballads are by Ezra Pound, and the last title is by Keats.
+
+N: 22
+U: 2
+T: Fireside poets
+Q: Which group names the Fireside poets of the United States?
+a) Amy Lowell, Emily Dickinson, Phillis Wheatley
+b) William Cullen Bryant, H. W. Longfellow, Oliver Wendell Holmes
+c) Marianne Moore, Elizabeth Bishop, Anne Seaton
+d) T. S. Eliot, Wallace Stevens, William Carlos Williams
+ANS: b
+EXP: The Fireside (or Schoolroom) poets were popular nineteenth-century New Englanders whose regular verse was read aloud at home: Bryant, Longfellow, Holmes, Whittier and James Russell Lowell. Amy Lowell is an Imagist and should not be confused with J. R. Lowell.
+
+N: 23
+U: 3
+T: Nashe, The Unfortunate Traveller
+Q: Who is the narrator of Thomas Nashe's *The Unfortunate Traveller*?
+a) Philip Foxe, an English highwayman
+b) Ben Lyte, a coarse Papist
+c) Jack Wilton, an English page
+d) Peter Marston, a sworn Calvinist
+ANS: c
+EXP: The full title is *The Unfortunate Traveller; or, The Life of Jack Wilton* (1594). Jack is a page in the time of Henry VIII whose tricks and travels in Europe make the book an early English picaresque narrative.
+
+N: 24
+U: 1
+T: Wilde, The Importance of Being Earnest
+Q: From which play by Oscar Wilde does this advice come: "The chapter on the Fall of the Rupee you may omit. It is somewhat too sensational"?
+a) *Lady Windermere's Fan*
+b) *An Ideal Husband*
+c) *The Importance of Being Earnest*
+d) *A Woman of No Importance*
+ANS: c
+EXP: Miss Prism says it to Cecily in Act II when she leaves her to read political economy. The joke turns a dull currency question into something improper for a young girl.
+
+N: 25
+U: 9
+T: New Historicism
+Q: Which of these would not be used to describe a form of New Historicist criticism?
+a) Cultural materialism
+b) Archaeology of social constructs
+c) Genealogy of patriarchal discourse
+d) Post-structural recovery of authorial intent
+ANS: d
+EXP: New Historicism borrows archaeology and genealogy from Foucault and has a British relative in cultural materialism. Recovering the author's intention is not its aim, and "post-structural recovery of authorial intent" contradicts itself.
+
+N: 26
+U: 2
+T: Lorca, Lament for Ignacio Sánchez Mejías
+Q: Who was the man mourned in Federico García Lorca's elegy "Lament for Ignacio Sánchez Mejías"?
+a) A popular matador and writer
+b) A spy who helped revolutionaries in the Spanish Civil War
+c) A popular priest and poet
+d) A revolutionary associated with Che Guevara
+ANS: a
+EXP: Sánchez Mejías was a famous bullfighter, a playwright and a friend of Lorca's circle, and he died after being gored in August 1934. The date rules out the Civil War, which began in 1936.
+
+N: 27
+U: 4
+T: Slave narratives, amanuensis
+Q: What name is given to the people who wrote down early African-American narratives as the authors dictated them?
+a) Translators
+b) Slave-drivers
+c) Abolitionists
+d) Amanuenses
+ANS: d
+EXP: An amanuensis is a person who writes from dictation. Many of these scribes were abolitionists, but that word names their politics and not their task.
+
+N: 28
+U: 2
+T: Chaucer, The Canterbury Tales
+Q: Which statement names a "less noticed and acknowledged" distinction of *The Canterbury Tales*?
+a) It holds that poetry cannot be separated from knowledge, because poetry is itself an object of knowledge.
+b) It introduces *auctor*, one who originates or gives increase, as the best description of Chaucer.
+c) It joins the domestic with the divine, the baker's loaf with the bread of life.
+d) It celebrates the diversity of England instead of exposing its divisions.
+ANS: x
+EXP: The source gives no answer and does not score this question, because the four critical judgements could not be traced to any published study of Chaucer. For revision, remember that the *Tales* are usually praised for their range of social types, genres and voices.
+
+N: 29
+U: 6
+T: Butler English
+Q: Which is the most accurate description of Butler English?
+a) A pidgin called "Kitchen English" spoken by South Asians in Europe
+b) A minimal pidgin that arose in the Madras Presidency in colonial times
+c) A dialect spoken by the descendants of Anglo-Indians
+d) Any ungrammatical variety used by menials in Commonwealth countries
+ANS: b
+EXP: Butler English grew up between British employers and their servants in the Madras Presidency. It is a reduced occupational pidgin with few verb endings, not a full dialect of a community.
+
+N: 30
+U: 3
+T: Kazantzakis, Buddha
+Q: By what title do we now know the work that Nikos Kazantzakis was writing in 1941 under the name *Yangtze*?
+a) *Brobdingnag*
+b) *Zoroaster*
+c) *Buddha*
+d) *Zorba*
+ANS: c
+EXP: The project called *Yangtze* became his long play *Buddha*, set in China beside the flooding river. *Zorba the Greek* is a separate novel from the same decade and is the tempting wrong choice.
+
+N: 31
+U: 2
+T: Kipling, The White Man's Burden
+Q: In a passage about the white man's civilising mission, the phrase "silent, sullen peoples" alludes to which work?
+a) Rudyard Kipling's "The White Man's Burden"
+b) Flora Annie Steel's "The Garden of Fidelity"
+c) J. R. Ackerley's *Hindoo Holiday*
+d) Maud Diver's *The Englishwoman in India*
+ANS: a
+EXP: Kipling's 1899 poem urges the United States to take up empire in the Philippines and says that "the silent, sullen peoples" will weigh the colonisers and their gods. The other three titles are prose about British life in India.
+
+N: 32
+U: 3
+T: Dickens, The Old Curiosity Shop
+Q: Which Dickens character is a black-eyed dwarf whose few discoloured fangs give him "the aspect of a panting dog"?
+a) Daniel Quilp in *The Old Curiosity Shop*
+b) Mr Krook in *Bleak House*
+c) Mulberry Hawk in *Nicholas Nickleby*
+d) Rigaud in *Little Dorrit*
+ANS: a
+EXP: Quilp is the grotesque dwarf and moneylender who persecutes Little Nell and her grandfather. Krook is the rag-and-bottle dealer who dies by spontaneous combustion.
+
+N: 33
+U: 4
+T: Kureishi, Loose Tongues
+Q: In "Loose Tongues" Hanif Kureishi says that we cannot calculate the final effect of our words, while silence is predictable. Which statements agree with his view?
+(i) Speaking or writing always carries some risk.
+(ii) It is better to avoid words than to risk being misunderstood.
+(iii) Words are predictable and always open to misreading.
+(iv) Unpredictability is the strength of words.
+a) (ii) and (iii)
+b) (i) and (iii)
+c) (i) and (iv)
+d) (ii) and (iv)
+ANS: c
+EXP: If the effect of words cannot be known in advance, speech is a risk (i), and that openness is also its power (iv). Statement (iii) fails on its first half, because Kureishi calls silence, not words, predictable.
+
+N: 34
+U: 1
+T: Wesker, trilogy
+Q: Which two plays by Arnold Wesker open with a character doing the washing-up at a kitchen sink?
+(i) *The Kitchen*
+(ii) *Chicken Soup with Barley*
+(iii) *Roots*
+(iv) *Menace*
+a) (ii) and (iv)
+b) (i) and (iv)
+c) (ii) and (iii)
+d) (i) and (ii)
+ANS: c
+EXP: *Chicken Soup with Barley* opens with Sarah Kahn washing up and *Roots* with Jenny Beales at her sink, which is "kitchen sink" drama in the literal sense. *The Kitchen* is set in a busy restaurant, so its title is a trap.
+
+N: 35
+U: 9
+T: Barthes, The Death of the Author
+Q: Which essay argues that a text is a multidimensional space of many writings and does not release the single message of an "Author-God"?
+a) Roland Barthes, "The Death of the Author"
+b) Mikhail Bakhtin, "Discourse in the Novel"
+c) Michel Foucault, "What Is an Author?"
+d) T. S. Eliot, "Tradition and the Individual Talent"
+ANS: a
+EXP: Barthes says a text is a tissue of quotations and that refusing to fix one ultimate meaning frees the reader. Foucault's essay, a kind of reply, studies the "author function" instead.
+
+N: 36
+U: 1
+T: Shakespeare, Macbeth
+Q: Choose the words that fill the blanks in order:
+Tomorrow, and tomorrow, and tomorrow,
+______ in this petty pace from day to day,
+To the last ______ of recorded time;
+...
+Life's but a walking shadow, a poor player
+That ______ and frets his hour upon the stage,
+And then is ______ no more.
+a) creeps, moment, struts, seen
+b) moves, syllable, frowns, heard
+c) walks, breath, creeps, shown
+d) creeps, syllable, struts, heard
+ANS: d
+EXP: Macbeth speaks these lines in Act V, Scene v, on hearing of Lady Macbeth's death. "Syllable" and "heard" fit the speech's run of images of words and sound, which ends in "a tale told by an idiot".
+
+N: 37
+U: 7
+T: Gender studies, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): Gender studies does not see an urgent need to help students avoid the racism, ethnocentrism, cultural relativism and ignorance that come from using "culture" as an explanation.
+Reason (R): Women's rights, gender roles, sexuality and family duties are central to the supposed clash between the West and Islam.
+a) R does not follow logically from A.
+b) A is only partly addressed in R.
+c) R is A and vice versa.
+d) A and R are most logically related.
+ANS: a
+EXP: If gender is at the centre of the "clash of civilisations" debate, that is a reason for gender studies to feel the need urgently, not to ignore it. R therefore cannot support the negative claim in A. The source page marks its answer to this question as uncertain.
+
+N: 38
+U: 3
+T: More (Thomas), Utopia
+Q: According to Book II of Thomas More's *Utopia*, why are few mistakes made in choosing a marriage partner?
+a) A long courtship comes before the wedding.
+b) The family gods are invoked before the wedding.
+c) A community gathering endorsed by the elders announces the plans.
+d) The future husband and wife see each other naked before they agree.
+ANS: d
+EXP: The Utopians find it absurd to examine a horse carefully before buying it and yet marry after seeing only a face. So a respected older person shows each partner naked to the other.
+
+N: 39
+U: 3
+T: Calvino, The Castle of Crossed Destinies
+Q: Which work by Italo Calvino uses tarot cards to retell the stories of Oedipus, Faust, Hamlet, Macbeth and King Lear?
+a) *The Castle of Crossed Destinies*
+b) *The Path to the Nest of Spiders*
+c) *Invisible Cities*
+d) *Our Ancestors*
+ANS: a
+EXP: Travellers who have lost their speech tell their tales by laying out tarot cards, so the same images yield many stories. *Invisible Cities* is also a pattern-based book, but there Marco Polo describes cities to Kublai Khan.
+
+N: 40
+U: 2
+T: Johnson, The Vanity of Human Wishes
+Q: Samuel Johnson's *London* and *The Vanity of Human Wishes* are imitations of which poet?
+a) Horace
+b) Tasso
+c) Juvenal
+d) Homer
+ANS: c
+EXP: *London* (1738) imitates Juvenal's Third Satire and *The Vanity of Human Wishes* (1749) his Tenth. Horace is the model for Pope's milder *Imitations*, so remember Pope with Horace and Johnson with Juvenal.
+
+N: 41
+U: 4
+T: Victorian age, social legislation
+Q: Which of these was not passed during the Victorian era?
+a) The Married Women's Property Rights Act
+b) The Custody Act
+c) The Women's Suffrage Act
+d) A series of Factory Acts
+ANS: c
+EXP: British women got the parliamentary vote only in 1918, and on equal terms with men in 1928. The Custody of Infants Act (1839), the Married Women's Property Acts (1870, 1882) and many Factory Acts all fall within Victoria's reign (1837-1901).
+
+N: 42
+U: 8
+T: Johnson, Life of Cowley
+Q: In the passage from his "Life of Cowley" on the metaphysical poets, Johnson discusses how the force of a metaphor is lost. What does he actually find fault with?
+a) The mind's tendency to turn to the original sense and not the secondary one
+b) The force of metaphor, which blunts description
+c) The metaphysical insistence on the particular over the general
+d) The poets' tendency to saunter away
+ANS: c
+EXP: Johnson says these poets chase a thought into its smallest details and so lose "the grandeur of generality". The mind turning back to the original sense (option a) is a result of this fault, not the fault itself.
+
+N: 43
+U: 2
+T: Keats, odes
+Q: Match the odes with their opening lines.
+| A. "Ode to Psyche" | i. "My heart aches, and a drowsy numbness pains" |
+| B. "Ode on a Grecian Urn" | ii. "No, no, go not to Lethe" |
+| C. "Ode to a Nightingale" | iii. "Thou still unravish'd bride of quietness" |
+| D. "Ode on Melancholy" | iv. "O Goddess! hear these tuneless numbers" |
+a) A-iii, B-iv, C-ii, D-i
+b) A-i, B-iii, C-ii, D-iv
+c) A-iv, B-iii, C-i, D-ii
+d) A-iv, B-i, C-iii, D-ii
+ANS: c
+EXP: The goddess addressed is Psyche, the "unravish'd bride" is the urn, the aching heart listens to the nightingale, and the warning against Lethe opens the ode on melancholy. All four belong to the spring of 1819.
+
+N: 44
+U: 8
+T: Plato, Republic
+Q: Why did Plato banish the poet from his ideal state?
+a) The poet represents sensory appearances and misses the transcendent reality behind them.
+b) Poetry is concerned with form and neglects content.
+c) Poetry artificially separates form from content.
+d) Art cannot copy reality perfectly, and its proper aim is to change reality.
+ANS: a
+EXP: In *Republic* X the poet copies things that are themselves copies of the Forms, so his work stands at a third remove from truth. Plato adds a moral charge, that poetry feeds the emotions which reason should rule.
+
+N: 45
+U: 8
+T: Abrams, mimetic theory
+Q: Which reading of "Beauty is truth, truth beauty" best represents the mimetic view of art?
+a) The line is ironic, since art builds an aesthetic reality of its own.
+b) A work is beautiful so far as it represents its subject accurately, with true characters and vivid description.
+c) The order that an author imposes on chaotic experience is the only truth.
+d) The artist should pick out only the beautiful or sublime parts of reality as subjects.
+ANS: b
+EXP: Mimetic theories judge a work by how truly it reflects the world, the "mirror" of M. H. Abrams's *The Mirror and the Lamp*. Option a is an objective view and option c an expressive one.
+
+N: 46
+U: 2
+T: Dickinson, After great pain
+Q: What comes "After great pain" in Emily Dickinson's poem?
+a) A formal feeling
+b) A concrete simplicity
+c) The letting go
+d) Substantial light
+ANS: a
+EXP: The poem begins "After great pain, a formal feeling comes" and describes numbness after a shock. "The letting go" is a trap, because it is the poem's last phrase, the final stage of a person freezing.
+
+N: 47
+U: 5
+T: Figures of speech, metonymy
+Q: A passage about a bookshop mentions "a few Chaucers, a few Shakespeares". What is peculiar about this plural use of poets' names?
+a) It is a synecdochic use in which the names stand for the poets' works.
+b) It usually refers to the poets' biographies.
+c) It is an unusual, awkward metaphor that is no longer in use.
+d) It is a standard way of referring to several texts by one author.
+ANS: a/d
+EXP: The name of the author stands for copies of the books, so option a names the figure and option d describes the ordinary usage. The source marks a and also accepts d. Check: standard handbooks give "author for work" as an example of metonymy, not synecdoche.
+
+N: 48
+U: 2
+T: Plath, Lady Lazarus
+Q: At the end of Sylvia Plath's "Lady Lazarus" the speaker rises "out of the ash" with red hair. What does this image evoke?
+a) A fairy-tale girl in the woods
+b) The resurrection of Christ
+c) The myth of the phoenix
+d) The legend of the Lady of the Lake
+ANS: c
+EXP: The phoenix burns and is reborn from its own ashes, and the red hair suggests its fiery feathers. The title recalls Lazarus, whom Christ raised, but ash and fire point to the bird.
+
+N: 49
+U: 8
+T: Arnold, The Function of Criticism
+Q: In "The Function of Criticism at the Present Time" (1864), what did Matthew Arnold say about creative power and critical power?
+a) Creative power ranks higher than critical power.
+b) Critical power ranks higher than creative power.
+c) The two cannot be compared.
+d) The two rank equally.
+ANS: a
+EXP: Arnold grants that the critical power is of lower rank than the creative. His point is that criticism still matters, because it supplies the current of fresh ideas that great creative ages need.
+
+N: 50
+U: 3
+T: Gothic novel
+Q: Which of these novels owes nothing to the Gothic genre?
+a) Tobias Smollett's *Roderick Random*
+b) William Beckford's *Vathek*
+c) Ann Radcliffe's *The Italian*
+d) M. G. Lewis's *The Monk*
+ANS: a
+EXP: *Roderick Random* (1748) is a picaresque novel written before Walpole began the Gothic with *The Castle of Otranto* (1764). The other three are standard Gothic titles of the 1780s and 1790s.
+
+N: 51
+U: 8
+T: Horace, Ars Poetica
+Q: Which ancient writer said that poetry should both instruct and delight?
+a) Plotinus
+b) Longinus
+c) Aristotle
+d) Horace
+ANS: d
+EXP: The formula comes from Horace's *Ars Poetica*, which praises the poet who mixes the useful with the sweet (*utile dulci*). Aristotle is linked with mimesis and catharsis, and Longinus with the sublime.
+
+N: 52
+U: 1
+T: Shakespeare, Henry IV, Part 1
+Q: Which Shakespearean character asks "What is honour? A word" and concludes that "Honour is a mere scutcheon"?
+a) Hotspur in *King Henry IV, Part I*
+b) Claudius in *Hamlet*
+c) Hamlet in *Hamlet*
+d) Falstaff in *King Henry IV, Part I*
+ANS: d
+EXP: This is Falstaff's "catechism" before the battle of Shrewsbury (V.i), which reduces honour to empty air. Hotspur stands for the opposite view, since he would risk everything for honour.
+
+N: 53
+U: 5
+T: Lexical semantics, key terms
+Q: Match the concepts with their definitions.
+| A. Collocation | i. A one-to-many semantic relationship |
+| B. Corpus | ii. A grid used in lexical analysis |
+| C. Hyponymy | iii. A combination of two lexical items in a grammatical pattern |
+| D. Matrix | iv. A large body of texts |
+a) A-i, B-iii, C-iv, D-ii
+b) A-iii, B-i, C-ii, D-iv
+c) A-iv, B-ii, C-iii, D-i
+d) A-iii, B-iv, C-i, D-ii
+ANS: d
+EXP: Collocation is the habit of words keeping company ("heavy rain"), a corpus is a body of texts, and hyponymy links one general word to many specific ones (flower: rose, lily). A matrix is a grid that sets words against their features.
+
+N: 54
+U: 2
+T: Yeats, Sailing to Byzantium
+Q: Yeats writes of an old man:
+A tattered coat upon a stick, unless
+Soul clap its hands and sing, and louder sing
+For every tatter in its mortal dress
+Fill in the blanks: here the aged man is the ______ and the tattered coat, or "mortal dress", is the ______.
+a) point, counterpoint
+b) vehicle, tenor
+c) tenor, vehicle
+d) analogy, analogue
+ANS: c
+EXP: In I. A. Richards's terms the tenor is the subject spoken about (the old man) and the vehicle is the image that carries it (the coat on a stick). Option b simply reverses the two.
+
+N: 55
+U: 2
+T: Collins (William), ode on Thomson
+Q: William Collins mourned a fellow poet in an ode that begins "In yonder grave a Druid lies". Whom did he mourn?
+a) James Thomson
+b) Thomas Gray
+c) William Cowper
+d) Alexander Pope
+ANS: a
+EXP: The poem is the "Ode Occasioned by the Death of Mr Thomson" (1749). Thomson, the poet of *The Seasons*, is called a Druid because he was seen as a priest of nature; Gray and Cowper both outlived Collins.
+
+N: 56
+U: 4
+T: Swift (Jonathan), Journal to Stella
+Q: Jonathan Swift came to London in 1710 and recorded his reactions to the new Tory ministry in the *Journal to Stella*, a series of letters addressed to:
+(i) Hester Vanhomrigh
+(ii) Esther Johnson
+(iii) Rebecca Dingley
+(iv) Lady Mary Montagu
+a) (i) and (ii)
+b) (iii) and (iv)
+c) (ii) and (iii)
+d) (ii) and (iv)
+ANS: c
+EXP: Stella is Esther Johnson, and Swift wrote jointly to her and her companion Rebecca Dingley in Dublin. Hester Vanhomrigh is "Vanessa" of *Cadenus and Vanessa*, the usual confusion.
+
+N: 57
+U: 9
+T: Literary theory, terms and theorists
+Q: Match the term with the theorist.
+| A. Negritude | i. Alice Walker |
+| B. Womanism | ii. Jürgen Habermas |
+| C. Interpellation | iii. Aimé Césaire |
+| D. Public sphere | iv. Louis Althusser |
+a) A-ii, B-i, C-iv, D-iii
+b) A-iii, B-ii, C-iv, D-i
+c) A-i, B-ii, C-iv, D-iii
+d) A-iii, B-i, C-iv, D-ii
+ANS: d
+EXP: Césaire developed Negritude with Senghor and Damas, and Walker coined "womanist" for Black feminism. Althusser's interpellation is ideology "hailing" us as subjects, and Habermas traced the public sphere to eighteenth-century coffee houses and journals.
+
+N: 58
+U: 3
+T: Greene, The Human Factor
+Q: In which Graham Greene novel does a double agent use classic fiction to encode secret information? The return of *Clarissa Harlowe* to the bookcase is the first clue, and he later uses *War and Peace* and *The Way We Live Now*.
+a) *Our Man in Havana*
+b) *The Human Factor*
+c) *The Confidential Agent*
+d) *The Man Within*
+ANS: b
+EXP: Maurice Castle of the British secret service passes information to the Soviets out of gratitude for help given to his wife, in *The Human Factor* (1978). *Our Man in Havana* also has a book code (Lamb's *Tales from Shakespeare*), but its agent invents his reports.
+
+N: 59
+U: 8
+T: De Quincey, On the Knocking at the Gate
+Q: The Romantic period produced a good deal of dramatic criticism. Who wrote "On the Knocking at the Gate in *Macbeth*"?
+a) Thomas De Quincey
+b) William Hazlitt
+c) Edmund Kean
+d) William Charles Macready
+ANS: a
+EXP: De Quincey's essay (1823) argues that the knocking marks the return of ordinary human life after the murder. Hazlitt wrote *Characters of Shakespear's Plays*; Kean and Macready were actors.
+
+N: 60
+U: 8
+T: Jeffrey (Francis), on the Lake poets
+Q: Who saw Wordsworth, Southey and Coleridge as a "sect of poets" who were "dissenters from the established systems in poetry and criticism" and who made up "the most formidable conspiracy" against sound judgement?
+a) Ralph Vaughan
+b) Francis Jeffrey
+c) Francisco Franco
+d) Henry Vaughan
+ANS: b
+EXP: Jeffrey attacked the group in the first number of the *Edinburgh Review* (1802) while reviewing Southey's *Thalaba*. He later opened his review of Wordsworth's *The Excursion* with "This will never do".
+
+N: 61
+U: 1
+T: Restoration comedy, characters
+Q: Match the characters with the plays.
+| A. Dorimant | i. *The Plain Dealer* |
+| B. Lady Fidget | ii. *The Man of Mode* |
+| C. Malevole | iii. *The Country Wife* |
+| D. Vernish | iv. *The Malcontent* |
+a) A-ii, B-iv, C-iii, D-i
+b) A-iv, B-i, C-iii, D-ii
+c) A-ii, B-iii, C-iv, D-i
+d) A-iv, B-iii, C-i, D-ii
+ANS: c
+EXP: Dorimant is the rake of Etherege's *The Man of Mode*, while Lady Fidget and Vernish come from two plays by Wycherley. Malevole is the disguised duke of Marston's Jacobean play *The Malcontent*, and his name echoes the title.
+
+N: 62
+U: 1
+T: Osborne, Look Back in Anger
+Q: In which play does a character suggest a little game of pretending that "we're human beings" and that we are actually alive?
+a) John Osborne's *Look Back in Anger*
+b) Harold Pinter's *The Birthday Party*
+c) Samuel Beckett's *Waiting for Godot*
+d) Agatha Christie's *The Mousetrap*
+ANS: a
+EXP: Jimmy Porter says this in Act I, attacking the dull Sunday calm around him. Beckett's tramps also invent games to pass the time, which makes option c tempting, but the angry sarcasm is Jimmy's.
+
+N: 63
+U: 3
+T: Dickens, Nicholas Nickleby
+Q: *Nicholas Nickleby* established Dickens as the leading novelist of his time. Which painter, at the celebration of its completion, said that there had been nothing comparable since the days of Samuel Richardson?
+a) Leonard Woolf
+b) Ernest Dawson
+c) David Wilkie
+d) John Cruickshank
+ANS: c
+EXP: Sir David Wilkie, the Scottish painter, spoke at the dinner of October 1839 and compared the excitement over each monthly number to the response to Richardson's novels. "John Cruickshank" is a distractor for Dickens's illustrator George Cruikshank.
+
+P: (Passage summarised in our own words.) In his Introduction to Rabindranath Tagore's *Gitanjali* (1912), W. B. Yeats says that he has read the manuscript for days in trains, buses and restaurants, and has often closed it so that strangers would not see how it moved him. The poems show "a world I have dreamed of all my life long". They are the work of a supreme culture, yet they seem to grow from the common soil like the grass and the rushes. A tradition in which poetry and religion are one has gathered feeling and metaphor from learned and unlearned people and "carried back again to the multitude" the thought of the scholar. If this common mind is not broken, something of the verses will reach even the beggar on the roads.
+
+N: 64
+U: 4
+T: Yeats, Introduction to Gitanjali
+Q: In this passage Yeats praises Indian culture mainly because it:
+a) has been flexible enough to survive a transition into the modern world.
+b) embodies values, and gives rise to art, that people of all classes can share.
+c) shows a marvellous eclecticism in drawing on many different cultures.
+d) is accessible to Westerners although it is rooted in a different religious tradition.
+ANS: b
+EXP: The key idea is the exchange between "learned and unlearned", scholar and beggar, which gives one common mind to the whole people. Yeats is moved as a Westerner, but that is his starting point and not the reason for his praise.
+P: end
+
+N: 65
+U: 3
+T: Fielding, Tom Jones
+Q: While he is growing up on Squire Allworthy's estate, Tom gets one of these characters into trouble. Which one?
+a) Nightingale
+b) Partridge
+c) Black George
+d) Blifil
+ANS: c
+EXP: Tom and the gamekeeper Black George follow a partridge onto a neighbour's land, and George loses his post when the truth comes out. Nightingale appears only in the London chapters, and Blifil is the one who makes trouble for Tom.
+
+N: 66
+U: 8
+T: Richards, Practical Criticism
+Q: In *Practical Criticism* I. A. Richards says that the "total meaning" of an utterance is a blend of four kinds of meaning. Which are they?
+a) Sound, Sense, Tone and Matter
+b) Sense, Feeling, Tone and Intention
+c) Sense, Feeling, Tone and Matter
+d) Image, Feeling, Tone and Intention
+ANS: b
+EXP: Sense is what is said, feeling the attitude to the subject, tone the attitude to the listener, and intention the speaker's aim. "Matter" in option c is the false item.
+
+N: 67
+U: 3
+T: Scott, Quentin Durward
+Q: Which novel by Walter Scott is set in France in the fifteenth century?
+a) *Redgauntlet*
+b) *Ivanhoe*
+c) *The Antiquary*
+d) *Quentin Durward*
+ANS: d
+EXP: *Quentin Durward* (1823) follows a Scottish archer in the service of Louis XI; the paper prints only "Quentin". *Ivanhoe* is set in twelfth-century England, and the other two in eighteenth-century Scotland and the Borders.
+
+N: 68
+U: 3
+T: Malouf, Ransom
+Q: David Malouf's novel *Ransom* is based on:
+a) an episode in the Trojan War
+b) a war memoir by Edmund Blunden
+c) a war poem by Yevgeny Yevtushenko
+d) an episode in the *Mahabharata*
+ANS: a
+EXP: *Ransom* (2009) retells the end of the *Iliad*, where King Priam goes to Achilles to buy back the body of his son Hector. The title names that payment.
+
+N: 69
+U: 3
+T: African fiction, authors and works
+Q: Match the author with the title.
+| A. Alan Paton | i. *Open City* |
+| B. Ngũgĩ wa Thiong'o | ii. *Cry, the Beloved Country* |
+| C. Teju Cole | iii. *A Grain of Wheat* |
+| D. Wole Soyinka | iv. *The Interpreters* |
+a) A-iii, B-ii, C-iv, D-i
+b) A-iii, B-i, C-iv, D-ii
+c) A-ii, B-iii, C-i, D-iv
+d) A-i, B-iii, C-iv, D-ii
+ANS: c
+EXP: Paton's novel (1948) is about South Africa on the eve of apartheid, Ngũgĩ's (1967) about Kenyan independence, and Cole's (2011) about a Nigerian-born doctor walking in New York. *The Interpreters* (1965) is Soyinka's first novel, easy to miss because he is known for plays.
+
+N: 70
+U: 6
+T: Kachru, hybridisation
+Q: Braj Kachru noted that speakers and writers of Indian English tend to use hybridised lexical items. Which of these is an example?
+a) Ping-pong
+b) Chaywallah
+c) Jugirh
+d) Lathi-charge
+ANS: d
+EXP: Kachru's hybrid items join at least one Indian-language word with an English one, as in *lathi* + *charge*. "Chaywallah" is tempting, but both of its parts are Indian.
+
+N: 71
+U: 1
+T: Shakespeare, The Tempest
+Q: The speech that begins "Full many a lady I have eyed with best regard" and ends "Of every creature's best" admires the perfect match of a woman's inner and outer beauty. It is taken from:
+a) John Webster's *The Duchess of Malfi*
+b) Shakespeare's *The Tempest*
+c) Marlowe's *Dr. Faustus*
+d) Thomas Middleton's *Women Beware Women*
+ANS: b
+EXP: Ferdinand says this to Miranda in Act III, Scene i, while he is carrying logs for Prospero. The faultless praise suits the romance; Middleton's and Webster's plays treat court love as corrupt.

@@ -1,0 +1,1312 @@
+# id: net-2021-06-s2-p2
+# title: UGC NET English, December 2020 and June 2021, shift 2
+# exam: UGC NET
+# cycle: December 2020 and June 2021
+# short: June 2021 S2
+# paper: 2
+# held: 1 December 2021, second shift
+# sort: 2021.062
+# key: NTA final key as marked on EnglishFolio (questions 1-44); key printed with the paper by Loreto College (questions 45-100)
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2020-june-2021-shift-2/
+# source2: https://docs.aglasem.com/view/8b4c68fc-a142-11ec-90b2-0a5e36bc6706
+# source3: https://www.loretocollege.edu.in/uploads/1770637545_2021_UGC_NET_English_QP.pdf
+# complete: no, question 77 left out because its marked answer could not be confirmed
+// Questions 45-100 were read in the NTA paper on AglaSem Docs, which has the same order as EnglishFolio.
+// The Loreto key differs from the NTA final key on question 44 (it gives A Midsummer Night's Dream) and perhaps on question 6, so treat its other answers with a little care.
+// The passage texts and summaries for questions 1-10 were written from general knowledge of the works, not copied from the source page; compare the line limits if they matter.
+
+P: (Passage summarised in our own words.) The passage is from Montaigne's essay "Of Solitude". Running a household, he says, is hardly less trouble than running a state, because the mind, once it is busy, is wholly busy. If we leave the court and the marketplace we do not leave behind the chief worries of our life. Reason and good sense take away our cares, not a house with a wide view. Ambition, greed, fear and desire do not leave us when we change our country. They often follow us even into monasteries and schools of philosophy, and no desert, cave or fast can free us from them. A man who travels takes himself along, so it is the mind that must first be set free.
+
+N: 1
+U: 4
+T: Montaigne, Of Solitude
+Q: Which of these best captures the theme of the passage?
+a) The court and the marketplace must be got rid of.
+b) Try what one may, no one can ever be at ease.
+c) Ruling a state is easier than managing a family.
+d) Solitude is one condition of peace with oneself.
+ANS: b
+EXP: Every escape in the passage fails, whether from court, market or country, because our worries travel with us. Option d is tempting because of the essay's title, but these lines show that solitude alone does not bring peace.
+
+N: 2
+U: 4
+T: Montaigne, Of Solitude
+Q: Going by the passage, what mistake do human beings make?
+a) They abjure solitude when it is desirable.
+b) They abstain from the love of leisure.
+c) They exaggerate the value of family.
+d) They abstain from restraining the mind.
+ANS: d
+EXP: People change their place and leave the mind as it was, although the trouble is in the mind. Control of the mind by reason is the only cure that Montaigne accepts.
+
+N: 3
+U: 4
+T: Montaigne, Of Solitude
+Q: The "principal worries of our life" follow us in which of these cases?
+A. We detach ourselves from family life.
+B. We are deep into buying and selling.
+C. We mentally abstain from hustle and bustle.
+D. We are in schools of philosophy.
+a) B and D only
+b) A and C only
+c) C and D only
+d) B and C only
+ANS: a
+EXP: The passage names the marketplace and the schools of philosophy as places where worries stay with us. Mental withdrawal (C) is the one thing that would free us, so every option with C is out.
+
+P: (Passage summarised in our own words.) The passage is W. B. Yeats's short poem "A Prayer for Old Age", from the 1930s. In the first stanza the poet asks God to guard him from thoughts that men think with the mind alone. A person who makes a song that will last, he says, thinks with the whole body, down to the marrow of the bone. In the second stanza he asks to be kept from all that makes an old man wise and wins him everyone's praise. He would rather seem a fool for the sake of the song. In the last stanza he prays, now that prayer is back in fashion, that even if he dies old he may seem a foolish and passionate man.
+
+N: 4
+U: 2
+T: Yeats, A Prayer for Old Age
+Q: According to the poem, what are the thoughts that stay true for all time?
+a) Those born of God's care
+b) Those for all human hearts
+c) Those imbued with the logic of mind
+d) Those felt deep inside the self
+ANS: d
+EXP: A lasting song comes from thinking in the marrow of the bone, that is, with one's whole being. Option c names exactly what the poet asks to be saved from.
+
+N: 5
+U: 2
+T: Yeats, A Prayer for Old Age
+Q: What is the poet thinking of in the second stanza?
+a) What makes a wise old man
+b) What earns everyone's praise
+c) What he does not want to appear
+d) What he thinks he is, a fool
+ANS: c
+EXP: The stanza continues the prayer to be guarded *from* something, here the look of a wise old man whom all praise. Options a and b are only parts of what he wants to avoid.
+
+N: 6
+U: 2
+T: Yeats, A Prayer for Old Age
+Q: Which of these best captures what we can infer about the poet?
+a) He believes in the efficacy of prayer.
+b) He is an old man, as wise as the old are.
+c) He is old but happy in not being wise.
+d) He is a foolish young man who thinks wisely.
+ANS: c
+EXP: He accepts age but wants passion and folly in place of the respectable wisdom of the old. The prayer is a poetic form here, and he is half joking about its return to fashion, so option a claims too much.
+
+P: From Charles Dickens, *Dombey and Son* (1848), Chapter 1:
+"The earth was made for Dombey and Son to trade in, and the sun and moon were made to give them light. Rivers and seas were formed to float their ships; rainbows gave them promise of fair weather; winds blew for or against their enterprises; stars and planets circled in their orbits, to preserve inviolate a system of which they were the centre."
+
+N: 7
+U: 3
+T: Dickens, Dombey and Son
+Q: The description in this passage is an example of which of these?
+a) aporia
+b) image
+c) analogy
+d) sarcasm
+ANS: d
+EXP: Dickens writes as if he agreed with Mr Dombey's view of himself, and the huge exaggeration mocks it. The images are there, but they serve the sarcasm.
+
+N: 8
+U: 3
+T: Dickens, Dombey and Son
+Q: What is the "system" of which Dombey and Son were the centre?
+a) The British political system
+b) The country's commerce
+c) The family business
+d) The workings of nature
+ANS: b
+EXP: Behind the picture of planets in their orbits is the world of trade, with ships, winds and enterprises, and the firm sees itself as its sun. Dombey and Son *is* the family business, so it cannot also be the system that turns round it.
+
+P: From Shakespeare, *King Lear*, Act 3, Scene 4:
+"Is man no more than this? Consider him well. Thou owest the worm no silk, the beast no hide, the sheep no wool, the cat no perfume. Ha! here's three on's are sophisticated! Thou art the thing itself: unaccommodated man is no more but such a poor, bare, forked animal as thou art."
+
+N: 9
+U: 1
+T: Shakespeare, King Lear
+Q: What does "Is man no more than this?" mean?
+a) Man is far more than what he seems to be.
+b) Man is not as well endowed as some other animals.
+c) Accommodated man is well endowed.
+d) As an animal, man is a superior animal.
+ANS: b
+EXP: Lear looks at the almost naked Edgar, who is disguised as Poor Tom, and sees that man has no silk, hide, wool or perfume of his own. Without borrowed things he is poorer than the beasts.
+
+N: 10
+U: 1
+T: Shakespeare, King Lear
+Q: Which of these best captures what Shakespeare means in the passage?
+a) Man just uses what animals possess.
+b) The attributes of animals are external.
+c) Man can accommodate the same properties.
+d) Animals, unlike man, are more complex.
+ANS: d
+EXP: The key takes the point to be that each animal has something of its own to give, while bare man has nothing. Check: the lines more directly say that man borrows silk, hide and wool from animals, which is option a, and the source page accepts that answer too.
+
+P: end
+
+N: 11
+U: 8
+T: Plato, Republic
+Q: Who held that poetry is only an imitation of an imitation, and therefore trivial?
+a) Plato
+b) Xenocrates
+c) Phaedo
+d) Aristotle
+ANS: a
+EXP: In Book X of the *Republic* the poet copies the things of this world, which are themselves copies of the Forms, and so poetry is two steps from the truth. Aristotle answered by treating imitation as a natural way of learning.
+
+N: 12
+U: 8
+T: Johnson, Life of Cowley
+Q: Which two criticisms did Samuel Johnson make of the metaphysical poets in the "Life of Cowley"?
+A. They made an inappropriate combination of wit and imagination.
+B. Instead of writing poetry, they only wrote verses.
+C. They copied neither nature nor life.
+D. They never tried to be singular in their thoughts.
+a) A and B only
+b) B and C only
+c) B and D only
+d) C and D only
+ANS: b
+EXP: Johnson says that they wrote only verses and that they copied neither nature nor life. D is the reverse of his charge, since he says that they tried hard to be singular and to show their learning.
+
+N: 13
+U: 8
+T: Arnold, The Function of Criticism at the Present Time
+Q: What does Matthew Arnold propose as the essence of criticism in "The Function of Criticism at the Present Time"?
+a) affirmation
+b) judiciousness
+c) disinterestedness
+d) cohesiveness
+ANS: c
+EXP: Arnold defines criticism as a disinterested endeavour to learn and propagate the best that is known and thought in the world. Disinterested means free from practical and party aims, not uninterested.
+
+N: 14
+U: 8
+T: T. S. Eliot, Andrew Marvell
+Q: How does T. S. Eliot sum up the quality of Marvell's verse, as in the "Horatian Ode"?
+a) "telescoping of images and multiplied associations"
+b) "a tough reasonableness beneath a slight lyric grace"
+c) "a contrast of ideas, different in degree but the same in principle"
+d) "heterogeneity of materials compelled into unity"
+ANS: b
+EXP: The phrase is Eliot's account of wit in his essay "Andrew Marvell" (1921). Options a and d are close to his remarks on Donne and the others in "The Metaphysical Poets".
+
+N: 15
+U: 8
+T: Leavis, New Bearings in English Poetry
+Q: Which pair of poets did F. R. Leavis downgrade in *New Bearings in English Poetry*?
+a) Browning and Arnold
+b) Tennyson and Swinburne
+c) Pound and Hopkins
+d) Milton and Shelley
+ANS: d
+EXP: The key follows Leavis's well-known attacks on Milton and Shelley. Pound and Hopkins are two of the poets whom *New Bearings* (1932) praises, along with Eliot. Check: the case against Milton and Shelley is made in *Revaluation* (1936), while *New Bearings* is hard on the Victorian poets, so option b also has support.
+
+N: 16
+U: 5
+T: Homophones
+Q: What are words with the same pronunciation but different meanings called?
+a) homonyms
+b) homophones
+c) homologues
+d) homografts
+ANS: b
+EXP: *Flour* and *flower* are homophones: they sound alike but differ in meaning, and often in spelling. Homonyms are alike in both sound and spelling, like *bank* of a river and *bank* for money.
+
+N: 17
+U: 5
+T: Saussure
+Q: Which two statements describe language according to Saussure?
+A. It is an interlocking structure.
+B. It is a system of constant change.
+C. It is a system of signs.
+D. It is a self-standing formation.
+a) A and B only
+b) A and C only
+c) B and D only
+d) C and D only
+ANS: b
+EXP: For Saussure a language is a system of signs in which each sign has value only through its relation to the others. He studied it as it stands at one time, so "constant change" is not his definition.
+
+N: 18
+U: 5
+T: Lexeme
+Q: What is the term for the set of inflected forms taken by a single word?
+a) phoneme
+b) morpheme
+c) sememe
+d) lexeme
+ANS: d
+EXP: *Go, goes, went, gone* and *going* are forms of one lexeme, GO. A morpheme is the smallest unit of meaning, and a sememe is a unit of meaning in semantics.
+
+N: 19
+U: 5
+T: Austin and Searle, speech acts
+Q: Which pair is associated with "speech acts"?
+a) Noam Chomsky and Steven Pinker
+b) J. L. Austin and John Searle
+c) Paul Grice and Michael Devitt
+d) Franz Boas and Rudolf Carnap
+ANS: b
+EXP: Austin's *How to Do Things with Words* (1962) began the theory and Searle's *Speech Acts* (1969) developed it. Grice is also a philosopher of language, but his subject is implicature.
+
+N: 20
+U: 5
+T: Spoonerism
+Q: What is the usage in "You have hissed the mystery lectures" an example of?
+a) error of lexical choice
+b) inadvertent mistake
+c) spoonerism
+d) metathesis
+ANS: c
+EXP: The first sounds of *missed* and *history* have changed places. The slip is named after the Oxford don W. A. Spooner. Metathesis is a change of place between sounds inside one word, as in *aks* for *ask*.
+
+N: 21
+U: 3
+T: Achebe, The Voter
+Q: Who wrote the short story "The Voter"?
+a) Ngũgĩ wa Thiong'o
+b) Wole Soyinka
+c) Chinua Achebe
+d) Chimamanda Ngozi Adichie
+ANS: c
+EXP: The story is in Achebe's *Girls at War and Other Stories* (1972). Roof takes bribes from both sides and tears his ballot paper in two so as to vote for each.
+
+N: 22
+U: 1
+T: Shakespeare, Hamlet
+Q: Which character in *Hamlet* says "Something is rotten in the state of Denmark"?
+a) Marcellus
+b) Bernardo
+c) Ghost
+d) Horatio
+ANS: a
+EXP: The officer Marcellus says it in Act 1, Scene 4, after Hamlet has followed the Ghost. Horatio is with him and answers "Heaven will direct it", which is why he is the usual wrong guess.
+
+N: 23
+U: 4
+T: Hazlitt, My First Acquaintance with Poets
+Q: Who wrote the essay "My First Acquaintance with Poets"?
+a) Charles Lamb
+b) William Hazlitt
+c) Thomas De Quincey
+d) John Ruskin
+ANS: b
+EXP: Hazlitt recalls how he met Coleridge and then Wordsworth in 1798, the year of *Lyrical Ballads*. De Quincey also wrote on the Lake poets, in his *Recollections*.
+
+N: 24
+U: 3
+T: Acker, Great Expectations
+Q: Who wrote a postmodern reworking of Dickens's *Great Expectations* and kept the original title?
+a) Shirley Jackson
+b) Kathy Acker
+c) Angela Carter
+d) Peter Carey
+ANS: b
+EXP: Kathy Acker's *Great Expectations* came out in the early 1980s and openly plagiarises Dickens and others. Peter Carey also reworked the novel, but he called his version *Jack Maggs* (1997).
+
+N: 25
+U: 6
+T: Sontag, The World as India
+Q: Who argues in "The World as India" that English can be the only common "unifying language" of India?
+a) Susan Sontag
+b) Noam Chomsky
+c) Anthony Burgess
+d) C. K. Ogden
+ANS: a
+EXP: "The World as India" is Sontag's St Jerome Lecture on literary translation, given in 2002. C. K. Ogden is linked with another plan for English, Basic English.
+
+N: 26
+U: 2
+T: Milton, Paradise Lost
+Q: In which book of *Paradise Lost* does Milton mention "Agra and Lahore of Great Mogul"?
+a) Book III
+b) Book IV
+c) Book VII
+d) Book XI
+ANS: d
+EXP: In Book XI the archangel Michael takes Adam up a high hill, from which he can see the seats of the great empires still to come, and the Mughal cities are among them.
+
+N: 27
+U: 9
+T: Foucault, What is an Author
+Q: Which cycle of tales does Michel Foucault refer to in "What is an Author?"
+a) *The Canterbury Tales*
+b) *The Thousand and One Nights*
+c) *The Decameron*
+d) *Tuti Namah*
+ANS: b
+EXP: Foucault uses the Arabian tales to show the old link between writing and death: Scheherazade tells stories each night to put off her own death.
+
+N: 28
+U: 9
+T: Todorov, The Typology of Detective Fiction
+Q: Who wrote "The Typology of Detective Fiction"?
+a) G. K. Chesterton
+b) Umberto Eco
+c) Tzvetan Todorov
+d) Vladimir Propp
+ANS: c
+EXP: Todorov separates the whodunit, the thriller and the suspense novel. He says that the whodunit holds two stories, that of the crime and that of the investigation. Propp's field was the folktale.
+
+N: 29
+U: 9
+T: Althusser, ideology
+Q: Who says that ideology is "a representation of the imaginary relationship of individuals to their real conditions of existence"?
+a) Herbert Marcuse
+b) Fredric Jameson
+c) Terry Eagleton
+d) Louis Althusser
+ANS: d
+EXP: The definition is from the essay "Ideology and Ideological State Apparatuses" (1970). The same essay gives the idea of interpellation, by which ideology hails individuals as subjects.
+
+N: 30
+U: 4
+T: Johnson and Walpole on slavery
+Q: Which two condemned the transportation of 50,000 slaves into England in 1771?
+A. Samuel Johnson
+B. Alexander Pope
+C. Horace Walpole
+D. Thomas Gray
+a) A and B only
+b) B and D only
+c) B and C only
+d) A and C only
+ANS: d
+EXP: Johnson and Walpole both spoke strongly against the slave trade. Pope died in 1744, so every option with B is out. Check: the source page says that the number, the place and the year in the question do not match Walpole's letter of 1750, which speaks of 46,000 slaves a year sent to the plantations.
+
+N: 31
+U: 2
+T: Hughes, collections
+Q: Which two are works by Ted Hughes?
+A. *Wildtrack*
+B. *Wodwo*
+C. *Lupercal*
+D. *Jack Straw's Castle*
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: c
+EXP: *Lupercal* (1960) was Hughes's second collection, and *Wodwo* (1967) mixes poems, stories and a play. *Jack Straw's Castle* is by Thom Gunn and *Wildtrack* is by John Wain.
+
+N: 32
+U: 8
+T: Richards
+Q: Which two are works by I. A. Richards?
+A. *Concepts of Criticism*
+B. *Science and Poetry*
+C. *The Philosophy of Rhetoric*
+D. *English Literature in Our Time and the University*
+a) A and B only
+b) B and C only
+c) A and D only
+d) B and D only
+ANS: b
+EXP: *The Philosophy of Rhetoric* (1936) gives the terms tenor and vehicle for the parts of a metaphor. *Concepts of Criticism* is by René Wellek and the last title is by F. R. Leavis.
+
+N: 33
+U: 9
+T: Bakhtin, The Dialogic Imagination
+Q: Which two essays are part of Bakhtin's *The Dialogic Imagination: Four Essays*?
+A. "From the History of Novelistic Discourse"
+B. "Discourse in the Novel"
+C. "Romance and Novel"
+D. "Forms of Time and the Chronotope in the Novel"
+a) A and B only
+b) B and C only
+c) A and D only
+d) B and D only
+ANS: d
+EXP: The other two essays are "Epic and Novel" and "From the *Prehistory* of Novelistic Discourse". Options A and C change one word in each title, so read them with care.
+
+N: 34
+U: 2
+T: Judith Wright
+Q: Which two poems are by Judith Wright?
+A. "Meditation on a Bone"
+B. "Imperial Adam"
+C. "Woman to Man"
+D. "The Old Prison"
+a) A and B only
+b) C and D only
+c) B and D only
+d) A and C only
+ANS: b
+EXP: "Woman to Man" is the title poem of Wright's collection of 1949. "Meditation on a Bone" and "Imperial Adam" are by A. D. Hope, another Australian poet.
+
+N: 35
+U: 6
+T: Colonial libraries, publishers
+Q: Which two are the earliest colonial publishing initiatives that apply to India?
+A. Andrew Lang Colonial Book Series
+B. Murray Colonial and Home Library Series
+C. Colonial Library Series by Macmillan
+D. Colonial Library Series by Chatto & Windus
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: c
+EXP: John Murray's Colonial and Home Library began in the 1840s and Macmillan's Colonial Library in 1886. Both sent cheap editions of English books to readers in India and other colonies.
+
+N: 36
+U: 10
+T: MLA Handbook, 8th edition
+Q: Which two entries follow the style of the eighth edition of the MLA Handbook?
+A. Puig, Manuel. *Kiss of the Spider Woman*, translated by Thomas Colchie, Vintage Books, 1991.
+B. Kincaid, Jamaica. "In History." *Callaloo*, vol. 24, no. 2, Spring 2001, pp. 620-26.
+C. Nunberg, Geoffrey, editor. *The Future of the Book*. U of California P, 1996.
+D. Wellek, Rene. *A History of Modern Criticism, 1750-1950*, Yale UP, 1986.
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: c
+EXP: The title of a whole book is followed by a full stop, but A and D put a comma there. B is right to use commas after the journal title, because the journal is the container of the article.
+
+N: 37
+U: 8
+T: Arnold, The Study of Poetry
+Q: Which two are fallacious ways of judging poetry, according to Matthew Arnold's "The Study of Poetry"?
+A. contextual estimate
+B. personal estimate
+C. comparative estimate
+D. historic estimate
+a) A and B only
+b) B and C only
+c) C and D only
+d) B and D only
+ANS: d
+EXP: The personal estimate overrates what we happen to like and the historic estimate overrates what mattered in its day. Arnold wants the "real estimate", tested by touchstones from the great masters.
+
+N: 38
+U: 1
+T: Postcolonial dramatists and plays
+Q: Match the plays in List I with the playwrights in List II.
+| A. *Madmen and Specialists* | I. Dennis Scott |
+| B. *The Sea at Dauphin* | II. Wole Soyinka |
+| C. *The Trial of Dedan Kimathi* | III. Derek Walcott |
+| D. *An Echo in the Bone* | IV. Ngũgĩ wa Thiong'o |
+a) A-III, B-IV, C-II, D-I
+b) A-II, B-III, C-I, D-IV
+c) A-III, B-I, C-IV, D-II
+d) A-II, B-III, C-IV, D-I
+ANS: d
+EXP: Ngũgĩ wrote *The Trial of Dedan Kimathi* with Micere Githae Mugo, about the Mau Mau leader. Walcott's play is set among St Lucian fishermen, and *An Echo in the Bone* is by the Jamaican Dennis Scott.
+
+N: 39
+U: 4
+T: Periodicals of the 19th century, chronology
+Q: Arrange these magazines in the chronological order in which they began.
+A. *Longman's Magazine*
+B. *Cornhill Magazine*
+C. *Blackwood's Magazine*
+D. *Bentley's Miscellany*
+a) C, B, A, D
+b) C, D, B, A
+c) B, C, D, A
+d) B, C, A, D
+ANS: b
+EXP: *Blackwood's* began in 1817, *Bentley's Miscellany* in 1837 with Dickens as editor, the *Cornhill* in 1860 with Thackeray, and *Longman's* in 1882.
+
+N: 40
+U: 2
+T: Yeats, chronology of poems
+Q: Arrange these poems by W. B. Yeats in the chronological order of publication.
+A. "The Wild Swans at Coole"
+B. "The Second Coming"
+C. "Among School Children"
+D. "Adam's Curse"
+a) A, C, D, B
+b) D, A, B, C
+c) C, A, B, D
+d) C, A, D, B
+ANS: b
+EXP: "Adam's Curse" is from the first years of the century, "The Wild Swans at Coole" from 1917, "The Second Coming" from 1920 and "Among School Children" from the late 1920s, when Yeats was a senator of sixty.
+
+N: 41
+U: 9
+T: Iser, the implied reader
+Q: Read the assertion and the reason.
+Assertion A: The implied reader shifts attention from the real reading individual to a disembodied dimension of reception that is woven into the text.
+Reason R: The "Dear Reader" of realist novels is a fictional representation of the distant reader.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: Iser's implied reader is a role built into the structure of the text. The "Dear Reader" whom a narrator addresses is a narratee, a figure inside the fiction, and does not stand for the real, distant reader.
+
+N: 42
+U: 1
+T: Beckett, Waiting for Godot
+Q: Read the two statements.
+Statement I: The opening and closing lines of *Waiting for Godot* are spoken by Estragon.
+Statement II: Towards the end of the play, Estragon echoes Pozzo's statement, "They give birth astride of a grave".
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: Estragon opens with "Nothing to be done" and closes Act II with "Yes, let's go". It is Vladimir who echoes Pozzo, while Estragon is asleep.
+
+N: 43
+U: 9
+T: Deconstruction
+Q: Read the two statements.
+Statement I: Deconstruction says that language is not a reliable tool of communication, but it argues for a theory of the sign as a self-sufficient union of signifier and signified.
+Statement II: Deconstruction claims that language is non-referential, since it refers neither to things in the world nor to our concepts of things, but only to the play of signifiers.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: d
+EXP: The second half of Statement I is wrong. The union of signifier and signified is Saussure's idea, and Derrida breaks it by showing that each signifier leads only to more signifiers.
+
+N: 44
+U: 1
+T: Shakespeare, The Taming of the Shrew
+Q: Which Shakespearean comedy is structured as a play within a play?
+a) *A Midsummer Night's Dream*
+b) *Love's Labour's Lost*
+c) *The Comedy of Errors*
+d) *The Taming of the Shrew*
+ANS: d
+EXP: The whole story of Katherina and Petruchio is a play performed for the drunken tinker Christopher Sly, who is introduced in the Induction. *A Midsummer Night's Dream* only contains a short inner play, "Pyramus and Thisbe".
+
+N: 45
+U: 5
+T: Dead languages
+Q: Which of these is a dead language?
+a) Gothic
+b) Frisian
+c) Yiddish
+d) Cantonese
+ANS: a
+EXP: Gothic, an East Germanic language, has no speakers now and is known mainly from Bishop Wulfila's Bible translation of the fourth century. Frisian is living and is the closest relative of English.
+
+N: 46
+U: 3
+T: Stoker, Dracula
+Q: Which fictional character is believed to be based on Vlad the Impaler?
+a) Victor Frankenstein
+b) Peter Quint
+c) Count Dracula
+d) Prince Manfred
+ANS: c
+EXP: Bram Stoker took the name for his 1897 novel from Vlad III of Wallachia, called Dracula. Prince Manfred is from Walpole's *The Castle of Otranto* and Peter Quint is from Henry James's *The Turn of the Screw*.
+
+N: 47
+U: 3
+T: Silver-fork novel
+Q: Which term describes a nineteenth-century English novel of fashionable high life?
+a) Brass-Spittoon
+b) Silver-Fork
+c) Golden-Spoon
+d) Diamond-Jar
+ANS: b
+EXP: Silver-fork novels were popular from the 1820s to the 1840s, and Bulwer-Lytton, Disraeli and Catherine Gore wrote them. Hazlitt mocked the type for its interest in how the great eat their fish.
+
+N: 48
+U: 1
+T: Brecht, Epic Theatre
+Q: Which term did Bertolt Brecht use for his drama, to distinguish it from traditional theatre?
+a) Epic theatre
+b) Musical theatre
+c) Proletarian theatre
+d) Kitchen-sink theatre
+ANS: a
+EXP: Epic theatre wants the audience to think and judge, not to lose itself in feeling, and the alienation effect serves this end. Kitchen-sink drama is British realism of the 1950s.
+
+N: 49
+U: 9
+T: Bloom, The Anxiety of Influence
+Q: Who sees the tradition of great writers as inescapable, and as both a blessing and a curse?
+a) Harold Bloom
+b) T. S. Eliot
+c) Allen Tate
+d) F. R. Leavis
+ANS: a
+EXP: For Bloom a strong poet needs the great predecessors and must also fight them in order to clear a space. Eliot sees tradition as a gain that the poet must work for, not as a burden.
+
+N: 50
+U: 9
+T: Gramsci, philosophy of praxis
+Q: Who is associated with a "philosophy of praxis"?
+a) Georg Lukács
+b) Raymond Williams
+c) Stuart Hall
+d) Antonio Gramsci
+ANS: d
+EXP: In the *Prison Notebooks* Gramsci uses this phrase for Marxism, partly to get past the censor and partly to stress the unity of theory and action. His other key terms are hegemony and the organic intellectual.
+
+N: 51
+U: 3
+T: Ballard, The Crystal World
+Q: Which novel by J. G. Ballard is about a virus that freezes whatever it touches?
+a) *The Drowned World*
+b) *Concrete Island*
+c) *The Crystal World*
+d) *Kingdom Come*
+ANS: c
+EXP: In *The Crystal World* (1966) a strange process turns the African jungle and its creatures to crystal. *The Drowned World* (1962) is about a flooded and overheated Earth.
+
+N: 52
+U: 10
+T: Ghost words
+Q: What is the term for spurious words that arise from the errors of copyists, printers and editors?
+a) Dudwords
+b) Ghostwords
+c) Protowords
+d) Pseudowords
+ANS: b
+EXP: W. W. Skeat introduced the term in 1886. A well-known case is *dord*, which got into a Webster's dictionary by mistake and stayed there for some years.
+
+N: 53
+U: 9
+T: Fanon, The Wretched of the Earth
+Q: Which statement best captures Frantz Fanon's political position?
+a) Colonialism will die a natural death without violent struggle.
+b) Social oppression in the third world is more a matter of race than of class.
+c) The African bourgeoisie can never succeed in nation building.
+d) Peasants and social outcasts have little revolutionary potential in Africa.
+ANS: c
+EXP: Fanon says that the national middle class only steps into the place of the settler and copies the bourgeoisie of the West. Options a and d reverse his views, since he saw violence as unavoidable and the peasants as the revolutionary class.
+
+N: 54
+U: 5
+T: Chomsky, books
+Q: Which of these are books by Noam Chomsky?
+A. *Syntactic Structures*
+B. *Verbal Learning and Verbal Behavior*
+C. *Language and Society*
+D. *Aspects of the Theory of Syntax*
+E. *The Pragmatics of Politeness*
+a) A and C only
+b) B and D only
+c) C and E only
+d) D and A only
+ANS: d
+EXP: *Syntactic Structures* (1957) and *Aspects* (1965) mark the two main early stages of generative grammar. *The Pragmatics of Politeness* is by Geoffrey Leech, and B only sounds like Skinner's *Verbal Behavior*, which Chomsky reviewed.
+
+N: 55
+U: 3
+T: Künstlerroman
+Q: Which two are examples of the *Künstlerroman*?
+A. *The Portrait of a Lady*
+B. *David Copperfield*
+C. *Tom Jones*
+D. *A Portrait of the Artist as a Young Man*
+a) A and C only
+b) B and D only
+c) A and B only
+d) C and D only
+ANS: b
+EXP: A *Künstlerroman* shows the growth of an artist. David Copperfield becomes a novelist and Stephen Dedalus sets out to be a writer. The word "portrait" in James's title is the trap.
+
+N: 56
+U: 3
+T: Lodge, novels
+Q: Which of these are novels by David Lodge?
+A. *The British Museum is Falling Down*
+B. *The Seven Sisters*
+C. *Changing Places*
+D. *Nice Work*
+E. *Empire of the Sun*
+a) A, B and C only
+b) B, D and E only
+c) A, C and D only
+d) C, D and E only
+ANS: c
+EXP: *Changing Places* and *Nice Work*, with *Small World*, form Lodge's Campus Trilogy. *The Seven Sisters* is by Margaret Drabble and *Empire of the Sun* is by J. G. Ballard.
+
+N: 57
+U: 6
+T: English in India, status
+Q: Which two statements are true of English in India?
+A. India is among the largest English-speaking communities in the world.
+B. No Indian group claims English as its mother tongue.
+C. More than fifty per cent of Indians speak English fluently.
+D. English is the country's principal language of commerce.
+E. Hindi's growing stature has supplanted English as the link language between the centre and the states.
+a) A and D only
+b) B and C only
+c) C and E only
+d) D and E only
+ANS: a
+EXP: India has a very large number of English speakers, but they are a small part of its population, so C is false. B is false because Anglo-Indians claim English as their mother tongue.
+
+N: 58
+U: 1
+T: Poets as dramatists
+Q: Match the authors in List I with the plays in List II.
+| A. Robert Browning | I. *Queen Mary* |
+| B. S. T. Coleridge | II. *The Second Mrs Tanqueray* |
+| C. A. W. Pinero | III. *Remorse* |
+| D. Alfred Tennyson | IV. *The Borderers* |
+| E. William Wordsworth | V. *Strafford* |
+a) A-V, B-III, C-II, D-I, E-IV
+b) A-II, B-IV, C-III, D-V, E-I
+c) A-III, B-V, C-II, D-I, E-IV
+d) A-IV, B-II, C-I, D-V, E-III
+ANS: a
+EXP: Four of these are plays by poets who are known for other work. Pinero is the one professional dramatist, and *The Second Mrs Tanqueray* (1893) is his problem play about a woman with a past.
+
+N: 59
+U: 2
+T: 17th-century poets and books
+Q: Match the books in List I with the poets in List II.
+| A. *Anniversaries* | I. Abraham Cowley |
+| B. *The Temple* | II. John Donne |
+| C. *The Rehearsal Transpros'd* | III. George Herbert |
+| D. *Pindarique Odes* | IV. Andrew Marvell |
+a) A-I, B-IV, C-II, D-III
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-II, C-I, D-III
+ANS: b
+EXP: Donne's *Anniversaries* mourn Elizabeth Drury, and Herbert's *The Temple* came out in 1633, just after his death. *The Rehearsal Transpros'd* is Marvell's prose satire in favour of religious tolerance.
+
+N: 60
+U: 3
+T: 20th-century novels and authors
+Q: Match the novels in List I with the writers in List II.
+| A. *A Handful of Dust* | I. E. M. Forster |
+| B. *Brighton Rock* | II. Evelyn Waugh |
+| C. *Howards End* | III. D. H. Lawrence |
+| D. *The Plumed Serpent* | IV. Aldous Huxley |
+| E. *Those Barren Leaves* | V. Graham Greene |
+a) A-III, B-I, C-V, D-II, E-IV
+b) A-I, B-IV, C-II, D-III, E-V
+c) A-II, B-V, C-I, D-III, E-IV
+d) A-V, B-II, C-IV, D-I, E-III
+ANS: c
+EXP: Waugh took his title from Eliot's *The Waste Land* and Huxley took his from Wordsworth's "The Tables Turned". *The Plumed Serpent* (1926) is Lawrence's novel of Mexico.
+
+N: 61
+U: 5
+T: First language acquisition, stages
+Q: Arrange these stages of a child's first language acquisition in the right order.
+A. holophrastic
+B. babbling
+C. telegraphic speech
+D. cooing
+a) A, C, D, B
+b) B, A, D, C
+c) C, B, A, D
+d) D, B, A, C
+ANS: d
+EXP: Cooing comes in the first months, babbling from about six months, one-word (holophrastic) speech at about a year, then two-word and telegraphic speech, which leaves out grammatical words.
+
+N: 62
+U: 3
+T: Indian English novels, chronology
+Q: Arrange these books in chronological order.
+A. *The God of Small Things*
+B. *The Inheritance of Loss*
+C. *That Long Silence*
+D. *The Namesake*
+a) A, D, B, C
+b) B, C, D, A
+c) C, A, D, B
+d) D, B, C, A
+ANS: c
+EXP: Shashi Deshpande's *That Long Silence* is from 1988, Arundhati Roy's novel from 1997, Jhumpa Lahiri's *The Namesake* from 2003 and Kiran Desai's *The Inheritance of Loss* from 2006.
+
+N: 63
+U: 9
+T: Theory terms, chronology
+Q: Arrange these terms in the order in which they appeared in literary theory.
+A. phallogocentrism
+B. locutionary act
+C. interpellation
+D. interpretive community
+a) A, D, C, B
+b) B, C, A, D
+c) C, B, D, A
+d) D, A, B, C
+ANS: b
+EXP: Austin's locutionary act is from *How to Do Things with Words* (1962) and Althusser's interpellation from 1970. Derrida's phallogocentrism and then Stanley Fish's interpretive community belong to the 1970s.
+
+N: 64
+U: 10
+T: Literature review
+Q: Read the two statements on research.
+Statement I: Since all research is original and uninspired, it is rare for a researcher to begin a project by drawing ideas from predecessors.
+Statement II: Studying and documenting past work on a topic stifles the continual growth of human knowledge.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: b
+EXP: Research nearly always starts from earlier work, and a literature review shows the gap that the new study can fill. New knowledge grows out of the old and is not stifled by it.
+
+N: 65
+U: 5
+T: Pidgin and creole
+Q: Read the two statements.
+Statement I: A pidgin forms when two speech communities that cannot understand each other try to communicate by using the most obvious features of each other's language.
+Statement II: However many years a pidgin is spoken, it can never become the mother tongue of a community.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: When children grow up with a pidgin as their first language, it expands and becomes a creole. This process, called creolisation, makes Statement II false.
+
+N: 66
+U: 1
+T: Jonson, comedy of humours
+Q: Which two statements are true of Ben Jonson's dramatic legacy?
+A. His physiological interpretation of character had no precedent.
+B. Following the Moralities and Interludes, he named his dramatis personae aptronymically.
+C. Chapman's *All Fools* and Middleton's *A Trick to Catch the Old One* belong to the Comedy of Humours, a genre that Jonson is said to have pioneered.
+D. John Marston and Thomas Dekker collaborated with Jonson in writing for a children's company of players.
+a) A and B only
+b) B and C only
+c) C and D only
+d) D and A only
+ANS: b
+EXP: An aptronym is a name that fits its owner, such as Sir Epicure Mammon or Volpone the fox. A is false because the theory of the four humours goes back to Greek medicine, and D is a trap because Marston and Dekker were Jonson's rivals in the War of the Theatres.
+
+N: 67
+U: 6
+T: Revathi, The Truth about Me
+Q: Who is the author of *The Truth about Me: A Hijra Life Story*?
+a) A. Revathi
+b) V. Geetha
+c) Bama
+d) Mukta Sarvagod
+ANS: a
+EXP: A. Revathi wrote this autobiography in Tamil, and V. Geetha translated it into English (2010), which makes the translator the tempting choice. Bama is the author of *Karukku*.
+
+N: 68
+U: 4
+T: Paz, The Labyrinth of Solitude
+Q: Who wrote *The Labyrinth of Solitude*?
+a) Gabriel García Márquez
+b) Octavio Paz
+c) Gabriela Mistral
+d) Jorge Luis Borges
+ANS: b
+EXP: *The Labyrinth of Solitude* (1950) is Paz's book of essays on Mexican identity. García Márquez tempts because of *One Hundred Years of Solitude* and "The Solitude of Latin America".
+
+N: 69
+U: 7
+T: Birmingham Centre (CCCS)
+Q: What was the centre for the study of culture at the University of Birmingham called?
+a) Centre for Contemporary Studies
+b) Centre for Culture Studies
+c) Centre for New Cultural Studies
+d) Centre for Contemporary Cultural Studies
+ANS: d
+EXP: The centre, known as CCCS, was founded by Richard Hoggart in 1964. Stuart Hall followed him as director and made it the home of the "Birmingham School".
+
+N: 70
+U: 3
+T: Stendhal, The Red and the Black
+Q: Who created the character Julien Sorel?
+a) Balzac
+b) Flaubert
+c) Molière
+d) Stendhal
+ANS: d
+EXP: Julien Sorel is the ambitious carpenter's son in *The Red and the Black* (1830). The hero of Balzac who is most like him is Rastignac in *Old Goriot*.
+
+N: 71
+U: 7
+T: Williams, Culture and Society
+Q: Which two statements are true of Raymond Williams's *Culture and Society*?
+A. It critiques the idea of high culture.
+B. It overlooks the idea of high culture.
+C. It defines culture as a way of life.
+D. It equates culture with science.
+a) A and B only
+b) A and C only
+c) B and D only
+d) A and D only
+ANS: b
+EXP: In this book (1958) Williams traces the idea of culture from Burke to Orwell and argues that it means a whole way of life, not only the arts of an elite. To criticise high culture he has to discuss it, so B is false.
+
+N: 72
+U: 4
+T: Butalia, The Other Side of Silence
+Q: What two things does Urvashi Butalia's *The Other Side of Silence* mainly seek to do?
+A. Understand Partition as something more than a political divide.
+B. Foreground a personal history of Partition.
+C. Foreground Partition as an event more tragic than the Holocaust.
+D. Find and unite families separated at Partition.
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: a
+EXP: Butalia's book (1998) builds an oral history from the voices of women, children and Dalits, starting with her own family. It is a work of history, not a search for lost relatives.
+
+N: 73
+U: 3
+T: South Asian novels and authors
+Q: Match the books in List I with the authors in List II.
+| A. *English, August* | I. Shyam Selvadurai |
+| B. *In Custody* | II. Anita Desai |
+| C. *Such a Long Journey* | III. Rohinton Mistry |
+| D. *Funny Boy* | IV. Upamanyu Chatterjee |
+a) A-IV, B-II, C-III, D-I
+b) A-III, B-II, C-I, D-IV
+c) A-I, B-II, C-IV, D-III
+d) A-II, B-IV, C-I, D-III
+ANS: a
+EXP: *In Custody* (1984) is about Deven and the ageing Urdu poet Nur, and *Such a Long Journey* (1991) is about a Parsi bank clerk in Bombay. *Funny Boy* is set in Sri Lanka.
+
+N: 74
+U: 7
+T: Popular culture, journal of
+Q: Which two statements apply to the journal brought out from Bowling Green University in 1969, which carried essays on Spiderman comics, rock music and detective films?
+A. It aimed to highlight the importance of popular culture.
+B. It aimed to highlight the importance of elite culture.
+C. It aimed to shore up the canon by making it more elitist.
+D. It aimed to break down the dominance of "high" culture.
+a) A and B only
+b) A and D only
+c) B and C only
+d) B and D only
+ANS: b
+EXP: The journal is the *Journal of Popular Culture*, linked with Ray Browne. Its subjects, such as comics and rock music, show that it set out to widen what scholars study.
+
+N: 75
+U: 7
+T: Culture, theorists and texts
+Q: Match the writers in List I with the books in List II.
+| A. Homi Bhabha | I. *Reading the Popular* |
+| B. T. S. Eliot | II. *The Location of Culture* |
+| C. Roland Barthes | III. *Notes towards the Definition of Culture* |
+| D. John Fiske | IV. *Image-Music-Text* |
+a) A-IV, B-II, C-III, D-I
+b) A-III, B-II, C-I, D-IV
+c) A-I, B-II, C-IV, D-III
+d) A-II, B-III, C-IV, D-I
+ANS: d
+EXP: Bhabha's book (1994) gives the terms hybridity, mimicry and third space. *Image-Music-Text* is the English collection that includes Barthes's "The Death of the Author".
+
+N: 76
+U: 2
+T: Nobel Prize, Tagore and Dylan
+Q: Which two songwriters have won the Nobel Prize in Literature?
+A. Elton John
+B. Rabindranath Tagore
+C. Bob Dylan
+D. Bob Marley
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: b
+EXP: Tagore won in 1913 and Dylan in 2016. Tagore wrote about two thousand songs, known as *Rabindrasangeet*, among them the national anthems of India and Bangladesh.
+
+N: 78
+U: 7
+T: Mass media
+Q: Which statement is true of mass media?
+a) It usually has a central, single source.
+b) Its audience is in close proximity to its source.
+c) It can affect a localised population only.
+d) It usually has multiple sources.
+ANS: a
+EXP: Mass communication goes from one organised centre, such as a station or a newspaper, to a large and scattered audience. That is the main difference from face-to-face talk, where source and audience are close.
+
+N: 79
+U: 2
+T: Baudelaire, The Flowers of Evil
+Q: With which two movements is Baudelaire's *Flowers of Evil* generally associated?
+A. Neo-classical
+B. Symbolist
+C. Modernist
+D. Postmodernist
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: b
+EXP: The book (1857) prepared the way for the French Symbolists, above all through the sonnet "Correspondences". Its poems of the modern city also made it a starting point for Modernism, and Eliot quotes it in *The Waste Land*.
+
+N: 80
+U: 6
+T: Wood's Despatch, 1854
+Q: Which departments did Wood's Despatch of 1854 recommend setting up in the universities?
+A. Arabic
+B. English
+C. French
+D. Law
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: The Despatch wanted a place in the new universities for law and for the classical and spoken languages used in India, along with English. French had no such use in British India, and only option b leaves it out.
+
+N: 81
+U: 7
+T: Cultural Studies, nature of
+Q: Which two statements are generally considered true of Cultural Studies?
+A. It is politically engaged.
+B. It privileges text over context.
+C. It has a symbiotic relationship with Formalism.
+D. It studies the means of production of a text.
+a) A and B only
+b) A and C only
+c) A and D only
+d) B and D only
+ANS: c
+EXP: Cultural Studies reads a text in its context of production, power and use. Formalism does the opposite, because it looks at the text alone, and so B and C fall together.
+
+N: 82
+U: 4
+T: Montaigne, Of Cannibals
+Q: On which country does Montaigne's essay "Of Cannibals" mainly focus?
+a) India
+b) Brazil
+c) Japan
+d) Borneo
+ANS: b
+EXP: Montaigne writes of the Tupinambá people of Brazil, where the French had tried to start a colony. He says that each man calls barbarous whatever is not his own practice. Shakespeare used the essay for *The Tempest*.
+
+N: 83
+U: 3
+T: Indian literature, characters in order
+Q: Arrange these characters in the chronological order in which they appeared in Indian literature.
+A. Praneshacharya (*Samskara*)
+B. Sakuni (*Mahabharata*)
+C. Rusty (*The Room on the Roof*)
+D. Gobar (*Godan*)
+a) A, B, C, D
+b) B, A, C, D
+c) B, C, D, A
+d) B, D, C, A
+ANS: d
+EXP: After the epic come Premchand's *Godan* (1936), Ruskin Bond's *The Room on the Roof* (1956) and U. R. Ananthamurthy's Kannada novel *Samskara* (1965).
+
+N: 84
+U: 1
+T: Tendulkar, themes
+Q: Which theme best sums up the preoccupation of most of Vijay Tendulkar's plays?
+a) Dynamics of media
+b) Motivations of crime
+c) Workings of power
+d) Workings of love triangles
+ANS: c
+EXP: *Ghashiram Kotwal*, *Silence! The Court is in Session* and *Sakharam Binder* all show how power is used, in the state, in a group and between man and woman. Crime and the media (as in *Kamala*) come in as parts of that theme.
+
+N: 85
+U: 7
+T: Dorfman and Mattelart, How to Read Donald Duck
+Q: Which device did Ariel Dorfman and Armand Mattelart identify in Walt Disney comic books as a way of spreading imperialist ideology?
+a) Impoverishment
+b) Deification
+c) Personification
+d) Infantilisation
+ANS: d
+EXP: In *How to Read Donald Duck* they argue that the comics show the people of poor countries as children who need the guidance of the West. Personification is present too, since the characters are animals, but it is not the device they attack.
+
+N: 86
+U: 2
+T: Poems and poets of the Americas
+Q: Match the poems in List I with the poets in List II.
+| A. "The Road Not Taken" | I. Pablo Neruda |
+| B. "Tonight I Can Write the Saddest Lines" | II. Robert Frost |
+| C. "I Hear America Singing" | III. Langston Hughes |
+| D. "I, Too, Sing America" | IV. Walt Whitman |
+a) A-II, B-I, C-IV, D-III
+b) A-I, B-II, C-III, D-IV
+c) A-III, B-II, C-IV, D-I
+d) A-IV, B-I, C-II, D-III
+ANS: a
+EXP: Hughes's poem answers Whitman's by adding the Black American who is sent to eat in the kitchen when company comes. Neruda's is the best-known poem in *Twenty Love Poems and a Song of Despair* (1924).
+
+N: 87
+U: 9
+T: Ngũgĩ wa Thiong'o, abolition of the English Department
+Q: To which two things did Owuor Anyumba, Taban Lo Liyong and Ngũgĩ wa Thiong'o object in 1968?
+A. The primacy of English literatures and cultures
+B. The centrality of Africa in the Department of English
+C. The primacy of orature in the syllabus
+D. The focus on the historic continuity of English literature
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: d
+EXP: Their paper at the University of Nairobi, "On the Abolition of the English Department", asked for African literature to be placed at the centre. B and C are what they wanted, not what they opposed.
+
+N: 88
+U: 2
+T: Poetry, chronology of books
+Q: Arrange these texts by year of first publication.
+A. Edmund Spenser's *The Faerie Queene*
+B. Coleridge and Wordsworth's *Lyrical Ballads*
+C. Pablo Neruda's *Canto General*
+D. Charles Baudelaire's *The Flowers of Evil*
+a) A, B, C, D
+b) A, B, D, C
+c) B, C, A, D
+d) D, A, B, C
+ANS: b
+EXP: The first books of *The Faerie Queene* came out in 1590, *Lyrical Ballads* in 1798, *The Flowers of Evil* in 1857 and *Canto General* in 1950.
+
+N: 89
+U: 1
+T: Beckett, Waiting for Godot
+Q: Which two characters appear in Samuel Beckett's *Waiting for Godot*?
+A. Estragon
+B. Pozzo
+C. Bassanio
+D. Murphy
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: a
+EXP: The play has five characters: Estragon, Vladimir, Pozzo, Lucky and a Boy. Murphy is the hero of Beckett's novel of that name and Bassanio is from *The Merchant of Venice*.
+
+N: 90
+U: 6
+T: Dasgupta, The Otherness of English
+Q: Who is the author of *The Otherness of English: India's Auntie Tongue Syndrome*?
+a) Probal Dasgupta
+b) Yamuna Kachru
+c) Binoo K. John
+d) S. K. Verma
+ANS: a
+EXP: The linguist Probal Dasgupta (1993) calls English an "auntie" for Indians, someone treated with respect but not a mother. Binoo K. John wrote a lighter book on Indian English, *Entry from Backside Only*.
+
+N: 91
+U: 10
+T: Libraries and institutes in India
+Q: Match the libraries and institutes in List I with their locations in List II.
+| A. Connemara Public Library | I. Kolkata |
+| B. Dhvanyaloka | II. Chennai |
+| C. Bhandarkar Oriental Institute | III. Mysore |
+| D. Asiatic Society | IV. Pune |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-III, C-IV, D-I
+ANS: d
+EXP: C. D. Narasimhaiah founded Dhvanyaloka in Mysore, and William Jones founded the Asiatic Society in Calcutta in 1784. The Bhandarkar institute in Pune is known for the critical edition of the *Mahabharata*.
+
+N: 92
+U: 2
+T: Groups of poets, chronology
+Q: Arrange these groups of poets in chronological order in English literary history.
+A. Imagist poets
+B. Cavalier poets
+C. Movement poets
+D. Lake poets
+a) B, D, C, A
+b) D, A, B, C
+c) D, B, A, C
+d) B, D, A, C
+ANS: d
+EXP: The Cavaliers wrote in the time of Charles I, the Lake poets around 1800, the Imagists in the 1910s and the Movement poets, such as Larkin, in the 1950s.
+
+N: 93
+U: 4
+T: Prose writers and texts
+Q: Match the texts in List I with the authors in List II.
+| A. *Advancement of Learning* | I. Susan Sontag |
+| B. *Past and Present* | II. Francis Bacon |
+| C. *English Traits* | III. Thomas Carlyle |
+| D. *Illness as Metaphor* | IV. R. W. Emerson |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-II, B-III, C-IV, D-I
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: Carlyle's *Past and Present* (1843) sets a medieval abbey against industrial England. *English Traits* (1856) came out of Emerson's visits to England, during which he met Carlyle.
+
+N: 94
+U: 8
+T: Critical terms, chronology
+Q: Arrange these terms in the order in which they first appeared.
+A. dissociation of sensibility
+B. unreliable narrator
+C. theatre of cruelty
+D. egotistical sublime
+a) D, A, B, C
+b) D, A, C, B
+c) D, B, A, C
+d) B, D, A, C
+ANS: b
+EXP: Keats used "egotistical sublime" of Wordsworth in a letter of 1818. T. S. Eliot's dissociation of sensibility is from 1921, Artaud's theatre of cruelty from the 1930s and Wayne Booth's unreliable narrator from 1961.
+
+N: 95
+U: 6
+T: English studies in India, books
+Q: Match the books in List I with the authors or editors in List II.
+| A. *The Lie of the Land* | I. Alok Mukherjee |
+| B. *Masks of Conquest* | II. Rajeswari Sunder Rajan |
+| C. *Rethinking English* | III. Gauri Viswanathan |
+| D. *This Gift of English* | IV. Svati Joshi |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-I, B-III, C-IV, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: a
+EXP: Viswanathan's *Masks of Conquest* (1989) argues that English literature was taught in India as a means of rule. The books by Sunder Rajan and Joshi are edited collections of essays from the early 1990s.
+
+N: 96
+U: 10
+T: Documentation styles, MHRA
+Q: Which of these abbreviations refers to a documentation style?
+a) PMLA
+b) MHRA
+c) ARIEL
+d) MFS
+ANS: d
+EXP: The key we could read gives MFS, but MFS is the journal *Modern Fiction Studies*, just as *PMLA* and *ARIEL* are journals. Check: MHRA, option b, is the documentation style, set out in the *MHRA Style Guide* of the Modern Humanities Research Association.
+
+N: 97
+U: 10
+T: MLA Style Sheet
+Q: In which year was the MLA Style Sheet first published?
+a) 1970
+b) 1962
+c) 1951
+d) 1957
+ANS: c
+EXP: William Riley Parker compiled the first MLA Style Sheet in 1951. It grew into the *MLA Handbook*, first published in 1977.
+
+N: 98
+U: 9
+T: d'Eaubonne, ecofeminism
+Q: Who coined the term "ecofeminism"?
+a) Hélène Cixous
+b) Françoise d'Eaubonne
+c) Marguerite Duras
+d) Monique Wittig
+ANS: b
+EXP: D'Eaubonne used the word in *Le féminisme ou la mort* (1974), where she links the control of women with the control of nature. Cixous is known for *écriture féminine*.
+
+N: 99
+U: 10
+T: McGann, Radiant Textuality
+Q: Who is the author of *Radiant Textuality*?
+a) Richard D. Altick
+b) James Thorpe
+c) Gerald Graff
+d) Jerome McGann
+ANS: d
+EXP: McGann's book (2001) is about literature and scholarly editing in the digital age, and he also built the online Rossetti Archive. Altick is the author of *The Art of Literary Research*.
+
+N: 100
+U: 6
+T: English education in India, chronology
+Q: Arrange these events in chronological order.
+A. English replaces Persian as the official language of the Company
+B. Arrival of Charles Grant in India
+C. Universities established in Calcutta, Bombay and Madras
+D. Construction of Fort William in Calcutta
+a) D, B, C, A
+b) D, A, C, B
+c) B, A, D, C
+d) D, B, A, C
+ANS: d
+EXP: The first Fort William was begun in the 1690s and Charles Grant came to India in the 1760s. English took the place of Persian in the 1830s, and the three universities opened in 1857.

@@ -1,0 +1,648 @@
+# id: net-2022-06-s2-p2
+# title: UGC NET English, December 2021 and June 2022, shift 2
+# exam: UGC NET
+# cycle: December 2021 and June 2022
+# short: June 2022 S2
+# paper: 2
+# held: 13 October 2022, second shift
+# sort: 2022.062
+# key: NTA final key, as marked on EnglishFolio.
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2021-june-2022-shift-2/
+# complete: no, 52 of 100; questions 53-100 left out because the source page could be read only as far as question 52
+
+N: 1
+U: 6
+T: Macaulay, Minute on Education
+Q: On which date did T. B. Macaulay present his "Minute on Education", which argued for English education in India?
+a) 12 March 1835
+b) 2 February 1835
+c) 22 January 1835
+d) 5 May 1835
+ANS: b
+EXP: Macaulay's Minute is dated 2 February 1835. Lord William Bentinck accepted it in his Resolution of 7 March 1835, so the March date in a) is a near miss for the wrong document.
+
+N: 2
+U: 8
+T: Johnson, The Rambler
+Q: This passage is considered the death-knell of neo-classical criticism. Who wrote it?
+"It ought to be the first endeavour of a writer to distinguish nature from custom; or that which is established because it is right, from that which is right only because it is established; that he may neither violate essential principles by a desire of novelty, nor debar himself from the attainment of beauties within his view, by a needless fear of breaking rules which no literary dictator had authority to enact."
+a) John Dryden
+b) Alexander Pope
+c) Samuel Johnson
+d) Joseph Addison
+ANS: c
+EXP: The passage closes Johnson's *Rambler* No. 156 (1751). Johnson is often called a neoclassical critic, but here, as in his defence of Shakespeare against the unities, he puts nature above rules. The balanced, weighty sentence is a clue to his style.
+
+N: 3
+U: 10
+T: Archival research
+Q: The postscript by Gabriel García Márquez to *The General in His Labyrinth* (1991), a novel about Simón Bolívar's last journey to the Caribbean coast of New Granada in 1830, is one of the finest examples of:
+a) reading an archive and using its contents
+b) processing archival information for theoretical judgement
+c) the irrelevance of an archive for an artist
+d) a novelist being misguided by the archive
+ANS: a
+EXP: In his closing note the novelist describes the letters, documents and helpers he used to rebuild Bolívar's journey day by day. The purpose is a story, not a theory, so b) is wrong. The novel first came out in Spanish in 1989.
+
+N: 4
+U: 10
+T: Data analysis methods
+Q: Which of these is NOT a method of data analysis?
+a) Qualitative method
+b) Quantitative method
+c) Mixed method
+d) Subjective method
+ANS: d
+EXP: Research manuals recognise qualitative, quantitative and mixed methods. "Subjective" may sound like "qualitative", but qualitative analysis follows a stated procedure and is not just personal opinion.
+
+N: 5
+U: 7
+T: Putnam, Bowling Alone
+Q: Who used the term "bowling alone" to describe the erosion of community ties in the United States?
+a) Frank Furedi
+b) Zygmunt Bauman
+c) Robert Bellah
+d) Robert Putnam
+ANS: d
+EXP: Putnam's *Bowling Alone* (2000) uses the fall in bowling leagues as a sign of declining social capital. Bellah's *Habits of the Heart* deals with American individualism too, and Bauman is known for "liquid modernity".
+
+N: 6
+U: 5
+T: Peirce, types of sign
+Q: Which of these is NOT a kind of sign as suggested by Charles Sanders Peirce?
+a) Icon
+b) Index
+c) Symbol
+d) Visual
+ANS: d
+EXP: An icon resembles its object (a portrait), an index is physically linked to it (smoke and fire), and a symbol works by convention (a word). A visual sign may be any of the three, so it is not a separate class.
+
+N: 7
+U: 10
+T: Oral history
+Q: Who among these was a major advocate of oral history?
+a) Sylvia Plath
+b) Esther Greenwood
+c) Paul Thompson
+d) Carolyn Steedman
+ANS: c
+EXP: Paul Thompson's *The Voice of the Past: Oral History* (1978) is a founding text of the method. Esther Greenwood is not a scholar at all but the heroine of Plath's *The Bell Jar*. Steedman is a historian known for her work on archives and life writing.
+
+N: 8
+U: 9
+T: Bakhtin, carnival
+Q: Who considers a text as a "site of struggle between authority and popular culture"?
+a) Roland Barthes
+b) Northrop Frye
+c) Mikhail Bakhtin
+d) Michel Foucault
+ANS: c
+EXP: The phrase sums up Bakhtin's view of carnival, in which popular laughter turns official order upside down. Foucault also writes on power, but in terms of discourse and institutions, not popular festivity.
+
+N: 9
+U: 2
+T: Samuel Butler, Hudibras
+Q: Samuel Butler's *Hudibras* reflects the revolt against:
+a) Puritanism
+b) Hellenism
+c) Humanism
+d) Anglicanism
+ANS: a
+EXP: This mock-heroic poem of the Restoration makes fun of the Presbyterian knight Sir Hudibras and his squire Ralpho, an Independent. Its rough octosyllabic couplets gave us the word "hudibrastic".
+
+N: 10
+U: 2
+T: Quarles, Emblems
+Q: Francis Quarles's *Emblems* is:
+a) a commentary on Homer's *Iliad*
+b) a commentary on a volume of Biblical illustrations
+c) a commentary on Virgil's *Aeneid*
+d) a commentary on Thomas More's *Utopia*
+ANS: b
+EXP: *Emblems* (1635) joins engraved pictures with verses that explain their religious meaning. It was the most popular emblem book in English and is useful background for George Herbert and the metaphysical image.
+
+N: 11
+U: 2
+T: Gascoigne, The Steele Glas
+Q: Who is the author of *The Steele Glas*?
+a) The Earl of Surrey
+b) Thomas Sackville
+c) George Gascoigne
+d) Edmund Spenser
+ANS: c
+EXP: Gascoigne's *The Steele Glas* (1576) is an early satire in blank verse; the glass is a mirror that shows society truthfully. Surrey is tempting because he introduced blank verse into English with his translation from the *Aeneid*.
+
+N: 12
+U: 1
+T: Lyndsay, Satire of the Three Estates
+Q: Sir David Lyndsay's *Satire of the Three Estates* is both:
+a) political and religious
+b) political and secular
+c) immoral and secular
+d) immoral and religious
+ANS: a
+EXP: This Scottish morality play of the mid-sixteenth century attacks the abuses of the clergy, the lords and the burgesses, who are the three estates. It asks for reform in both Church and state just before the Scottish Reformation.
+
+N: 13
+U: 2
+T: Walcott, Goats and Monkeys
+Q: Who used lines from Shakespeare's *Othello* to criticise racism in one of his poems?
+a) Edward Brathwaite
+b) Frantz Fanon
+c) Derek Walcott
+d) Ngũgĩ wa Thiong'o
+ANS: c
+EXP: Walcott's "Goats and Monkeys" takes its title from Othello's outburst in Act 4 and looks at the marriage of Othello and Desdemona through the language of race. Fanon and Ngũgĩ wrote on race and colonialism mainly in prose.
+
+N: 14
+U: 2
+T: Walcott, The Sea Is History
+Q: In the poem "The Sea Is History", Derek Walcott draws a parallel between:
+a) the evolution of mankind and nature
+b) the evolution of human history and religion
+c) the evolution of paganism and Christianity
+d) the evolution of Christianity and the slavery of Black people
+ANS: d
+EXP: The poem matches books of the Bible such as Genesis and Exodus with the stages of the slave trade and Caribbean history. The records of the enslaved lie in the sea and not in monuments. Option b) is close but far too general.
+
+N: 15
+U: 4
+T: Mandeville
+Q: *The Voyage and Travail of Sir John Mandeville* was written in:
+a) the Queen's English
+b) the Northumbrian dialect
+c) the Midland dialect
+d) Cockney
+ANS: c
+EXP: The answer refers to the English version in the Cotton manuscript, whose language is close to the Midland speech of Chaucer's time. Check: the book was first written in French in the fourteenth century, so no option describes the original.
+
+N: 16
+U: 2
+T: Gray, Elegy
+Q: "Elegy Written in a Country Churchyard" is written in:
+a) quatrains of ten-syllable lines
+b) octave and sestet
+c) heroic couplets
+d) alexandrines
+ANS: a
+EXP: Gray's poem (1751) uses iambic pentameter quatrains rhyming abab, a form often called the elegiac or heroic stanza. The word "heroic" may lead you to c), but couplets rhyme aa bb.
+
+N: 17
+U: 3
+T: Piercy, Woman on the Edge of Time
+Q: Marge Piercy's *Woman on the Edge of Time* (1976) is based on which work?
+a) Shulamith Firestone's *The Dialectic of Sex*
+b) Margaret Atwood's *The Handmaid's Tale*
+c) Lewis Carroll's *Alice in Wonderland*
+d) Donna Haraway's *A Cyborg Manifesto*
+ANS: a
+EXP: Firestone argued in 1970 that women would be free only when technology took over childbearing, and Piercy's future village Mattapoisett lives by that idea. Dates help here: the works by Atwood and Haraway both appeared in 1985, after the novel.
+
+N: 18
+U: 3
+T: Geetanjali Shree
+Q: Which of these is a short story by the Booker Prize winner Geetanjali Shree?
+a) *Khali Jagah*
+b) *Hamara Shahar Us Baras*
+c) "Bel Patra"
+d) *Mai*
+ANS: c
+EXP: "Bel Patra" was her first published story. The other three are novels. Her prize was the International Booker (2022), for *Tomb of Sand*, Daisy Rockwell's translation of *Ret Samadhi*.
+
+N: 19
+U: 7
+T: Women's movements, militancy
+Q: *Women of Palestine* (1982) and *Indian Women in Struggle* (1980) deal with:
+a) women's religious and family issues
+b) female militancy and political involvement
+c) women's struggle at their workplace
+d) women's reproductive rights
+ANS: b
+EXP: Both phrases are parts of longer titles: *We Shall Return: Women of Palestine* and Gail Omvedt's *We Will Smash This Prison! Indian Women in Struggle*. The words "return", "smash" and "struggle" point to political resistance.
+
+N: 20
+U: 3
+T: Kiran Desai, The Inheritance of Loss
+Q: Which author wrote the line "Could fulfillment ever be felt as deeply as loss?"
+a) Arundhati Roy
+b) Kiran Desai
+c) Shashi Tharoor
+d) Rohinton Mistry
+ANS: b
+EXP: It comes from the opening chapter of *The Inheritance of Loss* (2006), where Sai sits in the misty house at Kalimpong. The last word of the line echoes the title, which is the best clue.
+
+N: 21
+U: 6
+T: Wilkins, Bhagavad Gita
+Q: Who first translated the Bhagavad Gita into English?
+a) H. T. Colebrooke
+b) Alexander Duff
+c) Charles Wilkins
+d) Sir William Jones
+ANS: c
+EXP: Wilkins's *Bhagvat-Geeta* was published in London in 1785 with a preface by Warren Hastings. Sir William Jones, the usual wrong choice, translated Kalidasa's *Shakuntala* (1789) and founded the Asiatic Society.
+
+N: 22
+U: 4
+T: Pepys, Diary
+Q: Who is exclusively associated with diary writing in English?
+a) Samuel Pepys
+b) Samuel Johnson
+c) Ben Jonson
+d) Samuel Richardson
+ANS: a
+EXP: Pepys kept his diary in shorthand from 1660 to 1669 and recorded the Plague and the Great Fire of London. Richardson is linked with letters, through his epistolary novels, not with diaries.
+
+N: 23
+U: 2
+T: Browning, Abt Vogler
+Q: "Abt Vogler" is by:
+a) Matthew Arnold
+b) Robert Browning
+c) A. L. Tennyson
+d) none of the above
+ANS: b
+EXP: The poem is in *Dramatis Personae* (1864). A composer and organist thinks about the music he has just improvised and finds in it a promise that nothing good is ever lost.
+
+N: 24
+U: 2
+T: Browning, Cristina
+Q: What is the main emotion in Browning's "Cristina"?
+a) Sadness
+b) Aggression
+c) Love
+d) None of the above
+ANS: c
+EXP: The speaker believes that one look from Cristina joined their souls for ever, even though she has moved on. There is loss in the poem, which makes a) tempting, but he feels that he has gained her soul.
+
+N: 25
+U: 3
+T: Characters in nineteenth-century novels
+Q: Which character and novel are correctly paired?
+a) Heathcliff: *Mansfield Park*
+b) Maggie Tulliver: *The Mill on the Floss*
+c) Josiah Bounderby: *Wuthering Heights*
+d) Fanny Price: *Hard Times*
+ANS: b
+EXP: Maggie Tulliver is George Eliot's heroine. The other three names have been shuffled: Heathcliff belongs to *Wuthering Heights*, Bounderby to *Hard Times* and Fanny Price to *Mansfield Park*.
+
+N: 26
+U: 3
+T: Hemingway, The Old Man and the Sea
+Q: Which work has Santiago as its protagonist?
+a) *Mansfield Park*
+b) *The Mayor of Casterbridge*
+c) *The Old Man and the Sea*
+d) *The Lord of the Rings*
+ANS: c
+EXP: Santiago is the old Cuban fisherman of Hemingway's novella (1952), who goes eighty-four days without a catch and then hooks a giant marlin. Paulo Coelho's *The Alchemist* also has a hero of this name.
+
+N: 27
+U: 3
+T: Bankim Chandra Chatterjee, Anandamath
+Q: Which text gave us the slogan "Vande Mataram"?
+a) *Anandamath*
+b) *Mrinalini*
+c) *Durgeshnandini*
+d) *Kapalkundala*
+ANS: a
+EXP: The song appears in *Anandamath* (1882), set against the Sannyasi rebellion of the late eighteenth century. All four novels are by Bankim, and *Durgeshnandini* (1865) was his first in Bengali.
+
+N: 28
+U: 8
+T: Wimsatt, Intentional Fallacy
+Q: Who is associated with the term "Intentional Fallacy"?
+a) W. K. Wimsatt
+b) Roland Barthes
+c) J. Hillis Miller
+d) John Keats
+ANS: a
+EXP: Wimsatt and Monroe Beardsley published "The Intentional Fallacy" in 1946, arguing that an author's intention is neither available nor desirable as a standard for judging a poem. Barthes's "Death of the Author" also sets the author aside, but it comes later and from another tradition.
+
+N: 29
+U: 3
+T: Graham Greene, The Power and the Glory
+Q: Which work is set against religious persecution in Mexico?
+a) *The Power and the Glory*
+b) *For Whom the Bell Tolls*
+c) *In Our Time*
+d) All of the above
+ANS: a
+EXP: Greene's novel (1940) follows a hunted "whisky priest" in the state of Tabasco, where the Church had been outlawed. The other two are by Hemingway, and *For Whom the Bell Tolls* is about the Spanish Civil War.
+
+N: 30
+U: 2
+T: Movement poets
+Q: Who coined the term "The Movement"?
+a) F. W. Bateson
+b) F. R. Leavis
+c) J. D. Scott
+d) I. A. Richards
+ANS: c
+EXP: J. D. Scott, literary editor of *The Spectator*, used it in 1954 for writers such as Larkin, Amis, Davie and Wain. Robert Conquest's anthology *New Lines* (1956) then made the group known.
+
+N: 31
+U: 2
+T: South Asian poets and poems
+Q: Match the poets with their works.
+| A. Yasmine Gooneratne | I. "Postcard from Kashmir" |
+| B. Imtiaz Dharker | II. "Advice to Women" |
+| C. Agha Shahid Ali | III. *Postcards from God* |
+| D. Eunice de Souza | IV. "This Language, This Woman" |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-III, C-I, D-II
+c) A-I, B-II, C-III, D-IV
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: The two "postcards" are the trap: the Kashmiri American poet Agha Shahid Ali wrote "Postcard from Kashmir", and Imtiaz Dharker's book is *Postcards from God*. "Advice to Women" is de Souza's witty poem about keeping cats.
+
+N: 32
+U: 1
+T: Virahsawmy, Toufann
+Q: Dev Virahsawmy's *Toufann* is an adaptation of which play by Shakespeare?
+a) *Hamlet*
+b) *Macbeth*
+c) *Twelfth Night*
+d) *The Tempest*
+ANS: d
+EXP: The title means "storm" or "tempest". Virahsawmy writes in Mauritian Creole and reshapes the play to question race and power on an island after colonial rule.
+
+N: 33
+U: 1
+T: Bhavabhuti, Uttararamacharita
+Q: *Uttararamacharita* by ______ is based on Valmiki's *Ramayana*.
+a) Bhasa
+b) Bhavabhuti
+c) Bharavi
+d) Kalidasa
+ANS: b
+EXP: Bhavabhuti's Sanskrit play deals with Rama's later life, the exile of Sita and their reunion, and is famous for karuna rasa. Bhasa wrote Rama plays too, such as *Pratimanataka*, which makes a) tempting.
+
+N: 34
+U: 2
+T: Vachana poetry
+Q: In Kannada literature, the Vachana Movement dealt with:
+a) progressive values
+b) Vedic themes
+c) Vedantic thoughts
+d) Upanishadic ideas
+ANS: a
+EXP: The vachanas of twelfth-century poets such as Basavanna, Akka Mahadevi and Allama Prabhu reject caste, ritual and priestly authority in plain Kannada. A. K. Ramanujan translated many of them in *Speaking of Siva*.
+
+N: 35
+U: 8
+T: Wordsworth, on poetic diction
+Q: "Inane gaudiness" is a phrase used about Neo-classicism by:
+a) William Wordsworth
+b) S. T. Coleridge
+c) Matthew Arnold
+d) T. S. Eliot
+ANS: a
+EXP: In the Advertisement to *Lyrical Ballads* (1798) Wordsworth complains of the "gaudiness and inane phraseology" of many modern writers. Arnold also attacked the eighteenth century, but as an age of prose and reason.
+
+N: 36
+U: 8
+T: Aristotle, hamartia
+Q: Who defined "hamartia" as a "tragic flaw"?
+a) Aristotle
+b) Dr Samuel Johnson
+c) Matthew Arnold
+d) A. C. Bradley
+ANS: a
+EXP: The term is Aristotle's: in the *Poetics* the tragic hero falls through hamartia and not through vice. Check: in Aristotle the word means an error or mistake; reading it as a flaw of character is a later idea often linked with Bradley's *Shakespearean Tragedy*, so d) also has a case.
+
+N: 37
+U: 9
+T: Fanon, Black Skin, White Masks
+Q: Which critic wrote: "I was indignant; I demanded an explanation. Nothing happened. I burst apart"?
+a) Gayatri Chakravorty Spivak
+b) Homi K. Bhabha
+c) Stuart Hall
+d) Frantz Fanon
+ANS: d
+EXP: It is from the chapter on the lived experience of the Black man in *Black Skin, White Masks* (1952), where a white child's cry fixes the speaker as an object. Bhabha wrote a well-known foreword to an English edition, which makes him the likely trap.
+
+N: 38
+U: 4
+T: Bahadur, Coolie Woman
+Q: Gaiutra Bahadur is a ______ writer.
+a) Mauritian
+b) Fijian
+c) Trinidadian
+d) Guyanese
+ANS: d
+EXP: She was born in Guyana and grew up in the United States. *Coolie Woman* (2013) traces her great-grandmother's passage as an indentured worker to what was then British Guiana.
+
+N: 39
+U: 3
+T: Hesse, Siddhartha
+Q: Hermann Hesse's *Siddhartha* was originally written in:
+a) French
+b) Russian
+c) English
+d) German
+ANS: d
+EXP: Hesse, a German-born writer who became a Swiss citizen, published it in German in 1922. Its hero lives at the time of the Buddha but is a different person.
+
+N: 40
+U: 4
+T: Lal, Rama's Banishment
+Q: Brij V. Lal's *Rama's Banishment* deals with the history of Fiji over a period of:
+a) 50 years
+b) 100 years
+c) 150 years
+d) 200 years
+ANS: c
+EXP: The book is about the Indian community in Fiji, whose history begins with the arrival of indentured workers in 1879. Check: it is a centenary volume covering 1879-1979, which supports b), and it was edited by Vijay Mishra with Brij Lal as a contributor.
+
+N: 41
+U: 3
+T: Magic realism
+Q: Which of these novels use magic realism as a narrative tool?
+A. *The Shadow Lines*
+B. *One Hundred Years of Solitude*
+C. *Midnight's Children*
+D. *Beloved*
+E. *Kanthapura*
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) B, C, D and E only
+ANS: b
+EXP: García Márquez, Rushdie and Toni Morrison all let impossible events stand as fact in a realistic world. *Kanthapura* uses legend and an oral storyteller, but that is a village way of telling history, not magic realism.
+
+N: 42
+U: 3
+T: Welsh, novels
+Q: Which of these are novels by Irvine Welsh?
+A. *The Acid House*
+B. *Trainspotting*
+C. *Beside the Ocean of Time*
+D. *Filth*
+E. *Mavis Belfrage* (printed as "Maris Belfrage" in the paper)
+a) B, D and E only
+b) A, B and C only
+c) B, C and D only
+d) A, B and D only
+ANS: d
+EXP: *Beside the Ocean of Time* is by George Mackay Brown and *Mavis Belfrage* by Alasdair Gray, both Scottish like Welsh. *The Acid House* is in fact a collection of stories, but d) is still the only option made up of Welsh's books alone.
+
+N: 43
+U: 9
+T: Lacan, three orders
+Q: Which of these terms are related exclusively to Jacques Lacan?
+A. Real
+B. Id
+C. Symbolic
+D. Ego
+E. Imaginary
+a) A and B only
+b) B and D only
+c) C and E only
+d) A and E only
+ANS: c
+EXP: Lacan's three orders are the Imaginary, the Symbolic and the Real, while id and ego come from Freud. Check: d) also names two of Lacan's orders, so it fits as well as c); the full answer, A, C and E, is not offered.
+
+N: 44
+U: 1
+T: Tagore, plays
+Q: Which of these works are NOT by Rabindranath Tagore?
+A. *Visarjan*
+B. *Chandalika*
+C. *Muktadhara*
+D. *Parineeta*
+E. *Punarnava*
+a) A and B only
+b) B and C only
+c) D and E only
+d) A and C only
+ANS: c
+EXP: *Parineeta* is by Sarat Chandra Chattopadhyay and *Punarnava* by the Hindi writer Hazari Prasad Dwivedi. The first three are plays by Tagore; *Visarjan* is known in English as *Sacrifice*.
+
+N: 45
+U: 3
+T: Booker Prize, film versions
+Q: Which of these films were based on novels that won the Booker Prize?
+A. *Life of Pi*
+B. *The Remains of the Day*
+C. *Milkman*
+D. *The Sellout*
+E. *The Inheritance of Loss*
+a) B and E only
+b) A and B only
+c) C and D only
+d) B and D only
+ANS: b
+EXP: Ang Lee filmed Yann Martel's *Life of Pi* in 2012 and James Ivory filmed Ishiguro's *The Remains of the Day* in 1993. The other three novels also won the prize, but the question asks about films.
+
+N: 46
+U: 2
+T: Dramatic monologue
+Q: Which statements about the dramatic monologue are correct?
+A. The dramatic monologue ensures a reciprocal dialogue with the narrator.
+B. Nineteenth-century poets fully exploited the form.
+C. Robert Langbaum's *The Poetry of Experience* discusses the dramatic monologue.
+D. Linguistic pragmatics makes the narcissistic speaker of a dramatic monologue speak exclusively.
+E. The speaker and the listener in Robert Browning's dramatic monologues share the same level of communication.
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) B, D and E only
+ANS: b
+EXP: Only one person speaks in a dramatic monologue. The listener is present but silent, so A and E are both wrong. Langbaum's study (1957) explains how the form holds sympathy and judgement in tension.
+
+N: 47
+U: 9
+T: Postcolonial critics
+Q: Which postcolonial critics used the ideas of Lacan, Foucault and Derrida while criticising "Euro-centrism"?
+A. Homi Bhabha
+B. Gayatri Chakravorty Spivak
+C. Abdul JanMohamed
+D. Edward Said
+E. Aimé Césaire
+a) A, B, C and D only
+b) A, B and C only
+c) B, C, D and E only
+d) C, D and E only
+ANS: a
+EXP: Said draws on Foucault, Spivak on Derrida and Bhabha on Lacan and Derrida. Césaire's *Discourse on Colonialism* (1950) came before the main work of these French thinkers, so E is out.
+
+N: 48
+U: 3
+T: Postcolonial writers and countries
+Q: Which writers and countries are correctly paired?
+A. George Lamming: Barbados
+B. Ben Okri: Nigeria
+C. Fred D'Aguiar: Australia
+D. Wilson Harris: Guyana
+E. Zulfikar Ghose: India
+a) A, C and D only
+b) B, C and D only
+c) C, D and E only
+d) A, B and D only
+ANS: d
+EXP: D'Aguiar was born in London to Guyanese parents and spent his childhood in Guyana. Ghose was born in Sialkot, now in Pakistan, and is counted as a Pakistani-American writer. Every option except d) contains the wrong pair C.
+
+N: 49
+U: 1
+T: Sanskrit writers and works
+Q: Which writers and works are correctly paired?
+A. Kalidasa: *Amoghavarsha*
+B. Bhavabhuti: *Uttararamacharita*
+C. Bhasa: *Urubhanga*
+D. Rajashekhara: *Rajatarangini*
+E. Somadeva: *Kathasaritsagara*
+a) A, C and D only
+b) C, D and E only
+c) B, C and E only
+d) B, D and E only
+ANS: c
+EXP: *Rajatarangini*, the chronicle of the kings of Kashmir, is by Kalhana, and Amoghavarsha was a Rashtrakuta king, not a work by Kalidasa. Rajashekhara is known for *Karpuramanjari* and *Kavyamimamsa*.
+
+N: 50
+U: 8
+T: Pope, An Essay on Criticism
+Q: Which statements about Pope's *An Essay on Criticism* are true?
+A. It is "an inquiry into the nature and value of poetry".
+B. It presents "a series of generalizations about good taste".
+C. It explores the challenges of impartial and just criticism.
+D. It underlines the traits of "the good critic".
+E. It critically reflects on Plato's rejection of poetry.
+a) A and B only
+b) B and C only
+c) A, B, C and E only
+d) B, C and D only
+ANS: d
+EXP: Pope's verse essay (1711) is about how to judge, with rules on taste, pride and fairness and a portrait of the ideal critic. Statements A and E fit a defence of poetry, such as Sidney's *Apology*, much better.
+
+N: 51
+U: 9
+T: Bakhtin, carnival
+Q: Which statements apply to the term "carnival"?
+A. It became important through the work of the Russian theorist Mikhail Bakhtin.
+B. It means the way in which popular humour subverts official authority in classical, medieval and Renaissance texts and culture.
+C. It overturns the established hierarchy and sets up a popular and democratic counter-culture.
+D. It brings out the serious elements in literature.
+E. It is used as a critical tool for the interpretation of poetry.
+a) A, B and C only
+b) A and B only
+c) B and C only
+d) A and C only
+ANS: a
+EXP: Bakhtin developed the idea in *Rabelais and His World*. Carnival celebrates laughter and the body, so D is wrong, and he linked it with the novel more than with poetry, so E is wrong too.
+
+N: 52
+U: 9
+T: Postcolonial criticism, premises
+Q: Which of these are premises of postcolonial criticism?
+A. It rejects the claims of universalism made in canonical Western literature.
+B. It foregrounds questions of cultural difference and diversity in literary texts.
+C. It acts on the principles of peaceful co-existence.
+D. It celebrates "hybridity" and "cultural polyvalency".
+E. It resists any attempt at homogenization based on race, class and nationality.
+a) A, B and D only
+b) A, B, D and E only
+c) B, C and D only
+d) C and D only
+ANS: b
+EXP: A, B, D and E all follow from its attack on a single Western standard. Peaceful co-existence is a principle of diplomacy, remembered from the Panchsheel agreement, and not of a criticism that studies conflict and power. Option a) is incomplete because it leaves out E.

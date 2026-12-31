@@ -1,0 +1,503 @@
+# id: set-2024-p1
+# title: MP SET Paper 1, 2024
+# exam: MP SET
+# cycle: SET 2024
+# short: 2024
+# paper: 1
+# held: 15 December 2024
+# sort: 2024.121
+# key: Worked out by us; we could not open MPPSC's final key.
+# source: https://www.adda247.com/jobs/wp-content/uploads/sites/13/2024/12/02152342/MP-SET-2024-Question-Paper-General-Paper-on-Teaching-and-Research-Aptitude.pdf
+# complete: no, 43 of 50; questions 27 and 35 left out because the diagram and the graph could not be read, and questions 1, 3, 6, 16 and 18 left out because more than one option can be defended and we could not see the official key
+
+// Booklet Set A. Question numbers and option order are those of Set A.
+
+N: 2
+U: 1
+T: Skinner, definition of teaching
+Q: Who described teaching as the arrangement of contingencies of reinforcement?
+a) Skinner
+b) Ryans
+c) Gaze
+d) Clarke
+ANS: a
+EXP: B. F. Skinner, the behaviourist behind operant conditioning, saw teaching as arranging conditions so that the right responses are reinforced. The word "reinforcement" points straight to him.
+
+N: 4
+U: 1
+T: Reflective practice cycle
+Q: Which of these is not a stage in the reflective practice cycle of teaching?
+a) Mentoring
+b) Planning
+c) Transacting
+d) Assessing
+ANS: a
+EXP: A reflective teacher plans a lesson, transacts (teaches) it, assesses how it went and uses that to plan again. Mentoring is support given by an experienced colleague; it can help reflection but is not a stage of the cycle.
+
+N: 5
+U: 1
+T: Bulletin boards
+Q: Which of these is not something displayed on a bulletin board?
+a) Book jackets
+b) Brochures
+c) Photographs
+d) Teacher
+ANS: d
+EXP: A bulletin board is a visual aid for flat display material such as book jackets, brochures and photographs. The teacher arranges the board but is not an item on it.
+
+N: 7
+U: 2
+T: Control in experimental research
+Q: In experimental research, what does the term "control" refer to?
+a) Enhancing the experimental conditions
+b) Restraining the experimental conditions
+c) Ignoring the experimental conditions
+d) Maximizing the experimental conditions
+ANS: b
+EXP: Control means restraining the experimental conditions so that outside variables do not affect the result. Only then can a change in the dependent variable be credited to the independent variable.
+
+N: 8
+U: 2
+T: Computer data analysis
+Q: When researchers develop skills in computer data analysis, which step must they be aware of first?
+a) Storing the data in the computer
+b) Running the computer program
+c) Organising and coding the data
+d) Selecting a suitable software package
+ANS: c
+EXP: Raw data must be organised and coded before a computer can use it. Storing the data, choosing the software and running the program all come after that.
+
+N: 9
+U: 2
+T: Research report layout
+Q: What are the three main components in the layout of a comprehensive research report?
+a) Introduction, Methods, Results
+b) Abstract, Literature Review, Conclusion
+c) Title Page, References, Appendices
+d) Preliminary pages, Main text, End matter
+ANS: d
+EXP: A full report has preliminary pages (title, preface, contents), the main text, and end matter (appendices, bibliography, index). Introduction, methods and results are all parts of the main text only.
+
+N: 10
+U: 2
+T: Ethics
+Q: What is the theory of right and wrong conduct called?
+a) Ethics
+b) Morals
+c) Values
+d) Principles
+ANS: a
+EXP: Ethics is the systematic study, or theory, of right and wrong conduct. Morals are the actual standards that people or groups hold, which is why that option tempts.
+
+P: (Passage summarised in our own words.) The movement for women's rights began in the mid-nineteenth century and is now worldwide. Women have campaigned for the vote, jobs, suitable education, the right to own property and equality within marriage. The United Nations set up a commission in 1946 to study the position of women and suggest improvements. UNESCO has helped by drawing women into educational and cultural programmes, and national women's groups work through international networks. Progress has been uneven, and a major reason is illiteracy, which the author says affects about half of the world's people. Some activists therefore work for basic schooling. Others press for the removal of older protective laws, such as limits on night work, which now restrict women's freedom.
+
+N: 11
+U: 3
+T: Passage: women's movement
+Q: According to the passage, what is one major reason for the disparity faced by women?
+a) Unemployment
+b) Illiteracy
+c) Poverty
+d) Superstition
+ANS: b
+EXP: The passage links the uneven progress of women mainly to illiteracy. Unemployment and poverty sound likely from general knowledge, but the passage does not give them as the reason.
+
+N: 12
+U: 3
+T: Passage: women's movement
+Q: According to the passage, how has the women's movement progressed?
+a) Smoothly
+b) At a very slow pace
+c) Unevenly
+d) Satisfactorily
+ANS: c
+EXP: The passage calls the progress uneven: some places and groups have moved ahead while others lag. That is different from saying it was very slow everywhere.
+
+N: 13
+U: 3
+T: Passage: women's movement
+Q: According to the passage, what are women's rights workers now pressing for?
+a) Removal of early protective legislation
+b) Equal pay for equal work
+c) The right to vote
+d) Freedom to move
+ANS: a
+EXP: They want old protective laws removed because rules such as limits on night work now act as discrimination. The vote is mentioned as a cause of the wider movement, not as this present demand.
+
+N: 14
+U: 3
+T: Passage: women's movement
+Q: According to the passage, which body has helped women advance through educational and cultural programmes?
+a) United Nations Organisation
+b) World Trade Organisation
+c) UNESCO
+d) None of the above
+ANS: c
+EXP: UNESCO is named for bringing women into educational and cultural programmes. The United Nations is the trap: its role in the passage is the 1946 commission on the status of women.
+
+N: 15
+U: 3
+T: Passage: women's movement
+Q: According to the passage, which of these was not a cause that women activists fought for?
+a) Equal rights within marriage
+b) The right to vote
+c) Elementary education
+d) Freedom from poverty
+ANS: d
+EXP: Equality in marriage, the vote and basic schooling are all mentioned in the passage. Freedom from poverty is not.
+
+P: end
+
+N: 17
+U: 4
+T: Communication process
+Q: Put these six phases of the communication process in the right order.
+(i) The sender has an idea
+(ii) The receiver gets the message
+(iii) The sender transmits the message
+(iv) The receiver decodes the message
+(v) The sender encodes the message
+(vi) The receiver sends feedback
+a) (ii), (i), (iii), (v), (vi), (iv)
+b) (i), (v), (iii), (ii), (iv), (vi)
+c) (i), (iii), (ii), (v), (iv), (vi)
+d) (v), (i), (ii), (iv), (iii), (vi)
+ANS: b
+EXP: The order is idea, encoding, transmission, receipt, decoding, feedback. Option c fails because a message must be encoded before it can be transmitted.
+
+N: 19
+U: 4
+T: Intrapersonal communication
+Q: Keeping a diary or journal to record the events of the day is an example of which kind of communication?
+a) Interpersonal communication
+b) Intrapersonal communication
+c) Mass communication
+d) Non-verbal communication
+ANS: b
+EXP: A diary is communication with oneself, which is intrapersonal. Interpersonal communication, with "inter" meaning between, needs at least two people.
+
+N: 20
+U: 4
+T: Mediated communication
+Q: What is the process of transmitting a message through some technology called?
+a) Mediating communication
+b) Public communication
+c) Interpersonal communication
+d) None of the above
+ANS: a
+EXP: When a technology such as the telephone, e-mail or video stands between sender and receiver, the communication is mediated. Interpersonal communication can happen face to face with no technology at all.
+
+N: 21
+U: 5
+T: Percentages, profit
+Q: A shopkeeper sells a book for Rs. 500 and makes a profit of 25%. What was the cost price of the book?
+a) Rs. 250
+b) Rs. 300
+c) Rs. 350
+d) Rs. 400
+ANS: d
+EXP: Selling price = 125% of cost price, so cost price = 500 / 1.25 = Rs. 400. Proof: 25% of 400 is 100, and 400 + 100 = 500.
+
+N: 22
+U: 5
+T: Speed, time and distance
+Q: A student walks from the village to school at 4 km/h and walks back at 6 km/h. The whole journey takes 4 hours 10 minutes. How far is the school from the village?
+a) 10 km
+b) 20 km
+c) 25 km
+d) 30 km
+ANS: a
+EXP: Let the distance be d. Then d/4 + d/6 = 25/6 hours, so 5d/12 = 25/6 and d = 10 km. The trap is 20 km, which is the distance both ways.
+
+N: 23
+U: 5
+T: Letter series
+Q: Which letter comes next in the series A, F, C, H, E, J, ?
+a) F
+b) G
+c) K
+d) L
+ANS: b
+EXP: The steps are +5, -3, +5, -3, +5, so the next step is -3: J goes back three letters to G. Another way to see it is as two mixed series, A C E G and F H J.
+
+N: 24
+U: 5
+T: Number series
+Q: Which number comes next in the series 11, 24, 75, 304, ?
+a) 1525
+b) 1640
+c) 1750
+d) 1800
+ANS: a
+EXP: Multiply and add the same number, which grows by one each time: 11 x 2 + 2 = 24, 24 x 3 + 3 = 75, 75 x 4 + 4 = 304, so 304 x 5 + 5 = 1525.
+
+N: 25
+U: 5
+T: Coding and decoding
+Q: In a code language, PRAGYESH is written as ARPGYHSE. How is DHARMESH written in that code?
+a) AHDMRHSE
+b) AHDRMHSE
+c) AHDRMSHE
+d) HSEMRAHD
+ANS: b
+EXP: The first three letters are reversed (PRA to ARP), the middle two stay (GY), and the last three are reversed (ESH to HSE). So DHA, RM, ESH becomes AHD, RM, HSE. Option a wrongly swaps the middle letters as well.
+
+N: 26
+U: 6
+T: Syllogism, figure
+Q: What is the figure of this syllogism?
+All Greeks are men.
+All Athenians are Greeks.
+Therefore, all Athenians are men.
+a) First figure
+b) Second figure
+c) Third figure
+d) Fourth figure
+ANS: a
+EXP: The middle term is "Greeks". It is the subject of the major premise and the predicate of the minor premise, and that position defines the first figure. The mood is AAA, so the full form is AAA-1 (Barbara).
+
+N: 28
+U: 6
+T: Square of opposition
+Q: In the traditional square of opposition, which pair of propositions are sub-contraries?
+a) A and E
+b) I and O
+c) E and O
+d) A and I
+ANS: b
+EXP: I (some S are P) and O (some S are not P) are sub-contraries: both can be true, but both cannot be false. A and E are contraries, while A and I, and E and O, are subalterns.
+
+N: 29
+U: 6
+T: Buddhist logic, svalakshana
+Q: According to the Buddhists, by which means is svalakshana (the unique particular) known?
+a) Perception
+b) Inference
+c) Sabda (verbal testimony)
+d) Both perception and inference
+ANS: a
+EXP: For Dignaga and Dharmakirti, perception grasps the unique particular (svalakshana) and inference grasps the general feature (samanyalakshana). Each means of knowledge has its own object, so "both" is wrong.
+
+N: 30
+U: 6
+T: Pramanas, Prabhakara Mimamsa
+Q: Which means of valid knowledge (pramana) is not accepted by the Prabhakara school of Mimamsa?
+a) Sabda (verbal testimony)
+b) Arthapatti (postulation)
+c) Anupalabdhi (non-apprehension)
+d) Upamana (comparison)
+ANS: c
+EXP: The Prabhakara school accepts five pramanas: perception, inference, comparison, testimony and postulation. The rival Bhatta school of Kumarila adds a sixth, anupalabdhi.
+
+N: 31
+U: 2
+T: Pilot survey
+Q: What is a pilot survey?
+a) A survey made from the air with the help of a pilot
+b) A survey that tries out the questions on a small group of respondents so that they can be improved
+c) A survey of the entire population
+d) None of the above
+ANS: b
+EXP: A pilot survey is a small rehearsal of the main survey that shows up unclear questions and practical problems. A survey of the entire population is a census.
+
+N: 32
+U: 2
+T: Steps of research
+Q: What is the first step of research?
+a) Collecting data
+b) Analysing data
+c) Identifying a problem
+d) Pilot survey
+ANS: c
+EXP: Research starts by identifying a problem, because the design, the tools and the data all depend on it. A pilot survey comes later, when the tools are ready to be tested.
+
+N: 33
+U: 2
+T: Research design
+Q: What is the blueprint of a research work called?
+a) Research design
+b) Statement of the problem
+c) Literature survey
+d) Data collection
+ANS: a
+EXP: The research design is the plan or blueprint for collecting, measuring and analysing data. The statement of the problem says what will be studied, not how.
+
+N: 34
+U: 2
+T: Secondary data
+Q: What do we call data that have been collected and compiled by other people?
+a) Primary data
+b) Secondary data
+c) Both primary and secondary data
+d) None of the above
+ANS: b
+EXP: Data already gathered by someone else, such as census reports or published records, are secondary for the person who reuses them. Primary data are collected first-hand by the researcher.
+
+N: 36
+U: 8
+T: Transmission media
+Q: Which of these wired transmission media is the fastest?
+a) Twisted pair
+b) Coaxial cable
+c) Fibre optics
+d) Cellular telephone
+ANS: c
+EXP: Fibre optic cable carries data as light and gives far higher speeds than copper twisted pair or coaxial cable. Cellular telephone is wireless, so it does not belong in the group at all.
+
+N: 37
+U: 8
+T: e-RaKAM portal
+Q: The e-RaKAM portal is meant for the welfare of which group?
+a) The mining industry
+b) Farmers
+c) Students
+d) The e-business industry
+ANS: b
+EXP: e-RaKAM is short for e-Rashtriya Kisan Agri Mandi, an online auction platform for farm produce launched in 2017. "Kisan" in the full form gives the answer.
+
+N: 38
+U: 8
+T: IP address
+Q: What is the unique number given to each host computer on the Internet called?
+a) IP address
+b) Terminal address
+c) System address
+d) Node address
+ANS: a
+EXP: The Internet Protocol (IP) address identifies a host on the network. IPv4 addresses have 32 bits and IPv6 addresses have 128 bits.
+
+N: 39
+U: 8
+T: NIC
+Q: Which institution provides technology-driven solutions to the Central and State governments?
+a) NASSCOM
+b) NIC
+c) State Bank of India
+d) All of the above
+ANS: b
+EXP: The National Informatics Centre (NIC) builds and runs IT systems for the Central and State governments. NASSCOM is a trade association of the Indian IT industry.
+
+N: 40
+U: 8
+T: URL
+Q: What does URL stand for?
+a) Unique Resource Locator
+b) Universal Resource Locator
+c) Uniform Resource Locator
+d) United Resource Locator
+ANS: c
+EXP: URL stands for Uniform Resource Locator, the full address of a page or file on the web. "Universal" is the common wrong guess.
+
+N: 41
+U: 9
+T: Gandhi Sagar, Chambal
+Q: On which river was the Gandhi Sagar reservoir built?
+a) Betwa
+b) Chambal
+c) Damodar
+d) Mahanadi
+ANS: b
+EXP: Gandhi Sagar dam stands on the Chambal in Madhya Pradesh, upstream of Rana Pratap Sagar in Rajasthan. The well-known large dam on the Mahanadi is Hirakud.
+
+N: 42
+U: 9
+T: Solid waste, Ghazipur landfill
+Q: Where is the Ghazipur landfill site, used for dumping waste, located?
+a) Madhya Pradesh
+b) Uttar Pradesh
+c) Delhi
+d) Haryana
+ANS: c
+EXP: The Ghazipur landfill is in East Delhi. The trap is Uttar Pradesh, which has a town and district also named Ghazipur.
+
+N: 43
+U: 9
+T: Saline soils
+Q: Salt-affected soils are classified by electrical conductivity (EC) and sodium adsorption ratio (SAR). Which values mark a saline soil?
+a) EC less than 4, SAR less than 13
+b) EC more than 4, SAR less than 13
+c) EC less than 4, SAR more than 13
+d) EC more than 4, SAR more than 13
+ANS: b
+EXP: A saline soil has much soluble salt (EC above 4 dS/m) but little sodium hazard (SAR below 13). Low EC with high SAR marks a sodic soil, and high values of both mark a saline-sodic soil.
+
+N: 44
+U: 9
+T: BioE3 policy
+Q: What does BioE3 stand for in the Government of India's BioE3 policy, run by the Department of Biotechnology?
+a) Biology for Economy, Energy, Environment
+b) Biotechnology for Ecology, Ecosystem, Environment
+c) Biotechnology for Energy, Self-Employment, Environment
+d) Biotechnology for Economy, Environment, Employment
+ANS: d
+EXP: The three Es are Economy, Environment and Employment. The policy, approved in August 2024, promotes high-performance biomanufacturing.
+
+N: 45
+U: 9
+T: National Green Hydrogen Mission
+Q: By which year does the National Green Hydrogen Mission aim to produce at least 5 million metric tonnes (MMT) of green hydrogen a year?
+a) 2045
+b) 2047
+c) 2030
+d) 2070
+ANS: c
+EXP: The mission, approved in January 2023, sets the 5 MMT a year target for 2030. The other tempting dates belong to other goals: 2047 for energy independence and 2070 for net zero emissions.
+
+N: 46
+U: 10
+T: Nalanda, World Heritage
+Q: In which year were the ruins of Nalanda University declared a UNESCO World Heritage Site?
+a) 2014
+b) 2016
+c) 2015
+d) 2017
+ANS: b
+EXP: The archaeological site of Nalanda Mahavihara in Bihar was added to the World Heritage List in 2016.
+
+N: 47
+U: 10
+T: UGC Act
+Q: In which year did Parliament pass the Act that set up the University Grants Commission?
+a) 1948
+b) 1950
+c) 1956
+d) 1980
+ANS: c
+EXP: The UGC began work in 1953 and became a statutory body through the UGC Act of 1956. The year 1948 is when the University Education Commission under Radhakrishnan was appointed.
+
+N: 48
+U: 10
+T: SANKALP scheme
+Q: What does SANKALP, a scheme of the Ministry of Skill Development and Entrepreneurship, stand for?
+a) Skill Awareness and Knowledge Assessment for Livelihood Promotion
+b) Skill Addition and Knowledge Assessment for Livelihood Promotion
+c) Skill Acquisition and Knowledge Awareness for Livelihood Promotion
+d) None of the above
+ANS: c
+EXP: SANKALP is Skill Acquisition and Knowledge Awareness for Livelihood Promotion, a World Bank supported programme to improve short-term skill training. Remember the pair: skills are acquired, knowledge is made aware.
+
+N: 49
+U: 10
+T: Annie Besant, national education
+Q: Who among these was a strong critic of Western education in India?
+a) Thomas Babington Macaulay
+b) R. Dyer
+c) Annie Besant
+d) James Fergusson
+ANS: c
+EXP: Annie Besant argued for a national education rooted in Indian culture and founded the Central Hindu College at Banaras in 1898. Macaulay is the opposite case: his Minute of 1835 pushed for Western education in English.
+
+N: 50
+U: 10
+T: Ancient universities
+Q: Match the ancient universities with their present location.
+| (a) Nalanda University | (i) Bihar |
+| (b) Takshashila University | (ii) Odisha |
+| (c) Vikramshila University | (iii) Pakistan |
+| (d) Pushpagiri University | (iv) Uttar Pradesh |
+a) (a)-(i), (b)-(iii), (c)-(i), (d)-(ii)
+b) (a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)
+c) (a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)
+d) (a)-(i), (b)-(ii), (c)-(i), (d)-(iii)
+ANS: a
+EXP: Nalanda and Vikramshila are both in Bihar, Takshashila (Taxila) is in Pakistan, and Pushpagiri is in Odisha. Uttar Pradesh is an extra item that matches nothing.

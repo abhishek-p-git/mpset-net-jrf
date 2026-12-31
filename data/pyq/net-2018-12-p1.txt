@@ -1,0 +1,653 @@
+# id: net-2018-12-p1
+# title: UGC NET Paper 1, December 2018
+# exam: UGC NET
+# cycle: December 2018
+# short: Dec 2018
+# paper: 1
+# held: 22 December 2018, first shift
+# sort: 2018.12
+# key: Answer key published with the paper at visionjrf.com
+# source: https://visionjrf.com/previous-year-papers/p1-2018-12-22-m
+# complete: yes
+
+N: 1
+U: 1
+T: Teaching aims, science
+Q: Which is the best field of study to improve the ability of students to experiment and analyse?
+a) History
+b) Science
+c) Languages
+d) Economics
+ANS: b
+EXP: Science works by observing, testing and analysing, so it trains both skills together. The other subjects build analysis too, but experiments are not their main method.
+
+N: 2
+U: 2
+T: Variables
+Q: A variable that is manipulated by the researcher is known as
+a) a dependent variable
+b) a control variable
+c) an independent variable
+d) a confounding variable
+ANS: c
+EXP: The researcher changes the independent variable and watches the effect on the dependent variable. A control variable is held constant, and a confounding variable is an unwanted influence.
+
+N: 3
+U: 2
+T: Research problem
+Q: The formulation of a research problem depends on
+(a) the object behind the researcher's choice
+(b) specific questions
+(c) a conceptual model
+(d) negative factors to research upon
+(e) reasons for unlimiting the study
+(f) construction of hypotheses
+Choose the correct option.
+a) (c), (d), (e) and (f)
+b) (a), (b), (c) and (f)
+c) (b), (c), (d) and (e)
+d) (a), (c), (e) and (f)
+ANS: b
+EXP: A good problem needs a purpose, clear questions, a conceptual model and hypotheses. It also needs limits, so "unlimiting the study" is the item that cannot belong.
+
+N: 4
+U: 1
+T: Teaching skills, public speaking
+Q: Students are being trained in public speaking and debate. Which of these is the most difficult to develop?
+a) Voice modulation
+b) Concept formulation
+c) Using or selecting appropriate language
+d) Control over emotions
+ANS: d
+EXP: Voice, ideas and language improve with steady practice, but staying calm under pressure is harder to teach. That is why the key picks control over emotions.
+
+N: 5
+U: 1
+T: Instructional material
+Q: Which of the following is not an instructional material?
+a) Overhead projector
+b) Printed study guide
+c) Audio podcast
+d) YouTube video
+ANS: a
+EXP: The projector is equipment that shows material; it carries no content of its own. A guide, a podcast and a video each hold the content to be learnt.
+
+N: 6
+U: 2
+T: Internal validity
+Q: Which of these artifacts can arise and affect the internal validity of an experiment?
+(a) History
+(b) Randomisation
+(c) Maturity
+(d) Instrumentation
+(e) Experimental mortality
+(f) Matching
+Choose the correct option.
+a) (a), (c), (d) and (e)
+b) (d), (e), (f) and (b)
+c) (b), (c), (d) and (f)
+d) (a), (b), (c) and (d)
+ANS: a
+EXP: Outside events (history), growth of the subjects (maturation), changes in the tool and loss of subjects (mortality) can each imitate a treatment effect. Randomisation and matching are cures for such threats, not threats.
+
+N: 7
+U: 2
+T: Research design, components
+Q: Which of these are components of a research design?
+(a) Comparison
+(b) Control
+(c) Reactivity
+(d) Manipulation
+(e) Non-representativeness
+(f) Generalisation
+Choose the correct option.
+a) (a), (b), (d) and (f)
+b) (a), (c), (e) and (f)
+c) (c), (d), (e) and (f)
+d) (b), (c), (d) and (e)
+ANS: a
+EXP: The classic design compares groups, manipulates a variable, controls other influences and then generalises. Reactivity and non-representativeness are weaknesses that harm a study.
+
+N: 8
+U: 2
+T: Causality in research
+Q: Which are the four major operations in scientific research?
+(a) Demonstration of co-variance
+(b) Elimination of spurious relations
+(c) Sequencing in terms of time-order
+(d) Self-education
+(e) Operationalisation of personal choice
+(f) Theorisation
+Choose the correct option.
+a) (b), (c), (d) and (e)
+b) (a), (b), (c) and (f)
+c) (a), (b), (c) and (d)
+d) (c), (d), (e) and (f)
+ANS: b
+EXP: To claim a cause we show that two things vary together, that the cause comes first, that no third factor explains the link, and that a theory makes sense of it. Personal choice and self-education are not research operations.
+
+N: 9
+U: 1
+T: Quality of teaching
+Q: Which best reflects the quality of teaching in a classroom?
+a) The quality of the questions asked by students
+b) The silence observed by students
+c) Full attendance of students
+d) The use of many teaching aids
+ANS: a
+EXP: Good questions show that students are thinking about what they hear. Silence and attendance can come from discipline alone, and aids are only tools.
+
+N: 10
+U: 10
+T: Choice Based Credit System
+Q: What is the best advantage of the Choice Based Credit System?
+a) It helps teachers complete the syllabus on time.
+b) It moves education from teacher-centric to student-centric.
+c) It improves classroom attendance.
+d) It reduces examination anxiety.
+ANS: b
+EXP: Under CBCS students choose core, elective and skill courses and collect credits at their own pace. The choice given to the learner is the heart of the system.
+
+P: (Passage summarised in our own words.) Singapore has long urged India to play its full part in the region. When the Cold War ended in 1991 and India began to liberalise its economy, Singapore saw a chance to deepen old ties. ASEAN and India now have about 30 platforms of cooperation. ASEAN is committed to better land, air and sea links with India. A trilateral highway will join India, Myanmar and Thailand, and more air links would help business and tourism. Digital links are the new frontier of the fourth industrial revolution: Aadhaar could be used in the region, and e-commerce and FinTech offer room to work together. Singapore, as an economic hub, can be the launchpad for these ideas and for an integrated Asian market of 16 countries.
+
+N: 11
+U: 3
+T: Passage, India and ASEAN
+Q: Who can be India's launchpad for an integrated Asian market?
+a) Southeast Asia
+b) Myanmar
+c) Singapore
+d) Thailand
+ANS: c
+EXP: The passage names Singapore, as an economic hub, as the launchpad into Southeast Asia and beyond. Southeast Asia is the region to be reached, not the launchpad.
+
+N: 12
+U: 3
+T: Passage, India and ASEAN
+Q: What prompted Singapore to seek stronger ties with India?
+a) Economic liberalisation in India
+b) The end of the Cold War
+c) Geo-political equations
+d) The historical past
+ANS: a
+EXP: The opening of India's economy created the opportunity that Singapore wanted to use. The end of the Cold War is mentioned beside it as the background, which makes option b the close rival.
+
+N: 13
+U: 3
+T: Passage, India and ASEAN
+Q: Which are the areas of collaboration between India and ASEAN?
+(a) FinTech
+(b) Aadhaar
+(c) E-commerce
+(d) Digital backwardness
+(e) Trilateral highways
+(f) Fourth Industrial Revolution
+Choose the correct option.
+a) (a), (b), (c) and (d)
+b) (a), (c), (e) and (f)
+c) (c), (d), (e) and (f)
+d) (b), (c), (d) and (e)
+ANS: a
+EXP: FinTech, Aadhaar and e-commerce are all named in the passage as digital areas for joint work. Check: "digital backwardness" is not an area of collaboration, while option b lists only things the passage mentions, so b fits the text better.
+
+N: 14
+U: 3
+T: Passage, India and ASEAN
+Q: What is needed to encourage tourism between India and ASEAN?
+a) Innovation
+b) Air links
+c) Start-ups
+d) Waterways
+ANS: b
+EXP: The passage says that more air links would support business and tourism. Innovation and start-ups are mentioned under digital progress.
+
+N: 15
+U: 3
+T: Passage, India and ASEAN
+Q: The commitment of ASEAN with India is
+a) more and more dialogues
+b) to offer political platforms
+c) to hold leadership summits
+d) to improve transport links
+ANS: d
+EXP: ASEAN is said to be committed to land, air and sea links with India. Dialogues and summits already exist; they are not the commitment described.
+
+P: end
+
+N: 16
+U: 6
+T: Blood relations
+Q: Jenifer's father-in-law is my brother. Helen is a granddaughter of my mother. How is Helen related to Jenifer?
+a) Daughter-in-law
+b) Mother
+c) Sister-in-law
+d) Sister
+ANS: c
+EXP: My mother's granddaughter belongs to the same generation as my brother's child, who is Jenifer's spouse. So Helen is a sister (or cousin) of the spouse, that is, a sister-in-law.
+
+N: 17
+U: 6
+T: Square of opposition, contraries
+Q: Which two statements cannot be true together but can be false together?
+(a) All poets are dreamers.
+(b) No poets are dreamers.
+(c) Some poets are dreamers.
+(d) Some poets are not dreamers.
+Choose the correct option.
+a) (b) and (d)
+b) (a) and (d)
+c) (c) and (d)
+d) (a) and (b)
+ANS: d
+EXP: "All" and "No" are contraries: both fail if only some poets are dreamers. (a) and (d) are contradictories, so exactly one of them is always true.
+
+N: 18
+U: 6
+T: Validity and truth
+Q: Truth and falsity are attributes of
+a) debates
+b) arguments
+c) propositions
+d) opinions
+ANS: c
+EXP: A proposition states something, so it can be true or false. An argument, the tempting option, is valid or invalid instead.
+
+N: 19
+U: 5
+T: Coding, letter shift
+Q: If ABODE is coded as ADRHJ, what will be the code for AGRO?
+a) AVCD
+b) AIUS
+c) AIST
+d) AIVX
+ANS: b
+EXP: The shifts are +0, +2, +3, +4, +5. So A stays A, G + 2 = I, R + 3 = U, O + 4 = S, which gives AIUS. Note that there is no +1 step.
+
+N: 20
+U: 6
+T: Square of opposition, subalternation
+Q: Which statement can be validly inferred from "All animals are wild"?
+a) Some animals are not wild.
+b) No non-animals are wild.
+c) Some animals are wild.
+d) No animals are wild.
+ANS: c
+EXP: In traditional logic "Some S are P" follows from "All S are P" by subalternation. Options a and d contradict the statement, and it says nothing about non-animals.
+
+N: 21
+U: 5
+T: Letter series
+Q: Find the next term in the series DEF, HIJ, LMN, PQR, TUV, ...
+a) YZA
+b) WXY
+c) WYZ
+d) XYZ
+ANS: d
+EXP: Each group has three letters in order and one letter is skipped between groups (G, K, O, S, W). After TUV skip W and write XYZ; option b forgets the skip.
+
+N: 22
+U: 4
+T: Classroom communication, digital era
+Q: In the digital era there is a fear that classroom communication may result in
+a) quick adaptation
+b) stimulation
+c) over-stimulation
+d) passive adaptation
+ANS: c
+EXP: Too many screens, sounds and messages at once can overload students and scatter attention. Stimulation by itself is wanted; it is the excess that causes fear.
+
+N: 23
+U: 5
+T: Number series
+Q: Find the next term in the series 0, 1, 9, 36, 100, ...
+a) 225
+b) 196
+c) 216
+d) 164
+ANS: a
+EXP: The terms are squares of 0, 1, 3, 6, 10, and the next triangular number is 15, so 15 x 15 = 225. The differences 1, 8, 27, 64, 125 (cubes) give the same answer.
+
+N: 24
+U: 6
+T: Validity and truth
+Q: Under which conditions may an argument be valid?
+(a) When its conclusion and premises are true
+(b) Even when its conclusion and one or more of its premises are false
+(c) Only when its conclusion is true
+Choose the correct option.
+a) (a) and (b)
+b) (a) alone
+c) (c) alone
+d) (a) and (c)
+ANS: a
+EXP: Validity depends on form: the conclusion must follow if the premises are true. A valid argument can have false premises and a false conclusion, so the word "only" makes (c) wrong.
+
+N: 25
+U: 4
+T: Non-verbal communication
+Q: Non-verbal communication is considered
+a) informal
+b) precise
+c) culture-free
+d) formal
+ANS: a
+EXP: Gestures, looks and posture follow no written rules, so they are treated as informal. They are also open to different readings and vary with culture, which rules out "precise" and "culture-free".
+
+N: 26
+U: 4
+T: Classroom communication, rhetorical approach
+Q: In the rhetorical approach to classroom communication, teachers are considered ______ agents of students.
+a) official
+b) academic
+c) non-official
+d) influencing
+ANS: d
+EXP: Rhetoric is the art of influencing an audience, so this approach sees the teacher as the one who uses messages to influence students. The relational approach, by contrast, sees both sides as building the exchange together.
+
+N: 27
+U: 6
+T: Syllogism
+Q: Premises: (a) All judges are lawyers. (b) No doctors are lawyers. Which conclusions are validly drawn?
+(i) No lawyers are doctors.
+(ii) No doctors are judges.
+(iii) All lawyers are judges.
+(iv) Some doctors are judges.
+Choose the correct option.
+a) (i) and (iii)
+b) (i) and (iv)
+c) (i) and (ii)
+d) (ii) and (iii)
+ANS: c
+EXP: Premise (b) converts simply to (i). Judges sit inside the lawyers and doctors lie outside them, so (ii) follows. "All judges are lawyers" cannot be turned round into (iii).
+
+N: 28
+U: 4
+T: Classroom communication, criticism
+Q: Negative criticism as an element of classroom communication will lead to
+(a) external sympathy
+(b) justification
+(c) defensiveness
+(d) de-motivation
+(e) supportive listening
+(f) confrontational empathy
+Choose the correct option.
+a) (c), (d) and (e)
+b) (b), (c) and (d)
+c) (a), (b) and (c)
+d) (d), (e) and (f)
+ANS: b
+EXP: A person who feels attacked explains it away, puts up a guard and loses interest. Supportive listening is what a helpful climate brings, so any option with (e) is out.
+
+N: 29
+U: 6
+T: Classification, odd one out
+Q: Choose the one that is different from the rest.
+a) Aravali Hills
+b) Nilgiri Hills
+c) Shivalik Hills
+d) Mount Kilimanjaro
+ANS: d
+EXP: The first three are hill ranges in India. Kilimanjaro is a single volcanic mountain in Tanzania.
+
+N: 30
+U: 4
+T: Classroom communication
+Q: Assertion (A): Teacher communication is central to classroom management.
+Reason (R): Teacher communication behaviours should not be used to regulate the classroom behaviour of students.
+a) (A) is false, but (R) is true.
+b) Both (A) and (R) are true.
+c) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+d) (A) is true, but (R) is false.
+ANS: d
+EXP: Teachers manage a class through instructions, looks, tone and feedback, so communication does regulate behaviour. The reason says the opposite and is false.
+
+P: The table gives the percentage of villages not electrified in six states in the year 2000.
+|! State | % of villages not electrified |
+| A | 25% |
+| B | 45% |
+| C | 20% |
+| D | 60% |
+| E | 55% |
+| F | 30% |
+
+N: 31
+U: 7
+T: Table, percentages
+Q: How many states have at least 50% or more electrified villages?
+a) 2
+b) 4
+c) 1
+d) 3
+ANS: b
+EXP: Electrified = 100 minus the figure given: A 75, B 55, C 80, D 40, E 45, F 70. Four states (A, B, C, F) reach 50%. Counting the table as it stands gives 2, which is the trap.
+
+N: 32
+U: 7
+T: Table, change in percentage
+Q: State D had 15,000 villages in 2000. By 2010 the number of villages had risen to 20,000, of which 10,000 were yet to be electrified. The percentage of villages not electrified in State D in 2010 has thus
+a) come down
+b) cannot be computed
+c) gone up
+d) not enough data
+ANS: a
+EXP: In 2010 the share is 10,000/20,000 = 50%, down from 60% in 2000. The number of such villages went from 9,000 to 10,000, but the question asks about the percentage.
+
+N: 33
+U: 7
+T: Table, comparison
+Q: Which state has twice the percentage of electrified villages compared with State D?
+a) State C
+b) State D
+c) State A
+d) State B
+ANS: a
+EXP: State D has 100 - 60 = 40% electrified. Twice that is 80%, which is State C (100 - 20).
+
+P: The table gives data on the education index in a few states, read as the percentage of people below the index. (The paper repeated the column heading of the previous table here by mistake.)
+|! State | % below the education index |
+| A | 20% |
+| B | 25% |
+| C | 23% |
+| D | 17% |
+| E | 16% |
+| F | 21% |
+| G | 15% |
+
+N: 34
+U: 7
+T: Table, percentage of a number
+Q: If the population of State F is 2.6 lakh, what is the population below the education index?
+a) 0.546 lakh
+b) 0.390 lakh
+c) 51000
+d) 49000
+ANS: a
+EXP: 21% of 2.6 lakh = 0.21 x 2.6 = 0.546 lakh (54,600). The value 0.390 lakh comes from using State G's 15%.
+
+N: 35
+U: 7
+T: Table, comparison
+Q: The total population of State A is 5 lakh and that of State B is 2 lakh. The number of people below the education index is
+a) equal in State A and State B
+b) cannot be calculated
+c) higher in State B
+d) higher in State A
+ANS: d
+EXP: A: 20% of 5 lakh = 1 lakh. B: 25% of 2 lakh = 0.5 lakh. B has the higher percentage but the smaller number.
+
+P: end
+
+N: 36
+U: 8
+T: Cookies
+Q: Websites store a small text file on a user's computer to recognise the user and track preferences. What is it called?
+a) History
+b) Report
+c) Log
+d) Cookie
+ANS: d
+EXP: A cookie is saved by the browser at the request of a website and sent back on later visits. History is the browser's own list of pages visited.
+
+N: 37
+U: 10
+T: Kothari Commission
+Q: In which year was the Education Commission under the chairmanship of Dr D. S. Kothari set up?
+a) 1960
+b) 1964
+c) 1955
+d) 1952
+ANS: b
+EXP: The Kothari Commission worked from 1964 to 1966 and led to the National Policy on Education of 1968. The year 1952 belongs to the Mudaliar Commission on secondary education.
+
+N: 38
+U: 8
+T: Memory addressing
+Q: If 8 bits are used to specify addresses in a computer memory, what is the total number of addresses?
+a) 512
+b) 256
+c) 8
+d) 216
+ANS: b
+EXP: Each bit has 2 values, so 8 bits give 2 to the power 8 = 256 addresses, numbered 0 to 255. The number 512 would need 9 bits.
+
+N: 39
+U: 10
+T: RUSA
+Q: Which scheme, launched in 2013, gives strategic funding to eligible state higher educational institutions?
+a) All India Council for Technical Education
+b) Sarva Shiksha Abhiyan
+c) Rashtriya Madhyamik Shiksha Abhiyan
+d) Rashtriya Uchchatar Shiksha Abhiyan
+ANS: d
+EXP: RUSA is the centrally sponsored scheme for state universities and colleges. SSA is for elementary and RMSA for secondary schooling, and AICTE is a regulator, not a scheme.
+
+N: 40
+U: 9
+T: Renewable energy, biomass
+Q: Which source of renewable power can be developed at minimum cost?
+a) Geothermal energy
+b) Tidal power
+c) Wind mills
+d) Biomass power
+ANS: d
+EXP: Biomass uses crop waste and similar matter in fairly simple plants close to the source. Geothermal and tidal plants need costly works at a few special sites.
+
+N: 41
+U: 9
+T: Biodiversity, natural vegetation
+Q: The natural vegetation of an area needs to be preserved for the future mainly for the purpose of
+a) providing material for breeding new species
+b) study by scientists
+c) preventing soil erosion
+d) providing habitat for birds
+ANS: a
+EXP: Wild plants are a store of genes from which new crop varieties can be bred, and a lost gene cannot be brought back. Soil can be protected by planted cover too, so option c is not the main reason here.
+
+N: 42
+U: 9
+T: Carbon emissions
+Q: How much carbon is being added to the atmosphere by the burning of fossil fuels?
+a) 6 to 9 billion tons
+b) 2 to 6 billion tons
+c) 9 to 12 billion tons
+d) 4 to 6 billion tons
+ANS: a
+EXP: This range matches yearly estimates for the 1990s and 2000s, counted as carbon and not as carbon dioxide (one ton of carbon makes about 3.67 tons of the gas). Check: recent estimates of the Global Carbon Project are close to 10 billion tons of carbon a year, which would fall in option c.
+
+N: 43
+U: 8
+T: Computer terms, bug
+Q: ______ denotes an error in a computer program.
+a) Virus
+b) Bug
+c) Spam
+d) Bit
+ANS: b
+EXP: A bug is a mistake in the code, and fixing it is debugging. A virus is a harmful program written on purpose.
+
+N: 44
+U: 10
+T: National Knowledge Commission
+Q: In which year was the National Knowledge Commission (NKC) established?
+a) 2007
+b) 2005
+c) 1998
+d) 2000
+ANS: b
+EXP: The NKC was set up in June 2005 under Sam Pitroda to advise the Prime Minister on knowledge-related policy.
+
+N: 45
+U: 8
+T: Printers, resolution
+Q: The output quality of a printer is measured by
+a) digits per inch
+b) dots per inch
+c) dots per cm
+d) dots per mm
+ANS: b
+EXP: DPI is the number of ink dots in one inch: more dots give a sharper print. "Digits per inch" has the same initials but is only a distractor.
+
+N: 46
+U: 9
+T: Climate, continentality
+Q: The annual range of temperature in the interior of continents is high compared with coastal areas. What are the reasons?
+(a) Thermal difference between land and water
+(b) Variations in altitude between continents and oceans
+(c) Presence of strong winds in the interior
+(d) Heavy rains in the interior compared with coastal regions
+Choose the correct option.
+a) (a) only
+b) (a), (b), (c) and (d)
+c) (b) and (c) only
+d) (a) and (b) only
+ANS: a
+EXP: Land heats and cools much faster than water, so places far from the sea have hot summers and cold winters. The other statements do not explain the range, and interiors in fact tend to be drier.
+
+N: 47
+U: 10
+T: UGC, history
+Q: Who formally inaugurated the University Grants Commission (UGC) on 28 December 1953?
+a) Maulana Abul Kalam Azad
+b) Dr S. Radhakrishnan
+c) Indira Gandhi
+d) Dr Rajendra Prasad
+ANS: a
+EXP: Azad was then the Union education minister. Radhakrishnan is tempting because the commission he chaired (1948-49) recommended the UGC; it became a statutory body in 1956.
+
+N: 48
+U: 8
+T: File formats, audio
+Q: Which of the following are audio file formats?
+(a) .wav
+(b) .aac
+(c) .wmv
+(d) .flv
+Choose the correct option.
+a) (b) and (c)
+b) (a) and (d)
+c) (c) and (d)
+d) (a) and (b)
+ANS: d
+EXP: WAV and AAC hold sound. WMV (Windows Media Video) and FLV (Flash Video) hold video; the V in both names is the clue.
+
+N: 49
+U: 9
+T: Western Ghats
+Q: In which part of India are the tropical Western Ghats situated?
+a) Punjab
+b) Kerala
+c) Rajasthan
+d) Assam
+ANS: b
+EXP: The Western Ghats run along the west coast from Gujarat through Maharashtra, Goa and Karnataka to Kerala and Tamil Nadu. They are one of the world's biodiversity hotspots.
+
+N: 50
+U: 10
+T: UGC, human rights education
+Q: The UGC has a scheme called "Human Rights and Values in Education". Which statement about its "Human Rights and Duties Education" component is incorrect?
+a) To establish value and wellness centres in schools.
+b) To encourage research activities.
+c) To sensitise citizens so that the norms and values of human rights are realised.
+d) To develop interaction between society and educational institutions.
+ANS: a
+EXP: The UGC works with universities and colleges, so centres in schools cannot be its aim. Research, awareness and links with society are all aims of the component.

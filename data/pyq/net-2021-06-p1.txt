@@ -1,0 +1,657 @@
+# id: net-2021-06-p1
+# title: UGC NET Paper 1, December 2020 and June 2021
+# exam: UGC NET
+# cycle: December 2020 and June 2021
+# short: June 2021
+# paper: 1
+# held: 1 December 2021, first shift
+# sort: 2021.06
+# key: Answer key published by Vision JRF (a coaching site, not NTA), except question 4, where the answer marked by Testbook and the working from the table are followed
+# source: https://visionjrf.com/previous-year-papers/p1-2021-12-01-m
+# complete: yes
+
+P: The table shows the number of students in each course of a college and the percentages of male and female students.
+|! Course | Total students | Male (%) | Female (%) |
+| B.Sc. | 400 | 65 | 35 |
+| B.A. | 650 | 54 | 46 |
+| M.Sc. | 280 | 75 | 25 |
+| M.A. | 340 | 55 | 45 |
+| PhD | 180 | 65 | 35 |
+
+N: 1
+U: 7
+T: Percentage table, totals
+Q: Find the total number of male students in the college.
+a) 1120
+b) 1125
+c) 1130
+d) 1135
+ANS: b
+EXP: Male students: B.Sc. 260, B.A. 351, M.Sc. 210, M.A. 187 and PhD 117. The sum is 1,125.
+
+N: 2
+U: 7
+T: Percentage table, difference
+Q: Find the difference between the total number of male students and the total number of female students in the college.
+a) 380
+b) 390
+c) 400
+d) 410
+ANS: c
+EXP: The college has 400 + 650 + 280 + 340 + 180 = 1,850 students. With 1,125 men there are 725 women, and 1,125 - 725 = 400.
+
+N: 3
+U: 7
+T: Percentage table, ratio
+Q: Find the ratio of female students in graduation (B.Sc. + B.A.) to female students in post-graduation (M.Sc. + M.A.).
+a) 435/217
+b) 438/219
+c) 437/223
+d) 439/223
+ANS: d
+EXP: Graduation: 35% of 400 = 140 and 46% of 650 = 299, together 439. Post-graduation: 25% of 280 = 70 and 45% of 340 = 153, together 223. The ratio is 439/223.
+
+N: 4
+U: 7
+T: Percentage table, ratio
+Q: Find the ratio of male students in post-graduation (M.Sc. + M.A.) to male students in the PhD programme.
+a) 394/117
+b) 395/117
+c) 396/117
+d) 397/117
+ANS: d
+EXP: Post-graduation: 75% of 280 = 210 and 55% of 340 = 187, together 397. PhD: 65% of 180 = 117. The ratio is 397/117. Check: the Vision JRF key marks the first option here, but the table gives 397/117, which is also what Testbook marks.
+
+N: 5
+U: 7
+T: Percentage table, difference
+Q: Find the difference between the number of male students in graduation (B.Sc. + B.A.) and in post-graduation (M.A. + M.Sc.).
+a) 213
+b) 214
+c) 215
+d) 216
+ANS: b
+EXP: Graduation: 260 + 351 = 611 men. Post-graduation: 187 + 210 = 397 men. The difference is 611 - 397 = 214.
+
+P: end
+
+N: 6
+U: 1
+T: Models of teaching, jurisprudential inquiry
+Q: Which model is designed so that, as students mature, they can take up the study of social issues at community, state, national and international levels?
+a) Role playing
+b) Jurisprudential inquiry
+c) Structured inquiry
+d) Group investigation
+ANS: b
+EXP: The jurisprudential inquiry model of Oliver and Shaver has students argue public issues as a judge would, weighing values and evidence. Role playing deals with personal feelings and social behaviour, not with public policy.
+
+N: 7
+U: 1
+T: Models of teaching, group investigation
+Q: Arrange the phases of the syntax of the Group Investigation Model in the correct order.
+A. Students formulate a study task and organise for study
+B. Students analyse progress and process
+C. Students encounter a puzzling situation
+D. Independent and group study
+E. Students explore their reactions to the situation
+a) A, C, B, E, D
+b) B, A, D, E, C
+c) C, E, A, D, B
+d) D, E, B, A, C
+ANS: c
+EXP: The model starts with a puzzle, goes on to reactions, then planning, then study, and ends with a review of progress before the cycle is repeated. Knowing that the puzzle comes first is enough to pick the answer.
+
+N: 8
+U: 1
+T: Models of teaching
+Q: Two statements are given.
+Statement I: The core of the teaching process is arranging environments in which students can interact and study how to learn.
+Statement II: A model of teaching is not a description of a learning environment.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Joyce and Weil, in *Models of Teaching*, define a model of teaching as a description of a learning environment, so the word "not" makes Statement II wrong.
+
+N: 9
+U: 1
+T: Conflict resolution, 4Rs
+Q: The 4Rs approach to conflict resolution consists of
+A. Reading
+B. Writing
+C. Respect
+D. Reprimand
+E. Resolution
+a) A, B, C and D only
+b) A, B, C and E only
+c) B, C, D and E only
+d) A, B, D and E only
+ANS: b
+EXP: The 4Rs programme joins reading and writing with respect and resolution, teaching ways to handle conflict through language lessons. Reprimand is a punishment and does not fit the idea.
+
+N: 10
+U: 1
+T: Piaget, stages of development
+Q: Match List I (Piaget's stages) with List II (Approximate age).
+|! List I | List II |
+| A. Sensorimotor | I. Begins about first grade and lasts to early adolescence, around 11 years old |
+| B. Preoperational | II. Adolescence to adulthood |
+| C. Concrete operational | III. 0 to 2 years |
+| D. Formal operational | IV. Begins about when the child starts talking and lasts to about 7 years old |
+a) A-IV, B-I, C-II, D-III
+b) A-II, B-III, C-IV, D-I
+c) A-I, B-II, C-III, D-IV
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: The order is sensorimotor (0-2), preoperational (2-7), concrete operational (7-11) and formal operational (11 onwards). Fixing sensorimotor at 0 to 2 years already leaves only one option.
+
+N: 11
+U: 2
+T: Foucault, discourse analysis
+Q: Discourse analysis in historical research is associated with
+a) Hobsbawm
+b) Carr
+c) Skinner
+d) Foucault
+ANS: d
+EXP: Michel Foucault studied how systems of statements, or discourses, shape knowledge and power in a period. Quentin Skinner is linked with reading political texts in their context, and E. H. Carr with the question of what history is.
+
+N: 12
+U: 2
+T: Research ethics
+Q: Which of these are examples of violating research ethics?
+A. Breaching the confidentiality of participants
+B. Offering recommendations that go beyond the data collected
+C. Using an unsuitable research design
+D. Altering data to get a desired result
+E. Using a quantitative method where a qualitative one was needed
+a) A, B, C and D only
+b) B, C, D and E only
+c) A, B and D only
+d) B, D and E only
+ANS: c
+EXP: Breaking confidentiality, claiming more than the data show and changing data are breaches of honesty and trust. A poor choice of design or method is a technical mistake, not a breach of ethics.
+
+N: 13
+U: 2
+T: Experimenter effects, demand characteristics
+Q: Two statements are given.
+Statement I: Experimenter effects are errors that enter the collection or analysis of experimental data because of the behaviour of the experimenter.
+Statement II: Because of certain cues in the experimental setting, participants form an idea of the purpose of the experiment and unconsciously change their behaviour to fit it.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: a
+EXP: Statement I defines experimenter effects and Statement II describes demand characteristics. Double-blind designs are used to reduce both.
+
+N: 14
+U: 2
+T: Pre-experimental design
+Q: An assertion and a reason are given.
+Assertion (A): The main weakness of pre-experimental designs is that they fail to provide comparison groups.
+Reason (R): Equivalence of groups can be achieved through matching and random assignment.
+a) Both (A) and (R) are true and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true but (R) is not the correct explanation of (A)
+c) (A) is true but (R) is false
+d) (A) is false but (R) is true
+ANS: b
+EXP: A one-shot case study, for example, has nothing to compare its result with. Matching and random assignment do make groups equal, but that describes true experiments and does not explain the weakness of pre-experimental ones.
+
+N: 15
+U: 2
+T: Case study method
+Q: An assertion and a reason are given.
+Assertion (A): In the case study method the researcher collects detailed information from a limited number of participants.
+Reason (R): Findings of case study research can be used to develop hypotheses or research questions for later studies.
+a) Both (A) and (R) are true and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true but (R) is not the correct explanation of (A)
+c) (A) is true but (R) is false
+d) (A) is false but (R) is true
+ANS: b
+EXP: Both are true features of case studies: depth with few cases, and use as a source of new hypotheses. The second is a use of the method and not the reason why few participants are studied.
+
+N: 16
+U: 4
+T: Gandhi, communication
+Q: Which term describes the Gandhian method of communication?
+a) Non-technological
+b) Massive
+c) Personal
+d) Massline
+ANS: d
+EXP: Massline communication works by staying close to the people, listening to them and speaking in their terms, as Gandhi did through padayatras, prayer meetings and simple symbols. "Personal" is too narrow, since his aim was to move the masses.
+
+N: 17
+U: 4
+T: Mass communication
+Q: Which characteristics apply to modern mass communication?
+A. Sporadic
+B. Continuous
+C. Scheduled
+D. Largely independent of technology
+E. Reliant on media
+a) A, B and C only
+b) B, C and E only
+c) C, D and E only
+d) A, D and E only
+ANS: b
+EXP: Modern mass media run without a break, follow schedules and depend on media technology. "Sporadic" and "independent of technology" contradict this.
+
+N: 18
+U: 4
+T: Meaning in communication
+Q: Two statements are given.
+Statement I: Communication starts when a person chooses a language symbol that has a standard interpretation, which gives rise to shared meaning.
+Statement II: Meaning is the inner, subjective response that words call up, such as images, interpretations and feelings.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: a
+EXP: Shared symbols make understanding possible, while each person's own response to them is subjective. The two statements describe the common (denotative) and the personal (connotative) side of meaning.
+
+N: 19
+U: 4
+T: Cutlip, 7 Cs of communication
+Q: According to Cutlip and others, what is the sequence of these elements of effective communication?
+A. Promise of reward
+B. Clarity of the message
+C. Consistency
+D. Climate of belief
+E. Participatory context
+a) A, B, D, E, C
+b) C, D, E, A, B
+c) D, E, A, B, C
+d) E, A, C, D, B
+ANS: c
+EXP: The 7 Cs of Cutlip and Center run: credibility (climate of belief), context (participation), content (reward for the receiver), clarity, continuity and consistency, channels, and capability of the audience.
+
+N: 20
+U: 4
+T: Communication terms
+Q: Match List I with List II.
+|! List I | List II |
+| A. Gatekeeping | I. Time-binding capacity |
+| B. Persuasion | II. News |
+| C. Entropy | III. Advertising |
+| D. Memory | IV. Chaos in communication |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-II, C-III, D-IV
+ANS: a
+EXP: Gatekeepers such as editors decide what becomes news, and advertising aims to persuade. Entropy is disorder in a system, and memory binds time by carrying the past into the present.
+
+N: 21
+U: 5
+T: Clock angles
+Q: What is the angle between the hour hand and the minute hand at 3:40 pm?
+a) 130°
+b) 150°
+c) 120°
+d) 125°
+ANS: a
+EXP: Hour hand: 3 x 30 + 40 x 0.5 = 110°. Minute hand: 40 x 6 = 240°. The angle is 240 - 110 = 130°. Forgetting that the hour hand moves on after 3 gives the wrong answer 150°.
+
+N: 22
+U: 5
+T: Simple interest
+Q: A sum of money doubles itself at simple interest in 10 years. In how many years will it triple itself?
+a) 15 years
+b) 20 years
+c) 30 years
+d) 32 years
+ANS: b
+EXP: Doubling means that interest equal to the principal is earned in 10 years. To triple, the interest must be twice the principal, which takes 2 x 10 = 20 years. The trap is 30.
+
+N: 23
+U: 5
+T: Number series
+Q: Find the missing term in the series 2, 9, 37, 149, ?
+a) 594
+b) 298
+c) 299
+d) 597
+ANS: d
+EXP: Each term is four times the one before plus 1: 2 x 4 + 1 = 9, 9 x 4 + 1 = 37, 37 x 4 + 1 = 149, and 149 x 4 + 1 = 597.
+
+N: 24
+U: 5
+T: Averages and percentages
+Q: The average of ten positive numbers is X. If each number is increased by 10%, by what percentage does the average increase?
+a) 12%
+b) 11%
+c) 10%
+d) 8%
+ANS: c
+EXP: When every number is multiplied by 1.1, the sum and so the average are also multiplied by 1.1. The new average is 1.1X, a rise of 10%.
+
+N: 25
+U: 5
+T: Averages of multiples
+Q: Two statements are given.
+Statement I: The average of the first twenty multiples of 9 is 92.5.
+Statement II: The average of the first ten multiples of 11 is 60.5.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: d
+EXP: The average of the first n multiples of k is k(n + 1)/2. For 9 this gives 9 x 21/2 = 94.5, not 92.5; for 11 it gives 11 x 11/2 = 60.5.
+
+N: 26
+U: 6
+T: Truth and validity
+Q: Which of these statements are true?
+A. "True" and "false" apply to arguments.
+B. "True" and "false" apply to statements.
+C. "Valid" and "invalid" apply to arguments.
+D. "Cogent" and "non-cogent" apply to statements.
+a) A and C only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: b
+EXP: Statements are true or false; deductive arguments are valid or invalid. "Cogent" is used of inductive arguments that are strong and have true premises, and not of single statements.
+
+N: 27
+U: 6
+T: Square of opposition
+Q: Two statements are given.
+Statement I: Two contrary statements cannot both be false.
+Statement II: Two contrary statements cannot both be true.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: Contraries (A and E) cannot both be true but may both be false, as with "All flowers are red" and "No flowers are red". Statement I describes subcontraries (I and O).
+
+N: 28
+U: 6
+T: Syllogistic fallacies
+Q: Which fallacy is committed here? "No tragic actors are happy men. Some comedians are not happy men. Therefore, some comedians are not tragic actors."
+a) Undistributed middle
+b) Illicit major
+c) Exclusive premises
+d) Existential fallacy
+ANS: c
+EXP: Both premises are negative, and nothing follows from two negative premises. The middle term "happy men" is distributed, so option a does not apply.
+
+N: 29
+U: 6
+T: Nyaya, five-membered syllogism
+Q: What is the correct sequence of inference, from beginning to end, in the Nyaya system?
+A. Udaharana
+B. Hetu
+C. Pratijna
+D. Nigamana
+E. Upanaya
+a) C, A, B, E, D
+b) B, A, D, C, E
+c) B, A, C, D, E
+d) C, B, A, E, D
+ANS: d
+EXP: The five members are pratijna (the claim), hetu (the reason), udaharana (the example with the general rule), upanaya (its application) and nigamana (the conclusion).
+
+N: 30
+U: 6
+T: Nyaya, inference
+Q: Two statements are given.
+Statement I: In the Nyaya system, inference goes from the particular to the particular through the universal.
+Statement II: In the Nyaya system, inference goes from the universal to the universal through the particular.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: We see smoke on this hill (a particular), recall that wherever there is smoke there is fire (the universal, vyapti), and conclude that this hill has fire (a particular).
+
+N: 31
+U: 8
+T: Device drivers
+Q: Which is the correct description of a device driver?
+a) A port that connects a device and a system
+b) Software that performs disk compression
+c) Software that performs disk defragmentation
+d) Software that communicates with the operating system and translates data into a form that the device understands
+ANS: d
+EXP: A driver is a program that lets the operating system work with a printer, scanner or other hardware. A port is a physical connection, and options b and c describe utility programs.
+
+N: 32
+U: 8
+T: Anti-spyware
+Q: What does anti-spyware software do?
+a) It checks files before they are loaded on a computer
+b) It manages data traffic
+c) It detects and removes programs installed illegally on a user's system
+d) It makes files unreadable
+ANS: c
+EXP: Spyware is software placed on a computer without consent to watch the user, and anti-spyware finds and removes it. Option a fits anti-virus software, option b a firewall and option d encryption.
+
+N: 33
+U: 8
+T: Computer buses
+Q: Two statements are given.
+Statement I: The address bus carries signals about addresses between the processor and memory.
+Statement II: The address bus is bi-directional.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: The processor sends addresses out to memory, so the address bus goes one way only. It is the data bus that works in both directions.
+
+N: 34
+U: 8
+T: Anti-virus software
+Q: Which statements about anti-virus software are correct?
+A. Problem files or programs are quarantined and can be removed automatically.
+B. All files are checked before they are loaded or run.
+C. A database is used to identify possible risks.
+D. It is used for the authenticity of data.
+a) B, C and D only
+b) A, B and C only
+c) A, C and D only
+d) A, B and D only
+ANS: b
+EXP: Anti-virus software compares files with a database of known viruses, checks them before use and isolates suspicious ones. Authenticity of data is the job of digital signatures.
+
+N: 35
+U: 8
+T: ICT applications
+Q: Match List I (ICT application) with List II (Example).
+|! List I | List II |
+| A. Measurement applications | I. Simulating car crashes |
+| B. Control applications | II. River pollution |
+| C. Modelling applications | III. Automatic oven |
+| D. Expert systems | IV. Medical diagnosis |
+a) A-IV, B-I, C-II, D-III
+b) A-I, B-II, C-IV, D-III
+c) A-II, B-III, C-IV, D-I
+d) A-II, B-III, C-I, D-IV
+ANS: d
+EXP: Measurement only records readings, while control also acts on them, as an oven does to hold its temperature. Models imitate real events, and expert systems copy the judgement of a specialist.
+
+N: 36
+U: 9
+T: Convention on Biological Diversity
+Q: The Convention on Biodiversity was signed during the
+a) Montreal Protocol, 1987
+b) Earth Summit, Rio de Janeiro, 1992
+c) Kyoto Protocol, 1997
+d) Human Environment Conference, Stockholm, 1972
+ANS: b
+EXP: The Convention on Biological Diversity and the climate convention (UNFCCC) were both opened for signature at the Rio Earth Summit of June 1992. Montreal deals with the ozone layer and Kyoto with greenhouse gases.
+
+N: 37
+U: 9
+T: Sewage sludge, aerobic digestion
+Q: Two statements are given.
+Statement I: Aerobic digestion of sewage sludge requires a lot of energy.
+Statement II: Aerobic digestion of sewage sludge produces a large amount of methane.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: Aerobic digestion needs a constant supply of air, and blowers use much power. Methane comes from anaerobic digestion, which works without oxygen.
+
+N: 38
+U: 9
+T: Ground-level ozone
+Q: An assertion and a reason are given.
+Assertion (A): The concentration of ozone at ground level decreases at night.
+Reason (R): Ultraviolet radiation photolyses ozone into other components.
+a) Both (A) and (R) are true and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true but (R) is not the correct explanation of (A)
+c) (A) is true but (R) is false
+d) (A) is false but (R) is true
+ANS: b
+EXP: Ground-level ozone is made with the help of sunlight, so at night its production stops while nitric oxide goes on destroying it. UV light does split ozone, but there is none at night, so R cannot explain A.
+
+N: 39
+U: 9
+T: Sustainable Development Goals, energy
+Q: The targets of Goal 7 of the Millennium Development Goals (MDG) are
+A. To control global warming
+B. Universal access to modern energy
+C. To increase the global percentage of renewable energy
+D. To mitigate air pollution
+E. To double the improvement in energy efficiency
+a) A, B, C and D only
+b) B, C and D only
+c) B, C and E only
+d) A, C, D and E only
+ANS: c
+EXP: Universal access, a larger share of renewables and a doubled rate of improvement in energy efficiency are the three energy targets for 2030. Check: they belong to Goal 7 of the Sustainable Development Goals (affordable and clean energy); Goal 7 of the MDGs was to ensure environmental sustainability.
+
+N: 40
+U: 9
+T: Solar still
+Q: A "solar water still" is a device used to
+a) Pump water by using solar energy
+b) Convert saline water into drinking water by using solar energy
+c) Heat water by using solar energy
+d) Generate electricity by using solar energy
+ANS: b
+EXP: In a solar still the sun evaporates salty water, and the vapour condenses on a cool cover as fresh water. A device that only heats water is a solar water heater.
+
+N: 41
+U: 10
+T: NEP 2020, adult education
+Q: Under NEP 2020, which organisation has been given the responsibility of developing the Adult Educator Framework?
+a) MHRD
+b) NCTE
+c) NEPA
+d) NCERT
+ANS: d
+EXP: NEP 2020 says that a new body within NCERT, devoted to adult education, will develop the curriculum framework. It is to cover literacy and numeracy, life skills, vocational skills, basic education and continuing education.
+
+N: 42
+U: 10
+T: 10+2+3 system
+Q: Which of these led to the formulation of the 10+2+3 system of education?
+a) Macaulay's Minute
+b) Hunter Commission
+c) Elphinstone Report
+d) Wood's Despatch
+ANS: d
+EXP: The key takes Wood's Despatch of 1854, which laid out a graded system from primary school to university, as the starting point. Check: the 10+2+3 pattern itself is normally credited to the Kothari Commission (1964-66), which is not among the options.
+
+N: 43
+U: 10
+T: ERIC, NCERT
+Q: ERIC is a unit of which organisation?
+a) NCTE
+b) NCERT
+c) NEPA
+d) NRF
+ANS: b
+EXP: The Educational Research and Innovations Committee (ERIC) is NCERT's committee for funding and promoting educational research. It should not be confused with the American ERIC database of education papers.
+
+N: 44
+U: 10
+T: NEP 2020, school regulation
+Q: An assertion and a reason are given.
+Assertion (A): To make it easier for governments and for non-government philanthropic organisations to build schools, regulations on inputs should be limited to certain areas only.
+Reason (R): Government should provide effective, enabling and sufficient infrastructure so that all schools can offer safe and engaging school education.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: Both points come from the part of NEP 2020 on giving every child access to school. The key reads the need for enough safe, good schools as the reason for lighter rules on inputs.
+
+N: 45
+U: 10
+T: University Education Commission, UGC
+Q: Two statements are given.
+Statement I: It is a major recommendation of the University Education Commission that, if higher education is not radically improved, administration, technical progress, intellectual standards and social advance will all be seriously handicapped.
+Statement II: The University Grants Commission was established in accordance with the recommendation of the National Education Commission.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: b
+EXP: The UGC (1953, statutory from 1956) came before the National Education Commission of 1964-66 and goes back to the University Education Commission of 1948-49, so Statement II is wrong. The key also does not accept Statement I, which is a warning and not a recommendation.
+
+P: (Passage summarised in our own words.) Does advertising make the demand for a firm's product more or less elastic? Brand advertising generally makes demand inelastic for a time, as the unchanging prices of many advertised goods show. Its aim is to build a strong consumer preference, so that some buyers stay loyal even when rival brands cost less. In depressions some makers held their prices while others cut theirs. In every such case price competition came in the end: either buyers moved to cheaper sellers or the maker was forced to reduce the price. How long this takes differs from one kind of product to another. Proprietary remedies, with very distinct brands and strong consumer attachment, kept inelastic demand for longer, but price competition reached them too, and these brands finally fell in line.
+
+N: 46
+U: 3
+T: Passage: brand advertising and demand
+Q: The inelastic demand for articles whose prices do not vary is due to
+a) Consumer ignorance
+b) A varying time factor
+c) Differences in products
+d) Advertising of branded products
+ANS: d
+EXP: The passage points to the rigid prices of advertised goods as proof that brand advertising makes demand inelastic for a time. Time and type of product only affect how long the effect lasts.
+
+N: 47
+U: 3
+T: Passage: brand advertising and demand
+Q: Why are some manufacturers able to make the demand for their brands inelastic? It is because of
+a) Holding the price line
+b) The market trend
+c) Strong consumer preference
+d) Competitors raising the price line
+ANS: c
+EXP: Brand advertising aims to build preference, so that loyal buyers stay even when other brands are cheaper. Holding the price is a result of this loyalty, not its cause.
+
+N: 48
+U: 3
+T: Passage: brand advertising and demand
+Q: What happened to product pricing after the depression?
+a) Prices became stable
+b) Price competition set in and led to a reduction
+c) Demand shifted to consumers
+d) The market for branded products grew
+ANS: b
+EXP: The passage says that price competition came in every case, through buyers moving to cheaper sellers or through a forced cut in price.
+
+N: 49
+U: 3
+T: Passage: brand advertising and demand
+Q: Strong consumer attachment to branded products led in the end to
+a) Lasting demand inelasticity
+b) Uniform pricing
+c) Cartelisation of manufacturers
+d) Branded products falling in line
+ANS: d
+EXP: Attachment only delayed price competition; in the end the branded products also had to follow the market. Option a is the trap, because the inelastic demand lasted longer but not for ever.
+
+N: 50
+U: 3
+T: Passage: brand advertising and demand
+Q: The passage focuses on
+a) Price competition and branded products
+b) The impact of advertising on product pricing
+c) Proprietary remedies for branded articles
+d) Promotion of branded products in the sellers' market
+ANS: a
+EXP: The passage follows how branded goods resist price competition for a time and then meet it. Advertising is where the argument starts, but the outcome discussed throughout is price competition.

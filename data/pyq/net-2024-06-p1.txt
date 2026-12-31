@@ -1,0 +1,675 @@
+# id: net-2024-06-p1
+# title: UGC NET Paper 1, June 2024
+# exam: UGC NET
+# cycle: June 2024
+# short: June 2024
+# paper: 1
+# held: 21 August 2024, first shift
+# sort: 2024.06
+# key: Answer keys published by Human Peritus and by Vision JRF (coaching sites, not NTA); the two agree on all 50 answers
+# source: https://humanperitus.in/wp-content/uploads/2025/04/21-Aug-2024-Morning-Shift-UGC-NET-Paper-1.pdf
+# complete: yes
+
+// Second source for wording: https://visionjrf.com/previous-year-papers/p1-2024-08-21-m
+// Data table for questions 1-5: https://testbook.com/question-answer/what-is-the-percentage-increase-in-the-average-sta--6878df4909a927ae2267c6be
+// Question 3: Human Peritus and Vision JRF print options 3 and 4 as 63333 and 62438; Testbook prints them as 62438 and 64030. All mark option 3.
+//   We follow Testbook, because only its option 3 agrees with the table. Source: https://testbook.com/question-answer/what-is-the-average-monthly-salary-offered-to-an-m--6878df48e579046885a81769
+// Question 15: Human Peritus and Vision JRF print option 3 as "Only a and d"; kumaredu.com prints it as "Only A and C". All mark option 3.
+//   We follow kumaredu.com. Source: https://kumaredu.com/pyq-explanation/UGC-NET-Paper1/14796/Identify-the-probability-sampling-techniques-A-simple-random-sampling-B-snowball-sampling-C-
+
+P: Employment of M.Tech. (Computer Science) students who passed out from 2019 to 2023.
+Percentage of students employed in each area:
+|! Area | 2019 | 2020 | 2021 | 2022 | 2023 |
+| Hardware | 22 | 17 | 23 | 19 | 32 |
+| SQA | 36 | 48 | 43 | 37 | 32 |
+| Software Development | 19 | 23 | 21 | 16 | 20 |
+| Other | 23 | 12 | 13 | 28 | 16 |
+Average starting monthly salary in each area (in Rs.):
+|! Area | 2019 | 2020 | 2021 | 2022 | 2023 |
+| Hardware | 54,500 | 63,800 | 75,500 | 89,200 | 98,100 |
+| SQA | 51,700 | 63,900 | 76,300 | 89,600 | 1,02,200 |
+| Software Development | 52,900 | 64,400 | 70,500 | 77,600 | 86,400 |
+| Other | 42,600 | 50,900 | 60,200 | 66,400 | 75,400 |
+Total number of students who passed out:
+|! Year | 2019 | 2020 | 2021 | 2022 | 2023 |
+| Students | 800 | 600 | 1100 | 1200 | 1000 |
+
+N: 1
+U: 7
+T: Percentages of totals, table
+Q: Over all five years, the number of students who got employment in Hardware is how many less than the number who got employment in SQA?
+a) 826
+b) 650
+c) 734
+d) 548
+ANS: c
+EXP: Hardware: 176 + 102 + 253 + 228 + 320 = 1079. SQA: 288 + 288 + 473 + 444 + 320 = 1813. The difference is 734. Work out each year separately, because the totals change from year to year.
+
+N: 2
+U: 7
+T: Percentage increase, table
+Q: What is the percentage increase in the average starting monthly salary in Hardware in 2023 compared with 2019?
+a) 60%
+b) 32%
+c) 96%
+d) 80%
+ANS: d
+EXP: The rise is 98,100 - 54,500 = 43,600, and 43,600/54,500 = 80%.
+
+N: 3
+U: 7
+T: Weighted average, table
+Q: What was the average monthly salary offered to an M.Tech. (Computer Science) student in 2020?
+a) Rs. 60,750
+b) Rs. 63,300
+c) Rs. 62,438
+d) Rs. 64,030
+ANS: c
+EXP: Weight each salary by its share of students: 0.17 x 63,800 + 0.48 x 63,900 + 0.23 x 64,400 + 0.12 x 50,900 = Rs. 62,438. Option a is the simple average, which ignores the shares. (Copies of the paper differ here: two of them print options c and d as 63,333 and 62,438. We follow the copy in which the marked option c agrees with the table.)
+
+N: 4
+U: 7
+T: Salary totals, table
+Q: In 2021, Hardware employees together earned how many lakh rupees more per annum than Software Development employees?
+a) 430
+b) 337.92
+c) 284.12
+d) 324.3
+ANS: b
+EXP: Hardware: 253 students x 75,500 x 12 = Rs. 2292.18 lakh. Software Development: 231 x 70,500 x 12 = Rs. 1954.26 lakh. The difference is Rs. 337.92 lakh. Remember to multiply by 12, because the salaries are monthly.
+
+N: 5
+U: 7
+T: Averages, percentage increase, table
+Q: The average monthly salary of an M.Tech. (Computer Science) student in 2023 is approximately what percentage more than in 2022?
+a) 12.17
+b) 17.14
+c) 25
+d) 5.43
+ANS: a
+EXP: The marked answer uses the simple average of the four salaries: 2022 = 3,22,800/4 = 80,700 and 2023 = 3,62,100/4 = 90,525, a rise of 9,825 or 12.17%. With the shares of students as weights, as in question 3, the rise would be about 15.2%, which is not among the options.
+
+P: end
+
+N: 6
+U: 1
+T: Memory span
+Q: The number of digits a person can repeat without error after a single presentation is called:
+a) Chunking
+b) Memory span
+c) Phonological loop
+d) Time zone
+ANS: b
+EXP: Memory span measures the capacity of short-term memory, which George Miller put at about seven items, plus or minus two. Chunking is a way of stretching that capacity by grouping items together.
+
+N: 7
+U: 1
+T: Digital teaching tools
+Q: A history teacher wants to make an interactive multimedia timeline of art movements over the centuries. Which tool would support this best?
+a) Prezi
+b) Adobe Illustrator
+c) Flipgrid
+d) Google Forms
+ANS: a
+EXP: Prezi lets the teacher place text, pictures and video on one canvas and zoom from point to point, which suits a timeline. Illustrator draws still graphics, Flipgrid is for short video replies, and Google Forms collects answers.
+
+N: 8
+U: 1
+T: Portfolio
+Q: A collection of a student's work that shows growth, self-reflection and achievement is called:
+a) Modelling
+b) Portfolio
+c) Mastery goal
+d) Problem solving
+ANS: b
+EXP: A portfolio gathers work over time, so it shows progress as well as the final result. It is a tool of formative and qualitative assessment.
+
+N: 9
+U: 1
+T: SWAYAM Prabha channels
+Q: Match List I (SWAYAM Prabha channel) with List II (theme).
+|! List I | List II |
+| A. Channel 03 (PRABODH) | I. Education and Home Science |
+| B. Channel 04 (SAARASWAT) | II. Information, Communication and Management Studies |
+| C. Channel 05 (PRABANDHAN) | III. Law and Legal Studies |
+| D. Channel 06 (VIDHIK) | IV. Social and Behavioural Sciences |
+a) A-II, B-IV, C-III, D-I
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-III, C-II, D-IV
+ANS: c
+EXP: The Hindi names help: vidhik means "legal" (law) and prabandhan means "management". These two pairs, C-II and D-III, are found together only in option c.
+
+N: 10
+U: 1
+T: Decision making and biases
+Q: Match List I (term) with List II (meaning).
+|! List I | List II |
+| A. Decision making | I. Holding on to a belief in spite of contradictory evidence |
+| B. Confirmation bias | II. Having more confidence in one's judgements than probability warrants |
+| C. Belief perseverance | III. Searching for and using information that supports one's own ideas |
+| D. Overconfidence bias | IV. Evaluating alternatives and choosing among them |
+a) A-III, B-IV, C-II, D-I
+b) A-II, B-III, C-IV, D-I
+c) A-IV, B-III, C-I, D-II
+d) A-I, B-II, C-IV, D-III
+ANS: c
+EXP: Confirmation bias and belief perseverance are easily confused. The first is about looking for supporting evidence, and the second is about keeping a belief after the evidence has gone against it.
+
+N: 11
+U: 2
+T: Inductive approach
+Q: Which research approach holds that theory is an outcome of research?
+a) Deductive
+b) Inductive
+c) Quantitative
+d) Cross-sectional
+ANS: b
+EXP: Induction moves from observations to theory, as in grounded theory. Deduction goes the other way: it starts from a theory and tests a hypothesis drawn from it.
+
+N: 12
+U: 2
+T: Validity, cross-sectional design
+Q: When the sample is selected at random, which of these may be expected in cross-sectional designs?
+A. Strong external validity
+B. Weak external validity
+C. Weak internal validity
+D. Strong internal validity
+a) A and C only
+b) A and D only
+c) B and C only
+d) B and D only
+ANS: a
+EXP: A random sample lets the results be generalised, so external validity is strong. But everything is measured at one time and nothing is manipulated, so the direction of cause is unclear and internal validity is weak.
+
+N: 13
+U: 2
+T: Parts of a journal article
+Q: Which section of a journal article explains the theoretical reasons behind the study?
+a) Discussion
+b) Abstract
+c) Introduction
+d) Results
+ANS: c
+EXP: The introduction sets out the background, the theory, the gap and the research questions. The discussion comes back to theory, but only to interpret the findings.
+
+N: 14
+U: 2
+T: Student's t-test
+Q: For which of these is the Student's t-test useful?
+A. Comparing the means of two groups
+B. Comparing the means of more than two groups
+C. Testing the significance of a correlation coefficient
+D. Testing the significance of a regression coefficient
+a) A, B and C only
+b) B and D only
+c) A, C and D only
+d) A, B, C and D
+ANS: c
+EXP: The t-test compares two means and also tests whether a correlation or regression coefficient differs from zero. For more than two group means the right test is ANOVA (the F-test), so B is out.
+
+N: 15
+U: 2
+T: Probability sampling
+Q: Identify the probability sampling techniques.
+A. Simple random sampling
+B. Snowball sampling
+C. Stratified random sampling
+D. Convenience sampling
+a) A and B only
+b) B and C only
+c) A and C only
+d) B and D only
+ANS: c
+EXP: In probability sampling every unit has a known chance of selection, which holds for simple random and stratified random sampling. Snowball and convenience samples depend on contacts and easy access. (Two copies of the paper print option c as "a and d", which must be a slip; we follow the copy that prints "A and C".)
+
+N: 16
+U: 4
+T: Discourse
+Q: Descriptions of actual words, written or spoken, that are used to tell a story, and descriptions of images or pictures, fall under which category?
+a) Discourse
+b) Event
+c) Law
+d) Performance
+ANS: a
+EXP: In the study of narrative, discourse is how a story is told, through words or images. The event is what happens in the story, so it is the tempting wrong option.
+
+N: 17
+U: 4
+T: Communication situation
+Q: The general context of communication is known as the communication:
+a) Situation
+b) Position
+c) Praxis
+d) Convention
+ANS: a
+EXP: In the ethnography of communication developed by Dell Hymes, the situation is the broad setting, such as a class or a ceremony. Speech events and speech acts are the smaller units inside it.
+
+N: 18
+U: 4
+T: Mass communication
+Q: Which of these are essential elements of mass communication?
+A. Electronic observation
+B. Technological medium
+C. Large audience
+D. Professional communicators
+E. Organisational structure
+a) A, B and E only
+b) A, C and D only
+c) A, C, D and E only
+d) B, C, D and E only
+ANS: d
+EXP: Mass communication needs a medium, a large audience, trained communicators and an organisation behind them. Electronic observation is surveillance, not an element of mass communication, and only option d leaves it out.
+
+N: 19
+U: 4
+T: Rhetorical structures
+Q: Which of these are rhetorical structures in communication?
+A. Paralanguage
+B. Clusters
+C. Form
+D. Genre
+E. Narrative
+a) A, B, C and D only
+b) B, C, D and E only
+c) A, C and E only
+d) A, D and E only
+ANS: b
+EXP: Clusters, form, genre and narrative are ways of organising a message. Paralanguage means tone, pitch and pace of voice, which belong to non-verbal communication, and only option b leaves it out.
+
+N: 20
+U: 4
+T: Hymes, SPEAKING model
+Q: Match List I (patterns of communication) with List II (social unit).
+|! List I | List II |
+| A. Physical situation | I. Participants |
+| B. Persons involved in the interaction | II. Key |
+| C. Manner in which the communication is enacted | III. Instrumentality |
+| D. Channels of communication | IV. Scene or setting |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: These units come from Dell Hymes's SPEAKING model: Setting and scene, Participants, Ends, Act sequence, Key, Instrumentalities, Norms and Genre. Key is the tone or manner, and instrumentalities are the channels.
+
+N: 21
+U: 5
+T: Work and time
+Q: Working 9 hours a day, 12 persons complete a piece of work in 25 days. Working 6 hours a day, how many days will 15 persons take to do the same work?
+a) 28
+b) 29
+c) 30
+d) 32
+ANS: c
+EXP: The work is 12 x 9 x 25 = 2700 person-hours. 15 persons at 6 hours a day do 90 person-hours a day, and 2700/90 = 30 days.
+
+N: 22
+U: 5
+T: Letter series
+Q: Some letters are missing in this series. Which option completes it?
+b _ b _ b b _ _ b b b _ b b _ b
+a) b b b b b a
+b) b b a a a b
+c) a b a b a b
+d) a a b a a b
+ANS: d
+EXP: In such questions, fill the blanks in order with each option and look for a block that repeats. Both keys give option d, which makes b a b a b b b a b b b a b b b b. Check: with the series as printed, option c gives the clean repeat babbb, babbb, babbb, b, so option c looks correct.
+
+N: 23
+U: 5
+T: Successive discounts
+Q: Three successive discounts of 30% on the marked price are together equivalent to a single discount of:
+a) 90%
+b) 27%
+c) 65.7%
+d) 78.2%
+ANS: c
+EXP: After three discounts the price is 0.7 x 0.7 x 0.7 = 0.343 of the marked price, so the discount is 1 - 0.343 = 65.7%. Adding the three to get 90% is the trap.
+
+N: 24
+U: 5
+T: Coding and decoding
+Q: In a code language STORK is written as VQRON. How is TIRED written in that code?
+a) VETCF
+b) WFUBG
+c) WETCG
+d) VFUBF
+ANS: b
+EXP: The letters move by +3, -3, +3, -3, +3 in turn: S to V, T to Q, O to R, R to O, K to N. So T, I, R, E, D become W, F, U, B, G.
+
+N: 25
+U: 5
+T: Average speed
+Q: A person travels from X to Y at 50 km/hr and returns from Y to X at a speed 50% higher. What is the average speed for the whole journey?
+a) 62.5 km/hr
+b) 60 km/hr
+c) 62 km/hr
+d) 64 km/hr
+ANS: b
+EXP: The return speed is 75 km/hr. For equal distances the average speed is 2 x 50 x 75/(50 + 75) = 60 km/hr. Option a is the simple mean of 50 and 75, which is wrong because more time is spent at the slower speed.
+
+N: 26
+U: 6
+T: Fallacy of composition
+Q: "Molecules are in constant random motion. The Qutub Minar is made of molecules. So the Qutub Minar is in constant random motion." Which fallacy does this argument commit?
+a) Equivocation
+b) Slippery slope
+c) Hasty generalisation
+d) Fallacy of composition
+ANS: d
+EXP: What is true of the parts is wrongly taken to be true of the whole. Hasty generalisation is different: it moves from a few cases to all cases, not from parts to a whole.
+
+N: 27
+U: 6
+T: Square of opposition
+Q: If "Some birds are not mammals" is true, which statement can be immediately inferred to be false?
+a) Some mammals are not birds.
+b) Some birds are mammals.
+c) No birds are mammals.
+d) All birds are mammals.
+ANS: d
+EXP: "Some S are not P" and "All S are P" are contradictories, so if one is true the other is false. The truth of options a, b and c does not follow either way.
+
+N: 28
+U: 6
+T: Logical equivalence
+Q: Which of these statements are logically equivalent?
+A. Some non-birds are mammals.
+B. Some birds are not mammals.
+C. Some non-mammals are non-birds.
+D. Some non-mammals are not non-birds.
+a) A, B and C only
+b) A and C only
+c) C and D only
+d) B and D only
+ANS: d
+EXP: D is the contrapositive of B. "Not non-birds" means birds, so D says that some non-mammals are birds, and that is the same as saying that some birds are not mammals.
+
+N: 29
+U: 6
+T: Rules of the syllogism
+Q: Which of these statements about the syllogism are correct?
+A. Two negative premises can yield an affirmative conclusion.
+B. The predicate of the conclusion is the minor term.
+C. The middle term must be distributed at least once in the premises.
+D. Two universal premises can yield a particular conclusion.
+E. A term that is distributed in the conclusion must be distributed in the premises.
+a) B and C only
+b) A and C only
+c) D and E only
+d) C and E only
+ANS: d
+EXP: C and E are the two rules of distribution. No conclusion follows from two negative premises, the predicate of the conclusion is the major term, and in modern logic two universal premises cannot give a particular conclusion.
+
+N: 30
+U: 6
+T: Nyaya, fallacies of the middle term
+Q: In Nyaya logic, which fallacy is committed in the argument "Anything that is thinkable is nameable because it is thinkable"?
+a) Asadharana
+b) Sadharana
+c) Ashrayasiddha
+d) Svarupasiddha
+ANS: a
+EXP: The reason, being thinkable, belongs only to the subject itself, so there is no separate example, for or against, that could support the link. A middle term as narrow as this is called asadharana (uncommon). Sadharana is the opposite fault, where the middle term is too wide.
+
+N: 31
+U: 8
+T: Computer generations
+Q: Which electronic technology was the key to first-generation electronic computers?
+a) Transistor based
+b) Integrated circuit based
+c) Vacuum tube based
+d) Dual core CPU based
+ANS: c
+EXP: The first generation, such as ENIAC and UNIVAC, used vacuum tubes. Transistors mark the second generation and integrated circuits the third.
+
+N: 32
+U: 8
+T: Blog
+Q: Which statement best describes a blog?
+a) A website where many users work together to create information
+b) A chronological list of posts on a subject, typically by a single author
+c) A series of audio or video episodes that subscribers download or stream
+d) A standard format that lets users subscribe to content updates from a creator
+ANS: b
+EXP: The other options also describe real things: option a is a wiki, option c is a podcast and option d is an RSS feed.
+
+N: 33
+U: 8
+T: CPU, RAM and ROM
+Q: The words below fill the five blanks in this paragraph. Choose their correct order.
+The "brain" of a computer is its (1) ____. Intel's (2) ____ is an example of such a processor, and processor speed is measured in units of (3) ____. The volatile memory of the computer is called (4) ____, while the small program that boots up the computer is held in (5) ____.
+A. ROM
+B. CPU
+C. RAM
+D. Pentium
+E. Hertz
+a) B, D, E, C, A
+b) D, B, C, E, A
+c) C, D, E, A, B
+d) B, E, D, A, C
+ANS: a
+EXP: CPU, Pentium, Hertz, RAM, ROM. RAM loses its contents when the power goes off, while ROM keeps them, and that is why the start-up program is stored in ROM.
+
+N: 34
+U: 8
+T: Number systems
+Q: Which of these conversions are true?
+A. (127.125) in base 10 = (1111111.001) in base 2
+B. (127.125) in base 10 = (1333.02) in base 4
+C. (127.125) in base 10 = (177.1) in base 8
+D. (127.125) in base 10 = (7F.2) in base 16
+a) A only
+b) A and B only
+c) A, B and C only
+d) A, B, C and D
+ANS: d
+EXP: 127 is 1111111 in binary, and 0.125 = 1/8 is .001. Group the bits in twos, threes and fours to get 1333.02, 177.1 and 7F.2, so all four are true.
+
+N: 35
+U: 8
+T: Malware
+Q: Match List I (type of malware) with List II (characteristic).
+|! List I | List II |
+| A. Trojan horse | I. Spreads copies of itself through a network |
+| B. Worm | II. Triggers an action when a certain condition occurs |
+| C. Logic bomb | III. Hooks standard operating system calls to hide the presence of malware |
+| D. Rootkit | IV. Contains an unexpected, hidden effect |
+a) A-I, B-IV, C-III, D-II
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-I, C-III, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: A Trojan looks useful but hides something harmful, a worm copies itself across networks, a logic bomb waits for a condition, and a rootkit hides malware inside the system.
+
+N: 36
+U: 9
+T: Convention on Biological Diversity
+Q: The Convention on Biological Diversity (CBD) was first opened for signature during the:
+a) Conference on the Human Environment
+b) Earth Summit
+c) Montreal Protocol
+d) COP1
+ANS: b
+EXP: The CBD was opened for signature at the Earth Summit in Rio de Janeiro in June 1992 and came into force in December 1993. The Conference on the Human Environment was held in Stockholm in 1972.
+
+N: 37
+U: 9
+T: General Circulation Model
+Q: GCM, a tool used to study global climate change, stands for:
+A. Global Circulation Model
+B. General Circulation Model
+C. Global Climate Model
+D. General Climate Model
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: b
+EXP: The original term is General Circulation Model, for models of the circulation of the atmosphere and oceans. The same letters are now also read as Global Climate Model. The other two mix up these names.
+
+N: 38
+U: 9
+T: Dissolved oxygen
+Q: Dissolved oxygen (DO), a water quality parameter, is essential in which of these water bodies or sources?
+A. River water
+B. Lake water
+C. Tap water
+D. Underground water
+E. Pond water
+a) A, B and E only
+b) C and D only
+c) B, D and E only
+d) A, C, D and E only
+ANS: a
+EXP: Fish and other aquatic life need dissolved oxygen, so it matters in rivers, lakes and ponds. Tap water and groundwater are not living habitats of this kind.
+
+N: 39
+U: 9
+T: Breeder reactor
+Q: In a breeder reactor:
+a) More fissile material is produced than is consumed
+b) Less fissile material is produced than is consumed
+c) Neutrons are slowed down by a moderator
+d) U-238, a fissile material, is produced from Pu-239, a fertile material
+ANS: a
+EXP: A breeder turns fertile U-238 into fissile Pu-239 and makes more fuel than it uses. Option d reverses the two materials, and fast breeders use fast neutrons, with no moderator.
+
+N: 40
+U: 9
+T: Oligotrophic lakes
+Q: A water body that is extremely low in nutrients is called:
+a) Dystrophic
+b) Oligotrophic
+c) Mesotrophic
+d) Eutrophic
+ANS: b
+EXP: Oligotrophic waters are clear and poor in nutrients (Greek oligos means "few"). Eutrophic waters are rich in nutrients and often choked with algae, and mesotrophic waters lie in between.
+
+N: 41
+U: 10
+T: Third Five-Year Plan
+Q: Which of these was an important feature of the Third Five-Year Plan in education?
+a) Abolition of the Education Commission
+b) Reduction in the number of colleges
+c) Setting up examination research units in some universities
+d) More emphasis on open book examinations
+ANS: c
+EXP: Examination reform was a concern of this period (1961-66), and research units on examinations were set up in some universities. Option a is wrong because the Kothari Education Commission was appointed in 1964, during this very plan.
+
+N: 42
+U: 10
+T: NEP 2020, knowledge hubs
+Q: The National Education Policy (NEP) 2020 aims to create:
+a) Fragmented universities
+b) Online universities
+c) Knowledge hubs
+d) Corporate clusters of education
+ANS: c
+EXP: The policy wants to end the fragmentation of higher education by moving to large multidisciplinary universities, colleges and clusters, which it also calls knowledge hubs. Option a names the very problem that the policy wants to solve.
+
+N: 43
+U: 10
+T: B. R. Ambedkar and colleges
+Q: Dr B. R. Ambedkar was associated with which of these colleges?
+A. Presidency College, Kolkata
+B. Khalsa College, Mumbai
+C. Siddharth College, Mumbai
+D. Milind College, Aurangabad
+E. National College, Bengaluru
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, D and E only
+ANS: b
+EXP: Siddharth College and Milind College were set up by the People's Education Society, which Ambedkar founded in 1945. He is also linked with the early history of Khalsa College in Mumbai.
+
+N: 44
+U: 10
+T: Ancient universities
+Q: Which of these were multidisciplinary universities in ancient India?
+A. Banaras Hindu University
+B. Takshashila
+C. Nalanda
+D. Vallabhi
+E. Vikramshila
+a) A, B and C only
+b) A, C and E only
+c) A, D and E only
+d) B, C, D and E only
+ANS: d
+EXP: NEP 2020 names Takshashila, Nalanda, Vikramshila and Vallabhi as its ancient models. Banaras Hindu University was founded in 1916, so any option with A is out.
+
+N: 45
+U: 10
+T: NEP 2020, holistic education
+Q: NEP 2020 recommended integrating undergraduate education in the humanities with which of these subjects?
+A. Science
+B. Technology
+C. Engineering
+D. Mathematics
+E. Propaganda techniques
+a) A, B, C and D only
+b) B, C and E only
+c) A, C, D and E only
+d) A, B, D and E only
+ANS: a
+EXP: The policy speaks of joining the humanities and arts with STEM, that is, science, technology, engineering and mathematics. Propaganda techniques have no place in it, so every option with E can be struck out.
+
+P: (Passage summarised in our own words.) A. K. Ramanujan changed the way people think about India much as Sigmund Freud changed the way they think about the mind; both are now so fully absorbed that they are easy to overlook. American Indology once expected Indian scholars only to supply raw information, as the colonies supplied raw fibre to British mills. Ramanujan taught Americans to weave theories, folktales, poems and books. He valued the work of women, folk narrative and the traditions of peasants long before it was fashionable. When "Indian literature" meant Sanskrit, he joined Edward C. Dimock and other "founding fathers" in Chicago in winning a place for Tamil, Bengali and other mother tongues. Quietly he opened a path through Indological studies, with ways of thinking that no later student of India can leave out.
+
+N: 46
+U: 3
+T: Passage, A. K. Ramanujan
+Q: To whom is A. K. Ramanujan compared in the passage?
+a) Chomsky
+b) Sigmund Freud
+c) Brunvand
+d) British mill owners
+ANS: b
+EXP: The comparison is about influence: both thinkers changed how we see their subject, so that their ideas now seem obvious. The mills appear in a different comparison, about scholars being used as suppliers of raw information.
+
+N: 47
+U: 3
+T: Passage, A. K. Ramanujan
+Q: According to the passage, what did Ramanujan teach in America?
+a) Processing raw fibres in British mills
+b) Weaving theories, folktales, poems and books
+c) Only Sanskrit literature
+d) Only English literature
+ANS: b
+EXP: The passage carries on its image of cloth: instead of sending raw fibre, he taught others how to weave. Option a takes the image literally, and "only" makes options c and d wrong.
+
+N: 48
+U: 3
+T: Passage, A. K. Ramanujan
+Q: Which languages did Ramanujan help to bring into prominence in Indological studies?
+a) Greek and Latin
+b) Only Sanskrit
+c) Tamil, Bengali and other mother tongues
+d) French and German
+ANS: c
+EXP: The passage says that Indian literature was once treated as if it meant Sanskrit alone. Ramanujan and his Chicago colleagues made room for the living languages of India.
+
+N: 49
+U: 3
+T: Passage, A. K. Ramanujan
+Q: According to the passage, Ramanujan laid emphasis on:
+a) Criticism of the British mills
+b) Creating controversies in American Indological studies
+c) A path through Indological studies
+d) The study of Western languages only
+ANS: c
+EXP: The passage says that he quietly opened a new path through the subject, which does not fit the picture of a man creating controversies in option b.
+
+N: 50
+U: 3
+T: Passage, A. K. Ramanujan
+Q: Who were the "founding fathers" whom Ramanujan joined in Chicago?
+a) British mill owners
+b) Leaders of the American Indological establishment
+c) Edward C. Dimock and others
+d) Greek and Latin scholars
+ANS: c
+EXP: The passage names Edward C. Dimock as one of them. Option b is tempting, but the passage uses the established American Indologists as a contrast to this group.

@@ -1,0 +1,629 @@
+# id: net-2017-11-p1
+# title: UGC NET Paper 1, November 2017
+# exam: UGC NET
+# cycle: November 2017
+# short: Nov 2017
+# paper: 1
+# held: 5 November 2017
+# sort: 2017.11
+# key: Answers as marked in the solved copy at librarianshipstudies.com (2020), which prints another set and does not say whose key it is; matched to Set A by question and option text. CBSE's own key could not be read
+# source: https://www.ugcnetonline.in/question_papers/Nov%202017/Paper%20I/N%2000017%20Paper%20I%20Set%20AAAA.pdf
+# complete: yes
+// Question numbers follow Set A. Key read at https://www.librarianshipstudies.com/2020/05/ugc-net-library-and-information-science_91.html
+
+N: 1
+U: 1
+T: Nature of teaching
+Q: Which set of statements best represents the nature and objective of teaching and learning?
+(a) Teaching is like selling and learning is like buying.
+(b) Teaching is a social act while learning is a personal act.
+(c) Teaching implies learning whereas learning does not imply teaching.
+(d) Teaching is a kind of delivery of knowledge while learning is like receiving it.
+(e) Teaching is an interaction and is triadic in nature whereas learning is an active engagement in a subject domain.
+Choose the correct option.
+a) (a), (d) and (e)
+b) (b), (c) and (e)
+c) (a), (b) and (c)
+d) (a), (b) and (d)
+ANS: b
+EXP: Teaching joins teacher, learner and subject (triadic), while learning goes on in the person and can happen without a teacher. Selling, buying, delivering and receiving treat the learner as passive, so (a) and (d) are out.
+
+N: 2
+U: 1
+T: Learner characteristics
+Q: Which learner characteristics would help to make a teaching-learning system effective?
+(a) Prior experience of the learner
+(b) Learner's family lineage
+(c) Aptitude of the learner
+(d) Learner's stage of development
+(e) Learner's food habits and hobbies
+(f) Learner's religious affiliation
+Choose the correct option.
+a) (a), (c) and (d)
+b) (d), (e) and (f)
+c) (a), (d) and (e)
+d) (b), (c) and (f)
+ANS: a
+EXP: What the learner knows, can do and is ready for decides how teaching should be planned. Lineage, food habits and religion have no bearing on it.
+
+N: 3
+U: 1
+T: Teaching and learning
+Q: Assertion (A): All teaching implies learning.
+Reason (R): Learning, to be useful, must be derived from teaching.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: c
+EXP: Teaching is meant to produce learning, so the key accepts (A). Useful learning also comes from experience, practice and self-study, so (R) is false.
+
+N: 4
+U: 1
+T: Tests, criterion-referenced
+Q: On the basis of summative tests, a teacher interprets students' performance in terms of a wellness lifestyle that shows in their behaviour. This will be called
+a) formative testing
+b) continuous and comprehensive evaluation
+c) norm-referenced testing
+d) criterion-referenced testing
+ANS: d
+EXP: Performance is judged here against a described behaviour (the criterion), not against other students. Comparing with a group would make it norm-referenced.
+
+N: 5
+U: 1
+T: Effective teaching, key behaviours
+Q: Which of these is a key behaviour in effective teaching?
+a) Using student ideas and contributions
+b) Structuring
+c) Instructional variety
+d) Questioning
+ANS: c
+EXP: Gary Borich lists five key behaviours: lesson clarity, instructional variety, task orientation, engagement in learning and student success rate. The other three options are on the list of helping behaviours, which is the trap.
+
+N: 6
+U: 2
+T: Action research
+Q: Which type of research focuses on improving prevailing situations?
+a) Fundamental research
+b) Applied research
+c) Action research
+d) Experimental research
+ANS: c
+EXP: Action research is done by practitioners to solve a problem in their own setting. Applied research also aims at use, but for general application, not for one situation at hand.
+
+N: 7
+U: 2
+T: Ex-post-facto research
+Q: A researcher wants to evaluate the effect of the method of feeding on anxiety-proneness of children. Which method of research would be appropriate?
+a) Case study method
+b) Experimental method
+c) Ex-post-facto method
+d) Survey method
+ANS: c
+EXP: The feeding has already taken place, and it would not be right to assign it for a test. The researcher starts from the effect and looks back at the cause, which is ex-post-facto ("after the fact") research.
+
+N: 8
+U: 2
+T: Conference, seminar, workshop
+Q: In which arrangement can a wider spectrum of ideas and issues be covered?
+a) Research article
+b) Workshop mode
+c) Conference
+d) Symposium
+ANS: c
+EXP: A conference brings many people and many papers together under a broad theme. A symposium looks at one topic from a few angles, and a workshop builds a skill.
+
+N: 9
+U: 2
+T: Thesis format
+Q: In finalising the format of a thesis, which of these would form part of the supplementary pages?
+a) List of tables and figures
+b) Table of contents
+c) Conclusions of the study
+d) Bibliography and appendices
+ANS: d
+EXP: Supplementary pages come after the main text: bibliography and appendices. The contents page and list of tables are preliminary pages, and the conclusions belong to the main body.
+
+N: 10
+U: 2
+T: Research ethics
+Q: Which of these is open to the issue of research ethics?
+a) Inaccurate application of statistical techniques
+b) Faulty research design
+c) Choice of sampling techniques
+d) Reporting of research findings
+ANS: d
+EXP: Ethics enters where a researcher may hide, change or invent results, that is, in reporting. The other three are errors or choices of method, not of honesty.
+
+P: (Passage summarised in our own words.) Climate change is a grave threat to sustainable development: it harms health, food security, economic activity, natural resources and infrastructure. How vulnerable people are depends on geography and reliance on natural resources, and also on social, economic and political conditions. The poor seldom have insurance, and climate change may push them beyond their power to cope. Adaptation helps societies face an uncertain future; it means taking steps and making changes that reduce the negative effects or use the positive ones. Developing countries urgently need to reduce vulnerability and carry out national adaptation plans. Local communities have long coped with floods and droughts. Their traditional knowledge is efficient and time-tested, and it should work together with government and local interventions.
+
+N: 11
+U: 3
+T: Passage, climate change
+Q: Which factors make poor people vulnerable to climate change?
+(a) Their dependence on natural resources
+(b) Geographical attributes
+(c) Lack of financial resources
+(d) Lack of traditional knowledge
+Choose the correct option.
+a) (a), (b) and (c)
+b) (b), (c) and (d)
+c) (a), (b), (c) and (d)
+d) (c) only
+ANS: a
+EXP: The passage names geography, reliance on natural resources and lack of money or insurance. It says that local people do have traditional knowledge, so (d) is false.
+
+N: 12
+U: 3
+T: Passage, climate change
+Q: Adaptation as a process enables societies to cope with
+(a) an uncertain future
+(b) adjustments and changes
+(c) the negative impact of climate change
+(d) the positive impact of climate change
+Choose the correct option.
+a) (a), (b), (c) and (d)
+b) (a) and (c)
+c) (b), (c) and (d)
+d) (c) only
+ANS: a
+EXP: The passage speaks of an uncertain future, of adjustments, of reducing negative effects and of using positive ones. The common slip is to leave out the positive side.
+
+N: 13
+U: 3
+T: Passage, climate change
+Q: To meet the challenge of climate change, developing countries urgently require
+a) a climate change tax
+b) a national adaptation policy put into action at their level
+c) short-term plans
+d) technological solutions
+ANS: b
+EXP: National adaptation plans are named as the urgent need of developing countries. Technology is mentioned only as one of several ways to adapt.
+
+N: 14
+U: 3
+T: Passage, climate change
+Q: Traditional knowledge should be used through
+a) its dissemination
+b) improvement in national circumstances
+c) synergy between government and local interventions
+d) modern technology
+ANS: c
+EXP: The passage wants local knowledge and government action to work side by side, which is what synergy means.
+
+N: 15
+U: 3
+T: Passage, climate change
+Q: The main focus of the passage is on
+a) combining traditional knowledge with appropriate technology
+b) coordination between regional and national efforts
+c) adaptation to climate change
+d) the social dimensions of climate change
+ANS: c
+EXP: Vulnerability, options and local knowledge are all discussed for the sake of adaptation. The other options are single points within it.
+
+P: end
+
+N: 16
+U: 4
+T: Vygotsky, zone of proximal development
+Q: The interaction between a teacher and students creates a zone of proximal
+a) difference
+b) confusion
+c) development
+d) distortion
+ANS: c
+EXP: Lev Vygotsky's zone of proximal development is the gap between what a learner can do alone and what the learner can do with help. Good classroom talk works inside that gap.
+
+N: 17
+U: 4
+T: Classroom communication, audio
+Q: Spatial audio reproduction in a classroom can reduce the students'
+a) cognitive load in understanding
+b) respect for the teacher
+c) motivation for excellence
+d) interest in technology-orientation
+ANS: a
+EXP: When sound seems to come from its true direction, voices are easier to tell apart and follow. The mind then spends less effort on hearing and more on meaning.
+
+N: 18
+U: 4
+T: Classroom communication, empathy
+Q: Classroom communication should essentially be
+a) contrived
+b) empathetic
+c) abstract
+d) non-descriptive
+ANS: b
+EXP: Empathy means seeing the matter from the learner's side, which builds trust and makes the message fit. Contrived or abstract talk creates distance.
+
+N: 19
+U: 4
+T: Presentation skills
+Q: A good communicator begins a presentation with
+a) a complex question
+b) a non-sequitur
+c) a repetitive phrase
+d) an ice-breaker
+ANS: d
+EXP: An ice-breaker relaxes the audience and wins attention before the main points come. A non-sequitur is a remark that does not follow from anything, so it only confuses.
+
+N: 20
+U: 4
+T: Classroom communication
+Q: In a classroom, the probability of message reception can be enhanced by
+a) establishing a viewpoint
+b) exposing the ignorance of students
+c) increasing the information load
+d) using high-decibel audio tools
+ANS: a
+EXP: A clear point of view gives listeners something to organise the message around. More load and more noise work as barriers.
+
+N: 21
+U: 5
+T: Number series
+Q: Find the next term in the series 1, 6, 15, 28, 45, ...
+a) 66
+b) 76
+c) 56
+d) 84
+ANS: a
+EXP: The differences are 5, 9, 13, 17, so the next is 21 and 45 + 21 = 66.
+
+N: 22
+U: 5
+T: Letter series
+Q: Find the next term in the series ABD, DGK, HMS, MTB, ...
+a) NSA
+b) SBL
+c) PSK
+d) RUH
+ANS: b
+EXP: First letters move +3, +4, +5, then +6: M to S. Second letters move +5, +6, +7, then +8: T to B. Third letters move +7, +8, +9, then +10: B to L. The July 2018 paper asked for the term after this one.
+
+N: 23
+U: 5
+T: Coding, reversed halves
+Q: In a certain code, COVALENT is written as BWPDUOFM. What will be the code of ELEPHANT?
+a) MFUIQRTW
+b) QMUBIADH
+c) QFMFUOBI
+d) EPHNTEAS
+ANS: c
+EXP: Split the word into halves, reverse each half and move every letter one step on. ELEP reversed is PELE, which gives QFMF; HANT reversed is TNAH, which gives UOBI.
+
+N: 24
+U: 6
+T: Blood relations
+Q: Ajay is a friend of Rakesh. Pointing to an old man, Ajay asked Rakesh who he was. Rakesh said, "His son is my son's uncle." How is the old man related to Rakesh?
+a) Grandfather
+b) Father-in-law
+c) Father
+d) Uncle
+ANS: c
+EXP: My son's uncle (father's side) is my brother, and my brother's father is my father. If the uncle were a mother's brother the old man would be the father-in-law, but the key takes uncle in the first sense.
+
+N: 25
+U: 5
+T: Directions
+Q: A postman walked 20 m straight from his office, turned right and walked 10 m. He then turned left and walked 10 m, turned right and walked 20 m, and turned right again and walked 70 m. How far is he from his office?
+a) 50 m
+b) 40 m
+c) 60 m
+d) 20 m
+ANS: a
+EXP: Say he starts north: north 20 + 10 - 70 = -40, east 10 + 20 = 30. Distance = square root of (40 squared + 30 squared) = 50 m.
+
+N: 26
+U: 6
+T: Argument
+Q: "It is a truism that no one was there when life first appeared on the Earth. So any assertion about the origin of life should be treated as a theory." These two statements constitute
+a) a historical explanation
+b) a narrative
+c) an argument
+d) a conjecture
+ANS: c
+EXP: The first statement is a premise and the second, marked by "so", is the conclusion drawn from it. A premise with a conclusion is an argument, even if its topic is history.
+
+N: 27
+U: 6
+T: Square of opposition, subcontraries
+Q: Which two statements can both be true but cannot both be false?
+(a) Honest people never suffer.
+(b) Almost all honest people do suffer.
+(c) Honest people hardly suffer.
+(d) Each and every honest person suffers.
+Choose the correct option.
+a) (a) and (b)
+b) (a) and (c)
+c) (a) and (d)
+d) (b) and (c)
+ANS: d
+EXP: The question describes subcontraries: "Some are" and "Some are not". The key reads (b) as the first and (c) as the second. Statements (a) and (d) are contraries, which can both be false but not both true.
+
+N: 28
+U: 6
+T: Validity and truth
+Q: A deductive argument is invalid if
+a) its premises and conclusion are all true
+b) its premises and conclusion are all false
+c) its premises are all false but its conclusion is true
+d) its premises are all true but its conclusion is false
+ANS: d
+EXP: In a valid argument true premises can never lead to a false conclusion. Every other mix of true and false can occur in a valid argument, so it proves nothing.
+
+N: 29
+U: 6
+T: Syllogism
+Q: Which conclusion or conclusions are validly drawn from the premises, taken singly or jointly?
+Premises: (a) All bats are mammals. (b) No birds are bats.
+(i) No birds are mammals.
+(ii) Some birds are not mammals.
+(iii) No bats are birds.
+(iv) All mammals are bats.
+a) (i) only
+b) (i) and (ii) only
+c) (iii) only
+d) (iii) and (iv) only
+ANS: c
+EXP: "No birds are bats" converts simply to "No bats are birds". Conclusion (i) is true in life but does not follow: "mammals" is not distributed in premise (a), so it cannot be distributed in the conclusion.
+
+N: 30
+U: 6
+T: Reasoning, analogical
+Q: "Just as melting ice cubes do not make a glass of water overflow, melting sea ice does not increase oceanic volume." What type of argument is this?
+a) Analogical
+b) Hypothetical
+c) Psychological
+d) Statistical
+ANS: a
+EXP: A small familiar case, the glass, is used to draw a conclusion about a large similar one, the ocean. The words "just as" are the signal of analogy.
+
+P: The table gives the number of registered vehicles in India (in lakh) and the population of India (in million).
+|! Year | Total vehicles | Two wheelers | Cars, jeeps, taxis | Buses | Goods vehicles | Others | Population (million) |
+| 1961 | 6.65 | 0.88 | 3.1 | 0.57 | 1.68 | 0.42 | 439.23 |
+| 1971 | 18.65 | 5.76 | 6.82 | 0.94 | 3.43 | 1.70 | 548.15 |
+| 1981 | 53.91 | 26.18 | 11.60 | 1.62 | 5.54 | 8.97 | 683.32 |
+| 1991 | 213.74 | 142.00 | 29.54 | 3.31 | 13.56 | 25.33 | 846.42 |
+| 2001 | 549.91 | 385.56 | 70.58 | 6.34 | 29.48 | 57.95 | 1028.73 |
+| 2011 | 1417.58 | 1018.65 | 191.23 | 16.04 | 70.64 | 121.02 | 1210.19 |
+
+N: 31
+U: 7
+T: Table, decadal growth
+Q: In which period was the decadal growth of the population of India the highest?
+a) 1961-1971
+b) 1991-2001
+c) 2001-2011
+d) 1981-1991
+ANS: a
+EXP: 1961-71: 108.92/439.23 = 24.8%. The others are 23.9% (1981-91), 21.5% (1991-2001) and 17.6% (2001-11). In plain numbers 1991-2001 added the most people, but growth is measured as a percentage.
+
+N: 32
+U: 7
+T: Table, comparing growth
+Q: In which year did the decadal growth (%) in the number of cars overtake that of two wheelers?
+a) 1991
+b) 2001
+c) 1981
+d) 2011
+ANS: d
+EXP: Growth of cars and two wheelers: 1981: 70% and 355%; 1991: 155% and 442%; 2001: 139% and 172%; 2011: 171% and 164%. Only in 2011 are cars ahead.
+
+N: 33
+U: 7
+T: Table, average growth
+Q: What was the average decadal growth in the number of cars during 1961-2011?
+a) About 131%
+b) About 68%
+c) About 217%
+d) About 157%
+ANS: a
+EXP: The five decadal rates are 120%, 70.1%, 154.7%, 138.9% and 170.9%. Their average is 654.6/5 = 130.9%.
+
+N: 34
+U: 7
+T: Table, percentage
+Q: In 2001, what percentage of the total number of vehicles was made up of passenger vehicles with four wheels (cars, jeeps, taxis and buses)?
+a) About 14%
+b) About 24%
+c) About 31%
+d) About 43%
+ANS: a
+EXP: (70.58 + 6.34)/549.91 = 76.92/549.91 = 14.0%. Two wheelers alone make up about 70% of the total.
+
+N: 35
+U: 7
+T: Table, per capita
+Q: What was the per capita ownership of two wheelers in India in 2011?
+a) About 0.084%
+b) About 0.0084%
+c) About 0.84%
+d) About 0.068%
+ANS: x
+EXP: The solved copy marks this as a wrong question with no answer. 1018.65 lakh two wheelers for 12101.9 lakh people is 0.084 per person, or 8.4 per 100 people. Written as a percentage that is 8.4%, which is not among the options.
+
+P: end
+
+N: 36
+U: 8
+T: URL
+Q: What is the name for the address of a web page?
+a) Domain
+b) Directory
+c) Protocol
+d) URL
+ANS: d
+EXP: URL stands for Uniform Resource Locator. The domain and the protocol (such as https) are only parts of a URL.
+
+N: 37
+U: 8
+T: Data hierarchy
+Q: The data storage hierarchy consists of
+a) bytes, bits, fields, records, files and databases
+b) bits, bytes, fields, records, files and databases
+c) bits, bytes, records, fields, files and databases
+d) bits, bytes, fields, files, records and databases
+ANS: b
+EXP: Bits make bytes (characters), characters make a field, fields make a record, records make a file, and files make a database. Think of one row (record) of a table with several columns (fields).
+
+N: 38
+U: 8
+T: Domain names
+Q: Which domain is used for profit-making businesses?
+a) .org
+b) .net
+c) .edu
+d) .com
+ANS: d
+EXP: .com is short for commercial. .org was meant for organisations, .net for network bodies and .edu for education.
+
+N: 39
+U: 8
+T: USB
+Q: What is the full form of USB as used in computers?
+a) Ultra Security Block
+b) Universal Security Block
+c) Universal Serial Bus
+d) United Serial Bus
+ANS: c
+EXP: A bus is a path for data, and a serial bus sends the bits one after another. USB made one kind of port serve many devices, hence "universal".
+
+N: 40
+U: 8
+T: Memory units
+Q: Which of these represents a billion characters?
+a) Terabytes
+b) Megabytes
+c) Kilobytes
+d) Gigabytes
+ANS: d
+EXP: One byte holds one character, and giga means a billion. Kilo is a thousand, mega a million and tera a trillion.
+
+N: 41
+U: 9
+T: Air pollution, particulates
+Q: Which pollutant is the major cause of respiratory diseases?
+a) Suspended fine particles
+b) Nitrogen oxides
+c) Carbon monoxide
+d) Volatile organic compounds
+ANS: a
+EXP: Fine particles (PM2.5) go deep into the lungs and stay there. Carbon monoxide harms by blocking oxygen in the blood, not by lung disease.
+
+N: 42
+U: 9
+T: Smog
+Q: Assertion (A): In urban areas, smog episodes occur frequently in winter.
+Reason (R): In winter, a lot of biomass is burnt by people for heating or to keep themselves warm.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, and (R) is false.
+d) Both (A) and (R) are false.
+ANS: b
+EXP: The main reason for winter smog is the weather: temperature inversion and weak winds trap pollutants near the ground. Burning adds smoke but does not explain why it stays.
+
+N: 43
+U: 9
+T: Natural hazards
+Q: The occurrence of natural hazards is affected by
+(a) land use changes
+(b) drainage and construction
+(c) ozone depletion
+(d) climate change
+Choose the correct option.
+a) (a), (c) and (d)
+b) (a), (b) and (c)
+c) (a), (b) and (d)
+d) (b), (c) and (d)
+ANS: c
+EXP: Cleared slopes, blocked drains and a warmer climate make floods and landslides more likely. Ozone loss lets in more ultraviolet light but does not cause such hazards.
+
+N: 44
+U: 9
+T: Greenhouse gases, CFCs
+Q: Which pollutant gas is not produced both naturally and as a result of industrial activity?
+a) Chlorofluorocarbons
+b) Nitrous oxide
+c) Methane
+d) Carbon dioxide
+ANS: a
+EXP: CFCs are made only by industry; nature does not produce them. The other three come from soils, wetlands and breathing as well as from human activity.
+
+N: 45
+U: 9
+T: Clean fuels, hydrogen
+Q: Among these fuels, which is the most environment friendly?
+a) Ethanol
+b) Biogas
+c) CNG
+d) Hydrogen
+ANS: d
+EXP: Hydrogen gives water when it burns and no carbon dioxide. The other three all contain carbon.
+
+N: 46
+U: 10
+T: Goals of higher education
+Q: Which of these are the goals of higher education in India?
+(a) Access
+(b) Equity
+(c) Quality and excellence
+(d) Relevance
+(e) Value-based education
+(f) Compulsory and free education
+Choose the correct option.
+a) (a), (b) and (e) only
+b) (a), (b), (e) and (f)
+c) (a), (b), (c), (d) and (e)
+d) (a), (b), (c), (d), (e) and (f)
+ANS: c
+EXP: Free and compulsory education is a right for children aged 6 to 14 (Article 21A), not a goal of higher education. The other five are.
+
+N: 47
+U: 10
+T: NIRF rankings
+Q: Which of these was ranked the best college in the country in 2017 under the National Institutional Ranking Framework (NIRF)?
+a) Miranda House, Delhi
+b) St. Stephen's College, Delhi
+c) Fergusson College, Pune
+d) Maharaja's College, Mysore
+ANS: a
+EXP: Colleges were ranked as a separate group for the first time in 2017, and Miranda House came first.
+
+N: 48
+U: 10
+T: Visitor's Award
+Q: Which university received the Visitor's Award for the best Central University in India in February 2017?
+a) Jawaharlal Nehru University
+b) Banaras Hindu University
+c) Tezpur University
+d) University of Hyderabad
+ANS: a
+EXP: The President of India is the Visitor of the central universities, and the award went to JNU that year. Tezpur University had won it in the year before.
+
+N: 49
+U: 10
+T: Constitutional posts, removal
+Q: Who among the following can be removed by the President without a resolution of Parliament?
+a) Judge of a High Court
+b) Governor of a State
+c) Chief Election Commissioner
+d) Comptroller and Auditor-General
+ANS: b
+EXP: A Governor holds office during the pleasure of the President (Article 156). The other three can be removed only after both Houses of Parliament pass an address for it.
+
+N: 50
+U: 10
+T: Corruption
+Q: Which of these come within the ambit of the term "corruption"?
+(a) Misuse of official position
+(b) Deviation from rules, laws and norms
+(c) Non-action when action is required
+(d) Harm to public good
+Choose the correct option.
+a) (a) only
+b) (a) and (b) only
+c) (a), (b) and (d)
+d) (a), (b), (c) and (d)
+ANS: d
+EXP: Corruption is wider than taking bribes. An officer who does nothing when bound to act also abuses the post, so (c) belongs on the list.

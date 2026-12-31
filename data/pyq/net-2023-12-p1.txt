@@ -1,0 +1,664 @@
+# id: net-2023-12-p1
+# title: UGC NET Paper 1, December 2023
+# exam: UGC NET
+# cycle: December 2023
+# short: Dec 2023
+# paper: 1
+# held: 6 December 2023, first shift
+# sort: 2023.12
+# key: Answer keys published by Vision JRF and by Human Peritus (coaching sites, not NTA); they agree on 47 of 50. For questions 6 and 7 we follow Vision JRF, because Human Peritus has those two entries the other way round; question 38 is marked as dropped by Human Peritus only
+# source: https://humanperitus.in/wp-content/uploads/2024/03/6th-Dec-Morning-1-73.pdf
+# complete: yes
+
+// Second source for wording: https://visionjrf.com/previous-year-papers/p1-2023-12-06-m
+// Keys: Human Peritus gives 6 = 2, 7 = 3, 38 = Drop. Vision JRF gives 6 = 3, 7 = 2, 38 = 4.
+
+P: Expenditure, income and profit or loss of a company from 2018 to 2022. Amounts are in Rs. millions; some values are not given.
+|! Year | Expenditure | Income | Profit (+) or loss (-) % |
+| 2018 | 192 | not given | +15% |
+| 2019 | 248 | not given | not given |
+| 2020 | 210 | not given | +20% |
+| 2021 | not given | 359.6 | not given |
+| 2022 | not given | not given | -12% |
+
+N: 1
+U: 7
+T: Profit and loss, table
+Q: By what percentage is the profit of 2020 greater than the profit of 2018?
+a) 56.76
+b) 44.98
+c) 45.83
+d) 59.82
+ANS: c
+EXP: Profit in 2018 = 15% of 192 = 28.8, and in 2020 = 20% of 210 = 42. The rise is 13.2, and 13.2/28.8 x 100 = 45.83%.
+
+N: 2
+U: 7
+T: Profit and loss, table
+Q: In 2022 the expenditure was 15% higher than in 2019. What was the income in 2022 (in Rs. millions)?
+a) 250.976
+b) 248.976
+c) 250.936
+d) 230.936
+ANS: a
+EXP: Expenditure in 2022 = 248 x 1.15 = 285.2. A loss of 12% means that income is 88% of expenditure: 285.2 x 0.88 = 250.976.
+
+N: 3
+U: 7
+T: Profit and loss, table
+Q: The loss in 2019 was Rs. 33.2 million more than the profit in 2018. What was the loss percentage in 2019?
+a) 17%
+b) 22%
+c) 25%
+d) 23%
+ANS: c
+EXP: Profit in 2018 = 28.8, so the loss in 2019 = 28.8 + 33.2 = 62. As a share of expenditure this is 62/248 = 25%.
+
+N: 4
+U: 7
+T: Profit and loss, table
+Q: The profit percentage in 2021 was 60% higher than the profit percentage in 2018. By approximately what percentage did expenditure rise in 2021 over 2020?
+a) 46%
+b) 45%
+c) 41%
+d) 38%
+ANS: d
+EXP: Profit in 2021 = 15% x 1.6 = 24%, so expenditure = 359.6/1.24 = 290. The rise over 210 is 80, and 80/210 = 38.1%. Note that 60% higher than 15% is 24%, not 75%.
+
+N: 5
+U: 7
+T: Averages, table
+Q: What is the average of the company's income in 2018 and 2020 (in Rs. millions)?
+a) 220.8
+b) 236.4
+c) 252.2
+d) 246.6
+ANS: b
+EXP: Income in 2018 = 192 x 1.15 = 220.8, and in 2020 = 210 x 1.2 = 252. The average is 472.8/2 = 236.4. Option a is the income of 2018 alone.
+
+P: end
+
+N: 6
+U: 1
+T: Pedagogical analysis
+Q: Which of these are components of the pedagogical analysis of teaching and learning?
+A. Formulation of objectives
+B. Selection of teaching methods and materials
+C. Content analysis
+D. Selection of evaluation devices
+a) B, C and D only
+b) A and D only
+c) A, B, C and D
+d) B and C only
+ANS: c
+EXP: Pedagogical analysis takes a topic through the whole cycle: analyse the content, set the objectives, choose methods and materials, and plan the evaluation. All four are needed.
+
+N: 7
+U: 1
+T: Schemas
+Q: Organised bodies of information stored in memory that bias the way new information is interpreted, stored and recalled are known as:
+a) Constructive process
+b) Schemas
+c) Chunks
+d) Association
+ANS: b
+EXP: A schema is a mental framework built from past experience, and it shapes how we read and remember new material. Chunks are the tempting option, but they are only units grouped together to fit short-term memory.
+
+N: 8
+U: 1
+T: Learner-centred teaching
+Q: Read the two statements.
+Statement I: In teacher-centred learning, the teacher gives up the traditional decision-making role and becomes a facilitator who focuses on the feelings of the students.
+Statement II: In learner-centred methods, the teacher tries to see the world as the students do, which helps empathetic communication.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: d
+EXP: Statement I describes learner-centred teaching but gives it the wrong name. In teacher-centred teaching the teacher keeps the decisions. Statement II echoes Carl Rogers's idea of empathetic understanding.
+
+N: 9
+U: 1
+T: Convergent and divergent thinking
+Q: Read the two statements.
+Statement I: Generating unusual yet appropriate responses to problems is called convergent thinking.
+Statement II: Producing responses based mainly on knowledge and logic is called divergent thinking.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: b
+EXP: The two definitions have been swapped. Divergent thinking produces many unusual ideas, while convergent thinking uses knowledge and logic to reach one best answer. The distinction comes from J. P. Guilford.
+
+N: 10
+U: 1
+T: Tests and evaluation
+Q: Assertion (A): No test gives a perfect picture of a student's abilities and skills.
+Reason (R): A test is only one small sample of a student's performance.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is incorrect
+d) A is incorrect but R is correct
+ANS: a
+EXP: Because a test samples only a little of what a student can do, on one occasion, it can never show the whole picture. This is the usual argument for continuous and varied assessment.
+
+N: 11
+U: 2
+T: Positivism
+Q: Which epistemological position supports applying the methods of the natural sciences to the study of social reality and beyond?
+a) Positivism
+b) Interpretivism
+c) Objectivism
+d) Constructivism
+ANS: a
+EXP: Positivism holds that society can be studied with the methods of natural science. Interpretivism is its opposite, and objectivism and constructivism are positions about the nature of social reality (ontology), not about how we know it.
+
+N: 12
+U: 2
+T: Quantitative and qualitative research
+Q: Which of these are similarities between quantitative and qualitative research?
+A. Both are concerned with data reduction.
+B. Both are concerned with variation in data.
+C. Both emphasise contextual understanding.
+D. Both emphasise generalisation.
+E. Both are concerned with answering research questions.
+a) A and D only
+b) A, B, D and E only
+c) B, D and E only
+d) A, B and E only
+ANS: d
+EXP: Both traditions reduce their data, look at variation and answer research questions. Contextual understanding is typical of qualitative research and generalisation of quantitative research, so C and D are differences.
+
+N: 13
+U: 2
+T: Literature review
+Q: Which of these are correct reasons for writing a literature review?
+A. To know what is already known in the research area
+B. To help develop an analytic framework
+C. To help interpret the findings
+D. To suggest further research questions
+a) A and B only
+b) B, C and D only
+c) A, C and D only
+d) A, B, C and D
+ANS: d
+EXP: A review maps existing knowledge, supplies concepts for analysis, gives something to compare the findings with, and shows gaps that lead to new questions. All four are standard reasons.
+
+N: 14
+U: 2
+T: Online surveys, sampling
+Q: Which of these are sampling problems in online surveys?
+A. Many people use more than one internet service provider.
+B. Every person has only one unique email address.
+C. A household may have one computer but several users.
+D. Internet users are a biased sample of the population.
+a) A, B and C only
+b) B, C and D only
+c) A, B and D only
+d) A, C and D only
+ANS: d
+EXP: B is simply untrue, because many people have several email addresses, and that is itself a sampling problem. Once B is struck out, only option d is left.
+
+N: 15
+U: 2
+T: Data analysis software
+Q: Which of these is open-source software for data analysis?
+a) SPSS
+b) MATLAB
+c) R
+d) MINITAB
+ANS: c
+EXP: R is free and open source and is widely used for statistics. SPSS, MATLAB and Minitab are commercial products that need a licence.
+
+N: 16
+U: 4
+T: Functions of communication
+Q: When the main function of communication is to convey new information, it is called the:
+a) Subliminal function
+b) Single task function
+c) Referential function
+d) Differential function
+ANS: c
+EXP: In Roman Jakobson's model the referential function is centred on the context, that is, on information about the world. News reports and lectures are typical examples.
+
+N: 17
+U: 4
+T: Grice, maxim of quantity
+Q: The quantity maxim of conversation reflects the right amount of:
+a) Paradigms
+b) Syntagms
+c) Similes
+d) Information
+ANS: d
+EXP: H. P. Grice's maxim of quantity asks speakers to give as much information as is needed and no more. His other maxims are quality, relation and manner.
+
+N: 18
+U: 4
+T: Context of communication
+Q: Which contextual factors determine meaning in communication behaviour?
+A. Physical location
+B. Participants
+C. Preceding events
+D. Nonfunctional goals
+E. Absence of an audience
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, D and E only
+ANS: a
+EXP: Where we are, who is taking part and what has just happened all shape what a message means. Goals matter when they are functional, and communication needs an audience, so D and E do not fit.
+
+N: 19
+U: 4
+T: Proxemics
+Q: Which of these belong to the field of proxemics?
+A. Facial expressions
+B. Crowding
+C. Territoriality
+D. Personal space
+E. Eye contact
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, D and E only
+ANS: b
+EXP: Proxemics, a term from Edward T. Hall, is the study of how people use space, so crowding, territory and personal space belong to it. Facial expression is part of kinesics, and eye contact is studied as oculesics.
+
+N: 20
+U: 4
+T: Buddhism and communication
+Q: Read the two statements.
+Statement I: According to Buddhism, linguistic communication should be used to adopt a moral stance.
+Statement II: Buddhists do not prefer critical introspection as part of intrapersonal communication.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Right speech, which avoids lies and harsh or idle talk, is part of the Eightfold Path, so language has a moral use. Statement II is wrong because mindful self-examination is central to Buddhist practice.
+
+N: 21
+U: 5
+T: Arithmetic series
+Q: An arithmetic series has 50 terms. Its first term is 3 and its last term is 199. What is its sum?
+a) 4950
+b) 5050
+c) 5150
+d) 4850
+ANS: b
+EXP: Sum = n/2 x (first + last) = 50/2 x (3 + 199) = 25 x 202 = 5050.
+
+N: 22
+U: 5
+T: Letter series
+Q: What is the next term in the series?
+AM, GJ, MG, SD, ?
+a) XZ
+b) YC
+c) XA
+d) YA
+ANS: d
+EXP: The first letters move forward by 6: A, G, M, S, Y. The second letters move back by 3: M, J, G, D, A.
+
+N: 23
+U: 5
+T: Two numbers, algebra
+Q: The sum of two numbers is 19 and their difference is 7. What is the sum of their squares?
+a) 190
+b) 200
+c) 205
+d) 210
+ANS: c
+EXP: The numbers are (19 + 7)/2 = 13 and (19 - 7)/2 = 6. 169 + 36 = 205. Short cut: (19 x 19 + 7 x 7)/2 = 410/2 = 205.
+
+N: 24
+U: 5
+T: Compound interest
+Q: A sum of money doubles in 4 years at compound interest, compounded annually. What is the approximate rate per annum?
+(Given: 2 to the power 1/2 = 1.414 and 2 to the power 1/4 = 1.1892)
+a) 14.9%
+b) 16.8%
+c) 18.9%
+d) 12.9%
+ANS: c
+EXP: (1 + r) to the power 4 = 2, so 1 + r = 2 to the power 1/4 = 1.1892, and r is about 18.9%. With simple interest it would be 25%.
+
+N: 25
+U: 5
+T: Trains and platforms
+Q: A train 100 m long, moving at 63 km/hr, crosses a platform in 20 seconds. How long is the platform?
+a) 150 m
+b) 200 m
+c) 250 m
+d) 300 m
+ANS: c
+EXP: 63 km/hr = 63 x 5/18 = 17.5 m/s, so in 20 seconds the train covers 350 m. That is the train plus the platform, so the platform is 350 - 100 = 250 m.
+
+N: 26
+U: 6
+T: Square of opposition, contradictories
+Q: Which two propositions are related in such a way that if one is true the other must be false, and the other way round?
+A. All mammals are vertebrates.
+B. No mammals are vertebrates.
+C. Some non-mammals are not vertebrates.
+D. Some mammals are not vertebrates.
+a) A and D only
+b) A and C only
+c) A and B only
+d) C and D only
+ANS: a
+EXP: "All S are P" and "Some S are not P" are contradictories: exactly one of them is true. A and B are contraries, which cannot both be true but can both be false, so option c is the trap.
+
+N: 27
+U: 6
+T: Logical equivalence, conversion
+Q: Which of these statements are logically equivalent?
+A. No liquids are beverages.
+B. No beverages are liquids.
+C. All non-beverages are non-liquids.
+D. All non-liquids are non-beverages.
+a) A and B only
+b) A and C only
+c) B and D only
+d) C and D only
+ANS: a
+EXP: "No S are P" converts simply to "No P are S", so A and B say the same thing. C means "all liquids are beverages" and D means "all beverages are liquids", which are different claims.
+
+N: 28
+U: 6
+T: Square of opposition
+Q: If "Some rectangles are not squares" is true, which statement can immediately be inferred to be false by the square of opposition?
+a) All rectangles are squares.
+b) Some rectangles are squares.
+c) No rectangles are squares.
+d) Some squares are not rectangles.
+ANS: a
+EXP: The contradictory of "Some S are not P" is "All S are P", so when the first is true the second must be false. Options b and c stay undetermined by the square alone.
+
+N: 29
+U: 6
+T: Fallacies, false cause
+Q: "Over the past five years more laws have been added, and crime has risen a great deal. So, to lower crime, we must do away with laws." Which fallacy does this argument commit?
+a) Red herring
+b) Straw man
+c) Slippery slope
+d) False cause
+ANS: d
+EXP: Two things happened over the same period, and the argument treats one as the cause of the other. It ignores other causes, and perhaps the laws were added because crime was rising.
+
+N: 30
+U: 6
+T: Nyaya, fallacies of the middle term
+Q: Read the two statements about Nyaya logic.
+Statement I: Nyaya treats the argument "Sound is eternal because it is audible" as fallacious.
+Statement II: According to Nyaya, this argument commits the fallacy of the irregular middle term, because its middle term is too wide.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: The argument is a stock example of asadharana, where the middle term is too narrow: audibility is found only in sound, so no other example can support the link with being eternal. A middle term that is too wide is a different fault, called sadharana.
+
+N: 31
+U: 8
+T: Primary and secondary storage
+Q: Compared with secondary storage, primary storage is:
+a) Slower, costlier per unit and persistent
+b) Faster, cheaper per unit and persistent
+c) Faster, costlier per unit and not persistent
+d) Faster, cheaper per unit and not persistent
+ANS: c
+EXP: RAM is much faster than a disk and costs more per gigabyte, but it loses its contents when the power goes off. Secondary storage keeps data permanently.
+
+N: 32
+U: 8
+T: Storage units
+Q: A security system needs 180 MB to store one minute of video. How much storage is needed for 2 hours of footage? (Take 1 K = 1024.)
+a) 19.2 GB
+b) 20.3 GB
+c) 21.1 GB
+d) 22.4 GB
+ANS: c
+EXP: 2 hours = 120 minutes, so 180 x 120 = 21,600 MB. 21,600/1024 = 21.09 GB, or about 21.1 GB.
+
+N: 33
+U: 8
+T: Octal numbers
+Q: What is (144) + (175) in base 8, where both numbers are octal?
+a) 225 (base 8)
+b) 341 (base 8)
+c) 441 (base 8)
+d) 314 (base 8)
+ANS: b
+EXP: Add from the right and carry in eights: 4 + 5 = 9 = 11 in octal, write 1 carry 1; 4 + 7 + 1 = 12 = 14 in octal, write 4 carry 1; 1 + 1 + 1 = 3. The sum is 341. In decimal this is 100 + 125 = 225, so option a is the trap for those who forget to change back to base 8.
+
+N: 34
+U: 8
+T: IP and MAC addresses
+Q: Read the two statements.
+Statement I: An IPv6 address is four times larger than an IPv4 address.
+Statement II: An IP address gives a device's location on the internet, while a MAC address identifies the device.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: a
+EXP: IPv4 addresses have 32 bits and IPv6 addresses have 128 bits, which is four times the length. A MAC address belongs to the network hardware, while the IP address depends on the network the device is connected to.
+
+N: 35
+U: 8
+T: Graphical user interface
+Q: Match List I (GUI terms) with List II (descriptions).
+|! List I | List II |
+| A. Window | I. A picture for a folder or program, shown within a window or alone on the screen |
+| B. Icon | II. Holds lists of options for a program |
+| C. Menu | III. Used to select menu options and icons and to open and close windows |
+| D. Pointer | IV. An area of the screen that shows information for a specific program |
+a) A-III, B-I, C-II, D-IV
+b) A-I, B-IV, C-II, D-III
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: The four together are often called WIMP: windows, icons, menus and pointer. Fixing "Pointer = III" and "Window = IV" is enough to reach the answer.
+
+N: 36
+U: 9
+T: Producer gas, biomass
+Q: Which of these statements are true of producer gas?
+A. It results from the conversion of solid biomass into gaseous fuel.
+B. It is produced at a lower temperature.
+C. It can be used as fuel in internal combustion engines.
+D. It is produced in the complete absence of oxygen.
+E. Its heating value depends on the hydrogen and methane in it.
+a) A, B and C only
+b) B and D only
+c) C, D and E only
+d) A, C and E only
+ANS: d
+EXP: Producer gas comes from gasification, which burns biomass partly, at a high temperature and with a limited supply of air. Heating in the complete absence of oxygen is pyrolysis, so D is false, and B is false because the temperature is high.
+
+N: 37
+U: 9
+T: Convention on Biological Diversity, Agenda 21
+Q: The Convention on Biological Diversity is dedicated to promoting sustainable development and is a practical tool for translating into reality the principles of:
+a) Agenda 20
+b) Agenda 21
+c) Agenda 22
+d) Agenda 23
+ANS: b
+EXP: Agenda 21 is the action plan adopted at the Earth Summit in Rio de Janeiro in 1992, where the biodiversity convention was also opened for signature. The number 21 stands for the twenty-first century.
+
+N: 38
+U: 9
+T: Water treatment
+Q: What is the correct order of the steps in water treatment, from first to last?
+A. Coagulation
+B. Filtration
+C. Screening
+D. Sedimentation
+a) D, C, B, A
+b) D, C, A, B
+c) C, D, A, B
+d) C, A, D, B
+ANS: x
+EXP: Human Peritus's key marks this question as dropped, while Vision JRF's key gives option d. The usual order is screening (C) to remove large objects, coagulation (A) to make fine particles clump, sedimentation (D) to let the clumps settle, and filtration (B), with disinfection at the end.
+
+N: 39
+U: 9
+T: DDT, bioaccumulation
+Q: Assertion (A): DDT accumulates in the tissues of many species, including humans.
+Reason (R): DDT dissolves poorly in water but dissolves readily in fats and oils.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is incorrect
+d) A is incorrect but R is correct
+ANS: a
+EXP: A substance that does not dissolve in water is not easily passed out of the body, and one that dissolves in fat is stored in fatty tissue. This is why DDT builds up in animals and moves up the food chain.
+
+N: 40
+U: 9
+T: MDGs and SDGs
+Q: Read the two statements.
+Statement I: The Millennium Development Goals (MDGs) were aimed mainly at developing or poor countries.
+Statement II: The Sustainable Development Goals (SDGs) apply to all countries, whether developed, developing or poor.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: a
+EXP: The 8 MDGs (2000-2015) dealt mainly with poverty, health and schooling in poorer countries. The 17 SDGs (2015-2030) are universal and cover every country.
+
+N: 41
+U: 10
+T: Hunter Commission
+Q: Which of these was recommended by the Hunter Commission?
+a) Abolishing higher education in India
+b) Restricting the entry of women to colleges
+c) Participation of private enterprise in higher education
+d) Setting up more public universities in rural India
+ANS: c
+EXP: The Hunter Commission of 1882 wanted the government to step back gradually from direct management and to encourage private effort through grants-in-aid. It also supported women's education, so option b is the reverse of its view.
+
+N: 42
+U: 10
+T: University of Punjab, 1882
+Q: The University of Punjab was founded at Lahore in 1882 to reduce the load on the University of:
+a) Bombay
+b) Calcutta
+c) Madras
+d) Himachal Pradesh
+ANS: b
+EXP: Calcutta University had looked after colleges across most of northern India, including Punjab. The universities of Calcutta, Bombay and Madras had been founded in 1857, and Punjab was the fourth.
+
+N: 43
+U: 10
+T: UGC, Second Five-Year Plan
+Q: Which of these steps did the UGC take during the Second Five-Year Plan?
+A. Introducing a three-year degree course
+B. Improving libraries and laboratories
+C. Raising the salaries of university teachers
+D. Approving no new departments in universities
+E. Making Hindi an optional medium alongside local languages in all Indian universities
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, D and E only
+ANS: a
+EXP: In the late 1950s the UGC backed the three-year degree, better libraries and laboratories, and better pay for teachers. D runs against the expansion of that period, so the options with D can be struck out.
+
+N: 44
+U: 10
+T: Research institutes, Five-Year Plans
+Q: Which of these institutes were established between the First and Third Five-Year Plans?
+A. Indian Institute of Science
+B. Saha Institute of Nuclear Physics
+C. Lok Bharati
+D. Gandhigram Rural Institute
+E. Raman Research Institute
+a) A, B and C only
+b) A, D and E only
+c) B, C and E only
+d) B, C and D only
+ANS: d
+EXP: The plans began in 1951. The Indian Institute of Science goes back to 1909 and the Raman Research Institute to 1948, so A and E are too early, and only option d leaves out both.
+
+N: 45
+U: 10
+T: Nalanda University
+Q: Read the two statements.
+Statement I: Nalanda University in ancient India drew students from various parts of Asia.
+Statement II: Nalanda was overshadowed by European and Arabian universities right after it was founded.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Nalanda was founded in the fifth century and drew scholars such as Xuanzang and Yijing from China. The first European universities came about six centuries later, so they could not have overshadowed it at its start.
+
+P: (Passage summarised in our own words.) Childhood is the most important stage of life. What a child learns at home, in school and in society between the ages of 5 and 16 shapes the rest of life, and value-based education in these years helps the child grow into an enlightened human being. Parents and teachers therefore need one shared mission: good values at home joined with good values at school. Education is the foundation for building the nation people dream of, and its hopes rest on the young, who are a large part of the population. Education should give full weight to each child's individuality and creativity. The curriculum should be innovative, and examinations should reward creativity and fresh thinking instead of memory. Schools should be more than centres of education; they should become centres of knowledge and skills for life.
+
+N: 46
+U: 3
+T: Passage, value-based education
+Q: According to the passage, a child becomes an enlightened human being through value-based education received:
+A. At home only
+B. In school only
+C. At home, in school and in society
+D. In society only
+E. Between the ages of 5 and 16
+a) A and E only
+b) A, D and E only
+c) C and E only
+d) A and B only
+ANS: c
+EXP: The passage names all three places, home, school and society, and gives the age range 5 to 16. The word "only" rules out A, B and D.
+
+N: 47
+U: 3
+T: Passage, value-based education
+Q: According to the passage, what is essential for building the nation of our dreams?
+a) More schools
+b) Value-based education
+c) Democracy
+d) Rapid urbanisation
+ANS: b
+EXP: The passage treats education, and value-based education in particular, as the foundation of national hopes. More schools is tempting, but the passage asks for a different kind of schooling, not a larger number of schools.
+
+N: 48
+U: 3
+T: Passage, value-based education
+Q: According to the passage, who needs an integrated mission that combines education with good values at home and in school?
+a) Politicians
+b) Philanthropists
+c) Parents and teachers
+d) Businessmen
+ANS: c
+EXP: Values at home are in the hands of parents and values at school in the hands of teachers, so the passage asks these two groups to work together.
+
+N: 49
+U: 3
+T: Passage, examination reform
+Q: According to the passage, a good examination system should:
+A. Recognise a child's creativity
+B. Recognise a child's individuality
+C. Encourage rote learning
+D. Encourage new thinking
+a) A, B and D only
+b) B and C only
+c) A, B and C only
+d) C and D only
+ANS: a
+EXP: The passage wants examinations to reward creativity and fresh thinking, and education to respect the individual child. Rote learning (C) is exactly what it wants to move away from.
+
+N: 50
+U: 3
+T: Passage, role of schools
+Q: Read the two statements in the light of the passage.
+Statement I: Schools should exist only as centres of education.
+Statement II: Young people make up a minimal part of our population.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: b
+EXP: The passage wants schools to go beyond education and build knowledge and skills for life, and it says that the young are a large part of the population. Both statements say the opposite.

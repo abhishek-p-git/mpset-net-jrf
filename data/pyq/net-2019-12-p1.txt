@@ -1,0 +1,631 @@
+# id: net-2019-12-p1
+# title: UGC NET Paper 1, December 2019
+# exam: UGC NET
+# cycle: December 2019
+# short: Dec 2019
+# paper: 1
+# held: 6 December 2019, first shift
+# sort: 2019.12
+# key: Answer key published with the paper at humanperitus.in; the key at visionjrf.com gives the same 50 answers
+# source: https://humanperitus.in/wp-content/uploads/2022/10/06-12-19-Mor_merged.pdf
+# complete: yes
+
+N: 1
+U: 2
+T: Sampling, stratified
+Q: The population of a study is heterogeneous. Which sampling technique best makes sure that the sample units represent it?
+a) Simple random sampling
+b) Stratified random sampling
+c) Cluster sampling
+d) Systematic sampling
+ANS: b
+EXP: Stratified sampling first divides a mixed population into fairly uniform groups (strata) and then draws at random from each, so every group is present. Simple random sampling can miss a small group by chance.
+
+N: 2
+U: 6
+T: Fallacies, informal
+Q: "Some nurses in the hospital do not wear white, some of its doctors have a private practice, and the medicines prescribed are costly. So the treatment in this hospital is of poor quality." Which fallacy does this argument commit?
+a) Composition
+b) Slippery slope
+c) Accident
+d) Division
+ANS: b
+EXP: The argument piles up scattered facts about parts of the hospital and jumps to a verdict on the whole. A slippery slope, the keyed answer, is strictly a claim that one step will set off a chain of worse steps. Check: logic textbooks call reasoning from features of the parts to the whole the fallacy of composition, option a.
+
+N: 3
+U: 6
+T: Fallacies, formal
+Q: "If it rains, the drought will end. The drought has ended. Therefore, it rained." What kind of fallacy is committed here?
+a) Deductive
+b) Inductive
+c) Abductive
+d) Informal
+ANS: a
+EXP: This is affirming the consequent (if P then Q; Q; so P), a formal error in a deductive form. The drought could have ended for another reason, such as canal water, so the conclusion does not follow.
+
+N: 4
+U: 5
+T: Percentages, area
+Q: The side of a square of 5.0 cm x 5.0 cm is increased by 1%. By about what percentage does its area increase?
+a) 1%
+b) 2%
+c) 2.5%
+d) 4%
+ANS: b
+EXP: New side = 5.05 cm, new area = 25.5025 sq cm, so the rise is 0.5025/25 = 2.01%. For small changes the area grows by about twice the percentage growth of the side.
+
+N: 5
+U: 2
+T: Research ethics
+Q: A research scholar acknowledges the support of the supervisor in the preface of the thesis. This is treated as
+a) a sheer formality
+b) a needed formality
+c) a superfluous act
+d) a part of ethicality
+ANS: d
+EXP: Giving credit for help received is part of honest scholarship, just as citing sources is. Calling it a formality, even a needed one, misses its ethical purpose.
+
+N: 6
+U: 5
+T: Average, discount
+Q: A person buys 3 items at Rs 1500 each and 2 items at Rs 1800 each. A discount of 10% is given on the total bill. What is the average cost per item?
+a) 1650
+b) 1458
+c) 1658
+d) 1550
+ANS: b
+EXP: Total = 3 x 1500 + 2 x 1800 = 8100; after 10% discount it is 7290; 7290/5 = Rs 1458. Remember to divide by 5 items, not by 2 prices.
+
+N: 7
+U: 4
+T: Classroom communication
+Q: Classroom communication is
+(a) like a computer program
+(b) dictatorial
+(c) purposeful
+(d) pragmatic
+Choose the correct option.
+a) (a) and (c)
+b) (c) and (b)
+c) (d) and (b)
+d) (c) and (d)
+ANS: d
+EXP: Talk in a classroom has a goal (learning) and adapts to the practical situation, so it is purposeful and pragmatic. It is neither a fixed program nor a one-sided order.
+
+N: 8
+U: 6
+T: Syllogism, rules
+Q: Which of these statements about a valid categorical syllogism are correct?
+(a) The middle term must be distributed in at least one premise.
+(b) The middle term is present in the conclusion.
+(c) Both premises can be particular in a valid argument.
+(d) Both premises can be negative in a valid argument.
+a) (c) and (d)
+b) Only (c)
+c) Only (a)
+d) (b) and (c)
+ANS: c
+EXP: The middle term links the two premises, so it must be distributed at least once, and it never appears in the conclusion. No valid syllogism has two particular or two negative premises.
+
+N: 9
+U: 1
+T: Tests, maximum performance
+Q: Which of the following is an example of a maximum performance test?
+a) Projective personality test
+b) Interest inventory
+c) Aptitude test
+d) Attitude scale
+ANS: c
+EXP: Maximum performance tests ask people to do their best, as in aptitude, ability and achievement tests. Personality, interest and attitude tools look at typical behaviour and have no right answers.
+
+N: 10
+U: 2
+T: Hypothesis
+Q: In which step of research is the scope for creativity and imagination the greatest?
+a) Identifying and defining the problem
+b) Reviewing related studies and the techniques others have used
+c) Identifying variables and forming hypotheses
+d) Analysing data and presenting the results
+ANS: c
+EXP: A hypothesis is a leap from what is known to a possible explanation, so it calls for imagination. Review and analysis mostly follow set procedures.
+
+N: 11
+U: 4
+T: Classroom interaction
+Q: Interactions in a classroom are largely influenced by
+a) the commitment of the students
+b) a teacher-centric environment
+c) organisational oversight
+d) unsolicited interventions
+ANS: a
+EXP: Interaction needs willing partners, so the commitment of the learners decides how lively it is. A teacher-centric room tends to reduce it to one-way talk.
+
+N: 12
+U: 6
+T: Pramanas, anupalabdhi
+Q: Which of the following is true of anupalabdhi (non-apprehension) as a means of knowledge?
+a) I do not cognise the pot on the table, so it is absent.
+b) I directly perceive the absence of the pot on the table.
+c) I infer the absence of the pot because I do not find it there.
+d) I know the absence of the pot through its similarity with other absences.
+ANS: a
+EXP: In Bhatta Mimamsa and Advaita Vedanta, not cognising a thing that would be seen if present is itself a separate source of knowledge of its absence. The other options turn it into perception, inference and comparison.
+
+N: 13
+U: 1
+T: Reinforcement
+Q: Match Set I with Set II.
+|! Set I | Set II |
+| (a) Positive reinforcement | (i) A pleasant stimulus is withdrawn, or an aversive stimulus applied, to stop the behaviour |
+| (b) Negative reinforcement | (ii) A painful or aversive stimulus is presented to stop the behaviour |
+| (c) Punishment | (iii) Behaviour becomes more frequent after a stimulus is removed |
+| (d) Extinction | (iv) Behaviour becomes more frequent after a stimulus is presented |
+a) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)
+b) (a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)
+c) (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)
+d) (a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)
+ANS: c
+EXP: Both kinds of reinforcement make behaviour more frequent: positive by adding something, negative by taking something unpleasant away. Punishment and extinction reduce behaviour, so they take the two "stop the behaviour" entries.
+
+N: 14
+U: 6
+T: Validity and truth
+Q: Which of these is a characteristic feature of an argument?
+a) It is either valid or invalid.
+b) It is neither valid nor invalid.
+c) It is either true or false.
+d) It is neither true nor false.
+ANS: a
+EXP: Validity belongs to arguments, truth and falsity belong to propositions. That is why the tempting option "true or false" is wrong for an argument.
+
+N: 15
+U: 5
+T: Number series
+Q: Find X in the series 4, 12, 42, 168, X.
+a) 588
+b) 672
+c) 756
+d) 772
+ANS: c
+EXP: The multipliers rise by half each time: x3, x3.5, x4, then x4.5. So X = 168 x 4.5 = 756.
+
+N: 16
+U: 5
+T: Squares and cubes
+Q: What is the smallest integer greater than 1 that is both the square of an integer and the cube of an integer?
+a) 8
+b) 9
+c) 36
+d) 64
+ANS: d
+EXP: Such a number must be a sixth power, and 2 to the power 6 is 64 = 8 squared = 4 cubed. 8 is only a cube; 9 and 36 are only squares.
+
+N: 17
+U: 1
+T: Levels of teaching, memory level
+Q: What does teaching at the memory level emphasise?
+(a) Organisation of thought and ideas
+(b) Seeing relationships among facts
+(c) Systematic presentation for quick reproduction
+(d) Critical thinking
+(e) Mastery of the correct sequence of facts
+(f) Separating one feature from another
+Choose the correct option.
+a) (a), (b) and (c)
+b) (a), (c) and (e)
+c) (b), (c) and (d)
+d) (d), (e) and (f)
+ANS: b
+EXP: Memory level teaching (associated with Herbart) aims at orderly presentation, sequence and recall. Seeing relationships belongs to the understanding level, critical thinking to the reflective level.
+
+N: 18
+U: 1
+T: Adolescent learner
+Q: Which is the most characteristic feature of an adolescent learner that decides social and moral development?
+a) A tendency to move away from parents
+b) A concern for hero worship, to copy values and standards
+c) Mixing with peers in the neighbourhood
+d) Identity crisis
+ANS: b
+EXP: Adolescents often pick role models and take over their values, which shapes moral and social growth. The key chooses this over peer mixing. Check: Erikson, the usual reference on this stage, makes identity versus role confusion its central issue, so option d is a strong rival.
+
+N: 19
+U: 2
+T: Chi-square test
+Q: Which statistical technique suits data that are available as frequencies?
+a) Parametric t test
+b) Non-parametric U test
+c) Non-parametric chi-square test
+d) Parametric correlated t test
+ANS: c
+EXP: The chi-square test compares observed with expected frequencies in categories. A t test needs interval data and the U test needs at least ranks.
+
+N: 20
+U: 1
+T: Teaching methods, direct learning
+Q: Which teaching methods contribute to direct learning?
+(a) Team teaching and lecturing
+(b) Simulation and role playing
+(c) Lecture with or without audio-visual aids
+(d) Participation in workshops and assignments
+(e) MOOCs and heuristics
+(f) Interactive presentations
+Choose the correct option.
+a) (b), (d) and (e)
+b) (a), (b) and (c)
+c) (c), (d) and (f)
+d) (d), (e) and (f)
+ANS: a
+EXP: Direct learning here means that learners work things out by doing: simulation, workshops and self-paced or discovery work. Lectures and presentations, even good ones, put the teacher in the lead.
+
+N: 21
+U: 4
+T: Classroom communication, technology
+Q: A class has many students at different levels of performance. To reach all of them evenly, the teacher should choose communication that is
+a) top-down and linear
+b) technology-enabled
+c) individual-centric
+d) self-projected
+ANS: b
+EXP: Technology lets one teacher give the same quality of material to a large group and lets each student go at a different pace. Individual-centric talk is good but cannot reach a large class evenly.
+
+N: 22
+U: 5
+T: Ages, ratio
+Q: A man is 50 years old and his son's age is 2/5 of his. After how many years will the ratio of the man's age to the son's age be 5/3?
+a) 10 years
+b) 15 years
+c) 20 years
+d) 25 years
+ANS: d
+EXP: The son is 20 now. (50 + x)/(20 + x) = 5/3 gives 150 + 3x = 100 + 5x, so x = 25 (ages 75 and 45).
+
+N: 23
+U: 4
+T: Classroom communication
+Q: Assertion (A): Classroom communication is pre-decided by social and institutional demands.
+Reason (R): Positive educative actions should guide learners to acquire knowledge of social significance.
+a) Both (A) and (R) are true and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true but (R) is not the correct explanation of (A).
+c) (A) is true but (R) is false.
+d) (A) is false but (R) is true.
+ANS: a
+EXP: Schools exist to pass on knowledge that society values, so society and the institution largely set what is talked about in class. The reason therefore explains the assertion.
+
+N: 24
+U: 4
+T: Feedback
+Q: In communication, the encoder and the decoder exchange roles because of
+a) cognitive disruptions
+b) semantic noise
+c) feedback analysis
+d) weak channelisation
+ANS: c
+EXP: When the receiver replies, the receiver becomes the sender, and the first sender must decode the reply. Feedback thus turns one-way transmission into a two-way process; noise only disturbs it.
+
+N: 25
+U: 2
+T: Research methods, qualitative
+Q: A college teacher wants to show the reality of students' home conditions and hostel facilities. Which research format would help?
+a) Experimental
+b) Descriptive
+c) Based on participant observation
+d) Ethnographic
+ANS: c
+EXP: Living conditions are best known by being present and sharing them for a time, which is participant observation. Ethnography uses the same tool but studies the whole culture of a group over a long stay.
+
+P: The table gives the exports of three companies, A, B and C, from 2012 to 2018 (in crore Rs).
+|! Year | A | B | C |
+| 2012 | 40 | 90 | 70 |
+| 2013 | 70 | 50 | 100 |
+| 2014 | 50 | 70 | 130 |
+| 2015 | 80 | 70 | 100 |
+| 2016 | 110 | 90 | 70 |
+| 2017 | 60 | 110 | 90 |
+| 2018 | 130 | 150 | 110 |
+
+N: 26
+U: 7
+T: Table, totals by year
+Q: In which pair of years were the total exports of the three companies A, B and C the same?
+a) 2014 and 2017
+b) 2015 and 2017
+c) 2016 and 2017
+d) 2014 and 2015
+ANS: d
+EXP: 2014: 50 + 70 + 130 = 250. 2015: 80 + 70 + 100 = 250. The totals for 2016 and 2017 are 270 and 260.
+
+N: 27
+U: 7
+T: Table, percentage of averages
+Q: The average annual exports of company B over the period are about what percentage of the average annual exports of company C?
+a) 89.64%
+b) 91.21%
+c) 94.03%
+d) 93.33%
+ANS: c
+EXP: B's total is 630 and C's is 670. Both are divided by the same 7 years, so 630/670 = 94.03%; there is no need to work out the averages.
+
+N: 28
+U: 7
+T: Table, difference of averages
+Q: What is the difference between the average exports of the three companies in 2017 and in 2012?
+a) Rs 15.33 crore
+b) Rs 18.67 crore
+c) Rs 25 crore
+d) Rs 20 crore
+ANS: d
+EXP: Totals are 260 in 2017 and 200 in 2012. (260 - 200)/3 = 20 crore.
+
+N: 29
+U: 7
+T: Table, above average
+Q: In how many of the given years were the exports of company A above its average annual exports for the period?
+a) 2
+b) 3
+c) 4
+d) 5
+ANS: b
+EXP: A's total is 540, so the average is 540/7 = 77.1. Only 2015 (80), 2016 (110) and 2018 (130) are above it.
+
+N: 30
+U: 7
+T: Table, smallest gap
+Q: In which year was the absolute difference between the exports of A and B the smallest?
+a) 2013
+b) 2014
+c) 2015
+d) 2016
+ANS: c
+EXP: The gaps are 20 in 2013, 20 in 2014, 10 in 2015 and 20 in 2016. So 2015 has the smallest.
+
+P: end
+
+N: 31
+U: 10
+T: Skill development, PMKVY
+Q: Which is the flagship scheme of the Ministry of Skill Development and Entrepreneurship that is implemented by the National Skill Development Corporation?
+a) Robotics India
+b) Artificial Intelligence and schools
+c) Make in India
+d) Pradhan Mantri Kaushal Vikas Yojana
+ANS: d
+EXP: PMKVY, launched in 2015, pays for short-term skill training and certification of young people. Make in India is a manufacturing campaign under the industry ministry.
+
+N: 32
+U: 10
+T: Higher education, curriculum reform
+Q: Indian higher education has to meet the demands of a market economy and produce graduates who can compete in the world. Where is change needed first?
+a) The admission process
+b) The curriculum
+c) Educational technology
+d) The appointment of teachers
+ANS: b
+EXP: What is taught decides what skills graduates carry into the job market, so the curriculum comes first. The other changes support it.
+
+N: 33
+U: 9
+T: Water pollution, oxygen-demanding waste
+Q: Which are major sources of oxygen-demanding waste in freshwater?
+(a) Agricultural run-off
+(b) Food processing
+(c) Ore mining
+(d) Sewage effluent
+(e) Landfill sites
+Choose the correct option.
+a) (a), (d) and (e)
+b) (b), (d) and (e)
+c) (a), (b) and (d)
+d) (a), (b), (c) and (d)
+ANS: c
+EXP: Oxygen-demanding waste is organic matter that bacteria break down while using up dissolved oxygen, so farm run-off, food waste and sewage count. Mining mainly adds metals, acids and sediment.
+
+N: 34
+U: 8
+T: Binary numbers, byte
+Q: Which of these statements is correct?
+(a) In the binary sequence 00111, 01001, 01011, P, ... the next integer P is 01101.
+(b) A byte is a binary number of exactly 8 bits.
+a) (a) only
+b) (b) only
+c) Both (a) and (b)
+d) Neither (a) nor (b)
+ANS: c
+EXP: The sequence is 7, 9, 11, so the next is 13 = 01101. A byte is 8 bits, so both statements hold.
+
+N: 35
+U: 8
+T: File formats, audio
+Q: Which list has only file formats suitable for sharing sound files over the Internet?
+a) wmv, mp4, wma, mp3
+b) avi, midi, wav, mp3
+c) avi, mov, wmv, mp3
+d) midi, wav, wma, mp3
+ANS: d
+EXP: midi, wav, wma and mp3 are all audio formats. The other lists each include a video format such as avi, mov, wmv or mp4.
+
+N: 36
+U: 8
+T: Synchronous and asynchronous communication
+Q: Which of these technologies use asynchronous communication only?
+(a) Video conferencing
+(b) Email
+(c) Forums
+(d) Instant messaging
+a) (a) and (c) only
+b) (d) and (b) only
+c) (c) and (b) only
+d) (a) and (d) only
+ANS: c
+EXP: Asynchronous means that sender and receiver need not be online together, as with email and forums. Video conferencing and instant messaging work in real time.
+
+N: 37
+U: 1
+T: Learning techniques
+Q: Match the study skills with the learning techniques.
+|! Study skill | Technique |
+| (a) Elaborative interrogation | (i) Mixing different kinds of problems while studying |
+| (b) Practice testing | (ii) Explaining to yourself what a section of text or an example means |
+| (c) Self-explanation | (iii) Testing yourself on the material you are learning |
+| (d) Interleaved practice | (iv) Answering why a fact is true |
+a) (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)
+b) (a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)
+c) (a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)
+d) (a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)
+ANS: a
+EXP: Interrogation asks why, interleaving mixes problem types, and the other two match by name. "Practice testing" with "testing yourself" is the quickest pair and leaves only option a.
+
+N: 38
+U: 9
+T: Natural hazards, drought
+Q: Which natural hazard has a relatively slow onset?
+a) Volcanic eruptions
+b) Droughts
+c) Wild fires
+d) Landslides
+ANS: b
+EXP: A drought builds up over months as rain stays below normal, so it is called a creeping hazard. The other three strike quickly.
+
+N: 39
+U: 8
+T: ICT, risks
+Q: Which are major issues that arise from growing dependence on information technology?
+(a) Profitability
+(b) Security threats
+(c) Privacy concerns
+a) (a) and (b) only
+b) (a) and (c) only
+c) (b) and (c) only
+d) (a), (b) and (c)
+ANS: c
+EXP: More data online means more attacks and more exposure of personal details. Profitability is a business outcome, not a risk created by the technology.
+
+N: 40
+U: 8
+T: Computer networks, terms
+Q: Match List I with List II on computer networks.
+|! List I | List II |
+| (a) VoIP | (i) Transmits data using pulses of light |
+| (b) Fibre-optic cable | (ii) Uses the internet to make phone calls |
+| (c) URL | (iii) Suits the linking of computers in a small building |
+| (d) UTP cable | (iv) Text that web browsers use to find an internet address |
+a) (a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)
+b) (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)
+c) (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)
+d) (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)
+ANS: b
+EXP: VoIP is Voice over Internet Protocol, fibre carries light, a URL is a web address, and unshielded twisted pair is the common cable of a small local network.
+
+N: 41
+U: 9
+T: Biomass, carbon neutrality
+Q: Biomass fuels can be a sustainable and carbon-neutral source of energy because they
+a) release on burning as much carbon dioxide as they took in while growing
+b) release on burning less carbon dioxide than they used while growing
+c) have the same carbon content as fossil fuels
+d) give off no hazardous emissions on burning
+ANS: a
+EXP: The carbon released was taken from the air only recently, so the net addition is close to zero. Biomass smoke can still contain harmful particles, which rules out option d.
+
+N: 42
+U: 10
+T: Ancient education, Upanayana
+Q: In the Vedic age, students were admitted to Vedic schools after which ceremony?
+a) Upanayana ceremony
+b) Utsarjana ceremony
+c) Satapatha Brahmana
+d) Dhanurvidya ceremony
+ANS: a
+EXP: Upanayana marked the start of a pupil's life with the teacher. Utsarjana was held at the close of the yearly study session, and Satapatha Brahmana is a text, not a ceremony.
+
+N: 43
+U: 2
+T: SQ3R reading method
+Q: What is the correct sequence of reading skills in research?
+a) Read, question, recall, review, survey
+b) Question, survey, read, recall, review
+c) Recall, review, survey, question, read
+d) Survey, question, read, recall, review
+ANS: d
+EXP: This is the SQ3R method: look over the text, frame questions, read for answers, recall them and then review. Option b fails because you cannot ask useful questions before the first look.
+
+N: 44
+U: 9
+T: Kyoto Protocol
+Q: Under the Kyoto Protocol, parties in the second commitment period must cut greenhouse gas emissions, compared with 1990 levels, by at least
+a) 10%
+b) 12%
+c) 15%
+d) 18%
+ANS: d
+EXP: The Doha Amendment (2012) set at least 18% below 1990 levels for 2013 to 2020. The first period, 2008 to 2012, had an average target of about 5%.
+
+N: 45
+U: 9
+T: Natural resources, renewable
+Q: Which of the following is a renewable natural resource?
+a) Biological diversity
+b) Tin
+c) Natural gas
+d) Salt
+ANS: a
+EXP: Living things reproduce, so biological resources can renew themselves if they are not overused. Tin, natural gas and salt deposits do not grow back on a human time scale.
+
+P: (Passage summarised in our own words.) Anyone who has sat through a dull, flat lecture knows the value of the emotional, or affective, side of teaching. Affect cannot be caught in transcripts or interaction schedules, and narrow research tools often miss it; it shows itself when the classroom is viewed as a whole. Students read a teacher's feelings and intentions well and respond to them. A teacher who is excited about the subject, and shows it through face, voice, gesture and movement, also shows respect and care for students, holds their attention and moves them to do better. Enthusiasm, meaning vigour, involvement, excitement and interest that the teacher is ready to share, is a central part of affect, and learners answer such signs with more enthusiasm of their own.
+
+N: 46
+U: 3
+T: Passage, affective teaching
+Q: The affective nature of teaching is reflected in
+a) a deeper understanding of the classroom environment
+b) the other behaviours of the teacher
+c) the recording of classroom interaction
+d) limited reliance on research instruments
+ANS: a
+EXP: The passage says affect becomes visible only when the classroom is seen as a whole. Recordings and schedules are the very tools it says will miss it.
+
+N: 47
+U: 3
+T: Passage, affective teaching
+Q: Students respect a teacher who
+a) is emotional
+b) shows concern for students
+c) is powerful
+d) has a narcissistic attitude
+ANS: b
+EXP: The passage links respect and care for learners with holding their attention. Being merely emotional is not the point; the feeling must be directed to the students and the subject.
+
+N: 48
+U: 3
+T: Passage, affective teaching
+Q: When does one feel the need for the affective aspects of teaching?
+a) When the teacher uses vocal variety
+b) When the teacher gives a dynamic presentation
+c) When the teacher's presentation is monotonous
+d) When the lecture goes beyond expectations
+ANS: c
+EXP: The passage opens with the dull, flat lecture as the experience that proves the value of affect. We notice it most when it is missing.
+
+N: 49
+U: 3
+T: Passage, affective teaching
+Q: The affective signs give students
+a) the basis for understanding the content
+b) exhibitional behaviours
+c) cues to hold attention
+d) a basis that triggers further enthusiasm
+ANS: d
+EXP: Students read the teacher's signs and raise their own involvement in response. Holding attention is what the teacher achieves, not something the signs give to students as cues.
+
+N: 50
+U: 3
+T: Passage, affective teaching
+Q: The passage focuses attention on
+a) lifeless classroom presentation
+b) affective factors of teaching
+c) students as emotional learners
+d) measuring the affective nature of a teacher
+ANS: b
+EXP: Every part of the passage is about emotion and enthusiasm in teaching. The lifeless lecture is only the opening example, and measurement is mentioned only as a difficulty.
+
+P: end

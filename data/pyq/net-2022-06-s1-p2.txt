@@ -1,0 +1,629 @@
+# id: net-2022-06-s1-p2
+# title: UGC NET English, December 2021 and June 2022, shift 1
+# exam: UGC NET
+# cycle: December 2021 and June 2022
+# short: June 2022 S1
+# paper: 2
+# held: 13 October 2022, first shift
+# sort: 2022.061
+# key: NTA final key, as marked on EnglishFolio.
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2021-june-2022-shift-1/
+# complete: no, 51 of 100; questions 52-100 left out because the source page could be read only as far as question 51
+
+N: 1
+U: 9
+T: Theorists and books
+Q: Which pair of work and author is NOT correct?
+a) *Criticism in the Wilderness*: Geoffrey Hartman
+b) *Madness and Civilization*: Roland Barthes
+c) *Poetry and Repression*: Harold Bloom
+d) *Strangers to Ourselves*: Julia Kristeva
+ANS: b
+EXP: *Madness and Civilization* (1961) is by Michel Foucault and traces how the modern age learned to shut madness away. The other three pairs are right.
+
+N: 2
+U: 6
+T: Constitution, Article 343
+Q: Which Article of the Indian Constitution provided that English could be used alongside Hindi for official purposes for fifteen years?
+a) Article 351
+b) Article 344
+c) Article 343
+d) Article 348
+ANS: c
+EXP: Article 343 makes Hindi in Devanagari the official language of the Union and lets English continue for fifteen years. Article 348 is the tempting one: it deals with the language of the higher courts and of laws. Article 351 is about promoting Hindi.
+
+N: 3
+U: 10
+T: Corporate author
+Q: What does "corporate author" mean in research?
+a) A writer who belongs to a corporate company
+b) A writer who writes on corporate affairs
+c) A work produced by an institution, an association or a government agency
+d) A renowned author
+ANS: c
+EXP: When a report comes from a body such as UNESCO or a ministry and names no individual writer, the body itself is treated as the author in the citation.
+
+N: 4
+U: 5
+T: Jakobson, metaphor and metonymy
+Q: Which theorist identified metonymy and metaphor as the two fundamental structures of language?
+a) Ferdinand de Saussure
+b) Roland Barthes
+c) J. L. Austin
+d) Roman Jakobson
+ANS: d
+EXP: Jakobson drew the distinction from his study of two types of aphasia (1956): metaphor works by similarity and metonymy by contiguity. Saussure is tempting because his associative and syntagmatic relations lie behind the idea.
+
+N: 5
+U: 2
+T: Wordsworth and Coleridge, Lyrical Ballads
+Q: Which statement about *Lyrical Ballads* is not true?
+a) It is a manifesto of Romantic poetry.
+b) It turns English poetry away from the social and intellectual sophistication of seventeenth and eighteenth century poetry.
+c) It takes poetry out of the confines of reason and intellect to the unspoilt beauties of nature.
+d) It is very particular about the form and structure of a poem.
+ANS: d
+EXP: The collection (1798) argues for feeling, common life and plain language, not for strict rules of form. Concern with correct form belongs to the neoclassical taste it was written against.
+
+N: 6
+U: 9
+T: Miller, deconstruction
+Q: J. Hillis Miller, a leading exponent of deconstruction, gives a deconstructive reading of which poem by P. B. Shelley?
+a) "The Triumph of Life"
+b) "Ode to the West Wind"
+c) "The Revolt of Islam"
+d) "The Witch of Atlas"
+ANS: a
+EXP: Miller discusses "The Triumph of Life" in "The Critic as Host", printed in *Deconstruction and Criticism* (1979). The volume brought the Yale critics and Derrida together, with Shelley's poem as a shared reference point.
+
+N: 7
+U: 2
+T: Goldsmith, The Deserted Village
+Q: Which statement describes Oliver Goldsmith's *The Deserted Village*?
+a) It criticises rural institutions.
+b) It voices the revolt of the individual man against institutions.
+c) It reflects on different views of the human soul.
+d) It prefers city life to rural backwardness.
+ANS: b
+EXP: The poem (1770) mourns a village emptied by enclosure and the greed of the rich, and speaks for ordinary people against those powers. Option d) reverses its sympathies, which are all with the lost village.
+
+N: 8
+U: 2
+T: Tennyson, Locksley Hall
+Q: What do these lines by Tennyson reflect?
+"Yet I doubt not through the ages one increasing purpose runs,
+And the thoughts of men are widen'd with the process of the suns."
+a) Secularism
+b) Evolutionary faith
+c) Utilitarianism
+d) Materialism
+ANS: b
+EXP: The lines are from "Locksley Hall" (1842). They express trust that human thought grows and progresses with time, years before Darwin's *Origin of Species*. "Purpose" points to faith, which rules out materialism.
+
+N: 9
+U: 3
+T: Sidney, Arcadia
+Q: Philip Sidney's *Arcadia* was influenced by:
+a) the Spanish romance of Montemayor
+b) the Italian paintings of Veronese
+c) the Arthurian legends
+d) Metaphysical poetry
+ANS: a
+EXP: Jorge de Montemayor's *Diana* gave Sidney a model of pastoral prose romance mixed with verse. Sannazaro's Italian *Arcadia* supplied the title. Metaphysical poetry came after Sidney's death.
+
+N: 10
+U: 1
+T: Tourneur, The Revenger's Tragedy
+Q: Who wrote *The Revenger's Tragedy*?
+a) Cyril Tourneur
+b) John Webster
+c) John Fletcher
+d) Thomas Heywood
+ANS: a
+EXP: The play (printed 1607) came out without an author's name and was long credited to Tourneur, who wrote *The Atheist's Tragedy*. Check: most modern scholars now give it to Thomas Middleton, who is not among the options.
+
+N: 11
+U: 1
+T: Chapman
+Q: Which of these playwrights also translated Homer?
+a) Ben Jonson
+b) Thomas Dekker
+c) Thomas Heywood
+d) George Chapman
+ANS: d
+EXP: Chapman translated the *Iliad* and the *Odyssey*, and Keats's sonnet "On First Looking into Chapman's Homer" celebrates the experience of reading him. His best-known play is *Bussy D'Ambois*.
+
+N: 12
+U: 8
+T: Buchanan, The Fleshly School of Poetry
+Q: Who attacked the Pre-Raphaelites, especially D. G. Rossetti, in the article "The Fleshly School of Poetry"?
+a) Robert Browning
+b) William Holman Hunt
+c) Robert Buchanan
+d) Christina Rossetti
+ANS: c
+EXP: Buchanan published the article in 1871 under the name Thomas Maitland. Rossetti answered with "The Stealthy School of Criticism". Holman Hunt was himself one of the Pre-Raphaelite painters.
+
+N: 13
+U: 2
+T: Shelley, The Triumph of Life
+Q: Which of these is an incomplete poem by P. B. Shelley?
+a) "The Triumph of Life"
+b) "Ode to the West Wind"
+c) "Queen Mab"
+d) "The Daemon of the World"
+ANS: a
+EXP: Shelley was working on "The Triumph of Life" when he drowned in July 1822. It is written in terza rima, the form he also used in "Ode to the West Wind", which is complete.
+
+N: 14
+U: 1
+T: Marlowe
+Q: Who attached himself to the Earl of Nottingham's theatrical company?
+a) William Shakespeare
+b) Christopher Marlowe
+c) George Peele
+d) Ben Jonson
+ANS: b
+EXP: This was the Admiral's Men, which staged most of Marlowe's plays with Edward Alleyn in the great roles. Shakespeare belonged to the rival Lord Chamberlain's Men. Ben Jonson also wrote for the Admiral's Men, but only in the late 1590s, after Marlowe's death.
+
+N: 15
+U: 3
+T: Murakami, Men Without Women
+Q: When was Haruki Murakami's *Men Without Women* published?
+a) 2017
+b) 2018
+c) 2014
+d) 2019
+ANS: c
+EXP: The Japanese original came out in 2014 and the English translation in 2017, so a) is the trap. Hemingway has a story collection with the same title (1927).
+
+N: 16
+U: 9
+T: Spivak
+Q: Who wrote the essay "Three Women's Texts and a Critique of Imperialism" (1985)?
+a) Ania Loomba
+b) Meenakshi Mukherjee
+c) Susan Meyer
+d) Gayatri Chakravorty Spivak
+ANS: d
+EXP: Spivak reads *Jane Eyre*, *Wide Sargasso Sea* and *Frankenstein* together, and shows how Jane's rise as an individual depends on Bertha Mason, the colonial other. Susan Meyer also wrote on race in *Jane Eyre*, but later.
+
+N: 17
+U: 9
+T: Mohanty, Under Western Eyes
+Q: Which critic makes use of Karl Marx's statement "They cannot represent themselves; they must be represented"?
+a) Ruth Vanita
+b) Kamla Bhasin
+c) Flavia Agnes
+d) Chandra Talpade Mohanty
+ANS: d
+EXP: Mohanty turns the line against Western feminist writing that speaks for "Third World women" as if they were one helpless group. The sentence is from Marx's *Eighteenth Brumaire*, and Edward Said also used it as an epigraph to *Orientalism*.
+
+N: 18
+U: 3
+T: Murdoch, Under the Net
+Q: Who wrote *Under the Net* (1954)?
+a) John Fowles
+b) Iris Murdoch
+c) Edmund Gosse
+d) William Cooper
+ANS: b
+EXP: *Under the Net* was Iris Murdoch's first novel, narrated by the drifting writer Jake Donaghue. John Fowles began publishing novels only in 1963, with *The Collector*.
+
+N: 19
+U: 2
+T: Nobel Prize in Literature
+Q: Who among these did NOT receive the Nobel Prize in Literature?
+a) Winston Churchill
+b) T. S. Eliot
+c) W. H. Auden
+d) Madame Curie
+ANS: c/d
+EXP: Eliot won it in 1948 and Churchill in 1953. Auden never did. Marie Curie won two Nobel Prizes, but in Physics and Chemistry, so NTA accepted both c) and d).
+
+N: 20
+U: 4
+T: Naipaul, chronology
+Q: Which option gives these books by V. S. Naipaul in the order of their publication?
+a) *An Area of Darkness*; *India: A Wounded Civilization*; *India: A Million Mutinies Now*; *A House for Mr Biswas*
+b) *A House for Mr Biswas*; *India: A Million Mutinies Now*; *An Area of Darkness*; *India: A Wounded Civilization*
+c) *A House for Mr Biswas*; *An Area of Darkness*; *India: A Wounded Civilization*; *India: A Million Mutinies Now*
+d) *India: A Wounded Civilization*; *A House for Mr Biswas*; *An Area of Darkness*; *India: A Million Mutinies Now*
+ANS: c
+EXP: The novel came first, in 1961, and the three India books followed in 1964, 1977 and 1990. Their mood moves from shock to a more hopeful view of a country finding its many voices.
+
+N: 21
+U: 8
+T: Ancients and Moderns
+Q: When does the "Ancient and Modern Quarrel" appear in Western literary criticism?
+a) 100 BC
+b) Fifth century CE
+c) Sixteenth century CE
+d) Twentieth century CE
+ANS: c/d
+EXP: NTA accepted both c) and d). In France Charles Perrault praised the moderns; in England Sir William Temple defended the ancients, and Swift made fun of the dispute in *The Battle of the Books* (1704). Check: the quarrel is normally dated to the late seventeenth century, which is not among the options.
+
+N: 22
+U: 4
+T: Coverdale, Bible translation
+Q: In which year did Miles Coverdale translate the Old Testament?
+a) 1533
+b) 1534
+c) 1535
+d) 1536
+ANS: c
+EXP: The Coverdale Bible of 1535 was the first complete Bible printed in English. Tyndale had translated the New Testament and parts of the Old before his execution in 1536.
+
+N: 23
+U: 2
+T: Chaucer, The House of Fame
+Q: Who wrote the poem "The House of Fame"?
+a) William Langland
+b) Geoffrey Chaucer
+c) Thomas Moore
+d) Philip Sidney
+ANS: b
+EXP: It is one of Chaucer's dream visions, along with *The Book of the Duchess* and *The Parliament of Fowls*. An eagle carries the poet up to the house of the goddess Fame.
+
+N: 24
+U: 2
+T: Prosody, heroic couplet
+Q: A heroic couplet is a pair of:
+a) twelve-syllable lines that rhyme
+b) ten-syllable lines that rhyme
+c) eight-syllable lines that do not rhyme
+d) eight-syllable lines that rhyme
+ANS: b
+EXP: Each line is an iambic pentameter: five feet, ten syllables. Rhyming eight-syllable lines are octosyllabic couplets, as in *Hudibras*, and twelve-syllable lines are alexandrines.
+
+N: 25
+U: 1
+T: Middleton, Women Beware Women
+Q: In which year was *Women Beware Women* published?
+a) 1612
+b) 1620
+c) 1621
+d) 1622
+ANS: x
+EXP: NTA dropped this question because no option is right. Thomas Middleton's tragedy was first printed in 1657, thirty years after his death; the date of writing is uncertain and is usually put in the early 1620s.
+
+N: 26
+U: 3
+T: Ghosh, Ibis trilogy
+Q: Which of these is NOT part of Amitav Ghosh's Ibis trilogy?
+a) *Sea of Poppies*
+b) *River of Smoke*
+c) *Flood of Fire*
+d) *The Calcutta Chromosome*
+ANS: d
+EXP: *The Calcutta Chromosome* (1995) is a separate novel that mixes science fiction with the history of malaria research. The trilogy, about the opium trade and named after the ship Ibis, came out in 2008, 2011 and 2015.
+
+N: 27
+U: 3
+T: Hemingway, The Old Man and the Sea
+Q: In which text is "a man can be destroyed but not defeated" the main theme?
+a) *The Old Man and the Sea*
+b) *War and Peace*
+c) *A Farewell to Arms*
+d) *For Whom the Bell Tolls*
+ANS: a
+EXP: The old fisherman Santiago says it to himself as sharks attack his great marlin. Options c) and d) are also by Hemingway, but they are war novels.
+
+N: 28
+U: 9
+T: Said, contrapuntal reading
+Q: Which critic is associated with the term "contrapuntal reading"?
+a) Mikhail Bakhtin
+b) Edward Said
+c) Roland Barthes
+d) Jacques Derrida
+ANS: b
+EXP: In *Culture and Imperialism* (1993) Said asks us to read the story of the coloniser together with the colonial history it leaves out, like two melodies in counterpoint. Bakhtin's musical term is polyphony, which makes him the likely wrong choice.
+
+N: 29
+U: 9
+T: Showalter, A Literature of Their Own
+Q: Who wrote *A Literature of Their Own*?
+a) Sandra Gilbert and Susan Gubar
+b) Elaine Showalter
+c) Virginia Woolf
+d) Sylvia Plath
+ANS: b
+EXP: Showalter's study of British women novelists came out in 1977. Woolf wrote *A Room of One's Own*, which the title echoes, and Gilbert and Gubar wrote *The Madwoman in the Attic* (1979).
+
+N: 30
+U: 8
+T: Coleridge, Biographia Literaria
+Q: Who said: "There is, there can be and there ought to be the difference between the language of prose and metrical composition"?
+a) John Dryden
+b) William Wordsworth
+c) S. T. Coleridge
+d) T. S. Eliot
+ANS: x
+EXP: NTA dropped this question. The idea is Coleridge's: in *Biographia Literaria* he answers Wordsworth's claim that there is no essential difference between the two. The paper did not quote his sentence correctly.
+
+N: 31
+U: 7
+T: Hall
+Q: Stuart Hall belongs to which school of cultural studies?
+a) Oxford
+b) Cambridge
+c) Birmingham
+d) American
+ANS: c
+EXP: Hall led the Centre for Contemporary Cultural Studies at Birmingham, founded by Richard Hoggart in 1964. "Encoding/Decoding" is among his best-known essays from that time.
+
+N: 32
+U: 8
+T: Tolkappiyam
+Q: *Tolkappiyam* is a book of grammar and poetics written in which language?
+a) Telugu
+b) Tamil
+c) Kannada
+d) Malayalam
+ANS: b
+EXP: It is the oldest surviving Tamil grammar. Its third part, on subject matter, sets out the akam (inner, love) and puram (outer, war and public life) themes and the landscapes linked with them.
+
+N: 33
+U: 4
+T: Bahadur, Coolie Woman
+Q: Gaiutra Bahadur wrote an autobiographic novel titled:
+a) *An Era of Darkness*
+b) *Dauka Puran*
+c) *The Coolie Woman* (printed as "The Collie Woman" in the paper)
+d) *Rama's Banishment*
+ANS: c
+EXP: *Coolie Woman: The Odyssey of Indenture* (2013) follows her great-grandmother's journey from India to British Guiana. It is a work of history and family memoir, not a novel as the question says. *An Era of Darkness* is by Shashi Tharoor and *Dauka Puran* by Subramani.
+
+N: 34
+U: 3
+T: Subramani, The Fantasy Eaters
+Q: Subramani's *The Fantasy Eaters* (1988) is a:
+a) novel
+b) collection of short stories
+c) collection of essays
+d) poem
+ANS: b
+EXP: Its subtitle is *Stories from Fiji*. Subramani is an Indo-Fijian writer whose novel *Dauka Puran* is written in Fiji Hindi.
+
+N: 35
+U: 7
+T: Multiculturalism, Canada
+Q: In which year was the Canadian Multiculturalism Act passed?
+a) 1958
+b) 1968
+c) 1978
+d) 1988
+ANS: d
+EXP: Canada adopted multiculturalism as a policy in 1971 under Pierre Trudeau and made it law in 1988. The gap between policy and law is what makes the date easy to miss.
+
+N: 36
+U: 4
+T: Naipaul, The Writer and the World
+Q: V. S. Naipaul's *The Writer and the World* is a:
+a) novel
+b) travelogue
+c) collection of essays
+d) work of non-fiction
+ANS: c/d
+EXP: The book (2002) gathers his essays and reportage from several decades and continents. A collection of essays is also non-fiction, so NTA accepted both answers.
+
+N: 37
+U: 9
+T: Bhabha, Third Space
+Q: Which critic wrote the lines, quoted in the paper, saying that the productive capacities of the "Third Space" have a colonial or postcolonial origin?
+a) Salman Rushdie
+b) Edward Said
+c) Benedict Anderson
+d) Homi K. Bhabha
+ANS: d
+EXP: In *The Location of Culture* (1994) Bhabha describes a Third Space between cultures where meanings are translated and hybrid identities are made. Benedict Anderson's key phrase is "imagined communities".
+
+N: 38
+U: 9
+T: Derrida, aporia
+Q: Which option correctly explains the term "aporia"?
+a) It denotes a speaker's or character's deliberation on an irresolvable question.
+b) It is an address to something inanimate.
+c) It is applied to a work of art fraught with inherent tension.
+d) It refers to a form of denial of existence.
+ANS: x
+EXP: NTA dropped this question, since a) and c) can both be defended. In rhetoric aporia is a speaker's real or pretended doubt, and in deconstruction it is the point where a text's own logic breaks down. Option b) describes apostrophe.
+
+N: 39
+U: 1
+T: Angry Young Men
+Q: Which writer does NOT belong to the Angry Young Men movement?
+a) John Osborne
+b) Kingsley Amis
+c) Seamus Heaney
+d) Philip Larkin
+ANS: c/d
+EXP: Osborne's *Look Back in Anger* (1956) and Amis's *Lucky Jim* (1954) are the standard examples. Heaney is an Irish poet of a later generation, and Larkin is classed with the Movement poets, so NTA accepted both.
+
+N: 40
+U: 2
+T: Kingsley Amis, A Bookshop Idyll
+Q: Who wrote the poem whose speaker asks whether poets should "bicycle-pump the human heart" and decides that girls are not like that?
+a) Philip Larkin
+b) Kingsley Amis
+c) Donald Davie
+d) John Wain
+ANS: b
+EXP: The lines are from Amis's "A Bookshop Idyll", which looks at the titles men and women give their poems. All four men are linked with the Movement, and the dry, joking tone could easily suggest Larkin.
+
+N: 41
+U: 2
+T: Alexander, works
+Q: Which of these poetry collections were NOT written by Meena Alexander?
+A. *River and Bride*
+B. *Articulate Silence*
+C. *Raw Silk*
+D. *Stone Roots*
+E. *A Time to Change*
+a) A and B only
+b) B and D only
+c) C and E only
+d) B and E only
+ANS: a/d
+EXP: NTA accepted both a) and d). *A Time to Change* (1952) is Nissim Ezekiel's first book, so d) is the sound answer. Option a) can stand only because the paper printed *River and Bride*; the title of Alexander's book is *River and Bridge*.
+
+N: 42
+U: 3
+T: Flash fiction
+Q: Which of these are NOT forms of flash fiction?
+A. Drabble
+B. Postcard fiction
+C. Novelette
+D. Short story
+E. Nanofiction
+a) A and E only
+b) A, B and E only
+c) D and E only
+d) C, D and E only
+ANS: x
+EXP: NTA dropped this question because the right pair, C and D, is not offered. A drabble is a story of exactly 100 words, and postcard fiction and nanofiction are also very short, while a novelette is longer than an ordinary short story.
+
+N: 43
+U: 2
+T: Pastoral elegy
+Q: Which of these poems are called pastoral elegies?
+A. "Lycidas"
+B. "In Memory of W. B. Yeats"
+C. "Adonais"
+D. "Thyrsis"
+E. *In Memoriam*
+a) A, B and C only
+b) B, C and E only
+c) A, C and D only
+d) C, D and E only
+ANS: c
+EXP: Milton's "Lycidas" (for Edward King), Shelley's "Adonais" (for Keats) and Arnold's "Thyrsis" (for Clough) all mourn the dead man in the setting of shepherds. *In Memoriam* and Auden's poem on Yeats are elegies, but not pastoral ones.
+
+N: 44
+U: 3
+T: Dostoevsky, works and forms
+Q: Which of these works and forms are correctly matched?
+A. *Demons*: novel
+B. *The Landlady*: novella
+C. "The Crocodile": short story
+D. *A Writer's Diary*: essay
+E. *Mary Stuart*: translation
+a) A, B and E only
+b) C, D and E only
+c) B, C and E only
+d) B, C and D only
+ANS: x
+EXP: NTA dropped this question. The first four pairs are all acceptable for these works by Dostoevsky, but no option contains A, B, C and D together.
+
+N: 45
+U: 2
+T: Kolatkar
+Q: Which statements about Arun Kolatkar are correct?
+A. He uses colloquial speech in his poems.
+B. He uses abstract qualities to paint a picture of life of his own kind.
+C. His poem "The Boatride" is about a ride on the Ganges.
+D. *Private Poems in Public Garden* is by Dilip Chitre.
+E. "In Ethiopia" is a poem on Africa by Kolatkar.
+a) A, B and C only
+b) B, D and E only
+c) A, B and D only
+d) C, B and E only
+ANS: c
+EXP: Colloquial speech is Kolatkar's hallmark, so A must be in the answer, and "The Boatride" is set in Bombay harbour, so C must be out. That leaves only c).
+
+N: 46
+U: 3
+T: Lessing
+Q: Which statements about works by Doris Lessing are correct?
+A. *The Golden Notebook* deals with Johor travelling to Rohanda.
+B. *The Good Terrorist* is about a doomed love affair.
+C. *Shikasta* is about a planet cut off by the influence of an advanced civilization.
+D. *Alfred and Emily* explores the lives of her parents.
+E. *The Grass Is Singing* draws on her experiences in Africa.
+a) B, A and D only
+b) A, B and E only
+c) C, D and E only
+d) E, B and A only
+ANS: c
+EXP: Johor is the visitor in *Shikasta* (1979), not in *The Golden Notebook*. *The Good Terrorist* (1985) follows a group of radicals living in a London squat. Every option except c) contains A.
+
+N: 47
+U: 2
+T: Prosody, metrical feet
+Q: Which definitions of metrical feet are correct?
+A. Spondee: it has three stressed syllables.
+B. Pyrrhic: it has two unstressed syllables.
+C. Amphimacer: it is a foot of three syllables.
+D. Choriambus: it has two stressed syllables enclosing two unstressed ones.
+E. Trochee: it has a stressed syllable followed by an unstressed one.
+a) A, B and C only
+b) B, C and E only
+c) B, C and D only
+d) C, D and E only
+ANS: x
+EXP: NTA dropped this question. Only A is wrong, because a spondee has two stressed syllables, not three. B, C, D and E are all correct, so three of the options are equally acceptable.
+
+N: 48
+U: 9
+T: Barthes
+Q: Which observations about Roland Barthes are true?
+A. He rejected the model for the structural analysis of narratives.
+B. He saw meaning as an effect of interconnections among linguistic codes.
+C. He identified the codes found in the process of structuration.
+D. He played a significant role in the development of semiology.
+E. He questioned the idea of criticism as uncovering a hidden truth intended by the "Author".
+a) A, B and C only
+b) C, D and E only
+c) B, C, D and E only
+d) A, B, C, D and E only
+ANS: c
+EXP: Barthes helped to build structural analysis with his "Introduction to the Structural Analysis of Narratives" (1966), so A is wrong. The five codes come from *S/Z*, semiology from *Elements of Semiology* and *Mythologies*, and E from "The Death of the Author".
+
+N: 49
+U: 4
+T: Oxford Movement
+Q: Which statements about the Tractarian Movement are true?
+A. It was widespread across the world.
+B. The other leaders of the movement were Paul Newman and R. H. Fronde (names as printed in the paper).
+C. The movement began with a sermon by John Keble in 1833.
+D. Pusey gave the movement cohesion, fame and a name.
+E. *The Ideal of a Christian Church* was praised by Oxford Convocation.
+a) A, B and C only
+b) A, C and E only
+c) C, D and E only
+d) B, C and D only
+ANS: d
+EXP: Keble's Assize Sermon on "National Apostasy" (July 1833) is taken as the start, and followers were called Puseyites after Pusey. W. G. Ward's *Ideal of a Christian Church* was condemned by Convocation, so E is wrong. The names in B should read John Henry Newman and Richard Hurrell Froude.
+
+N: 50
+U: 9
+T: Showalter, phases of women's writing
+Q: Which terms name the three phases of literary feminism according to Elaine Showalter?
+A. Feminine
+B. Gynic
+C. Womanish
+D. Feminist
+E. Female
+a) A, B and C only
+b) A, D and E only
+c) A, B and E only
+d) B, C and D only
+ANS: b
+EXP: In *A Literature of Their Own* the Feminine phase (1840-80) imitates male standards, the Feminist phase (1880-1920) protests, and the Female phase (from 1920) turns to self-discovery. "Womanish" is linked with Alice Walker's word "womanist".
+
+N: 51
+U: 1
+T: Consumerism in drama
+Q: In which of these works is consumerism a major theme?
+A. *Loyalties*
+B. *Saint Joan of the Stockyards*
+C. *Death of a Salesman*
+D. *Candida*
+E. *Waiting for Godot*
+a) A and B only
+b) D and A only
+c) B and C only
+d) A and E only
+ANS: c
+EXP: Brecht sets *Saint Joan of the Stockyards* among the meat bosses of Chicago, and Miller's Willy Loman is worn out by selling and by paying for goods on instalments. Galsworthy's *Loyalties* is about antisemitism and class loyalty, and Shaw's *Candida* about marriage.

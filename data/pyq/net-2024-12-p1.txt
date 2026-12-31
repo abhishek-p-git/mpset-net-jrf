@@ -1,0 +1,603 @@
+# id: net-2024-12-p1
+# title: UGC NET Paper 1, December 2024
+# exam: UGC NET
+# cycle: December 2024
+# short: Dec 2024
+# paper: 1
+# held: 7 January 2025, second shift
+# sort: 2024.12
+# key: Answers marked by EduRev with the paper (a coaching site; it does not say whether this is NTA's final key)
+# source: https://edurev.in/t/445152/ugc-net-previous-year-question-paper-i-7-january-2025-shift-ii
+# complete: no, 47 of 50; questions 18, 33 and 37 left out because their match lists are given only as pictures we could not read
+
+// Solutions page: https://edurev.in/p/583072/ugc-net-previous-year-question-paper-i-7-january-2025-shift-ii-solutions
+// Data table for questions 1-5: https://www.adda247.com/question-answer/the-following-table-shows-the-percentage-of-marks-obtained-by-6-students-in-4-different-subjects-in-an-examination-study-the-table-and-answer-the-que/q.v1.a6dbbd90-4179-4118-89cd-8ce5e3acaa89-en
+// Match list of question 23: https://www.adda247.com/question-answer/match-the-list-i-with-list-ii-list-i-platform-term-list-ii-description-a-swayam-i-l-m-s-b-moodle-ii-o-e-r-c-open-access-iii-scopus-d-h-i/q.v1.541844dd-727c-4a68-801e-2bbfed90670a-en
+// Match list of question 34: https://kumaredu.com/pyq-explanation/UGC-NET-Paper1/16207/Match-the-column-Type-of-Sampling-A-Stratified-Sampling-B-Probability-Sampling-C-Systemat
+
+P: Percentage of marks obtained by six students in four subjects of an examination (maximum 100 in each).
+|! Student | Physics | Chemistry | Maths | English |
+| Radhika | 90 | 85 | 95 | 98 |
+| Karan | 92 | 90 | 90 | 93 |
+| Neeraj | 86 | 82 | 75 | 77 |
+| Priyanka | 63 | 48 | 55 | 75 |
+| Sujata | 77 | 62 | 80 | 85 |
+| Preeti | 50 | 52 | 40 | 59 |
+
+N: 1
+U: 7
+T: Averages, table
+Q: What is the average of the marks obtained by the students with the four highest scores in Physics?
+a) 86.5
+b) 88.5
+c) 78
+d) 86.25
+ANS: d
+EXP: The four highest Physics scores are 92, 90, 86 and 77. Their total is 345, and 345/4 = 86.25.
+
+N: 2
+U: 7
+T: Ratio, table
+Q: Which pair of students has the smallest ratio between their Physics marks?
+a) Radhika : Karan
+b) Neeraj : Karan
+c) Sujata : Neeraj
+d) Priyanka : Sujata
+ANS: d
+EXP: The ratios are 90/92 = 0.98, 86/92 = 0.93, 77/86 = 0.90 and 63/77 = 0.82. The smallest is Priyanka : Sujata.
+
+N: 3
+U: 7
+T: Percentages, table
+Q: According to the marks obtained, what is Neeraj's percentage in his best three subjects?
+a) 80%
+b) 81.66%
+c) 81.33%
+d) 80.66%
+ANS: b
+EXP: His best three scores are 86, 82 and 77, which add up to 245 out of 300. 245/300 = 81.66%. Option a is his percentage in all four subjects (320 out of 400).
+
+N: 4
+U: 7
+T: Totals, table
+Q: Who received the highest aggregate marks in all four subjects?
+a) Radhika
+b) Karan
+c) Neeraj
+d) Sujata
+ANS: a
+EXP: Radhika: 90 + 85 + 95 + 98 = 368. Karan: 92 + 90 + 90 + 93 = 365. Karan is first in Physics and Chemistry, but Radhika gains more in Maths and English.
+
+N: 5
+U: 7
+T: Percentages, table
+Q: What is Karan's overall percentage?
+a) 92.25%
+b) 90.75%
+c) 91.5%
+d) 91.25%
+ANS: d
+EXP: 92 + 90 + 90 + 93 = 365 out of 400, and 365/400 = 91.25%.
+
+P: end
+
+N: 6
+U: 6
+T: Stipulative definition
+Q: Which of these statements about stipulative definitions are correct?
+A. A stipulative definition is always either true or false.
+B. It is a proposal, request or resolution to use the definiendum to mean what is meant by the definiens.
+C. It is informative, not directive.
+D. Naming a certain number "googol" is a stipulation.
+a) A and C only
+b) B and C only
+c) C and D only
+d) B and D only
+ANS: d
+EXP: A stipulative definition assigns a meaning to a new term, so it is a proposal and cannot be true or false. That removes A, and C is reversed, because such a definition is directive. "Googol" is the name given to 10 to the power 100.
+
+N: 7
+U: 9
+T: Paris Agreement
+Q: The Paris Agreement aims to limit global warming in this century to how many degrees Celsius above pre-industrial levels?
+a) 0.5 degrees C
+b) 1 degree C
+c) 1.5 degrees C
+d) 2.5 degrees C
+ANS: c
+EXP: The 2015 agreement aims to keep warming well below 2 degrees C and to pursue efforts to limit it to 1.5 degrees C. As 2 degrees is not offered here, 1.5 is the figure to choose.
+
+N: 8
+U: 5
+T: Boats and streams
+Q: A man swims 12 km upstream and 20 km downstream in 4 hours. He swims 18 km upstream and 10 km downstream, also in 4 hours. What is his speed in still water?
+a) 4 km/hr
+b) 6 km/hr
+c) 8 km/hr
+d) 10 km/hr
+ANS: c
+EXP: 12/u + 20/d = 4 and 18/u + 10/d = 4 give u = 6 km/hr upstream and d = 10 km/hr downstream. Speed in still water = (6 + 10)/2 = 8 km/hr. Options b and d are the upstream and downstream speeds.
+
+N: 9
+U: 4
+T: Four theories of the press
+Q: What is the correct sequence of the four theories of the press?
+A. Soviet theory
+B. Authoritarian theory
+C. Libertarian theory
+D. Social responsibility theory
+a) C, B, A, D
+b) B, C, D, A
+c) B, A, C, D
+d) B, C, A, D
+ANS: d
+EXP: Authoritarian control came first, libertarian ideas grew out of it from the seventeenth century, the Soviet theory followed the revolution of 1917, and social responsibility took shape in the 1940s. The four were set out by Siebert, Peterson and Schramm in 1956.
+
+N: 10
+U: 1
+T: Learner support, fear of failure
+Q: When students are struggling in class, what should the teacher not do?
+a) Give them frequent opportunities to respond in class
+b) Reduce the task without over-simplifying it
+c) Emphasise the future and the problems of failure
+d) Teach them useful learning strategies
+ANS: c
+EXP: Talk of future failure raises anxiety and lowers motivation. The other three give support and small successes, which build confidence.
+
+N: 11
+U: 10
+T: UGC, NAAC, HEFA and NIRF
+Q: Which of these statements are correct?
+A. The UGC frames regulations and sets minimum standards of education.
+B. NAAC ensures quality and accreditation.
+C. HEFA provides grants-in-aid to higher education institutions.
+D. NIRF ranks Indian institutions.
+a) B only
+b) D only
+c) A, B and D only
+d) B, C and D only
+ANS: c
+EXP: C is the false one: HEFA, the Higher Education Financing Agency, gives loans for infrastructure, not grants. Grants are the work of the UGC.
+
+N: 12
+U: 8
+T: National e-Governance Plan
+Q: In which year was the National e-Governance Plan (NeGP) started in India?
+a) 2008
+b) 1991
+c) 2006
+d) 2014
+ANS: c
+EXP: The government approved the plan in May 2006 to make public services available to citizens online. It was later taken up into the Digital India programme, which was launched in 2015.
+
+N: 13
+U: 8
+T: Abbreviations, MVNO
+Q: In computer networking, what does the acronym MVNO stand for?
+a) Mobile Virtual Network Operator
+b) Multimedia Virtual Network Operation
+c) Multimedia Voice Noise Operation
+d) Multimedia Voice Noise Operator
+ANS: a
+EXP: An MVNO sells mobile services under its own name but uses the network of another company. It is "virtual" because it does not own the radio network.
+
+N: 14
+U: 2
+T: Informal experimental designs
+Q: Which of these are informal experimental designs?
+A. Factorial designs
+B. Before-and-after without control design
+C. After-only with control design
+D. Randomised block design
+E. Before-and-after with control design
+a) A, C and D only
+b) B and C only
+c) D and E only
+d) B, C and E only
+ANS: d
+EXP: Informal designs compare simple differences in scores, and these are the three usual ones. Factorial and randomised block designs are formal, because they use randomisation or blocking and analysis of variance.
+
+N: 15
+U: 4
+T: SITE, satellite television
+Q: In communication, the acronym SITE stands for:
+a) Satellite Instructional Television Education
+b) Science Instructional Television Education
+c) Science Instructional Television Experiment
+d) Satellite Instructional Television Experiment
+ANS: d
+EXP: SITE ran in 1975-76, when ISRO used NASA's ATS-6 satellite to beam educational programmes to about 2,400 Indian villages. The last word is "Experiment", not "Education".
+
+N: 16
+U: 6
+T: Indian logic, indriya (sense organ)
+Q: Who holds that an indriya (sense faculty) is not the physiological organ but a peculiar capacity of that organ?
+a) The Buddhists
+b) The Mimamsakas
+c) The Naiyayikas
+d) The Vedantins
+ANS: b
+EXP: The Mimamsa view treats the sense as a power (shakti) working through the organ, not as the visible eye or ear itself. The Buddhists are linked with the opposite view, that the sense is the physical organ.
+
+N: 17
+U: 4
+T: Psychological barriers
+Q: How can psychological barriers affect classroom communication?
+a) They facilitate mutual understanding
+b) They create bias in interpreting the meaning of the message
+c) They make messages clearer
+d) They eliminate misunderstanding
+ANS: b
+EXP: Fear, prejudice, stress or low confidence make a listener read a message in a slanted way. The other options all describe good effects, which a barrier cannot have.
+
+N: 19
+U: 8
+T: Abbreviations, HTTPS
+Q: What does the acronym HTTPS stand for?
+a) Hyper Text Transfer Protocol Secure
+b) Hyper Terminal Telephonic Parity Self
+c) Hyper Terminal Telephonic Parity Secure
+d) Hyper Terminal Telephonic Parity Service
+ANS: a
+EXP: HTTPS is HTTP with encryption (TLS, earlier SSL), so data passing between the browser and the website cannot easily be read by others.
+
+N: 20
+U: 5
+T: Number series, sum of squares
+Q: What is the tenth term of the sequence 1, 5, 14, 30, 55, ...?
+a) 155
+b) 175
+c) 285
+d) 385
+ANS: d
+EXP: Each term adds the next square: 1, 1 + 4, 1 + 4 + 9 and so on. The sum of the first 10 squares is 10 x 11 x 21/6 = 385. Option c, 285, is the ninth term.
+
+N: 21
+U: 9
+T: Industrial disasters
+Q: Arrange these industrial disasters in chronological order.
+A. Bhopal gas tragedy
+B. Seveso disaster
+C. Deepwater Horizon oil spill
+D. Soma mine disaster
+a) A, B, C, D
+b) B, A, C, D
+c) C, D, A, B
+d) D, A, B, C
+ANS: b
+EXP: Seveso in Italy (dioxin release) was in 1976, Bhopal (methyl isocyanate) in 1984, Deepwater Horizon in the Gulf of Mexico in 2010, and the Soma coal mine disaster in Turkey in 2014.
+
+N: 22
+U: 2
+T: Purposive sampling
+Q: Deliberate sampling is also known as:
+a) Snowball sampling
+b) Purposive or probability sampling
+c) Quota sampling
+d) Purposive or non-probability sampling
+ANS: d
+EXP: In deliberate sampling the researcher picks the units on purpose, so their chance of selection is not known. That makes it a non-probability method, and option b is wrong only in that one word.
+
+N: 23
+U: 1
+T: SWAYAM, Moodle and open access
+Q: Match List I with List II.
+|! List I | List II |
+| A. SWAYAM | I. LMS |
+| B. Moodle | II. OER |
+| C. Open access | III. Scopus |
+| D. h-index | IV. MOOCs |
+a) A-IV, B-I, C-II, D-III
+b) A-II, B-III, C-I, D-IV
+c) A-IV, B-II, C-III, D-I
+d) A-II, B-I, C-III, D-IV
+ANS: a
+EXP: SWAYAM is India's platform for massive open online courses (MOOCs), Moodle is a learning management system (LMS), and open access goes with open educational resources (OER). The h-index, a measure of a researcher's output and citations, is shown in databases such as Scopus.
+
+N: 24
+U: 9
+T: Sustainable cities, Curitiba
+Q: Which city is often referred to in modern texts as a model of a sustainable city?
+a) Mexico City
+b) Mumbai
+c) Curitiba
+d) Shanghai
+ANS: c
+EXP: Curitiba in Brazil is known for its bus rapid transit system, its parks and its planned growth. The other three are megacities that are more often cited for congestion and pollution.
+
+N: 25
+U: 5
+T: Ages and averages
+Q: The average age of A, B and C is 45 years, and the average age of A, C and D is 51 years. If D is 56 years old, what is the age of B?
+a) 35 years
+b) 38 years
+c) 36 years
+d) 36.5 years
+ANS: b
+EXP: A + B + C = 135 and A + C + D = 153. With D = 56, A + C = 97, so B = 135 - 97 = 38. Short cut: the totals differ by 18, so B is 18 years younger than D.
+
+N: 26
+U: 9
+T: Environmental education
+Q: Environmental education does not consist of:
+a) Climate change
+b) Economic disparity in society
+c) Consumption of resources
+d) Environmental degradation
+ANS: b
+EXP: Climate change, use of resources and degradation are direct environmental themes. Economic disparity is mainly a social and economic issue, even though it can influence the environment.
+
+N: 27
+U: 6
+T: Validity of arguments
+Q: Assess this argument: "All four-legged creatures have wings. All spiders have exactly four legs. Therefore, all spiders have wings."
+a) Valid argument; true premises and true conclusion
+b) Valid argument; false premises and false conclusion
+c) Invalid argument; true premises and true conclusion
+d) Invalid argument; true premises and false conclusion
+ANS: b
+EXP: The form "All M are P, all S are M, so all S are P" is valid whatever the terms are. The premises are false in fact, because spiders have eight legs. Validity is about form, not about truth.
+
+N: 28
+U: 6
+T: Fallacies, weak analogy
+Q: Identify the fallacy: "Alan is tall, dark and handsome and has blue eyes. Bill is also tall, dark and handsome. Therefore, Bill probably has blue eyes too."
+a) Inconsistency
+b) Weak analogy
+c) Slippery slope
+d) Hasty generalisation
+ANS: b
+EXP: The argument compares two people and moves from some shared features to one more, but height and complexion have no bearing on eye colour. A hasty generalisation would end in a claim about a whole group.
+
+N: 29
+U: 6
+T: Jaina theory of knowledge
+Q: According to Jaina philosophy, which of these is not a form of indirect knowledge?
+a) Smriti (memory)
+b) Pratyabhijna (recognition)
+c) Tarka (reasoning)
+d) Naya (standpoint)
+ANS: d
+EXP: Jaina logic counts memory, recognition, tarka, inference and testimony as indirect knowledge (paroksha). Naya is something else: a partial standpoint from which a thing is described.
+
+N: 30
+U: 9
+T: Biodiversity, benefits
+Q: Which of these are benefits of biodiversity?
+A. Contribution to human food supplies
+B. Providing important medicines
+C. Supporting the stability of ecosystems
+D. Aesthetic and cultural value
+a) A, B and C only
+b) B, C and D only
+c) A, B and D only
+d) A, B, C and D
+ANS: d
+EXP: Biodiversity gives direct benefits such as food and medicine, ecological benefits such as stability and pollination, and aesthetic and cultural value. All four belong to the standard list.
+
+N: 31
+U: 5
+T: Letter series
+Q: What is the next letter in the sequence B, D, G, K, P, V, C, ?
+a) K
+b) L
+c) M
+d) N
+ANS: a
+EXP: The steps are +2, +3, +4, +5, +6 and +7, going back to A after Z (V + 7 = C). The next step is +8, and C + 8 = K.
+
+N: 32
+U: 2
+T: Referencing styles
+Q: Which of these are not referencing styles?
+A. Harvard
+B. Oxford
+C. Cambridge
+D. New York
+E. Vancouver
+a) C and D only
+b) C, D and E only
+c) D and E only
+d) B and C only
+ANS: a
+EXP: Harvard is an author-date style, Oxford uses footnotes, and Vancouver uses numbers and is common in medicine. Cambridge and New York are not the names of standard styles.
+
+N: 34
+U: 2
+T: Types of sampling
+Q: Match List I (type of sampling) with List II (meaning).
+|! List I | List II |
+| A. Stratified sampling | I. Every i-th item on a list is selected |
+| B. Probability sampling | II. The population is divided into several sub-populations, each more homogeneous than the whole |
+| C. Systematic sampling | III. Every item of the universe has an equal chance of being included in the sample |
+| D. Non-probability sampling | IV. There is no basis for estimating the probability that an item will be included in the sample |
+a) A-I, B-III, C-II, D-IV
+b) A-I, B-II, C-III, D-IV
+c) A-II, B-III, C-I, D-IV
+d) A-III, B-II, C-I, D-IV
+ANS: c
+EXP: "Strata" are layers or sub-groups, so A goes with II, and a fixed interval such as every tenth name is systematic sampling. D-IV is common to all the options, so it does not help in choosing.
+
+N: 35
+U: 4
+T: Non-verbal communication
+Q: "Thumbs up" is a kind of which communication?
+a) Verbal
+b) Non-verbal
+c) Transpersonal
+d) Intrapersonal
+ANS: b
+EXP: It is a gesture that carries meaning without words, and the study of such body movements is called kinesics. Intrapersonal communication is communication with oneself.
+
+N: 36
+U: 10
+T: Value education
+Q: Which of these ethical and moral values should students acquire through education?
+A. Patriotism
+B. Sacrifice
+C. Intellectual vigour
+D. Equality
+E. Fraternity
+a) B and C only
+b) A and B only
+c) A and C only
+d) A, B, D and E only
+ANS: d
+EXP: Patriotism, sacrifice, equality and fraternity are moral and civic values. Intellectual vigour is a quality of the mind, not a moral value, so every option with C can be struck out.
+
+N: 38
+U: 8
+T: Abbreviations, WiMAX
+Q: WiMAX stands for:
+a) Worldwide Interoperability for Microwave Access
+b) Web Interoperability for Microwave Access
+c) Worldwide Interoperation for Microwave Access
+d) Worldwide Interoperability for Multimedia Access
+ANS: a
+EXP: WiMAX is a wireless broadband standard (IEEE 802.16) that covers a much larger area than Wi-Fi. The key words to remember are "Interoperability" and "Microwave".
+
+N: 39
+U: 1
+T: Development of interest
+Q: Which sequence shows how a learner's interest in a subject develops?
+A. Well-developed individual interest
+B. Situational interest triggered
+C. Emerging individual interest
+D. Situational interest maintained
+a) A, D, B, C
+b) C, D, B, A
+c) C, B, A, D
+d) B, D, C, A
+ANS: d
+EXP: This is the four-phase model of Hidi and Renninger. Something in the situation sparks interest (B), the interest is kept up (D), it starts to become personal (C), and finally it is stable (A).
+
+N: 40
+U: 1
+T: Purpose of evaluation
+Q: If taken seriously, what is the most important benefit that correctly carried out evaluation can ensure?
+A. A decision about the progression of students
+B. Improved teaching
+C. Improved learning
+D. Categorising students by achievement
+a) C and D only
+b) A and C only
+c) B and D only
+d) B and C only
+ANS: d
+EXP: The main value of evaluation is feedback, which helps the teacher to teach better and the student to learn better. Promotion and ranking are administrative uses that come after this.
+
+N: 41
+U: 1
+T: Lecture method
+Q: The lecture method should be selected for a class if:
+A. The teacher is a good orator
+B. All the students are above average
+C. The curricular objectives demand it
+D. The students request it
+a) A only
+b) C only
+c) A and C only
+d) C and D only
+ANS: b
+EXP: The choice of method should follow from the learning objectives. A teacher's gift for speaking or a request from students may help, but neither is a sound reason in itself, so option c is the trap.
+
+N: 42
+U: 5
+T: Fourth proportional
+Q: What is the fourth proportional to st^5, s^2 t^3 and s^3 t^2 (s and t are not zero; ^ means "to the power")?
+a) s
+b) s^2
+c) s^3
+d) s^4
+ANS: d
+EXP: In a : b = c : x, x = bc/a. Here bc = s^5 t^5, and dividing by s t^5 leaves s^4.
+
+N: 43
+U: 9
+T: Dispersion of air pollutants
+Q: Which conditions are the most favourable for the dispersion and dilution of air pollutants?
+a) Cold winter nights
+b) Sunny winter evenings
+c) Hot sunny summer afternoons
+d) Early mornings during summer
+ANS: c
+EXP: Strong heating of the ground makes air rise and mix through a deep layer, which spreads pollutants out. Cold winter nights are the worst case, because a temperature inversion traps the polluted air near the ground.
+
+N: 44
+U: 2
+T: Scientific method
+Q: Which of these is not a basic postulate of the scientific method?
+a) Its methodology is made known to all concerned for critical scrutiny.
+b) It utilises relevant concepts.
+c) It is not committed to only objective considerations.
+d) It aims at formulating the most general axioms, or scientific theories.
+ANS: c
+EXP: The scientific method is committed only to objective considerations, so the word "not" makes option c false. The other three are standard features: open method, relevant concepts and general theories.
+
+N: 45
+U: 4
+T: Soft skills
+Q: The skills needed to face job interviews and get employed are part of:
+a) Livelihood skill
+b) Life skill
+c) Soft skill
+d) Learning skill
+ANS: c
+EXP: Interviews test communication, confidence, listening and manners, which are called soft skills. Livelihood skills are those needed to do the job itself, such as a trade.
+
+P: (Passage summarised in our own words.) Handicraft means working materials by hand, with hand tools, to make useful or decorative things. The materials may be natural, industrially processed or recycled, and the models range from ancient ones to revised traditional and fashionable ones. Handicraft is rooted in society and helps to preserve and carry on its traditions. Through their ideas, forms, materials and methods, makers express their culture, their values, their philosophy of life and their self-image. Craftspeople, or artisans, are skilled workers with technical knowledge of materials and methods. Crafts hold a large amount of implicit knowledge, which grows year by year together with skill, and the master and apprentice system has long been used to hand it on.
+
+N: 46
+U: 3
+T: Passage, handicrafts
+Q: The word "apprentice" in the passage implies:
+a) Carpenter
+b) Plumber
+c) Trainee
+d) Artist
+ANS: c
+EXP: An apprentice learns a craft by working under a master. Carpenters and plumbers may have been apprentices once, but the word names the stage of learning, not a trade.
+
+N: 47
+U: 3
+T: Passage, handicrafts
+Q: What is the central theme of the passage?
+a) Inventions of India
+b) Creations and designs of India
+c) Architecture of India
+d) Handicrafts of India
+ANS: d
+EXP: Every part of the passage deals with handicrafts and those who make them. It speaks of crafts in general, but option d is the only one that names them.
+
+N: 48
+U: 3
+T: Passage, handicrafts
+Q: According to the passage, the importance behind the idea of crafts is:
+a) Gainful employment
+b) To make new products
+c) To preserve the tradition
+d) To spend quality time
+ANS: c
+EXP: The passage says that handicraft helps to preserve and carry on tradition. Employment may be a benefit in real life, but it is not the point the passage makes.
+
+N: 49
+U: 3
+T: Passage, handicrafts
+Q: According to the passage, the materials used in the products are:
+a) Natural only
+b) Industrially processed and natural only
+c) Recyclable and natural only
+d) Natural, recyclable and industrially processed
+ANS: d
+EXP: The passage lists all three kinds of material. The word "only" makes each of the other options too narrow.
+
+N: 50
+U: 3
+T: Passage, handicrafts
+Q: Which statement is not true according to the passage?
+a) Craftsmen transfer their values and philosophy of life.
+b) There is no implicit knowledge in craftsmanship.
+c) The materials used for crafts are generally recycled.
+d) The models prepared by craftsmen are very fashionable.
+ANS: b
+EXP: The passage says the opposite of option b: crafts carry a great deal of implicit knowledge, passed from master to apprentice. Options c and d overstate the passage a little, but they have some support in it.

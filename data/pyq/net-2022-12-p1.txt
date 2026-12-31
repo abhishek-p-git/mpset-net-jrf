@@ -1,0 +1,652 @@
+# id: net-2022-12-p1
+# title: UGC NET Paper 1, December 2022
+# exam: UGC NET
+# cycle: December 2022
+# short: Dec 2022
+# paper: 1
+# held: 1 March 2023, first shift
+# sort: 2022.12
+# key: Answer keys published by Human Peritus and by Vision JRF (coaching sites, not NTA); the two agree on all 50 answers
+# source: https://visionjrf.com/previous-year-papers/p1-2023-03-01-m
+# complete: yes
+
+P: A survey asked people how they travel to work. The replies were:
+|! Mode of travel | Cycle | Car | Bus | Walk |
+| Number of people | 72 | 18 | 35 | 55 |
+Notes: (a) One in eight of those who cycled was over 65 years old.
+(b) One in three of those who cycled said that they took the bus on rainy days.
+
+N: 1
+U: 7
+T: Survey table, fractions
+Q: How many people cycled to work on a rainy day?
+a) 24
+b) 48
+c) 72
+d) 64
+ANS: b
+EXP: One third of the 72 cyclists (24) switch to the bus when it rains, so 72 - 24 = 48 still cycle. The trap is 24, which is the number who change to the bus.
+
+N: 2
+U: 7
+T: Survey table, fractions
+Q: How many of the people who cycled were over 65?
+a) 12
+b) 9
+c) 8
+d) 7
+ANS: b
+EXP: One in eight of the 72 cyclists is over 65, and 72 / 8 = 9.
+
+N: 3
+U: 7
+T: Survey table, comparison
+Q: Which statement about the survey is true?
+a) Slightly fewer than twice as many people took the bus as the car
+b) Slightly more than twice as many people took the bus as the car
+c) Slightly more people took the bus than the car
+d) Slightly fewer people took the car than the bus
+ANS: a
+EXP: Twice the number of car users is 2 x 18 = 36, and 35 took the bus, which is just under twice. Options c and d fail because 35 against 18 is not a slight difference.
+
+N: 4
+U: 7
+T: Survey table, totals
+Q: The sum of which modes of travel equals half of all the replies?
+A. Cycle and Car
+B. Bus and Car
+C. Walk and Bus
+D. Walk and Cycle
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: b
+EXP: The total is 72 + 18 + 35 + 55 = 180, so half is 90. Cycle + Car = 90 and Walk + Bus = 90, while Bus + Car = 53 and Walk + Cycle = 127.
+
+N: 5
+U: 7
+T: Survey table, difference
+Q: How many more people cycled than travelled by bus or car taken together?
+a) 72
+b) 35
+c) 18
+d) 19
+ANS: d
+EXP: Bus and car together carry 35 + 18 = 53 people, and 72 - 53 = 19.
+
+P: end
+
+N: 6
+U: 1
+T: Learner-centred approach
+Q: Two statements are given.
+Statement I: The learner-centred approach is centred on the needs of the teacher.
+Statement II: The learner-centred approach is centred on the cooperative determination of subject matter.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: d
+EXP: A learner-centred approach starts from the needs, interests and pace of the learner, so Statement I is wrong. Teacher and learners settle together what is to be studied, which is what Statement II says.
+
+N: 7
+U: 1
+T: Vygotsky, scaffolding
+Q: Which technique gives the right kind of support, in the right amount and at the right time, so as to increase a child's competence?
+a) Scaffolding
+b) Assistance
+c) Accommodation
+d) Schemas
+ANS: a
+EXP: Scaffolding is temporary, adjusted help that is withdrawn as the child gains skill. It is linked with Vygotsky's zone of proximal development. Accommodation and schemas are Piaget's terms for how knowledge is organised, not for support.
+
+N: 8
+U: 1
+T: SWAYAM PRABHA
+Q: SWAYAM PRABHA is an education platform started by ______ and available round the clock through 34 DTH channels.
+a) Ministry of Human Resource and Development (now the Ministry of Education)
+b) University Grants Commission (UGC)
+c) Consortium for Educational Communication (CEC)
+d) All India Council of Technical Education (AICTE)
+ANS: a
+EXP: SWAYAM PRABHA is a project of the then MHRD, now the Ministry of Education. UGC, CEC and similar bodies supply content for some of its channels, which is why they tempt, but they did not start it.
+
+N: 9
+U: 1
+T: Piaget, accommodation
+Q: A learner combines or modifies earlier schemas in order to form new ones. This process is called ______.
+a) Accommodation
+b) Assimilation
+c) Adaptation
+d) Equilibration
+ANS: a
+EXP: In accommodation the schema itself changes to suit new experience. In assimilation new experience is fitted into a schema that stays as it was, and adaptation is the name for the two processes together.
+
+N: 10
+U: 1
+T: Taba, curriculum models
+Q: Which of these curriculum development models comes under the Technical-Scientific Model?
+a) Open Classroom Model
+b) Taba's Model
+c) Weinstein and Fantini Model
+d) Roger's Model of Interpersonal Relations
+ANS: b
+EXP: Hilda Taba's step-by-step model, like Tyler's, treats curriculum making as a rational, planned process and so is technical-scientific. The other three are humanistic, non-technical models built around the learner's feelings and concerns.
+
+N: 11
+U: 2
+T: Survey research
+Q: Survey research is a key method in which discipline?
+a) Physics
+b) History
+c) Sociology
+d) Hermeneutics
+ANS: c
+EXP: Sociology studies the opinions, conditions and behaviour of large groups, which surveys with samples are built to measure. Physics relies on experiment, history on sources, and hermeneutics is the interpretation of texts.
+
+N: 12
+U: 2
+T: Social research, ontology
+Q: Methods of social research are directly linked to different visions of
+a) Social reality
+b) Laboratory experiments
+c) Simulations
+d) Virtual reality
+ANS: a
+EXP: How a researcher thinks social reality exists (as an objective fact or as something people construct) decides which methods seem suitable. This is the link between ontology and method.
+
+N: 13
+U: 2
+T: Grand theory
+Q: Grand theories of the social sciences operate at a
+a) Lower level
+b) Simplistic level
+c) Categorical level
+d) Higher level of abstraction
+ANS: d
+EXP: Grand theories are very general and abstract accounts of society as a whole, and so are hard to test directly. Robert Merton proposed middle-range theories as a more testable alternative.
+
+N: 14
+U: 2
+T: Qualitative research questions
+Q: Which of these are major types of qualitative research questions?
+A. Non-purposive
+B. Causes and consequences
+C. Predictive
+D. Evaluative
+E. Descriptive
+a) A, B and C only
+b) A, C and D only
+c) A, D and E only
+d) B, C, D and E only
+ANS: d
+EXP: Research questions may describe, explain causes and consequences, predict or evaluate. "Non-purposive" is not a kind of question at all, and leaving it out removes the first three options.
+
+N: 15
+U: 2
+T: Sample size and error
+Q: Two statements are given.
+Statement I: Time and cost are not relevant in deciding the size of a sample.
+Statement II: Unit non-response and item non-response do not matter in deciding the sampling error.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: b
+EXP: Time and money limit how large a sample can be, so Statement I is false. Non-response reduces the working sample and can bias it, so the key treats Statement II as false too.
+
+N: 16
+U: 4
+T: Cybernetics
+Q: The science that studies feedback systems in humans, animals and machines is
+a) Feedback science
+b) Experience study
+c) Message Hermeneutics
+d) Cybernetics
+ANS: d
+EXP: Norbert Wiener gave cybernetics its name in the 1940s as the study of control and communication in the animal and the machine. Feedback is its central idea.
+
+N: 17
+U: 4
+T: Saussure, language as signs
+Q: How did De Saussure label language?
+a) Technical code
+b) Profusion of signs
+c) Verbalism
+d) Macro generaliser
+ANS: b
+EXP: Saussure described language as a system of signs, each joining a signifier (sound image) and a signified (concept). "Profusion of signs" is the only option that speaks of signs.
+
+N: 18
+U: 4
+T: Public service communication
+Q: Which of these are criteria for public service communication?
+A. Personal bias
+B. Ideological slant
+C. Accuracy
+D. Comprehensiveness
+E. Separation of opinion and facts
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, D and E only
+ANS: c
+EXP: Public service communication should be accurate, complete and clear about what is fact and what is opinion. Personal bias and ideological slant are exactly what it must avoid.
+
+N: 19
+U: 4
+T: McLuhan, hot and cool media
+Q: According to Marshal McLuhan, which of these are hot media?
+A. Telephone
+B. Television
+C. Radio
+D. Cinema
+E. Print
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, C and E only
+ANS: c
+EXP: Hot media are rich in information for one sense and ask for little participation: radio, film and print. McLuhan called the telephone and television cool, because the user has to fill in more.
+
+N: 20
+U: 4
+T: Second media age
+Q: Two statements are given.
+Statement I: The Internet is itself a network and is also a model for relations in cyberspace.
+Statement II: Global interactive technologies, helped by the Internet, announced the "second media age" by the end of the twentieth century.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: The "second media age" is Mark Poster's phrase, used as the title of his 1995 book, for the shift from one-way broadcasting to interactive networks. The Internet is both such a network and the pattern for relations online.
+
+N: 21
+U: 5
+T: Percentages, savings
+Q: A person's monthly income was ₹65,000 and monthly expenditure ₹45,000 in 2020. In 2021 the income rose by 15% and the expenditure by 7%. What is the percentage increase in savings?
+a) 33%
+b) 31%
+c) 35%
+d) 28%
+ANS: a
+EXP: Savings in 2020 were 65,000 - 45,000 = 20,000. In 2021 they were 74,750 - 48,150 = 26,600. The rise is 6,600 / 20,000 = 33%.
+
+N: 22
+U: 5
+T: Percentages and fractions
+Q: 5/9 of a first number is equal to 25% of a second number. The second number is 1/4 of a third number, and the third number is 2960. What is 30% of the first number?
+a) 9.99
+b) 99.9
+c) 89.9
+d) 88.9
+ANS: b
+EXP: Second number = 2960 / 4 = 740, and 25% of it is 185. First number = 185 x 9/5 = 333, and 30% of 333 = 99.9.
+
+N: 23
+U: 5
+T: Simple interest
+Q: A man invested 1/3 of his gratuity at 6% simple interest, 1/4 at 7% and the rest at 8%. His yearly return is ₹7,012.5. What is his total gratuity?
+a) ₹89,000
+b) ₹99,000
+c) ₹95,000
+d) ₹1,05,000
+ANS: b
+EXP: The rest is 1 - 1/3 - 1/4 = 5/12. Average rate = 6/3 + 7/4 + 8 x 5/12 = 2 + 1.75 + 3.333 = 7.0833%. Gratuity = 7012.5 / 0.070833 = ₹99,000.
+
+N: 24
+U: 5
+T: Coding and decoding
+Q: If "Cheater" is coded as "ejgcvgt", how is "Preacher" coded?
+a) rtgcejgt
+b) qsfbdifs
+c) rtgbdjgt
+d) stgbdjgt
+ANS: a
+EXP: Each letter moves two places forward: C to e, h to j, e to g and so on. So P-r-e-a-c-h-e-r becomes r-t-g-c-e-j-g-t. Option b moves each letter only one place.
+
+N: 25
+U: 5
+T: Number series
+Q: What should replace the question mark in the series 7, 10, 19, 46, 127, ?
+a) 202
+b) 192
+c) 173
+d) 370
+ANS: d
+EXP: The differences are 3, 9, 27, 81, so the next is 243 and 127 + 243 = 370.
+
+N: 26
+U: 6
+T: Informal fallacies
+Q: Which fallacy is committed here? "When I called you, you were neither in your class nor in the laboratory. Why are you avoiding me?"
+a) Circular argument
+b) Red herring
+c) Complex question
+d) Slippery slope
+ANS: b
+EXP: A red herring moves attention away from the matter at hand; here the talk jumps from where the listener was to a charge of avoiding the speaker. Check: many logic textbooks would call this a complex question, because "Why are you avoiding me?" takes for granted an unproved claim that the listener is avoiding the speaker.
+
+N: 27
+U: 6
+T: Logical equivalence
+Q: Which of these statements are logically equivalent?
+A. Some animals are birds.
+B. Some animals are not non-birds.
+C. Some non-birds are not non-animals.
+D. Some birds are animals.
+a) B and C only
+b) B, C and D only
+c) A, B and D only
+d) A, B and C only
+ANS: c
+EXP: B is the obverse of A and D is the converse of A, and both operations keep the truth of an I proposition. C says that some non-birds are animals, which is a different claim.
+
+N: 28
+U: 6
+T: Square of opposition
+Q: If the statement "No animals are fishes" is given as false, which of these can be inferred to be true?
+A. All fishes are animals.
+B. Some animals are not fishes.
+C. All animals are fishes.
+D. Some animals are fishes.
+a) B and D only
+b) A, C and D only
+c) C and D only
+d) D only
+ANS: d
+EXP: When an E proposition is false, only its contradictory, the I proposition "Some animals are fishes", must be true. The A and O propositions stay undetermined.
+
+N: 29
+U: 6
+T: Square of opposition
+Q: Which two propositions are contrary to each other?
+A. All fishes are mammals.
+B. Some fishes are mammals.
+C. No fishes are mammals.
+D. Some fishes are not mammals.
+a) B and D only
+b) A and C only
+c) A and D only
+d) B and C only
+ANS: b
+EXP: Contraries are the two universal propositions, A and E: they cannot both be true but can both be false. A with D and B with C are contradictories, and B with D are subcontraries.
+
+N: 30
+U: 6
+T: Nyaya, hetvabhasa
+Q: According to Nyaya, which argument commits the fallacy of anupasamhari (non-exclusive middle term)?
+a) The hill has smoke because it has fire.
+b) Sound is eternal because it is audible.
+c) All things are non-eternal because they are knowable.
+d) Sound is eternal because it is produced.
+ANS: c
+EXP: In anupasamhari the subject covers everything, so no example is left outside it to test the link: "all things" leaves nothing over. Option a has too wide a middle term, option b too narrow a one, and option d has a middle term that proves the opposite.
+
+N: 31
+U: 8
+T: Spreadsheet, IF and cell references
+Q: In this spreadsheet the formula =IF($B2=D$1,$A2,0) is entered in cell D2 and then copied to the whole range D2:F9. How many cells in D2:F9 will contain 0?
+|! Row | A | B | C | D | E | F |
+| 1 | City | State | Population (millions) | Haryana | MP | UP |
+| 2 | Patiala | Panjab | 8.34 | | | |
+| 3 | Sonipat | Haryana | 3.86 | | | |
+| 4 | Noida | UP | 2.71 | | | |
+| 5 | Indore | MP | 2.16 | | | |
+| 6 | Mandi | HP | 1.49 | | | |
+| 7 | Sagar | MP | 1.38 | | | |
+| 8 | Panipat | Haryana | 1.39 | | | |
+| 9 | Gwalior | MP | 1.24 | | | |
+a) 0
+b) 6
+c) 12
+d) 18
+ANS: d
+EXP: The range has 8 rows x 3 columns = 24 cells. A city name appears only where the state matches the column heading: 2 for Haryana, 3 for MP and 1 for UP, so 6 cells. The other 24 - 6 = 18 show 0.
+
+N: 32
+U: 8
+T: Email encryption
+Q: Which statement best describes the encryption of email?
+a) A program that copies itself and spreads by email
+b) Disguising the content of messages to protect sensitive information
+c) Sending many copies of the same email to one address
+d) Changing the email header so that the message seems to come from someone else
+ANS: b
+EXP: Encryption turns the message into a form that only the intended reader can decode. Option a describes a worm, option c email bombing and option d spoofing.
+
+N: 33
+U: 8
+T: Audio file formats
+Q: Two statements are given.
+Statement I: An audio clip stored as an MP3 file takes more memory than the same clip stored as a WAV file.
+Statement II: MP3 files are of better quality than WAV files.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: b
+EXP: MP3 uses lossy compression, so it is much smaller than WAV and loses some sound detail. WAV is normally uncompressed, which makes it larger and of better quality.
+
+N: 34
+U: 8
+T: Web 2.0 and Web 3.0
+Q: Which of these statements are accurate?
+A. Web 2.0 is a simple static website with no user interaction.
+B. Web 2.0 brings people closer together with information using machines.
+C. Web 3.0 brings machines closer together using information.
+a) A only
+b) B only
+c) B and C only
+d) D only
+ANS: c
+EXP: Static, read-only pages belong to Web 1.0, so A is wrong. Web 2.0 is the social, interactive web and Web 3.0 is the semantic web in which machines link data. The paper prints "D only" as the last option although it lists no statement D.
+
+N: 35
+U: 8
+T: Output devices
+Q: Match List I (Output device) with List II (Description).
+|! List I | List II |
+| A. Inkjet printer | I. Flat panel that uses the light-modulating properties of liquid crystals |
+| B. LCD screen | II. Flat panel that uses an array of light-emitting diodes as pixels |
+| C. LED screen | III. Droplets of ink are propelled onto paper |
+| D. Laser printer | IV. Electrically charged powdered ink is transferred to paper |
+a) A-IV, B-I, C-II, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-I, C-III, D-IV
+d) A-III, B-I, C-II, D-IV
+ANS: d
+EXP: Inkjet printers spray liquid ink and laser printers fuse charged toner powder. LCD stands for liquid crystal display and LED for light-emitting diode, which settles the two screens.
+
+N: 36
+U: 9
+T: Air pollution, haze
+Q: Atmospheric haze is caused mainly by
+a) Ultra-fine particulate matter
+b) Oxides of nitrogen and sulphur
+c) Ozone
+d) Carbon dioxide and carbon monoxide
+ANS: a
+EXP: Haze appears when very fine particles suspended in the air scatter and absorb light and so cut visibility. The gases in the other options may help to form particles but do not themselves blur the view in this way.
+
+N: 37
+U: 9
+T: Nanoparticles, pollution clean-up
+Q: Two statements are given.
+Statement I: Metallic and bimetallic particles at the nano scale can efficiently remove PCBs, organochlorine pesticides and halogenated organic solvents.
+Statement II: Such particles cannot reduce heavy metals such as nickel, arsenic or mercury.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Nano-scale iron and bimetallic particles are strong reducing agents with a very large surface area, so they break down chlorinated compounds. They also reduce or hold metal ions such as nickel, arsenic and mercury, so Statement II is wrong.
+
+N: 38
+U: 9
+T: Climate change, sea level
+Q: An assertion and a reason are given.
+Assertion (A): Change in sea level at a coast depends on the sum of global, regional and local factors.
+Reason (R): Therefore a rise in global mean sea level produces a uniform rise everywhere.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: c
+EXP: Ocean currents, winds, gravity and the sinking or rising of land make the change differ from coast to coast. The reason contradicts the assertion, since local factors rule out a uniform rise.
+
+N: 39
+U: 9
+T: Water pollution, oxygen demand
+Q: Oxygen-demanding wastes
+a) Decrease the oxygen level in water
+b) Increase the oxygen level in water
+c) Do not change the oxygen level in water
+d) Increase the temperature of water
+ANS: a
+EXP: Bacteria use up dissolved oxygen as they break down organic waste such as sewage. The demand is measured as biochemical oxygen demand (BOD); a high BOD means less oxygen for fish.
+
+N: 40
+U: 9
+T: Sustainable Development Goals
+Q: Match List I (SDG number) with List II (Goal).
+|! List I | List II |
+| A. SDG 2 | I. Sustainable cities and communities |
+| B. SDG 3 | II. Zero hunger |
+| C. SDG 6 | III. Good health and well-being |
+| D. SDG 11 | IV. Clean water and sanitation |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-II, C-I, D-IV
+c) A-II, B-III, C-IV, D-I
+d) A-II, B-III, C-I, D-IV
+ANS: c
+EXP: SDG 2 is zero hunger, 3 good health, 6 clean water and sanitation, and 11 sustainable cities. There are 17 goals, adopted by the UN in 2015 for the year 2030.
+
+N: 41
+U: 10
+T: SPARC scheme
+Q: What is the full form of SPARC?
+a) Standard for Profession of Assessment and Research Communication
+b) Scheme for Promotion of Academic and Research Collaboration
+c) School for Promotion of Assessment and Right to commitment
+d) Social Protection of Advancement and Relationship Complex
+ANS: b
+EXP: SPARC, launched by the then MHRD in 2018, supports joint research between Indian institutions and leading institutions abroad.
+
+N: 42
+U: 10
+T: NEP 2020, internationalisation
+Q: Under NEP 2020, India will be promoted as a global study destination, helping to restore its role as a
+a) Economic power
+b) Knowledge economy
+c) Vishwa Guru
+d) Shiksha Guru
+ANS: c
+EXP: The policy's section on internationalisation speaks of premium education at affordable cost and of restoring India's role as a Vishwa Guru, a teacher to the world.
+
+N: 43
+U: 10
+T: NEP 2020, vocational education
+Q: What is the full form of NCIVE?
+a) Non-Governmental course for the Initiation of Vocational Enhancement
+b) National Committee for the Integration of Vocational Education
+c) Non-Governmental Council for the Integration of Veterinary Education
+d) National Commission for the Information of Veterinary Education
+ANS: b
+EXP: NEP 2020 proposes the NCIVE, with experts in vocational education and members from ministries and industry, to oversee the joining of vocational with general education.
+
+N: 44
+U: 10
+T: Department of Science and Technology
+Q: In which year did the Government of India set up the Department of Science and Technology?
+a) 1990
+b) 1985
+c) 1978
+d) 1971
+ANS: d
+EXP: The Department of Science and Technology was set up in May 1971 to promote new areas of science and technology and to coordinate work in them.
+
+N: 45
+U: 10
+T: Ancient Indian education
+Q: Which of these texts formed part of the ancient education system of India?
+A. Vedas
+B. Brahmanas
+C. Upanishads
+D. Dharma Sutras
+a) A and C only
+b) B and D only
+c) A, C and D only
+d) A, B, C and D
+ANS: d
+EXP: Vedic learning took in the Vedas, the Brahmanas (ritual prose), the Upanishads (philosophy) and the Dharma Sutras (conduct and law). Choosing only the Vedas and Upanishads leaves out two real parts of the course of study.
+
+P: (Passage summarised in our own words.) From about the age of two, children know their own intentions and begin to see that other people have intentions too. Pre-schoolers who get along well with others can tell an accident from deliberate harm and react calmly. Aggressive children find intentions hard to read and may hit back even after an accident. Judging intentions improves with age. A related skill is perspective-taking, seeing that others may have different feelings and points of view. It develops slowly and becomes quite refined in adults. It supports cooperation, moral growth, less prejudice, the settling of conflicts and helpful behaviour. When children mistreat others, a teacher's coaching in perspective-taking can help, unless the cause is a deeper emotional or behavioural disorder.
+
+N: 46
+U: 3
+T: Passage: perspective-taking
+Q: Children of which of these ages would generally have the best ability to take another person's perspective?
+a) 3 years
+b) 8 years
+c) 13 years
+d) 18 years
+ANS: c
+EXP: The skill grows with age, so among children the oldest does best; the key takes 13 as the oldest age that still counts as childhood. Check: the passage says that the skill goes on developing until adulthood, which points to 18 years.
+
+N: 47
+U: 3
+T: Passage: perspective-taking
+Q: Two statements are given.
+Statement I: Aggressive children can judge the intentions of others with ease.
+Statement II: Different persons may have different points of view.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: d
+EXP: The passage says that aggressive children have trouble reading intentions, so Statement I is wrong. That others may see things differently is the very meaning of perspective-taking.
+
+N: 48
+U: 3
+T: Passage: perspective-taking
+Q: Understanding how others feel is important in
+A. Developing empathy
+B. Reducing prejudice
+C. Conflict resolution
+D. Encouraging selfishness
+E. Enhancing cooperation
+a) A, B, C and D only
+b) A, B, C and E only
+c) B, C, D and E only
+d) A, B, D and E only
+ANS: b
+EXP: The passage links the skill with cooperation, less prejudice, settling conflicts and caring behaviour. Selfishness is the opposite, and every option except b includes it.
+
+N: 49
+U: 3
+T: Passage: perspective-taking
+Q: An assertion and a reason are given.
+Assertion (A): Older pre-schoolers have a better chance of getting along well with their peers than younger pre-schoolers.
+Reason (R): Older pre-schoolers generally understand the intentions of others better.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: The passage says that judging intentions improves with age and that children who can do it get along with others. The reason therefore explains the assertion directly.
+
+N: 50
+U: 3
+T: Passage: perspective-taking
+Q: Two statements are given.
+Statement I: A two-year-old child is likely to understand his own intentions better than those of others.
+Statement II: Coaching a child in perspective-taking is always helpful if the child habitually mistreats others because of some behavioural disorder.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: At two, children know their own intentions and are only starting to notice those of others. Statement II fails on "always": the passage makes an exception where a disorder lies behind the behaviour.

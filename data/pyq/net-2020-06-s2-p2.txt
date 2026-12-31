@@ -1,0 +1,1324 @@
+# id: net-2020-06-s2-p2
+# title: UGC NET English, June 2020, shift 2
+# exam: UGC NET
+# cycle: June 2020
+# short: June 2020 S2
+# paper: 2
+# held: 1 October 2020, second shift
+# sort: 2020.062
+# key: NTA final key, as marked on EnglishFolio (questions 1 to 41) and on two other solved copies that agree with each other (questions 42 to 100).
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2020-shift-2/
+# also: https://payyanurcollege.ac.in/wp-content/uploads/2024/09/JUNE-2020-SHIFT-II.pdf and https://notes.ugcnetenglish.in/question-papers/ugc-net-english-2020-shift-2/
+# complete: yes
+
+N: 1
+U: 2
+T: Metaphysical poets, poems
+Q: Match the poets with their poems.
+| A. John Donne | I. "The Retreat" |
+| B. Andrew Marvell | II. "A Valediction: Of Weeping" |
+| C. George Herbert | III. "The Garden" |
+| D. Henry Vaughan | IV. "The Collar" |
+a) A-IV, B-III, C-II, D-I
+b) A-IV, B-I, C-II, D-III
+c) A-II, B-IV, C-I, D-III
+d) A-II, B-III, C-IV, D-I
+ANS: d
+EXP: Donne wrote four "Valediction" poems, and "Of Weeping" is one of them. "The Collar" is Herbert's poem of revolt and submission, "The Garden" is Marvell's, and "The Retreat" is Vaughan's lament for the lost innocence of childhood.
+
+N: 2
+U: 3
+T: Dostoevsky, The Brothers Karamazov
+Q: In *The Brothers Karamazov*, how does Christ respond to the Grand Inquisitor?
+a) He kneels before the Grand Inquisitor
+b) He kisses the Grand Inquisitor on the lips
+c) He begins to weep in remorse
+d) He says "Mea culpa, mea culpa, mea maxima culpa"
+ANS: b
+EXP: In Ivan's prose poem Christ stays silent through the whole accusation and answers only with a kiss. Alyosha later answers Ivan in the same way.
+
+N: 3
+U: 5
+T: Phatic communication
+Q: The sentence "Nice day again, isn't it?" is an example of:
+a) Code-switching
+b) Multiple negation
+c) Phatic communication
+d) Nominalization
+ANS: c
+EXP: Small talk about the weather keeps up social contact and gives no real information. Malinowski called this phatic communion, and Jakobson later made the phatic function one of his six functions of language.
+
+N: 4
+U: 6
+T: Education Commission 1964-66
+Q: Which body drew a distinction between the teaching of English as a skill and the teaching of English literature?
+a) University Education Commission, 1948-49
+b) Secondary Education Commission, 1952-53
+c) Indian Universities Commission, 1902
+d) Education Commission, 1964-66
+ANS: d
+EXP: The Education Commission of 1964-66, chaired by D. S. Kothari, treated English mainly as a library language and wanted it taught as a language skill, separately from literature.
+
+N: 5
+U: 9
+T: Derrida, deconstruction
+Q: A deconstructive reading of a text shows that:
+A. a text is always read in context
+B. there is nothing except the text
+C. a text may betray itself
+D. a text may possess an ascertainable meaning
+E. meaning is endlessly postponed
+Choose the correct combination.
+a) A, B and C only
+b) C, D and E only
+c) B, C and E only
+d) B, C and D only
+ANS: c
+EXP: B echoes Derrida's "there is nothing outside the text", C is the way a text undoes its own claims, and E is différance, the endless deferral of meaning. D is the very idea deconstruction disputes.
+
+N: 6
+U: 10
+T: Research, nature of
+Q: Assertion (A): No piece of research will be the first of its kind.
+Reason (R): The reliability of progress in knowledge depends on the honesty of researchers.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: b
+EXP: Research always builds on earlier work, and knowledge can be trusted only if researchers are honest. Both statements hold, but honesty is not the reason why no research is wholly new.
+
+N: 7
+U: 10
+T: Research libraries in India
+Q: Match the institutions with their locations.
+| A. Bhandarkar Oriental Research Institute | I. Shimla |
+| B. Indian Institute of Advanced Study | II. New Delhi |
+| C. National Library of India | III. Kolkata |
+| D. Nehru Memorial Museum and Library | IV. Pune |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-I, C-III, D-II
+d) A-I, B-IV, C-III, D-II
+ANS: c
+EXP: The Bhandarkar Institute (critical edition of the *Mahabharata*) is in Pune, the Indian Institute of Advanced Study is in the old Viceregal Lodge at Shimla, and the National Library is in Kolkata. The Nehru Memorial at Teen Murti, New Delhi, is now called the Prime Ministers' Museum and Library.
+
+N: 8
+U: 4
+T: Ackroyd, non-fiction
+Q: Which two of these are non-fictional works by Peter Ackroyd?
+A. *Escape from Earth*
+B. *The Great Fire of London*
+C. *The English Ghost*
+D. *English Music*
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: b
+EXP: *Escape from Earth* is a book on space travel for young readers and *The English Ghost* collects reported sightings. *The Great Fire of London* sounds like history, but it is Ackroyd's first novel (1982), and *English Music* is also a novel.
+
+N: 9
+U: 2
+T: Milton, Paradise Lost
+Q: Whose model did Milton follow when he recast the ten-book *Paradise Lost* of 1667 into twelve books in 1674?
+a) Lucan
+b) Ovid
+c) Virgil
+d) Homer
+ANS: c
+EXP: Virgil's *Aeneid* has twelve books, so the twelve-book form marks *Paradise Lost* as a Virgilian epic. Homer's epics have twenty-four books each, and Lucan's *Pharsalia* has ten.
+
+N: 10
+U: 2
+T: Heaney, bog poems
+Q: Which two of these poems by Seamus Heaney belong to his "bog poems"?
+A. "Personal Helicon"
+B. "Punishment"
+C. "The Early Purges"
+D. "The Tollund Man"
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: d
+EXP: The bog poems respond to Iron Age bodies preserved in peat, which Heaney met in P. V. Glob's *The Bog People*. "Personal Helicon" and "The Early Purges" are childhood poems from *Death of a Naturalist* (1966).
+
+N: 11
+U: 8
+T: Sidney, An Apology for Poetry
+Q: Who answers Plato's charge that poets are liars by arguing that the poet "nothing affirms, and therefore never lieth"?
+a) John Dryden
+b) Philip Sidney
+c) George Puttenham
+d) Richard Hooker
+ANS: b
+EXP: Sidney says this in *An Apology for Poetry* (published 1595): the poet never claims that his story is literal fact, so he cannot lie. Puttenham's *The Arte of English Poesie* (1589) is mainly a handbook of verse and rhetoric.
+
+N: 12
+U: 1
+T: Shakespeare, quartos and folio
+Q: Which statement about the printing of Shakespeare's works is correct?
+a) The Folio appeared in the sixteenth century and the quartos in the seventeenth
+b) The quartos appeared during his lifetime and the Folio after his death
+c) The Folio appeared during his lifetime and the quartos after his death
+d) The quartos contain works written in 1594-1599 and the Folio works written in 1608-1613
+ANS: b
+EXP: About half the plays came out singly in quarto while Shakespeare was alive. The First Folio was put together by John Heminges and Henry Condell in 1623, seven years after he died.
+
+N: 13
+U: 9
+T: Journals of theory
+Q: Which of these journals deals with the analysis of theoretical concepts only?
+a) *Granta*
+b) *Mānoa*
+c) *boundary 2*
+d) *Arethusa*
+ANS: c
+EXP: *boundary 2* began in 1972 as a journal of postmodern literature and became known for theory. *Granta* prints new writing, *Mānoa* the literature of Asia and the Pacific, and *Arethusa* classical studies.
+
+N: 14
+U: 3
+T: Kipling, "Wireless"
+Q: In which short story does the narrator watch a consumptive young man, Mr. Shaynor, recreate "The Eve of St. Agnes" while in a trance?
+a) E. M. Forster, "The Eternal Moment"
+b) Rudyard Kipling, "Wireless"
+c) Somerset Maugham, "The Creative Impulse"
+d) Aldous Huxley, "The Bookshop"
+ANS: b
+EXP: In Kipling's story an early radio experiment goes on in one room while in the next Shaynor, a chemist's assistant with tuberculosis like Keats, seems to pick up Keats's lines. The title covers both kinds of message.
+
+N: 15
+U: 4
+T: Autobiographies and memoirs
+Q: Match the authors with their autobiographies or memoirs.
+| A. Pablo Neruda | I. *Under My Skin* |
+| B. Graham Greene | II. *Speak, Memory* |
+| C. Doris Lessing | III. *Memoirs* |
+| D. Vladimir Nabokov | IV. *A Sort of Life* |
+a) A-IV, B-III, C-I, D-II
+b) A-II, B-IV, C-III, D-I
+c) A-III, B-IV, C-II, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: *Under My Skin* (1994) is the first volume of Lessing's autobiography, *A Sort of Life* (1971) is Greene's, and *Speak, Memory* is Nabokov's account of his Russian childhood. Neruda's *Memoirs* came out after his death.
+
+N: 16
+U: 5
+T: English usage books
+Q: Arrange these in chronological order of publication:
+A. *Modern English Usage*
+B. *A Proposal for Correcting, Improving and Ascertaining the English Tongue* (printed in the paper as *Proposals for Perfecting the English Language*)
+C. *Usage and Abusage*
+D. *An American Dictionary of the English Language*
+a) D, B, C, A
+b) B, C, D, A
+c) B, D, A, C
+d) D, C, A, B
+ANS: c
+EXP: Swift's proposal is of 1712, Noah Webster's dictionary of 1828, H. W. Fowler's *Modern English Usage* of 1926, and Eric Partridge's *Usage and Abusage* of 1942.
+
+N: 17
+U: 8
+T: Classical critics
+Q: Which classical writer called the "poetasters" "the rhyming friends"?
+a) Lucan
+b) Horace
+c) Pindar
+d) Plato
+ANS: x
+EXP: NTA dropped this question and gave the marks to everyone. No standard source fixes the phrase on any of these writers, and "poetaster" itself is a Renaissance word, later used by Ben Jonson as the title of a play.
+
+N: 18
+U: 9
+T: Anzaldúa and Moraga
+Q: Which two people edited *This Bridge Called My Back: Writings by Radical Women of Color*?
+A. Audre Lorde
+B. Barbara Smith
+C. Gloria Anzaldúa
+D. Cherríe Moraga
+a) A and B only
+b) C and D only
+c) A and C only
+d) B and D only
+ANS: b
+EXP: The Chicana writers Cherríe Moraga and Gloria Anzaldúa edited this 1981 anthology. Lorde and Smith are contributors, which makes them tempting.
+
+N: 19
+U: 2
+T: Browning, "Caliban upon Setebos"
+Q: In Browning's "Caliban upon Setebos", what does "Setebos" refer to?
+a) The original name of Sycorax, Caliban's mother
+b) The brutal god in whom Caliban believes
+c) The name of the island where Caliban lives
+d) The monster whom Caliban fears
+ANS: b
+EXP: Setebos is the god of Caliban and his mother, named in *The Tempest*. In Browning's monologue Caliban imagines this god in his own image, as spiteful and arbitrary, which mocks natural theology.
+
+N: 20
+U: 5
+T: Linguists and their works
+Q: Match the authors with their works.
+| A. Ferdinand de Saussure | I. "Two Aspects of Language and Two Types of Aphasic Disturbances" |
+| B. Edward Sapir | II. *Of Grammatology* |
+| C. Jacques Derrida | III. *A Course in General Linguistics* |
+| D. Roman Jakobson | IV. *Language* |
+a) A-III, B-II, C-I, D-IV
+b) A-II, B-I, C-III, D-IV
+c) A-III, B-IV, C-II, D-I
+d) A-IV, B-I, C-III, D-II
+ANS: c
+EXP: Jakobson's essay on aphasia (1956) gives the metaphor and metonymy poles. Sapir's *Language* is of 1921; Bloomfield also wrote a book called *Language* (1933), but he is not in this list.
+
+N: 21
+U: 4
+T: Ezekiel, "Naipaul's India and Mine"
+Q: Who wrote "Naipaul's India and Mine" (dated 1984 in the paper) as a reply to V. S. Naipaul's *An Area of Darkness*?
+a) A. K. Ramanujan
+b) Nissim Ezekiel
+c) Nayantara Sahgal
+d) Mahesh Dattani
+ANS: b
+EXP: Ezekiel's essay objects to Naipaul's detached and disgusted view of India and speaks as someone who has chosen to belong there. It is his best known piece of prose.
+
+N: 22
+U: 2
+T: Spenser, The Faerie Queene
+Q: Which statement about Spenser's *The Faerie Queene* is true?
+a) A letter to Sir Walter Raleigh was prefixed to the 1590 edition
+b) A letter to Sir Walter Raleigh was appended to the 1590 edition
+c) A letter to Sir Walter Raleigh was prefixed to the 1596 edition
+d) A letter to Sir Walter Raleigh was appended to the 1596 edition
+ANS: b
+EXP: The letter explaining the poem as "a continued allegory, or dark conceit" stood at the end of the 1590 volume, which held Books I to III. Modern editions often print it at the front, which is why the first option tempts.
+
+N: 23
+U: 4
+T: Emerson, "Self-Reliance"
+Q: In "Self-Reliance", which two does Emerson call "the Chancellors of God"?
+A. Truth
+B. Cause
+C. Spirit
+D. Effect
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: d
+EXP: Near the end of the essay Emerson tells the reader to leave winnings to Fortune and "deal with Cause and Effect, the chancellors of God". The point is to trust lawful consequence, not luck.
+
+N: 24
+U: 8
+T: Critical essays, dates
+Q: Arrange these in chronological order of publication:
+A. "Preface to *Lyrical Ballads*"
+B. *A Defence of Rhyme*
+C. "Life of Cowley"
+D. "The Frontiers of Criticism"
+a) A, C, B, D
+b) B, A, C, D
+c) B, C, A, D
+d) C, A, D, B
+ANS: c
+EXP: Samuel Daniel's *A Defence of Rhyme* is of 1603, Johnson's "Life of Cowley" of 1779, Wordsworth's Preface of 1800, and T. S. Eliot's "The Frontiers of Criticism" of 1956.
+
+N: 25
+U: 7
+T: Frankfurt School, culture industry
+Q: Which statement best captures the Frankfurt School's view of mass culture?
+a) The culture industries still give mass audiences the capacity to question and transform
+b) The culture industries engender passivity and conformity among mass audiences
+c) Power and culture are two distinct modes of social articulation, separate from each other
+d) The analysis of culture should be divorced from politics and power relations
+ANS: b
+EXP: Adorno and Horkheimer, in *Dialectic of Enlightenment*, argue that standardised entertainment makes people passive. The active audience of the first option is closer to later British cultural studies.
+
+N: 26
+U: 4
+T: English prose, chronology
+Q: Arrange these in chronological order of publication:
+A. *Past and Present*
+B. *Leviathan*
+C. *Unto This Last*
+D. *The Life of Samuel Johnson*
+a) B, D, A, C
+b) C, D, A, B
+c) B, A, D, C
+d) C, A, D, B
+ANS: a
+EXP: Hobbes's *Leviathan* came out in 1651, Boswell's *Life* in 1791, Carlyle's *Past and Present* in 1843, and Ruskin's *Unto This Last* in 1860 in the *Cornhill Magazine*.
+
+N: 27
+U: 5
+T: English studies, aims
+Q: Assertion (A): English today is not only the language we teach but also the subject that enables its learners to become subtle and tough-minded readers.
+Reason (R): Students are encouraged to think about and analyse the historical and ontological status of the texts they read.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Asking where a text comes from and what kind of thing it is trains close and critical reading, so the reason explains how the subject makes tough-minded readers.
+
+N: 28
+U: 8
+T: Pound, "A Retrospect"
+Q: In which essay does Ezra Pound define an Image as "that which presents an intellectual and emotional complex in an instant of time"?
+a) "A Retrospect"
+b) "The Tradition"
+c) "The Renaissance"
+d) "How to Read"
+ANS: a
+EXP: The definition first appeared in "A Few Don'ts by an Imagiste" (*Poetry*, 1913), which Pound reprinted inside "A Retrospect" (1918). "How to Read" is his later essay on how poetry charges language.
+
+N: 29
+U: 2
+T: Ode, Horatian
+Q: Which two of these poems are odes in the Horatian manner?
+A. Ben Jonson, "To the Immortal Memory and Friendship of that Noble Pair, Sir Lucius Cary and Sir H. Morison"
+B. Andrew Marvell, "Upon Cromwell's Return from Ireland"
+C. Alexander Pope, "Ode on Solitude"
+D. Alfred Tennyson, "Ode on the Death of the Duke of Wellington"
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: b
+EXP: Horatian odes are calm, regular and reflective; Marvell's full title is "An Horatian Ode upon Cromwell's Return from Ireland". Jonson's poem copies the strophe, antistrophe and epode of Pindar, and Tennyson's ode is irregular.
+
+N: 30
+U: 3
+T: Galsworthy, The Forsyte Saga
+Q: Which two are the interludes in John Galsworthy's *The Forsyte Saga* (1922)?
+A. *To Let*
+B. *Indian Summer of a Forsyte*
+C. *Awakening*
+D. *In Chancery*
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: c
+EXP: The saga is three novels, *The Man of Property*, *In Chancery* and *To Let*, joined by two short interludes, *Indian Summer of a Forsyte* and *Awakening*.
+
+N: 31
+U: 7
+T: Culture and globalisation
+Q: Statement I: Cultures and cultural meanings are the same the world over.
+Statement II: It is impossible to divide the world into exclusive cultural blocs.
+a) Both statements are true
+b) Both statements are false
+c) Statement I is correct, but Statement II is false
+d) Statement I is incorrect, but Statement II is true
+ANS: d
+EXP: Meanings differ from place to place, so I is false. Cultures also mix and overlap, so sealed blocs do not exist and II is true.
+
+N: 32
+U: 3
+T: Auster, The New York Trilogy
+Q: Which two novels are part of Paul Auster's *The New York Trilogy*?
+A. *The Book of Illusions*
+B. *Ghosts*
+C. *The Locked Room*
+D. *Winter Journal*
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: c
+EXP: The trilogy is *City of Glass*, *Ghosts* and *The Locked Room*, three detective stories that turn into puzzles about identity. *Winter Journal* is a memoir, and *The Book of Illusions* is a separate novel of 2002.
+
+N: 33
+U: 9
+T: Bakhtin, "Discourse in the Novel"
+Q: Which theorist defines the novel as "a phenomenon multiform in style and variform in speech and voice"?
+a) E. M. Forster
+b) Henry James
+c) Mikhail Bakhtin
+d) Eric Auerbach
+ANS: c
+EXP: The phrase is from "Discourse in the Novel", where Bakhtin explains heteroglossia: a novel brings many social voices together. The essay is in *The Dialogic Imagination*.
+
+N: 34
+U: 1
+T: Shaw, The Dark Lady of the Sonnets
+Q: Who wrote the short play *The Dark Lady of the Sonnets*?
+a) Ben Jonson
+b) George Bernard Shaw
+c) Oscar Wilde
+d) Oliver Goldsmith
+ANS: b
+EXP: Shaw wrote it in 1910 to support the campaign for a national theatre; in it Shakespeare asks Queen Elizabeth to found one. Wilde's tempting title is *The Portrait of Mr. W. H.*, a story about the sonnets.
+
+N: 35
+U: 8
+T: T. S. Eliot, "Tradition and the Individual Talent"
+Q: Which two plays are mentioned in T. S. Eliot's "Tradition and the Individual Talent"?
+A. *Agamemnon*
+B. *Antigone*
+C. *Othello*
+D. *Doctor Faustus*
+a) A and D only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: b
+EXP: To show that art's emotion is not life's emotion, Eliot sets the murder of Agamemnon and the agony of Othello beside episodes from Dante. What counts is the intensity of the artistic process.
+
+N: 36
+U: 3
+T: Defoe, historical narratives
+Q: Which two of these are Daniel Defoe's historical narratives?
+A. *The History of the Rebellion*
+B. *Meditation upon a Broomstick*
+C. *A Journal of the Plague Year*
+D. *Memoirs of a Cavalier*
+a) A and B only
+b) B and C only
+c) B and D only
+d) C and D only
+ANS: d
+EXP: *Memoirs of a Cavalier* (1720) and *A Journal of the Plague Year* (1722) are fiction dressed as eyewitness history. *The History of the Rebellion* is by Clarendon, and the *Meditation* is a parody by Swift.
+
+N: 37
+U: 7
+T: Cultural studies, key essays
+Q: Which two essays have been especially productive in Cultural Studies?
+A. Laura Mulvey, "Visual Pleasure and Narrative Cinema"
+B. Viktor Shklovsky, "Art as Technique"
+C. Sigmund Freud, "The Uncanny"
+D. Stuart Hall, "Encoding/Decoding"
+a) A and B only
+b) B and C only
+c) A and D only
+d) A and C only
+ANS: c
+EXP: Mulvey (1975) gave film and media studies the male gaze, and Hall (1973) gave them the model of dominant, negotiated and oppositional readings. Shklovsky belongs to Russian Formalism and Freud to psychoanalysis.
+
+N: 38
+U: 5
+T: Linguistic concepts and theorists
+Q: Match the paired concepts with the theorists.
+| A. Competence/Performance | I. Noam Chomsky |
+| B. Signifier/Signified | II. Roman Jakobson |
+| C. Metaphor/Metonymy | III. Louis Hjelmslev |
+| D. Content/Expression | IV. Ferdinand de Saussure |
+a) A-III, B-II, C-I, D-IV
+b) A-II, B-III, C-I, D-IV
+c) A-III, B-IV, C-II, D-I
+d) A-I, B-IV, C-II, D-III
+ANS: d
+EXP: Hjelmslev, founder of glossematics, recast Saussure's sign as an expression plane and a content plane. Chomsky's pair is close to Saussure's langue and parole, not to signifier and signified.
+
+N: 39
+U: 4
+T: Woolf, autobiographical essays
+Q: Which two belong to Virginia Woolf's autobiographical essays?
+A. "A Will to Word It"
+B. "A Sketch of the Past"
+C. "A Faint Hue of the Past"
+D. "Am I a Snob?"
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: d
+EXP: Both essays are in *Moments of Being*, published after her death in 1976. "A Sketch of the Past" explains her idea of "moments of being"; the other two titles are made up.
+
+N: 40
+U: 8
+T: Johnson, metaphysical poets
+Q: Which two are Samuel Johnson's statements about the metaphysical poets?
+A. They were singular in their thoughts
+B. They were careful in their diction
+C. They effected a combination of dissimilar images
+D. They avoided occult resemblances
+a) B and C only
+b) C and D only
+c) A and B only
+d) A and C only
+ANS: d
+EXP: In the "Life of Cowley" Johnson says they wanted to be singular in thought and were careless of diction. He calls their wit "a combination of dissimilar images, or discovery of occult resemblances", so B and D say the opposite of his view.
+
+N: 41
+U: 10
+T: Bibliography, reference sources
+Q: Which two reference sources are particularly useful to a literary researcher preparing a working bibliography?
+A. MLA International Bibliography
+B. *New Princeton Encyclopedia of Poetry and Poetics*
+C. Library of Congress Catalogue
+D. *Reader's Guide to Periodical Literature*
+a) A and B only
+b) B and C only
+c) A and D only
+d) C and D only
+ANS: c
+EXP: The MLA bibliography and the *Reader's Guide* both index articles, which a library catalogue does not list one by one. An encyclopedia explains terms and is not a finding tool.
+
+N: 42
+U: 1
+T: Osborne, plays
+Q: Which two plays were written by John Osborne?
+A. *Look Back in Anger*
+B. *Loot*
+C. *Funeral Games*
+D. *Déjàvu*
+a) A and B only
+b) A and C only
+c) A and D only
+d) B and C only
+ANS: c
+EXP: *Déjàvu* (staged in 1992) brings back Jimmy Porter, the hero of *Look Back in Anger* (1956). *Loot* and *Funeral Games* are black comedies by Joe Orton.
+
+N: 43
+U: 7
+T: Hall, "Encoding/Decoding"
+Q: Which sequence gives the stages of communication in Stuart Hall's "Encoding, Decoding"?
+a) Production, transference, circulation, contact, reproduction
+b) Production, circulation, realization, consumption, reproduction
+c) Production, circulation, distribution, consumption, reproduction
+d) Production, dissemination, transference, consumption, reproduction
+ANS: c
+EXP: Hall replaces the simple line of sender, message and receiver with a circuit taken from Marx's account of commodity production. Each stage is linked to the others but has its own conditions.
+
+N: 44
+U: 1
+T: Beckett, Waiting for Godot
+Q: What does Lucky's suitcase contain in Act II of *Waiting for Godot*?
+a) Books
+b) Pozzo's clothing
+c) Sand
+d) Tiny skulls
+ANS: c
+EXP: When Vladimir asks what is in the bag, the blind Pozzo answers "Sand". Lucky's burden is therefore useless weight, which suits the play's picture of pointless toil.
+
+N: 45
+U: 10
+T: Inductive method
+Q: The inductive method differs from the deductive method in drawing its conclusion from:
+a) Verification
+b) Particular instances
+c) Applications
+d) General truths
+ANS: b
+EXP: Induction moves from particular cases to a general rule, and deduction moves from a general truth to a particular case. The last option describes deduction.
+
+N: 46
+U: 4
+T: Indian autobiographies, chronology
+Q: Arrange these in chronological order of publication:
+A. *The Autobiography of an Unknown Indian*
+B. *My Experiments with Truth*
+C. *Prison and Chocolate Cake*
+D. *My Story*
+a) D, A, C, B
+b) C, B, A, D
+c) B, A, C, D
+d) B, C, A, D
+ANS: c
+EXP: Gandhi's book came out in 1927-29, Nirad C. Chaudhuri's in 1951, Nayantara Sahgal's in 1954, and Kamala Das's *My Story* in the 1970s.
+
+N: 47
+U: 9
+T: Barthes, writerly text
+Q: Which two features apply to Roland Barthes's idea of a "writerly text"?
+A. The reader accepts its meaning with little effort
+B. It focuses attention on what is written
+C. It makes the reader a producer
+D. It tends to be self-conscious
+a) A and B only
+b) B and C only
+c) A and C only
+d) C and D only
+ANS: d
+EXP: In *S/Z* (1970) Barthes says the writerly (*scriptible*) text turns the reader from a consumer into a producer of meaning. A and B describe the readerly (*lisible*) text, which hides how it is made.
+
+N: 48
+U: 5
+T: Loan words, Czech
+Q: Which two of these words were borrowed into English from Czech?
+A. Pistol
+B. Robot
+C. Sauna
+D. Coach
+a) A and B only
+b) A and C only
+c) B and C only
+d) A and D only
+ANS: a
+EXP: "Robot" comes from Karel Čapek's play *R.U.R.*, and "pistol" is usually traced through German to Czech *píšťala*, a pipe. "Sauna" is Finnish and "coach" comes from the Hungarian town of Kocs.
+
+N: 49
+U: 1
+T: English drama, chronology
+Q: Arrange these plays in chronological order:
+A. *The Tempest*
+B. *All for Love*
+C. *Volpone*
+D. *The School for Scandal*
+a) A, C, B, D
+b) C, A, B, D
+c) C, B, A, D
+d) A, D, B, C
+ANS: b
+EXP: Jonson's *Volpone* was acted about 1606, *The Tempest* in 1611, Dryden's *All for Love* in 1677, and Sheridan's *The School for Scandal* in 1777. The tempting slip is to put Shakespeare before Jonson.
+
+N: 50
+U: 9
+T: Feminist journals
+Q: Which two periodicals are devoted to feminist theoretical discussion?
+A. *Spectrum*
+B. *Signs*
+C. *Chrysalis*
+D. *Transition*
+a) B and C only
+b) A and C only
+c) B and D only
+d) A and D only
+ANS: a
+EXP: *Signs: Journal of Women in Culture and Society* began in 1975 and *Chrysalis* was a feminist magazine of the late 1970s. *Transition* is a journal of African and Black culture founded in Kampala.
+
+N: 51
+U: 8
+T: Plato, theory of forms
+Q: What are the two broad divisions of reality in Plato's theory?
+a) Visible and assumable
+b) Intelligible and opinable
+c) Visible and intelligible
+d) Intelligible and shadows
+ANS: c
+EXP: In the *Republic* Plato divides reality into the visible world known by the senses and the intelligible world of Forms known by reason. Shadows and opinion belong to the lower, visible part of his divided line.
+
+N: 52
+U: 6
+T: English in India, key books
+Q: Match the texts with their authors.
+| A. *After Amnesia* | I. Gauri Viswanathan |
+| B. *The Indianization of English* | II. Harish Trivedi |
+| C. *Masks of Conquest* | III. G. N. Devy |
+| D. *Colonial Transactions* | IV. B. B. Kachru |
+a) A-IV, B-III, C-I, D-II
+b) A-II, B-IV, C-I, D-III
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-I, C-IV, D-II
+ANS: c
+EXP: *Masks of Conquest* (1989) shows how English literary study served British rule in India. Devy's *After Amnesia* is about the loss of memory of the Indian critical traditions, and Kachru's book studies Indian English as a variety in its own right.
+
+N: 53
+U: 3
+T: Dickens, characters
+Q: Match the novels with their characters.
+| A. *Barnaby Rudge* | I. Miss La Creevy |
+| B. *Little Dorrit* | II. Miss Dolly |
+| C. *Nicholas Nickleby* | III. Mrs. Boffin |
+| D. *Our Mutual Friend* | IV. Mrs. Flintwinch |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-II, C-IV, D-I
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-I, C-III, D-II
+ANS: c
+EXP: Dolly Varden is the locksmith's daughter in *Barnaby Rudge*, Mrs. Flintwinch (Affery) is the servant in Mrs. Clennam's house, Miss La Creevy paints miniatures, and the Boffins inherit the dust heaps in *Our Mutual Friend*.
+
+N: 54
+U: 5
+T: Gowers, The Complete Plain Words
+Q: Who is the author of *The Complete Plain Words*?
+a) Samuel Johnson
+b) Daniel Jones
+c) Ernest Gowers
+d) Michael Everson
+ANS: c
+EXP: Sir Ernest Gowers wrote it in 1954 to help civil servants write clear English, joining two earlier booklets. Daniel Jones is the phonetician known for the *English Pronouncing Dictionary*.
+
+N: 55
+U: 1
+T: Pinter, The Birthday Party
+Q: In Harold Pinter's *The Birthday Party*, who suggests having a birthday party?
+a) Meg
+b) Goldberg
+c) Lulu
+d) McCann
+ANS: b
+EXP: Meg tells the visitors that it is Stanley's birthday, but Goldberg is the one who says he must have a party. Meg is therefore the tempting wrong answer.
+
+N: 56
+U: 1
+T: Sophocles, Tiresias
+Q: In which two plays does the blind seer Tiresias appear?
+A. *Oedipus the King*
+B. *Agamemnon*
+C. *Antigone*
+D. *Oedipus at Colonus*
+a) A and B only
+b) A and C only
+c) B and C only
+d) C and D only
+ANS: b
+EXP: Tiresias tells Oedipus the truth about himself in *Oedipus the King* and warns Creon in *Antigone*. The prophet in *Agamemnon* is Cassandra.
+
+N: 57
+U: 8
+T: Defences of poetry
+Q: Which two poets defended poetry against Plato's attack on it?
+A. John Dryden
+B. P. B. Shelley
+C. T. S. Eliot
+D. Philip Sidney
+a) B and D only
+b) A and B only
+c) B and C only
+d) C and A only
+ANS: a
+EXP: Sidney's *An Apology for Poetry* and Shelley's *A Defence of Poetry* both answer Plato. Dryden's *Essay of Dramatic Poesy* defends English drama, not poetry against Plato.
+
+N: 58
+U: 8
+T: Critics and their essays
+Q: Match the critics with their essays.
+| A. L. C. Knights | I. "The Study of Poetry" |
+| B. Lionel Trilling | II. "Restoration Comedy: The Reality and the Myth" |
+| C. Matthew Arnold | III. "Poetry for Poetry's Sake" |
+| D. A. C. Bradley | IV. "The Sense of the Past" |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-I, C-II, D-III
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-III, C-I, D-II
+ANS: c
+EXP: Knights attacked Restoration comedy as trivial and dull. "The Sense of the Past" is in Trilling's *The Liberal Imagination*, "The Study of Poetry" (1880) has Arnold's touchstone method, and "Poetry for Poetry's Sake" was Bradley's Oxford lecture of 1901.
+
+N: 59
+U: 3
+T: Charlotte Brontë, Jane Eyre
+Q: To which boarding school does Mrs. Reed send Jane Eyre?
+a) Lowood
+b) Hailsham
+c) Abbey Mount
+d) Greyfriars
+ANS: a
+EXP: Lowood, run by the harsh Mr. Brocklehurst, is where Jane meets Helen Burns and Miss Temple. Hailsham is the school in Kazuo Ishiguro's *Never Let Me Go*.
+
+N: 60
+U: 3
+T: Novels set in India, chronology
+Q: Arrange these novels in chronological order of publication:
+A. *The White Tiger*
+B. *A Tiger for Malgudi*
+C. *A Suitable Boy*
+D. *Heat and Dust*
+a) D, B, C, A
+b) B, D, C, A
+c) B, C, A, D
+d) B, C, D, A
+ANS: a
+EXP: Ruth Prawer Jhabvala's *Heat and Dust* is of 1975, R. K. Narayan's *A Tiger for Malgudi* of 1983, Vikram Seth's *A Suitable Boy* of 1993, and Aravind Adiga's *The White Tiger* of 2008. The first and last won the Booker Prize.
+
+N: 61
+U: 10
+T: MLA, 8th edition
+Q: Which detail was dropped from book entries in the 8th edition of the *MLA Handbook*?
+a) Year of publication
+b) Place of publication
+c) Name of the publisher
+d) Subtitle
+ANS: b
+EXP: From the 8th edition (2016) the city of publication is normally left out, though it may be given when it helps, as with very old books. Publisher and year are still required.
+
+N: 62
+U: 1
+T: Congreve, The Way of the World
+Q: In which act of William Congreve's *The Way of the World* does the Proviso scene between Mirabell and Millamant take place?
+a) Act I
+b) Act II
+c) Act III
+d) Act IV
+ANS: d
+EXP: In Act IV the lovers bargain over the terms of their marriage, and Millamant agrees that she may "by degrees dwindle into a wife". It is the most famous scene in Restoration comedy.
+
+N: 63
+U: 7
+T: Benedict Anderson, nationalism
+Q: Who drew attention to the role of print languages in enabling the rise and spread of nationalism?
+a) Ernest Gellner
+b) Charles Jencks
+c) Benedict Anderson
+d) Fredric Jameson
+ANS: c
+EXP: In *Imagined Communities* (1983) Anderson argues that print capitalism let people who never met imagine themselves as one nation. Gellner also wrote on nationalism, but he stressed industrial society and mass education.
+
+N: 64
+U: 5
+T: Hockett, displacement
+Q: Which term describes the property of language that lets us refer to things and events not present in the immediate environment?
+a) Arbitrariness
+b) Displacement
+c) Productivity
+d) Discreteness
+ANS: b
+EXP: Displacement is one of Charles Hockett's design features of language. Productivity is the power to make endless new sentences, and arbitrariness is the lack of a natural link between word and thing.
+
+N: 65
+U: 5
+T: Jakobson, metaphor and metonymy
+Q: Which statement on metaphor and metonymy did Roman Jakobson make?
+a) Metaphor is alien to the contiguity disorder and metonymy to the similarity disorder
+b) Metaphor is alien to the similarity disorder and metonymy to the contiguity disorder
+c) Metaphor is alien to both disorders and metonymy is common to both
+d) Metaphor is common to both disorders and metonymy is alien to both
+ANS: b
+EXP: Metaphor works by similarity, so a patient with a similarity disorder loses it; metonymy works by contiguity, so a contiguity disorder destroys that. The paper prints "continuity" where Jakobson wrote "contiguity".
+
+N: 66
+U: 5
+T: Tannen, genderlect
+Q: Who coined the term "genderlect"?
+a) Lydia Callis
+b) Kate Burridge
+c) Deborah Tannen
+d) Mary Haas
+ANS: c
+EXP: Deborah Tannen's *You Just Don't Understand* (1990) treats talk between men and women as cross-cultural communication and made the word familiar. Check: some linguists were using the word in the 1970s, so Tannen is better described as the one who popularised it.
+
+N: 67
+U: 8
+T: Bacon, division of poetry
+Q: How does Francis Bacon divide poetry in *The Advancement of Learning*?
+a) Philosophical, religious, imaginative
+b) Epic, dramatic, lyrical
+c) Narrative, representative, allusive
+d) Odes, sonnets, eclogues
+ANS: c
+EXP: For Bacon narrative poetry imitates history, representative poetry is drama, and allusive (or parabolical) poetry tells a story to carry a hidden meaning. The epic, dramatic and lyric division is the one we know from later criticism.
+
+N: 68
+U: 10
+T: Empirical research, stages
+Q: What is the correct sequence of stages in empirical research?
+A. Data collection
+B. Hypothesis
+C. Validation
+D. Findings
+E. Analysis
+a) A, E, D, B, C
+b) B, A, E, C, D
+c) B, C, A, D, E
+d) A, C, B, E, D
+ANS: b
+EXP: The researcher frames a hypothesis, collects data, analyses it, validates the result and then states the findings. Any order that puts validation before analysis breaks the logic.
+
+N: 69
+U: 1
+T: Marlowe, Doctor Faustus
+Q: Which characters instruct Faustus in the dark arts?
+a) Robin and Rafe
+b) Cornelius and Valdes
+c) Wagner and Bruno
+d) Old Man and Evil Angel
+ANS: b
+EXP: Faustus calls his friends Valdes and Cornelius to teach him magic in the opening scenes. Robin and Rafe are the clowns who only play with a stolen conjuring book.
+
+N: 70
+U: 5
+T: Loan words, sources
+Q: Match the words with their source languages.
+| A. caste | I. Norse |
+| B. beef | II. German |
+| C. blunder | III. Portuguese |
+| D. flak | IV. French |
+a) A-III, B-I, C-IV, D-II
+b) A-II, B-IV, C-III, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: c
+EXP: "Caste" is from Portuguese *casta* (race, breed), "beef" from Old French, and "blunder" probably from Norse. "Flak" is a German abbreviation of *Fliegerabwehrkanone*, an anti-aircraft gun.
+
+N: 71
+U: 3
+T: Joyce Cary, first trilogy
+Q: Which two titles belong to the trilogy by Joyce Cary that includes *The Horse's Mouth*?
+A. *Aissa Saved*
+B. *To Be a Pilgrim*
+C. *Herself Surprised*
+D. *Charley Is My Darling*
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: b
+EXP: *Herself Surprised* (1941), *To Be a Pilgrim* (1942) and *The Horse's Mouth* (1944) are told in turn by Sara Monday, Tom Wilcher and Gulley Jimson. *Aissa Saved* is one of Cary's African novels.
+
+N: 72
+U: 2
+T: Larkin, "MCMXIV"
+Q: Which poem by Philip Larkin ends with the line "Never such innocence again"?
+a) "An Arundel Tomb"
+b) "MCMXIV"
+c) "This Be the Verse"
+d) "Aubade"
+ANS: b
+EXP: "MCMXIV" is 1914 in Roman numerals; the poem looks at men queuing to enlist and mourns the world lost in the Great War. "An Arundel Tomb" also has a famous last line, about love surviving us.
+
+N: 73
+U: 2
+T: Metaphor and simile
+Q: How does metaphor differ from simile?
+a) In metaphor the comparison is explicit; in simile it is implicit
+b) In metaphor the comparison is implicit; in simile it is explicit
+c) Neither is rooted in comparison
+d) Simile involves superimposition; metaphor involves comparison
+ANS: b
+EXP: A simile announces its comparison with "like" or "as", while a metaphor speaks of one thing as if it were the other. The first option simply reverses the two.
+
+N: 74
+U: 2
+T: English poems, chronology
+Q: Arrange these in chronological order of publication:
+A. "The Pisan Canto"
+B. *The Ballad of Reading Gaol*
+C. "Mourn not for Adonais"
+D. "First Step up Parnassus"
+E. "The Complaint of Troilus"
+a) E, D, B, C, A
+b) B, C, A, E, D
+c) C, A, B, D, E
+d) E, D, C, B, A
+ANS: x
+EXP: NTA dropped this question and gave the marks to everyone. The dates worth knowing are Chaucer's Troilus poem (1380s), Shelley's *Adonais* (1821), Wilde's *Ballad* (1898) and Pound's *The Pisan Cantos* (1948).
+
+N: 75
+U: 7
+T: Cultural forms, study of
+Q: Assertion (A): Understanding the meaning of any cultural form would not simply locate it within a specific culture.
+Reason (R): Cultural forms are best studied in terms of how they fit into the intersection of different cultural networks.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: a
+EXP: If a cultural form stands where several networks cross, placing it inside one culture cannot explain it fully. So the reason explains the assertion.
+
+N: 76
+U: 3
+T: Books of 1859
+Q: Which two works were published in 1859?
+A. *On the Origin of Species*
+B. *A Tale of Two Cities*
+C. *Alice in Wonderland*
+D. *Silas Marner*
+a) A and B only
+b) A and C only
+c) B and C only
+d) B and D only
+ANS: a
+EXP: 1859 is the year of Darwin's *Origin*, *A Tale of Two Cities*, *Adam Bede* and Mill's *On Liberty*. *Silas Marner* followed in 1861 and *Alice* in 1865.
+
+N: 77
+U: 3
+T: Borges, "The Library of Babel"
+Q: Which short story by Jorge Luis Borges has an epigraph from *The Anatomy of Melancholy*?
+a) "Borges and I"
+b) "Death and the Compass"
+c) "The Library of Babel"
+d) "The Garden of Forking Paths"
+ANS: c
+EXP: The epigraph from Burton speaks of contemplating "the variation of the 23 letters". It suits a story about a library that holds every possible combination of letters.
+
+N: 78
+U: 2
+T: Indian English poetry, chronology
+Q: Arrange these in chronological order of publication:
+A. *The Unfinished Man*
+B. *Gitanjali*
+C. *Jejuri*
+D. *The Sceptred Flute*
+a) B, A, D, C
+b) D, B, C, A
+c) B, D, A, C
+d) B, D, C, A
+ANS: c
+EXP: Tagore's English *Gitanjali* is of 1912, Sarojini Naidu's collected volume *The Sceptred Flute* of 1928, Ezekiel's *The Unfinished Man* of 1960, and Arun Kolatkar's *Jejuri* of 1976.
+
+N: 79
+U: 8
+T: Baumgarten, aesthetics
+Q: Who coined the term "aesthetics"?
+a) Arthur Danto
+b) Alexander Baumgarten
+c) Immanuel Kant
+d) David Hume
+ANS: b
+EXP: Baumgarten used the word in 1735 for a science of sense knowledge and later wrote *Aesthetica* (1750). Kant's *Critique of Judgement* (1790) is more famous but came later.
+
+N: 80
+U: 6
+T: University Education Commission 1948-49
+Q: Which body held that the use of English divides the people into two nations, the few who govern and the many who are governed?
+a) The Kunzru Committee (1955)
+b) The Education Commission (1948)
+c) The Education Commission (1964-66)
+d) The Working Group (UGC) on Regional Languages (1978)
+ANS: b
+EXP: The University Education Commission, chaired by S. Radhakrishnan, made this point in favour of Indian languages. It still wanted English to be studied, to keep contact with the growth of knowledge.
+
+N: 81
+U: 3
+T: Poe, "William Wilson"
+Q: In which story by Edgar Allan Poe does the narrator have a rival with the same name and an uncanny physical likeness to him?
+a) "Hop-Frog"
+b) "William Wilson"
+c) "The System of Doctor Tarr and Professor Fether"
+d) "The Imp of the Perverse"
+ANS: b
+EXP: The double in "William Wilson" (1839) acts as the narrator's conscience, and in killing him the narrator destroys himself. It is a standard example of the doppelgänger.
+
+N: 82
+U: 3
+T: Dickens, Great Expectations
+Q: In which novel is Mr. Pumblechook a character?
+a) *Little Dorrit*
+b) *Nicholas Nickleby*
+c) *Hard Times*
+d) *Great Expectations*
+ANS: d
+EXP: Pumblechook is the pompous corn merchant, uncle to Joe Gargery, who takes Pip to Miss Havisham and later claims the credit for his fortune.
+
+N: 83
+U: 6
+T: Education Commission 1964-66
+Q: Statement I: The Education Commission (1964-66) recommended removing English as a medium of instruction at the college level.
+Statement II: English is still largely the language of administration and jurisprudence in India.
+a) Both statements are true
+b) Both statements are false
+c) Statement I is correct, but Statement II is false
+d) Statement I is incorrect, but Statement II is true
+ANS: d
+EXP: The Kothari Commission wanted regional languages to come in gradually at the university stage, but it kept English as a library language and as the medium in major all-India institutions. It did not call for its plain removal, while English does remain the language of the higher courts and much of the administration.
+
+N: 84
+U: 4
+T: Nineteenth-century periodicals
+Q: Arrange these nineteenth-century magazines in chronological order of their founding:
+A. *The London Magazine*
+B. *Quarterly Review*
+C. *The Spectator*
+D. *Edinburgh Review*
+a) A, D, C, B
+b) B, A, D, C
+c) D, B, A, C
+d) C, D, B, A
+ANS: c
+EXP: The Whig *Edinburgh Review* began in 1802, the Tory *Quarterly* in 1809 as its rival, *The London Magazine* (Lamb, Hazlitt, De Quincey) in 1820, and the weekly *Spectator* in 1828. Do not confuse the last with Addison and Steele's *Spectator* of 1711.
+
+N: 85
+U: 9
+T: Fish, interpretive communities
+Q: Who is said to have developed the notion of "interpretive communities"?
+a) Terry Eagleton
+b) Jane Tompkins
+c) Roland Barthes
+d) Stanley Fish
+ANS: d
+EXP: In *Is There a Text in This Class?* (1980) Fish argues that shared reading strategies, not the text alone, produce meaning. Tompkins edited a well-known anthology of reader-response criticism.
+
+N: 86
+U: 9
+T: Theoretical terms and theorists
+Q: Match the terms with the theorists.
+| A. Heteroglossia | I. Michel Foucault |
+| B. Heterotopia | II. Louis Althusser |
+| C. Grand narrative | III. Mikhail Bakhtin |
+| D. Interpellation | IV. Jean-François Lyotard |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-II, C-IV, D-I
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-I, C-III, D-II
+ANS: c
+EXP: The two similar words cause the trouble: heteroglossia is Bakhtin's many voices in the novel, and heterotopia is Foucault's "other space" such as a cemetery or a ship. Interpellation is how ideology hails us as subjects.
+
+N: 87
+U: 10
+T: MLA, 8th edition
+Q: Which citations follow the format of the 8th edition of the *MLA Handbook*? (The entries are for Naomi S. Baron's article "Redefining Reading" and Chimamanda Ngozi Adichie's story "On Monday of Last Week". Only the part after the title is shown.)
+a) Baron: *PMLA*, vol. 128, no. 1, Jan. 2013, pp. 193-200
+b) Adichie: *The Thing Around Your Neck*. London: Knopf, 2009, pp. 74-94
+c) Baron: *PMLA* 128.1 (2013): 193-200
+d) Adichie: *The Thing Around Your Neck*. Alfred A. Knopf, 2009, pp. 74-94
+ANS: x
+EXP: NTA dropped this question and gave the marks to everyone. In the 8th edition, journal entries spell out "vol.", "no." and "pp.", and book entries leave out the city, so the forms in a and d are close to it while b and c keep older habits.
+
+N: 88
+U: 5
+T: Ambiguity, structural
+Q: Which two meanings can the sentence "You do not know how good oysters taste" have?
+A. You do not know that oysters taste good as food
+B. You do not know how oysters taste when cooked
+C. You do not know what oysters taste like when they eat
+D. You do not know how the good oysters taste when they eat
+a) A and D only
+b) B and C only
+c) B and D only
+d) C and D only
+ANS: a
+EXP: "Good" may go with "how" (how good they taste) or with "oysters" (good oysters), and "taste" may mean to have a flavour or to use the sense of taste. A and D come from these two groupings; B adds cooking, which the sentence never mentions.
+
+N: 89
+U: 5
+T: Pidgin and creole
+Q: Which two statements about pidgin and creole are true?
+A. A pidgin begins as a creole and eventually becomes a community's first language
+B. A creole begins as a pidgin and eventually becomes a community's first language
+C. A pidgin is simple but rule-governed, while a creole is free of grammatical rules
+D. Both grow out of situations where speakers of mutually unintelligible languages develop a shared language
+a) A and B only
+b) B and D only
+c) C and D only
+d) A and D only
+ANS: b
+EXP: A pidgin has no native speakers; when children grow up speaking it, it expands into a creole. A reverses the order, and C is wrong because a creole has a full grammar.
+
+N: 90
+U: 6
+T: Charles Grant, Observations
+Q: Who described the people of Hindustan as "lamentably degenerate and base"?
+a) Charles Wilkins
+b) Thomas Macaulay
+c) Charles Grant
+d) David Hare
+ANS: c
+EXP: Grant, an evangelical in the East India Company, wrote this in his *Observations* of 1792, where he asked for English education and Christian teaching in India. Macaulay's Minute (1835) is the tempting wrong choice; its famous insult is about "a single shelf of a good European library".
+
+P: (Passage summarised in our own words.) The poem is by Siegfried Sassoon. The speaker hears a man use the words "when I'm alone" lightly, as if there were nothing strange in being alone, and then the words "when I was young". This makes the speaker think of age, loneliness and change. He reflects that we grow strange when we are alone, quite unlike the social selves who meet, talk, put out the candles and say good night. "Alone", he decides, is a word for life that has been endured and known. It is the stillness in which the spirit moves, where every belief is overturned except the inmost one.
+
+N: 91
+U: 2
+T: Sassoon, "When I'm alone"
+Q: For the poet, being alone is a condition that leads to:
+a) happiness of the self
+b) becoming different from others
+c) growing up in an unexpected way
+d) thinking in a strange way
+ANS: c
+EXP: The poem says that we "grow" strange when alone, unlike the selves we show in company, which the key reads as growing in an unexpected way. The change is measured against one's own social self, not against other people, so b misses the point.
+
+N: 92
+U: 2
+T: Sassoon, "When I'm alone"
+Q: For the speaker of the poem, being alone is:
+a) the normal fate of a human being all his life
+b) the normal fate of a human being when he is young
+c) not unlike being with others whom we meet
+d) not strange, as a person should feel alone
+ANS: a
+EXP: The speaker calls it life endured and known, which makes solitude a lifelong condition and not a passing mood. Option d gives the light view of the man he overhears, which the speaker questions.
+
+N: 93
+U: 2
+T: Sassoon, "When I'm alone"
+Q: Which two statements capture the meaning of "Alone" for thinking beings?
+A. Meeting, talking and bidding good night
+B. Quietude and calmness of self
+C. Life lived and understood
+D. Becoming free from faith
+a) A and B only
+b) B and C only
+c) C and A only
+d) D and B only
+ANS: b
+EXP: The closing lines define the word as life endured and known (C) and as stillness (B). A describes the social self, and D is wrong because the inmost faith survives.
+
+P: "Poetry as a mania, one of Plato's two higher forms of 'divine' mania, has, in all its species, a mere insanity incidental to it, the 'defect of its quality,' into which it may lapse in its moment of weakness; and the insanity which follows a vivid poetic anthropomorphism like that of Rossetti may be noted here and there in his work, in a forced and almost grotesque materialising of abstractions, as Dante also became at times a mere subject of the scholastic realism of the Middle Age." (Walter Pater, "Dante Gabriel Rossetti")
+
+N: 94
+U: 8
+T: Pater, "Dante Gabriel Rossetti"
+Q: In the passage, poetry is one of Plato's two higher forms of "divine" mania. What is the other?
+a) Beloved
+b) Love
+c) Jealousy
+d) Lover
+ANS: b
+EXP: In the *Phaedrus* Socrates speaks of divine madness in prophecy, ritual, poetry and love, and ranks the lover's madness highest. The form of madness is love itself, not the lover or the beloved.
+
+N: 95
+U: 8
+T: Pater, "Dante Gabriel Rossetti"
+Q: According to the passage, the forced personifications in Rossetti may be:
+A. an incidental defect of poetic quality
+B. examples of a madness of thought
+C. an exaggerated concretization of things
+D. a divinely inspired poetic expression
+a) A and B only
+b) D and C only
+c) B and A only
+d) C and A only
+ANS: d
+EXP: "Defect of its quality" gives A, and "grotesque materialising of abstractions" gives C. The divine mania is poetry at its best, so D is the opposite of what Pater says about these lapses. (Options a and c name the same pair, as in the paper.)
+
+P: "I do entreat your Grace to pardon me.
+I know not by what power I am made bold,
+Nor how it may concern my modesty
+In such a presence here to plead my thoughts;
+But I beseech your Grace that I may know
+The worst that may befall me in this case
+If I refuse to wed Demetrius."
+(Shakespeare, *A Midsummer Night's Dream*)
+
+N: 96
+U: 1
+T: Shakespeare, A Midsummer Night's Dream
+Q: Who was in love with Demetrius?
+a) Hippolyta
+b) Helena
+c) Thisbe
+d) Hermia
+ANS: b
+EXP: Helena loves Demetrius, who had courted her before he turned to Hermia. Hermia herself loves Lysander.
+
+N: 97
+U: 1
+T: Shakespeare, A Midsummer Night's Dream
+Q: To whom are the lines addressed?
+a) Theseus
+b) Egeus
+c) Oberon
+d) Philostrate
+ANS: a
+EXP: "Your Grace" is the Duke of Athens, Theseus, who is judging the case in Act I, scene i. Egeus is the father who has brought the complaint.
+
+N: 98
+U: 1
+T: Shakespeare, A Midsummer Night's Dream
+Q: Who speaks the lines?
+a) Helena
+b) Thisbe
+c) Peaseblossom
+d) Hermia
+ANS: d
+EXP: Hermia is the one being forced to marry Demetrius. Theseus answers that she must obey, die or live as a nun.
+
+P: "He went to work in this preparatory lesson, not unlike Morgiana in the Forty Thieves: looking into all the vessels ranged before him, one after another, to see what they contained. Say, good M'Choakumchild. When from thy boiling store, thou shalt fill each jar brim full by-and-by, dost thou think that thou wilt always kill outright the robber Fancy lurking within, or sometimes only maim him and distort him!" (Dickens, *Hard Times*)
+
+N: 99
+U: 3
+T: Dickens, Hard Times
+Q: Which device is used in "looking into all the vessels ranged before him"?
+a) Synecdoche
+b) Metonymy
+c) Metaphor
+d) Simile
+ANS: c
+EXP: The pupils are spoken of directly as "vessels" waiting to be filled with facts, with no "like" or "as", so it is a metaphor. The simile in the sentence is the separate comparison "not unlike Morgiana".
+
+N: 100
+U: 3
+T: Dickens, Hard Times
+Q: In the passage, "Fancy" is opposed to which two of these?
+A. Emotion
+B. Reason
+C. Fact
+D. Imagination
+a) B and C only
+b) C and D only
+c) A and C only
+d) B and D only
+ANS: a
+EXP: Gradgrind's school stands for fact and calculation, and fancy is the imagination it tries to kill. D is a near synonym of fancy, so it cannot be its opposite.
