@@ -1,0 +1,140 @@
+# title: Language, ELT और भारत में English
+*Langue* और *parole* | Saussure: समाज की साझी भाषा व्यवस्था, और बोलने का व्यक्तिगत कार्य
+Competence और performance | Chomsky, *Aspects of the Theory of Syntax* (1965): वक्ता भाषा के बारे में क्या जानता है, और असल में क्या बोलता है
+Signifier और signified | Saussure के sign के दो पहलू: sound-image और concept, जिनका जोड़ मनमाना (arbitrary) है
+Synchronic और diachronic | भाषा का किसी एक समय पर अध्ययन, और समय के साथ उसके बदलाव का अध्ययन
+*Course in General Linguistics* | Saussure के 1907-11 के Geneva व्याख्यान, Bally और Sechehaye के संपादन में, 1916 में प्रकाशित
+Saussure के speaking-circuit के लिए कितने लोग चाहिए? | कम से कम दो
+Saussure "symbol" शब्द से क्यों बचते हैं? | Symbol कभी पूरी तरह मनमाना नहीं होता; उसमें प्राकृतिक संबंध का कुछ अंश बचा रहता है
+Syntagmatic और associative (paradigmatic) relations | क्रम और मेल के संबंध, और चुनाव के संबंध
+Social fact, collective consciousness | Durkheim के शब्द, जिनसे Saussure की *langue* समझाई जाती है
+Icon, index, symbol | C. S. Peirce: समानता से बना sign, भौतिक संबंध से बना sign, परंपरा से बना sign
+Expression plane और content plane | Louis Hjelmslev, glossematics के संस्थापक
+भाषा के दो ध्रुव: metaphor और metonymy | Roman Jakobson, aphasia के अपने अध्ययन से (1956): similarity और contiguity
+कौन सा विकार metaphor को नष्ट करता है? | Similarity disorder; contiguity disorder metonymy को नष्ट करता है
+Jakobson के छह functions | Emotive, conative, referential, poetic, phatic, metalingual
+Phatic communion | ऐसी बातचीत के लिए Malinowski का शब्द जो बस सामाजिक संपर्क बनाए रखती है, जैसे मौसम की बातें
+Metalanguage | दूसरे स्तर की भाषा, जिससे भाषा का ही वर्णन किया जाता है
+Paralanguage | शब्दों से आगे का अर्थ: लहजा, pitch, आवाज़ की तेज़ी, ठहराव, हाव-भाव
+Displacement | Hockett का design feature: हम उस चीज़ की बात भी कर सकते हैं जो सामने मौजूद नहीं है
+Productivity (design feature) | अनगिनत नए वाक्य बनाने की क्षमता
+Duality of patterning | अर्थहीन ध्वनियाँ मिलकर अर्थ वाली इकाइयाँ बनाती हैं
+Bow-wow theory | भाषा की शुरुआत प्राकृतिक ध्वनियों की नक़ल से हुई; इससे onomatopoeia समझाया जाता है
+Halliday के तीन metafunctions | Ideational, interpersonal, textual
+Phonetics और phonology | वाक् ध्वनियाँ कैसे बनती, पहुँचती और सुनी जाती हैं; किसी भाषा में उनका ढाँचा कैसा होता है
+Glottis | Vocal folds के बीच की ख़ाली जगह; larynx पूरा स्वर-यंत्र है
+/p/ का तीन शब्दों वाला नाम | Voiceless bilabial plosive
+/ð/ का तीन शब्दों वाला नाम | Voiced dental fricative, जैसे *this* में
+Affricate | रास्ता पूरा बंद और फिर धीरे से खुलता है: /tʃ/ और /dʒ/
+Fricative | Articulators इतने पास आते हैं कि रगड़ सुनाई देती है; English में ऐसी नौ ध्वनियाँ हैं
+RP के consonants और vowels | 24 consonants (15 voiced, 9 voiceless) और 20 vowels, जो सभी voiced हैं
+Cardinal vowels | Daniel Jones के तय किए हुए संदर्भ बिंदु: आठ primary, आठ secondary
+Palatalisation और velarisation | जीभ के अगले भाग को hard palate की ओर उठाना; पिछले भाग को velum की ओर उठाना
+Phoneme और allophone | ध्वनि की सबसे छोटी इकाई जो अर्थ बदल देती है; उसके अलग-अलग रूप, जैसे *pin* और *spin* में
+Grapheme | लेखन की सबसे छोटी इकाई जो अर्थ बदल सकती है
+Onset, nucleus, coda | Vowel से पहले के consonants, vowel, उसके बाद के consonants; nucleus और coda मिलकर rhyme बनाते हैं
+English में तीन consonants वाले onset की पहली ध्वनि | हमेशा /s/, जैसे *spring* में
+Tempo | बोलने की गति, एक suprasegmental feature
+Aphaeresis, syncope, apocope | शब्द के शुरू, बीच और अंत से ध्वनि का लोप
+IPA: संस्था और वर्णमाला | संस्था 1886 में Paris में बनी (Paul Passy); वर्णमाला 1888 में प्रकाशित हुई
+Morpheme | सबसे छोटी इकाई जिसमें अर्थ होता है
+Functional morpheme | स्वतंत्र रूप से आने वाला व्याकरणिक शब्द: *and*, *the*, *in*
+Inflectional और derivational morphemes | व्याकरण दिखाते हैं (*-ed*); नया शब्द बनाते हैं (*-er*)
+Lexeme | एक ही शब्द के सभी रूपों का समूह: *go, goes, went, gone, going*
+Portmanteau word | दो शब्दों का मेल, जैसे *brunch*; यह अर्थ Lewis Carroll के Humpty Dumpty से आया
+Etymon और cognate | मूल शब्द; उसी पूर्वज से निकला दूसरी भाषा का सहोदर शब्द
+Homophone और homonym | केवल ध्वनि एक (*flour*, *flower*); ध्वनि एक और आम तौर पर वर्तनी भी एक (*bank*)
+Phonestheme | ध्वनियों का समूह जो किसी अर्थ का आभास देता है, जैसे *glitter* में *gl-*
+Ghost word | नक़ल करने वाले, छापने वाले या संपादक की ग़लती से जन्मा शब्द; नाम W. W. Skeat ने दिया, 1886
+Spoonerism | दो शब्दों की शुरुआती ध्वनियाँ आपस में बदल जाना: "hissed the mystery lectures"
+Immediate Constituent analysis | वाक्य को चरण दर चरण उसके सबसे बड़े भागों में काटना; Bloomfield से जुड़ा है
+*Syntactic Structures* | Chomsky, 1957: generative grammar का जन्म
+*Knowledge of Language* | Chomsky, 1986: I-language और E-language
+Deep structure और surface structure | Active वाक्य और उसके passive के नीचे एक ही deep structure होता है
+Structural ambiguity | एक surface structure, जिसके दो deep structures हैं: "Hari wrote a poem on the mountains"
+Universal Grammar | Chomsky के अनुसार सभी भाषाओं का जन्मजात साझा मूल; इसका तर्क poverty of the stimulus से दिया गया
+गणित से लिए हुए Chomsky के दो शब्द | Generation और transformation
+X-bar theory | हर phrase में एक head होता है, और specifier, complement और adjunct एक ही नक़्शे पर लगते हैं
+Adjunct | वाक्य का वैकल्पिक भाग, जो स्थान, समय या ढंग बताता है
+Collocation | ऐसे शब्द जो आदतन साथ आते हैं: *heavy rain*; विचार Firth का
+Hyponymy | एक सामान्य शब्द के नीचे कई प्रकार: *flower* के नीचे *rose* और *lily*
+Basic English | C. K. Ogden की 850 शब्दों वाली प्रणाली (1930), जिसका प्रचार I. A. Richards ने किया
+*The Meaning of Meaning* | Ogden और Richards, 1923
+Pragmatics | संदर्भ के भीतर अर्थ का अध्ययन
+Constative और performative | J. L. Austin: वर्णन करने वाले कथन; कोई काम कर देने वाले कथन, जैसे "I promise"
+Locutionary, illocutionary, perlocutionary | Austin: कहना; कहने में जो काम होता है; कहने से जो असर पैदा होता है
+Searle के पाँच speech acts | Representatives, directives, commissives, expressives, declarations
+Grice के चार maxims | Quantity, quality, relation, manner
+"The limits of my language mean the limits of my world" | Wittgenstein, *Tractatus*
+Positive face और negative face | Brown और Levinson: यह चाह कि लोग हमें पसंद करें; यह चाह कि कोई हम पर कुछ न थोपे
+Idiolect | एक अकेले व्यक्ति का भाषा का अपना रूप
+Register | उपयोग से तय होने वाला भाषा का रूप: क़ानूनी, चिकित्सा का, धार्मिक
+Jargon और taboo | किसी पेशे के तकनीकी शब्द; ऐसे शब्द जिनसे धर्म या शिष्टता के कारण बचा जाता है
+Pidgin और creole | संपर्क भाषा, जो किसी की मातृभाषा नहीं है; वह pidgin जो मातृभाषा बन गई
+Diglossia | अलग-अलग कामों के लिए भाषा का एक high और एक low रूप; Charles Ferguson, 1959
+Convergence और divergence | Howard Giles: बोलने का ढंग श्रोता के और पास लाना, या उससे और दूर ले जाना
+Linguistic relativity | Sapir और Whorf: भाषा सोच को आकार देती है
+*Language* (1921) और *Language* (1933) | Edward Sapir; Leonard Bloomfield
+Communicative competence | Dell Hymes: यह जानना कि भाषा का उपयोग कब, कहाँ और कैसे करना है
+*Man Made Language* | Dale Spender, 1980: English में अर्थ पर पुरुषों का नियंत्रण रहा है
+Genderlect | Deborah Tannen से जुड़ा शब्द, *You Just Don't Understand* (1990)
+*Language Death* | Nancy Dorian, 1981, East Sutherland Gaelic पर
+Esperanto और Volapük | Ludwig Zamenhof, 1887; J. M. Schleyer
+Old English की चार बोलियाँ | Northumbrian, Mercian, Kentish, West Saxon
+Sir William Jones, 1786 | कहा कि Sanskrit, Greek और Latin का स्रोत एक ही है; comparative philology की शुरुआत
+Grimm's Law | Indo-European के /p t k/ Germanic में /f θ h/ बने: *pater*, *father*
+Verner's Law | Grimm's Law के अपवादों को stress के स्थान से समझाता है
+Great Vowel Shift | लगभग 1400-1700: long vowels ऊपर उठे और सबसे ऊँचे vowels diphthongs बन गए
+*oxen* में *-en* | Old English के weak plural *-an* से
+Finnish किस परिवार की भाषा है? | Uralic, Indo-European नहीं
+*Robot* और *pistol*; *coach*; *sauna* | Czech; Hungarian; Finnish
+*Mongoose*, *loot*, *curry*, *betel* | Marathi, Hindi/Urdu, Tamil, Malayalam
+*Caste*, *blunder*, *flak*, *potato* | Portuguese, Norse, German, Spanish
+*Modern English Usage*, *Usage and Abusage*, *The Complete Plain Words* | Fowler 1926, Partridge 1942, Gowers 1954
+Survey of English Usage | स्थापना Randolph Quirk ने की, 1959
+First language सीखने के चरण | Cooing, babbling, one-word (holophrastic), two-word, telegraphic
+English में सबसे पहले सीखा जाने वाला grammatical morpheme | Present progressive *-ing* (Roger Brown, 1973)
+*Verbal Behavior* | B. F. Skinner, 1957; Chomsky ने 1959 में इसकी समीक्षा की
+Zone of proximal development | Vygotsky: शिक्षार्थी जो मदद से कर सकता है पर अभी अकेले नहीं कर सकता
+Krashen की पाँच hypotheses | Acquisition-learning, monitor, natural order, input (i + 1), affective filter
+Output hypothesis | Merrill Swain, Canada की French immersion कक्षाओं से
+Interaction hypothesis | Michael Long: negotiation of meaning से input समझ में आने लायक़ बनता है
+Interlanguage और fossilization | Larry Selinker, 1972: शिक्षार्थी की अपनी भाषा व्यवस्था; उसका आगे विकसित होना रुक जाना
+Integrative और instrumental motivation | Gardner और Lambert: किसी समाज और संस्कृति से जुड़ने की इच्छा; व्यावहारिक लक्ष्य, जैसे नौकरी
+MLAT | Modern Language Aptitude Test, Carroll और Sapon का
+Wernicke's area और Broca's area | समझना (पीछे की ओर); बोलना (आगे की ओर); दोनों arcuate fasciculus से जुड़े हैं
+Grammar-translation method | सबसे पुरानी विधि: deductive ढंग से नियम, अनुवाद, लिखित भाषा, शुद्धता
+Direct method | मातृभाषा नहीं, पहले बोलना, व्याकरण inductive ढंग से; छोटी कक्षाएँ चाहिए
+Audiolingual method | Drills, आदत बनाना, language laboratory; US Army Specialised Training Programme से निकली
+Silent Way, Suggestopedia, Community Language Learning, TPR | Gattegno, Lozanov, Curran, Asher
+Bangalore Project | N. S. Prabhu का task-based teaching, 1979-84
+Post-method pedagogy | B. Kumaravadivelu: particularity, practicality, possibility
+Mechanical drill | एक ही नियंत्रित उत्तर; समझना ज़रूरी नहीं
+Notional-functional syllabus | D. A. Wilkins: अर्थों के हिसाब से और भाषा के उपयोगों के हिसाब से बना पाठ्यक्रम
+Test की reliability और validity | हर बार एक जैसे परिणाम; जिसे मापने का दावा है उसी को मापना
+Washback | पढ़ाने और सीखने पर परीक्षा का असर
+*Cohesion in English* | Halliday और Hasan, 1976: reference, substitution, ellipsis, conjunction, lexical cohesion
+Corpus linguistics | असली पाठों के बड़े संग्रहों का कंप्यूटर से अध्ययन; अवलोकन पर आधारित व्याकरण को सहारा देता है
+Charles Grant, *Observations* | 1792: भारत में English शिक्षा की पहली रूपरेखा
+Charter Act of 1813 | शिक्षा के लिए हर साल एक लाख रुपये; मिशनरियों को आने की अनुमति
+Rammohan Roy का पत्र, 11 दिसंबर 1823 | Lord Amherst के नाम, Sanskrit College के विरोध में और उपयोगी विज्ञानों के पक्ष में
+2 फ़रवरी 1835 और 7 मार्च 1835 | Macaulay's Minute; Bentinck's Resolution
+भारतीय शिक्षा का "Magna Carta" | Wood's Despatch, 1854
+पहले तीन भारतीय विश्वविद्यालय | Calcutta, Bombay और Madras, 1857
+Indian Universities Act, 1904 | 1902 के आयोग के बाद Lord Curzon ने नियंत्रण कड़ा किया
+Sadler Commission, 1917-19 | Calcutta University की समस्याओं का अध्ययन किया
+Article 343 | देवनागरी में हिंदी संघ की राजभाषा; English पंद्रह वर्ष तक जारी रहेगी
+Article 348 | Supreme Court, High Courts और क़ानूनों की भाषा: English
+Radhakrishnan Commission, 1948-49 | "Federal language"; English लोगों को दो राष्ट्रों में बाँट देती है
+Kothari Commission, 1964-66 | English को library language माना; रिपोर्ट *Education and National Development*
+Indian Institute of Translation and Interpretation | NEP 2020 में प्रस्तावित संस्था
+Central Institute of English, Hyderabad | 1958 में स्थापित, पहले निदेशक V. K. Gokak; अब EFLU
+Central Institute of Indian Languages | Mysore, 1969
+Kachru के three circles | Inner (UK, USA), Outer (India, Nigeria), Expanding (China, Japan)
+*Lathi-charge* | Kachru का hybridised item: एक भाग भारतीय और एक English
+*Hobson-Jobson* | Anglo-Indian शब्दों का Yule और Burnell का कोश, 1886
+*Masks of Conquest* | Gauri Viswanathan, 1989: English literature ब्रिटिश शासन का एक औज़ार थी
+*The Lie of the Land*; *Rethinking English* | संपादन Rajeswari Sunder Rajan; संपादन Svati Joshi
+*After Amnesia*; *Colonial Transactions* | G. N. Devy, 1992; Harish Trivedi, 1993
+*The Otherness of English* | Probal Dasgupta, 1993: भारत का "Auntie Tongue Syndrome"
+*Chutnefying English* | संपादन Rita Kothari और Rupert Snell, 2011, Hinglish पर

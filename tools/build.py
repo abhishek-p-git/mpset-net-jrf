@@ -234,7 +234,7 @@ def build_syllabus(bank, notes):
     cnt = collections.Counter((p, q['u']) for p in (1, 2) for q in bank[p])
     h = [f'<main class="page"><h1>Full syllabus, both papers</h1><p class="lede">{E(syl["lede"])}</p>{syl["intro"]}']
     for p in (2, 1):
-        h.append(f"<section class='sec' id='p{p}'><h2>{E(syl['p%d' % p]['title'])}</h2><p class='sub'>{E(syl['p%d' % p]['sub'])} You have ticked <b data-prog='syl:p{p}-'></b>.</p>")
+        h.append(f"<section class='sec' id='p{p}'><h2>{E(syl['p%d' % p]['title'])}</h2><p class='sub'><!--nt-->{i18n.bi(E(syl['p%d' % p]['sub']))} {learn.two('You have ticked', 'आपने पढ़े', 'span')}: <b data-prog='syl:p{p}-'></b><!--/nt--></p>")
         for i, u in enumerate(syl['p%d' % p]['units'], 1):
             nid = f'p{p}-u{i:02d}'
             lk = (f"<a href='notes/{nid}.html'>Notes</a> · " if nid in have else '') + (f"<a href='practice.html#p{p}u{i}'>{cnt[(p, i)]} real questions</a>" if cnt[(p, i)] else '')
@@ -419,12 +419,12 @@ def build_home(papers, notes, bank, lessons, linfo):
 <section class="sec"><h2>How you are doing</h2><div class="cols2"><div class="card"><h3>Paper 2: English</h3><div id="pr2"></div></div><div class="card"><h3>Paper 1</h3><div id="pr1"></div></div></div></section></main>'''
     um = {1: collections.defaultdict(list), 2: collections.defaultdict(list)}
     sc = f'''<script src="assets/srs.js?v={V}"></script><script src="assets/plan-days.js?v={V}"></script><script>document.addEventListener('DOMContentLoaded',function(){{
-var U={js({"1": P1, "2": P2})},t=SITE.iso(new Date()),p=PLAN[t],T=SITE.get('sn-ticks',{{}}),e=document.getElementById('td'),W=SITE.get('sn-wrong',{{}}),due=SRS.dueIds(W).length;
+var U={js({"1": P1, "2": P2})},HU={js({u: html.unescape(i18n.hi(E(u))) for u in P1 + P2})},t=SITE.iso(new Date()),p=PLAN[t],T=SITE.get('sn-ticks',{{}}),e=document.getElementById('td'),W=SITE.get('sn-wrong',{{}}),due=SRS.dueIds(W).length;
 if(p)e.innerHTML=p.map(function(x,k){{var id='plan:'+t+':'+k;return '<label class="tick'+(T[id]?' ok':'')+'"><input type="checkbox" data-t="'+id+'"'+(T[id]?' checked':'')+'><span>'+x+'</span></label>'}}).join('');
 else if(t>'{MPSET}')e.innerHTML='<p>MP SET day has passed. The <a href="plan.html">weekly plan to UGC NET</a> takes over.</p>';
 if(due)e.innerHTML+='<p style="margin-bottom:0"><a class="btn pri" href="revision.html">Revise '+due+' due today</a></p>';
 e.querySelectorAll('[data-t]').forEach(function(i){{i.onchange=function(){{var T=SITE.get('sn-ticks',{{}}),k=i.getAttribute('data-t');if(i.checked)T[k]=Date.now();else delete T[k];SITE.set('sn-ticks',T);i.closest('.tick').classList.toggle('ok',i.checked)}}}});
-var ST=SITE.get('sn-stats',{{}});[1,2].forEach(function(p){{var h=U[p].map(function(n){{var s=ST[n];if(!s||!(s.c+s.w))return '';var v=Math.round(s.c/(s.c+s.w)*100);return '<div class="pg"><span>'+n+'</span><div class="bar"><span style="width:'+v+'%"></span></div><b>'+v+'%</b></div>'}}).join('');document.getElementById('pr'+p).innerHTML=h||'<p class="empty">Take a test and your score in each unit shows here.</p>'}});
+var ST=SITE.get('sn-stats',{{}});[1,2].forEach(function(p){{var h=U[p].map(function(n){{var s=ST[n];if(!s||!(s.c+s.w))return '';var v=Math.round(s.c/(s.c+s.w)*100);return '<div class="pg"><span>'+(HU[n]?'<span class="l-en">'+n+'</span><span class="l-hi" lang="hi">'+HU[n]+'</span>':n)+'</span><div class="bar"><span style="width:'+v+'%"></span></div><b>'+v+'%</b></div>'}}).join('');document.getElementById('pr'+p).innerHTML=h||'<p class="empty"><span class="l-en">Take a test and your score in each unit shows here.</span><span class="l-hi sub" lang="hi">कोई टेस्ट दीजिए, हर इकाई में आपका अंक यहाँ दिखेगा।</span></p>'}});
 }});</script>'''
     page('index.html', SITE, body, 'home', scripts=sc, desc='Free study site for MP SET and UGC NET JRF in English literature: lessons, notes, plan and past papers from 2011 to 2026, in Hindi and English.')
 

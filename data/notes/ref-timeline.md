@@ -665,7 +665,7 @@ Birth order is asked often. These lists run from the oldest to the youngest.
 
 | Group | In order of birth |
 |---|---|
-| Medieval to Tudor | Langland (c. 1332), Chaucer (c. 1343), Lydgate (c. 1370), Malory (c. 1415), Skelton (c. 1460), More (1478), Wyatt (1503), Surrey (c. 1517) |
+| Medieval to Tudor | Langland (c. 1332), Chaucer (c. 1343), Lydgate (c. 1370), Malory (c. 1415), Skelton (c. 1463), More (1478), Wyatt (1503), Surrey (c. 1517) |
 | Elizabethan and Jacobean | Spenser (c. 1552), Sidney and Lyly (1554), Peele (1556), Kyd and Greene (1558), Chapman (c. 1559), Bacon (1561), Marlowe (February 1564), Shakespeare (April 1564), Nashe (1567), Donne, Jonson and Dekker (1572), Fletcher (1579), Webster and Middleton (c. 1580) |
 | Seventeenth century | Herrick (1591), Herbert (1593), Browne (1605), Milton (1608), Crashaw (c. 1613), Cowley (1618), Marvell and Vaughan (1621), Bunyan (1628), Dryden (1631), Locke (1632), Pepys (1633), Behn (1640) |
 | Eighteenth century | Defoe (c. 1660), Swift (1667), Congreve (1670), Addison and Steele (1672), Pope (1688), Richardson (1689), Fielding (1707), Johnson (1709), Sterne (1713), Gray (1716), Goldsmith (c. 1728), Burke (1729), Cowper (1731), Gibbon (1737), Boswell (1740), Sheridan (1751) |
