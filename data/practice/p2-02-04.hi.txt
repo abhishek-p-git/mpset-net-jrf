@@ -1,0 +1,101 @@
+N: 1
+T: Donne, पहली पंक्तियाँ
+Q: Donne की इन पहली पंक्तियों को कविताओं से मिलाइए।
+[table]
+EXP: केवल "The Sun Rising" सूरज को डाँटती है, और अच्छे लोगों की चुपचाप मृत्यु से वह कविता शुरू होती है जो शोर भरे शोक से मना करती है। इसलिए A-III और B-I। विकल्प b लुभाता है, क्योंकि "The Good-Morrow" और "The Sun Rising" दोनों सुबह की कविताएँ हैं, पर सूरज से बात केवल एक में है।
+
+N: 2
+T: Herbert, The Pulley
+Q: George Herbert की "The Pulley" में God मनुष्य से कौन सा वरदान रोक लेते हैं?
+a) Wisdom (बुद्धि)
+b) Beauty (सुंदरता)
+c) Rest (चैन)
+d) Honour (सम्मान)
+EXP: Strength, beauty, wisdom, honour और pleasure गिलास से उँडेल दिए जाते हैं, और "Rest in the bottom lay"। God इसे रोक लेते हैं ताकि थकान मनुष्य को उनकी ओर खींच लाए, और इसीलिए कविता का नाम pulley है। बाकी तीन वरदान मनुष्य को मिल जाते हैं।
+
+N: 3
+T: Herbert, Crashaw, Vaughan
+Q: इन किताबों को पहली बार छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1633 (Herbert), 1646 (Crashaw), 1648 (Herrick) और 1650 (Vaughan)। Crashaw का शीर्षक Herbert के शीर्षक का जवाब है, इसलिए *The Temple* को *Steps to the Temple* से पहले आना होगा, और b हट जाता है। a और c इसलिए गलत हैं कि वे *Steps* को बाद की किसी किताब के पीछे रखते हैं।
+
+N: 4
+T: Metaphysical कवि, आलोचक
+Q: आलोचकों को Metaphysical कवियों पर उनके शब्दों से मिलाइए।
+[table]
+EXP: Dryden कहते हैं कि Donne प्रेम कविताओं में दर्शन का दिखावा करते हैं, और Johnson को बेमेल विचार ज़बरदस्ती बँधे हुए दिखते हैं। Eliot का वाक्यांश उस बदलाव के बारे में है जो Metaphysicals के बाद आया। Jonson की बात metre पर है, और ऐसा मज़ाक वही कर सकता था जो Donne को जानता हो। विकल्प d Dryden और Johnson को आपस में बदल देता है, और यही जोड़ी सबसे ज़्यादा उलझती है।
+
+N: 5
+T: Donne, Batter my heart
+Q: Donne के sonnet "Batter my heart, three-personed God" का अंत किस figure of speech पर टिका है?
+a) Paradox
+b) Litotes
+c) प्रकृति का personification
+d) Onomatopoeia
+EXP: बोलने वाला कहता है कि God उसे गुलाम न बनाएँ तो वह आज़ाद नहीं होगा, और God उसे बलपूर्वक न पा लें तो वह पवित्र नहीं होगा। हर हिस्सा खुद को काटता हुआ लगता है और केवल धर्म में अर्थ देता है। यही paradox है। Litotes घटाकर कहना है, जो इस उग्र भाषा का उलटा है।
+
+N: 6
+T: Cavalier कवि और उनकी नायिकाएँ
+Q: किस कवि की जोड़ी उसकी कविताओं की नायिका के साथ सही नहीं है?
+a) Herrick: Julia
+b) Carew: Celia
+c) Lovelace: Lucasta
+d) Suckling: Stella
+EXP: Stella Sir Philip Sidney के sonnets की नायिका है, जो दो पीढ़ी पहले के हैं। बाकी तीन जोड़ियाँ सही हैं। विकल्प b पर आप अटक सकते हैं, क्योंकि Ben Jonson का भी Celia के नाम एक मशहूर गीत है, पर Carew ने भी Celia के लिए लिखा।
+
+N: 7
+T: Marvell, To His Coy Mistress
+Q: Assertion (A): Marvell की "To His Coy Mistress" को अक्सर syllogism के आकार की कविता कहा जाता है।
+Reason (R): इसके तीन हिस्से एक शर्त से शुरू होकर आपत्ति से होते हुए निष्कर्ष तक जाते हैं।
+a) A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता
+b) A सही है, पर R गलत है
+c) A और R दोनों सही हैं, और R, A की व्याख्या करता है
+d) A गलत है, पर R सही है
+EXP: तीनों हिस्से "Had we", "But at my back" और "Now therefore" से शुरू होते हैं, यानी अगर, लेकिन, इसलिए। आलोचक इसी आकार के कारण syllogism शब्द कहते हैं। इसलिए R, A की व्याख्या करता है और a गलत है।
+
+N: 8
+T: Vaughan, The World
+Q: "I saw Eternity the other night, / Like a great ring of pure and endless light." ये पंक्तियाँ किसकी हैं?
+EXP: इनसे Vaughan की "The World" शुरू होती है। रोशनी, घेरे और रात उनके पसंदीदा चित्र हैं, और इतने बड़े दृश्य के लिए शांत सा "the other night" उन्हीं का स्वर है। Herbert लुभाते हैं, क्योंकि "The World" नाम की कविता उनकी भी है, पर वह Love के बनाए एक घर की बात करती है।
+
+N: 9
+T: Jonson, कविताएँ
+Q: Ben Jonson की कविताओं के बारे में कौन से कथन सही हैं?
+A. "To Penshurst" महँगे संगमरमर और सोने के लिए घर की तारीफ़ करती है।
+B. "On My First Son" मरे हुए बच्चे को कवि की "best piece of poetry" कहती है।
+C. "Drink to me only with thine eyes" Celia से कही गई है।
+D. Shakespeare पर उनकी पंक्तियाँ पहली बार Second Folio में छपीं।
+a) केवल A और D
+b) केवल A, B और C
+c) केवल B, C और D
+d) केवल B और C
+EXP: A सच का उलटा है: कविता यही कहकर शुरू होती है कि Penshurst दिखावे के लिए नहीं बना। D गलत है, क्योंकि Jonson की पंक्तियाँ 1623 के First Folio में हैं, और 1632 के Second Folio में Milton की। इसलिए केवल B और C बचते हैं। c उन्हें लुभाता है जो दोनों Folio आपस में मिला देते हैं।
+
+N: 10
+T: Lovelace, To Althea, from Prison
+Q: "Stone walls do not a prison make, / Nor iron bars a cage." बोलने वाले का क्या मतलब है?
+a) जेल कमज़ोर बनी है और वह भागने की सोच रहा है
+b) आज़ाद और निर्दोष मन कोठरी को भी आज़ादी की जगह बना देता है
+c) वह कभी असली जेल में रहा ही नहीं
+d) केवल प्रेम जेल के दरवाज़े खोल सकता है
+EXP: अगली पंक्तियाँ कहती हैं कि निर्दोष और शांत मन जेल को साधु की कुटिया मान लेता है। यानी आज़ादी आत्मा में है, दीवारों में नहीं। d लुभाता है, क्योंकि कविता में प्रेम का नाम पहले आता है, पर ये दो पंक्तियाँ मन की बात करती हैं। a चित्र को शब्दशः ले लेता है।
+
+N: 11
+T: Metaphysical कविताएँ, conceits
+Q: हर conceit को उस कविता से मिलाइए जिसमें वह आता है।
+| A. कीड़ा, जो सुहाग की सेज है | I. "The Flea" |
+| B. समानांतर रेखाएँ, जो कभी नहीं मिलतीं | II. "A Valediction: Of Weeping" |
+| C. आँसू, जो चेहरे की छाप वाला सिक्का है | III. "The Broken Heart" |
+| D. प्रेम, छोटी मछलियों के बीच pike की तरह | IV. "The Definition of Love" |
+EXP: समानांतर रेखाएँ Marvell की हैं, बाकी तीन कविताएँ Donne की। तीन विकल्पों में A-I है, इसलिए उस जोड़ी से कुछ तय नहीं होता। B-IV से a हटता है, और आँसू उस कविता का है जिसके शीर्षक में *weeping* है, जिससे b हटता है।
+
+N: 12
+T: Donne, जीवन और रचनाएँ
+Q: John Donne के बारे में इन कथनों पर विचार कीजिए।
+Statement I: उनकी ज़्यादातर कविताएँ पहली बार उनकी मृत्यु के दो साल बाद छपीं।
+Statement II: "No man is an island" वाक्य उनके *Holy Sonnets* से है।
+a) Statement I सही है, पर Statement II गलत है
+b) दोनों कथन सही हैं
+c) Statement I गलत है, पर Statement II सही है
+d) दोनों कथन गलत हैं
+EXP: उनकी मृत्यु 1631 में हुई और *Poems* 1633 में आई। वह मशहूर वाक्य गद्य है, *Devotions upon Emergent Occasions* (1624) से। उसकी लय उसे कविता जैसा बना देती है, इसलिए b लुभाता है।

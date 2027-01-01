@@ -1,0 +1,95 @@
+N: 1
+T: Hassan, modern और postmodern
+Q: Ihab Hassan की मशहूर table में इनमें से कौन सा शब्द *postmodern* वाले column में है?
+EXP: Hassan की table में modern पक्ष लगाम पकड़े रहता है (design, hierarchy, distance) और postmodern पक्ष उसे छोड़ देता है (chance, anarchy, participation)। *Distance* इसलिए लुभाता है कि postmodern irony में दूरी महसूस होती है। पर Hassan का मतलब पूरी हो चुकी रचना और उसके दर्शकों के बीच की दूरी से है, जिसे happening मिटा देता है।
+
+N: 2
+T: McHale, the dominant
+Q: Brian McHale की *Postmodernist Fiction* के अनुसार modernist से postmodernist fiction तक जाने में क्या बदलता है?
+a) जानने के सवालों से होने के सवालों की तरफ़ जाना
+b) होने के सवालों से जानने के सवालों की तरफ़ जाना
+c) metaphor से metonymy की तरफ़ जाना
+d) writerly text से readerly text की तरफ़ जाना
+EXP: McHale modernist उपन्यास को epistemological कहते हैं (मैं इस दुनिया को कैसे जानूँ?) और postmodernist उपन्यास को ontological (यह कौन सी दुनिया है?)। Option b के शब्द सही हैं, दिशा उलटी है। c और d में Jakobson और Barthes के शब्द हैं।
+
+N: 3
+T: Postmodern fiction, critics और रचनाएँ
+Q: Critics को उनकी रचनाओं से मिलाइए।
+[table]
+EXP: *Replenishment* Barth के अपने ही *Exhaustion* का जवाब है, तो A, II है और b गया। Hutcheon की *Poetics* (1988) से B-IV मिलता है, और a गया। मानक किताब *Metafiction* (1984) Waugh ने लिखी, और McHale ने *Postmodernist Fiction* के बाद *Constructing Postmodernism* (1992) लिखी। Option d इन्हीं दोनों को आपस में बदल देता है।
+
+N: 4
+T: Postmodernism, समय का क्रम
+Q: इन रचनाओं को पहली बार छपने के क्रम में रखिए।
+[list]
+EXP: Barth 1967, Hassan 1971, Lyotard 1979, Hutcheon 1988, Eagleton 1996। हमला सबसे बाद में आता है, इससे Eagleton की जगह तय हो जाती है। Option d Hutcheon को Lyotard से पहले रखता है, पर वे तब लिखती हैं जब Lyotard की छेड़ी हुई बहस पहले से चल रही है।
+
+N: 5
+T: Habermas, unfinished project
+Q: assertion और reason पढ़िए।
+Assertion (A): Jürgen Habermas मानते हैं कि modernity का project नाकाम हो गया है और उसे छोड़ देना चाहिए।
+Reason (R): उनके अनुसार विज्ञान, नैतिकता और कला विशेषज्ञों के अलग-अलग क्षेत्र बन गए और रोज़ के जीवन से कट गए।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: उनका शीर्षक ही बता देता है: modernity एक *unfinished* project है, यानी उसे पूरा करना है, छोड़ना नहीं। R बताता है कि उनके हिसाब से गड़बड़ कहाँ हुई। Option a इसलिए लुभाता है कि R निराश होने का अच्छा कारण लगता है, पर Habermas उससे उलटा नतीजा निकालते हैं।
+
+N: 6
+T: Lyotard, ज्ञान को सही ठहराने वाली दो कहानियाँ
+Q: *The Postmodern Condition* में Lyotard दो बड़ी कहानियाँ बताते हैं जिनसे ज्ञान को सही ठहराया जाता था। वे कहानियाँ किसकी हैं?
+a) वर्ग संघर्ष और unconscious की
+b) जनता की मुक्ति (emancipation) और Spirit के जीवन की
+c) मनुष्य के पतन (fall of man) और survival of the fittest की
+d) मुक्त बाज़ार और welfare state की
+EXP: पहली कहानी राजनीतिक और फ़्रांसीसी है: ज्ञान जनता को आज़ाद करता है। दूसरी दार्शनिक और जर्मन है, Hegel से आई हुई: सारा ज्ञान मिलकर एक पूरी चीज़ बनता है। वर्ग संघर्ष पहली कहानी के एक रूप का हिस्सा है, पर unconscious Lyotard की दो कहानियों में नहीं है।
+
+N: 7
+T: Parody पर Jameson और Hutcheon
+Q: इनमें से कौन से statements सही हैं?
+A. Jameson pastiche को "blank parody" कहते हैं।
+B. Hutcheon postmodern parody को आलोचना का एक रूप मानती हैं।
+C. Jameson pastiche की तारीफ़ करते हैं क्योंकि वह हमें इतिहास का बोध लौटाता है।
+D. Hutcheon मानती हैं कि postmodern उपन्यासों को इतिहास में कोई दिलचस्पी नहीं है।
+a) सिर्फ़ A और B
+b) सिर्फ़ A और C
+c) सिर्फ़ B और D
+d) सिर्फ़ A, B और D
+EXP: C, Jameson को उलट देता है: उनके लिए pastiche इस बात की निशानी है कि इतिहास का बोध खो गया। D, Hutcheon को उलट देता है: उनका मुख्य उदाहरण, historiographic metafiction, इतिहास के बारे में ही है। D ग़लत दिख जाए, तो c और d एक साथ गए।
+
+N: 8
+T: Jameson, जूतों के दो जोड़े
+Q: एक critic Van Gogh के बनाए किसान के जूतों के पास Andy Warhol की *Diamond Dust Shoes* रखते हैं, यह दिखाने के लिए कि दूसरी तस्वीर में सतह के पीछे कुछ बचा ही नहीं। critic कौन हैं, और शब्द क्या है?
+EXP: Postmodern कला के बारे में Jameson की बात इसी तुलना से शुरू होती है: किसान के जूते हमें मेहनत की दुनिया तक ले जाते हैं, दूसरे जूते सिर्फ़ माल और image हैं। Baudrillard ने भी Warhol और सतह पर लिखा है, इसलिए a लुभाता है। पर तस्वीरों की यह जोड़ी और यह शब्द Jameson के हैं।
+
+N: 9
+T: Jencks, architecture
+Q: किस critic ने कहा कि modern architecture July 1972 के एक दिन मर गई, जब St Louis की एक housing estate बारूद से गिराई गई?
+EXP: Jencks यह *The Language of Post-Modern Architecture* (1977) में कहते हैं, और *double coding* भी उन्हीं का शब्द है। Venturi पास लगते हैं, क्योंकि *Learning from Las Vegas* 1972 में ही आई, पर उनका मशहूर वाक्य "Less is a bore" है। Mies उसी modern style के प्रतिनिधि हैं जिसे मरा हुआ बताया गया।
+
+N: 10
+T: Hutcheon, historiographic metafiction
+Q: Linda Hutcheon जिसे historiographic metafiction कहती हैं, उसका उदाहरण इनमें से कौन सा उपन्यास नहीं होगा?
+EXP: इस तरह का उपन्यास ऐतिहासिक लोगों या दौर को लाता है और साथ ही दिखाता है कि वह ख़ुद एक गढ़ी हुई कहानी है। Rushdie, Doctorow और Fowles दोनों काम करते हैं। Woolf का 1927 का उपन्यास चेतना और स्मृति का modernist अध्ययन है: वह न अपने बनने पर बात करता है, न इस पर कि इतिहास कैसे लिखा जाता है।
+
+N: 11
+T: Eagleton, postmodernity और postmodernism
+Q: *The Illusions of Postmodernism* की शुरुआत में Terry Eagleton दो शब्दों को अलग करते हैं। वे कौन से दो अर्थ देते हैं?
+a) Postmodernism इतिहास का एक दौर है; postmodernity चित्रकला की एक style
+b) Postmodernism फ़्रांसीसी theory है; postmodernity अमेरिकी fiction
+c) Postmodernism आज की culture का एक रूप है; postmodernity इतिहास का एक दौर
+d) Postmodernism उसी आंदोलन का शुरुआती चरण है; postmodernity बाद का चरण
+EXP: शब्द का अंत मदद करता है: *-ity* वाले शब्द किसी हालत या युग का नाम होते हैं (modernity, antiquity), और *-ism* वाले किसी आंदोलन या style का। Option a दोनों को आपस में बदल देता है। Eagleton ख़ुद कहते हैं कि यह फ़र्क़ काम का है, हालाँकि वे अक्सर दोनों के लिए एक ही शब्द चला लेते हैं।
+
+N: 12
+T: Lyotard, What Is Postmodernism?
+Q: कौन से statements Lyotard के निबंध "Answering the Question: What Is Postmodernism?" से मेल खाते हैं?
+A. Postmodern बस वह दौर है जो modern के बाद आता है।
+B. Postmodern कला उसे सामने रखती है जो दिखाया नहीं जा सकता (the unpresentable)।
+C. कोई रचना modern तभी बन सकती है जब वह पहले postmodern हो।
+D. हमें ज्ञान के सारे क्षेत्रों की खोई हुई एकता वापस लानी चाहिए।
+a) सिर्फ़ A और B
+b) सिर्फ़ B और C
+c) सिर्फ़ C और D
+d) सिर्फ़ A, B और D
+EXP: Lyotard यहाँ चौंकाते हैं: postmodern, modern के अंदर का ही साहसी क्षण है। इससे A ग़लत और C सही हो जाता है। D उस पूर्णता की चाह है जिसे वे ठुकराते हैं, क्योंकि निबंध का अंत totality के ख़िलाफ़ लड़ाई के आह्वान से होता है। A और D हटे, तो सिर्फ़ b बचता है।

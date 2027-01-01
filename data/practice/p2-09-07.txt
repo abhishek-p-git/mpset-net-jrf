@@ -1,0 +1,163 @@
+# id: pr-p2-09-07
+# title: Practice: Gender and queer theory
+# paper: 2
+# lesson: p2-09-07
+
+N: 1
+U: 9
+T: Rubin, the sex/gender system
+Q: Which essay introduced the phrase "sex/gender system", and built on Lévi-Strauss's account of the exchange of women?
+a) "Compulsory Heterosexuality and Lesbian Existence"
+b) "The Straight Mind"
+c) "The Traffic in Women"
+d) "Toward a Black Feminist Criticism"
+ANS: c
+EXP: Gayle Rubin's essay of 1975 asks why kinship makes women the gift and men the givers. The word *traffic* in the title points to exchange. Adrienne Rich's essay (a) is tempting, but it speaks of heterosexuality as an institution and does not use the term.
+
+N: 2
+U: 9
+T: Gender and queer theory, terms
+Q: Match the terms with the theorists.
+| A. Hegemonic masculinity | I. Michael Warner |
+| B. Heteronormativity | II. Adrienne Rich |
+| C. Lesbian continuum | III. R. W. Connell |
+| D. Erotic triangle | IV. Eve Kosofsky Sedgwick |
+a) A-III, B-I, C-II, D-IV
+b) A-I, B-III, C-II, D-IV
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-II, C-III, D-I
+ANS: a
+EXP: Connell ranks masculinities, and the one on top is hegemonic (*Masculinities*, 1995). Warner named heteronormativity in the early 1990s. Option c is the trap: it gives the continuum to Sedgwick and the triangle to Rich, but the triangle is the tool of *Between Men* and the continuum belongs to Rich's essay of 1980.
+
+N: 3
+U: 9
+T: Gender and queer theory, chronology
+Q: Arrange these works in order of publication.
+A. *Female Masculinity*
+B. *Between Men*
+C. *Masculinities*
+D. *Bodies That Matter*
+E. *Epistemology of the Closet*
+a) E, B, D, C, A
+b) B, E, C, D, A
+c) B, D, E, A, C
+d) B, E, D, C, A
+ANS: d
+EXP: Sedgwick 1985 and 1990, Butler 1993, Connell 1995, Halberstam 1998. *Between Men* comes before the closet book, which removes a. Then *Bodies That Matter* has to stand between 1990 and 1995, and only d puts it there.
+
+N: 4
+U: 9
+T: Butler, performativity
+Q: Which two statements agree with Judith Butler's account of gender?
+A. Gender expresses an inner core that is there from birth.
+B. Drag suggests that gender is an imitation without an original.
+C. A person is free to choose a new gender each day, like a costume.
+D. Gender is made by the repetition of acts under the pressure of norms.
+a) A and C only
+b) B and D only
+c) B and C only
+d) A and D only
+ANS: b
+EXP: Butler denies the inner core (A) and wrote *Bodies That Matter* partly to correct the costume reading (C). Statement C tempts those who hear "performance" in "performativity". B and D are the two halves of the argument of *Gender Trouble*.
+
+N: 5
+U: 9
+T: Queer theory, the name
+Q: Who used the title "Queer Theory" for a conference in 1990 and for an issue of the journal *differences* in 1991?
+a) Judith Butler
+b) Gayle Rubin
+c) Teresa de Lauretis
+d) Lee Edelman
+ANS: c
+EXP: De Lauretis proposed the phrase to unsettle the formula "lesbian and gay". Butler is the tempting option, because *Gender Trouble* (1990) is called a founding text of the field, but Butler did not name it.
+
+N: 6
+U: 9
+T: Sedgwick, the universalizing view
+Q: Read the assertion and the reason.
+Assertion (A): In *Epistemology of the Closet* Sedgwick says that the question of homosexuality concerns only a small and distinct minority.
+Reason (R): She holds that the division between homosexual and heterosexual has shaped modern Western culture as a whole.
+a) (A) is false, but (R) is true
+b) (A) is true, but (R) is false
+c) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+d) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+ANS: a
+EXP: A states the minoritizing view alone. Sedgwick describes it beside the universalizing view and shows that the culture holds both; she does not limit the question to a minority. R is the main claim of the book, and it speaks against A.
+
+N: 7
+U: 9
+T: Wittig and Beauvoir
+Q: "Lesbians are not women." What does Monique Wittig mean by this sentence?
+a) That lesbians have a different biology
+b) That "woman" has a meaning only within the heterosexual system, which the lesbian refuses
+c) That lesbians should live and write as men do
+d) That women's writing must flow from the female body
+ANS: b
+EXP: For Wittig "man" and "woman" are political classes, like master and slave, and not facts of nature. Whoever steps outside the relation steps outside the class. Option d is the position of *écriture féminine*, associated with Cixous, which Wittig rejects.
+
+N: 8
+U: 9
+T: Same-sex love in Indian writing
+Q: Match the works with the writers or editors.
+| A. "Lihaaf" | I. Ugra |
+| B. *Chocolate* | II. Ruth Vanita and Saleem Kidwai |
+| C. *Same-Sex Love in India* | III. R. Raj Rao |
+| D. *The Boyfriend* | IV. Ismat Chughtai |
+a) A-IV, B-III, C-II, D-I
+b) A-I, B-IV, C-II, D-III
+c) A-II, B-I, C-III, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Chughtai's Urdu story is of 1942 and Ugra's Hindi collection of 1927. Both caused a scandal, so they are easily changed round, as in option b. Vanita also translated *Chocolate*, but the anthology of 2000 is the work she edited with Kidwai.
+
+N: 9
+U: 9
+T: Halberstam, The Queer Art of Failure
+Q: Which book argues that failing, forgetting and being silly can be ways of refusing a narrow idea of success, and takes many of its examples from animated films?
+a) *The Queer Art of Failure*
+b) *No Future*
+c) *Cruising Utopia*
+d) *Undoing Gender*
+ANS: a
+EXP: This is Jack Halberstam's book of 2011. Edelman's *No Future* (2004) also refuses an ideal, but its target is the figure of the Child in politics. Muñoz's *Cruising Utopia* (2009) goes the other way and looks for hope.
+
+N: 10
+U: 9
+T: Sources of performativity
+Q: Which two thinkers of language stand behind the idea of performativity in Judith Butler?
+A. J. L. Austin
+B. Noam Chomsky
+C. Jacques Derrida
+D. Leonard Bloomfield
+a) A and B only
+b) B and D only
+c) A and C only
+d) C and D only
+ANS: c
+EXP: Austin showed that some utterances do things instead of reporting them. Derrida added that they work only as repetitions of a known formula. Chomsky and Bloomfield are linguists of structure, and a student who remembers only Austin may be drawn to option a.
+
+N: 11
+U: 9
+T: Connell, types of masculinity
+Q: In R. W. Connell's scheme, what is the position of men who do not live up to the dominant ideal of manhood but still gain from it?
+a) Hegemonic
+b) Complicit
+c) Subordinated
+d) Marginalized
+ANS: b
+EXP: Complicit masculinity covers the many men who share in the advantage without standing in the front line. Subordinated refers above all to gay men, and marginalized to men kept down by class or race. Hegemonic is the ideal itself, which few men fully embody.
+
+N: 12
+U: 9
+T: Queer theory and gay studies, statements
+Q: Which statements are correct?
+A. E. M. Forster's *Maurice* was published only after his death.
+B. Radclyffe Hall's *The Well of Loneliness* and Woolf's *Orlando* came out in the same year.
+C. "The Love that dare not speak its name" is a phrase from a novel by Oscar Wilde.
+D. *Between Men* draws on René Girard's idea of triangular desire.
+a) A and B only
+b) B, C and D only
+c) A, C and D only
+d) A, B and D only
+ANS: d
+EXP: Forster died in 1970 and *Maurice* appeared in 1971. Hall's novel and *Orlando* are both of 1928. C is false: the phrase closes the poem "Two Loves" by Lord Alfred Douglas, and Wilde was only questioned about it in court in 1895.

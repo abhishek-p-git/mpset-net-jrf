@@ -1,0 +1,158 @@
+# id: pr-p2-08-09
+# title: Practice: Indian poetics
+# paper: 2
+# lesson: p2-08-09
+
+N: 1
+U: 8
+T: Bharata, sattvika bhavas
+Q: Which of these is NOT one of the eight *sattvika bhavas* in the *Natyashastra*?
+a) *Stambha* (being stunned)
+b) *Sveda* (sweat)
+c) *Romancha* (hair standing on end)
+d) *Nirveda* (world-weariness)
+ANS: d
+EXP: The sattvika bhavas are signs of the body that cannot be faked, and a, b and c are all of this kind. *Nirveda* is a state of mind: Bharata puts it first among the 33 passing feelings, and later critics make it the basis of shanta. Ask whether a camera could photograph it, and the odd one shows itself.
+
+N: 2
+U: 8
+T: Bharata, origin of the rasas
+Q: Bharata derives four rasas from the four others. Which rasa does he derive from *raudra*?
+a) *Hasya*
+b) *Karuna*
+c) *Adbhuta*
+d) *Bhayanaka*
+ANS: b
+EXP: The result of fury is death and loss, and so *karuna*. *Hasya* comes from *shringara*, *adbhuta* from *vira* and *bhayanaka* from *bibhatsa*. Option d tempts because anger frightens, but Bharata links the terrible with the loathsome.
+
+N: 3
+U: 8
+T: Four readings of the rasa sutra
+Q: Match the critics with the key terms of their readings of the rasa sutra.
+| A. Bhatta Lollata | I. *Anumiti* and the painted horse |
+| B. Shankuka | II. *Abhivyakti* of latent impressions |
+| C. Bhatta Nayaka | III. *Utpatti* in the character |
+| D. Abhinavagupta | IV. *Bhavakatva* and *bhojakatva* |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-I, C-IV, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: The order of the critics is production, inference, enjoyment, manifestation, so Lollata is III and Shankuka I. That leaves b and c. The two special powers of poetry are Bhatta Nayaka's, and Abhinavagupta rejects them as needless, since the emotion already lies in the viewer.
+
+N: 4
+U: 8
+T: Modern Indian critics
+Q: Match the critics with their books.
+| A. Sri Aurobindo | I. *The Transformation of Nature in Art* |
+| B. Ananda Coomaraswamy | II. *Suggestion and Statement in Poetry* |
+| C. Krishna Rayan | III. *After Amnesia* |
+| D. G. N. Devy | IV. *The Future Poetry* |
+a) A-IV, B-I, C-II, D-III
+b) A-I, B-IV, C-II, D-III
+c) A-IV, B-I, C-III, D-II
+d) A-IV, B-II, C-I, D-III
+ANS: a
+EXP: Aurobindo's book looks to a coming poetry of the mantra, and Coomaraswamy writes on art and not on poems, so A-IV and B-I. *Suggestion* is the English for dhvani, which points to Rayan. Devy's "amnesia" is the forgetting of the regional traditions under colonial rule.
+
+N: 5
+U: 8
+T: Vamana, the three ritis
+Q: According to Vamana, which style (*riti*) contains all ten gunas?
+a) *Vaidarbhi*
+b) *Gaudi*
+c) *Panchali*
+d) *Sukumara*
+ANS: a
+EXP: Vaidarbhi is complete, while Gaudi lives mainly by force and brilliance and Panchali by sweetness and softness. *Sukumara*, the tender way, is not a riti of Vamana but one of the *margas* of Kuntaka.
+
+N: 6
+U: 8
+T: Mahimabhatta, Vyaktiviveka
+Q: Which critic wrote the *Vyaktiviveka* to show that what is called dhvani is really a form of inference?
+a) Kshemendra
+b) Mammata
+c) Kuntaka
+d) Mahimabhatta
+ANS: d
+EXP: Mahimabhatta (11th century) places every suggested meaning under *anumana*, inference. Kuntaka also refuses dhvani a throne of its own, which makes option c tempting, but he puts it under vakrokti. Mammata defends dhvani.
+
+N: 7
+U: 8
+T: Tolkappiyam, the five tinai
+Q: Match the *tinai* of Tamil love poetry with the phase of love.
+| A. *Kurinji* | I. Patient waiting |
+| B. *Mullai* | II. Separation and the hard journey |
+| C. *Marutam* | III. Union of the lovers |
+| D. *Palai* | IV. Unfaithfulness and sulking |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: Use the landscapes. Lovers meet secretly in the mountains (kurinji), and the wasteland (palai) has to be crossed, so a and d go. In the forest of mullai the wife waits for the rains and her husband's return, and in rich farmland (marutam) he goes to other women.
+
+N: 8
+U: 8
+T: Anandavardhana, Dhvanyaloka
+Q: Which statements about the theory of the *Dhvanyaloka* are correct?
+A. A figure of speech, and not only an emotion, may be suggested.
+B. In *gunibhuta-vyangya* poetry the suggested meaning is subordinate to the expressed one.
+C. *Chitra* is the highest class of poetry.
+D. Rasa can be suggested but cannot be directly stated.
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: *Chitra*, mere picture, is the lowest class, so C is false and only option b is left. Suggestion can be of an idea, a figure or a rasa, and the last is the highest because naming an emotion does not make anyone feel it.
+
+N: 9
+U: 8
+T: Sanskrit poetics, chronology
+Q: Arrange these works in order of time.
+A. Vishvanatha, *Sahityadarpana*
+B. Mammata, *Kavyaprakasha*
+C. Jagannatha, *Rasagangadhara*
+D. Dandin, *Kavyadarsha*
+a) D, A, B, C
+b) B, D, A, C
+c) D, B, A, C
+d) D, B, C, A
+ANS: c
+EXP: Dandin belongs to about the seventh or eighth century, Mammata to the eleventh, Vishvanatha to the fourteenth and Jagannatha to the seventeenth. The early critics write on ornament and the late ones write summaries, so D is first. Jagannatha at the Mughal court closes the line.
+
+N: 10
+U: 8
+T: Rajashekhara, two kinds of talent
+Q: In the *Kavyamimamsa* Rajashekhara divides *pratibha* (talent) into *karayitri* and *bhavayitri*. What does the second belong to?
+a) The good reader or critic, who appreciates
+b) The poet, who creates
+c) The actor, who performs
+d) The teacher, who passes on the rules
+ANS: a
+EXP: *Karayitri* is from the root "to make" and is the poet's creative talent. *Bhavayitri* is the talent of the one who receives the poem and brings it to life in the mind, close to the sahridaya. Option b describes the first term.
+
+N: 11
+U: 8
+T: Kuntaka, svabhavokti
+Q: Read the assertion and the reason.
+Assertion (A): Kuntaka counts *svabhavokti*, natural description, among the ornaments of poetry.
+Reason (R): For Kuntaka the nature of a thing is what poetry adorns.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: d
+EXP: Kuntaka rejects svabhavokti as an ornament exactly because of R: if the nature of a thing is the body to be adorned, it cannot also be the jewel. A tempts because Dandin and many others do list it as a figure.
+
+N: 12
+U: 8
+T: Upama, its four parts
+Q: In the simile "Her face is like the moon", which of the four parts of *upama* is left unsaid?
+a) *Upameya*
+b) *Upamana*
+c) *Sadharana dharma*
+d) *Vachaka*
+ANS: c
+EXP: The face is the upameya, the moon the upamana and "like" the vachaka. The shared quality, brightness or beauty, is not stated, so this is an incomplete simile (*luptopama*). "Her face is *bright* like the moon" would have all four.

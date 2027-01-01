@@ -1,0 +1,94 @@
+N: 1
+T: Ambedkar, Castes in India
+Q: 1916 में Columbia University में पढ़े गए अपने शुरुआती paper "Castes in India" में B. R. Ambedkar किस प्रथा को जाति का सार मानते हैं?
+a) अलग बैठकर खाना
+b) समूह के अंदर ही शादी
+c) पुश्तैनी पेशा
+d) छुआछूत
+EXP: Ambedkar का तर्क है कि endogamy, यानी सिर्फ़ समूह के अंदर शादी, एक class को बंद जाति बना देती है। पुश्तैनी पेशा आम तौर पर दी जाने वाली व्याख्या है, इसलिए लुभाता है। पर काम तो ऐसे बहुत से समाजों में भी बाप से बेटे को मिलता है जहाँ जाति नहीं है; जाति शादी के बंद दरवाज़े से बनती है।
+
+N: 2
+T: Dalit studies, रचनाएँ और लेखक
+Q: रचनाओं को उनके लेखकों या संपादकों से मिलाइए।
+[table]
+EXP: Dhasal की *Golpitha* (1972) कविता है और Dangle की *Poisoned Bread* (1992) संकलन। दोनों Dalit Panther थे, और option a इन्हें आपस में बदल देता है। Rege Dalit औरतों की गवाहियों पर लिखती हैं और Ilaiah श्रम की Bahujan culture पर; b इन दोनों को उलट देता है।
+
+N: 3
+T: जाति के ख़िलाफ़ लेखन, क्रम
+Q: इन रचनाओं को पहले प्रकाशन के क्रम में रखिए।
+[list]
+EXP: Phule की *Gulamgiri* 1873 की है, Ambedkar की किताब 1936, Dhasal की कविताएँ 1972, Limbale की जीवन-कथा 1984 और Valmiki की 1997। Options b और d Ambedkar से शुरू होते हैं और Phule को भूल जाते हैं। a और c के बीच यह याद रखिए कि पहले Panthers की कविता आई, 1980 के दशक की मराठी जीवन-कथाएँ उसके बाद।
+
+N: 4
+T: Gopal Guru, Dalit औरतें
+Q: assertion और reason पढ़िए।
+Assertion (A): Gopal Guru मानते हैं कि Dalit औरतों के पास अलग संगठित होने और अलग बोलने के ठोस कारण हैं।
+Reason (R): उनके अनुसार वे जाति पर ऊँची जाति के feminism की चुप्पी भी झेलती हैं और Dalit समुदाय के अंदर मर्दों का राज भी।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: "Dalit Women Talk Differently" (1995) में Guru एक बाहरी और एक अंदरूनी कारण देते हैं, और R में दोनों हैं। वे Dalit पुरुष हैं और आंदोलन के समर्थक, इसलिए पाठक को शक हो सकता है कि वे आंदोलन के मर्दों की आलोचना करेंगे। वे करते हैं, इसलिए c ग़लत है।
+
+N: 5
+T: Sharmila Rege, standpoint
+Q: इनमें से कौन से statements Sharmila Rege के 1998 के निबंध और 2006 की किताब से मेल खाते हैं?
+A. Dalit feminist standpoint से सिर्फ़ वही औरत सोच सकती है जो Dalit पैदा हुई हो।
+B. सिर्फ़ "difference" का जश्न मनाने से हर समूह अपने-अपने कोने में रह सकता है।
+C. Dalit औरतों की जीवन-कथाओं को testimonios की तरह, यानी ज्ञान की तरह, पढ़ा जा सकता है।
+D. जाति Dalit आंदोलन का सवाल है, feminism का नहीं।
+EXP: Rege difference से standpoint की तरफ़ जाती हैं (B) और मराठी जीवन-कथाओं को गवाही की तरह पढ़ती हैं (C)। D वही अंधापन है जिस पर वे हमला करती हैं। A इसलिए लुभाता है कि standpoint जन्म जैसी चीज़ लगता है, पर वे कहती हैं कि non-Dalit feminists भी वहाँ से सोचना सीख सकती हैं।
+
+N: 6
+T: Kancha Ilaiah
+Q: Kancha Ilaiah की *Why I Am Not a Hindu* के बारे में कौन सा statement सही नहीं है?
+a) इसका शीर्षक Bertrand Russell की एक किताब के शीर्षक पर खेलता है
+b) यह पैदा करने वाले श्रम की culture को Brahminical culture के सामने रखती है
+c) यह Dalit Panthers में शामिल हुए एक Mahar की autobiography है
+d) इसका उपशीर्षक इसे Sudra critique कहता है
+EXP: Ilaiah Telangana की एक गड़रिया जाति से हैं और *Dalitbahujan*, यानी Dalits और पिछड़ी जातियों, दोनों के लिए लिखते हैं। किताब में बचपन की यादें हैं, जिससे c मुमकिन लगता है, पर यह एक राजनीतिक तर्क है। Mahar और Panthers Maharashtra के हैं।
+
+N: 7
+T: Swanubhuti और sahanubhuti
+Q: एक हिंदी critic लिखता है: "उस मशहूर उपन्यासकार को ग़रीबों से प्यार था, पर उसने मरी हुई भैंस सड़क से देखी। हमने उसे ढोया।" यह फ़ैसला किस विचार पर टिका है?
+EXP: Critic जिए हुए अनुभव (*swanubhuti*) को बाहर की सहानुभूति से ऊपर रखता है। *Sahanubhuti* उस चीज़ का नाम है जो उपन्यासकार के पास थी, इसलिए वह वाक्य में मौजूद है, पर जिस पैमाने से उसे परखा गया वह दूसरा है। *Rasa* और *dhvani* संस्कृत काव्यशास्त्र के शब्द हैं।
+
+N: 8
+T: English में लिखने वाले tribal लेखक
+Q: लेखकों को उनकी रचनाओं से मिलाइए।
+[table]
+EXP: Baskey एक Santhal उपनाम है, इसलिए Shekhar साफ़ हैं, पर वे हर option में हैं और असली काम बाक़ी तीनों पर है। Kire और Ao दोनों Naga लेखिकाएँ हैं, और option a उन्हें आपस में बदल देता है: Ao ने "war zone" की कहानियाँ लिखीं, Kire ने एक शिकारी की खोज का उपन्यास। *The Black Hill* Mamang Dai के Arunachal Pradesh में घटती है।
+
+N: 9
+T: Mahasweta Devi, Aranyer Adhikar
+Q: Mahasweta Devi का बांग्ला उपन्यास *Aranyer Adhikar* ("जंगल पर अधिकार") किसके बारे में है?
+a) हिमालय का Chipko आंदोलन
+b) 1967 का Naxalite विद्रोह
+c) Santhal विद्रोही Dopdi Mejhen
+d) Birsa Munda और उनका विद्रोह
+EXP: 1977 का यह उपन्यास Birsa Munda और 1899-1900 के *Ulgulan* की कहानी है। Dopdi Mejhen भी उन्हीं की पात्र है, पर वह "Draupadi" कहानी में है, और Naxalite साल *Mother of 1084* के पीछे हैं। "जंगल" शब्द की वजह से Chipko लुभाता है।
+
+N: 10
+T: Linda Tuhiwai Smith
+Q: कौन सी किताब कहती है कि colonised लोगों के लिए "research" सबसे गंदे शब्दों में से एक रहा है, और पूछती है कि किसी अध्ययन का मालिक कौन है और उससे किसका भला होता है?
+EXP: Maori विद्वान Linda Tuhiwai Smith ने यह किताब 1999 में छपवाई। Guru और Sarukkai की *The Cracked Mirror* पास की है, क्योंकि वह पूछती है कि किसके अनुभव का सिद्धांत कौन बनाए, पर उसका क्षेत्र जाति और भारतीय social science है। *Manifest Manners* Vizenor की है, और *Painted Words* Devy का संकलन।
+
+N: 11
+T: Vizenor, survivance
+Q: Gerald Vizenor *survivance* शब्द से कहना चाहते हैं कि Native American कहानियाँ
+a) एक ऐसी culture के दस्तावेज़ हैं जो मर चुकी है
+b) मौखिक मिथकों का standard English में अनुवाद हैं
+c) इस बात का सबूत हैं कि tribes मुख्यधारा में मिल गए हैं
+d) एक सक्रिय मौजूदगी हैं जो पीड़ित की भूमिका से इनकार करती है
+EXP: यह शब्द survival और resistance को जोड़ता है। कहानियाँ सुनाना, अक्सर trickster वाले मज़ाक के साथ, यहीं और अभी मौजूद होना है। Option a "vanishing Indian" की वही तस्वीर है जिससे Vizenor लड़ते हैं, और c ज़िंदा रहने को घुल-मिल जाना समझ लेता है।
+
+N: 12
+T: Bama, Karukku और Sangati
+Q: Bama पर इन दो statements को देखिए।
+Statement I: *Karukku* शीर्षक ताड़ के उन पत्तों की बात करता है जिनके दोनों किनारों पर दाँत होते हैं।
+Statement II: *Karukku* में convent वह अकेली जगह है जहाँ लेखिका को लगता है कि जाति मिट गई है।
+a) दोनों statements सही हैं
+b) दोनों statements ग़लत हैं
+c) Statement I सही है, पर Statement II ग़लत है
+d) Statement I ग़लत है, पर Statement II सही है
+EXP: दोनों तरफ़ काटने वाला पत्ता ही किताब की तस्वीर है, इसलिए I सही है। Bama ग़रीब बच्चों की सेवा के लिए convent में गईं, वहाँ जाति और आराम पाया, और उसे छोड़ दिया, इसलिए II उनकी कहानी का उलटा है। जिसे बस इतना पता है कि वे nun थीं, वह a चुन सकता है।

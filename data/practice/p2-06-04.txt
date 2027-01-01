@@ -1,0 +1,156 @@
+# id: pr-p2-06-04
+# title: Practice: Indian English
+# paper: 2
+# lesson: p2-06-04
+
+N: 1
+U: 6
+T: Hobson-Jobson, the title
+Q: The title of Yule and Burnell's glossary *Hobson-Jobson* (1886) comes from:
+a) the names of two clerks of the East India Company who began the word list
+b) a mourning cry heard at Muharram, as British soldiers repeated it
+c) two comic servants in a Victorian farce about Calcutta
+d) the Madras name for the mixed speech of butlers and their masters
+ANS: b
+EXP: The cry "Ya Hasan! Ya Husain!" was turned into two English-sounding names, and the authors used the phrase because their whole book is about foreign words bent to fit English mouths. Option a is the tempting guess, since the phrase looks like a pair of surnames, but the two real names are Yule and Burnell. The speech of butlers is Butler English.
+
+N: 2
+U: 6
+T: How Indian words in English are made
+Q: Match the process with the example.
+| A. Hybrid | I. *twice-born* |
+| B. Loan translation | II. *prepone* |
+| C. New formation from English parts | III. *gherao* |
+| D. Loan | IV. *goondaism* |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: c
+EXP: Cut each word and ask the language of each piece. *Goonda* is Indian and *-ism* is a suffix of English, so it is a hybrid; *gherao* is wholly Indian. *Twice-born* looks like a new formation too, but it puts the Sanskrit *dvija* into English words, which makes it a loan translation, and only *prepone* is left for C.
+
+N: 3
+U: 6
+T: Order of texts on Indian English
+Q: Arrange these in order of publication.
+A. Probal Dasgupta, *The Otherness of English*
+B. Yule and Burnell, *Hobson-Jobson*
+C. Braj B. Kachru, *The Indianization of English*
+D. Raja Rao, foreword to *Kanthapura*
+E. Rita Kothari and Rupert Snell (eds), *Chutnefying English*
+a) B, D, C, A, E
+b) B, C, D, A, E
+c) D, B, C, E, A
+d) B, D, A, C, E
+ANS: a
+EXP: 1886, 1938, 1983, 1993, 2011. The glossary is Victorian and Raja Rao wrote before Independence, so B and D come first and only a and d are left. Option d puts Dasgupta before Kachru, but Dasgupta wrote ten years later, when Kachru's ideas were already being discussed everywhere.
+
+N: 4
+U: 6
+T: Raja Rao, foreword to Kanthapura
+Q: Which statements agree with Raja Rao's foreword to *Kanthapura*?
+A. English is the language of our intellectual make-up but not of our emotional make-up.
+B. Indian writers should try to write exactly as the English do.
+C. The tempo of Indian life must enter our English expression.
+D. Our English will one day be a dialect as distinctive as the Irish or the American.
+E. English is an alien language and should be given up by Indian novelists.
+a) A, B and C only
+b) C, D and E only
+c) B, D and E only
+d) A, C and D only
+ANS: d
+EXP: Rao says "We cannot write like the English. We should not", which strikes out B. He also says that English is not really an alien language to us, so E goes, though careless readers remember the word "alien" from that very sentence. The three statements left are the difficulty, the style and the programme of the foreword.
+
+N: 5
+U: 6
+T: Kachru, functions of English in India
+Q: Match the functions of English in India, as Kachru names them, with an example.
+| A. Instrumental | I. A High Court gives its judgment in English. |
+| B. Regulative | II. A poet of Mumbai publishes a book of English verse. |
+| C. Interpersonal | III. A student in Indore learns engineering from English textbooks. |
+| D. Imaginative | IV. A Tamil and a Punjabi colleague talk in English. |
+a) A-III, B-I, C-IV, D-II
+b) A-I, B-III, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-III, D-II
+ANS: a
+EXP: Imaginative is literature, and every option has it, so the other three decide. Regulative means that English regulates, that is, rules through courts and offices. Instrumental tempts one to think of any tool, also of a court, but Kachru means the instrument of learning, the medium of education.
+
+N: 6
+U: 6
+T: Hybrid words, assertion and reason
+Q: Read the assertion and the reason.
+Assertion A: In Kachru's sense, *policewallah* is a hybrid word but *chaywallah* is not.
+Reason R: A hybrid must join at least one element from English with one from an Indian language.
+a) Both A and R are true, but R is not the correct explanation of A
+b) Both A and R are true, and R is the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: b
+EXP: *Police* is English and *wallah* is Indian, so the first word has one parent from each side. *Chay* and *wallah* are both Indian. R is the definition that separates the two words, so it explains A; someone who chooses a has checked both sentences but not asked "why?".
+
+N: 7
+U: 6
+T: Prator, Quirk, Kachru, Schneider
+Q: Who attacked the acceptance of local models of English for schools in "The British Heresy in TESL" (1968)?
+a) Randolph Quirk
+b) Edgar Schneider
+c) Clifford Prator
+d) Robert Phillipson
+ANS: c
+EXP: Prator was an American who thought some British linguists too ready to accept Indian or African English as a goal. Quirk tempts because he defended a single standard too, but he was British himself and wrote on the subject in 1985 and 1990. Kachru answered both men.
+
+N: 8
+U: 6
+T: Schneider, phases of a new English
+Q: In Edgar Schneider's model of postcolonial Englishes, what comes directly after nativisation?
+a) Foundation
+b) Differentiation
+c) Exonormative stabilisation
+d) Endonormative stabilisation
+ANS: d
+EXP: The order is foundation, exonormative stabilisation, nativisation, endonormative stabilisation, differentiation. *Exo-* is outside and *endo-* is inside: first the norm is abroad, then people make the language their own, then they accept a norm at home. Option c is the tempting one, because the two words look alike, but it stands before nativisation.
+
+N: 9
+U: 6
+T: Babu English
+Q: Which description fits Babu English?
+a) The ornate, over-polite written English of clerks who had learnt it mainly from books
+b) A minimal pidgin of household servants in the Madras Presidency
+c) The educated accent described at Hyderabad as a model for classrooms
+d) A mixture of Hindi and English inside one sentence, spread by films and advertising
+ANS: a
+EXP: The babu had too much language, not too little: long words, poetic phrases and flowers of politeness. Option b is Butler English, its opposite. Option c is General Indian English and option d is Hinglish.
+
+N: 10
+U: 6
+T: Indian English, sounds
+Q: For many Indian speakers *vine* and *wine* sound alike. What is the reason?
+a) Indian languages have retroflex stops.
+b) Their languages usually have one sound where British English has /v/ and /w/.
+c) Indian English gives each syllable about the same time.
+d) Indian English uses dental stops for the two *th* sounds.
+ANS: b
+EXP: Hindi, for example, has the single letter व, and speakers use its sound [ʋ] in both words. The other three options are all true features of Indian English, and that is the trap: each is a fact, but only b explains this pair. Ask which sounds differ in the pair, here only the first consonant.
+
+N: 11
+U: 6
+T: Indian English, grammar
+Q: Which sentence shows reduplication used as a piece of grammar?
+a) I am having two brothers.
+b) You will come tomorrow, isn't it?
+c) She bought small small boxes for the sweets.
+d) I don't know where is he living.
+ANS: c
+EXP: The adjective is doubled, as in Hindi छोटे छोटे, and the doubling adds a meaning: many boxes, each of them small. Option a is the progressive with a verb of state, b the single tag for all sentences, and d the question order kept inside a sentence. All four are Indian English, so the term in the question decides.
+
+N: 12
+U: 6
+T: Hinglish and Indian English
+Q: Which of these is an example of Hinglish rather than of Indian English?
+a) My cousin-brother is out of station.
+b) Kindly do the needful.
+c) He is knowing the answer, no?
+d) Yaar, mera *phone* switch off ho gaya.
+ANS: d
+EXP: Hinglish mixes the two languages inside one sentence, and only d has Hindi words and Hindi grammar with English pieces set into them. In a, b and c every word is English; only the use is Indian. Option a tempts because *cousin-brother* sounds so Indian, but both its parts are English.

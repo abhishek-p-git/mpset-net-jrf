@@ -1,0 +1,163 @@
+# id: pr-p2-03-14
+# title: Practice: African and Caribbean fiction
+# paper: 2
+# lesson: p2-03-14
+
+N: 1
+U: 3
+T: Achebe, Things Fall Apart
+Q: For what act is Okonkwo sent into exile for seven years in *Things Fall Apart*?
+a) He beats his wife during the Week of Peace
+b) He strikes the last blow at Ikemefuna
+c) He kills a messenger of the white government
+d) His gun goes off and kills a clansman
+ANS: d
+EXP: At a funeral Okonkwo's gun goes off by accident and kills the dead man's young son, a member of the clan, which the law punishes with seven years away. The killing of Ikemefuna tempts because it is his worst act, but the Oracle had ordered that death. The messenger dies at the end of the book, just before Okonkwo hangs himself.
+
+N: 2
+U: 3
+T: Ngugi, chronology
+Q: Arrange these novels by Ngũgĩ wa Thiong'o in order of publication.
+A. *Petals of Blood*
+B. *The River Between*
+C. *Devil on the Cross*
+D. *Weep Not, Child*
+E. *A Grain of Wheat*
+a) D, B, E, A, C
+b) B, D, E, A, C
+c) D, E, B, A, C
+d) D, B, E, C, A
+ANS: a
+EXP: The years are 1964, 1965, 1967, 1977 and 1980. Option b is the trap, because *The River Between* was written first but published second. *Devil on the Cross* must be last: it is the Gikuyu novel that he wrote in prison after *Petals of Blood*.
+
+N: 3
+U: 3
+T: Characters in African novels
+Q: Match the characters with the novels.
+| A. Azaro | I. *Second-Class Citizen* |
+| B. Kambili | II. *Our Sister Killjoy* |
+| C. Sissie | III. *The Famished Road* |
+| D. Adah | IV. *Purple Hibiscus* |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-II, B-IV, C-III, D-I
+ANS: c
+EXP: Azaro is Okri's spirit child, which leaves b and c. These two differ only in Sissie and Adah. Sissie is the sister of the title *Our Sister Killjoy*, the Ghanaian girl who travels to Germany, and Adah is Emecheta's young mother in London.
+
+N: 4
+U: 3
+T: Naipaul, statements
+Q: Which of these statements about V. S. Naipaul are correct?
+A. He won the Booker Prize for *In a Free State*.
+B. *An Area of Darkness* is a novel set in Trinidad.
+C. Hanuman House in *A House for Mr Biswas* belongs to the Tulsi family.
+D. Ganesh is the hero of *The Mystic Masseur*.
+a) A, B and C only
+b) A, C and D only
+c) B, C and D only
+d) A, B and D only
+ANS: b
+EXP: *An Area of Darkness* (1964) is a book about a journey in India and not a novel, so B is false and every option with B goes. The title sounds like Conrad and Africa, which is the trap. The Booker went to *In a Free State* in 1971, ten years after *Biswas*.
+
+N: 5
+U: 3
+T: Ngugi and Gikuyu
+Q: Assertion (A): After *Petals of Blood* Ngũgĩ wa Thiong'o wrote his novels in Gikuyu.
+Reason (R): He held that a language carries the culture of its people, so that to write in English is to go on seeing with the eyes of the coloniser.
+a) Both (A) and (R) are true and (R) explains (A)
+b) Both (A) and (R) are true but (R) does not explain (A)
+c) (A) is true but (R) is false
+d) (A) is false but (R) is true
+ANS: a
+EXP: *Devil on the Cross* (1980) was written in Gikuyu in prison, and *Wizard of the Crow* came from Gikuyu too. *Decolonising the Mind* (1986) gives exactly the reason in R, so "because" fits between the two. Option b tempts those who remember only that he was in prison, but prison was the occasion and not the reason.
+
+N: 6
+U: 3
+T: Sources of titles
+Q: Match the novels with the sources of their titles.
+| A. *No Longer at Ease* | I. C. P. Cavafy |
+| B. *Weep Not, Child* | II. The Bible |
+| C. *A Grain of Wheat* | III. T. S. Eliot |
+| D. *Waiting for the Barbarians* | IV. Walt Whitman |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-II, C-IV, D-I
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: Achebe took one title from Yeats and the next from Eliot's "Journey of the Magi", so A-III removes a. The grain that must fall into the ground and die is from St John's Gospel, C-II, which only d keeps together with A-III. *Weep Not, Child* is from Whitman's "On the Beach at Night".
+
+N: 7
+U: 3
+T: Selvon, The Lonely Londoners
+Q: What is striking about the language of Sam Selvon's *The Lonely Londoners*?
+a) The characters speak standard English and the narrator speaks dialect
+b) The narrator as well as the characters uses a Caribbean form of English
+c) The novel was first written in French Creole and then translated
+d) The story is told in letters from Trinidad to London
+ANS: b
+EXP: Most older novels put dialect only into the mouths of characters and kept standard English for the telling. Selvon first tried that for this book and then let the narrator too speak a made-up literary form of Trinidadian English. Option a turns the matter round: Moses and Galahad do not speak standard English.
+
+N: 8
+U: 3
+T: Rhys, Wide Sargasso Sea
+Q: Which of these statements about *Wide Sargasso Sea* are correct?
+A. Part One is told by Antoinette.
+B. The husband is named Edward Rochester by the narrator of Part Two.
+C. Christophine is the nurse who stays close to Antoinette.
+D. The last part takes place in an attic in England.
+a) A, B and C only
+b) B, C and D only
+c) A, C and D only
+d) A, B and D only
+ANS: c
+EXP: Rhys never gives the husband a name, although every reader knows that he is the Rochester of *Jane Eyre*, so B is false and only option c is left. He takes away his wife's name by calling her Bertha, and Rhys in return leaves him without one. Part Three shows the attic of Thornfield.
+
+N: 9
+U: 3
+T: Coetzee, Foe
+Q: In J. M. Coetzee's *Foe*, which figure from *Robinson Crusoe* cannot tell his own story because he has no tongue?
+a) Friday
+b) Cruso
+c) Xury
+d) Captain Singleton
+ANS: a
+EXP: Friday has lost his tongue, and nobody can say for certain who cut it out. So Susan Barton and the writer Foe can only guess at his story, which is Coetzee's picture of the silenced Black man. Cruso dies on the way home, but he could speak; Xury is the boy whom Defoe's Crusoe sells, and Captain Singleton is the hero of another book by Defoe.
+
+N: 10
+U: 3
+T: Booker Prize, African and Caribbean winners
+Q: Arrange these Booker winners in the order in which they won the prize.
+A. *The Famished Road*
+B. *Life and Times of Michael K*
+C. *A Brief History of Seven Killings*
+D. *In a Free State*
+E. *Disgrace*
+a) D, A, B, E, C
+b) B, D, A, E, C
+c) D, B, E, A, C
+d) D, B, A, E, C
+ANS: d
+EXP: The years are 1971, 1983, 1991, 1999 and 2015. Naipaul comes first, which removes b. The two books by Coetzee stand on either side of Okri, 1983 and 1999 around 1991, and only option d puts A between B and E.
+
+N: 11
+U: 3
+T: Caribbean writers and islands
+Q: Which writer is wrongly paired with the place of birth?
+a) Jean Rhys: Dominica
+b) Jamaica Kincaid: Jamaica
+c) George Lamming: Barbados
+d) Sam Selvon: Trinidad
+ANS: b
+EXP: Jamaica Kincaid is a pen name; she was born Elaine Potter Richardson on Antigua, the island of *Annie John* and *A Small Place*. Jean Rhys may look doubtful because *Wide Sargasso Sea* begins in Jamaica, but she herself was born in Dominica. The novelist from Jamaica is Marlon James.
+
+N: 12
+U: 3
+T: Armah, The Beautyful Ones Are Not Yet Born
+Q: A railway clerk, called only "the man", refuses bribes while his family mocks him and his old classmate Koomson grows rich as a minister. Which novel is this?
+a) *A Man of the People*
+b) *No Longer at Ease*
+c) *The Beautyful Ones Are Not Yet Born*
+d) *Petals of Blood*
+ANS: c
+EXP: It is Ayi Kwei Armah's novel of 1968 about Ghana in the last years of Nkrumah. Achebe's *A Man of the People* also has a corrupt minister, Chief Nanga, but its teller Odili has a name and is a teacher. In *No Longer at Ease* the clerk Obi does take bribes, which is the opposite case.

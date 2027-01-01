@@ -1,0 +1,153 @@
+# id: pr-p2-05-05
+# title: Practice: Meaning: semantics and pragmatics
+# paper: 2
+# lesson: p2-05-05
+
+N: 1
+U: 5
+T: Presupposition, negation test
+Q: "Meera regrets that she sold the house." Which statement remains true when the sentence is changed to "Meera does not regret that she sold the house"?
+a) Meera is unhappy about the sale.
+b) Meera sold the house.
+c) Meera wants the house back.
+d) Meera is glad that she sold the house.
+ANS: b
+EXP: What survives *not* is the presupposition, and *regret* is a trigger that takes the sale for granted in both sentences. Option a belongs only to the positive sentence. Option d goes too far, since a person who does not regret a thing need not be glad of it.
+
+N: 2
+U: 5
+T: Grice, maxims
+Q: A referee is asked about a candidate's ability in philosophy and writes only, "His English is excellent and he is always punctual." By saying far less than is needed, the writer openly flouts which maxim first of all?
+a) Quality
+b) Manner
+c) Quantity
+d) Politeness
+ANS: c
+EXP: The reader needs to know about philosophy and is told too little, so quantity is flouted and the implicature is that the candidate is weak. Nothing said is untrue, so quality stands, and the words are clear, so manner stands. Politeness is not one of Grice's four maxims.
+
+N: 3
+U: 5
+T: Semantics and pragmatics, scholars and terms
+Q: Match the scholars with the ideas.
+| A. Paul Grice | I. Face as the public image that a person claims |
+| B. Erving Goffman | II. Seven types of meaning |
+| C. Geoffrey Leech | III. Conversational implicature |
+| D. J. L. Austin | IV. Felicity conditions |
+a) A-IV, B-I, C-II, D-III
+b) A-III, B-II, C-I, D-IV
+c) A-II, B-I, C-III, D-IV
+d) A-III, B-I, C-II, D-IV
+ANS: d
+EXP: Implicature is Grice's word and felicity conditions are Austin's, so A-III and D-IV leave only b and d. Goffman wrote of face in 1955, before Brown and Levinson used it, which gives B-I and so d. Option a exchanges the two philosophers, the commonest slip in this topic.
+
+N: 4
+U: 5
+T: Sense relations, hyponymy and meronymy
+Q: In which pair is the first word a meronym of the second?
+a) petal, flower
+b) rose, flower
+c) flower, rose
+d) blossom, flower
+ANS: a
+EXP: A meronym names a part, and a flower has petals. A rose is a *kind* of flower, so b is hyponymy, and c gives the same pair with the general word first. *Blossom* and *flower* are near synonyms.
+
+N: 5
+U: 5
+T: Austin, the three acts
+Q: A guard says, "The dog has not been fed today", and the visitor steps back from the gate in fear. Which pairing is right?
+A. The warning is the illocutionary act.
+B. The visitor's fear is a perlocutionary effect.
+C. The sentence, with its sense and reference, is the locutionary act.
+D. If the visitor had laughed, no illocutionary act would have taken place.
+a) A and D only
+b) A, B and C only
+c) B, C and D only
+d) A, B, C and D
+ANS: b
+EXP: What is done *in* saying the words is a warning, what happens *by* saying them is fear, and the words with their meaning are the locution. D is false: a warning that fails to frighten has still been given, so only the perlocution is missing.
+
+N: 6
+U: 5
+T: Searle, classes of speech acts
+Q: "You are dismissed from your post," said by the director of the company to an employee, belongs to which of Searle's classes?
+a) Commissives
+b) Expressives
+c) Declarations
+d) Directives
+ANS: c
+EXP: When the right person says these words the employee has lost the post, so the words themselves change the world: a declaration. A directive tries to make the hearer do something, which tempts here because a superior is speaking, but nothing is asked of the employee.
+
+N: 7
+U: 5
+T: Politeness, positive and negative face
+Q: Assertion (A): "I am terribly sorry to disturb you, but could you move your car?" is addressed to the hearer's negative face.
+Reason (R): Negative face is the wish not to be hindered or imposed upon.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: The apology and the question form admit that the request disturbs the hearer, and that is care for the wish to be left alone. R defines just this wish, so it explains A. Those who read "negative" as "impolite" reject A; in Brown and Levinson the word only marks a wish for freedom.
+
+N: 8
+U: 5
+T: Works on meaning, chronology
+Q: Arrange these works in the order of their first publication.
+A. Searle, *Speech Acts*
+B. Ogden and Richards, *The Meaning of Meaning*
+C. Leech, *Principles of Pragmatics*
+D. Austin, *How to Do Things with Words*
+a) B, D, A, C
+b) D, B, A, C
+c) B, A, D, C
+d) D, A, B, C
+ANS: a
+EXP: The dates are 1923, 1962, 1969 and 1983. Austin comes before Searle, who built on him, so c is out. Options b and d forget that *The Meaning of Meaning* belongs to the 1920s, the years of Richards's early books.
+
+N: 9
+U: 5
+T: Antonyms, kinds
+Q: Which set contains only converse (relational) opposites?
+a) hot and cold, tall and short
+b) alive and dead, true and false
+c) buy and sell, old and young
+d) lend and borrow, parent and child
+ANS: d
+EXP: In a converse pair each word needs the other and both describe one relation: if A lends to B, B borrows from A. Set a is gradable and set b complementary. Set c begins well but *old* and *young* are gradable, so the set is mixed.
+
+N: 10
+U: 5
+T: Deixis, kinds
+Q: Which sentence contains no deictic expression?
+a) I shall meet you there tomorrow.
+b) Water boils at a lower temperature on high mountains.
+c) This is the book that she gave me yesterday.
+d) Come here at once.
+ANS: b
+EXP: Sentence b can be understood without knowing who spoke, where or when. In a the words *I, you, there, tomorrow* wait for the situation, in c *this, me, yesterday* do, and in d both *come* and *here* point to the speaker's place, though the sentence has no pronoun to warn you.
+
+N: 11
+U: 5
+T: Implicature and entailment
+Q: Which statements are correct?
+A. A conversational implicature can be cancelled without contradiction.
+B. "Some students passed" entails "Not all students passed".
+C. "She is a widow" entails "Her husband has died".
+D. To flout a maxim is to break it openly so that the hearer notices.
+a) A and B only
+b) B, C and D only
+c) A, C and D only
+d) A, B, C and D
+ANS: c
+EXP: A, C and D are the textbook facts. B is the trap: "not all" is only an implicature of *some*, for one can say "Some students passed, in fact all of them did" without contradiction. Since it can be cancelled, it is no entailment.
+
+N: 12
+U: 5
+T: Homonymy and polysemy
+Q: Why do dictionaries usually give *bark* (of a dog) and *bark* (of a tree) two separate entries, but *foot* (of a man) and *foot* (of a hill) one entry?
+a) The first pair is homonymous, the second polysemous.
+b) The first pair is polysemous, the second homonymous.
+c) The first pair are homophones with different spellings.
+d) The second pair are converse terms.
+ANS: a
+EXP: No link of meaning joins the sound of a dog to the skin of a tree, so they count as two words with one form. The foot of a hill is a clear extension of the foot of a body, so it is one word with two related senses. Option b has the right terms in the wrong order, and c fails because the spelling is the same.

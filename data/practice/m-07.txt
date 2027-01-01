@@ -1,0 +1,124 @@
+# id: pr-m-07
+# title: Practice: Not, except, odd one out
+# paper: 2
+# lesson: m-07
+
+N: 1
+U: 3
+T: Hardy, novels
+Q: Which of these novels was NOT written by Thomas Hardy?
+a) *The Mill on the Floss*
+b) *The Woodlanders*
+c) *The Trumpet-Major*
+d) *Under the Greenwood Tree*
+ANS: a
+EXP: *The Mill on the Floss* (1860) is George Eliot's, the story of Maggie and Tom Tulliver. The plain question is "Did Hardy write this?", and it gives F, T, T, T. *The Trumpet-Major* looks strange among the Wessex novels because it is set in the time of Napoleon, but it is his.
+
+N: 2
+U: 2
+T: Browning, dramatic monologues
+Q: Which of these dramatic monologues is NOT by Robert Browning?
+a) "Fra Lippo Lippi"
+b) "Tithonus"
+c) "Andrea del Sarto"
+d) "The Bishop Orders His Tomb at Saint Praxed's Church"
+ANS: b
+EXP: "Tithonus" is Tennyson's. The bond of the other three is Renaissance Italy: two painters and a bishop, which is Browning's world. Tennyson's speakers, such as Ulysses and Tithonus, come from Greek legend. All four are dramatic monologues, so the form does not help.
+
+N: 3
+U: 8
+T: Aristotle, parts of tragedy
+Q: Which of these is NOT one of the six parts of tragedy listed in Aristotle's *Poetics*?
+a) Thought
+b) Diction
+c) Catharsis
+d) Spectacle
+ANS: c
+EXP: The six parts are plot, character, diction, thought, spectacle and song. Catharsis is in the definition of tragedy, but as its effect on the audience, not as a part of the play. It tempts because it is the best-known word of the whole book.
+
+N: 4
+U: 9
+T: Bhabha, key terms
+Q: Homi K. Bhabha's work is the source of all these ideas in postcolonial theory EXCEPT
+a) mimicry as "almost the same, but not quite"
+b) the Third Space
+c) the ambivalence of colonial discourse
+d) strategic essentialism
+ANS: d
+EXP: Strategic essentialism comes from Gayatri Chakravorty Spivak: a group may for a time speak as if it had one fixed identity in order to act. The first three belong together in *The Location of Culture* (1994). Option d tempts because Spivak and Bhabha always stand side by side in the textbooks.
+
+N: 5
+U: 1
+T: Beckett, Endgame
+Q: Which statement about Samuel Beckett's *Endgame* is NOT true?
+a) Hamm is blind and cannot walk.
+b) It was first performed in Paris in January 1953.
+c) Nagg and Nell live in two dustbins.
+d) Clov cannot sit down.
+ANS: b
+EXP: Paris in January 1953 is the first night of *Waiting for Godot*. *Endgame* was first played in 1957, in French, at the Royal Court in London. The date and the place are the words that could be changed most easily, so they are checked first. Option d sounds invented, but it is Clov's complaint in the play.
+
+N: 6
+U: 3
+T: Anita Desai, novels
+Q: Which of these novels are NOT by Anita Desai?
+A. *Cry, the Peacock*
+B. *Rich Like Us*
+C. *Fire on the Mountain*
+D. *The Dark Holds No Terrors*
+E. *In Custody*
+a) B and D only
+b) A and C only
+c) B and E only
+d) D and E only
+ANS: a
+EXP: *Rich Like Us* is by Nayantara Sahgal and *The Dark Holds No Terrors* by Shashi Deshpande. If you know only that *In Custody* is Desai's, c and d fall. Option b is for those who forget the "not": it holds two true titles by her.
+
+N: 7
+U: 5
+T: Voicing of consonants
+Q: Which of these English consonants are NOT voiceless?
+A. /p/
+B. /z/
+C. the first sound of "thin"
+D. the first sound of "jam"
+E. the first sound of "ship"
+a) A and E only
+b) B and D only
+c) B and C only
+d) C and D only
+ANS: b
+EXP: "Not voiceless" means voiced: the vocal folds vibrate. Put a finger on your throat: /z/ and the first sound of "jam" buzz, the other three do not. Option a collects voiceless sounds. Option c tempts because "th" has two values: voiced in "this", but voiceless in "thin".
+
+N: 8
+U: 2
+T: Elizabethan poems
+Q: Which of these Elizabethan works is the odd one out?
+a) *Astrophil and Stella*
+b) *Amoretti*
+c) *Hero and Leander*
+d) *Delia*
+ANS: c
+EXP: Sidney's *Astrophil and Stella*, Spenser's *Amoretti* and Daniel's *Delia* are sonnet sequences. *Hero and Leander*, begun by Marlowe and finished by Chapman, tells one story in couplets. "All are love poems" is too wide a bond and decides nothing; the form is the narrow one.
+
+N: 9
+U: 7
+T: Birmingham Centre, books
+Q: All of these books grew out of the work of the Birmingham Centre for Contemporary Cultural Studies EXCEPT
+a) *Policing the Crisis*
+b) *Resistance through Rituals*
+c) *Learning to Labour*
+d) *Mythologies*
+ANS: d
+EXP: *Mythologies* (1957) is by Roland Barthes in Paris and is older than the Centre, which opened in 1964. The other three came out in the 1970s from Stuart Hall, Paul Willis and their colleagues. Option d tempts because cultural studies borrowed much from Barthes.
+
+N: 10
+U: 10
+T: Primary and secondary sources
+Q: For a thesis on the novels of Virginia Woolf, which of these is NOT a primary source?
+a) A manuscript draft of *The Waves*
+b) Woolf's own diary for 1925
+c) A letter from Woolf to Vanessa Bell
+d) Hermione Lee's biography of Woolf
+ANS: d
+EXP: Primary sources come from the writer and the time itself: drafts, diaries, letters, first editions. A biography is written later and explains them, so it is secondary. The trap is "book about her life": the life is the subject, but the book is somebody else's reading of it.

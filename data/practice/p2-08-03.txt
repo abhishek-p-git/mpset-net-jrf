@@ -1,0 +1,158 @@
+# id: pr-p2-08-03
+# title: Practice: Sidney and his age
+# paper: 2
+# lesson: p2-08-03
+
+N: 1
+U: 8
+T: Sidney, the opening anecdote
+Q: Sidney opens the *Apology* with John Pietro Pugliano. What does Pugliano praise so warmly that Sidney almost shares his view?
+a) The Italian sonnet
+b) The horse and the art of riding
+c) The military drill of the Romans
+d) The study of history
+ANS: b
+EXP: Pugliano taught riding at the emperor's court, and his praise nearly made Sidney wish himself a horse. The joke prepares the excuse that every man praises his own trade. Option d is tempting because the historian comes later in the book, but there he is a rival of the poet.
+
+N: 2
+U: 8
+T: Critics on rhyme
+Q: Which of these critics wrote in favour of rhyme?
+a) Thomas Campion
+b) Roger Ascham
+c) William Webbe
+d) Samuel Daniel
+ANS: d
+EXP: Daniel's *A Defence of Rhyme* (1603) rests the case on custom and nature. Ascham and Webbe wished for classical metres. Campion is the tempting option because he wrote fine rhymed songs, but his *Observations* of 1602 attack rhyme.
+
+N: 3
+U: 8
+T: Elizabethan critics and works
+Q: Match the writers with their works.
+|! List I | List II |
+| A. Roger Ascham | I. *Palladis Tamia* |
+| B. William Webbe | II. *The Scholemaster* |
+| C. Francis Meres | III. *Certain Notes of Instruction* |
+| D. George Gascoigne | IV. *A Discourse of English Poetrie* |
+a) A-II, B-IV, C-I, D-III
+b) A-II, B-III, C-I, D-IV
+c) A-IV, B-II, C-III, D-I
+d) A-II, B-IV, C-III, D-I
+ANS: a
+EXP: Start with the schoolmaster Ascham (II), which removes c, and with Meres, whose *Palladis Tamia* lists Shakespeare's plays (I), which removes d. Between a and b the title decides: the *Discourse of English Poetrie* (1586) is Webbe's, and Gascoigne's *Notes* (1575) are a short guide to making verse.
+
+N: 4
+U: 8
+T: Order of critical works
+Q: Arrange these works in the order of their first printing.
+A. Campion, *Observations in the Art of English Poesie*
+B. Sidney, *An Apologie for Poetrie*
+C. Gosson, *The School of Abuse*
+D. Puttenham, *The Arte of English Poesie*
+a) C, B, D, A
+b) D, C, B, A
+c) C, D, B, A
+d) C, D, A, B
+ANS: c
+EXP: The years are 1579, 1589, 1595 and 1602. Option a tempts because Sidney wrote his book about 1580, before Puttenham, but it was printed only in 1595, and the question asks for printing.
+
+N: 5
+U: 8
+T: Sidney, the charge of lying
+Q: Assertion (A): Sidney holds that the poet is the least likely of all writers to be a liar.
+Reason (R): Sidney holds that every event in a good poem must have happened in history.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: c
+EXP: The poet cannot lie because he "nothing affirms": he never claims that his tale took place. R says the opposite, since a poet tied to real events would be a historian, and Sidney pities the historian for exactly that bond.
+
+N: 6
+U: 8
+T: Sidney, art and the born poet
+Q: Sidney grants that a poet is born. Which three helpers does he still require?
+a) Patronage, leisure and travel
+b) Art, imitation and exercise
+c) Rhyme, metre and figure
+d) Inspiration, madness and faith
+ANS: b
+EXP: He says that even the most fertile ground must be worked, and names art, imitation and exercise as the guides of a natural gift. Option d belongs to the theory of divine madness in Plato's *Ion*, which Sidney does not adopt.
+
+N: 7
+U: 8
+T: Puttenham, English names of figures
+Q: Puttenham gave the figures of speech homely English names. Which figure does he call "the over-reacher"?
+a) Irony
+b) Metaphor
+c) Allegory
+d) Hyperbole
+ANS: d
+EXP: Hyperbole says more than the truth, so it reaches too far; his second name for it is "the loud liar". Irony is "the dry mock", metaphor "the figure of transport", and allegory "the courtier" or "the figure of false semblant".
+
+N: 8
+U: 8
+T: Bacon, powers of the mind
+Q: In *The Advancement of Learning* Bacon divides learning by the powers of the mind. Which pairs are right?
+1. History and memory
+2. Poetry and imagination
+3. Philosophy and imagination
+4. Poetry and reason
+a) 1 and 2 only
+b) 2 and 3 only
+c) 1 and 4 only
+d) 3 and 4 only
+ANS: a
+EXP: Memory keeps what happened, imagination feigns, reason thinks: history, poetry, philosophy. The same power cannot belong to two kinds in his scheme, so 2 and 3 cannot both be right.
+
+N: 9
+U: 8
+T: Sidney on Gorboduc
+Q: What does Sidney blame in *Gorboduc*?
+a) Its mixture of kings and clowns
+b) Its lack of moral teaching
+c) Its neglect of the unities of place and time
+d) Its low and common speeches
+ANS: c
+EXP: He praises the stately speeches and the morality of the play, which removes b and d, but calls it faulty in place and time. Option a is his complaint against the "mongrel tragi-comedy" of other plays, a charge that he does not bring against *Gorboduc*.
+
+N: 10
+U: 8
+T: Jonson, judgements and their sources
+Q: Match Ben Jonson's words with the place where they stand.
+|! List I | List II |
+| A. "not of an age, but for all time" | I. *Timber, or Discoveries* |
+| B. "would he had blotted a thousand" | II. Talks noted by William Drummond |
+| C. Donne "deserved hanging" | III. Poem in the First Folio |
+a) A-III, B-II, C-I
+b) A-I, B-III, C-II
+c) A-II, B-I, C-III
+d) A-III, B-I, C-II
+ANS: d
+EXP: The public praise is in the Folio poem of 1623, and the private joke about Donne's accent is in the talks with Drummond (1618-19). The remark on blotted lines is in the *Discoveries*, where Jonson goes on to say that he loved Shakespeare "on this side idolatry".
+
+N: 11
+U: 8
+T: Sidney, verse and poetry
+Q: Which work does Sidney use to show that a true heroic poem can be written in prose?
+a) Xenophon's account of Cyrus
+b) Lucretius on the nature of things
+c) Virgil's *Georgics*
+d) The Psalms of David
+ANS: a
+EXP: Xenophon gives in prose the portrait of a just ruler, and Sidney calls it "an absolute heroical poem". Lucretius and the *Georgics* are his examples of philosophical poets who do use verse, and David is his divine poet.
+
+N: 12
+U: 8
+T: Sidney, delight and laughter
+Q: Consider these statements about Sidney's *Apology*.
+1. Delight and laughter always come together.
+2. Comedy that only makes us laugh misses its better end.
+3. Heroic poetry is the best and most accomplished kind.
+4. The English language is unfit for classical metre.
+a) 1 and 4 only
+b) 2 and 3 only
+c) 1, 2 and 3 only
+d) 2, 3 and 4 only
+ANS: b
+EXP: He separates delight, which has joy in it, from laughter, "a scornful tickling", so 1 is false. He says that English can carry both the ancient and the modern kind of verse, so 4 is false as well; 4 tempts because other critics of the time quarrelled over this very point.

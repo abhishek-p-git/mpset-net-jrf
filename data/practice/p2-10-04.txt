@@ -1,0 +1,159 @@
+# id: pr-p2-10-04
+# title: Practice: Plagiarism, ethics and the parts of a thesis
+# paper: 2
+# lesson: p2-10-04
+
+N: 1
+U: 10
+T: Plagiarism, origin of the word
+Q: The Latin word *plagiarius*, from which *plagiarism* comes, first meant
+a) a copyist in a monastery
+b) a man who forged seals
+c) a kidnapper
+d) a poet who wrote for pay
+ANS: c
+EXP: A *plagiarius* stole children or slaves, and the poet Martial used the word for a man who recited Martial's poems as his own. The copyist tempts because we think of plagiarism as copying, but the picture in the word is theft of a person.
+
+N: 2
+U: 10
+T: Kinds of plagiarism
+Q: Match the act with its name.
+| A. A writer prints half of an old article of her own in a new one and does not say so | I. Fabrication |
+| B. A student changes five words of a critic's sentence and keeps its shape, with no source | II. Direct plagiarism |
+| C. A scholar quotes a letter that never existed | III. Patchwriting |
+| D. A student pastes a paragraph without quotation marks or source | IV. Self-plagiarism |
+a) A-IV, B-III, C-I, D-II
+b) A-II, B-III, C-I, D-IV
+c) A-IV, B-II, C-I, D-III
+d) A-III, B-IV, C-II, D-I
+ANS: a
+EXP: Her own work used again in silence is self-plagiarism, and an invented letter is fabrication, which takes nothing from anybody. Option c exchanges B and D: direct plagiarism keeps all the words, while patchwriting changes a few and keeps the skeleton.
+
+N: 3
+U: 10
+T: UGC Regulations 2018, level
+Q: The software finds 45 per cent similarity in a thesis that has been submitted but not yet accepted. What do the UGC Regulations of 2018 lay down?
+a) The student submits a revised script within six months
+b) The student may not submit a revised script for one year
+c) The registration of the student is cancelled
+d) There is no penalty, because less than half is similar
+ANS: b
+EXP: 45 lies above 40 and not above 60, so it is Level 2, and Level 2 means one year without a revised script. Six months (a) is the rule for Level 1, above 10 to 40 per cent, and cancellation (c) begins only above 60.
+
+N: 4
+U: 10
+T: UGC Regulations 2018, exclusions
+Q: Which of these does the similarity check under the UGC Regulations of 2018 leave out?
+A. The references and the bibliography
+B. Quoted work that has the needed attribution
+C. The chapter that gives the conclusion
+D. Common phrases of up to 14 words in a row
+E. Passages translated from another language without a source
+a) A, B and C only
+b) B, D and E only
+c) A, C and E only
+d) A, B and D only
+ANS: d
+EXP: The rules leave out what every honest thesis must share with others: references, quotations with attribution, general terms, and common phrases of up to 14 words. The conclusion should be the student's own, so nothing exempts it, and a translation without a source is plagiarism. With E gone, only a and d are left, and C decides between them.
+
+N: 5
+U: 10
+T: Paraphrase and its source
+Q: Assertion (A): A paraphrase of a critic's argument needs a reference, even when none of the critic's words are used.
+Reason (R): In a paraphrase the words are the writer's own, but the idea still belongs to the critic.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: The reference pays for the idea, not for the words, and R says exactly this. Option d tempts those who believe that new words make an idea free, which is the commonest mistake about plagiarism.
+
+N: 6
+U: 10
+T: Abstract and synopsis
+Q: Which statement separates the abstract of a thesis from its synopsis correctly?
+a) The abstract lists the sources, and the synopsis lists the chapters
+b) The abstract is written by the supervisor, and the synopsis by the student
+c) The abstract reports the finished work with its findings, and the synopsis plans the work before it is done
+d) The abstract leads the reader into the subject without the findings, and the synopsis gives the findings
+ANS: c
+EXP: The synopsis is the proposal a student hands in at the start, when there are no findings. The abstract is written last and gives problem, method, findings and conclusion. Option d turns the two round and describes an introduction rather than an abstract.
+
+N: 7
+U: 10
+T: Order of a thesis
+Q: Arrange these parts in the order in which they usually stand in a printed book.
+A. Index
+B. Dedication
+C. Appendix
+D. Table of contents
+E. Conclusion
+a) D, B, E, C, A
+b) B, D, E, C, A
+c) B, D, C, E, A
+d) B, D, E, A, C
+ANS: b
+EXP: Dedication and contents are front matter, the conclusion ends the text, and appendix and index are back matter with the index last. Option c puts the appendix before the conclusion, so back matter stands inside the text. Option d gives the last place to the appendix, and a puts the dedication after the contents.
+
+N: 8
+U: 10
+T: Latin short forms, op. cit.
+Q: Note 7 cites a book by Said. Note 8 cites a book by Bhabha. Note 9 wants to cite page 40 of the same book by Said. Which old-style form is right?
+a) *Ibid.*, 40
+b) *Idem*, 40
+c) *Loc. cit.*
+d) Said, *op. cit.*, 40
+ANS: d
+EXP: *Op. cit.*, in the work cited, sends the reader back to an earlier note and needs the author's name. *Ibid.* tempts because the book is the same, but it points only to the note just before, and that is Bhabha. *Loc. cit.* would mean the same page as well.
+
+N: 9
+U: 10
+T: Latin short forms
+Q: Match the short form with its use.
+| A. cf. | I. The word is misspelt like this in the original |
+| B. sic | II. Look this up at its own place in this book |
+| C. q.v. | III. Look at this for comparison |
+| D. fl. | IV. The years in which a person is known to have been active |
+a) A-III, B-II, C-I, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-II, B-I, C-III, D-IV
+ANS: c
+EXP: *Confer* is "compare", *sic* is "thus", *quod vide* is "which see", and *floruit* is "flourished". Option d exchanges *cf.* and *q.v.*: both send you to another place, but *cf.* asks you to compare, and *q.v.* sends you to an entry in the same book.
+
+N: 10
+U: 10
+T: Foreword, preface, epigraph
+Q: Before the first chapter of a book stand two lines from Kabir, chosen by the author to suggest the theme. What is this part called?
+a) Epigraph
+b) Epitaph
+c) Foreword
+d) Epigram
+ANS: a
+EXP: An epigraph is a short quotation set at the head of a book or chapter. An epigram is a short witty poem or saying that stands by itself, and an epitaph is written for a grave. A foreword is some pages about the book, as a rule by another person.
+
+N: 11
+U: 10
+T: Index, glossary, contents
+Q: Which statements are correct?
+A. An index and a table of contents both give page numbers, but only the index follows the alphabet.
+B. A glossary tells you on which pages a term appears.
+C. An annotated bibliography adds a few lines of comment to each entry.
+D. The list called Works Cited may contain books that were read but never cited.
+a) A and B only
+b) A and C only
+c) B and D only
+d) A, C and D only
+ANS: b
+EXP: Contents follow the order of the book and the index follows the alphabet, so A is right, and C gives the definition of *annotated*. B describes an index, since a glossary gives meanings. D tempts, but it is true of a *bibliography*; Works Cited means what it says.
+
+N: 12
+U: 10
+T: Copyright in India
+Q: An Indian author died in June 1970, and the books came out in the author's lifetime. Until when does copyright in them last under the Copyright Act, 1957?
+a) The end of 2020
+b) June 2030
+c) The end of 2040
+d) The end of 2030
+ANS: d
+EXP: India protects a literary work for the author's life and 60 years after, counted from the 1 January after the death. Count 60 years from 1 January 1971 and you reach 31 December 2030. Option b forgets that the count starts with the new year, and c uses the 70 years of Britain and the European Union.

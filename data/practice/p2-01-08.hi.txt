@@ -1,0 +1,88 @@
+N: 1
+T: The Rehearsal, Drawcansir
+Q: Buckingham के *The Rehearsal* का नायक Drawcansir, जो दोनों तरफ़ के लोगों को मारता है, Dryden के किस नायक की हँसी उड़ाने वाली नक़ल है?
+a) *All for Love* का Ventidius
+b) *The Indian Emperour* का Montezuma
+c) *The Conquest of Granada* का Almanzor
+d) *Aureng-Zebe* का Morat
+EXP: *The Conquest of Granada* 1670-71 की बड़ी कामयाबी थी, *The Rehearsal* (1671) से ठीक पहले, और Almanzor जब चाहे पक्ष बदल लेता है और कभी हारता नहीं। Options a और d तारीख़ पर गिरते हैं: *Aureng-Zebe* (1675) और *All for Love* (1677) तब तक लिखे ही नहीं गए थे।
+
+N: 2
+T: Restoration comedy के पात्र
+Q: पात्रों को नाटकों से मिलाइए।
+[table]
+EXP: Horner, Wycherley का झूठा मरीज़ है, Angellica Bianca, Behn के Naples की courtesan है, Lord Foppington, Vanbrugh का fop और Boniface, Farquhar की सराय का मालिक। Option c आख़िरी दो को उलट देता है: याद रखिए कि सराय वाला Farquhar के गाँव-क़स्बे वाले नाटकों का है, और अपने कपड़ों पर फ़िदा lord London के मंच का।
+
+N: 3
+T: Restoration और 18वीं सदी के नाटक, क्रम
+Q: इन नाटकों को पहली बार खेले जाने के क्रम में रखिए।
+[list]
+EXP: साल हैं *The Rehearsal* 1671, *The Rover* 1677, *Love for Love* 1695, *The Recruiting Officer* 1706 और *The London Merchant* 1731। Option c, Farquhar को Congreve से पहले रखता है, पर Farquhar के सबसे अच्छे नाटक *The Way of the World* के बाद के सालों के हैं।
+
+N: 4
+T: Fielding और Licensing Act
+Q: दोनों कथन पढ़िए।
+Assertion (A): लगातार नाटक लिखने वाले Henry Fielding का मंच का सफ़र 1737 में ख़त्म हो गया।
+Reason (R): उसी साल Licensing Act ने हर नए नाटक के लिए Lord Chamberlain की मंज़ूरी ज़रूरी कर दी और बोलकर खेले जाने वाले नाटक को patent theatres तक सीमित कर दिया।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: Walpole के ख़िलाफ़ Fielding के राजनीतिक farces उन्हीं नाटकों में थे जिन्हें यह क़ानून रोकना चाहता था, और उनके छोटे theatre की रोज़ी इसी से गई। उन्होंने क़ानून पढ़ा और फिर उपन्यास लिखे। यानी क़ानून ही उनके मंच के काम के अंत को समझाता है, और option b कमज़ोर पड़ता है।
+
+N: 5
+T: The Way of the World की कहानी
+Q: *The Way of the World* के बारे में कौन से कथन सही हैं?
+A. Sir Rowland बनकर Lady Wishfort से शादी की बात करते समय Waitwell की शादी Foible से हो चुकी है।
+B. Millamant की दौलत का एक हिस्सा उसकी शादी पर aunt की मर्ज़ी से जुड़ा है।
+C. Mrs Fainall का पहले का बनाया trust का काग़ज़ उसके पति की माँग को हरा देता है।
+D. आख़िरी act में Sir Wilfull Witwoud की शादी Millamant से होती है।
+a) केवल A, B और C
+b) केवल A, B और D
+c) केवल B, C और D
+d) केवल A, C और D
+EXP: Lady Wishfort, Sir Wilfull को Millamant का पति बनाना चाहती है, इसलिए D ललचाता है, पर वह दोस्ताना ढंग से उसे छोड़ देता है और बस सफ़र पर जाना चाहता है। Mirabell ने नौकरों की शादी पहले इसलिए कराई थी कि Waitwell सचमुच Lady Wishfort को न रख ले, और काले बक्से में trust का काग़ज़ है।
+
+N: 6
+T: Otway, Venice Preserv'd
+Q: किस नाटक में एक आदमी फाँसी के तख़्ते पर अपने सबसे अच्छे दोस्त को अपमान की मौत से बचाने के लिए छुरा मारता है, और फिर ख़ुद को मार लेता है?
+EXP: Jaffeir, Pierre के लिए ऐसा करता है, जब पत्नी Belvidera के कहने पर वह Senate को उनकी साज़िश बता चुका है। *The Two Foscari* भी Venice में है, पर वह Byron का 1821 का नाटक है, ऐसे doge पर जिसे अपने ही बेटे को सज़ा देनी पड़ती है।
+
+N: 7
+T: Sheridan, The Critic
+Q: Sentimental comedy के लिए मशहूर किस नाटककार का मज़ाक Sheridan के *The Critic* में Sir Fretful Plagiary के रूप में उड़ाया गया है?
+EXP: *The West Indian* (1771) के लेखक Cumberland 1779 में ज़िंदा थे और आलोचना से जल्दी चिढ़ने के लिए जाने जाते थे। Steele और Cibber ने भी sentimental comedy लिखी, पर दोनों बहुत पहले मर चुके थे, और Goldsmith (मृत्यु 1774) तो इसके ख़िलाफ़ Sheridan की ही तरफ़ थे।
+
+N: 8
+T: अठारहवीं सदी की tragedies
+Q: Tragedies को उनके लेखकों से मिलाइए।
+[table]
+EXP: *Jane Shore* (1714) Rowe की "she-tragedies" में है, और *Douglas* (1756) Scotland के पादरी John Home का नाटक है। Option a इन दोनों को उलट देता है। *Cato* और *The London Merchant* आसान जोड़ियाँ हैं: Roman नायक Addison का, शागिर्द Lillo का।
+
+N: 9
+T: Gay, The Beggar's Opera
+Q: *The Beggar's Opera* के अंत में Macheath को फाँसी क्यों नहीं होती?
+a) Peachum, Polly की ख़ातिर उसे माफ़ कर देता है
+b) राजा अपने राजतिलक के दिन माफ़ी भेजता है
+c) Lucy Lockit चाबियाँ चुराती है और वह जहाज़ से America चला जाता है
+d) Beggar अंत बदल देता है, क्योंकि opera का अंत सुखद होना चाहिए
+EXP: एक Player शिकायत करता है कि फाँसी से यह tragedy बन जाएगी, और Beggar, जो इसका लेखक है, शहर की पसंद का ख़याल करके माफ़ी दिलवा देता है। Option b, Brecht के *The Threepenny Opera* का अंत है, जहाँ घोड़े पर सवार दूत रानी की तरफ़ से आता है। Lucy उसे भागने में मदद ज़रूर करती है, पर नाटक में पहले।
+
+N: 10
+T: मंच पर Romantic कवि
+Q: इनमें से कौन सा काव्य नाटक अपने लेखक के जीते-जी London के theatre में कामयाबी से खेला गया?
+EXP: Coleridge का *Remorse* 1813 में Drury Lane में बीस रात चला। Wordsworth ने *The Borderers* Covent Garden को दिया ज़रूर था, पर वह लौटा दिया गया। *Prometheus Unbound* और *Empedocles on Etna* closet drama हैं, पढ़ने वालों के लिए।
+
+N: 11
+T: Farquhar और Brecht
+Q: Brecht का *Trumpets and Drums* किस अंग्रेज़ी comedy का नया रूप है?
+EXP: Title ही सुराग है: तुरही और नगाड़े लोगों को फ़ौज में बुलाते हैं, और Farquhar का 1706 का नाटक Captain Plume और Sergeant Kite के बारे में है, जो Shrewsbury में सिपाही भर्ती करते हैं। Brecht ने *The Beggar's Opera* भी लिया था, पर *The Threepenny Opera* के लिए।
+
+N: 12
+T: Goldsmith, She Stoops to Conquer
+Q: Kate Hardcastle, Marlow को यह क्यों समझने देती है कि वह barmaid है?
+a) वह अपने वर्ग की औरतों से शरमाता है पर नौकरानियों के साथ सहज रहता है
+b) पिता ने उसे पैसे के मामले में उसकी ईमानदारी परखने को कहा है
+c) वह Constance को Hastings के साथ भागने में मदद करना चाहती है
+d) वह पिता पर हुक्म चलाने की सज़ा उसे देना चाहती है
+EXP: जब वे बराबरी से मिले थे तब Marlow उसे मुश्किल से देख पाया था। Barmaid बनकर वह उसे खुलकर बोलते सुनती है और जीत लेती है, और "stoops to conquer" का यही मतलब है। Option d इसलिए ललचाता है कि वह Mr Hardcastle से सचमुच सराय वाले जैसा बर्ताव करता है, पर Kate को इस ग़लतफ़हमी में मज़ा आता है और उसे Marlow चाहिए, बदला नहीं।

@@ -1,0 +1,102 @@
+N: 1
+T: Sidney, शुरुआत का किस्सा
+Q: Sidney *Apology* को John Pietro Pugliano से शुरू करते हैं। Pugliano किसकी इतनी तारीफ़ करते हैं कि Sidney भी लगभग मान जाते हैं?
+a) Italian sonnet की
+b) घोड़े और घुड़सवारी की कला की
+c) Romans के सैनिक अभ्यास की
+d) इतिहास पढ़ने की
+EXP: Pugliano सम्राट के दरबार में घुड़सवारी सिखाते थे, और उनकी तारीफ़ से Sidney का मन लगभग घोड़ा बनने का हो गया। यह मज़ाक इस बहाने की तैयारी है कि हर आदमी अपने पेशे की तारीफ़ करता है। विकल्प d लुभाता है क्योंकि किताब में आगे इतिहासकार आता है, पर वहाँ वह कवि का मुकाबला करने वाला है।
+
+N: 2
+T: rhyme पर आलोचक
+Q: इनमें से किस आलोचक ने rhyme के पक्ष में लिखा?
+EXP: Daniel की *A Defence of Rhyme* (1603) रिवाज और प्रकृति को आधार बनाती है। Ascham और Webbe classical metres चाहते थे। Campion लुभाते हैं क्योंकि उन्होंने खुद सुंदर rhyme वाले गीत लिखे, पर 1602 की उनकी *Observations* rhyme पर हमला करती है।
+
+N: 3
+T: Elizabeth के समय के आलोचक और रचनाएँ
+Q: लेखकों को उनकी रचनाओं से मिलाइए।
+[table]
+EXP: स्कूल के गुरु Ascham (II) से शुरू कीजिए, इससे c हटा; फिर Meres, जिनकी *Palladis Tamia* में Shakespeare के नाटकों की सूची है (I), इससे d हटा। a और b के बीच शीर्षक फ़ैसला करता है: *Discourse of English Poetrie* (1586) Webbe की है, और Gascoigne के *Notes* (1575) पद्य बनाने की छोटी गाइड हैं।
+
+N: 4
+T: आलोचना की रचनाओं का क्रम
+Q: इन रचनाओं को पहली बार छपने के क्रम में लगाइए।
+[list]
+EXP: साल हैं 1579, 1589, 1595 और 1602। विकल्प a लुभाता है, क्योंकि Sidney ने अपनी किताब लगभग 1580 में, Puttenham से पहले, लिखी थी। पर वह 1595 में ही छपी, और सवाल छपने का क्रम पूछता है।
+
+N: 5
+T: Sidney, झूठ का आरोप
+Q: Assertion (A): Sidney मानते हैं कि सब लेखकों में कवि के झूठा होने की संभावना सबसे कम है।
+Reason (R): Sidney मानते हैं कि अच्छी कविता की हर घटना इतिहास में सच में हुई होनी चाहिए।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R सही नहीं है
+d) A सही नहीं है, पर R सही है
+EXP: कवि झूठ नहीं बोल सकता क्योंकि वह "nothing affirms": वह कभी दावा नहीं करता कि उसकी कहानी सच में हुई। R इसका उल्टा कहता है। असली घटनाओं से बँधा कवि तो इतिहासकार हो जाएगा, और Sidney को इतिहासकार पर इसी बंधन के कारण तरस आता है।
+
+N: 6
+T: Sidney, कला और जन्म से मिला कवि
+Q: Sidney मानते हैं कि कवि पैदा होता है। फिर भी वे कौन से तीन मददगार ज़रूरी बताते हैं?
+a) संरक्षक, फ़ुर्सत और यात्रा
+b) art, imitation और exercise
+c) rhyme, metre और figure
+d) inspiration, पागलपन और विश्वास
+EXP: वे कहते हैं कि सबसे उपजाऊ ज़मीन को भी जोतना पड़ता है, और जन्म की प्रतिभा को राह दिखाने के लिए art, imitation और exercise का नाम लेते हैं। विकल्प d Plato के *Ion* वाले divine पागलपन के सिद्धांत का है, जिसे Sidney नहीं अपनाते।
+
+N: 7
+T: Puttenham, figures के English नाम
+Q: Puttenham ने figures of speech को घरेलू English नाम दिए। वे किस figure को "the over-reacher" कहते हैं?
+EXP: Hyperbole सच से ज़्यादा कहता है, यानी बहुत दूर तक हाथ बढ़ाता है; उसका दूसरा नाम है "the loud liar"। Irony "the dry mock" है, metaphor "the figure of transport", और allegory "the courtier" या "the figure of false semblant"।
+
+N: 8
+T: Bacon, मन की शक्तियाँ
+Q: *The Advancement of Learning* में Bacon विद्या को मन की शक्तियों के हिसाब से बाँटते हैं। कौन सी जोड़ियाँ सही हैं?
+1. History और memory
+2. Poetry और imagination
+3. Philosophy और imagination
+4. Poetry और reason
+a) केवल 1 और 2
+b) केवल 2 और 3
+c) केवल 1 और 4
+d) केवल 3 और 4
+EXP: Memory जो हुआ उसे सँभालती है, imagination गढ़ती है, reason सोचता है: history, poetry, philosophy। उनकी योजना में एक ही शक्ति दो विद्याओं की नहीं हो सकती, इसलिए 2 और 3 दोनों साथ सही नहीं हो सकते।
+
+N: 9
+T: Gorboduc पर Sidney
+Q: Sidney *Gorboduc* में किस बात को दोष देते हैं?
+a) राजाओं और मसखरों के मेल को
+b) नैतिक शिक्षा की कमी को
+c) place और time की unity न रखने को
+d) उसके हल्के और साधारण भाषणों को
+EXP: वे नाटक के गरिमा वाले भाषणों और नैतिकता की तारीफ़ करते हैं, इससे b और d हट गए, पर उसे place और time में दोषी बताते हैं। विकल्प a दूसरे नाटकों की "mongrel tragi-comedy" के ख़िलाफ़ उनकी शिकायत है। यह आरोप वे *Gorboduc* पर नहीं लगाते।
+
+N: 10
+T: Jonson, राय और उनकी जगह
+Q: Ben Jonson के शब्दों को उस जगह से मिलाइए जहाँ वे मिलते हैं।
+|! List I | List II |
+| A. "not of an age, but for all time" | I. *Timber, or Discoveries* |
+| B. "would he had blotted a thousand" | II. William Drummond की लिखी बातचीत |
+| C. Donne "deserved hanging" | III. First Folio की कविता |
+EXP: सबके सामने की गई तारीफ़ 1623 की Folio वाली कविता में है, और Donne के accent पर निजी मज़ाक Drummond के साथ बातचीत (1618-19) में। लाइनें काटने वाली बात *Discoveries* में है, जहाँ Jonson आगे कहते हैं कि वे Shakespeare को "on this side idolatry" प्यार करते थे।
+
+N: 11
+T: Sidney, पद्य और कविता
+Q: Sidney किस रचना से दिखाते हैं कि सच्ची heroic कविता गद्य में भी लिखी जा सकती है?
+a) Cyrus पर Xenophon की रचना
+b) प्रकृति पर Lucretius की कविता
+c) Virgil की *Georgics*
+d) David के Psalms
+EXP: Xenophon गद्य में एक न्यायी राजा का चित्र देते हैं, और Sidney उसे "an absolute heroical poem" कहते हैं। Lucretius और *Georgics* उन philosophical कवियों के उदाहरण हैं जो पद्य में ही लिखते हैं, और David उनके divine कवि हैं।
+
+N: 12
+T: Sidney, delight और laughter
+Q: Sidney की *Apology* पर इन कथनों को देखिए।
+1. Delight और laughter हमेशा साथ आते हैं।
+2. जो comedy केवल हँसाती है, वह अपने बेहतर लक्ष्य से चूक जाती है।
+3. Heroic poetry सबसे अच्छा और सबसे पूरा प्रकार है।
+4. English भाषा classical metre के लायक नहीं है।
+a) केवल 1 और 4
+b) केवल 2 और 3
+c) केवल 1, 2 और 3
+d) केवल 2, 3 और 4
+EXP: वे delight को, जिसमें खुशी है, laughter से अलग करते हैं, जो "a scornful tickling" है, इसलिए 1 गलत है। वे कहते हैं कि English पुराने और नए दोनों ढंग का पद्य उठा सकती है, इसलिए 4 भी गलत है; 4 लुभाता है क्योंकि उस समय के दूसरे आलोचक ठीक इसी बात पर झगड़ रहे थे।

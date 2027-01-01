@@ -1,0 +1,163 @@
+# id: pr-p2-03-08
+# title: Practice: British fiction, 1930 to 1980
+# paper: 2
+# lesson: p2-03-08
+
+N: 1
+U: 3
+T: Orwell, Animal Farm
+Q: Match the animals in *Animal Farm* with what they are usually taken to stand for.
+| A. Snowball | I. Organised religion |
+| B. Napoleon | II. Trotsky |
+| C. Moses the raven | III. The loyal working class |
+| D. Boxer | IV. Stalin |
+a) A-IV, B-II, C-I, D-III
+b) A-II, B-IV, C-III, D-I
+c) A-II, B-IV, C-I, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: Snowball is driven out and then blamed for everything, as Trotsky was, while Napoleon keeps the power. Moses tells of Sugarcandy Mountain, a heaven for tired animals. Option a swaps the two rivals, which is the slip to avoid.
+
+N: 2
+U: 3
+T: Greene, chronology
+Q: Arrange these novels by Graham Greene in the order of publication.
+A. *The Heart of the Matter*
+B. *Stamboul Train*
+C. *The Honorary Consul*
+D. *The Quiet American*
+E. *Brighton Rock*
+a) B, E, A, D, C
+b) E, B, A, D, C
+c) B, E, D, A, C
+d) B, A, E, C, D
+ANS: a
+EXP: The years are 1932, 1938, 1948, 1955 and 1973. *Brighton Rock* before the war and *The Heart of the Matter* after it give the frame. Option c puts Vietnam before the West African novel, but the war in Vietnam that Greene reported belongs to the 1950s.
+
+N: 3
+U: 3
+T: Golding, Pincher Martin
+Q: In which novel by William Golding does a sailor seem to fight for his life on a bare rock in the Atlantic, until the last page shows that he died at the very beginning?
+a) *Free Fall*
+b) *Rites of Passage*
+c) *The Spire*
+d) *Pincher Martin*
+ANS: d
+EXP: At the end an officer finds that the body still has its seaboots on, although Martin seemed to kick them off in the opening pages. The rock was the work of a greedy mind that refused to die. *Rites of Passage* is the tempting sea story, but it takes place on a passenger ship to Australia.
+
+N: 4
+U: 3
+T: Durrell, The Alexandria Quartet
+Q: Which volume of Lawrence Durrell's *The Alexandria Quartet* takes the story forward in time, while the other three go over the same events?
+a) *Justine*
+b) *Clea*
+c) *Balthazar*
+d) *Mountolive*
+ANS: b
+EXP: Durrell said that he used relativity: three sides of space and one of time, and *Clea* (1960) is the time volume. *Mountolive* is the other odd one out, because it is told in the third person and not by Darley, but it still looks at the old events.
+
+N: 5
+U: 3
+T: Borrowed titles
+Q: Match the titles with the writers from whom they were borrowed.
+| A. *Eyeless in Gaza* | I. T. S. Eliot |
+| B. *The Grass Is Singing* | II. Emily Dickinson |
+| C. *Good Morning, Midnight* | III. Alfred Tennyson |
+| D. *After Many a Summer* | IV. John Milton |
+a) A-IV, B-I, C-II, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-IV, C-II, D-III
+ANS: a
+EXP: Huxley took two of them, from *Samson Agonistes* and from "Tithonus" ("And after many a summer dies the swan"). Lessing's title is from *The Waste Land*, and Jean Rhys's is the first line of a poem by Dickinson. Option b is for those who know only the Huxley pairs.
+
+N: 6
+U: 3
+T: Lessing, The Golden Notebook
+Q: Match the notebooks that Anna Wulf keeps with their subjects.
+| A. Black | I. Communist politics |
+| B. Red | II. A diary of her own life |
+| C. Yellow | III. Africa and the book she made from it |
+| D. Blue | IV. A novel about a woman called Ella |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-I, C-II, D-IV
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Red for the Party is the sure pair, and black for Africa is the next. Options c and d then differ in yellow and blue: the yellow one holds the story of Ella, Anna's invented double, and the blue one tries to record plain days. The golden notebook comes last and tries to hold everything.
+
+N: 7
+U: 3
+T: Hartley, The Go-Between
+Q: "The past is a foreign country: they do things differently there." Which novel opens with these words?
+a) *Brideshead Revisited*
+b) *The Go-Between*
+c) *The Sense of an Ending*
+d) *Goodbye to Berlin*
+ANS: b
+EXP: L. P. Hartley's narrator Leo looks back from 1952 to the summer of 1900, when he carried letters between two lovers of different class. *Brideshead* is the natural guess, since there too a man looks back at a great house and a lost youth, but Charles Ryder's story starts at an army camp.
+
+N: 8
+U: 3
+T: Murdoch, Under the Net
+Q: Read the assertion and the reason.
+Assertion (A): The "net" in the title of Iris Murdoch's *Under the Net* is a fishing net from the hero's life as a sailor.
+Reason (R): Murdoch was a philosopher who knew Wittgenstein's picture of a theory as a net laid over the world.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is false, but (R) is true
+d) (A) is true, but (R) is false
+ANS: c
+EXP: The net is the net of words and concepts under which the single, real thing lies hidden, so A is false. Jake is a hack translator in London, not a sailor. R is true and gives the real source of the image, which is why c and not d is right.
+
+N: 9
+U: 3
+T: Lodge, the Campus Trilogy
+Q: Which statements about David Lodge's Campus Trilogy are correct?
+A. Philip Swallow and Morris Zapp exchange posts in *Changing Places*.
+B. *Small World* follows scholars from one international conference to the next.
+C. Robyn Penrose in *Nice Work* is the manager of an engineering factory.
+D. Rummidge is a fictional city that resembles Birmingham.
+a) A, B and C only
+b) A, C and D only
+c) B, C and D only
+d) A, B and D only
+ANS: d
+EXP: C turns the roles round: Robyn teaches English at the university and "shadows" Vic Wilcox, who runs the factory. C is in every other option, so this one check is enough.
+
+N: 10
+U: 3
+T: Spark, The Prime of Miss Jean Brodie
+Q: Which of her girls betrays Miss Brodie to the headmistress, and later becomes a nun?
+a) Sandy Stranger
+b) Mary Macgregor
+c) Rose Stanley
+d) Monica Douglas
+ANS: a
+EXP: Sandy tells the headmistress that Miss Brodie can be dismissed for teaching fascism, and as Sister Helena she clutches the bars of her grille. Mary is the one whom everybody blames and who dies young in a hotel fire, so she seems a likely name, but she is a victim.
+
+N: 11
+U: 3
+T: Burgess, A Clockwork Orange
+Q: What happens in the twenty-first chapter of *A Clockwork Orange*, which the first American edition left out?
+a) Alex jumps from a window to escape from music
+b) Alex is treated by the Ludovico Technique
+c) Alex begins to grow tired of violence and thinks of a wife and a son
+d) Alex is killed by his former friends
+ANS: c
+EXP: Burgess gave the book 21 chapters because 21 was the age of a grown-up, and he wanted Alex to grow out of his crimes by his own choice. The jump and the treatment (a and b) are in the book, but earlier. Nobody kills Alex, who tells the story himself.
+
+N: 12
+U: 3
+T: Detectives and spies
+Q: Match the detectives and spies with their creators.
+| A. Lord Peter Wimsey | I. John le Carré |
+| B. Adam Dalgliesh | II. Dorothy L. Sayers |
+| C. George Smiley | III. Agatha Christie |
+| D. Hercule Poirot | IV. P. D. James |
+a) A-IV, B-II, C-I, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: b
+EXP: Poirot is safe and removes d. Wimsey is the lord of the 1920s and 1930s, and Dalgliesh is a policeman and poet who starts in 1962. Option a exchanges these two, both made by women writers.

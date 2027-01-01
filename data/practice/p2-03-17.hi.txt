@@ -1,0 +1,101 @@
+N: 1
+T: Free indirect style
+Q: "He shut the door behind him. So that was that. He was finished with the lot of them, absolutely finished, and tomorrow they would be sorry!" दूसरे और तीसरे वाक्य में कौन-सी technique है?
+EXP: Pronoun "he" है और tense past, यानी grammar narrator की है, पर गुस्सा और बोलचाल के शब्द उस आदमी के अपने हैं। Interior monologue में "I am finished with them" होता। Tagged thought में "he thought that" चाहिए था, और camera उसकी भावनाएँ नहीं दिखा सकता।
+
+N: 2
+T: Fiction के theorists और उनके terms
+Q: आलोचक को उसके विचार से मिलाइए।
+| A. Wayne Booth | I. Flat और round characters |
+| B. Percy Lubbock | II. तरीका point of view से तय होता है; telling से showing बेहतर |
+| C. E. M. Forster | III. Central consciousness |
+| D. Henry James | IV. Implied author |
+EXP: Forster चारों options में एक जैसा है, इसलिए Booth पर जाइए: implied author और unreliable narrator दोनों उन्हीं के हैं, और A-IV से a और c बचते हैं। Lubbock ने James के तरीके को point of view का नियम बना दिया, जबकि वह एक मन जिससे हम सब देखते हैं, James का अपना तरीका है। c इन दो करीबी पड़ोसियों को आपस में बदल देता है।
+
+N: 3
+T: Unreliable narrator
+Q: दोनों कथन पढ़िए।
+Assertion (A): First-person narrator unreliable हो सकता है।
+Reason (R): परिभाषा के अनुसार unreliable narrator वही है जो पाठक से जानबूझकर झूठ बोलता है।
+a) A और R दोनों सही हैं, और R, A का कारण है
+b) A और R दोनों सही हैं, पर R, A का कारण नहीं है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: Booth narrator को पूरी किताब के मूल्यों से नापते हैं, उसकी ईमानदारी से नहीं। Butler Stevens और Huck Finn जो कहते हैं, सच मानकर कहते हैं; बस उन्हें कम दिखता है। इसलिए R गलत है, और उसके साथ a और b भी गए। "जानबूझकर" शब्द ही बताता है कि परिभाषा को बहुत तंग कर दिया गया है।
+
+N: 4
+T: उपन्यास की आलोचना, समय का क्रम
+Q: इन किताबों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: Lubbock 1921, Forster 1927, Watt 1957, Booth 1961। Forster के lectures Lubbock से बहस करते हैं, इसलिए Lubbock पहले आएँगे, और a तथा d हट जाते हैं। Watt और Booth में सिर्फ़ चार साल का फ़र्क है; याद रखिए कि Booth साठ के दशक की शुरुआत में हैं।
+
+N: 5
+T: Forster, flat characters
+Q: Forster किस पात्र को ऐसे flat character का उदाहरण बताते हैं जिसे एक वाक्य में कहा जा सकता है?
+EXP: उनका वाक्य है "I never will desert Mr Micawber", और वे पूरी की पूरी उसी में हैं। Becky Sharp जाल है: Forster उसका भी नाम लेते हैं, पर round पात्र के रूप में, जो हमें चौंका सकती है। उनके लिए Dickens ऐसे उपन्यासकार की सबसे बड़ी मिसाल हैं जो flat लोगों से काम लेता है।
+
+N: 6
+T: Roman के प्रकार
+Q: Term को उसके अर्थ से मिलाइए।
+| A. *Roman-fleuve* | I. ऐसा उपन्यास जिसमें असली लोग गढ़े हुए नामों से आते हैं |
+| B. *Roman à clef* | II. कोई सिद्धांत साबित करने के लिए लिखा गया उपन्यास |
+| C. *Roman à thèse* | III. 1950 के दशक का French प्रयोगशील उपन्यास |
+| D. *Nouveau roman* | IV. एक परिवार या समाज पर उपन्यासों की लंबी शृंखला |
+EXP: शब्दों का अनुवाद कीजिए: नदी, चाबी, सिद्धांत, नया। नदी बहती चली जाती है, इसलिए A-IV, और चाबी यह राज़ खोलती है कि कौन असल में कौन है, इसलिए B-I। दोनों सिर्फ़ d में हैं। a चाबी और सिद्धांत को आपस में बदल देता है।
+
+N: 7
+T: गवाह narrator
+Q: इनमें से किन रचनाओं में कहानी मुख्य पात्र नहीं, ज़्यादातर कोई गवाह (witness) सुनाता है?
+[list]
+a) केवल A, B और F
+b) केवल A, C और F
+c) केवल B, D और E
+d) केवल C, D और F
+EXP: Nick, Gatsby को देखता है, Nelly Dean और Lockwood, Heathcliff के बारे में बताते हैं, और Watson, Holmes के बारे में लिखता है। Jane, David और Pip अपना जीवन खुद सुनाते हैं, इसलिए B, D और E बाहर हैं, और उनके साथ a, c और d। यहाँ "I" से फ़ैसला नहीं होता, क्योंकि वह सभी छह किताबों में है; पूछिए कि जीवन किसका सुनाया जा रहा है।
+
+N: 8
+T: Metafiction
+Q: इनमें से metafiction का सबसे पक्का निशान कौन-सा है?
+a) Narrator रुककर चर्चा करता है कि जो उपन्यास हम पढ़ रहे हैं वह आगे कैसे बढ़े।
+b) किताब की घटनाएँ असली जीवन में नामुमकिन हैं।
+c) कहानी चिट्ठियों में कही गई है।
+d) Narrator हर पात्र के विचार जानता है।
+EXP: Metafiction अपने ही बनने की ओर ध्यान खींचता है। b fantasy या magic realism है, जो अपनी कारीगरी पूरी तरह छिपा सकता है; c epistolary रूप है, जो आम तौर पर असली होने का दिखावा करता है; d साधारण omniscience है। पुराना नमूना Tristram Shandy है, जो अपने ही अध्यायों पर बात करता है।
+
+N: 9
+T: Forster, story और plot
+Q: "The queen died, no one knew why, until it was discovered that it was through grief at the death of the king." Forster इसे क्या कहते हैं?
+a) Story, क्योंकि घटनाएँ समय के क्रम में हैं
+b) ऐसा plot जिसमें mystery है
+c) Pattern, जैसे hour-glass
+d) Flat character वाली story
+EXP: कारण मौजूद है, यानी दुख, इसलिए यह plot है; पर कारण को रोककर रखा गया है, और उसी से mystery बनती है। a "The king died and then the queen died" पर जँचता। ऊपर के वाक्य में समय का क्रम रोक दिया गया है। Pattern Forster का एक और aspect है और पूरी किताब के आकार से जुड़ा है।
+
+N: 10
+T: Dystopian fiction, समय का क्रम
+Q: इन उपन्यासों को पहली बार छपने के क्रम में लगाइए।
+[list]
+EXP: Huxley 1932, Orwell 1949, Bradbury 1953, Burgess 1962, Atwood 1985। Huxley ने दूसरे विश्व युद्ध से पहले लिखा और Orwell ने उसके बाद, इससे b हट जाता है। a, Bradbury को Orwell से पहले रखता है, और c, Burgess को Bradbury से पहले।
+
+N: 11
+T: Magic realism, term की शुरुआत
+Q: 1925 में जब Franz Roh ने "magic realism" शब्द इस्तेमाल किया, तब वे किस चीज़ के बारे में लिख रहे थे?
+a) Painting
+b) Latin American उपन्यास
+c) Cinema
+d) लोक-कथाएँ
+EXP: Roh German कला-आलोचक थे और Expressionism के बाद की नई painting का वर्णन कर रहे थे। b वह अर्थ है जो हम आज जानते हैं, पर जिन उपन्यासों ने इसे मशहूर किया वे दशकों बाद आए: *One Hundred Years of Solitude* 1967 का है। सुराग सवाल की तारीख में है।
+
+N: 12
+T: Fiction में विचार दिखाना
+Q: इनमें से कौन-से कथन सही हैं?
+A. Free indirect discourse आम तौर पर third person में ही रहता है।
+B. Free indirect discourse में "he thought that" जैसे शब्द ज़रूरी हैं।
+C. Interior monologue पात्र के विचार सीधे देता है, बीच में बताने वाला narrator नहीं होता।
+D. *Ulysses* का आखिरी अध्याय interior monologue है।
+E. "Stream of consciousness" term Joyce ने गढ़ा।
+a) केवल A, B और D
+b) केवल B, C और E
+c) केवल A, C और D
+d) केवल C, D और E
+EXP: "Free" का मतलब ही है "he thought that" से आज़ाद, इसलिए B गलत है और a तथा b गए। E वाला phrase William James का था और उसे आलोचना में May Sinclair लाईं; Joyce ने सिर्फ़ technique इस्तेमाल की, इसलिए d भी गया। बिना punctuation वाला Molly Bloom का अध्याय C और D की सबसे जानी-मानी मिसाल है।

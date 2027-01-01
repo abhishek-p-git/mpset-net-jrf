@@ -1,0 +1,85 @@
+N: 1
+T: विषय के इतिहास की किताबें
+Q: किताब का मिलान उस जगह से कीजिए जहाँ की अंग्रेज़ी पढ़ाई पर वह लिखी गई है।
+| A. *Professing Literature* | I. ब्रिटिश शासन का भारत |
+| B. *The Muse Unchained* | II. भारत, मुख्य रूप से आज़ादी के बाद |
+| C. *Masks of Conquest* | III. Cambridge |
+| D. *The Lie of the Land* | IV. अमेरिका (United States) |
+EXP: Graff अमेरिकी departments पर लिखते हैं और Tillyard Cambridge English की शुरुआत पर। भारत वाली दो किताबों में *Masks of Conquest* के subtitle में ही British rule है, और Sunder Rajan का संग्रह 1947 के बाद के विषय को देखता है। विकल्प b ठीक इन्हीं दो को बदल देता है, इसलिए subtitle याद रखिए।
+
+N: 2
+T: Mukherjee, The Perishable Empire का शीर्षक
+Q: Meenakshi Mukherjee की *The Perishable Empire* का शीर्षक किसके शब्दों को पलटता है?
+a) 1833 में संसद में Macaulay के भाषण के
+b) Rudyard Kipling की कविता "Recessional" के
+c) *Kanthapura* के Raja Rao वाले foreword के
+d) *The Bird of Time* के Edmund Gosse वाले introduction के
+EXP: Macaulay ने "the imperishable empire of our arts and our morals, our literature and our laws" की बात की थी, और Mukherjee उसके पहले दो अक्षर हटा देती हैं। "Recessional" (1897) लुभाती है, क्योंकि वह भी चेताती है कि साम्राज्य मिट जाते हैं, पर यह शब्द Macaulay का है। तारीख़ पर ध्यान दीजिए: भाषण उनके Minute से दो साल पुराना है।
+
+N: 3
+T: Vikram Chandra का essay
+Q: भारतीय अंग्रेज़ी कथा-साहित्य के आलोचकों को "The Cult of Authenticity" (2000) नाम के essay से किस लेखक ने जवाब दिया?
+EXP: आलोचकों ने *Love and Longing in Bombay* के संस्कृत शीर्षकों पर सवाल उठाए थे, और Chandra ने पूछा कि असली भारत क्या है, यह कौन तय करेगा। Indian writing in English के झगड़े में Chaudhuri और Rushdie भी थे, पर anthologies के ज़रिए। Devy का शब्द amnesia है, authenticity नहीं।
+
+N: 4
+T: Indian English literature के इतिहास, क्रम
+Q: इन किताबों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: 1908, 1945, 1964, 1969, 2003। Oaten सबसे पहले हैं, और Iyengar का पहला इतिहास आज़ादी से पहले आया, इसलिए क्रम B, D से शुरू होता है और विकल्प a और d गए। विकल्प c Gokak और McCutchion को बदल देता है, जिनमें केवल पाँच साल का फ़र्क़ है।
+
+N: 5
+T: Devy, After Amnesia के शब्द
+Q: G. N. Devy की *After Amnesia* में *marga* का मतलब क्या है?
+a) औपनिवेशिक शिक्षा के साथ आई पश्चिमी परंपरा
+b) आधुनिक भारतीय भाषाओं की क्षेत्रीय परंपराएँ
+c) संस्कृत से जुड़ी ऊँची, पूरे भारत की परंपरा
+d) अंग्रेज़ी में भारतीय लेखन की परंपरा
+EXP: Devy परंपराओं को तीन में बाँटते हैं: *marga* (संस्कृत वाला ऊँचा रास्ता), *desi* (इलाक़ों का रास्ता) और *videshi* (बाहर का रास्ता)। विकल्प b *desi* है, और वह इसलिए लुभाता है कि Devy का झुकाव उधर ही है: उनके लिए भूला हुआ हिस्सा भाषाओं वाली सदियाँ हैं, संस्कृत का युग नहीं।
+
+N: 6
+T: Goddess English
+Q: दलित "Goddess English" के बारे में कौन से कथन सही हैं?
+A. उन्हें 2010 में उत्तर प्रदेश के Banka गाँव में सामने लाया गया।
+B. उनके हाथों में क़लम और भारत का संविधान है, और वे computer पर खड़ी हैं।
+C. उन्हें British Council ने अपने ग्रामीण स्कूलों के लिए बनवाया था।
+D. इस विचार के पीछे Chandra Bhan Prasad हैं।
+E. राज्य सरकार की मदद से उनका मंदिर पूरा बन गया।
+EXP: यह मूर्ति Prasad की योजना थी, और उसकी हर चीज़ का अर्थ है: साक्षरता, क़ानून के सामने बराबरी, आधुनिक काम। प्रशासन ने मंदिर का बनना रोक दिया, इसलिए E ग़लत है। C मनगढ़ंत है, और C तथा E कटते ही एक ही विकल्प बचता है।
+
+N: 7
+T: Viswanathan, assertion और reason
+Q: Assertion और Reason पढ़िए।
+Assertion A: Gauri Viswanathan के अनुसार भारत में English literature ने वह नैतिक काम सँभाला जो Britain में ज़्यादातर धार्मिक शिक्षा का था।
+Reason R: Company को अपने स्कूलों में खुली ईसाई शिक्षा के नतीजों का डर था, और वह धर्म के मामले में तटस्थ दिखना चाहती थी।
+a) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+b) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+c) A सही है पर R ग़लत है
+d) A ग़लत है पर R सही है
+EXP: *Masks of Conquest* की जान यही है: Bible खुलकर नहीं पढ़ाई जा सकती थी, इसलिए उसके मूल्य साहित्य को secular कपड़ों में लाने पड़े। R, A का कारण बताता है, इसलिए विकल्प a ग़लत है। पूछिए "धर्मग्रंथ नहीं, साहित्य ही क्यों?", और जवाब R है।
+
+N: 8
+T: Anthologies और bhashas
+Q: 2001 की किस anthology ने अनुवाद में आए लेखकों को बड़ी जगह दी, और इस तरह Rushdie के 1997 के उस बड़े दावे का जवाब बनी जो उन्होंने भारतीय अंग्रेज़ी गद्य के लिए किया था?
+EXP: इसके संपादक Amit Chaudhuri हैं। *Post-Colonial Translation* (Bassnett और Trivedi, 1999) लुभाती है, क्योंकि उसका विषय अनुवाद है, पर वह सिद्धांत की किताब है, anthology नहीं। *The Golden Treasury* अंग्रेज़ी में लिखी कविताओं का Gokak का चुनाव है।
+
+N: 9
+T: अंग्रेज़ी में शुरुआती भारतीय लेखन
+Q: लेखकों का उनकी रचनाओं से मिलान कीजिए।
+[table]
+EXP: Dean Mahomed की 1794 की *Travels* किसी भारतीय की अंग्रेज़ी में पहली किताब है, इससे a और b बचते हैं। जाल दोनों Satthianadhan नामों में है: Krupabai ने *Saguna* और *Kamala* उपन्यास लिखे, जबकि Kamala नाम की एक दूसरी महिला ने अपने पति Samuel के साथ *Stories* लिखीं। शीर्षक *Kamala* और लेखिका Kamala एक चीज़ नहीं हैं।
+
+N: 10
+T: दलित आत्मकथाएँ और भाषाएँ
+Q: रचना का मिलान उस भाषा से कीजिए जिसमें वह लिखी गई।
+[table]
+EXP: Bama ने *Karukku* तमिल में, Omprakash Valmiki ने *Joothan* हिंदी में, Urmila Pawar ने *Aaydan* मराठी में और Devanur Mahadeva ने *Kusumabale* कन्नड़ में लिखी। विकल्प b दक्षिण की दोनों भाषाओं को आपस में बदल देता है। *Kusumabale* शीर्षक कई भाषाओं का हो सकता है, इसलिए लेखक से पहचानिए।
+
+N: 11
+T: Sarojini Naidu, introductions
+Q: Sarojini Naidu के पहले बड़े संग्रह *The Golden Threshold* (1905) का introduction किसने लिखा?
+EXP: 1890 के दशक के कवि और आलोचक Symons ने *The Golden Threshold* का introduction लिखा। जाल Gosse हैं, क्योंकि उन्होंने Naidu को भारत पर लिखने की सलाह दी और अगली किताब *The Bird of Time* (1912) का introduction लिखा। Yeats ने एक दूसरे भारतीय कवि का परिचय लिखा था, Tagore का, अंग्रेज़ी *Gitanjali* में।
+
+N: 12
+T: अंग्रेज़ी और भविष्य
+Q: यह विचार सबसे ज़्यादा किसके नाम से जाना जाता है कि दुनिया में अंग्रेज़ी का फैलना "linguistic imperialism" का एक रूप है, जो ताक़तवर देशों के हितों से जुड़ा है?
+EXP: *Linguistic Imperialism* (1992) Phillipson की किताब है। Graddol भी world English पर लिखते हैं, पर भविष्य का अंदाज़ा लगाने वाले की तरह: जब यह सबके पास होगी तब क्या होगा। भारतीय पाठक को Kachru लुभाते हैं, पर वे नई-नई Englishes का स्वागत करते हैं, और Quirk एक standard का पक्ष लेते हैं।

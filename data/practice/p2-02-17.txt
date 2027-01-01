@@ -1,0 +1,216 @@
+# id: pr-p2-02-17
+# title: Practice: Unseen poems: how to read one in the exam
+# paper: 2
+# lesson: p2-02-17
+
+P: We stood by a pond that winter day,
+And the sun was white, as though chidden of God,
+And a few leaves lay on the starving sod;
+They had fallen from an ash, and were gray.
+
+Your eyes on me were as eyes that rove
+Over tedious riddles of years ago;
+And some words played between us to and fro
+On which lost the more by our love.
+
+The smile on your mouth was the deadest thing
+Alive enough to have strength to die;
+And a grin of bitterness swept thereby
+Like an ominous bird a-wing...
+
+Since then, keen lessons that love deceives,
+And wrings with wrong, have shaped to me
+Your face, and the God curst sun, and a tree,
+And a pond edged with grayish leaves.
+(Thomas Hardy, "Neutral Tones", printed in 1898)
+
+N: 1
+U: 2
+T: Hardy, Neutral Tones, plain sense
+Q: Which is the best paraphrase of lines 7 and 8 ("And some words played between us to and fro / On which lost the more by our love")?
+a) They quarrelled over who had loved the other more deeply.
+b) They talked idly, back and forth, about which of the two had lost more through their love.
+c) They played a game of words, as they used to do in happier days.
+d) They found no words at all, and so lost their love.
+ANS: b
+EXP: Put the words in normal order: some words passed between us on the question which (of us) lost more by our love. "Which" means "which of us two" and "lost" is about damage, not about the depth of love, so option a changes the topic. Option c takes "played" literally, and d is contradicted by "some words".
+
+N: 2
+U: 2
+T: Hardy, Neutral Tones, figures
+Q: Match the phrase with the figure or device in it.
+| A. "the starving sod" | I. Simile |
+| B. "the deadest thing / Alive enough to have strength to die" | II. Alliteration |
+| C. "Like an ominous bird a-wing" | III. Personification |
+| D. "wrings with wrong" | IV. Paradox |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: Begin with the safest pair: "like" gives the simile, so C-I, and only a and c are left. Soil cannot be hungry, so the sod is treated as a living being: A-III. A smile with just enough life to die contradicts itself and still makes sense, which is a paradox. In D the repeated r sound (the w is silent) makes the alliteration.
+
+N: 3
+U: 2
+T: Hardy, Neutral Tones, speaker and time
+Q: Which of these statements are true of the poem?
+A. The speaker describes a meeting that is going on as he speaks.
+B. The speaker addresses the person whom he once loved.
+C. The last stanza brings back the sun, the tree and the pond of the first.
+D. The fallen leaves give the scene its only bright colour.
+E. What the speaker learned later has joined that scene to the thought that love deceives.
+a) A, B and C only
+b) B, D and E only
+c) A, C and E only
+d) B, C and E only
+ANS: d
+EXP: "We stood" and "Since then" put the meeting in the past, so A is false and options a and c go. The leaves are gray, so D is false and b goes. "Your eyes" proves B, and the last stanza proves both C and E: the lessons have "shaped" the face, the sun, the tree and the pond into one picture.
+
+N: 4
+U: 2
+T: Hardy, Neutral Tones, the title
+Q: Which explanation of the title "Neutral Tones" is best supported by the whole poem?
+a) The speaker refuses to take sides between himself and the other person.
+b) The poem is written in the calm voice of everyday talk.
+c) The speaker has forgiven everything and now feels at peace.
+d) The colour has gone out of the landscape as the feeling has gone out of the two people.
+ANS: d
+EXP: The details all point one way: a white sun, gray leaves, a dead smile, tired eyes. Scene and feeling are bleached together, and d covers both. "God curst" and "love deceives" show bitterness, so a and c fail, and b speaks of the style alone and ignores the white and the gray.
+
+P: Success is counted sweetest
+By those who ne'er succeed.
+To comprehend a nectar
+Requires sorest need.
+
+Not one of all the purple host
+Who took the flag to-day
+Can tell the definition,
+So clear, of victory,
+
+As he, defeated, dying,
+On whose forbidden ear
+The distant strains of triumph
+Break, agonized and clear.
+(Emily Dickinson, text as printed in 1890)
+
+N: 5
+U: 2
+T: Dickinson, Success is counted sweetest, a word
+Q: In the phrase "forbidden ear" the ear is called "forbidden" because
+a) the music of victory is not meant for the man who hears it
+b) the wound has made the man deaf
+c) the man has been ordered not to listen to the enemy
+d) the man is listening in secret, as a spy
+ANS: a
+EXP: Put each option into the line. The man is "defeated", so the triumph belongs to the other side, and its joy is shut to him. Option b cannot be right, since the strains reach him "clear". Orders and spying (c and d) say more than the poem says: nobody commands or hides.
+
+N: 6
+U: 2
+T: Dickinson, Success is counted sweetest, theme
+Q: Read both statements on the poem.
+Assertion (A): The dying loser understands victory better than the soldiers who have won it.
+Reason (R): In this poem the worth of a thing is best known by those who lack it.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: R restates the first stanza, where success is sweetest to those who never succeed and nectar is understood through need. The battle in stanzas two and three is the example of this rule, so R is the reason for A. Option b tempts because the two come from different stanzas; "Not one ... as he" is the link between rule and example.
+
+N: 7
+U: 2
+T: Dickinson, Success is counted sweetest, figure
+Q: The strains of triumph are called "agonized". To whom does the agony really belong?
+a) To the musicians, who are worn out
+b) To the winning army, which mourns its dead
+c) To the dying man who hears them
+d) To the speaker, who hates war
+ANS: c
+EXP: The winners' music is not in pain; the hearer is. The adjective has been moved from the man to the sound, which is called a transferred epithet. Option b imagines mourning that the poem never mentions, and the speaker of d never says "I".
+
+P: One face looks out from all his canvases,
+One selfsame figure sits or walks or leans:
+We found her hidden just behind those screens,
+That mirror gave back all her loveliness.
+A queen in opal or in ruby dress,
+A nameless girl in freshest summer-greens,
+A saint, an angel; every canvas means
+The same one meaning, neither more nor less.
+He feeds upon her face by day and night,
+And she with true kind eyes looks back on him,
+Fair as the moon and joyful as the light:
+Not wan with waiting, not with sorrow dim;
+Not as she is, but was when hope shone bright;
+Not as she is, but as she fills his dream.
+(Christina Rossetti, "In an Artist's Studio", written in 1856)
+
+N: 8
+U: 2
+T: Rossetti, In an Artist's Studio, order
+Q: Arrange these points in the order in which the poem makes them.
+A. Every picture is said to have one and the same meaning.
+B. The woman is shown as a queen.
+C. We learn that she is no longer what the pictures show.
+D. The visitors find her picture behind the screens.
+E. The painter is said to feed on her face.
+a) B, D, A, E, C
+b) D, B, A, E, C
+c) D, B, E, A, C
+d) D, A, B, C, E
+ANS: b
+EXP: Use the shape of the sonnet. The octave holds the studio: screens (line 3), queen (line 5), one meaning (lines 7 and 8). The sestet begins with "He feeds" (line 9) and ends with the truth (lines 13 and 14). Option c pulls the feeding back into the octave.
+
+N: 9
+U: 2
+T: Rossetti, In an Artist's Studio, image
+Q: What does the image "He feeds upon her face by day and night" suggest?
+a) The painter earns his bread by selling portraits of her.
+b) The painter lives on her beauty and takes from her, without regard to what has become of her.
+c) The painter watches beside her while she is ill.
+d) The painter is at work on a picture of a feast.
+ANS: b
+EXP: To feed on something is to use it up for one's own need, and the end of the poem says that he sees his dream and not her. Option a is too literal: nothing is sold here. Option c turns the sense round, since in the poem she gives and he takes.
+
+N: 10
+U: 2
+T: Rossetti, In an Artist's Studio, the turn
+Q: Which words tell us most directly that the real woman has changed?
+a) "One selfsame figure sits or walks or leans"
+b) "A nameless girl in freshest summer-greens"
+c) "Not as she is, but was when hope shone bright"
+d) "And she with true kind eyes looks back on him"
+ANS: c
+EXP: Look for the line with two times in it. "Is" against "was" sets the present woman beside the earlier one, and adds that hope has gone out. The other three lines describe the pictures, which never change; d is tempting because it seems to speak of a living look, but it is still the painted face.
+
+P: Into my heart an air that kills
+From yon far country blows:
+What are those blue remembered hills,
+What spires, what farms are those?
+
+That is the land of lost content,
+I see it shining plain,
+The happy highways where I went
+And cannot come again.
+(A. E. Housman, *A Shropshire Lad*, 1896)
+
+N: 11
+U: 2
+T: Housman, A Shropshire Lad, tone
+Q: Which word best names the tone of the poem?
+a) Satirical
+b) Didactic
+c) Evasive
+d) Nostalgic
+ANS: d
+EXP: "Nostalgic" must pass the evidence test, which asks for a happy past: here it is, in "lost content" and "happy highways where I went". Nobody is mocked and nothing is taught, so a and b go. The speaker answers his own question openly in the second stanza, so he is not evasive.
+
+N: 12
+U: 2
+T: Housman, A Shropshire Lad, image
+Q: The "far country" of line 2 is best understood as
+a) the speaker's own past, which he can remember but not enter again
+b) a foreign land in which he once fought as a soldier
+c) heaven, as he was taught to imagine it
+d) a place that he has heard of but never seen
+ANS: a
+EXP: The second stanza answers the question: it is the land of lost happiness, where he "went" and "cannot come again". He has been there, so c and d are out. The word "kills" may suggest war and option b, but no battle is in the lines; what hurts is the memory.

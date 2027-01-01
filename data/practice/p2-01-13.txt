@@ -1,0 +1,160 @@
+# id: pr-p2-01-13
+# title: Practice: Terms, forms and theory of drama
+# paper: 2
+# lesson: p2-01-13
+
+N: 1
+U: 1
+T: Grotowski, poor theatre
+Q: For Jerzy Grotowski, what is left that theatre cannot do without, when everything that can be taken away has been taken away?
+a) The written text and its author
+b) Light and music
+c) The stage and its set
+d) The actor and the spectator
+ANS: d
+EXP: This is the argument of *Towards a Poor Theatre* (1968): costume, make-up, light, music, set and even a written text can go, but not the live meeting of actor and spectator. Option a tempts because we study plays as texts, yet for Grotowski the text is only material for the actor.
+
+N: 2
+U: 1
+T: Directors and their terms
+Q: Match the persons with the terms.
+| A. Stanislavski | I. Biomechanics |
+| B. Meyerhold | II. Spect-actor |
+| C. Gordon Craig | III. Emotion memory |
+| D. Augusto Boal | IV. Uber-marionette |
+a) A-III, B-I, C-IV, D-II
+b) A-I, B-III, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: The word "spect-actor" joins spectator and actor, which is Boal's whole idea, so D-II, and d goes. Stanislavski starts from inner feeling, so A-III, and b goes. Meyerhold and Craig both look at the body from outside, which makes c tempting, but it was Craig who dreamed of a puppet in place of the actor.
+
+N: 3
+U: 1
+T: The three unities
+Q: Which statements about the three unities are correct?
+A. Aristotle insists on the unity of action.
+B. Aristotle lays down the unity of place in the *Poetics*.
+C. Castelvetro set out all three unities in 1570.
+D. *The Tempest* keeps the unities of time and place.
+E. Dr Johnson defended the unities of time and place against Shakespeare.
+a) A, B and C only
+b) B, D and E only
+c) A, C and D only
+d) A, C and E only
+ANS: c
+EXP: Aristotle says nothing about place, so B is false, and a and b go. Johnson did the opposite of E: in the Preface of 1765 he defends Shakespeare, because the spectators always know that they are in a theatre. Johnson as a strict classicist sounds likely, and that is why d tempts.
+
+N: 4
+U: 1
+T: Realism and the fourth wall
+Q: Assertion (A): Soliloquies and asides became rare in the realistic drama of the late nineteenth century.
+Reason (R): In such drama the persons on the stage behave as if nobody were watching them.
+a) Both (A) and (R) are true, but (R) does not explain (A)
+b) Both (A) and (R) are true, and (R) explains (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: b
+EXP: An aside needs an audience to whom it can be spoken. If the stage is a room with its fourth wall taken away, its people do not know of an audience, and an aside would break the picture. So the reason is the cause, and a, which admits both facts but not the link, is wrong.
+
+N: 5
+U: 1
+T: Books on tragedy and theatre, order
+Q: Arrange these works in the order of their first publication.
+A. George Steiner, *The Death of Tragedy*
+B. A. C. Bradley, *Shakespearean Tragedy*
+C. Augusto Boal, *Theatre of the Oppressed*
+D. Friedrich Nietzsche, *The Birth of Tragedy*
+a) B, D, A, C
+b) D, B, C, A
+c) D, A, B, C
+d) D, B, A, C
+ANS: d
+EXP: The years are 1872, 1904, 1961 and 1974. Birth comes before death, which also fits the calendar here: Nietzsche stands first and Steiner late. Only a does not begin with D. Boal belongs to the political theatre of the 1970s and closes the row, so b goes, and Bradley is Edwardian, so c goes.
+
+N: 6
+U: 1
+T: Theories of laughter
+Q: Match the thinkers with their ideas on laughter and comedy.
+| A. Thomas Hobbes | I. Something mechanical encrusted on the living |
+| B. Henri Bergson | II. Thoughtful laughter |
+| C. George Meredith | III. The green world |
+| D. Northrop Frye | IV. Sudden glory |
+a) A-IV, B-II, C-I, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-I, B-IV, C-II, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: b
+EXP: Hobbes sees men as rivals, so laughter is a sudden feeling of winning: A-IV, which removes c and d. Bergson is the philosopher of life and movement, and for him the stiff and machine-like is comic: B-I. That removes a. Frye's green world is the wood of Shakespeare's comedies.
+
+N: 7
+U: 1
+T: Hegel on tragedy
+Q: What is Hegel's view of the conflict in a tragedy such as *Antigone*?
+a) Two claims meet, each of which is right in its own way
+b) An innocent person is destroyed by pure evil
+c) A great person is ruined by chance alone
+d) The music of Dionysus breaks the forms of Apollo
+ANS: a
+EXP: Creon stands for the law of the state and Antigone for the duty to the family. Each is justified, and each is wrong in seeing nothing else. Option b is how most of us read the play at first, with Creon as the villain. Option d comes from Nietzsche's *The Birth of Tragedy*.
+
+N: 8
+U: 1
+T: Types of stage
+Q: Consider the two statements.
+Statement I: On a thrust stage the audience sits or stands on three sides of the acting area.
+Statement II: The platform of Shakespeare's Globe was a proscenium stage with a picture frame.
+a) Both statements are true
+b) Both statements are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: c
+EXP: The Globe had a platform that ran out into the yard, with groundlings on three sides, so it was a thrust stage. The picture frame, with painted scenery behind it, belongs to roofed theatres and became usual in England only after 1660. The modern theatres in which we often see Shakespeare make Statement II look natural.
+
+N: 9
+U: 1
+T: Boal, kinds of theatre
+Q: Actors start a quarrel about an unpaid bill in a real restaurant. The other guests join in, and nobody tells them that it was a play. Which of Augusto Boal's forms is this?
+a) Forum theatre
+b) Image theatre
+c) Legislative theatre
+d) Invisible theatre
+ANS: d
+EXP: In invisible theatre the public does not know that there is a performance. Forum theatre is the tempting option, because there too the public joins in, but there everybody knows the game: the scene is played again, and a spectator calls "Stop!" and takes a part.
+
+N: 10
+U: 1
+T: Stanislavski
+Q: Which statement about Konstantin Stanislavski is NOT correct?
+a) He founded the Moscow Art Theatre together with Nemirovich-Danchenko.
+b) He asked the actor to show the character from outside, so that the audience would judge and not feel.
+c) He wrote *An Actor Prepares*.
+d) The American "Method" grew out of his teaching.
+ANS: b
+EXP: Statement b is Brecht's demand. Stanislavski's actor lives the part from within, with the help of the "magic if" and emotion memory. The title *An Actor Prepares* shows the same belief: the work is done inside the actor before he speaks.
+
+N: 11
+U: 1
+T: Fletcher on tragicomedy
+Q: "A tragi-comedy is not so called in respect of mirth and killing, but in respect it wants deaths, which is enough to make it no tragedy, yet brings some near it, which is enough to make it no comedy." Where does this definition stand?
+a) In the preface to Fletcher's *The Faithful Shepherdess*
+b) In the prologue to Plautus's *Amphitruo*
+c) In Sidney's *An Apology for Poetry*
+d) In the induction to Jonson's *Bartholomew Fair*
+ANS: a
+EXP: Fletcher wrote it for readers after his pastoral play had failed on the stage. Plautus has the older joke, that a play with gods and slaves together must be a *tragicomoedia*, so b tempts. Sidney did not define the form but attacked it as "mongrel tragi-comedy".
+
+N: 12
+U: 1
+T: Peter Brook, The Empty Space
+Q: Match Peter Brook's four kinds of theatre with their meaning.
+| A. Deadly | I. The theatre of the people, noisy, dirty and full of jokes |
+| B. Holy | II. Dull theatre that is kept alive out of duty and for money |
+| C. Rough | III. Theatre that is alive now and never fixed |
+| D. Immediate | IV. Theatre that makes the invisible visible |
+a) A-II, B-III, C-I, D-IV
+b) A-I, B-IV, C-II, D-III
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-II, C-I, D-III
+ANS: c
+EXP: "Deadly" means deadly dull, not violent: A-II, which removes b and d. "Holy" goes with the invisible and "immediate" with now, and that removes a. Brook puts Artaud and Grotowski with the holy theatre, and the popular stage with the rough one.

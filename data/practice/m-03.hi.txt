@@ -1,0 +1,67 @@
+N: 1
+T: नाटक और उनके पीछे की घटनाएँ
+Q: List I के नाटकों को List II की ऐतिहासिक घटनाओं से मिलाइए।
+|! List I | List II |
+| A. *Inherit the Wind* | I. 1692 के Salem के डायन-मुक़दमे |
+| B. *The Crucible* | II. 1170 में एक archbishop की हत्या |
+| C. *Saint Joan* | III. 1925 का Scopes "monkey trial" |
+| D. *Murder in the Cathedral* | IV. 1431 में Rouen में धर्म-विरोध का मुक़दमा |
+EXP: Miller के डायन-मुक़दमे, B-I, तीन विकल्पों में हैं और सिर्फ़ d को काटते हैं। Becket 1170 में Canterbury में मारे गए, इसलिए D-II, और b गया। a और c का फ़र्क़ A और C में है: Joan of Arc पर 1431 में Rouen में मुक़दमा चला, इसलिए C-IV। evolution पढ़ाने वाले शिक्षक का मुक़दमा Lawrence और Lee के *Inherit the Wind* के लिए बचता है।
+
+N: 2
+T: कविताओं के stanza रूप
+Q: कविताओं को उनके stanza रूप से मिलाइए।
+[table]
+EXP: "Ode to the West Wind" और terza rima मशहूर जोड़ा है, पर वह तीन विकल्पों में है। Chaucer का rhyme royal, A-IV, इसके बाद a और b को छोड़ता है, जिनमें B और C की अदला-बदली है। Byron ने आठ पंक्तियों वाला ottava rima Italian हास्य-कवियों से लिया, और Keats ने Spenser का नौ पंक्तियों वाला stanza, इसलिए b उनके लिए जाल है जो इन दोनों को मिला देते हैं।
+
+N: 3
+T: Novels और कहानी सुनाने वाले
+Q: हर novel को उसके एक narrator (कहानी सुनाने वाले) से मिलाइए।
+[table]
+EXP: Carraway और Gatsby से D-III मिलता है, और b और d बचते हैं। इन दोनों में B और C की अदला-बदली है, और घर सँभालने वाली Nelly Dean *Wuthering Heights* की है, इसलिए C-II। यह जानना ज़रूरी नहीं कि Ford Madox Ford का *The Good Soldier* John Dowell सुनाता है, जिस पर पूरा भरोसा नहीं किया जा सकता; वह अपने आप बच जाता है।
+
+N: 4
+T: जीवनीकार और उनके विषय
+Q: जीवनी लिखने वालों को उन लेखकों से मिलाइए जिनकी जीवनी उन्होंने लिखी।
+[table]
+EXP: Gaskell की लिखी Charlotte Brontë की जीवनी सबको पता है, और यह जोड़ा चारों विकल्पों में है, इसलिए यहाँ इसका कोई मोल नहीं। Lockhart Scott के दामाद थे, B-IV, इससे a और b बचते हैं। Forster Dickens के क़रीबी दोस्त थे, और Froude ने Carlyle की वह जीवनी लिखी जिसकी बहुत आलोचना हुई, इसलिए b; विकल्प a इन दोनों को आपस में बदल देता है।
+
+N: 5
+T: नए शब्द बनने के तरीक़े
+Q: शब्दों को उस तरीक़े से मिलाइए जिससे वे बने।
+[table]
+EXP: *Motel* में *motor* और *hotel* के टुकड़े जुड़े हैं, C-II, और इससे सिर्फ़ b जाता है। *Bottle* बिना कुछ जोड़े संज्ञा से क्रिया बन जाता है, D-III, इसलिए a और c बचते हैं। *flu* और *burgle* दोनों अपने मूल शब्द से छोटे हैं, और यही जाल है: *flu* वही संज्ञा है, बस कटी हुई, जबकि *burgle* एक नई क्रिया है जो *burglar* से बनाई गई।
+
+N: 6
+T: भारतीय novels और उनकी भाषाएँ
+Q: ये सभी novels English अनुवाद में मशहूर हैं। इन्हें उस भाषा से मिलाइए जिसमें ये लिखे गए।
+[table]
+EXP: *Umrao Jan Ada*, D-I, हर विकल्प में है और कुछ तय नहीं करता। U. R. Ananthamurthy का *Samskara* Kannada novel है, B-IV, इससे a और d बचते हैं। Thakazhi का *Chemmeen*, Kerala के मछुआरों की कहानी, Malayalam में है, और Gopinath Mohanty का *Paraja* Odia में, इसलिए a।
+
+N: 7
+T: संस्कृति पर सोच के मशहूर वाक्यांश
+Q: इन वाक्यांशों को उन विचारकों से मिलाइए जिन्होंने इन्हें मशहूर किया।
+[table]
+EXP: List II में एक जगह दो संपादक साथ हैं, और यह निबंधों के संग्रह पर बैठता है: *The Invention of Tradition* (1983), B-IV, और a गया। राष्ट्र को "imagined community" कहने वाले Anderson से A-III मिलता है और b और d बचते हैं, जिनमें Debord और Haraway की अदला-बदली है। cyborg Haraway का है। विकल्प a इसलिए खींचता है कि A और B दोनों इस पर हैं कि राष्ट्र कैसे बनते हैं।
+
+N: 8
+T: साहित्यिक झगड़ों में जवाब
+Q: List I के हर जवाब को List II की उस रचना से मिलाइए जिसका वह जवाब है।
+[table]
+EXP: Peacock और Shelley, A-II, सिर्फ़ a को काटते हैं। Sidney का निबंध आम तौर पर Gosson का जवाब माना जाता है, B-IV, इससे b और c बचते हैं। शीर्षक देखिए: "Stealthy School" "Fleshly School" की नक़ल उतारता है, इसलिए C-I। Congreve नाटककार थे जिन पर Collier ने हमला किया था। विकल्प a उन्हें खींचता है जो कविता के दोनों बचावों (Sidney और Shelley) को मिला देते हैं।
+
+N: 9
+T: Reader-response आलोचक और उनके शब्द
+Q: इन शब्दों को उनके आलोचकों से मिलाइए।
+[table]
+EXP: Fish की interpretive communities, B-IV, सिर्फ़ d को हटाती हैं। रचनाओं के स्वागत का इतिहास देखने वाले Jauss के पास horizon of expectations है, A-III, और a और c बचते हैं। *The Implied Reader* (1974) Iser की किताब है, इसलिए C-II। विकल्प b Jauss और Iser को आपस में बदल देता है; दोनों Constance school के हैं, और आम ग़लती यही है।
+
+N: 10
+T: किताबों के इतिहास के शब्द
+Q: इन शब्दों को उनके अर्थ से मिलाइए।
+|! List I | List II |
+| A. Recto | I. 1501 से पहले छपी किताब |
+| B. Incunabulum | II. वह पांडुलिपि जो पूरी की पूरी लेखक के अपने हाथ की हो |
+| C. Holograph | III. पन्ने का सामने वाला हिस्सा |
+| D. Colophon | IV. किताब के आख़िर में उसकी छपाई की जानकारी |
+EXP: शब्दों को तोड़िए: *holo-* यानी पूरा और *graph* यानी लिखावट, इसलिए C-II, और b गया। Recto दाहिने हाथ का पन्ना है, verso का उल्टा, इसलिए A-III; दोनों सिर्फ़ a में हैं। विकल्प c उन्हें खींचता है जो colophon को शुरू में रखते हैं, क्योंकि आज प्रकाशक वहाँ अपना निशान छापते हैं; पुरानी किताबों में यह जानकारी आख़िर में होती थी।

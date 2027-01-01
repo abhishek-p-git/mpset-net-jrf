@@ -1,0 +1,90 @@
+N: 1
+T: Dekker, The Shoemaker's Holiday
+Q: किस नाटक में एक जवान रईस London की एक दुकान में Dutch मोची बनकर छिपता है, ताकि जिस लड़की से प्यार करता है उसके पास रह सके?
+EXP: Lacy, Hans नाम रखकर Simon Eyre के यहाँ काम करता है, क्योंकि वह Lord Mayor की बेटी Rose से शादी करना चाहता है। यह Dekker की 1599 की comedy है। *The Dutch Courtesan* अपने title से ललचाता है, पर वहाँ Dutch पात्र Marston की Franceschina है, जो वेश्या है।
+
+N: 2
+T: Jacobean नाटक और पात्र
+Q: पात्रों को नाटकों से मिलाइए।
+[table]
+EXP: Evadne, Beaumont और Fletcher में राजा की रखैल है, Calantha, Ford में Sparta की राजकुमारी है जो नाचती रहती है, De Flores, Middleton और Rowley का वह नौकर है जिससे नफ़रत की जाती है, और Drugger, Jonson में तंबाकू बेचने वाला है। Drugger हर option में II है, इसलिए उससे मदद नहीं मिलती। Option a दो दरबारी औरतों को उलट देता है: Calantha को *The Broken Heart* की Greek जगह से पक्का कीजिए।
+
+N: 3
+T: Jonson के नाटकों का क्रम
+Q: Ben Jonson के इन नाटकों को पहली बार खेले जाने के क्रम में रखिए।
+[list]
+EXP: साल हैं *Poetaster* 1601, *Sejanus* 1603, *Epicoene* 1609, *Bartholomew Fair* 1614 और *The Staple of News* 1626। Option a, *Sejanus* को पहले रखता है, पर *Poetaster* उस War of the Theatres का हिस्सा है जो 1603 में Elizabeth की मौत से पहले ख़त्म हो चुकी थी।
+
+N: 4
+T: Masque और antimasque
+Q: दोनों कथन पढ़िए।
+Assertion (A): Jonson के दरबारी masques में antimasque, मुख्य masque से पहले आता है।
+Reason (R): Antimasque गड़बड़ी दिखाता है, जिसे मुख्य masque के शाही पात्र फिर भगा देते हैं।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: *The Masque of Queens* की witches को पहले आना ही होगा, क्योंकि रानियों को उन्हें भगाना है। क्रम अर्थ से निकलता है, इसलिए R, A को समझाता है। Option b तब ठीक होता जब R किसी और बात का तथ्य होता, जैसे सजावट का ख़र्च।
+
+N: 5
+T: Webster, The Duchess of Malfi की घटनाएँ
+Q: *The Duchess of Malfi* के बारे में कौन से कथन सही हैं?
+A. छिपकर हुई शादी की गवाह दासी Cariola है।
+B. Ferdinand पागल होकर ख़ुद को भेड़िया मानने लगता है।
+C. Bosola, Cardinal से इनाम पाने के लिए जान-बूझकर Antonio को मारता है।
+D. अंत में Delio, Antonio और Duchess के बड़े बेटे को लेकर आता है।
+a) केवल A, B और C
+b) केवल A, B और D
+c) केवल B, C और D
+d) केवल A, C और D
+EXP: Bosola अँधेरे में ग़लती से Antonio को मारता है, ठीक तब जब उसने उसे बचाने का फ़ैसला किया है, इसलिए C ग़लत है और सिर्फ़ b में C नहीं है। C इसलिए ललचाता है कि Cardinal ने सच में Bosola से Antonio को मारने को कहा था, पर मौत उस तरह नहीं होती।
+
+N: 6
+T: War of the Theatres
+Q: Jonson के *Poetaster* का जवाब Dekker ने किस नाटक से दिया?
+EXP: *Satiromastix* का मतलब है व्यंग्यकार को कोड़े लगाना, और वह व्यंग्यकार Jonson हैं। *Histriomastix* मिलता-जुलता नाम है: इस नाम का एक नाटक आम तौर पर Marston का माना जाता है, और William Prynne ने 1633 में मंच पर अपने हमले को यही नाम दिया। *Cynthia's Revels* तो ख़ुद Jonson का है।
+
+N: 7
+T: Fletcher और tragicomedy
+Q: *The Faithful Shepherdess* की भूमिका में Fletcher के अनुसार कोई नाटक tragicomedy कैसे बनता है?
+a) उसमें हँसी और हत्या बराबर हों
+b) उसमें दुखद मुख्य कहानी के साथ हँसी वाली दूसरी कहानी हो
+c) उसमें कोई मरता नहीं, पर कुछ लोग मौत के पास पहुँच जाते हैं
+d) उसके नायक पहले आधे में राजा हों और दूसरे आधे में गड़रिए
+EXP: Fletcher कहते हैं कि वह "wants deaths", यानी उसमें मौतें नहीं होतीं, फिर भी "brings some near it"। Option a वही राय है जिसे वे उसी वाक्य में नकारते हैं: यह नाम "mirth and killing" मिलाने से नहीं आता। Option b, *The Changeling* जैसे नाटकों का वर्णन है।
+
+N: 8
+T: Jacobean और Caroline नाटककार
+Q: नाटकों को नाटककारों से मिलाइए।
+[table]
+EXP: Tourneur के पास अब एक ही पक्का नाटक बचा है, *The Atheist's Tragedy*। *The Roman Actor* (1626) ख़ुद Massinger को सबसे प्यारा था, *Perkin Warbeck* ताज के एक झूठे दावेदार पर Ford का history play है, और *The Dutch Courtesan* Marston की comedy है। Option b बाद के दो लेखकों, Ford और Massinger, को उलट देता है।
+
+N: 9
+T: Jonson, The Alchemist
+Q: इनमें से कौन *The Alchemist* में Blackfriars वाले घर में ठगे जाने के लिए नहीं आता?
+EXP: Corbaccio यानी raven, *Volpone* में वसीयत के पीछे पड़े लोगों में से है, और उसका Italian नाम Venice का है। Clerk Dapper, Puritan Tribulation और सपने देखने वाला Mammon, तीनों Subtle और Face के पास आते हैं। दोनों नाटकों में लालची लोगों की क़तार लगती है, इसलिए वे आसानी से मिल जाते हैं।
+
+N: 10
+T: Massinger, A New Way to Pay Old Debts
+Q: राक्षस जैसे Sir Giles Overreach वाला Massinger का *A New Way to Pay Old Debts* अपनी कहानी का मुख्य विचार किस पुरानी comedy से लेता है?
+a) Jonson का *Volpone*
+b) Middleton का *A Trick to Catch the Old One*
+c) Dekker का *The Shoemaker's Holiday*
+d) Beaumont का *The Knight of the Burning Pestle*
+EXP: दोनों नाटकों में एक बरबाद नौजवान दिखाता है कि वह अमीर विधवा से शादी करने वाला है, और उसका लालची चाचा मदद करने लगता है। *Volpone* भी लालच पर है, इसलिए ललचाता है, पर उसकी चाल झूठी बीमारी है, झूठी शादी नहीं।
+
+N: 11
+T: Middleton और The Waste Land
+Q: *The Waste Land* के अपने notes में T. S. Eliot, Part II की शतरंज को किस नाटक के दृश्य से जोड़ते हैं?
+EXP: *Women Beware Women* में Livia सास के साथ शतरंज खेलती है, जबकि उसी घर में Duke, Bianca को फुसला रहा है, और चालें उसी पर टिप्पणी करती हैं। *A Game at Chess* का title ज़्यादा पास है, पर वह England और Spain पर राजनीतिक रूपक है। *The Tempest* में Ferdinand और Miranda शतरंज खेलते हैं, पर वे मासूम प्रेमी हैं।
+
+N: 12
+T: Jonson, 1616 की Works
+Q: दोनों कथन पढ़िए।
+Assertion (A): जब Ben Jonson ने 1616 में अपनी *Works* छापी, तो कुछ लोगों ने उनका मज़ाक उड़ाया।
+Reason (R): उस किताब में नाटक छोड़ दिए गए थे और सिर्फ़ कविताएँ और masques छपे थे।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: लोग उल्टे कारण से हँसे: उन्होंने नाटकों को विद्वानों जैसे folio में रखकर उन्हें "works" कह दिया था। इसलिए A सही है और R ग़लत। R को ऐसे लिखा गया है कि सच लगे, क्योंकि कविताएँ और masques नाटकों से ज़्यादा इज़्ज़तदार माने जाते थे।

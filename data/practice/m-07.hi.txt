@@ -1,0 +1,67 @@
+N: 1
+T: Hardy के उपन्यास
+Q: इनमें से कौन सा उपन्यास Thomas Hardy ने नहीं (NOT) लिखा?
+EXP: *The Mill on the Floss* (1860) George Eliot की है, Maggie और Tom Tulliver की कहानी। सीधा प्रश्न है "क्या यह Hardy ने लिखा?", और उससे F, T, T, T मिलता है। *The Trumpet-Major* Wessex उपन्यासों में अलग लगता है क्योंकि वह Napoleon के समय का है, पर है Hardy का ही।
+
+N: 2
+T: Browning के dramatic monologues
+Q: इनमें से कौन सा dramatic monologue Robert Browning का नहीं (NOT) है?
+EXP: "Tithonus" Tennyson की कविता है। बाक़ी तीन को Renaissance का Italy जोड़ता है: दो चित्रकार और एक bishop, यानी Browning की दुनिया। Tennyson के बोलने वाले, जैसे Ulysses और Tithonus, Greek कथाओं से आते हैं। चारों dramatic monologue हैं, इसलिए रूप से मदद नहीं मिलती।
+
+N: 3
+T: Aristotle, tragedy के हिस्से
+Q: Aristotle की *Poetics* में tragedy के छह हिस्से गिनाए गए हैं। इनमें से कौन सा उनमें नहीं (NOT) है?
+EXP: छह हिस्से हैं plot, character, diction, thought, spectacle और song। Catharsis, यानी करुणा और भय से मन का हल्का होना, tragedy की परिभाषा में है, पर दर्शक पर होने वाले असर के रूप में, नाटक के हिस्से के रूप में नहीं। वह इसलिए खींचता है कि पूरी किताब का सबसे मशहूर शब्द वही है।
+
+N: 4
+T: Bhabha के मुख्य विचार
+Q: Postcolonial theory के ये सभी विचार Homi K. Bhabha से आए हैं, सिवाय (EXCEPT) किसके?
+a) mimicry, यानी "almost the same, but not quite"
+b) Third Space
+c) औपनिवेशिक discourse का दोहरापन (ambivalence)
+d) strategic essentialism
+EXP: Strategic essentialism Gayatri Chakravorty Spivak का विचार है: कोई समूह कुछ समय के लिए ऐसे बोल सकता है जैसे उसकी एक ही पक्की पहचान हो, ताकि वह कुछ कर सके। पहले तीन *The Location of Culture* (1994) में साथ मिलते हैं। d इसलिए खींचता है कि पाठ्यपुस्तकों में Spivak और Bhabha हमेशा साथ-साथ आते हैं।
+
+N: 5
+T: Beckett, Endgame
+Q: Samuel Beckett के *Endgame* के बारे में कौन सा कथन सही नहीं (NOT true) है?
+a) Hamm देख नहीं सकता और चल नहीं सकता।
+b) यह पहली बार January 1953 में Paris में खेला गया।
+c) Nagg और Nell दो कूड़ेदानों में रहते हैं।
+d) Clov बैठ नहीं सकता।
+EXP: January 1953 और Paris *Waiting for Godot* की पहली रात है। *Endgame* पहली बार 1957 में, French में, London के Royal Court में खेला गया। तारीख़ और जगह सबसे आसानी से बदली जा सकती हैं, इसलिए उन्हें पहले जाँचिए। d गढ़ा हुआ लगता है, पर नाटक में Clov की यही शिकायत है।
+
+N: 6
+T: Anita Desai के उपन्यास
+Q: इनमें से कौन से उपन्यास Anita Desai के नहीं (NOT) हैं?
+[list]
+EXP: *Rich Like Us* Nayantara Sahgal की है और *The Dark Holds No Terrors* Shashi Deshpande की। सिर्फ़ इतना पता हो कि *In Custody* Desai की है, तो c और d हट जाते हैं। b उनके लिए है जो "not" भूल जाते हैं: उसमें Desai की दो असली किताबें हैं।
+
+N: 7
+T: व्यंजनों का सघोष होना (voicing)
+Q: English के इन व्यंजनों में से कौन से voiceless नहीं (NOT) हैं?
+A. /p/
+B. /z/
+C. "thin" की पहली ध्वनि
+D. "jam" की पहली ध्वनि
+E. "ship" की पहली ध्वनि
+EXP: "Voiceless नहीं" यानी voiced: बोलते समय गले की तंत्रियाँ काँपती हैं। गले पर उँगली रखिए: /z/ और "jam" की पहली ध्वनि में कंपन है, बाक़ी तीन में नहीं। a में voiceless ध्वनियाँ जमा हैं। c इसलिए खींचता है कि "th" की दो ध्वनियाँ हैं: "this" में voiced, पर "thin" में voiceless।
+
+N: 8
+T: Elizabethan कविताएँ
+Q: इन Elizabethan रचनाओं में से बेमेल (odd one out) कौन सी है?
+EXP: Sidney की *Astrophil and Stella*, Spenser की *Amoretti* और Daniel की *Delia* sonnet sequences हैं, यानी आपस में जुड़े sonnets की माला। *Hero and Leander*, जिसे Marlowe ने शुरू और Chapman ने पूरा किया, couplets में एक ही कहानी सुनाती है। "सब प्रेम की कविताएँ हैं" बहुत चौड़ा धागा है और कुछ तय नहीं करता; सँकरा धागा रूप का है।
+
+N: 9
+T: Birmingham Centre की किताबें
+Q: ये सभी किताबें Birmingham Centre for Contemporary Cultural Studies के काम से निकलीं, सिवाय (EXCEPT) किसके?
+EXP: *Mythologies* (1957) Paris के Roland Barthes की है और उस Centre से पुरानी है, जो 1964 में खुला। बाक़ी तीन 1970 के दशक में Stuart Hall, Paul Willis और उनके साथियों के यहाँ से आईं। d इसलिए खींचता है कि cultural studies ने Barthes से बहुत कुछ लिया।
+
+N: 10
+T: Primary और secondary sources
+Q: Virginia Woolf के उपन्यासों पर thesis के लिए इनमें से कौन सा primary source नहीं (NOT) है?
+a) *The Waves* का हाथ से लिखा मसौदा
+b) Woolf की अपनी 1925 की डायरी
+c) Vanessa Bell के नाम Woolf की एक चिट्ठी
+d) Hermione Lee की लिखी Woolf की जीवनी
+EXP: Primary sources ख़ुद लेखक और उसके समय से आते हैं: मसौदे, डायरियाँ, चिट्ठियाँ, पहले संस्करण। जीवनी बाद में लिखी जाती है और इन्हें समझाती है, इसलिए वह secondary है। जाल है "उनके जीवन की किताब": जीवन विषय है, पर किताब किसी और का पढ़ा और समझा हुआ रूप है।

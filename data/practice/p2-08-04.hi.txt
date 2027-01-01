@@ -1,0 +1,105 @@
+N: 1
+T: Corneille, Le Cid का झगड़ा
+Q: 1637 में जब Corneille की *Le Cid* पर उनके विरोधियों ने हमला किया, तो फ़ैसला देने के लिए किस संस्था से कहा गया?
+EXP: Cardinal Richelieu ने अपनी नई Academy से कहा, और फ़ैसले का ज़्यादातर हिस्सा Jean Chapelain ने लिखा। Comédie-Française लुभाता है क्योंकि वह theatre की मंडली है, पर वह 1680 में ही बनी, और वह नाटक खेलती है, उन पर फ़ैसला नहीं देती।
+
+N: 2
+T: आलोचक और उनकी उपमाएँ
+Q: आलोचकों को उनकी उपमाओं से मिलाइए।
+|! List I | List II |
+| A. Dryden के Neander | I. Shakespeare का नाटक forest है, और नियम वाला नाटक garden |
+| B. Edward Young | II. French नाटकों की सुंदरता मूर्ति की है, आदमी की नहीं |
+| C. Samuel Johnson | III. Expression विचार का पहनावा है |
+| D. Alexander Pope | IV. Original रचना vegetable nature की होती है, पौधे की तरह उगती है |
+EXP: "French" शब्द Neander तक ले जाता है, जो Lisideius को जवाब देते हैं; इससे b हटा। Garden और forest Johnson की Preface to Shakespeare में हैं; इससे c हटा। Young की original रचना "grows, it is not made", और विचार का पहनावा *Essay on Criticism* से है। विकल्प c लुभाता है क्योंकि Young भी पौधों की बात करते हैं, पर Shakespeare के forest की नहीं।
+
+N: 3
+T: अठारहवीं सदी की आलोचना, क्रम
+Q: इन रचनाओं को छपने के क्रम में लगाइए।
+A. Johnson की Preface to Shakespeare
+B. Burke की *Philosophical Enquiry*
+C. "The Pleasures of the Imagination" पर Addison के लेख
+D. Young की *Conjectures on Original Composition*
+EXP: साल हैं 1712, 1757, 1759 और 1765। Addison सबसे पहले आएँगे, क्योंकि *The Spectator* रानी Anne के समय का है; इससे b गया। Burke, Young से दो साल पहले हैं, इससे a हटा, और Young, Johnson की Preface से छह साल पहले, इससे c हटा।
+
+N: 4
+T: Addison, true और false wit
+Q: Wit पर अपने *Spectator* लेखों में Addison pun को false wit कहते हैं। क्यों?
+a) क्योंकि वह हमेशा अश्लील होता है
+b) क्योंकि वह शब्दों की समानता पर टिका है, विचारों की नहीं
+c) क्योंकि पुराने लेखकों ने उसका उपयोग कभी नहीं किया
+d) क्योंकि वह पाठक को चौंकाता है
+EXP: Addison के लिए true wit विचारों की ऐसी समानता है जो आनंद दे और चौंकाए। False wit को समानता केवल अक्षरों, syllables या शब्दों में मिलती है। विकल्प d गलत है, क्योंकि चौंकाना true wit का भी गुण है।
+
+N: 5
+T: Hume, Of the Standard of Taste
+Q: "Of the Standard of Taste" में Hume दो आदमियों की बात करते हैं जिन्हें शराब में चमड़े और लोहे का स्वाद आता है, और पीपे में मिली एक पुरानी चाबी की। यह कहानी क्या दिखाती है?
+a) कि हर स्वाद में इंद्रियाँ धोखा देती हैं
+b) कि जो चीज़ खुद न बनाई हो उसे कोई परख नहीं सकता
+c) Delicacy of taste, यानी स्वाद की बारीकी
+d) Tragedy से मिलने वाला सुख
+EXP: चमड़े के फीते वाली चाबी साबित करती है कि दोनों ने कुछ असली चीज़ महसूस की थी जो दूसरों से छूट गई। यानी कुछ जज सच में दूसरों से ज़्यादा बारीक पकड़ते हैं, और यही delicacy है। विकल्प a बात को उलट देता है, क्योंकि उन दोनों की इंद्रियाँ सही थीं।
+
+N: 6
+T: Burke, दो एहसासों की जड़
+Q: Assertion (A): Burke के लिए terror आनंद का स्रोत हो सकता है।
+Reason (R): Burke के लिए sublime की जड़ society की प्रवृत्ति में है, जिससे हम छोटी और चिकनी चीज़ों से प्यार करते हैं।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R सही नहीं है
+d) A सही नहीं है, पर R सही है
+EXP: जब ख़तरा केवल ख़याल में पास हो तो terror आनंद देता है, इसलिए A सही है। R ने दोनों पक्ष बदल दिए हैं: society, प्रेम, छोटापन और चिकनापन beautiful के हैं, और sublime की जड़ self-preservation में है।
+
+N: 7
+T: Lessing, Achilles की ढाल
+Q: Lessing, Homer की तारीफ़ करते हैं क्योंकि वे Achilles की ढाल को एक एक हिस्से से बनते हुए दिखाते हैं, बनी हुई ढाल का वर्णन नहीं करते। यह उदाहरण किस सिद्धांत को सहारा देता है?
+a) कविता को मूर्तिकला की बड़ी रचनाओं की नकल करनी चाहिए
+b) Epic, tragedy से ऊँचा प्रकार है
+c) कविता में आई चीज़ों का नैतिक अर्थ होना चाहिए
+d) कविता की अपनी जगह वे actions हैं जो time में एक के बाद एक आते हैं
+EXP: शब्द एक के बाद एक आते हैं, इसलिए वे उन घटनाओं पर बैठते हैं जो एक के बाद एक आती हैं, और Homer एक चीज़ को action में बदल देते हैं। विकल्प a वही नज़रिया है जिसे सुधारने के लिए *Laocoon* लिखी गई।
+
+N: 8
+T: Pope, नियमों से आगे की सुंदरता
+Q: *Essay on Criticism* में Pope कहते हैं कि बड़े कवि "snatch a grace beyond the reach of art" कर सकते हैं। यहाँ वे किस बात की छूट देते हैं?
+a) कि आलोचक अपने दोस्तों की तारीफ़ करें
+b) कि महान कवि कभी कभी नियमों से हट सकता है
+c) कि कवि पुराने लेखकों की शब्द के बदले शब्द नकल करें
+d) कि सबसे अच्छे विषय धर्म देता है
+EXP: यह पंक्ति मानती है कि कुछ सुंदरताएँ कोई नियम नहीं सिखा सकता, यानी नियम ही पूरी कविता नहीं हैं। इससे दिखता है कि Pope, Rymer जितने सख़्त नहीं हैं। विकल्प d, John Dennis के ज़्यादा पास है।
+
+N: 9
+T: Johnson, Life of Pope
+Q: "Life of Pope" में Johnson दो कवियों की तुलना करते हैं। एक का पन्ना "a natural field" है, दूसरे का "a velvet lawn"। इसी क्रम में वे कौन हैं?
+a) Pope और Dryden
+b) Milton और Pope
+c) Dryden और Pope
+d) Shakespeare और Dryden
+EXP: Dryden ऊबड़ खाबड़ हैं और हरियाली से भरे, और Pope दराँती से छँटे और रोलर से बराबर किए हुए। विकल्प a में आदमी सही हैं पर क्रम उल्टा है, इसलिए उनके पद्य के स्वभाव से तय कीजिए: lawn तराशे हुए couplet वाले कवि पर बैठता है।
+
+N: 10
+T: Rymer, A Short View of Tragedy
+Q: *A Short View of Tragedy* में Thomas Rymer किस नाटक को "a bloody farce, without salt or savour" कहकर मज़ाक उड़ाते हैं?
+EXP: Rymer ऐसी tragedy को माफ़ नहीं कर सकते जो एक रूमाल पर टिकी हो। *Titus* लुभाता है क्योंकि वह सबसे ख़ूनी नाटक है, और *The Silent Woman* वह comedy है जिसे Dryden के Neander तारीफ़ के साथ परखते हैं।
+
+N: 11
+T: Dryden, अनुवाद के प्रकार
+Q: Ovid के *Epistles* की Preface में Dryden अनुवाद के तीन तरीके बताते हैं। उन्हें उनके अर्थ से मिलाइए।
+|! List I | List II |
+| A. Metaphrase | I. अर्थ रखना, पर शब्दों से बँधे न रहना |
+| B. Paraphrase | II. मूल से केवल इशारे लेकर आज़ादी से लिखना |
+| C. Imitation | III. लेखक को शब्द के बदले शब्द और पंक्ति के बदले पंक्ति में उतारना |
+EXP: Metaphrase सबसे सख़्त सिरा है, imitation सबसे आज़ाद, और paraphrase बीच का रास्ता, जो Dryden को पसंद है। *Imitation* शब्द भटकाता है, क्योंकि यहाँ उसका मतलब सबसे ज़्यादा आज़ादी है, सबसे पास की नकल नहीं।
+
+N: 12
+T: Neoclassical आलोचक, किसने क्या माना
+Q: कौन से कथन सही हैं?
+1. Boileau ने Longinus का अनुवाद किया और पद्य में काव्यकला की किताब लिखी।
+2. Reynolds ने चित्रकारों को सिखाया कि हर चेहरे की छोटी छोटी ख़ास बातें उतारें।
+3. Dryden के *Essay* में Eugenius की दलील है कि moderns ने ancients से बेहतर किया है।
+4. Dennis मानते थे कि धर्म कविता को कमज़ोर करता है।
+a) केवल 1 और 4
+b) केवल 1 और 3
+c) केवल 2 और 3
+d) केवल 1, 2 और 3
+EXP: Boileau की दोनों रचनाएँ 1674 में आईं, और Eugenius, Crites के सामने moderns के लिए बोलते हैं। Reynolds ने general रूप और grand style सिखाया, जिस पर Blake ने उन पर हमला किया, और Dennis मानते थे कि धर्म कविता को उसका सबसे तेज़ passion देता है।

@@ -1,0 +1,101 @@
+N: 1
+T: Presupposition, negation की जाँच
+Q: "Meera regrets that she sold the house." इस वाक्य को बदलकर "Meera does not regret that she sold the house" कर दें, तब भी कौन-सा कथन सच रहता है?
+a) Meera इस बिक्री से दुखी है।
+b) Meera ने घर बेचा।
+c) Meera घर वापस चाहती है।
+d) Meera घर बेचकर ख़ुश है।
+EXP: *Not* डालने पर जो बचा रहे वह presupposition है, और *regret* ऐसा trigger है जो दोनों वाक्यों में बिक्री को मानकर चलता है। विकल्प a सिर्फ़ पहले वाक्य का है। विकल्प d ज़्यादा आगे चला जाता है, क्योंकि जिसे पछतावा नहीं, ज़रूरी नहीं कि वह ख़ुश भी हो।
+
+N: 2
+T: Grice, maxims
+Q: एक referee से किसी उम्मीदवार की philosophy की योग्यता के बारे में पूछा गया। उसने बस इतना लिखा, "His English is excellent and he is always punctual." ज़रूरत से बहुत कम कहकर वह सबसे पहले किस maxim को खुलेआम तोड़ता (flout करता) है?
+EXP: पढ़ने वाले को philosophy के बारे में जानना है और उसे बहुत कम बताया गया, इसलिए quantity का maxim टूटा, और implicature यह है कि उम्मीदवार कमज़ोर है। कही गई कोई बात झूठ नहीं, इसलिए quality बची रही, और शब्द साफ़ हैं, इसलिए manner भी। Politeness Grice के चार maxims में है ही नहीं।
+
+N: 3
+T: Semantics और pragmatics, विद्वान और शब्द
+Q: विद्वानों को उनके विचारों से मिलाइए।
+| A. Paul Grice | I. Face, यानी वह सामाजिक छवि जिस पर व्यक्ति अपना हक़ मानता है |
+| B. Erving Goffman | II. अर्थ के सात प्रकार |
+| C. Geoffrey Leech | III. Conversational implicature |
+| D. J. L. Austin | IV. Felicity conditions |
+EXP: Implicature Grice का शब्द है और felicity conditions Austin का, इसलिए A-III और D-IV से सिर्फ़ b और d बचते हैं। Face पर Goffman ने 1955 में लिखा, Brown और Levinson से पहले, जिससे B-I और जवाब d मिलता है। विकल्प a दोनों दार्शनिकों को आपस में बदल देता है, जो इस विषय की सबसे आम चूक है।
+
+N: 4
+T: Sense relations, hyponymy और meronymy
+Q: किस जोड़ी में पहला शब्द दूसरे का meronym है?
+EXP: Meronym किसी हिस्से का नाम है, और flower में petals होते हैं। Rose एक *प्रकार* का flower है, इसलिए b hyponymy है, और c उसी जोड़ी को उलटकर आम शब्द पहले रखता है। *Blossom* और *flower* लगभग synonyms हैं।
+
+N: 5
+T: Austin, तीन acts
+Q: एक गार्ड कहता है, "The dog has not been fed today", और आने वाला डरकर फाटक से पीछे हट जाता है। कौन-से कथन सही हैं?
+A. चेतावनी illocutionary act है।
+B. आने वाले का डर perlocutionary असर है।
+C. अपने sense और reference के साथ वह वाक्य locutionary act है।
+D. अगर आने वाला हँस देता, तो कोई illocutionary act हुआ ही न होता।
+a) केवल A और D
+b) केवल A, B और C
+c) केवल B, C और D
+d) A, B, C और D
+EXP: कहने *में* जो किया गया वह चेतावनी है, कहने *से* जो हुआ वह डर है, और अर्थ सहित शब्द locution हैं। D ग़लत है: जिस चेतावनी से डर न लगे वह भी दी तो गई, यानी सिर्फ़ perlocution नहीं हुआ।
+
+N: 6
+T: Searle, speech acts के वर्ग
+Q: कंपनी का director एक कर्मचारी से कहता है, "You are dismissed from your post." यह Searle के किस वर्ग में आता है?
+EXP: सही व्यक्ति के ये शब्द कहते ही कर्मचारी की नौकरी चली जाती है, यानी शब्द ख़ुद दुनिया बदल देते हैं: declaration। Directive सुनने वाले से कुछ करवाना चाहता है; यह इसलिए लुभाता है कि बोलने वाला अफ़सर है, पर कर्मचारी से कुछ करने को कहा नहीं गया।
+
+N: 7
+T: Politeness, positive और negative face
+Q: Assertion (A): "I am terribly sorry to disturb you, but could you move your car?" सुनने वाले के negative face का ख़याल रखता है।
+Reason (R): Negative face यह इच्छा है कि कोई हमें रोके नहीं और हम पर दबाव न डाले।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: माफ़ी और सवाल वाला रूप मान लेते हैं कि request से सुनने वाले को परेशानी होगी, और यही अकेला छोड़े जाने की इच्छा का ख़याल है। R ठीक इसी इच्छा की परिभाषा है, इसलिए वह A को समझाता है। जो "negative" को "बदतमीज़" समझते हैं वे A को काट देते हैं; Brown और Levinson में यह शब्द सिर्फ़ आज़ादी की इच्छा बताता है।
+
+N: 8
+T: अर्थ पर किताबें, क्रम
+Q: इन किताबों को पहली बार छपने के क्रम में लगाइए।
+[list]
+EXP: साल हैं 1923, 1962, 1969 और 1983। Austin, Searle से पहले हैं, क्योंकि Searle ने उन्हीं पर आगे काम किया, इसलिए c बाहर। विकल्प b और d भूल जाते हैं कि *The Meaning of Meaning* 1920 के दशक की है, जब Richards की शुरुआती किताबें आईं।
+
+N: 9
+T: Antonyms, प्रकार
+Q: किस समूह में सिर्फ़ converse (relational) उलटे शब्द हैं?
+a) hot और cold, tall और short
+b) alive और dead, true और false
+c) buy और sell, old और young
+d) lend और borrow, parent और child
+EXP: Converse जोड़ी में हर शब्द को दूसरे की ज़रूरत होती है और दोनों एक ही रिश्ता बताते हैं: A ने B को उधार दिया, तो B ने A से उधार लिया। समूह a gradable है और b complementary। समूह c की शुरुआत सही है, पर *old* और *young* gradable हैं, इसलिए वह मिला-जुला है।
+
+N: 10
+T: Deixis, प्रकार
+Q: किस वाक्य में कोई deictic शब्द नहीं है?
+a) I shall meet you there tomorrow.
+b) Water boils at a lower temperature on high mountains.
+c) This is the book that she gave me yesterday.
+d) Come here at once.
+EXP: वाक्य b को समझने के लिए यह जानना ज़रूरी नहीं कि कौन, कहाँ या कब बोला। a में *I, you, there, tomorrow* स्थिति का इंतज़ार करते हैं, c में *this, me, yesterday*, और d में *come* और *here* दोनों बोलने वाले की जगह की तरफ़ इशारा करते हैं, हालाँकि वहाँ सावधान करने वाला कोई pronoun नहीं है।
+
+N: 11
+T: Implicature और entailment
+Q: कौन-से कथन सही हैं?
+A. Conversational implicature को बिना विरोध पैदा किए रद्द किया जा सकता है।
+B. "Some students passed" से entailment निकलता है "Not all students passed"।
+C. "She is a widow" से entailment निकलता है "Her husband has died"।
+D. किसी maxim को flout करना यानी उसे खुलेआम तोड़ना, ताकि सुनने वाला ध्यान दे।
+a) केवल A और B
+b) केवल B, C और D
+c) केवल A, C और D
+d) A, B, C और D
+EXP: A, C और D किताबी तथ्य हैं। फंदा B है: "not all", *some* का सिर्फ़ implicature है, क्योंकि कोई बिना विरोध के कह सकता है "Some students passed, in fact all of them did"। जो रद्द हो सके वह entailment नहीं।
+
+N: 12
+T: Homonymy और polysemy
+Q: शब्दकोश कुत्ते वाले *bark* और पेड़ वाले *bark* को आम तौर पर दो अलग entries देते हैं, पर आदमी के *foot* और पहाड़ी के *foot* को एक ही entry। क्यों?
+a) पहली जोड़ी homonymous है, दूसरी polysemous।
+b) पहली जोड़ी polysemous है, दूसरी homonymous।
+c) पहली जोड़ी अलग spelling वाले homophones हैं।
+d) दूसरी जोड़ी converse शब्द हैं।
+EXP: कुत्ते की आवाज़ और पेड़ की छाल में अर्थ का कोई रिश्ता नहीं, इसलिए ये एक रूप वाले दो शब्द माने जाते हैं। पहाड़ी का foot शरीर के foot का साफ़ विस्तार है, इसलिए वह जुड़े हुए दो अर्थों वाला एक ही शब्द है। विकल्प b में शब्द सही हैं पर क्रम उलटा, और c इसलिए गिरता है कि spelling एक ही है।

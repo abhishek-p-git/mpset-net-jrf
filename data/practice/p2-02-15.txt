@@ -1,0 +1,160 @@
+# id: pr-p2-02-15
+# title: Practice: Caribbean, African and world poetry
+# paper: 2
+# lesson: p2-02-15
+
+N: 1
+U: 2
+T: Walcott, order of books
+Q: Arrange these books by Derek Walcott in the order of their publication.
+A. *Omeros*
+B. *In a Green Night*
+C. *The Star-Apple Kingdom*
+D. *Another Life*
+a) B, C, D, A
+b) D, B, C, A
+c) B, D, C, A
+d) B, D, A, C
+ANS: c
+EXP: The years are 1962, 1973, 1979 and 1990. *In a Green Night* holds the early "A Far Cry from Africa", and *Omeros* is the long poem that came just before the Nobel Prize of 1992, so B is first and A is last; b and d go. Option a tempts, but the verse autobiography *Another Life* came before the book with "The Schooner Flight".
+
+N: 2
+U: 2
+T: African poets and works
+Q: Match the works with their poets.
+| A. *Heavensgate* | I. Léopold Sédar Senghor |
+| B. *Idanre* | II. Okot p'Bitek |
+| C. *Song of Ocol* | III. Christopher Okigbo |
+| D. "Prayer to the Masks" | IV. Wole Soyinka |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-I, C-II, D-IV
+d) A-II, B-IV, C-III, D-I
+ANS: b
+EXP: Ocol is the husband who answers Lawino, so C-II, and d goes. Masks and ancestors belong to Négritude, so D-I, and c goes. Option a exchanges the two Nigerians: *Heavensgate* (1962) is Okigbo's first book, and *Idanre* (1967) is Soyinka's, on the god Ogun.
+
+N: 3
+U: 2
+T: Okot p'Bitek, Song of Lawino
+Q: In *Song of Lawino* Lawino repeats the proverb that no one should uproot the pumpkin in the old homestead. What is she asking of Ocol?
+a) To return to farming, because the village is hungry
+b) To leave the town woman Clementine without food
+c) To tear down the old house and build a modern one
+d) Not to destroy the customs of his ancestors
+ANS: d
+EXP: The pumpkin that grows on at a deserted home still feeds people, so it stands for the inherited way of life. Lawino does not ask Ocol to reject the new; she asks him not to pull up the old. Option a takes the image literally, which is the usual trap with proverbs.
+
+N: 4
+U: 2
+T: Homer, Iliad
+Q: With which event does Homer's *Iliad* end?
+a) The funeral of Hector
+b) The entry of the wooden horse into Troy
+c) The death of Achilles
+d) The return of Helen to Sparta
+ANS: a
+EXP: The poem is about the anger of Achilles, and it ends when that anger ends: he gives Hector's body back to Priam and the Trojans bury him. The horse and the death of Achilles come later in the story of Troy and lie outside the *Iliad*. The horse is told at length in Book 2 of the *Aeneid*.
+
+N: 5
+U: 2
+T: Dante, the guides
+Q: Read the two statements.
+Assertion (A): In *The Divine Comedy* Virgil does not lead Dante through Paradise.
+Reason (R): Virgil lived and died a pagan, and his place is in Limbo.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Virgil stands for human reason, which can show Dante sin and repentance but cannot enter Heaven without the Christian faith. So Beatrice takes his place. Since his being a pagan is the very cause of the change of guide, b is not enough.
+
+N: 6
+U: 2
+T: The ghazal
+Q: Which statements about the ghazal are correct?
+A. Each couplet can stand as a complete thought.
+B. The *radif* is the word or phrase that is repeated after the rhyme.
+C. The poet usually puts the pen-name in the opening couplet.
+D. In the opening couplet both lines carry the rhyme and the refrain.
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A and D only
+ANS: b
+EXP: The pen-name comes in the last couplet, the *maqta*, so C is false, and it removes a and c. The opening couplet is the *matla*, where both lines set the pattern that the ear then expects. Option d is true as far as it goes but leaves out B, which is the definition of *radif*.
+
+N: 7
+U: 2
+T: Australian poets and poems
+Q: Match the poems with their poets.
+| A. "An Absolutely Ordinary Rainbow" | I. A. D. Hope |
+| B. "South of My Days" | II. Banjo Paterson |
+| C. "The Death of the Bird" | III. Judith Wright |
+| D. "Waltzing Matilda" | IV. Les Murray |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-I, C-III, D-II
+c) A-IV, B-III, C-II, D-I
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: The bush ballad "Waltzing Matilda" is Paterson's, D-II, and c goes. Murray's poem shows a man weeping in a Sydney street, A-IV, and a goes. Option b exchanges Wright and Hope: "South of My Days" is about the New England country where Wright grew up, and the bird lost on its last flight is one of Hope's elegies.
+
+N: 8
+U: 2
+T: Atwood, This Is a Photograph of Me
+Q: What does the speaker of Margaret Atwood's "This Is a Photograph of Me" tell us, in brackets, about the picture?
+a) That it was taken by her husband on their wedding day
+b) That it shows her mother and not herself
+c) That it was taken the day after she drowned
+d) That she has cut her own face out of it
+ANS: c
+EXP: The first half describes a blurred picture with a house and a lake. Then the brackets open, and the speaker says that she is in the lake, just under the surface. Option d is close in idea, a woman missing from her own portrait, but here she is hidden, not cut out: the reader must look longer.
+
+N: 9
+U: 2
+T: Walcott, Omeros
+Q: In Derek Walcott's *Omeros*, who are Achille and Hector?
+a) Greek warriors who tell their story to a Caribbean sailor
+b) St Lucian fishermen who are rivals for Helen
+c) Two slave ships named after Homer's heroes
+d) Brothers who leave St Lucia to study in Boston
+ANS: b
+EXP: Walcott gives Homer's names to working people of his own island, and Helen is a proud housemaid. Option a turns the plan round: the Greeks do not come into the poem as themselves, their names live on in the Caribbean. The title is the Greek form of Homer's name.
+
+N: 10
+U: 2
+T: FitzGerald and the rubai
+Q: Read the two statements.
+Assertion (A): FitzGerald's *Rubáiyát of Omar Khayyám* is written in four-line stanzas that mostly rhyme aaba.
+Reason (R): The *rubai* is the Persian form of the sonnet, with an octave and a sestet.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: A rubai is a complete poem of four lines, and the unrhymed third line is its mark. FitzGerald kept the form and joined the separate poems into one day from dawn to night. The reason sounds learned, but the sonnet with octave and sestet is Italian.
+
+N: 11
+U: 2
+T: Long poems of the world, order
+Q: Arrange these works from the oldest to the most recent.
+A. *The Aeneid*
+B. *The Divine Comedy*
+C. *The Iliad*
+D. *Gilgamesh*
+a) C, D, A, B
+b) D, A, C, B
+c) C, A, D, B
+d) D, C, A, B
+ANS: d
+EXP: *Gilgamesh* comes from Mesopotamia and is many centuries older than Homer. Virgil (70-19 BC) wrote with Homer in mind, and Dante, who died in 1321, made Virgil his guide. So each of the last two looks back to the one before it. Option a starts with Homer because he is the father of European epic, but not of all epic.
+
+N: 12
+U: 2
+T: Bennett, Colonization in Reverse
+Q: What is the "colonization in reverse" of Louise Bennett's poem?
+a) Jamaicans leaving their island to settle in England
+b) The return of Caribbean people to Africa
+c) British landowners buying back estates in Jamaica
+d) English schools beginning to teach Jamaican Creole
+ANS: a
+EXP: The poem laughs at the great emigration after the Second World War: the colonised now go and settle in the country of the coloniser. Option b describes a real dream, the return to Africa, but that is the theme of Brathwaite's *Masks* and not of this poem. It is written in Creole, which is part of the joke.

@@ -1,0 +1,81 @@
+N: 1
+T: Mbembe, necropolitics
+Q: Achille Mbembe, Foucault के biopower से कौन सी अवधारणा निकालते हैं, जो उस सत्ता का वर्णन करती है जो तय करती है कि किसे मौत के सामने छोड़ा जाए?
+EXP: Greek शब्द *nekros* का मतलब है मृत शरीर, यानी यह term *bio*, जीवन, का जवाब है। Mbembe का 2003 का लेख बाग़ान, colony और क़ब्ज़े वाली ज़मीन के उदाहरण लेता है। *Worlding* Spivak का शब्द है, यानी साम्राज्य किसी ज़मीन को ऐसे लिखता है मानो वह ख़ाली थी, और *contact zone* Mary Louise Pratt का है।
+
+N: 2
+T: Postcolonial terms और विचारक
+Q: Terms को विचारकों से मिलाइए।
+[table]
+EXP: Strategic essentialism Spivak की सलाह है कि किसी सीमित राजनीतिक मक़सद के लिए ऐसे चलिए मानो समूह की एक ही identity हो। Imaginative geography "हमारे" और "उनके" के बीच Said की रेखा है; यह यात्रा-लेखन का term लगता है, इसलिए इसे Pratt से जोड़ने का मन करता है, जैसे option c में। Pratt की अपनी किताब *Imperial Eyes* (1992) है।
+
+N: 3
+T: Postcolonial theory, क्रम
+Q: इन रचनाओं को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: Nkrumah 1965, Ngũgĩ 1986, Viswanathan 1989, Ahmad 1992, Chakrabarty 2000। Nkrumah ने Ghana के राष्ट्रपति रहते हुए लिखा, इसलिए उनकी किताब बाक़ी सबसे बहुत पहले की है, और इससे b हटता है। फिर 1986, 1989 और 1992 को इसी क्रम में आना है।
+
+N: 4
+T: Spivak, sati
+Q: "Can the Subaltern Speak?" में Spivak किस वाक्य से sati पर रोक की ब्रिटिश कहानी का सार बताती हैं?
+EXP: यह वाक्य दिखाता है कि रोक साम्राज्य की अच्छाई का सबूत कैसे बन गई, जबकि जिन औरतों की बात थी उन्हें सुना ही नहीं गया। Option b लुभाता है क्योंकि लेख Marx में representation पर लंबी चर्चा करता है, पर वह पंक्ति *The Eighteenth Brumaire* की है। Option a Disraeli का है और d Bhabha का।
+
+N: 5
+T: Bhabha, mimicry
+Q: कथन और कारण पढ़िए।
+Assertion (A): Homi Bhabha के लिए mimic man colonial सत्ता के काम भी आता है और उसे परेशान भी करता है।
+Reason (R): Mimicry ऐसा इंसान बनाती है जो शासक जैसा है और फिर भी उससे अलग रहता है।
+a) (A) सही है, पर (R) ग़लत है
+b) (A) और (R) दोनों सही हैं, पर (R), (A) की सही व्याख्या नहीं है
+c) (A) ग़लत है, पर (R) सही है
+d) (A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है
+EXP: नक़ल क़रीब की है, इसलिए काम की है; वह पूरी नहीं है, इसलिए मज़ाक़ और ख़तरा बन जाती है। इस तरह R, A के दोनों हिस्सों का कारण देता है। जो mimicry को सीधी नक़ल भर मानते हैं, वे A को ग़लत कहकर c चुन लेंगे।
+
+N: 6
+T: Subaltern Studies, सदस्य और रचनाएँ
+Q: इतिहासकारों को उनकी रचनाओं से मिलाइए।
+[table]
+EXP: सब options D पर एकमत हैं, इसलिए उससे कोई मदद नहीं मिलती। संस्थापक Guha ने किसान-विद्रोह पर लिखा (1983)। Chatterjee की *Fragments* (1993) राष्ट्र को भीतरी और बाहरी दुनिया में बाँटती है, और Amin की किताब (1995) Chauri Chaura पर है, यानी एक घटना और उसकी याद पर।
+
+N: 7
+T: Settler colonialism
+Q: "Invasion is a structure not an event." Patrick Wolfe का यह कथन किस field से जुड़ा है?
+EXP: Wolfe का मतलब है कि जहाँ settlers रहने आए, वहाँ ज़मीन लेना क़ानून और आदत में चलता रहता है, वह किसी तारीख़ को ख़त्म नहीं हुआ। Subaltern Studies भी colonial इतिहास को नए सिरे से लिखती है, पर उसकी ज़मीन South Asia है, जहाँ अंग्रेज़ों ने बड़ी संख्या में बसे बिना राज किया।
+
+N: 8
+T: Fanon की दो किताबें
+Q: Frantz Fanon के बारे में कौन से कथन सही हैं?
+A. *Black Skin, White Masks*, *The Wretched of the Earth* से पहले आई।
+B. उन्होंने Algeria में मनोचिकित्सक के रूप में काम किया।
+C. वे Senegal में पैदा हुए और बाद में उसके राष्ट्रपति बने।
+D. उन्होंने क्रांति की उम्मीद national bourgeoisie से रखी।
+EXP: किताबें 1952 और 1961 की हैं, और वे Algeria में Blida के अस्पताल में काम करते थे। C में Senghor का वर्णन है, जो Senegal के पहले राष्ट्रपति थे; Fanon Martinique के थे। D उनकी बात को उलट देता है: उन्हें किसानों पर भरोसा था और देशी मध्यवर्ग को वे इस काम के लिए बेकार मानते थे।
+
+N: 9
+T: The Empire Writes Back, appropriation
+Q: English में लिखने वाली एक उपन्यासकार अपनी मातृभाषा के शब्द बिना अनुवाद छोड़ देती है और उसकी लय से अपने वाक्य गढ़ती है। *The Empire Writes Back* के लेखक इसे क्या कहेंगे?
+EXP: Appropriation का मतलब है केंद्र की भाषा को लेकर अपने अनुभव के लिए नए सिरे से गढ़ना। इसका साथी term *abrogation* है, यानी "correct" मानक से इनकार, और वह options में है ही नहीं। Othering वह है जो साम्राज्य अपनी प्रजा के साथ करता है, वह नहीं जो प्रजा का लेखक English के साथ करता है।
+
+N: 10
+T: Postcolonial theory के आलोचक
+Q: कौन से दो आलोचक materialist या Marxist नज़रिए से postcolonial theory पर हमला करने के लिए जाने जाते हैं?
+[list]
+EXP: Ahmad की *In Theory* (1992) कहती है कि यह field वर्ग को भूल जाता है, और Parry कहती हैं कि यह संघर्ष को discourse बना देता है। Bhabha तो उनके मुख्य निशानों में हैं। Kroetsch "Unhiding the Hidden" के Canadian लेखक हैं, और उनका नाम यहाँ उलझाने के लिए है।
+
+N: 11
+T: Said, स्रोत और epigraphs
+Q: Edward Said की *Orientalism* के बारे में कौन सा कथन सही नहीं है?
+a) यह latent और manifest Orientalism में फ़र्क़ करती है
+b) इसके शुरू में Marx की एक पंक्ति है
+c) यह Austen के *Mansfield Park* की contrapuntal reading पर टिकी है
+d) Hegemony का विचार इसने Gramsci से लिया है
+EXP: Austen की contrapuntal reading *Culture and Imperialism* (1993) में है, यानी पंद्रह साल बाद। लेखक एक ही है, इसलिए यहाँ चूक आसान है। बाक़ी तीनों बातें 1978 की किताब के लिए सही हैं: उसके शुरू की पंक्तियाँ Marx और Disraeli की हैं।
+
+N: 12
+T: Africa में भाषा की बहस
+Q: African भाषा की बहस के दोनों पक्ष किस option में ठीक बताए गए हैं?
+a) Achebe मानते हैं कि English को मोड़कर उसमें African अनुभव लाया जा सकता है; Ngũgĩ मानते हैं कि African साहित्य African भाषाओं में लिखा जाना चाहिए
+b) Achebe मानते हैं कि African साहित्य सिर्फ़ Igbo में लिखा जाए; Ngũgĩ साझी भाषा के रूप में English का बचाव करते हैं
+c) दोनों मानते हैं कि English तटस्थ है और culture से उसका कोई रिश्ता नहीं
+d) Achebe ने 1977 के बाद English छोड़ दी; Ngũgĩ ने English में कभी उपन्यास नहीं लिखा
+EXP: Ngũgĩ भाषा को culture ढोने वाली मानते हैं, इसलिए वे English पर Achebe का भरोसा नहीं मान सकते थे। Option b दोनों नामों को आपस में बदल देता है। Option d मिलावट है: 1970 के दशक के आख़िर में Gikuyu की ओर Ngũgĩ मुड़े थे, *Weep Not, Child* जैसे कई English उपन्यासों के बाद।

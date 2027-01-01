@@ -1,0 +1,99 @@
+N: 1
+T: Foucault, heterotopia
+Q: क़ब्रिस्तान, जहाज़ और theatre असली जगहें हैं, फिर भी हर एक आम space से अलग खड़ी है और अपने नियमों पर चलती है। ऐसी जगहों के लिए Foucault कौन सा term बरतते हैं?
+EXP: "Of Other Spaces" में heterotopias वे असली जगहें हैं जो बाक़ी समाज को आईने की तरह दिखाती या उलट देती हैं। utopia पास का शब्द है और लुभाता है, पर वह कहीं होती ही नहीं। non-place Augé का term है, ऐसी जगहों के लिए जिनमें याद या रिश्ता न हो, और क़ब्रिस्तान तो यादों से भरा होता है।
+
+N: 2
+T: Augé, non-places
+Q: Marc Augé इनमें से किसे non-place कहेंगे?
+a) किसी अंतरराष्ट्रीय airport का transit lounge
+b) गाँव का चौक, जहाँ पुराना बरगद है
+c) घर के आँगन में बना परिवार का पूजा-स्थान
+d) मोहल्ले की चाय की दुकान, जहाँ वही लोग रोज़ मिलते हैं
+EXP: Augé के लिए place में रिश्ते, इतिहास और पहचान बसते हैं; lounge में इनमें से कुछ नहीं, और वहाँ हर कोई बस यात्री है। चाय की दुकान मामूली और आज की लगती है, इसलिए लुभा सकती है, पर रोज़ का मिलना रिश्ते बनाता है, इसलिए वह place है।
+
+N: 3
+T: De Certeau, la perruque
+Q: एक clerk काम के समय में दफ़्तर के computer पर कविता लिखता है। Michel de Certeau इस काम को किस विचार के नीचे रखेंगे?
+a) Strategy, क्योंकि यह एक योजना पर चलता है
+b) Tactic, क्योंकि यह दूसरे के समय और दूसरे की ज़मीन का इस्तेमाल करता है
+c) Interpellation, क्योंकि clerk एक पुकार मानता है
+d) Panopticism, क्योंकि clerk पर नज़र रखी जाती है
+EXP: यह *la perruque* है, de Certeau के अपने ढंग का उदाहरण: कमज़ोर के पास अपनी जगह नहीं होती, इसलिए वह दूसरे की ज़मीन पर मिले मौक़े का इस्तेमाल करता है। strategy के लिए ऐसी संस्था चाहिए जिसकी अपनी जगह हो, और यहाँ वह firm है, clerk नहीं।
+
+N: 4
+T: Baudrillard, image के चरण
+Q: Baudrillard के बताए image के चरणों को सही क्रम में रखिए।
+A. वह किसी बुनियादी असलियत के न होने को छिपाती है।
+B. उसका किसी भी असलियत से कोई नाता नहीं।
+C. वह एक बुनियादी असलियत की परछाईं है।
+D. वह एक बुनियादी असलियत को ढकती और बिगाड़ती है।
+EXP: image क़दम-क़दम असलियत से दूर जाती है: सच्ची नक़ल, झूठी नक़ल, जो है ही नहीं उसका परदा, और शुद्ध simulacrum। जाल a है, जो बीच के दोनों चरण बदल देता है; image पहले असलियत को बिगाड़ेगी, तभी बाद में यह छिपा सकेगी कि असलियत है ही नहीं।
+
+N: 5
+T: Memory studies, terms और विद्वान
+Q: term को विद्वान से मिलाइए।
+[table]
+EXP: Hirsch से A तय हो जाता है और a और b बचते हैं। *lieux de mémoire* पर फ़्रांस का बड़ा काम Nora की देखरेख में हुआ, इसलिए B के साथ I। Halbwachs ने याद के सामूहिक ढाँचे की बात 1920 के दशक में ही रख दी थी, बाक़ी सबसे बहुत पहले।
+
+N: 6
+T: Douglas, शुद्धता और गंदगी
+Q: "Shoes are not dirty in themselves, but it is dirty to place them on the dining-table." यह उदाहरण किस विचार को समझाता है?
+a) Lévi-Strauss का culinary triangle
+b) Garland-Thomson का normate
+c) Veblen का conspicuous consumption
+d) Mary Douglas का "matter out of place", यानी गंदगी ग़लत जगह रखी चीज़ है
+EXP: Douglas *Purity and Danger* (1966) में कहती हैं कि गंदगी अपने आप में कोई चीज़ नहीं, वह व्यवस्था का उल्लंघन है। Lévi-Strauss पास के हैं, क्योंकि वे भी खाने और व्यवस्था को culture से पढ़ते हैं, पर उनका triangle raw, cooked और rotten है।
+
+N: 7
+T: Haraway, cyborg
+Q: कौन से दो statements Donna Haraway के "A Cyborg Manifesto" से मेल खाते हैं?
+A. औरतों को प्रकृति और देवी की छवि की ओर लौटना चाहिए।
+B. organism और machine के बीच की सीमा अब टिक नहीं सकती।
+C. technology हमेशा feminism की दुश्मन है।
+D. औरत की किसी तय, प्राकृतिक पहचान के बिना भी राजनीति संभव है।
+a) सिर्फ़ A और C
+b) सिर्फ़ B और D
+c) सिर्फ़ A और D
+d) सिर्फ़ B और C
+EXP: Haraway अंत में देवी की जगह cyborg को चुनती हैं, इसलिए A ठीक उलटी बात है। वे जानती हैं कि बहुत सी technology सेना से निकली है, पर वे feminists से कहती हैं कि उसे अपने हाथ में लें, सिर्फ़ ठुकराएँ नहीं। इसलिए C ग़लत है।
+
+N: 8
+T: Manovich, new media के सिद्धांत
+Q: Lev Manovich ने *The Language of New Media* में new media के जो सिद्धांत गिनाए, उनमें इनमें से कौन सा नहीं है?
+EXP: Manovich के पाँच सिद्धांत हैं numerical representation, modularity, automation, variability और transcoding। cult value Walter Benjamin के उस निबंध से है जो कलाकृति पर है, और वह उस पवित्र चीज़ के बारे में है जो एक ही होती है, यानी digital file की ठीक उलटी।
+
+N: 9
+T: Space और everyday life, रचनाओं का क्रम
+Q: इन रचनाओं को पहली बार छपने के क्रम में रखिए।
+[list]
+EXP: Bachelard 1958, Lefebvre 1974, de Certeau 1980, Soja 1989, Augé 1992। घर और दिवास्वप्न पर Bachelard की किताब सबसे पुरानी है, और Augé के airports सबसे आख़िर में आते हैं, इसलिए a और c बचते हैं; de Certeau Soja से नौ साल पहले हैं।
+
+N: 10
+T: Foucault, निगरानी
+Q: assertion और reason पढ़िए।
+Assertion (A): Panopticon में बीच की मीनार ख़ाली हो, तब भी व्यवस्था बनी रह सकती है।
+Reason (R): मीनार के पहरेदार दूसरों को चेतावनी देने के लिए क़ैदियों को सबके सामने सज़ा देते हैं।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A ग़लत है, पर R सही है
+d) A सही है, पर R ग़लत है
+EXP: व्यवस्था इसलिए बनी रहती है कि क़ैदी जान नहीं सकते कि उन पर नज़र है या नहीं, और वे ख़ुद अपने ऊपर नज़र रखने लगते हैं। सबके सामने सज़ा उस पुरानी व्यवस्था की चीज़ है जिसका वर्णन *Discipline and Punish* के शुरुआती पन्नों में है, और Panopticon उसी की जगह लेता है।
+
+N: 11
+T: Lefebvre, conceived space
+Q: किसी नए शहर का जो plan उसके मुख्य architect ने बनाया, वह Lefebvre की योजना में कहाँ आएगा?
+a) spatial practice, यानी perceived space में
+b) representational space, यानी lived space में
+c) representations of space, यानी conceived space में
+d) absolute space में, जो समाज से पहले से था
+EXP: Representations of space planners, engineers और विशेषज्ञों का space है: वह space जो सोचकर खींचा गया। दोनों लंबे नाम एक जैसे लगते हैं, इसलिए इन्हें पक्का कर लीजिए: *representation of* space उसका नक़्शा है, और *representational* space वह है जिसमें लोग जीते और सपने देखते हैं।
+
+N: 12
+T: Hayles, posthuman
+Q: *How We Became Posthuman* में N. Katherine Hayles किस बात के ख़िलाफ़ तर्क देती हैं?
+a) साहित्य के अध्ययन में computers का इस्तेमाल
+b) यह मान्यता कि जानकारी किसी शरीर या भौतिक रूप के बिना रह सकती है
+c) यह विचार कि इंसान और मशीन साथ काम कर सकते हैं
+d) यह दावा कि science fiction गंभीर आलोचना के लायक़ है
+EXP: Hayles बताती हैं कि cybernetics की सोच में जानकारी ने कैसे "अपना शरीर खो दिया", और वे शरीर को वापस लाना चाहती हैं। वे मशीनों के ख़िलाफ़ नहीं हैं और science fiction को ध्यान से पढ़ती हैं, इसलिए बाक़ी options उन्हें technology से डरने वाला बना देते हैं, जो वे नहीं हैं।

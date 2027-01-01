@@ -1,0 +1,154 @@
+# id: pr-p2-08-08
+# title: Practice: New Criticism, Formalism, Bakhtin and Frye
+# paper: 2
+# lesson: p2-08-08
+
+N: 1
+U: 8
+T: Kenneth Burke, the pentad
+Q: Which of these is NOT one of the five terms of Kenneth Burke's pentad in *A Grammar of Motives*?
+a) Scene
+b) Agency
+c) Purpose
+d) Texture
+ANS: d
+EXP: The five terms are act, scene, agent, agency and purpose: what was done, where, by whom, by what means and why. *Agency* looks like a repetition of *agent* and so seems false, but it means the instrument. Texture is from John Crowe Ransom's pair, structure and texture.
+
+N: 2
+U: 8
+T: Ransom, The New Criticism
+Q: Match the critics with the labels that John Crowe Ransom gives them in *The New Criticism* (1941).
+| A. I. A. Richards | I. The logical critic |
+| B. T. S. Eliot | II. The ontological critic |
+| C. Yvor Winters | III. The psychological critic |
+| D. The critic still wanted | IV. The historical critic |
+a) A-III, B-I, C-IV, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: Richards explains poetry by our impulses, so he is the psychological critic, which leaves a and b. Eliot wrote on tradition and the historical sense, and Winters wants a rational statement, so Eliot is IV and Winters I. The last chapter is called "Wanted: An Ontological Critic".
+
+N: 3
+U: 8
+T: Abrams, source of a title
+Q: The phrase "the mirror turn lamp", behind the title of M. H. Abrams's *The Mirror and the Lamp*, comes from which writer?
+a) S. T. Coleridge
+b) William Hazlitt
+c) W. B. Yeats
+d) Walter Pater
+ANS: c
+EXP: Abrams took the words from Yeats, who wrote that the soul must become its own betrayer and its own deliverer, "the mirror turn lamp". Coleridge and Hazlitt tempt because the book is about Romantic criticism, but the image in this form is a twentieth-century poet's.
+
+N: 4
+U: 8
+T: Frye, theory of modes
+Q: In Frye's theory of modes, a hero who is superior in degree to other men but not to his natural environment belongs to which mode?
+a) Romance
+b) High mimetic
+c) Low mimetic
+d) Myth
+ANS: b
+EXP: The high mimetic hero is a leader whose power is greater than ours but who lives under the laws of nature: this is the mode of most epic and tragedy. In romance the hero is above his environment too, and nature bends its laws, which is why option a tempts. In myth he is superior in kind, and in the low mimetic he is one of us.
+
+N: 5
+U: 8
+T: Shklovsky, Art as Technique
+Q: To illustrate defamiliarisation, Shklovsky uses a story in which the idea of private property is seen through the eyes of a horse. Who wrote that story?
+a) Nikolai Gogol
+b) Anton Chekhov
+c) Fyodor Dostoevsky
+d) Leo Tolstoy
+ANS: d
+EXP: The story is Tolstoy's "Kholstomer" ("Strider"), and the horse cannot grasp what men mean by the word "mine". Gogol tempts because another Formalist, Eichenbaum, wrote on how his "Overcoat" is made, and Dostoevsky is Bakhtin's author.
+
+N: 6
+U: 8
+T: Bakhtin and his examples
+Q: Match the authors or works that Bakhtin studies with the idea that he draws from them.
+| A. Dostoevsky | I. The grotesque body |
+| B. Rabelais | II. Adventure-time |
+| C. The Greek romance | III. Polyphony |
+| D. Dickens, *Little Dorrit* | IV. Hybrid, double-voiced speech |
+a) A-III, B-I, C-II, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-III, B-II, C-I, D-IV
+d) A-I, B-III, C-II, D-IV
+ANS: a
+EXP: Dostoevsky with polyphony and Rabelais with the grotesque body are the titles of his two books, and only option a has both. Adventure-time, in which years pass and nobody grows older, is his account of the Greek romance in the chronotope essay. *Little Dorrit* serves in "Discourse in the Novel" to show two voices in one sentence.
+
+N: 7
+U: 8
+T: Wimsatt and Beardsley, evidence
+Q: Read the assertion and the reason.
+Assertion (A): For Wimsatt and Beardsley a critic may use a dictionary to explain a word in a poem.
+Reason (R): They hold that what belongs to the public language counts as internal evidence of a poem's meaning.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: In "The Intentional Fallacy" internal evidence is public: it is found through the words, grammar and general knowledge of the language. External evidence is private, such as letters and reported talk. It is tempting to think that everything outside the page is forbidden, and so to call A false.
+
+N: 8
+U: 8
+T: Propp, spheres of action
+Q: Which of these is NOT one of the seven spheres of action in Propp's *Morphology of the Folktale*?
+a) The donor
+b) The dispatcher
+c) The narrator
+d) The false hero
+ANS: c
+EXP: The seven are villain, donor, helper, princess and her father, dispatcher, hero and false hero. Propp studies what the persons in the tale do, and not who tells it, so the narrator has no place. The dispatcher, who sends the hero out, is the one that learners forget.
+
+N: 9
+U: 8
+T: Chicago School
+Q: Which statements are true of the Chicago critics?
+A. They argued for a pluralism of critical methods.
+B. They followed Aristotle in giving plot a higher place than diction.
+C. They held that irony is the principle of every good poem.
+D. Wayne C. Booth continued their work in the study of fiction.
+a) A, B and C only
+b) B, C and D only
+c) A, C and D only
+d) A, B and D only
+ANS: d
+EXP: C is the position of Cleanth Brooks, and R. S. Crane attacked it because one word cannot explain every poem. Once C is out, only option d is left. Booth, who wrote *The Rhetoric of Fiction* (1961), was trained at Chicago.
+
+N: 10
+U: 8
+T: Critical books, chronology
+Q: Arrange these books in the order of their first publication.
+A. M. H. Abrams, *The Mirror and the Lamp*
+B. Kenneth Burke, *The Philosophy of Literary Form*
+C. Vladimir Propp, *Morphology of the Folktale*
+D. Lionel Trilling, *The Liberal Imagination*
+a) B, C, D, A
+b) C, B, D, A
+c) C, B, A, D
+d) B, C, A, D
+ANS: b
+EXP: The dates are 1928 for Propp, 1941 for Burke, 1950 for Trilling and 1953 for Abrams. Propp was translated into English only in 1958, and this tempts one to place him late, but the Russian book is thirty years older.
+
+N: 11
+U: 8
+T: Prague School, foregrounding
+Q: In Mukařovský's account of poetic language, what is the opposite of foregrounding?
+a) Automatisation
+b) Defamiliarisation
+c) Literariness
+d) Polyphony
+ANS: a
+EXP: Language is automatised when we use it from habit and do not notice it, and foregrounding breaks that habit. Defamiliarisation is a near relation of foregrounding and not its opposite. Literariness is Jakobson's word and polyphony Bakhtin's.
+
+N: 12
+U: 8
+T: Winters, imitative form
+Q: A critic calls it a fallacy to believe that a poem about a chaotic world must itself be chaotic in form. Whose term is the "fallacy of imitative form"?
+a) Allen Tate
+b) W. K. Wimsatt
+c) Yvor Winters
+d) R. P. Blackmur
+ANS: c
+EXP: Winters wanted a poem to judge and control its experience by reason, so a loose form for a loose subject was a surrender to him. The word *fallacy* pulls one to Wimsatt, but his two, written with Beardsley, are the intentional and the affective.

@@ -1,0 +1,155 @@
+# id: pr-p2-09-11
+# title: Practice: Postmodernism
+# paper: 2
+# lesson: p2-09-11
+
+N: 1
+U: 9
+T: Hassan, modern and postmodern
+Q: Which of these words stands in the *postmodern* column of Ihab Hassan's well-known table?
+a) Design
+b) Hierarchy
+c) Distance
+d) Participation
+ANS: d
+EXP: In Hassan's table the modern side keeps control (design, hierarchy, distance) and the postmodern side lets go (chance, anarchy, participation). *Distance* tempts because postmodern irony sounds distant, but Hassan means the distance between the finished work and its public, which a happening removes.
+
+N: 2
+U: 9
+T: McHale, the dominant
+Q: According to Brian McHale's *Postmodernist Fiction*, the passage from modernist to postmodernist fiction is a shift
+a) from questions of knowing to questions of being
+b) from questions of being to questions of knowing
+c) from metaphor to metonymy
+d) from the writerly to the readerly text
+ANS: a
+EXP: McHale calls the modernist novel epistemological (how can I know this world?) and the postmodernist novel ontological (which world is this?). Option b has the right words in the wrong direction. Options c and d use terms of Jakobson and Barthes.
+
+N: 3
+U: 9
+T: Postmodern fiction, critics and works
+Q: Match the critics with their works.
+| A. John Barth | I. *Metafiction* |
+| B. Linda Hutcheon | II. "The Literature of Replenishment" |
+| C. Patricia Waugh | III. *Constructing Postmodernism* |
+| D. Brian McHale | IV. *A Poetics of Postmodernism* |
+a) A-II, B-III, C-I, D-IV
+b) A-I, B-IV, C-II, D-III
+c) A-II, B-IV, C-I, D-III
+d) A-II, B-IV, C-III, D-I
+ANS: c
+EXP: *Replenishment* answers Barth's own *Exhaustion*, so A is II and b goes. Hutcheon's *Poetics* (1988) gives B-IV, and a goes. Waugh wrote the standard study *Metafiction* (1984), and McHale followed his *Postmodernist Fiction* with *Constructing Postmodernism* (1992). Option d exchanges these two.
+
+N: 4
+U: 9
+T: Postmodernism, chronology
+Q: Arrange these works in the order of their first publication.
+A. *A Poetics of Postmodernism*
+B. *The Postmodern Condition*
+C. "The Literature of Exhaustion"
+D. *The Dismemberment of Orpheus*
+E. *The Illusions of Postmodernism*
+a) D, C, B, A, E
+b) C, D, B, A, E
+c) C, B, D, E, A
+d) C, D, A, B, E
+ANS: b
+EXP: Barth 1967, Hassan 1971, Lyotard 1979, Hutcheon 1988, Eagleton 1996. Attacks come last, which fixes Eagleton. Option d puts Hutcheon before Lyotard, but she writes when the debate that he opened is already going on.
+
+N: 5
+U: 9
+T: Habermas, unfinished project
+Q: Read the assertion and the reason.
+Assertion (A): Jürgen Habermas holds that the project of modernity has failed and should be given up.
+Reason (R): In his view science, morality and art became separate fields of experts and lost touch with everyday life.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: d
+EXP: His title says it: modernity is an *unfinished* project, so it must be completed and not given up. R is his account of what went wrong. Option a tempts because R sounds like a good reason for despair, but Habermas draws the opposite conclusion.
+
+N: 6
+U: 9
+T: Lyotard, two legitimating narratives
+Q: In *The Postmodern Condition* Lyotard describes two great stories by which knowledge was justified. They are the stories of
+a) the class struggle and the unconscious
+b) the emancipation of the people and the life of the Spirit
+c) the fall of man and the survival of the fittest
+d) the free market and the welfare state
+ANS: b
+EXP: The first is political and French: knowledge makes the people free. The second is philosophical and German, from Hegel: all knowledge forms one whole. Class struggle belongs to one version of the first story, but the unconscious is not one of Lyotard's two.
+
+N: 7
+U: 9
+T: Jameson and Hutcheon on parody
+Q: Which statements are correct?
+A. Jameson calls pastiche "blank parody".
+B. Hutcheon regards postmodern parody as a form of criticism.
+C. Jameson praises pastiche because it restores our sense of history.
+D. Hutcheon holds that postmodern novels have no interest in history.
+a) A and B only
+b) A and C only
+c) B and D only
+d) A, B and D only
+ANS: a
+EXP: C turns Jameson round: pastiche is for him a sign that the sense of history is lost. D turns Hutcheon round: her chief example, historiographic metafiction, is about history. Once D is seen to be false, c and d go together.
+
+N: 8
+U: 9
+T: Jameson, two pairs of shoes
+Q: A critic sets Van Gogh's painting of a peasant's boots beside Andy Warhol's *Diamond Dust Shoes*, to show that in the second nothing is left behind the surface. Who is the critic, and what is the term?
+a) Baudrillard, seduction
+b) Lyotard, the sublime
+c) Jameson, depthlessness
+d) Hassan, indetermanence
+ANS: c
+EXP: The comparison opens Jameson's account of postmodern art: the boots lead us back to a world of labour, the shoes are only goods and image. Baudrillard also writes on Warhol and on surfaces, which makes a tempting, but this pair of pictures and this term are Jameson's.
+
+N: 9
+U: 9
+T: Jencks, architecture
+Q: Which critic declared that modern architecture died on a day in July 1972, with the blowing up of a housing estate in St Louis?
+a) David Harvey
+b) Robert Venturi
+c) Mies van der Rohe
+d) Charles Jencks
+ANS: d
+EXP: Jencks says it in *The Language of Post-Modern Architecture* (1977), and *double coding* is his term as well. Venturi is close, since *Learning from Las Vegas* appeared in 1972, but his famous line is "Less is a bore". Mies stands for the modern style that is said to have died.
+
+N: 10
+U: 9
+T: Hutcheon, historiographic metafiction
+Q: Which of these novels would NOT serve as an example of what Linda Hutcheon calls historiographic metafiction?
+a) *To the Lighthouse*
+b) *Midnight's Children*
+c) *Ragtime*
+d) *The French Lieutenant's Woman*
+ANS: a
+EXP: The type brings in historical persons or periods and at the same time shows that it is a made story. Rushdie, Doctorow and Fowles do both. Woolf's novel of 1927 is a modernist study of consciousness and memory: it does not comment on its own making, nor on how history is written.
+
+N: 11
+U: 9
+T: Eagleton, postmodernity and postmodernism
+Q: At the start of *The Illusions of Postmodernism* Terry Eagleton separates two words. Which pair of meanings does he give?
+a) Postmodernism is a period of history; postmodernity is a style of painting
+b) Postmodernism is French theory; postmodernity is American fiction
+c) Postmodernism is a form of contemporary culture; postmodernity is a historical period
+d) Postmodernism is the early phase; postmodernity is the late phase of the same movement
+ANS: c
+EXP: The ending helps: words in *-ity* name a state or an age (modernity, antiquity), words in *-ism* a movement or style. Option a exchanges the two. Eagleton himself says that the distinction is useful, though he often uses the one word for both.
+
+N: 12
+U: 9
+T: Lyotard, What Is Postmodernism?
+Q: Which statements agree with Lyotard's essay "Answering the Question: What Is Postmodernism?"
+A. The postmodern is simply the period that comes after the modern.
+B. Postmodern art puts forward the unpresentable.
+C. A work can become modern only if it is first postmodern.
+D. We should restore the lost unity of all fields of knowledge.
+a) A and B only
+b) B and C only
+c) C and D only
+d) A, B and D only
+ANS: b
+EXP: Lyotard surprises us here: the postmodern is the daring moment inside the modern, which makes A false and C true. D is the wish for a whole that he rejects, for he ends by calling for a war on totality. Without A and D only b is left.

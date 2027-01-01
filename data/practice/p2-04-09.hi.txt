@@ -1,0 +1,127 @@
+P: "Is not a Patron, my Lord, one who looks with unconcern on a man struggling for life in the water, and, when he has reached ground, encumbers him with help? The notice which you have been pleased to take of my labours, had it been early, had been kind; but it has been delayed till I am indifferent, and cannot enjoy it; till I am solitary, and cannot impart it; till I am known, and do not want it. I hope it is no very cynical asperity not to confess obligations where no benefit has been received, or to be unwilling that the Public should consider me as owing that to a Patron, which Providence has enabled me to do for myself."
+(Samuel Johnson, letter to Lord Chesterfield, 1755)
+
+हिंदी में सार: क्या patron वह नहीं जो पानी में जान के लिए जूझते आदमी को बेफ़िक्री से देखता रहे, और जब वह किनारे पहुँच जाए तो मदद का बोझ लाद दे? आपने मेरे काम पर जो ध्यान दिया, वह जल्दी मिला होता तो मेहरबानी होती; पर वह इतनी देर से आया कि अब मुझे परवाह नहीं, कोई अपना नहीं जिससे बाँटूँ, और नाम हो चुका है तो ज़रूरत भी नहीं। जहाँ फ़ायदा मिला ही नहीं, वहाँ एहसान न मानना कड़वाहट नहीं है; और मैं नहीं चाहता कि लोग उस काम को किसी patron की देन समझें जो Providence ने मुझे ख़ुद करने की ताक़त दी।
+
+N: 1
+T: Johnson की चिट्ठी, image
+Q: पहले वाक्य की image में "the man who has reached ground" किसकी जगह खड़ा है?
+a) वह लेखक जिसका काम बिना सहारे पूरा हो चुका है
+b) वह patron जिसका पैसा डूब गया
+c) वह पाठक जिसने किताब समझ ली
+d) वह दोस्त जो लेखक को बचाता है
+EXP: हाशिए में जोड़ी लिखिए: पानी में जूझना यानी लंबा काम, और किनारा यानी उसका पूरा होना। Patron वह है जो बस देखता रहा, इसलिए b और d image को ग़लत आदमी पर लगाते हैं, और पाठक तो इसमें है ही नहीं।
+
+N: 2
+T: Johnson की चिट्ठी, संदर्भ में शब्द
+Q: "Till I am known, and do not want it" में *want* का अर्थ है
+a) माँगना
+b) लायक होना
+c) ज़रूरत होना
+d) याद रखना
+EXP: *Want* का पुराना अर्थ है कमी या ज़रूरत होना: Johnson का नाम हो चुका है, इसलिए यह ध्यान अब उनके किसी काम का नहीं। a और b आज के "चाहने" या "लायक होने" के पास हैं, पर ठीक पहले का टुकड़ा कारण देता है, "I am known", और यह मदद की ज़रूरत न होने का कारण है।
+
+N: 3
+T: Johnson की चिट्ठी, वाक्य की बनावट और अर्थ
+Q: "Had it been early, had been kind" पाठक को बताता है कि असल में वह ध्यान
+a) जल्दी मिला पर मेहरबानी नहीं था
+b) देर से मिला, इसलिए मेहरबानी नहीं रहा
+c) जल्दी मिला और मेहरबानी था
+d) देर से मिला पर फिर भी अच्छा लगा
+EXP: "Had it been early" का मतलब है "if it had been early"। यह शर्त कहने का पुराना ढंग है, और यह शर्त पूरी नहीं हुई। इसलिए ध्यान जल्दी नहीं मिला और मेहरबानी भी नहीं बनी। विकल्प d को "cannot enjoy it" और "do not want it" काट देते हैं।
+
+N: 4
+T: Johnson की चिट्ठी, tone
+Q: इस टुकड़े का tone किस जोड़ी से सबसे अच्छा बताया जा सकता है?
+a) आभारी और विनम्र
+b) nostalgic और कोमल
+c) चंचल और बेपरवाह
+d) ऊपर से शिष्ट और अर्थ में तीखा
+EXP: शिष्टाचार पूरा है ("my Lord", "you have been pleased to"), पर patron की परिभाषा एक अपमान है और आख़िरी वाक्य हर आभार से इनकार करता है। विकल्प a शिष्ट रूप को ही अर्थ मान लेता है। चंचल कुछ नहीं है: "till" वाले तीनों टुकड़े बहुत तौलकर रखे गए हैं।
+
+P: We speak of a faithful translation as we speak of a faithful dog, and mean much the same: that it follows at heel and does not answer back. Yet the translator who follows every word arrives, often enough, at a sentence that nobody has ever spoken. The words have come across and the voice has been left on the other shore. No doubt freedom has its own dangers. There are translators who cross the river so lightly that they forget to bring the book. But of the two I would sooner travel with the second sort, for a live stranger is better company than a correct corpse. What a reader needs is not the same words, but the same need to go on reading.
+(यह passage इसी साइट के लिए लिखा गया है)
+
+हिंदी में सार: हम faithful translation को वफ़ादार कुत्ते की तरह समझते हैं, जो पीछे-पीछे चले और जवाब न दे। पर हर शब्द के पीछे चलने वाला अनुवादक अक्सर ऐसे वाक्य पर पहुँचता है जो कभी किसी ने बोला नहीं: शब्द इस पार आ गए, आवाज़ उस पार रह गई। आज़ादी के भी ख़तरे हैं; कुछ अनुवादक किताब लाना ही भूल जाते हैं। फिर भी लेखक दूसरे तरह के अनुवादक के साथ चलना पसंद करेगा, क्योंकि सही-सही लाश से ज़िंदा अजनबी का साथ अच्छा। पाठक को वही शब्द नहीं, आगे पढ़ते जाने की वही चाह चाहिए।
+
+N: 5
+T: अनुवाद वाला passage, मुख्य दावा
+Q: Passage का मुख्य दावा है कि अच्छा अनुवाद
+a) मूल के शब्दों का क्रम बनाए रखता है
+b) जो कठिन हो उसे छोड़ देता है
+c) मूल की जान बचाए रखता है, चाहे सटीकता कुछ कम हो
+d) मूल के साथ रखकर पढ़ा जाना चाहिए
+EXP: दावा turn वाले वाक्य "But of the two I would sooner travel with the second sort" और आख़िरी वाक्य में है: शब्द-दर-शब्द सटीकता से पहले जान। विकल्प b वह ख़तरा है जिसे लेखक मानता है, वह चीज़ नहीं जिसकी वह तारीफ़ करता है। विकल्प a पहली पंक्ति वाला वफ़ादार कुत्ता है।
+
+N: 6
+T: अनुवाद वाला passage, concession
+Q: "No doubt freedom has its own dangers" से शुरू होने वाले दो वाक्यों का काम क्या है?
+a) वे लेखक का आख़िरी नतीजा बताते हैं।
+b) वे दूसरे पक्ष की कुछ बात मान लेते हैं, फिर लेखक अपनी मुख्य बात पर लौटता है।
+c) वे faithful translation का उदाहरण देते हैं।
+d) वे *freedom* शब्द की परिभाषा देते हैं।
+EXP: "No doubt" concession की ख़बर देता है, और दो वाक्य बाद का "But" वापसी की। विकल्प a आम चूक है: concession वह है जो लेखक मान लेता है, वह नहीं जिस पर वह पहुँचता है। किताब भूल जाने वाले अनुवादक ज़्यादा आज़ादी का उदाहरण हैं, वफ़ादारी का नहीं।
+
+N: 7
+T: अनुवाद वाला passage, image
+Q: Passage में "a correct corpse" किसकी जगह खड़ा है?
+a) ऐसा अनुवाद जो सटीक है पर बेजान
+b) बहुत पहले मर चुका लेखक
+c) ऐसी किताब जिसका किसी ने अनुवाद नहीं किया
+d) ग़लतियों से भरा आज़ाद अनुवाद
+EXP: *Correct* हर शब्द के पीछे चलने वाले अनुवादक की तरफ़ इशारा करता है और *corpse* खोई हुई आवाज़ की तरफ़। इसलिए यह सटीक पर बेजान रूप है। विकल्प d "live stranger" के पास है, जो तुलना का दूसरा आधा है।
+
+N: 8
+T: अनुवाद वाला passage, कथन
+Q: कौन-से कथन passage से मेल खाते हैं?
+A. कुत्ते वाली तुलना faithful translation की तारीफ़ के लिए है।
+B. शब्द-दर-शब्द अनुवाद ऐसा लग सकता है जैसे कोई असल में बोलता ही नहीं।
+C. आज़ाद अनुवादक किताब का कभी कुछ नहीं खोते।
+D. अगर सिर्फ़ यही दो तरह के अनुवादक हों तो लेखक आज़ाद अनुवादक को चुनेगा।
+a) केवल A और B
+b) केवल A और C
+c) केवल C और D
+d) केवल B और D
+EXP: B "a sentence that nobody has ever spoken" को दोहराता है, और D "of the two I would sooner travel with the second sort" को। A "does not answer back" के मज़ाक को नहीं पकड़ता। C में *कभी* जैसा कड़ा शब्द है, जबकि passage कहता है कि कुछ अनुवादक किताब लाना ही भूल जाते हैं।
+
+P: My grandfather kept a diary for forty years and wrote nothing in it. I do not mean that the pages were blank. They hold the price of wheat, the height of the river, the names of guests and the hours of trains. On the day my father was born he noted rain, and a boy. I read this at twenty and thought him a cold man. I read it again at fifty, with children of my own, and saw that on that one day the handwriting climbs the page like a man running upstairs. A diary does not always know what it is telling us. We go to it for the heart and it offers us the weather; and then, if we are patient, we find that the weather was the heart all along.
+(यह passage इसी साइट के लिए लिखा गया है)
+
+हिंदी में सार: मेरे दादा ने चालीस साल diary रखी और उसमें कुछ नहीं लिखा। पन्ने ख़ाली नहीं थे: गेहूँ का भाव, नदी का पानी, मेहमानों के नाम, रेलगाड़ियों का समय। जिस दिन मेरे पिता पैदा हुए, उन्होंने लिखा: बारिश, और एक लड़का। बीस की उम्र में मैंने उन्हें ठंडा आदमी समझा। पचास की उम्र में फिर पढ़ा और देखा कि उसी एक दिन लिखावट पन्ने पर ऐसे ऊपर चढ़ती है जैसे कोई सीढ़ियाँ दौड़कर चढ़ रहा हो। Diary ख़ुद हमेशा नहीं जानती कि वह क्या बता रही है। हम दिल खोजने जाते हैं, वह मौसम थमा देती है; सब्र रखें तो पता चलता है कि मौसम ही दिल था।
+
+N: 9
+T: Diary वाला passage, paradox
+Q: "Wrote nothing in it" का मतलब है कि दादा ने
+a) पन्ने ख़ाली छोड़ दिए
+b) जो लिखा था उसे नष्ट कर दिया
+c) अपनी भावनाएँ कभी खुलकर नहीं लिखीं
+d) सिर्फ़ अपने बारे में लिखा
+EXP: अगला ही वाक्य विकल्प a को साफ़ शब्दों में नकारता है, और भाव, रेलगाड़ी और मेहमानों की सूची दिखाती है कि वे सिर्फ़ बाहर की बातें लिखते थे। इसलिए "nothing" यानी अपने मन के बारे में कुछ नहीं। विकल्प d उलटा है, क्योंकि उस diary में वे ख़ुद ही ग़ायब हैं।
+
+N: 10
+T: Diary वाला passage, सबूत
+Q: दादा के बारे में लेखक की राय किस चीज़ से बदलती है?
+a) एक पन्ने पर लिखावट का रूप
+b) diary के अंत में मिली एक confession
+c) लेखक के पिता की राय
+d) मेहमानों की लंबी सूची
+EXP: पचास की उम्र में लेखक देखता है कि जन्म वाले दिन "the handwriting climbs the page like a man running upstairs"। किसी confession का ज़िक्र नहीं, और यही असली बात है: शब्द ठंडे रहते हैं, ख़ुशी सिर्फ़ हाथ से ज़ाहिर होती है। मेहमान तो सूखी entries का हिस्सा हैं।
+
+N: 11
+T: Diary वाला passage, लेखन का प्रकार
+Q: इस passage का सबसे अच्छा वर्णन है
+a) expository, क्योंकि यह diary रखना समझाता है
+b) polemical, क्योंकि यह diaries के बारे में किसी विरोधी राय पर हमला करता है
+c) scientific, क्योंकि यह भाव और ऊँचाई दर्ज करता है
+d) reflective, क्योंकि यह एक निजी याद से एक आम विचार निकालता है
+EXP: पहले एक याद आती है और उसी से सब diaries के बारे में एक विचार निकलता है। Reflective गद्य की चाल यही है। विकल्प c जिन entries का वर्णन है उन्हें और वर्णन करने वाले passage को एक समझ लेता है। यहाँ न diary रखना सिखाया गया है, न किसी पर हमला है।
+
+N: 12
+T: Diary वाला passage, assertion और reason
+Q: Assertion (A): बीस की उम्र में लेखक ने दादा को ग़लत समझा।
+Reason (R): Diary में बेटे का जन्म गिने-चुने सादे शब्दों में दर्ज था।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: Entry है "rain, and a boy"। लेखक ने ये रूखे शब्द पढ़े और "thought him a cold man"; दूसरी बार पढ़ने पर यह राय बदल गई। यानी A, R की वजह से सही है। विकल्प b उन्हें खींचता है जो हर पंक्ति की सच्चाई अलग-अलग जाँचते हैं और यह नहीं पूछते कि जवान पाठक से चूक क्यों हुई।

@@ -1,0 +1,81 @@
+N: 1
+T: Rubin, sex/gender system
+Q: "Sex/gender system" पद किस लेख ने दिया, जो औरतों के लेन-देन पर Lévi-Strauss की बात को आगे बढ़ाता है?
+EXP: Gayle Rubin का 1975 का यह लेख पूछता है कि रिश्तेदारी की व्यवस्था में औरत तोहफ़ा और मर्द देने वाला क्यों बनता है। शीर्षक का शब्द *traffic* ही लेन-देन की ओर इशारा करता है। Adrienne Rich का लेख (a) लुभाता है, पर वह heterosexuality को एक संस्था बताता है और यह पद इस्तेमाल नहीं करता।
+
+N: 2
+T: Gender और queer theory, terms
+Q: Terms को theorists से मिलाइए।
+[table]
+EXP: Connell मर्दानगियों में ऊँच-नीच दिखाती हैं, और सबसे ऊपर वाली hegemonic है (*Masculinities*, 1995)। Heteronormativity नाम Warner ने 1990 के दशक की शुरुआत में दिया। Option c जाल है: वह continuum को Sedgwick और triangle को Rich के साथ रखता है, जबकि triangle *Between Men* का औज़ार है और continuum Rich के 1980 के लेख का।
+
+N: 3
+T: Gender और queer theory, क्रम
+Q: इन रचनाओं को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: Sedgwick 1985 और 1990, Butler 1993, Connell 1995, Halberstam 1998। *Between Men* closet वाली किताब से पहले आई, इससे a हटा। फिर *Bodies That Matter* को 1990 और 1995 के बीच आना है, और ऐसा सिर्फ़ d में है।
+
+N: 4
+T: Butler, performativity
+Q: इनमें से कौन से दो कथन gender पर Judith Butler के विचार से मेल खाते हैं?
+A. Gender उस अंदरूनी सार को बाहर लाता है जो जन्म से मौजूद है।
+B. Drag बताता है कि gender ऐसी नक़ल है जिसका कोई असल नहीं।
+C. इंसान हर दिन पोशाक की तरह नया gender चुनने को आज़ाद है।
+D. Gender, नियमों के दबाव में कामों को दोहराने से बनता है।
+EXP: Butler के यहाँ अंदरूनी सार (A) है ही नहीं, और *Bodies That Matter* कुछ हद तक पोशाक वाली समझ (C) को सुधारने के लिए ही लिखी गई। C उन्हें लुभाता है जो "performativity" में "performance" सुन लेते हैं। B और D *Gender Trouble* के तर्क के दो हिस्से हैं।
+
+N: 5
+T: Queer theory, नाम
+Q: 1990 के एक सम्मेलन और 1991 में *differences* पत्रिका के एक अंक के लिए "Queer Theory" शीर्षक किसने इस्तेमाल किया?
+EXP: De Lauretis ने यह पद "lesbian and gay" वाले बने-बनाए formula को हिलाने के लिए सुझाया। Butler का नाम लुभाता है, क्योंकि *Gender Trouble* (1990) इस field की बुनियादी किताब कहलाती है, पर नाम Butler का दिया हुआ नहीं है।
+
+N: 6
+T: Sedgwick, universalizing नज़रिया
+Q: कथन और कारण पढ़िए।
+Assertion (A): *Epistemology of the Closet* में Sedgwick कहती हैं कि homosexuality का सवाल सिर्फ़ एक छोटे और अलग अल्पसंख्यक समूह से जुड़ा है।
+Reason (R): वे मानती हैं कि homosexual और heterosexual के बँटवारे ने पूरी आधुनिक पश्चिमी culture को गढ़ा है।
+a) (A) ग़लत है, पर (R) सही है
+b) (A) सही है, पर (R) ग़लत है
+c) (A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है
+d) (A) और (R) दोनों सही हैं, पर (R), (A) की सही व्याख्या नहीं है
+EXP: A सिर्फ़ minoritizing नज़रिया बताता है। Sedgwick उसे universalizing नज़रिए के साथ रखती हैं और दिखाती हैं कि culture दोनों को मानती है; वे सवाल को अल्पसंख्यक तक सीमित नहीं करतीं। R किताब का मुख्य दावा है, और वह A के ख़िलाफ़ जाता है।
+
+N: 7
+T: Wittig और Beauvoir
+Q: "Lesbians are not women." इस वाक्य से Monique Wittig का क्या मतलब है?
+a) कि lesbians का शरीर जैविक रूप से अलग होता है
+b) कि "woman" का मतलब सिर्फ़ heterosexual व्यवस्था के अंदर है, जिससे lesbian इनकार करती है
+c) कि lesbians को मर्दों की तरह जीना और लिखना चाहिए
+d) कि औरतों का लेखन स्त्री-शरीर से बहना चाहिए
+EXP: Wittig के लिए "man" और "woman" मालिक और ग़ुलाम की तरह राजनीतिक वर्ग हैं, प्रकृति के तथ्य नहीं। जो इस रिश्ते से बाहर निकलता है, वह इस वर्ग से भी बाहर निकल जाता है। Option d *écriture féminine* की बात है, जो Cixous से जुड़ी है और जिसे Wittig नहीं मानतीं।
+
+N: 8
+T: भारतीय लेखन में समलैंगिक प्रेम
+Q: रचनाओं को लेखकों या संपादकों से मिलाइए।
+[table]
+EXP: Chughtai की उर्दू कहानी 1942 की है और Ugra का हिंदी संग्रह 1927 का। दोनों पर हंगामा हुआ, इसलिए वे आसानी से आपस में बदल जाते हैं, जैसे option b में। *Chocolate* का अनुवाद भी Vanita ने किया, पर 2000 का संकलन वह है जो उन्होंने Kidwai के साथ संपादित किया।
+
+N: 9
+T: Halberstam, The Queer Art of Failure
+Q: कौन सी किताब कहती है कि असफल होना, भूल जाना और बेवक़ूफ़ी करना सफलता की तंग परिभाषा से इनकार के ढंग हो सकते हैं, और अपने कई उदाहरण animated फ़िल्मों से लेती है?
+EXP: यह Jack Halberstam की 2011 की किताब है। Edelman की *No Future* (2004) भी एक आदर्श से इनकार करती है, पर उसका निशाना राजनीति में "Child" की छवि है। Muñoz की *Cruising Utopia* (2009) उलटी दिशा में जाकर उम्मीद खोजती है।
+
+N: 10
+T: Performativity के स्रोत
+Q: Judith Butler के performativity वाले विचार के पीछे भाषा के कौन से दो विचारक हैं?
+[list]
+EXP: Austin ने दिखाया कि कुछ वाक्य सूचना देने के बजाय काम करते हैं। Derrida ने जोड़ा कि वे किसी जाने-पहचाने formula के दोहराव के रूप में ही असर करते हैं। Chomsky और Bloomfield भाषा की संरचना के विद्वान हैं, और जिसे सिर्फ़ Austin याद है वह option a की ओर खिंच सकता है।
+
+N: 11
+T: Connell, मर्दानगी के प्रकार
+Q: R. W. Connell की योजना में उन मर्दों की जगह क्या है जो मर्दानगी के सबसे ऊँचे आदर्श पर पूरे नहीं उतरते, पर उससे फ़ायदा फिर भी पाते हैं?
+EXP: Complicit masculinity में वे बहुत से मर्द आते हैं जो आगे की पंक्ति में खड़े हुए बिना फ़ायदे में हिस्सा पाते हैं। Subordinated सबसे पहले gay मर्दों के लिए है, और marginalized उनके लिए जिन्हें वर्ग या race ने नीचे रखा। Hegemonic ख़ुद वह आदर्श है, जिसे कम ही मर्द पूरा जी पाते हैं।
+
+N: 12
+T: Queer theory और gay studies, कथन
+Q: इनमें से कौन से कथन सही हैं?
+A. E. M. Forster का *Maurice* उनकी मौत के बाद ही छपा।
+B. Radclyffe Hall का *The Well of Loneliness* और Woolf का *Orlando* एक ही साल आए।
+C. "The Love that dare not speak its name" Oscar Wilde के एक उपन्यास का वाक्यांश है।
+D. *Between Men* René Girard के triangular desire वाले विचार का सहारा लेती है।
+EXP: Forster की मौत 1970 में हुई और *Maurice* 1971 में आया। Hall का उपन्यास और *Orlando* दोनों 1928 के हैं। C ग़लत है: यह वाक्यांश Lord Alfred Douglas की कविता "Two Loves" के अंत में आता है, और 1895 में अदालत में Wilde से बस इसके बारे में पूछा गया था।

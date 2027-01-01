@@ -1,0 +1,159 @@
+# id: pr-p2-02-08
+# title: Practice: Wordsworth and Coleridge
+# paper: 2
+# lesson: p2-02-08
+
+N: 1
+U: 2
+T: Lyrical Ballads, 1798
+Q: With which poem does the first edition of *Lyrical Ballads* (1798) close?
+a) "Lines Composed a Few Miles above Tintern Abbey"
+b) "The Rime of the Ancyent Marinere"
+c) "Michael: A Pastoral Poem"
+d) "The Nightingale"
+ANS: a
+EXP: "Tintern Abbey" was written in July 1798, when the book was almost ready, and was added at the end. Option b tempts because it is the most famous poem of the book, but it stands at the beginning. "Michael" came only in 1800.
+
+N: 2
+U: 2
+T: The Ancient Mariner, plot
+Q: Arrange these events of "The Rime of the Ancient Mariner" in the order in which the Mariner tells them.
+A. Two hundred sailors drop down dead.
+B. The Mariner blesses the water snakes.
+C. The ship is surrounded by ice.
+D. Life-in-Death wins the throw of the dice.
+E. The albatross is hung round the Mariner's neck.
+a) C, D, E, A, B
+b) E, C, D, A, B
+c) C, E, B, D, A
+d) C, E, D, A, B
+ANS: d
+EXP: Ice belongs to Part I, the bird round the neck ends Part II, and the dice and the deaths fill Part III. The blessing in Part IV makes the bird fall, so E must come well before B. Option c is the trap: he can bless the snakes only after he has been left alone among the dead.
+
+N: 3
+U: 2
+T: Poems and the persons addressed
+Q: Match each poem with the person to whom it speaks.
+| A. "Frost at Midnight" | I. Dorothy Wordsworth |
+| B. "This Lime-Tree Bower My Prison" | II. Hartley Coleridge |
+| C. "London, 1802" | III. Charles Lamb |
+| D. "Tintern Abbey" (last part) | IV. John Milton |
+a) A-II, B-I, C-IV, D-III
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-II, C-IV, D-I
+d) A-II, B-IV, C-III, D-I
+ANS: b
+EXP: The baby in the cradle is Hartley, so c goes. "London, 1802" opens with the name of Milton, so d goes. Lamb is the "gentle-hearted Charles" who walks while Coleridge sits under the lime tree, and Dorothy is the "dear, dear Sister". Option a exchanges Lamb and Dorothy because Dorothy took part in that walk too.
+
+N: 4
+U: 2
+T: The Lucy poems
+Q: Which of these is NOT counted among the "Lucy poems"?
+a) "Strange fits of passion have I known"
+b) "A slumber did my spirit seal"
+c) "Lucy Gray; or, Solitude"
+d) "Three years she grew in sun and shower"
+ANS: c
+EXP: "Lucy Gray" is a ballad of a child who goes out with a lantern to light her mother home and is lost in the snow. The name makes it look like the safest member of the group, while b, which never mentions the name Lucy, really belongs to it.
+
+N: 5
+U: 2
+T: Coleridge, Dejection: An Ode
+Q: "O Lady! we receive but what we give, / And in our life alone does Nature live." What does Coleridge say here about nature?
+a) Nature rewards those who are generous to the poor.
+b) Nature can always comfort a sad mind, if one waits long enough.
+c) Nature is cruel and destroys what it has given.
+d) The joy that we find in nature comes from our own mind.
+ANS: d
+EXP: We get back from nature only what we bring to it, so a joyless mind finds a dead world. Option b is the faith of "Tintern Abbey", and it is exactly what Coleridge doubts here. Option a takes the word "give" as money.
+
+N: 6
+U: 2
+T: Wordsworth's long poems
+Q: Consider these statements.
+A. *The Excursion* was published in Wordsworth's lifetime.
+B. *The Excursion* includes the story of Margaret and her ruined cottage.
+C. The version of *The Prelude* finished in 1805 has thirteen books.
+D. *The Prelude* is addressed to Robert Southey.
+Which statements are correct?
+a) A, B and C only
+b) A and D only
+c) B, C and D only
+d) A, B, C and D
+ANS: a
+EXP: *The Prelude* speaks to Coleridge as its "Friend", so D is false, and every option with D falls. That settles the answer at once. The other facts are 1814 for *The Excursion*, Margaret in its first book, and thirteen books in 1805 against fourteen in 1850.
+
+N: 7
+U: 2
+T: Coleridge, Kubla Khan
+Q: In "Kubla Khan" the Abyssinian maid plays a dulcimer and sings of
+a) Xanadu
+b) Mount Abora
+c) the river Alph
+d) Porlock
+ANS: b
+EXP: "Singing of Mount Abora" is the line, and the poet longs to revive her song within him. Xanadu and Alph belong to the first vision, that of Kubla's garden. Porlock is not in the poem at all: it is the village named in the preface.
+
+N: 8
+U: 2
+T: Wordsworth and the daffodils
+Q: Assertion (A): Dorothy Wordsworth's journal is important for the study of "I wandered lonely as a cloud".
+Reason (R): The poem was written and published in 1798 in *Lyrical Ballads*.
+a) Both (A) and (R) are true, and (R) explains (A)
+b) Both (A) and (R) are true, but (R) does not explain (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: c
+EXP: Dorothy described the dancing daffodils in her journal in April 1802, and her brother used the scene later. The poem came out in *Poems, in Two Volumes* of 1807, so the reason is false. The famous date 1798 is there to make b look safe.
+
+N: 9
+U: 2
+T: Scott, narrative poems
+Q: Which of these narrative poems by Walter Scott ends with the battle of Flodden?
+a) *The Lay of the Last Minstrel*
+b) *The Lady of the Lake*
+c) *Rokeby*
+d) *Marmion*
+ANS: d
+EXP: The subtitle of *Marmion* is *A Tale of Flodden Field*, and the false hero dies in that battle of 1513. *The Lady of the Lake* tempts because a King James is in it too, but that is James V, the son of the king who fell at Flodden, and the scene is the Highlands.
+
+N: 10
+U: 2
+T: Lake Poets, opening lines
+Q: Match the lines with the poets.
+| A. "'But 'twas a famous victory'" | I. S. T. Coleridge |
+| B. "O what a tangled web we weave" | II. William Wordsworth |
+| C. "The Frost performs its secret ministry" | III. Robert Southey |
+| D. "Earth has not any thing to show more fair" | IV. Walter Scott |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-I, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-III, B-I, C-IV, D-II
+ANS: a
+EXP: The frost at midnight is Coleridge's, and the sonnet on Westminster Bridge is Wordsworth's, which removes c and d. Then A decides. A famous victory sounds like the soldier's poet Scott, and that is the trap in b, but the line is from Southey's anti-war poem "The Battle of Blenheim".
+
+N: 11
+U: 2
+T: Wordsworth, Michael
+Q: In Wordsworth's "Michael", what is the unfinished work that stands for the broken bond between father and son?
+a) A cottage
+b) A boat
+c) A sheepfold
+d) A garden wall
+ANS: c
+EXP: Michael asks Luke to lay the first stone of a sheepfold before he leaves for the city. Luke goes to the bad, and on many days the old man goes to the place "And never lifted up a single stone". A cottage tempts because of "The Ruined Cottage", which is the story of Margaret.
+
+N: 12
+U: 2
+T: Christabel
+Q: Which statements about Coleridge's *Christabel* are correct?
+A. Christabel lifts Geraldine over the threshold of the castle.
+B. Sir Leoline is the father of Geraldine.
+C. The lines are regulated by the number of accents and not of syllables.
+D. The poem ends with the death of Geraldine.
+a) A, B and D only
+b) A and C only
+c) B and C only
+d) A, C and D only
+ANS: b
+EXP: Sir Leoline is Christabel's father, and Geraldine only claims to be the daughter of his old friend, so B falls. The poem is a fragment and has no ending, so D falls. Coleridge himself explains the four accents in his preface, and that confirms C.

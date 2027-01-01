@@ -1,0 +1,75 @@
+N: 1
+T: Kenneth Burke, pentad
+Q: इनमें से कौन सा term Kenneth Burke की *A Grammar of Motives* वाले pentad में शामिल नहीं है?
+EXP: पाँच terms हैं act, scene, agent, agency और purpose: क्या हुआ, कहाँ, किसने किया, किस साधन से और क्यों। *Agency* सुनने में *agent* का दोहराव लगता है, इसलिए ग़लत जान पड़ता है, पर उसका अर्थ साधन है। Texture John Crowe Ransom की जोड़ी structure और texture से है।
+
+N: 2
+T: Ransom, The New Criticism
+Q: आलोचकों को उन नामों से मिलाइए जो John Crowe Ransom ने उन्हें *The New Criticism* (1941) में दिए।
+| A. I. A. Richards | I. logical critic |
+| B. T. S. Eliot | II. ontological critic |
+| C. Yvor Winters | III. psychological critic |
+| D. वह आलोचक जिसकी अभी ज़रूरत है | IV. historical critic |
+EXP: Richards कविता को हमारे मन के आवेगों से समझाते हैं, इसलिए वे psychological critic हैं; इससे a और b बचते हैं। Eliot ने परंपरा और historical sense पर लिखा और Winters को तर्क वाला कथन चाहिए, इसलिए Eliot IV हैं और Winters I। आख़िरी अध्याय का नाम ही "Wanted: An Ontological Critic" है।
+
+N: 3
+T: Abrams, शीर्षक का स्रोत
+Q: M. H. Abrams की *The Mirror and the Lamp* के शीर्षक के पीछे का वाक्यांश "the mirror turn lamp" किस लेखक से आया है?
+EXP: Abrams ने ये शब्द Yeats से लिए, जिन्होंने लिखा कि आत्मा को ख़ुद अपना betrayer और ख़ुद अपना deliverer बनना होगा, "the mirror turn lamp"। Coleridge और Hazlitt इसलिए लुभाते हैं कि किताब Romantic आलोचना पर है, पर इस रूप में यह छवि बीसवीं सदी के कवि की है।
+
+N: 4
+T: Frye, modes का सिद्धांत
+Q: Frye के modes के सिद्धांत में वह नायक किस mode का है जो दूसरे लोगों से degree में ऊपर है, पर अपने प्राकृतिक परिवेश से ऊपर नहीं?
+EXP: High mimetic नायक ऐसा नेता है जिसकी ताक़त हमसे ज़्यादा है पर जो प्रकृति के नियमों के नीचे रहता है: ज़्यादातर epic और tragedy इसी mode में हैं। romance में नायक अपने परिवेश से भी ऊपर होता है और प्रकृति नियम ढीले कर देती है, इसलिए option a लुभाता है। myth में वह क़िस्म में ही अलग है, और low mimetic में हम जैसा।
+
+N: 5
+T: Shklovsky, Art as Technique
+Q: defamiliarisation समझाने के लिए Shklovsky एक ऐसी कहानी लेते हैं जिसमें निजी संपत्ति का विचार एक घोड़े की आँखों से दिखता है। वह कहानी किसने लिखी?
+EXP: कहानी Tolstoy की "Kholstomer" ("Strider") है, और घोड़ा समझ नहीं पाता कि लोग "मेरा" शब्द से क्या कहना चाहते हैं। Gogol इसलिए लुभाते हैं कि दूसरे Formalist, Eichenbaum, ने उनकी "Overcoat" की बनावट पर लिखा, और Dostoevsky Bakhtin के लेखक हैं।
+
+N: 6
+T: Bakhtin और उनके उदाहरण
+Q: Bakhtin जिन लेखकों या रचनाओं को पढ़ते हैं, उन्हें उस विचार से मिलाइए जो वे उनसे निकालते हैं।
+[table]
+EXP: polyphony के साथ Dostoevsky और grotesque body के साथ Rabelais उनकी दो किताबों के विषय हैं, और दोनों सिर्फ़ option a में हैं। adventure-time, जिसमें बरस बीतते हैं पर कोई बूढ़ा नहीं होता, chronotope वाले निबंध में Greek romance का वर्णन है। "Discourse in the Novel" में *Little Dorrit* यह दिखाती है कि एक ही वाक्य में दो आवाज़ें कैसे रहती हैं।
+
+N: 7
+T: Wimsatt और Beardsley, सबूत
+Q: assertion और reason पढ़िए।
+Assertion (A): Wimsatt और Beardsley के अनुसार आलोचक कविता के किसी शब्द को समझाने के लिए शब्दकोश का इस्तेमाल कर सकता है।
+Reason (R): वे मानते हैं कि जो चीज़ सबकी साझा भाषा की है, वह कविता के अर्थ के लिए internal evidence गिनी जाती है।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: "The Intentional Fallacy" में internal evidence सार्वजनिक होता है: वह शब्दों, व्याकरण और भाषा की आम जानकारी से मिलता है। External evidence निजी होता है, जैसे चिट्ठियाँ और सुनी-सुनाई बातें। यह सोचने का मन होता है कि पन्ने के बाहर की हर चीज़ मना है, और इसलिए A ग़लत लगता है।
+
+N: 8
+T: Propp, spheres of action
+Q: इनमें से कौन Propp की *Morphology of the Folktale* के सात spheres of action में शामिल नहीं है?
+EXP: सात हैं villain, donor, helper, princess और उसका पिता, dispatcher, hero और false hero। Propp यह देखते हैं कि कथा के लोग क्या करते हैं, यह नहीं कि कथा कौन सुनाता है, इसलिए narrator की जगह नहीं है। Dispatcher, जो नायक को भेजता है, वह है जिसे लोग भूल जाते हैं।
+
+N: 9
+T: Chicago School
+Q: Chicago critics के बारे में कौन से statements सही हैं?
+A. वे आलोचना के तरीक़ों में pluralism के पक्ष में थे।
+B. Aristotle की तरह उन्होंने plot को diction से ऊँची जगह दी।
+C. वे मानते थे कि irony हर अच्छी कविता का नियम है।
+D. Wayne C. Booth ने fiction के अध्ययन में उनका काम आगे बढ़ाया।
+EXP: C Cleanth Brooks का मत है, और R. S. Crane ने उस पर हमला किया क्योंकि एक शब्द हर कविता को नहीं समझा सकता। C हटते ही सिर्फ़ option d बचता है। *The Rhetoric of Fiction* (1961) के लेखक Booth ने Chicago में ही पढ़ाई की थी।
+
+N: 10
+T: आलोचना की किताबें, क्रम
+Q: इन किताबों को पहले प्रकाशन के क्रम में रखिए।
+[list]
+EXP: तारीख़ें हैं Propp 1928, Burke 1941, Trilling 1950 और Abrams 1953। Propp का अंग्रेज़ी अनुवाद 1958 में ही आया, इसलिए उन्हें बाद में रखने का मन होता है, पर रूसी किताब उससे तीस साल पुरानी है।
+
+N: 11
+T: Prague School, foregrounding
+Q: काव्य-भाषा के बारे में Mukařovský के विचार में foregrounding का उलटा क्या है?
+EXP: भाषा तब automatised होती है जब हम उसे आदत से बोलते हैं और उस पर ध्यान नहीं देते; foregrounding इस आदत को तोड़ता है। Defamiliarisation foregrounding का नज़दीकी रिश्तेदार है, उलटा नहीं। Literariness Jakobson का शब्द है और polyphony Bakhtin का।
+
+N: 12
+T: Winters, imitative form
+Q: एक आलोचक इस विश्वास को fallacy कहते हैं कि बिखरी हुई दुनिया पर लिखी कविता का form भी बिखरा होना चाहिए। "fallacy of imitative form" किसका term है?
+EXP: Winters चाहते थे कि कविता अपने अनुभव को विवेक से जाँचे और क़ाबू में रखे, इसलिए ढीले विषय के लिए ढीला form उनके लिए हार मान लेना था। *fallacy* शब्द Wimsatt की ओर खींचता है, पर Beardsley के साथ लिखी उनकी दो fallacies intentional और affective हैं।

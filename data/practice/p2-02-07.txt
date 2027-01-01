@@ -1,0 +1,156 @@
+# id: pr-p2-02-07
+# title: Practice: Gray to Blake: before the Romantics
+# paper: 2
+# lesson: p2-02-07
+
+N: 1
+U: 2
+T: Eighteenth-century lines
+Q: Match each line with its poet.
+| A. "Procrastination is the thief of time" | I. George Crabbe |
+| B. "God made the country, and man made the town" | II. Edward Young |
+| C. "As Truth will paint it, and as Bards will not" | III. Robert Burns |
+| D. "The best laid schemes o' mice an' men" | IV. William Cowper |
+a) A-IV, B-II, C-I, D-III
+b) A-II, B-I, C-IV, D-III
+c) A-II, B-IV, C-I, D-III
+d) A-I, B-IV, C-II, D-III
+ANS: c
+EXP: The Scots spelling gives D to Burns, but every option has that, so go on. A line on wasted time suits the *Night Thoughts*, and the country walks of *The Task* give B to Cowper. Option b tempts because Crabbe also writes of the country, but he would never praise it, and "as Bards will not" is his attack on sweet village poems.
+
+N: 2
+U: 2
+T: Eighteenth-century poems, order
+Q: Arrange these works in the order of their first publication.
+A. Percy's *Reliques of Ancient English Poetry*
+B. Young's *Night Thoughts*
+C. Cowper's *The Task*
+D. Gray's "Elegy Written in a Country Churchyard"
+E. Thomson's *Winter*
+a) E, B, D, A, C
+b) E, D, B, A, C
+c) B, E, D, C, A
+d) E, B, A, D, C
+ANS: a
+EXP: The dates are 1726, 1742 (the first Nights), 1751, 1765 and 1785. Option b is the trap: Gray's poem is often called the first great graveyard poem, but Young's *Night Thoughts* and Blair's *The Grave* came before it. Percy's collection of 1765 stands in the middle of the ballad revival, well after Gray.
+
+N: 3
+U: 2
+T: Gray, Ode on a Favourite Cat
+Q: Gray's "Ode on the Death of a Favourite Cat, Drowned in a Tub of Gold Fishes" was written about a cat that belonged to
+a) Samuel Johnson
+b) Christopher Smart
+c) William Cowper
+d) Horace Walpole
+ANS: d
+EXP: Selima was the cat of Horace Walpole, Gray's friend since their days at Eton. Smart tempts because of his famous lines on his cat Jeoffry in *Jubilate Agno*, and Johnson had a cat called Hodge, but neither animal drowned in a poem by Gray. Cowper's pets were hares.
+
+N: 4
+U: 2
+T: Macpherson, Percy, Chatterton
+Q: Which statements are correct?
+A. Macpherson presented *Fingal* as a translation from the Gaelic poet Ossian.
+B. Chatterton claimed that his medieval poems were the work of Thomas Rowley.
+C. Percy's *Reliques* was printed after the death of Chatterton.
+D. Samuel Johnson publicly defended the Ossian poems as genuine.
+a) A, B and C only
+b) A and B only
+c) B and D only
+d) A, C and D only
+ANS: b
+EXP: C is false, since Percy published in 1765 and Chatterton died in 1770. D turns the facts round: Johnson was the best-known doubter of Ossian. Removing C takes away a and d, and removing D takes away c.
+
+N: 5
+U: 2
+T: Blake, The Tyger
+Q: In "The Tyger", what does the question "Did he who made the Lamb make thee?" mainly express?
+a) The belief that the tiger was made by the Devil and not by God
+b) The wish that the lamb could be as strong as the tiger
+c) The regret that the speaker has lost his faith in God
+d) The puzzle that one maker could create both gentleness and terror
+ANS: d
+EXP: The line joins the two books, since the lamb is the creature of *Songs of Innocence*. It asks and does not answer, so the point is wonder at a maker of contraries. Option a gives a firm answer that the poem never gives, and c speaks of a loss of faith for which there is no word in the text.
+
+N: 6
+U: 2
+T: Blake, the Zoas
+Q: Match the figures of Blake's mythology with what they stand for.
+| A. Urizen | I. Passion |
+| B. Los | II. The body and its senses |
+| C. Luvah | III. Reason and law |
+| D. Tharmas | IV. Imagination |
+a) A-III, B-I, C-IV, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-III, C-I, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: b
+EXP: Say "Urizen" aloud and you hear "your reason", so A-III and c goes. Los is the smith and poet, the form of Urthona on earth, so B-IV and a goes. Luvah suggests "lover", which settles C-I against d.
+
+N: 7
+U: 2
+T: Burns, poems
+Q: Which statement about Robert Burns is NOT correct?
+a) His first book was printed at Kilmarnock in 1786.
+b) "Holy Willie's Prayer" is a sincere hymn by a village saint.
+c) In "To a Louse" the insect walks on a lady's bonnet in church.
+d) The Burns stanza has six lines, two of them short.
+ANS: b
+EXP: Willie thanks God for choosing him and confesses his own sins without noticing it, so the poem is a satire on a hypocrite. The title sounds pious, which is the trap. The other three statements are true, and d describes the stanza aaabab with short fourth and sixth lines.
+
+N: 8
+U: 2
+T: Cowper, The Task
+Q: How did William Cowper come to write *The Task*?
+a) Lady Austen set him the sofa as a subject
+b) John Newton asked him for a hymn on hard work
+c) A bookseller paid him to answer Goldsmith
+d) He wished to translate a poem by Horace on country life
+ANS: a
+EXP: The "task" in the title is the one his friend Lady Austen gave him, to write blank verse on a sofa, and the first book is called "The Sofa". Option b tempts because Newton was his partner in the *Olney Hymns*, but that book belongs to 1779 and has nothing to do with this poem.
+
+N: 9
+U: 2
+T: Gray, The Bard
+Q: Assertion (A): In Gray's "The Bard" a Welsh poet curses King Edward I.
+Reason (R): The poem is based on the tradition that Edward I had the Welsh bards put to death.
+a) (A) is true, but (R) is false
+b) (A) is false, but (R) is true
+c) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+d) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+ANS: c
+EXP: The last bard calls down ruin on the king because his fellow poets have been killed, so R is exactly the reason for the curse. Historians doubt the story, and that may make you choose a, but R speaks only of a tradition on which the poem is based, and that is right.
+
+N: 10
+U: 2
+T: Blake, titles in both books
+Q: Which title appears both in *Songs of Innocence* and in *Songs of Experience*?
+a) "The Garden of Love"
+b) "The Divine Image"
+c) "The Chimney Sweeper"
+d) "A Poison Tree"
+ANS: c
+EXP: The first sweeper dreams of an angel, and the second says that his parents have gone to church while he works in the snow. "Holy Thursday" and "Nurse's Song" are in both books too. Option b tempts because "The Divine Image" has a contrary, but that poem is called "The Human Abstract".
+
+N: 11
+U: 2
+T: Duck and Collier
+Q: Mary Collier's "The Woman's Labour" (1739) was written as a reply to
+a) Hannah More's "Slavery, a Poem"
+b) Stephen Duck's "The Thresher's Labour"
+c) Goldsmith's *The Deserted Village*
+d) Crabbe's *The Village*
+ANS: b
+EXP: Duck, a farm worker, had mocked the women in the hayfield, and Collier, a washerwoman, answered that women work in the fields and then again at home. The date settles it as well: More wrote in 1788, Goldsmith in 1770 and Crabbe in 1783, all after her.
+
+N: 12
+U: 2
+T: Goldsmith and Crabbe
+Q: Consider these statements.
+Statement I: Crabbe's *The Village* shows country life as a happy state that luxury has destroyed.
+Statement II: Both *The Deserted Village* and *The Village* are written in heroic couplets.
+a) Statement I is false but Statement II is true
+b) Both statements are true
+c) Statement I is true but Statement II is false
+d) Both statements are false
+ANS: a
+EXP: Statement I describes Goldsmith's poem. Crabbe says that the happy village was an invention of poets and that the life of the poor was always hard. He answers Goldsmith in Goldsmith's own metre, the rhymed iambic pentameter, so Statement II is right.

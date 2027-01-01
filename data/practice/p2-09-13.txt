@@ -1,0 +1,157 @@
+# id: pr-p2-09-13
+# title: Practice: Dalit, tribal and indigenous studies
+# paper: 2
+# lesson: p2-09-13
+
+N: 1
+U: 9
+T: Ambedkar, Castes in India
+Q: In his early paper "Castes in India", read at Columbia University in 1916, which practice does B. R. Ambedkar take as the essence of caste?
+a) Eating apart
+b) Marriage within the group
+c) Inherited occupation
+d) Untouchability
+ANS: b
+EXP: Ambedkar argues that endogamy, marriage only inside the group, turns a class into a closed caste. Inherited occupation is the popular explanation and therefore tempting. But work can be passed on in many societies that have no caste; it is the closed door of marriage that makes one.
+
+N: 2
+U: 9
+T: Dalit studies, works and authors
+Q: Match the works with their authors or editors.
+| A. *Golpitha* | I. Arjun Dangle |
+| B. *Poisoned Bread* | II. Sharmila Rege |
+| C. *Writing Caste/Writing Gender* | III. Kancha Ilaiah |
+| D. *Why I Am Not a Hindu* | IV. Namdeo Dhasal |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-III, D-II
+c) A-II, B-I, C-IV, D-III
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Dhasal's *Golpitha* (1972) is poetry and Dangle's *Poisoned Bread* (1992) an anthology. Both men were Dalit Panthers, and option a exchanges them. Rege writes on Dalit women's testimonies and Ilaiah on the Bahujan culture of labour, which b turns round.
+
+N: 3
+U: 9
+T: Writing against caste, chronology
+Q: Arrange these works in the order of their first publication.
+A. *Annihilation of Caste*
+B. *Joothan*
+C. *Gulamgiri*
+D. *Akkarmashi*
+E. *Golpitha*
+a) C, A, E, D, B
+b) A, C, E, B, D
+c) C, A, D, E, B
+d) A, C, D, E, B
+ANS: a
+EXP: Phule's *Gulamgiri* is from 1873, Ambedkar's book from 1936, Dhasal's poems from 1972, Limbale's life story from 1984 and Valmiki's from 1997. Options b and d begin with Ambedkar and forget Phule. Between a and c remember that the Panther poetry came first and the Marathi life stories of the 1980s after it.
+
+N: 4
+U: 9
+T: Gopal Guru, Dalit women
+Q: Read the assertion and the reason.
+Assertion (A): Gopal Guru holds that Dalit women have good grounds to organise and speak separately.
+Reason (R): According to him they face both the silence of upper-caste feminism on caste and the rule of men inside the Dalit community.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: In "Dalit Women Talk Differently" (1995) Guru gives one external and one internal cause, and R names them both. Because he is a Dalit man and a supporter of the movement, a reader may doubt that he criticises its men. He does, and so c is wrong.
+
+N: 5
+U: 9
+T: Sharmila Rege, standpoint
+Q: Which of these statements fit Sharmila Rege's essay of 1998 and her book of 2006?
+A. Only a woman who is born a Dalit can ever think from a Dalit feminist standpoint.
+B. To celebrate "difference" alone may leave every group in its own corner.
+C. The life stories of Dalit women can be read as testimonios, that is, as knowledge.
+D. Caste is a question for the Dalit movement and not for feminism.
+a) A and B only
+b) A, C and D only
+c) B and C only
+d) B, C and D only
+ANS: c
+EXP: Rege turns from difference to standpoint (B) and reads the Marathi life stories as testimony (C). D is the very blindness that she attacks. A tempts because standpoint sounds like birth, but she says that non-Dalit feminists can learn to think from this place.
+
+N: 6
+U: 9
+T: Kancha Ilaiah
+Q: Which statement about Kancha Ilaiah's *Why I Am Not a Hindu* is NOT correct?
+a) Its title plays on the title of a book by Bertrand Russell
+b) It sets a culture of productive labour against Brahminical culture
+c) It is the autobiography of a Mahar who joined the Dalit Panthers
+d) Its subtitle calls it a Sudra critique
+ANS: c
+EXP: Ilaiah comes from a shepherd caste of Telangana and writes for the *Dalitbahujan*, the Dalits and the lower castes together. The book uses memories of childhood, which makes c look possible, but it is a political argument. The Mahars and the Panthers belong to Maharashtra.
+
+N: 7
+U: 9
+T: Swanubhuti and sahanubhuti
+Q: A Hindi critic writes: "The famous novelist loved the poor, but he saw the dead buffalo from the road. We carried it." On which idea does this judgement rest?
+a) *Rasa*
+b) *Swanubhuti*
+c) *Sahanubhuti*
+d) *Dhvani*
+ANS: b
+EXP: The critic places lived experience (*swanubhuti*) above sympathy from outside. *Sahanubhuti* is the word for what the novelist had, so it is present in the sentence, but the standard by which he is judged is the other one. *Rasa* and *dhvani* are terms of Sanskrit poetics.
+
+N: 8
+U: 9
+T: Tribal writers in English
+Q: Match the authors with their works.
+| A. Easterine Kire | I. *These Hills Called Home* |
+| B. Temsula Ao | II. *The Black Hill* |
+| C. Mamang Dai | III. *The Mysterious Ailment of Rupi Baskey* |
+| D. Hansda Sowvendra Shekhar | IV. *When the River Sleeps* |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: Baskey is a Santhal surname, so Shekhar is clear, but every option has him and the work lies with the other three. Kire and Ao are both Naga writers, and option a exchanges them: Ao wrote the stories "from a war zone", Kire the novel of a hunter's quest. *The Black Hill* is set in Mamang Dai's Arunachal Pradesh.
+
+N: 9
+U: 9
+T: Mahasweta Devi, Aranyer Adhikar
+Q: Mahasweta Devi's Bengali novel *Aranyer Adhikar* ("Right to the Forest") is about
+a) the Chipko movement in the Himalaya
+b) the Naxalite rising of 1967
+c) the Santhal rebel Dopdi Mejhen
+d) Birsa Munda and his rebellion
+ANS: d
+EXP: The novel of 1977 follows Birsa Munda and the *Ulgulan* of 1899-1900. Dopdi Mejhen is also hers, but she belongs to the short story "Draupadi", and the Naxalite years are behind *Mother of 1084*. The word "forest" makes Chipko attractive.
+
+N: 10
+U: 9
+T: Linda Tuhiwai Smith
+Q: Which book argues that "research" has been one of the dirtiest words for colonised peoples, and asks who owns a study and whom it helps?
+a) *Decolonizing Methodologies*
+b) *Manifest Manners*
+c) *Painted Words*
+d) *The Cracked Mirror*
+ANS: a
+EXP: Linda Tuhiwai Smith, a Maori scholar, published it in 1999. *The Cracked Mirror* by Guru and Sarukkai is close, since it asks who may theorise whose experience, but its field is caste and Indian social science. *Manifest Manners* is Vizenor, and *Painted Words* is Devy's anthology.
+
+N: 11
+U: 9
+T: Vizenor, survivance
+Q: Gerald Vizenor uses the word *survivance* to say that Native American stories are
+a) records of a culture that has died out
+b) translations of oral myths into standard English
+c) proofs that the tribes have joined the mainstream
+d) an active presence that refuses the role of victim
+ANS: d
+EXP: The word brings survival and resistance together. To tell the stories, often with a trickster's humour, is to be present here and now. Option a is the picture of the "vanishing Indian" that Vizenor fights, and c mistakes survival for assimilation.
+
+N: 12
+U: 9
+T: Bama, Karukku and Sangati
+Q: Consider these two statements on Bama.
+Statement I: The title *Karukku* refers to palmyra leaves with teeth on both edges.
+Statement II: In *Karukku* the convent is the one place where the narrator finds that caste has disappeared.
+a) Both statements are true
+b) Both statements are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: c
+EXP: The leaf that cuts on both sides is the image of the book, so I is true. Bama entered a convent to serve poor children, found caste and comfort there, and left it, so II is the reverse of her story. A reader who knows only that she was a nun may choose a.

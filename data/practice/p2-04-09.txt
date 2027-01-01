@@ -1,0 +1,150 @@
+# id: pr-p2-04-09
+# title: Practice: Unseen prose: how to work a passage
+# paper: 2
+# lesson: p2-04-09
+
+P: "Is not a Patron, my Lord, one who looks with unconcern on a man struggling for life in the water, and, when he has reached ground, encumbers him with help? The notice which you have been pleased to take of my labours, had it been early, had been kind; but it has been delayed till I am indifferent, and cannot enjoy it; till I am solitary, and cannot impart it; till I am known, and do not want it. I hope it is no very cynical asperity not to confess obligations where no benefit has been received, or to be unwilling that the Public should consider me as owing that to a Patron, which Providence has enabled me to do for myself."
+(Samuel Johnson, letter to Lord Chesterfield, 1755)
+
+N: 1
+U: 4
+T: Johnson's letter, image
+Q: In the image of the opening sentence, "the man who has reached ground" stands for
+a) a writer whose work is finished without support
+b) a patron who has lost his money
+c) a reader who has understood the book
+d) a friend who saves the writer
+ANS: a
+EXP: Write the pair in the margin: the struggle in the water is the long work, and the ground is its completion. The patron is the one who only looks on, so b and d give the image to the wrong person, and readers do not enter it at all.
+
+N: 2
+U: 4
+T: Johnson's letter, word in context
+Q: In "till I am known, and do not want it", the word *want* means
+a) ask for
+b) deserve
+c) need
+d) remember
+ANS: c
+EXP: The older sense of *want* is to lack or need: Johnson is known now, so the notice has no use for him. Options a and b come close to the modern sense of wishing or being worthy, but the clause before it gives the reason, "I am known", and that is a reason for not needing help.
+
+N: 3
+U: 4
+T: Johnson's letter, grammar and sense
+Q: "Had it been early, had been kind" tells the reader that the notice was in fact
+a) early but unkind
+b) late, and so no kindness
+c) early and kind
+d) late but still welcome
+ANS: b
+EXP: "Had it been early" means "if it had been early", an old way to form a condition that was not fulfilled. So the notice was not early, and the kindness did not follow. Option d is ruled out by "cannot enjoy it" and "do not want it".
+
+N: 4
+U: 4
+T: Johnson's letter, tone
+Q: Which pair best describes the tone of the extract?
+a) Grateful and humble
+b) Nostalgic and tender
+c) Playful and careless
+d) Polite in form and cutting in sense
+ANS: d
+EXP: The manners are perfect ("my Lord", "you have been pleased to"), but the definition of a patron is an insult and the last sentence refuses all thanks. Option a takes the polite form for the meaning. Nothing is playful: the three clauses with "till" are weighed with great care.
+
+P: We speak of a faithful translation as we speak of a faithful dog, and mean much the same: that it follows at heel and does not answer back. Yet the translator who follows every word arrives, often enough, at a sentence that nobody has ever spoken. The words have come across and the voice has been left on the other shore. No doubt freedom has its own dangers. There are translators who cross the river so lightly that they forget to bring the book. But of the two I would sooner travel with the second sort, for a live stranger is better company than a correct corpse. What a reader needs is not the same words, but the same need to go on reading.
+(Passage written for this site)
+
+N: 5
+U: 4
+T: Translation passage, main claim
+Q: The main claim of the passage is that a good translation
+a) keeps the order of the words of the original
+b) leaves out whatever is difficult
+c) keeps the life of the original, even at some cost in exactness
+d) should be read beside the original
+ANS: c
+EXP: The turn "But of the two I would sooner travel with the second sort" and the last sentence carry the claim: life before word-for-word exactness. Option b describes the danger that the writer admits, not the thing he praises. Option a is the faithful dog of the first line.
+
+N: 6
+U: 4
+T: Translation passage, concession
+Q: What is the work of the two sentences that begin "No doubt freedom has its own dangers"?
+a) They give the writer's final conclusion.
+b) They admit something to the other side before the writer returns to the main point.
+c) They give an example of a faithful translation.
+d) They define the word *freedom*.
+ANS: b
+EXP: "No doubt" announces a concession and "But" two sentences later announces the return. Option a is the usual slip: a concession is what the writer grants, not what the writer concludes. The translators who forget the book are an example of too much freedom, not of faithfulness.
+
+N: 7
+U: 4
+T: Translation passage, image
+Q: In the passage "a correct corpse" stands for
+a) a translation that is exact but without life
+b) an author who died long ago
+c) a book that nobody has translated
+d) a free translation full of errors
+ANS: a
+EXP: *Correct* points to the translator who follows every word, and *corpse* to the lost voice. So it is the exact, lifeless version. Option d describes the "live stranger", the other half of the comparison.
+
+N: 8
+U: 4
+T: Translation passage, statements
+Q: Which statements agree with the passage?
+A. The comparison with a dog is meant as praise of faithful translation.
+B. A word-for-word version may sound like no real speech.
+C. Free translators never lose anything of the book.
+D. The writer would choose the free translator if there were only the two sorts.
+a) A and B only
+b) A and C only
+c) C and D only
+d) B and D only
+ANS: d
+EXP: B restates "a sentence that nobody has ever spoken", and D restates "of the two I would sooner travel with the second sort". A misses the mockery in "does not answer back". C has the strong word *never*, and the passage says that some of them forget to bring the book.
+
+P: My grandfather kept a diary for forty years and wrote nothing in it. I do not mean that the pages were blank. They hold the price of wheat, the height of the river, the names of guests and the hours of trains. On the day my father was born he noted rain, and a boy. I read this at twenty and thought him a cold man. I read it again at fifty, with children of my own, and saw that on that one day the handwriting climbs the page like a man running upstairs. A diary does not always know what it is telling us. We go to it for the heart and it offers us the weather; and then, if we are patient, we find that the weather was the heart all along.
+(Passage written for this site)
+
+N: 9
+U: 4
+T: Diary passage, paradox
+Q: "Wrote nothing in it" means that the grandfather
+a) left the pages empty
+b) destroyed what he had written
+c) never recorded his feelings openly
+d) wrote only about himself
+ANS: c
+EXP: The next sentence denies option a in so many words, and the list of prices, trains and guests shows that he wrote of outward things only. So "nothing" means nothing about his inner life. Option d is the reverse, for he himself is missing from the record.
+
+N: 10
+U: 4
+T: Diary passage, evidence
+Q: What changes the writer's opinion of the grandfather?
+a) The shape of the handwriting on one page
+b) A confession found at the end of the diary
+c) The opinion of the writer's father
+d) The long list of guests
+ANS: a
+EXP: At fifty the writer sees that on the day of the birth "the handwriting climbs the page like a man running upstairs". No confession is mentioned, and that is the point: the words stay cold and only the hand betrays the joy. The guests belong to the dry entries.
+
+N: 11
+U: 4
+T: Diary passage, kind of writing
+Q: The passage is best described as
+a) expository, since it explains how to keep a diary
+b) polemical, since it attacks a rival view of diaries
+c) scientific, since it records prices and heights
+d) reflective, since it draws a general thought from a private memory
+ANS: d
+EXP: A memory comes first and a thought about all diaries grows out of it. That is the movement of reflective prose. Option c confuses the entries that are described with the passage that describes them, and nobody is told how to keep a diary or attacked for a view.
+
+N: 12
+U: 4
+T: Diary passage, assertion and reason
+Q: Assertion (A): At twenty the writer misjudged the grandfather.
+Reason (R): The diary recorded the birth of a son in a few plain words.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: The entry is "rain, and a boy". The writer read these bare words and "thought him a cold man", a view that the second reading corrects, so A is true because of R. Option b tempts those who test only the truth of each line and do not ask why the young reader went wrong.

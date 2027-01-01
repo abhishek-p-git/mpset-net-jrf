@@ -94,7 +94,7 @@ b) B, C, E, D, A
 c) D, A, E, C, B
 d) A, E, C, B, D
 ANS: c
-EXP: A learner first sees what the task asks for, then sets a goal, plans, carries out the plan, and finally checks and adjusts. You cannot set a goal for a task that you have not understood, so D comes before A, and only options b and c allow that.
+EXP: A learner first sees what the task asks for, then sets a goal, plans, carries out the plan, and finally checks and adjusts. You cannot set a goal for a task that you have not understood, so D comes before A, and option d goes at once. Option a plans (E) and option b checks (B) before the task is even understood, so only c is left.
 
 N: 7
 U: 1

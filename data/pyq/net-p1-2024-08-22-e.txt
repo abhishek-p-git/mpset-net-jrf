@@ -530,7 +530,7 @@ b) C, E, A, D, B
 c) B, A, D, E, C
 d) A, E, B, C, D
 ANS: c
-EXP: The vulnerability assessment of Indian states supported by the Department of Science and Technology put Jharkhand at the top and Maharashtra at the bottom. Those two ends are enough: only option c starts with B and ends with C. Option b is the same list upside down.
+EXP: The vulnerability assessment of Indian states supported by the Department of Science and Technology put Jharkhand at the top and Maharashtra at the bottom. Those two ends are enough: only option c starts with B and ends with C. Option b turns the two ends round.
 
 N: 39
 U: 9

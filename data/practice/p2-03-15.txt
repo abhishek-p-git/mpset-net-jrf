@@ -1,0 +1,163 @@
+# id: pr-p2-03-15
+# title: Practice: Canada, Australia, South Asia and world fiction
+# paper: 2
+# lesson: p2-03-15
+
+N: 1
+U: 3
+T: World novels, chronology
+Q: Arrange these works in order of first publication.
+A. *The Trial*
+B. *One Hundred Years of Solitude*
+C. *Death in Venice*
+D. *The Tin Drum*
+E. *The Stranger*
+a) A, C, E, D, B
+b) C, E, A, D, B
+c) C, A, E, D, B
+d) C, A, E, B, D
+ANS: c
+EXP: The years are 1912, 1925, 1942, 1959 and 1967. Mann's story came out before the First World War and so goes first, which removes a. Kafka died in 1924 and *The Trial* was printed a year later, long before Camus, which removes b. Option d changes the places of Grass and García Márquez.
+
+N: 2
+U: 3
+T: Canadian and Australian novels, characters
+Q: Match the characters with the novels.
+| A. Hagar Shipley | I. *The English Patient* |
+| B. Hana | II. *Voss* |
+| C. Laura Trevelyan | III. *The Handmaid's Tale* |
+| D. Offred | IV. *The Stone Angel* |
+a) A-IV, B-I, C-II, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-IV, C-II, D-III
+ANS: a
+EXP: Hagar is the old woman of Laurence's Manawaka, so A-IV leaves a and b. They differ in Hana and Laura. Hana is the Canadian nurse in the Italian villa, and Laura stays in Sydney while the explorer Voss, with whom she is joined in mind, crosses the desert.
+
+N: 3
+U: 3
+T: Hamid, The Reluctant Fundamentalist
+Q: How is the story of Mohsin Hamid's *The Reluctant Fundamentalist* told?
+a) In letters that Changez sends from New York to his family
+b) By an American journalist who interviews Changez
+c) By a third-person narrator who moves between Lahore and New York
+d) In one long speech by Changez to an American stranger in Lahore
+ANS: d
+EXP: Changez speaks without a break to a nervous American whose answers we only guess, in the manner of a dramatic monologue. Option b is the trap, because the film of 2012 makes the listener a journalist. In the novel we never learn for certain who the American is.
+
+N: 4
+U: 3
+T: Sidhwa, Ice-Candy-Man
+Q: Which of these statements about Bapsi Sidhwa's *Ice-Candy-Man* are correct?
+A. The events are seen through the eyes of a Parsi girl.
+B. It is set in Delhi during the riots of 1984.
+C. It was published in America as *Cracking India*.
+D. The Ayah is carried off by a mob during the Partition.
+a) A, B and C only
+b) A, C and D only
+c) B, C and D only
+d) A, B and D only
+ANS: b
+EXP: The place is Lahore and the time is the Partition of 1947, so B is false and the three options with B go. Lenny, the girl, is Parsi like the author, and her family stands between the fighting religions. Deepa Mehta's film of the novel is called *Earth*.
+
+N: 5
+U: 3
+T: Camus, The Stranger
+Q: Assertion (A): At his trial Meursault is judged for his conduct at his mother's funeral as much as for the killing.
+Reason (R): The prosecutor treats his failure to weep as proof that he has the heart of a criminal.
+a) Both (A) and (R) are true and (R) explains (A)
+b) Both (A) and (R) are true but (R) does not explain (A)
+c) (A) is true but (R) is false
+d) (A) is false but (R) is true
+ANS: a
+EXP: Much of the trial is about the coffee he drank and the tears he did not shed, and the prosecutor makes these facts the key to the crime. So R shows why A is so. Option b tempts because the two sentences look like two facts side by side, but the second is the cause of the first. Camus said that a man who does not weep at his mother's funeral risks being condemned to death.
+
+N: 6
+U: 3
+T: Invented places in fiction
+Q: Match the invented places with the novels.
+| A. Macondo | I. *The Pleasures of Conquest* |
+| B. Gilead | II. *The Stone Angel* |
+| C. Manawaka | III. *One Hundred Years of Solitude* |
+| D. Amnesia | IV. *The Handmaid's Tale* |
+a) A-III, B-II, C-IV, D-I
+b) A-I, B-IV, C-II, D-III
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: Macondo belongs to García Márquez, which removes b, and Gilead to Atwood, which removes a. Options c and d differ in Manawaka and Amnesia. Manawaka is Laurence's prairie town in Manitoba, and Amnesia is the tropical island of Yasmine Gooneratne.
+
+N: 7
+U: 3
+T: Eco, The Name of the Rose
+Q: In Umberto Eco's *The Name of the Rose*, which hidden book lies behind the deaths in the monastery?
+a) The lost book of Aristotle's *Poetics* on comedy
+b) A secret gospel that denies the Resurrection
+c) The journal in which Marco Polo describes China
+d) Burton's *The Anatomy of Melancholy*
+ANS: a
+EXP: The old blind monk Jorge fears that a book by Aristotle in praise of laughter will take away the fear of God, so he hides it and poisons its pages. The secret gospel is the kind of thing readers expect from a thriller among monks. Burton wrote three hundred years after the time of the story, 1327, and is linked with Borges's "The Library of Babel".
+
+N: 8
+U: 3
+T: Nobel Prize in Literature, years
+Q: Match the writers with the years of their Nobel Prize in Literature.
+| A. Alice Munro | I. 1973 |
+| B. Günter Grass | II. 1982 |
+| C. Patrick White | III. 1999 |
+| D. Gabriel García Márquez | IV. 2013 |
+a) A-IV, B-I, C-III, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-III, C-I, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: Munro's 2013 is the most recent and removes b. White in 1973 then settles it, since only c joins C-I with A-IV. Option a gives Grass the prize of 1973, which tempts because *The Tin Drum* was famous long before, but the Academy waited forty years.
+
+N: 9
+U: 3
+T: Carey, Booker Prize
+Q: For which two novels did Peter Carey win the Booker Prize?
+a) *Illywhacker* and *Jack Maggs*
+b) *Oscar and Lucinda* and *True History of the Kelly Gang*
+c) *Jack Maggs* and *True History of the Kelly Gang*
+d) *Oscar and Lucinda* and *Illywhacker*
+ANS: b
+EXP: The prizes came in 1988 and 2001. *Illywhacker* (1985) was on the shortlist but did not win, and *Jack Maggs* is the book that answers *Great Expectations*. Keep the company of double winners together: Coetzee, Carey, Mantel and Atwood.
+
+N: 10
+U: 3
+T: Russian novels, characters
+Q: Identify the correct pairs of character and novel.
+A. Levin: *Anna Karenina*
+B. Prince Myshkin: *Crime and Punishment*
+C. Bazarov: *Fathers and Sons*
+D. Svidrigailov: *Crime and Punishment*
+E. Pierre Bezukhov: *The Brothers Karamazov*
+a) A, B and D only
+b) B, C and E only
+c) A, C and D only
+d) C, D and E only
+ANS: c
+EXP: Myshkin is the good prince of *The Idiot*, which removes a and b. Pierre is the heir in Tolstoy's *War and Peace*, which removes d. Dostoevsky has two books in the list, and the exchange of Myshkin between them is the trap.
+
+N: 11
+U: 3
+T: Hamid and Shamsie
+Q: Which of these novels is NOT by Mohsin Hamid?
+a) *Burnt Shadows*
+b) *Moth Smoke*
+c) *Exit West*
+d) *How to Get Filthy Rich in Rising Asia*
+ANS: a
+EXP: *Burnt Shadows* (2009), which runs from the bomb on Nagasaki to the years after 2001, is by Kamila Shamsie. *Moth Smoke* tempts because its title has the same smoky sound, but it is Hamid's first novel, about the banker Daru in Lahore. The title in d is a novel in the form of a self-help book.
+
+N: 12
+U: 3
+T: Malouf, Remembering Babylon
+Q: A white boy, Gemmy, who has lived for years among Aboriginal people, walks into a settlement of Scottish farmers in Queensland and divides it. Which novel is this?
+a) *The Bone People*
+b) *Oscar and Lucinda*
+c) *Voss*
+d) *Remembering Babylon*
+ANS: d
+EXP: It is David Malouf's novel of 1993; the settlers cannot decide whether Gemmy is one of them. *The Bone People* also has a strange silent boy, Simon, but he is washed up on a beach in New Zealand in modern times. *Voss* goes into the desert the other way, from Sydney inland.

@@ -1,0 +1,155 @@
+# id: pr-p2-01-08
+# title: Practice: Restoration to Sheridan
+# paper: 2
+# lesson: p2-01-08
+
+N: 1
+U: 1
+T: The Rehearsal, Drawcansir
+Q: The hero Drawcansir in Buckingham's *The Rehearsal*, who kills men on both sides, is a mocking copy of which hero of Dryden?
+a) Ventidius in *All for Love*
+b) Montezuma in *The Indian Emperour*
+c) Almanzor in *The Conquest of Granada*
+d) Morat in *Aureng-Zebe*
+ANS: c
+EXP: *The Conquest of Granada* had been the great success of 1670-71, just before *The Rehearsal* (1671), and Almanzor changes sides as he likes and is never beaten. Options a and d fail on dates: *Aureng-Zebe* (1675) and *All for Love* (1677) did not exist yet.
+
+N: 2
+U: 1
+T: Restoration comedy, characters
+Q: Match the characters with the plays.
+| A. Horner | I. *The Relapse* |
+| B. Angellica Bianca | II. *The Beaux' Stratagem* |
+| C. Lord Foppington | III. *The Rover* |
+| D. Boniface | IV. *The Country Wife* |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-III, C-II, D-I
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: Horner is Wycherley's false invalid, Angellica Bianca the courtesan of Behn's Naples, Lord Foppington Vanbrugh's fop and Boniface the landlord in Farquhar. Option c changes round the last two: remember that an innkeeper belongs to Farquhar's country plays, and a lord in love with his own clothes to the London stage.
+
+N: 3
+U: 1
+T: Restoration and 18th-century plays, order
+Q: Arrange these plays in the order of their first performance.
+A. *Love for Love*
+B. *The London Merchant*
+C. *The Recruiting Officer*
+D. *The Rover*
+E. *The Rehearsal*
+a) D, E, A, C, B
+b) E, D, A, C, B
+c) E, D, C, A, B
+d) E, A, D, C, B
+ANS: b
+EXP: The dates are *The Rehearsal* 1671, *The Rover* 1677, *Love for Love* 1695, *The Recruiting Officer* 1706 and *The London Merchant* 1731. Option c puts Farquhar before Congreve, but Farquhar's best plays belong to the years after *The Way of the World*.
+
+N: 4
+U: 1
+T: Fielding and the Licensing Act
+Q: Read the two statements.
+Assertion (A): Henry Fielding's career as a busy playwright came to an end in 1737.
+Reason (R): In that year the Licensing Act made every new play pass the Lord Chamberlain and limited spoken drama to the patent theatres.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Fielding's political farces against Walpole were among the plays that the Act was meant to stop, and his small theatre lost its living by it. He studied law and then wrote novels. So the law explains the end of his stage work, and option b is too weak.
+
+N: 5
+U: 1
+T: The Way of the World, plot
+Q: Which statements about *The Way of the World* are correct?
+A. Waitwell is already married to Foible when he courts Lady Wishfort as Sir Rowland.
+B. Part of Millamant's fortune depends on her aunt's consent to her marriage.
+C. An earlier deed of trust made by Mrs Fainall defeats her husband's demand.
+D. Sir Wilfull Witwoud marries Millamant in the last act.
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: a
+EXP: Lady Wishfort would like Sir Wilfull as a husband for Millamant, which makes D tempting, but he gives her up in a friendly way and wants only to travel. Mirabell had married the servants first so that Waitwell could not really keep the old lady, and the black box holds the deed of trust.
+
+N: 6
+U: 1
+T: Otway, Venice Preserv'd
+Q: In which play does a man stab his best friend on the scaffold, to save him from a shameful execution, and then kill himself?
+a) *The Two Foscari*
+b) *Venice Preserv'd*
+c) *All for Love*
+d) *The Fair Penitent*
+ANS: b
+EXP: Jaffeir does this for Pierre, after his wife Belvidera has made him betray their plot to the Senate. *The Two Foscari* is also set in Venice, but it is Byron's play of 1821 on a doge who has to punish his own son.
+
+N: 7
+U: 1
+T: Sheridan, The Critic
+Q: Which dramatist, known for sentimental comedy, is laughed at as Sir Fretful Plagiary in Sheridan's *The Critic*?
+a) Oliver Goldsmith
+b) Richard Steele
+c) Richard Cumberland
+d) Colley Cibber
+ANS: c
+EXP: Cumberland, author of *The West Indian* (1771), was alive in 1779 and was known to be touchy about criticism. Steele and Cibber also wrote sentimental comedy, but both had died long before, and Goldsmith (died 1774) was on Sheridan's side against it.
+
+N: 8
+U: 1
+T: Eighteenth-century tragedies
+Q: Match the tragedies with their authors.
+| A. *Cato* | I. George Lillo |
+| B. *The London Merchant* | II. Joseph Addison |
+| C. *Jane Shore* | III. John Home |
+| D. *Douglas* | IV. Nicholas Rowe |
+a) A-II, B-I, C-III, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-II, B-III, C-IV, D-I
+d) A-II, B-I, C-IV, D-III
+ANS: d
+EXP: *Jane Shore* (1714) is one of Rowe's "she-tragedies", and *Douglas* (1756) is the Scottish play by the minister John Home. Option a changes these two round. *Cato* and *The London Merchant* are the easy pairs: a Roman for Addison, an apprentice for Lillo.
+
+N: 9
+U: 1
+T: Gay, The Beggar's Opera
+Q: Why is Macheath not hanged at the end of *The Beggar's Opera*?
+a) Peachum forgives him for Polly's sake
+b) The King sends a pardon on his coronation day
+c) Lucy Lockit steals the keys and he sails to America
+d) The Beggar changes the ending, because an opera must end happily
+ANS: d
+EXP: A Player complains that a hanging would make the piece a tragedy, and the Beggar, who is its author, calls for a reprieve to please the taste of the town. Option b is the ending of Brecht's *The Threepenny Opera*, where a messenger on horseback comes from the Queen. Lucy does help him to escape, but earlier in the play.
+
+N: 10
+U: 1
+T: Romantic poets on the stage
+Q: Which of these poetic dramas was acted with success in a London theatre in its author's lifetime?
+a) *The Borderers*
+b) *Empedocles on Etna*
+c) *Remorse*
+d) *Prometheus Unbound*
+ANS: c
+EXP: Coleridge's *Remorse* ran for twenty nights at Drury Lane in 1813. Wordsworth did offer *The Borderers* to Covent Garden, but it was refused. *Prometheus Unbound* and *Empedocles on Etna* are closet dramas, meant for readers.
+
+N: 11
+U: 1
+T: Farquhar and Brecht
+Q: Brecht's *Trumpets and Drums* is a new version of which English comedy?
+a) *The Beggar's Opera*
+b) *The Recruiting Officer*
+c) *The Rivals*
+d) *The Beaux' Stratagem*
+ANS: b
+EXP: The title is the clue: trumpets and drums call men into the army, and Farquhar's play of 1706 is about Captain Plume and Sergeant Kite, who recruit soldiers in Shrewsbury. Brecht did use *The Beggar's Opera* too, but for *The Threepenny Opera*.
+
+N: 12
+U: 1
+T: Goldsmith, She Stoops to Conquer
+Q: Why does Kate Hardcastle let Marlow take her for a barmaid?
+a) He is shy with ladies of his own class but easy with servants
+b) Her father has ordered her to test his honesty about money
+c) She wants to help Constance to run away with Hastings
+d) She wants to punish him for ordering her father about
+ANS: a
+EXP: Marlow could hardly look at her when they met as lady and gentleman. As a barmaid she hears him talk freely and wins him, and this is what "stoops to conquer" means. Option d tempts because he does treat Mr Hardcastle like an innkeeper, but Kate is amused by the mistake and wants the man, not revenge.

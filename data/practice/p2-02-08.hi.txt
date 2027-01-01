@@ -1,0 +1,99 @@
+N: 1
+T: Lyrical Ballads, 1798
+Q: *Lyrical Ballads* का पहला संस्करण (1798) किस कविता पर खत्म होता है?
+EXP: "Tintern Abbey" July 1798 में लिखी गई, जब किताब लगभग तैयार थी, और अंत में जोड़ दी गई। विकल्प b लुभाता है, क्योंकि वह किताब की सबसे मशहूर कविता है, पर वह शुरू में है। "Michael" 1800 में ही आई।
+
+N: 2
+T: The Ancient Mariner, कहानी
+Q: "The Rime of the Ancient Mariner" की इन घटनाओं को उस क्रम में रखिए जिसमें Mariner इन्हें सुनाता है।
+A. दो सौ नाविक गिरकर मर जाते हैं।
+B. Mariner water snakes को आशीर्वाद देता है।
+C. जहाज़ चारों ओर बर्फ़ से घिर जाता है।
+D. Life-in-Death पासे में जीत जाती है।
+E. Albatross को Mariner के गले में लटकाया जाता है।
+EXP: बर्फ़ Part I की है, गले में चिड़िया Part II का अंत है, और पासे और मौतें Part III में हैं। Part IV का आशीर्वाद चिड़िया को गिरा देता है, इसलिए E को B से काफ़ी पहले आना होगा। विकल्प c जाल है: साँपों को वह तभी आशीर्वाद दे सकता है जब मरे हुओं के बीच अकेला रह चुका हो।
+
+N: 3
+T: कविताएँ और वे किससे कही गईं
+Q: हर कविता को उस व्यक्ति से मिलाइए जिससे वह बात करती है।
+| A. "Frost at Midnight" | I. Dorothy Wordsworth |
+| B. "This Lime-Tree Bower My Prison" | II. Hartley Coleridge |
+| C. "London, 1802" | III. Charles Lamb |
+| D. "Tintern Abbey" (आखिरी हिस्सा) | IV. John Milton |
+EXP: पालने में सोता बच्चा Hartley है, इसलिए c गया। "London, 1802" Milton के नाम से ही शुरू होती है, इसलिए d गया। Lamb वही "gentle-hearted Charles" हैं जो सैर पर हैं जबकि Coleridge lime tree के नीचे बैठे हैं, और Dorothy "dear, dear Sister" हैं। विकल्प a Lamb और Dorothy को बदल देता है, क्योंकि उस सैर में Dorothy भी थीं।
+
+N: 4
+T: Lucy poems
+Q: इनमें से कौन सी कविता "Lucy poems" में नहीं गिनी जाती?
+EXP: "Lucy Gray" एक बच्ची का ballad है जो माँ को रास्ता दिखाने lantern लेकर निकलती है और बर्फ़ में खो जाती है। नाम के कारण यह समूह की सबसे पक्की कविता लगती है, जबकि b, जिसमें Lucy का नाम आता ही नहीं, सचमुच इस समूह की है।
+
+N: 5
+T: Coleridge, Dejection: An Ode
+Q: "O Lady! we receive but what we give, / And in our life alone does Nature live." यहाँ Coleridge प्रकृति के बारे में क्या कहते हैं?
+a) प्रकृति उन्हें इनाम देती है जो गरीबों के प्रति उदार हैं।
+b) काफ़ी इंतज़ार किया जाए तो प्रकृति उदास मन को हमेशा सुकून दे सकती है।
+c) प्रकृति बेरहम है और जो देती है उसे नष्ट कर देती है।
+d) प्रकृति में मिलने वाला आनंद हमारे अपने मन से आता है।
+EXP: प्रकृति से हमें वही वापस मिलता है जो हम उसके पास लाते हैं, इसलिए आनंद से खाली मन को दुनिया मरी हुई लगती है। विकल्प b "Tintern Abbey" का विश्वास है, और Coleridge यहाँ ठीक उसी पर शक करते हैं। विकल्प a "give" को पैसा देना समझ लेता है।
+
+N: 6
+T: Wordsworth की लंबी कविताएँ
+Q: इन कथनों पर विचार कीजिए।
+A. *The Excursion* Wordsworth के जीते जी छपी।
+B. *The Excursion* में Margaret और उसकी उजड़ी कुटिया की कहानी है।
+C. 1805 में पूरी हुई *The Prelude* में तेरह books हैं।
+D. *The Prelude* Robert Southey से कही गई है।
+कौन से कथन सही हैं?
+a) केवल A, B और C
+b) केवल A और D
+c) केवल B, C और D
+d) A, B, C और D
+EXP: *The Prelude* Coleridge को "Friend" कहकर उनसे बात करती है, इसलिए D गलत है और D वाला हर विकल्प गिर जाता है। जवाब वहीं तय हो जाता है। बाकी तथ्य हैं: *The Excursion* 1814 की है, Margaret उसकी पहली book में है, और 1805 में तेरह books हैं जबकि 1850 में चौदह।
+
+N: 7
+T: Coleridge, Kubla Khan
+Q: "Kubla Khan" में Abyssinian maid dulcimer बजाते हुए किसके बारे में गाती है?
+EXP: पंक्ति है "Singing of Mount Abora", और कवि चाहता है कि उसका गीत अपने भीतर फिर जगा सके। Xanadu और Alph पहले दृश्य के हैं, Kubla के बगीचे के। Porlock कविता में है ही नहीं: वह preface में आया गाँव है।
+
+N: 8
+T: Wordsworth और daffodils
+Q: Assertion (A): "I wandered lonely as a cloud" को समझने के लिए Dorothy Wordsworth की journal महत्वपूर्ण है।
+Reason (R): यह कविता 1798 में लिखी गई और *Lyrical Ballads* में छपी।
+a) A और R दोनों सही हैं, और R, A की व्याख्या करता है
+b) A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: Dorothy ने April 1802 की journal में नाचते daffodils का वर्णन किया, और उनके भाई ने बाद में उस दृश्य को कविता में लिया। कविता 1807 की *Poems, in Two Volumes* में आई, इसलिए reason गलत है। मशहूर तारीख 1798 इसलिए रखी गई है कि b पक्का लगे।
+
+N: 9
+T: Scott, कथा कविताएँ
+Q: Walter Scott की इन कथा कविताओं में से कौन सी Flodden की लड़ाई पर खत्म होती है?
+EXP: *Marmion* का उपशीर्षक है *A Tale of Flodden Field*, और उसका धोखेबाज़ नायक 1513 की उसी लड़ाई में मरता है। *The Lady of the Lake* लुभाती है, क्योंकि उसमें भी एक King James है, पर वह James V है, Flodden में मारे गए राजा का बेटा, और दृश्य Highlands का है।
+
+N: 10
+T: Lake Poets, पंक्तियाँ
+Q: पंक्तियों को कवियों से मिलाइए।
+[table]
+EXP: आधी रात का पाला Coleridge का है, और Westminster Bridge वाला sonnet Wordsworth का, जिससे c और d हट जाते हैं। अब फ़ैसला A से होगा। मशहूर जीत की बात सैनिकों के कवि Scott की लगती है, और यही b का जाल है, पर पंक्ति Southey की युद्ध विरोधी कविता "The Battle of Blenheim" की है।
+
+N: 11
+T: Wordsworth, Michael
+Q: Wordsworth की "Michael" में वह कौन सा अधूरा काम है जो बाप और बेटे के टूटे रिश्ते का प्रतीक है?
+a) कुटिया (cottage)
+b) नाव (boat)
+c) भेड़ों का बाड़ा (sheepfold)
+d) बगीचे की दीवार (garden wall)
+EXP: Luke के शहर जाने से पहले Michael उससे बाड़े का पहला पत्थर रखवाता है। Luke बिगड़ जाता है, और बूढ़ा कई दिन वहाँ जाता है, "And never lifted up a single stone"। Cottage "The Ruined Cottage" के कारण लुभाता है, पर वह Margaret की कहानी है।
+
+N: 12
+T: Christabel
+Q: Coleridge की *Christabel* के बारे में कौन से कथन सही हैं?
+A. Christabel Geraldine को उठाकर महल की दहलीज़ पार कराती है।
+B. Sir Leoline Geraldine के पिता हैं।
+C. पंक्तियाँ accents की गिनती से चलती हैं, syllables की गिनती से नहीं।
+D. कविता Geraldine की मृत्यु पर खत्म होती है।
+a) केवल A, B और D
+b) केवल A और C
+c) केवल B और C
+d) केवल A, C और D
+EXP: Sir Leoline Christabel के पिता हैं, और Geraldine केवल दावा करती है कि वह उनके पुराने दोस्त की बेटी है, इसलिए B गिरता है। कविता अधूरी है और उसका कोई अंत नहीं, इसलिए D गिरता है। चार accents की बात खुद Coleridge preface में समझाते हैं, जिससे C पक्का होता है।

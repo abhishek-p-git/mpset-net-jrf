@@ -1,0 +1,164 @@
+# id: pr-m-03
+# title: Practice: Match the list
+# paper: 2
+# lesson: m-03
+
+N: 1
+U: 1
+T: Plays and the events behind them
+Q: Match the plays in List I with the historical events in List II.
+|! List I | List II |
+| A. *Inherit the Wind* | I. The Salem witch trials of 1692 |
+| B. *The Crucible* | II. The killing of an archbishop in 1170 |
+| C. *Saint Joan* | III. The Scopes "monkey trial" of 1925 |
+| D. *Murder in the Cathedral* | IV. A trial for heresy at Rouen in 1431 |
+a) A-IV, B-I, C-III, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-I, C-IV, D-II
+d) A-I, B-III, C-IV, D-II
+ANS: c
+EXP: Miller's witch trials, B-I, stand in three options and cut only d. Becket was killed at Canterbury in 1170, so D-II, and b goes. Options a and c differ in A and C: Joan of Arc was tried at Rouen in 1431, so C-IV, which leaves the trial of a teacher of evolution for *Inherit the Wind* by Lawrence and Lee.
+
+N: 2
+U: 2
+T: Romantic and medieval stanza forms
+Q: Match the poems with their stanza forms.
+|! List I | List II |
+| A. *Troilus and Criseyde* | I. Ottava rima |
+| B. *Don Juan* | II. Spenserian stanza |
+| C. *The Eve of St. Agnes* | III. Terza rima |
+| D. "Ode to the West Wind" | IV. Rhyme royal |
+a) A-IV, B-I, C-II, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-IV, B-III, C-II, D-I
+ANS: a
+EXP: "Ode to the West Wind" in terza rima is the famous pair, but it stands in three options. Chaucer's rhyme royal, A-IV, then leaves a and b, which swap B and C. Byron took the eight-line ottava rima from the Italian comic poets, and Keats took the nine-line stanza of Spenser, so b is the trap for those who mix up the two.
+
+N: 3
+U: 3
+T: Novels and narrators
+Q: Match the novels with a narrator of each.
+|! List I | List II |
+| A. *The Good Soldier* | I. Jim Hawkins |
+| B. *Treasure Island* | II. Nelly Dean |
+| C. *Wuthering Heights* | III. Nick Carraway |
+| D. *The Great Gatsby* | IV. John Dowell |
+a) A-III, B-I, C-II, D-IV
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Carraway and Gatsby give D-III and leave b and d. These two swap B and C, and the housekeeper Nelly Dean belongs to *Wuthering Heights*, so C-II. Nobody has to know that the unreliable John Dowell tells Ford Madox Ford's *The Good Soldier*; he is what is left.
+
+N: 4
+U: 4
+T: Biographers and their subjects
+Q: Match the biographers with the writers whose lives they wrote.
+|! List I | List II |
+| A. John Forster | I. Charlotte Brontë |
+| B. J. G. Lockhart | II. Thomas Carlyle |
+| C. J. A. Froude | III. Charles Dickens |
+| D. Elizabeth Gaskell | IV. Walter Scott |
+a) A-II, B-IV, C-III, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-II, C-IV, D-I
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: Gaskell's life of Charlotte Brontë is the pair everybody knows, and it stands in all four options, so it is worth nothing here. Lockhart was Scott's son-in-law, B-IV, which leaves a and b. Forster was the close friend of Dickens and Froude the much criticised biographer of Carlyle, so b; option a swaps these two.
+
+N: 5
+U: 5
+T: Ways of making new words
+Q: Match the words with the process that formed them.
+|! List I | List II |
+| A. *burgle* | I. Clipping |
+| B. *flu* | II. Blending |
+| C. *motel* | III. Conversion |
+| D. *to bottle* | IV. Back-formation |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-III, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: c
+EXP: *Motel* joins parts of *motor* and *hotel*, C-II, and only b goes. *Bottle* changes from noun to verb without any ending, D-III, so a and c are left. Both *flu* and *burgle* are shorter than the words they come from, and that is the trap: *flu* is the same noun cut down, while *burgle* is a new verb made from *burglar*.
+
+N: 6
+U: 6
+T: Indian novels and their languages
+Q: Match the novels, all known in English translation, with the language in which each was written.
+|! List I | List II |
+| A. *Chemmeen* | I. Urdu |
+| B. *Samskara* | II. Odia |
+| C. *Paraja* | III. Malayalam |
+| D. *Umrao Jan Ada* | IV. Kannada |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-III, C-II, D-I
+c) A-III, B-II, C-IV, D-I
+d) A-II, B-IV, C-III, D-I
+ANS: a
+EXP: *Umrao Jan Ada*, D-I, is in every option and decides nothing. *Samskara* by U. R. Ananthamurthy is a Kannada novel, B-IV, which leaves a and d. *Chemmeen*, a story of the fishing people of Kerala by Thakazhi, is Malayalam, and Gopinath Mohanty's *Paraja* is Odia, so a.
+
+N: 7
+U: 7
+T: Key phrases of cultural thought
+Q: Match the phrases with the thinkers who made them known.
+|! List I | List II |
+| A. "Imagined communities" | I. Guy Debord |
+| B. "The invention of tradition" | II. Donna Haraway |
+| C. "The society of the spectacle" | III. Benedict Anderson |
+| D. "A cyborg manifesto" | IV. Eric Hobsbawm and Terence Ranger |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: One partner in List II is a pair of editors, so it suits a collection of essays: *The Invention of Tradition* (1983), B-IV, and a goes. Anderson's nation as an "imagined community" gives A-III and leaves b and d, which swap Debord and Haraway. The cyborg is Haraway's. Option a tempts because both A and B are about how nations are made.
+
+N: 8
+U: 8
+T: Replies in literary quarrels
+Q: Match each reply in List I with the text it answers in List II.
+|! List I | List II |
+| A. Shelley's *A Defence of Poetry* | I. Buchanan's "The Fleshly School of Poetry" |
+| B. Sidney's *An Apology for Poetry* | II. Peacock's "The Four Ages of Poetry" |
+| C. Rossetti's "The Stealthy School of Criticism" | III. Collier's *A Short View of the Immorality and Profaneness of the English Stage* |
+| D. Congreve's *Amendments* | IV. Gosson's *The School of Abuse* |
+a) A-IV, B-II, C-I, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-II, B-IV, C-III, D-I
+d) A-II, B-III, C-I, D-IV
+ANS: b
+EXP: Peacock and Shelley, A-II, cut only a. Sidney's essay is usually read as an answer to Gosson, B-IV, which leaves b and c. Look at the titles: "Stealthy School" mocks "Fleshly School", so C-I. Congreve was a dramatist whom Collier had attacked. Option a tempts those who mix up the two defences of poetry.
+
+N: 9
+U: 9
+T: Reader-response critics, terms
+Q: Match the terms with the critics.
+|! List I | List II |
+| A. Horizon of expectations | I. Norman Holland |
+| B. Interpretive communities | II. Wolfgang Iser |
+| C. Implied reader | III. Hans Robert Jauss |
+| D. Identity theme | IV. Stanley Fish |
+a) A-III, B-IV, C-I, D-II
+b) A-II, B-IV, C-III, D-I
+c) A-III, B-IV, C-II, D-I
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: Fish's interpretive communities, B-IV, remove only d. Jauss, the historian of reception, has the horizon of expectations, A-III, and a and c are left. *The Implied Reader* (1974) is a book by Iser, so C-II. Option b swaps Jauss and Iser, the two critics of the Constance school, and that is the usual mistake.
+
+N: 10
+U: 10
+T: Words of the book historian
+Q: Match the terms with their meanings.
+|! List I | List II |
+| A. Recto | I. A book printed before 1501 |
+| B. Incunabulum | II. A manuscript written wholly in the author's own hand |
+| C. Holograph | III. The front side of a leaf |
+| D. Colophon | IV. A note at the end of a book on its printing |
+a) A-III, B-I, C-II, D-IV
+b) A-III, B-II, C-I, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-III, C-II, D-IV
+ANS: a
+EXP: Take the words apart: *holo-* is whole and *graph* writing, so C-II, and b goes. Recto is the right-hand page, the opposite of verso, so A-III; only a has both. Option c tempts those who place the colophon at the front because publishers now print their sign there; in old books the note stood at the end.

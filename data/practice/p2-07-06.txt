@@ -1,0 +1,151 @@
+# id: pr-p2-07-06
+# title: Practice: Race, nation, diaspora and India
+# paper: 2
+# lesson: p2-07-06
+
+N: 1
+U: 7
+T: Gellner, nationalism
+Q: Who argued that nationalism grows out of the needs of industrial society, which requires a mobile work force trained by a common system of schools in one standard culture?
+a) Benedict Anderson
+b) Ernest Gellner
+c) Anthony D. Smith
+d) Ernest Renan
+ANS: b
+EXP: Industry and mass education are the signs of Gellner's *Nations and Nationalism* (1983). Anderson is the tempting name, but his cause is print capitalism. Smith looks for older ethnic roots, and Renan speaks of the daily will to live together.
+
+N: 2
+U: 7
+T: Nation, books and authors
+Q: Match the book with its author or editor.
+| A. *The Invention of Tradition* | I. Homi K. Bhabha |
+| B. *Nation and Narration* | II. Partha Chatterjee |
+| C. *The Ethnic Origins of Nations* | III. Eric Hobsbawm and Terence Ranger |
+| D. *The Nation and Its Fragments* | IV. Anthony D. Smith |
+a) A-III, B-II, C-IV, D-I
+b) A-IV, B-I, C-III, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-I, B-III, C-IV, D-II
+ANS: c
+EXP: *Invention of Tradition* is Hobsbawm and Ranger, which leaves a and c. They differ in B and D: the pun on *narration* is Bhabha's, and the *fragments* (women, peasants, outcastes) are Chatterjee's.
+
+N: 3
+U: 7
+T: Chatterjee, moments of nationalism
+Q: In *Nationalist Thought and the Colonial World* Partha Chatterjee follows three moments of Indian nationalism. Which pairs are correct?
+A. Moment of departure - Bankimchandra
+B. Moment of manoeuvre - Gandhi
+C. Moment of arrival - Nehru
+D. Moment of fragments - Tagore
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: a
+EXP: Chatterjee has exactly three moments, and nationalism "arrives" when it becomes the thought of a state, with Nehru. "Fragments" belongs to the title of his later book of 1993 and is not a moment.
+
+N: 4
+U: 7
+T: Nandy, The Intimate Enemy
+Q: Why does Ashis Nandy call the enemy "intimate" in *The Intimate Enemy*?
+a) Because British officers often lived in Indian homes
+b) Because Indian princes signed private treaties with the Company
+c) Because the book is a psychological study of marriage under colonial law
+d) Because colonialism enters the mind, so that the ruled come to judge themselves by the values of the ruler
+ANS: d
+EXP: For Nandy the deepest conquest is the one that the ruled carry within, for example when they try to become as hard and manly as the ruler. Option c uses his training as a psychologist as bait, but the book is about the self under colonialism and not about marriage.
+
+N: 5
+U: 7
+T: Clifford and Gilroy
+Q: Which statement is correct?
+a) *Routes: Travel and Translation in the Late Twentieth Century* is by Paul Gilroy.
+b) The ship is the central image of James Clifford's *Writing Culture*.
+c) *Routes* is by James Clifford, while the ship is the central image of Paul Gilroy's *The Black Atlantic*.
+d) Both Clifford and Gilroy defend the idea of a pure and rooted culture.
+ANS: c
+EXP: The two men share the play on *routes* and *roots*, and the options swap their works. Gilroy's ship links Africa, America and Britain. Both attack the idea of pure roots, so d reverses them.
+
+N: 6
+U: 7
+T: Cohen, types of diaspora
+Q: In Robin Cohen's scheme of global diasporas, Indian workers sent under indenture to Mauritius and Fiji belong to which type?
+a) Labour
+b) Trade
+c) Imperial
+d) Victim
+ANS: a
+EXP: They were moved by contract to work on plantations, so Cohen uses them as his main case of a labour diaspora. "Victim" tempts because of their suffering, but he keeps it for peoples such as Jews, Africans and Armenians, driven out by catastrophe. The Chinese are his traders, the British his imperial case.
+
+N: 7
+U: 7
+T: Appadurai, scapes
+Q: A country lets foreign funds buy shares freely but stops foreign workers at the border. In Appadurai's terms this shows
+a) that ideoscape and mediascape are one and the same.
+b) a disjuncture between financescape and ethnoscape.
+c) the glocalization of the technoscape.
+d) the end of the nation in the face of print capitalism.
+ANS: b
+EXP: Money is the financescape, moving people are the ethnoscape, and *disjuncture* is his word for flows that do not run together. Glocalization is Robertson's word and describes the local shape of global things, which is not the point here.
+
+N: 8
+U: 7
+T: Phule, Gulamgiri
+Q: To whom did Jotirao Phule dedicate *Gulamgiri* (1873)?
+a) The teachers of the first girls' school in Pune
+b) The soldiers of the Mahar regiment
+c) The people of the United States who had worked to abolish slavery
+d) The leaders of the Indian National Congress
+ANS: c
+EXP: Phule set caste beside American slavery and offered the book to those who had fought against it, in the hope that his countrymen would follow them. The girls' school is a true fact of his life and a good trap. The Congress did not exist until 1885.
+
+N: 9
+U: 7
+T: Ambedkar, caste
+Q: Read the assertion and the reason.
+Assertion (A): In "Castes in India" Ambedkar regards endogamy as the key to the caste system.
+Reason (R): A group that marries only within itself can keep itself closed and separate from others.
+a) A is true, but R is false
+b) A is false, but R is true
+c) Both A and R are true, but R is not the correct explanation of A
+d) Both A and R are true, and R is the correct explanation of A
+ANS: d
+EXP: In the paper of 1916 Ambedkar looks through several marks of caste and finds that only the ban on marriage outside makes a closed unit. R states just this effect, and so it explains why he gives endogamy the first place.
+
+N: 10
+U: 7
+T: Dalit Panthers, manifesto
+Q: How did the manifesto of the Dalit Panthers (1973) use the word "Dalit"?
+a) Only for the Mahars of Maharashtra
+b) For all the exploited: Scheduled Castes and Tribes, landless labourers, poor peasants, workers and women
+c) Only for those who had become Buddhists in 1956
+d) For writers in Marathi who came from any lower caste
+ANS: b
+EXP: The Panthers joined Ambedkar's thought with ideas from the Left and so made *Dalit* a name for all who are crushed by caste and class. Options a and c describe where many of the leaders came from, not the definition that they gave.
+
+N: 11
+U: 7
+T: Rajadhyaksha, Bollywoodization
+Q: What is the main point of Ashish Rajadhyaksha's essay on the "Bollywoodization" of Indian cinema?
+a) Bollywood is a wider culture industry that should not be taken as the same thing as Hindi cinema.
+b) Hindi cinema began only when Hollywood studios opened offices in Bombay.
+c) The Hindi film is a feudal family romance that prevents private love.
+d) Hindi films should follow the realism of the Bengali art film.
+ANS: a
+EXP: He describes the 1990s, when films became one part of a trade in music, fashion, shows and websites for a world audience. Option c is a real argument, but it is M. Madhava Prasad's in *Ideology of the Hindi Film*.
+
+N: 12
+U: 7
+T: Race and culture, order of works
+Q: Arrange these works in the order of their first publication.
+A. *The Black Atlantic*
+B. *The Souls of Black Folk*
+C. *Ain't I a Woman*
+D. *The Black Jacobins*
+E. *There Ain't No Black in the Union Jack*
+a) B, D, E, C, A
+b) D, B, C, E, A
+c) B, C, D, E, A
+d) B, D, C, E, A
+ANS: d
+EXP: Du Bois 1903, C. L. R. James 1938, bell hooks 1981, Gilroy 1987 and 1993. Gilroy's two books must stand in the order *Union Jack*, *Atlantic*. The choice between a and d turns on hooks, whose first large book came six years before Gilroy's.

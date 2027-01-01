@@ -1,0 +1,87 @@
+N: 1
+T: Rueckert, ecocriticism शब्द
+Q: 1978 के एक निबंध के शीर्षक में "ecocriticism" शब्द किसने इस्तेमाल किया, जब इस आंदोलन की न कोई संस्था थी, न कोई journal?
+EXP: Rueckert का निबंध है "Literature and Ecology: An Experiment in Ecocriticism"। Glotfelty इसलिए लुभाती हैं कि मानक परिभाषा उन्हीं की है, पर उन्होंने यह शब्द बाद में उठाया और *Reader* का संपादन 1996 में किया। Meeker ने 1974 में "literary ecology" की बात की थी, और Leo Marx ने *The Machine in the Garden* लिखी।
+
+N: 2
+T: Environment के विचारक और उनके शब्द
+Q: शब्दों को विचारकों से मिलाइए।
+[table]
+EXP: Naess प्रकृति को अपने आप में मूल्य देते हैं (deep), जबकि Bookchin नुक़सान की जड़ समाज के अंदर के राज में देखते हैं (social)। Option a इन दोनों को आपस में बदल देता है, और आम चूक यही है। Nixon की slow violence समय में फैलती है, और Morton का hyperobject इतनी बड़ी चीज़ है कि पूरी दिखती नहीं; c इन दोनों को बदल देता है।
+
+N: 3
+T: Environment पर लेखन, क्रम
+Q: इन किताबों को पहले प्रकाशन के क्रम में रखिए।
+[list]
+EXP: Leopold की *Almanac* 1949 की है, Carson 1962, Shiva 1988, Glotfelty और Fromm 1996, Nixon 2011। Carson को अक्सर आधुनिक environmentalism की शुरुआत कहा जाता है, इसलिए a और c उन्हें पहले रखते हैं, पर Leopold का land ethic पुराना है। b और d के बीच यह याद रखिए कि Shiva ने *Reader* के आने से पहले लिखा।
+
+N: 4
+T: Deep ecology पर Guha
+Q: assertion और reason पढ़िए।
+Assertion (A): Ramachandra Guha चेतावनी देते हैं कि wilderness के American आदर्श को भारत में न लाया जाए।
+Reason (R): घनी आबादी वाले देश में ज़मीन को ख़ाली wilderness बनाकर अलग रखने का मतलब यह हो सकता है कि उसी से जीने वाले ग़रीब लोग वहाँ से निकाल दिए जाएँ।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: 1989 के निबंध में Guha कहते हैं कि wilderness को बचाने का विचार भारत आकर ग़रीबों के साधन अमीरों को दे देता है, और tiger reserve उनका उदाहरण है। यानी R ही A का कारण है। जो यह मानता है कि हर environmentalist को wilderness से प्यार होता है, वह A पर शक करके d चुन लेगा।
+
+N: 5
+T: Garrard, ecocriticism के tropes
+Q: Greg Garrard की handbook *Ecocriticism* इस क्षेत्र को बड़े tropes से सजाती है, हर अध्याय के लिए एक। इनमें से कौन उनमें नहीं है?
+EXP: Garrard के tropes हैं pollution, pastoral, wilderness, apocalypse, dwelling, animals और the earth। Hybridity postcolonial theory में Homi Bhabha का शब्द है। Dwelling रोज़मर्रा का शब्द है, इसलिए अजनबी लगता है, पर वह Heidegger से आता है और ecocriticism का नियमित शब्द है।
+
+N: 6
+T: Caruth, Tancred और Clorinda
+Q: एक योद्धा उस औरत को बिना पहचाने मार देता है जिससे वह प्यार करता है। बाद में वह एक पेड़ पर वार करता है, और उसकी आवाज़ आती है कि उसने उसे फिर घायल किया। Tasso की इस कहानी को traumatic repetition की तस्वीर के रूप में कौन सी theorist पढ़ती हैं?
+EXP: Caruth *Unclaimed Experience* (1996) की शुरुआत Tancred और Clorinda से करती हैं। यह कहानी Freud पहले ही *Beyond the Pleasure Principle* में ले चुके थे। जो घाव लौटता है और बोलता है, वही उनके लिए trauma की तस्वीर है। Hirsch का विषय पास का है, पर उनका postmemory उन लोगों के बच्चों के बारे में है जिन पर बीता।
+
+N: 7
+T: Memory studies, शब्द और critics
+Q: critics को उनके शब्दों से मिलाइए।
+[table]
+EXP: Collective memory का अध्ययन Halbwachs ने शुरू किया, और Nora उसके बाद *lieux de mémoire* लाए, यानी वे जगहें जहाँ याद जमा रहती है। Option a इन दोनों French विद्वानों को उलट देता है। Hirsch के "post" का अर्थ है बाद की पीढ़ी, और Rothberg की यादें बिना आपस में लड़े कई दिशाओं में जाती हैं, इसलिए b भी ग़लत है।
+
+N: 8
+T: Jakobson, अनुवाद के तीन प्रकार
+Q: एक नर्तक Tagore की एक कहानी को बिना शब्दों वाला ballet बना देता है। Roman Jakobson के 1959 के बँटवारे में यह है
+a) intralingual translation
+b) interlingual translation
+c) intersemiotic translation
+d) अनुवाद है ही नहीं, क्योंकि इसमें दूसरी भाषा नहीं है
+EXP: कहानी शब्दों की व्यवस्था से चलकर दूसरे sign system में, यानी चलते हुए शरीर में, पहुँचती है। Jakobson इसे intersemiotic translation या transmutation कहते हैं। Option d अनुवाद के रोज़मर्रा वाले अर्थ पर चलता है, और Jakobson ने उसी अर्थ को चौड़ा किया था। Intralingual एक ही भाषा के अंदर दूसरे शब्दों में कहना है।
+
+N: 9
+T: Damrosch, world literature
+Q: इनमें से कौन से statements David Damrosch की *What Is World Literature?* से मेल खाते हैं?
+A. World literature दुनिया के सारे साहित्यों का जोड़ है।
+B. World literature वह लेखन है जो अनुवाद में कुछ पाता है।
+C. World literature घूमने और पढ़े जाने का एक ढंग है।
+D. World literature महान रचनाओं की एक तय सूची (canon) है।
+EXP: Damrosch के लिए रचना तब world literature बनती है जब वह अपने घर से बाहर सचमुच घूमती है, और इस सफ़र में वह कुछ पा भी सकती है। वे न अंतहीन ढेर (A) को मानते हैं, न बंद सूची (D) को। D इसलिए लुभाता है कि पुराने कोर्स सचमुच "world literature" को महान किताबों की सूची की तरह पढ़ाते थे।
+
+N: 10
+T: Disability, social model
+Q: "Wheelchair पर बैठी औरत किसी भी दफ़्तर में काम कर सकती है। उसे बाहर रखने वाली चीज़ दरवाज़े की सीढ़ियाँ हैं।" यह बात कौन सा विचार बताती है?
+a) Disability का social model
+b) Disability का medical model
+c) Narrative prosthesis
+d) Normate
+EXP: यह बात समस्या को इमारत में, यानी समाज में, रखती है, शरीर में नहीं। यही social model है; medical model उसकी टाँगों और इलाज की बात करता। Narrative prosthesis इस बारे में है कि कहानियाँ disability का क्या इस्तेमाल करती हैं, और normate वह है जिसे normal मान लिया जाता है।
+
+N: 11
+T: Translation studies, रचनाएँ और लेखक
+Q: किताबों को उनके लेखकों से मिलाइए।
+[table]
+EXP: Steiner की *After Babel* (1975) बड़ी दार्शनिक किताब है; Bible के अनुवाद पर काम करने वाले Nida ने 1964 में अपने अध्ययन को "science" कहा। Option a 1990 के दशक की दो किताबों को आपस में बदल देता है: "siting", यानी अनुवाद को colonial इतिहास में उसकी जगह पर रखना, Niranjana का है, और वह अनुवादक जो किसी को दिखता नहीं, Venuti का।
+
+N: 12
+T: Posthumanism और transhumanism
+Q: इन दो statements पर विचार कीजिए।
+Statement I: Transhumanism technology से इंसान को बेहतर बनाने की उम्मीद करता है, और इस तरह humanist आदर्श का बड़ा हिस्सा बचाए रखता है।
+Statement II: *How We Became Posthuman* में N. Katherine Hayles इस विचार का स्वागत करती हैं कि मन बिना शरीर के शुद्ध information हो सकता है।
+a) दोनों statements सही हैं
+b) दोनों statements ग़लत हैं
+c) Statement I सही है, पर Statement II ग़लत है
+d) Statement I ग़लत है, पर Statement II सही है
+EXP: Transhumanism ज़्यादा ताक़तवर और ज़्यादा जीने वाला इंसान चाहता है, यानी पुराना नायक बीच में ही रहता है, इसलिए I सही है। Hayles यह कहानी कि "information ने अपना शरीर कैसे खोया", उस पर एतराज़ करने के लिए सुनाती हैं, क्योंकि उनका ज़ोर embodiment पर है। शीर्षक जश्न जैसा लगता है, इसीलिए a लुभाता है।

@@ -1,0 +1,159 @@
+# id: pr-p2-09-08
+# title: Practice: Postcolonial theory
+# paper: 2
+# lesson: p2-09-08
+
+N: 1
+U: 9
+T: Mbembe, necropolitics
+Q: Which concept does Achille Mbembe develop from Foucault's biopower, in order to describe a power that decides who may be exposed to death?
+a) Orature
+b) Contact zone
+c) Worlding
+d) Necropolitics
+ANS: d
+EXP: Greek *nekros* means a dead body, so the term answers *bio*, life. Mbembe's essay of 2003 takes the plantation, the colony and occupied land as its cases. *Worlding* is Spivak's word for the way in which empire writes a land as if it had been empty, and *contact zone* is Mary Louise Pratt's.
+
+N: 2
+U: 9
+T: Postcolonial terms and thinkers
+Q: Match the terms with the thinkers.
+| A. Strategic essentialism | I. Mary Louise Pratt |
+| B. Imaginative geography | II. Gayatri Spivak |
+| C. Transculturation in the contact zone | III. Kamau Brathwaite |
+| D. Nation language | IV. Edward Said |
+a) A-IV, B-II, C-I, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-II, B-IV, C-III, D-I
+ANS: b
+EXP: Strategic essentialism is Spivak's advice to act as if a group had one identity, for a limited political end. Imaginative geography is Said's line between "ours" and "theirs", which looks like a term of travel writing and so tempts one to pair it with Pratt, as in option c. Pratt's own book is *Imperial Eyes* (1992).
+
+N: 3
+U: 9
+T: Postcolonial theory, chronology
+Q: Arrange these works in order of publication.
+A. *In Theory: Classes, Nations, Literatures*
+B. *Neo-Colonialism: The Last Stage of Imperialism*
+C. *Provincializing Europe*
+D. *Decolonising the Mind*
+E. *Masks of Conquest*
+a) B, D, E, A, C
+b) D, B, E, A, C
+c) B, E, D, A, C
+d) B, D, A, E, C
+ANS: a
+EXP: Nkrumah 1965, Ngũgĩ 1986, Viswanathan 1989, Ahmad 1992, Chakrabarty 2000. Nkrumah wrote while he was president of Ghana, so his book is far earlier than the others, which removes b. Then 1986, 1989 and 1992 have to follow in that order.
+
+N: 4
+U: 9
+T: Spivak, sati
+Q: In "Can the Subaltern Speak?", with which sentence does Spivak sum up the British account of the abolition of sati?
+a) The East is a career
+b) They cannot represent themselves; they must be represented
+c) White men are saving brown women from brown men
+d) Almost the same, but not quite
+ANS: c
+EXP: The sentence shows how the ban became a proof of the empire's goodness, while the women concerned were not heard. Option b is tempting because the essay discusses representation in Marx at length, but that line is from *The Eighteenth Brumaire*. Option a is Disraeli's and d is Bhabha's.
+
+N: 5
+U: 9
+T: Bhabha, mimicry
+Q: Read the assertion and the reason.
+Assertion (A): For Homi Bhabha the mimic man both serves colonial power and disturbs it.
+Reason (R): Mimicry produces a subject who is like the coloniser and yet remains different from the coloniser.
+a) (A) is true, but (R) is false
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is false, but (R) is true
+d) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+ANS: d
+EXP: Because the copy is close, it is useful; because it is not exact, it turns into mockery and menace. R therefore gives the reason for both halves of A. Those who think of mimicry as plain imitation will call A false and choose c.
+
+N: 6
+U: 9
+T: Subaltern Studies, members and works
+Q: Match the historians with their works.
+| A. Ranajit Guha | I. *The Nation and Its Fragments* |
+| B. Partha Chatterjee | II. *Event, Metaphor, Memory* |
+| C. Shahid Amin | III. *Elementary Aspects of Peasant Insurgency in Colonial India* |
+| D. Dipesh Chakrabarty | IV. *The Climate of History in a Planetary Age* |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-II, C-I, D-IV
+d) A-II, B-I, C-III, D-IV
+ANS: b
+EXP: All options agree on D, so it gives no help. Guha, the founder, wrote on peasant revolt (1983). Chatterjee's *Fragments* (1993) divides the nation into an inner and an outer domain, and Amin's book (1995) is about Chauri Chaura, an event and its memory.
+
+N: 7
+U: 9
+T: Settler colonialism
+Q: "Invasion is a structure not an event." With which field is this statement by Patrick Wolfe associated?
+a) Négritude
+b) Subaltern Studies
+c) Settler colonial studies
+d) Commonwealth literary history
+ANS: c
+EXP: Wolfe means that where settlers came to stay, the taking of land goes on in law and custom and did not end on some date. Subaltern Studies also rewrites colonial history, but its ground is South Asia, where the British ruled without settling in large numbers.
+
+N: 8
+U: 9
+T: Fanon's books compared
+Q: Which statements about Frantz Fanon are correct?
+A. *Black Skin, White Masks* appeared before *The Wretched of the Earth*.
+B. He practised as a psychiatrist in Algeria.
+C. He was born in Senegal and later became its president.
+D. He placed his hopes for revolution in the national bourgeoisie.
+a) A and B only
+b) A, B and D only
+c) B and C only
+d) A and D only
+ANS: a
+EXP: The books are of 1952 and 1961, and he worked at the hospital of Blida in Algeria. C describes Senghor, the first president of Senegal; Fanon was from Martinique. D turns his view round: he trusted the peasants and thought the national middle class useless for the task.
+
+N: 9
+U: 9
+T: The Empire Writes Back, appropriation
+Q: A novelist writing in English leaves words of her mother tongue untranslated and lets its rhythm shape her sentences. What would the authors of *The Empire Writes Back* call this?
+a) Othering
+b) Appropriation
+c) Worlding
+d) Negritude
+ANS: b
+EXP: Appropriation is the act of taking the language of the centre and remaking it for one's own experience. Its partner *abrogation* is the refusal of a "correct" standard, and is not among the options. Othering is what the empire does to the colonised, not what the colonised writer does to English.
+
+N: 10
+U: 9
+T: Critics of postcolonial theory
+Q: Which two critics are known for attacking postcolonial theory from a materialist or Marxist position?
+A. Aijaz Ahmad
+B. Homi K. Bhabha
+C. Benita Parry
+D. Robert Kroetsch
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and C only
+ANS: d
+EXP: Ahmad's *In Theory* (1992) says that the field forgets class, and Parry says that it turns struggle into discourse. Bhabha is one of their chief targets. Kroetsch is the Canadian writer of "Unhiding the Hidden", and his name is there to confuse.
+
+N: 11
+U: 9
+T: Said, sources and epigraphs
+Q: Which statement about Edward Said's *Orientalism* is NOT correct?
+a) It distinguishes latent from manifest Orientalism
+b) It carries an epigraph from Marx
+c) It rests on a contrapuntal reading of Austen's *Mansfield Park*
+d) It owes its idea of hegemony to Gramsci
+ANS: c
+EXP: The contrapuntal reading of Austen is in *Culture and Imperialism* (1993), fifteen years later. This is the tempting slip, since the author is the same. The other three are all true of the book of 1978: its epigraphs are from Marx and Disraeli.
+
+N: 12
+U: 9
+T: Language debate in Africa
+Q: Which pair states the two sides of the African language debate correctly?
+a) Achebe holds that English can be bent to carry African experience; Ngũgĩ holds that African literature should be written in African languages
+b) Achebe holds that African literature should be written in Igbo alone; Ngũgĩ defends English as a common language
+c) Both hold that English is neutral and has no tie to culture
+d) Achebe gave up English after 1977; Ngũgĩ never wrote a novel in English
+ANS: a
+EXP: Ngũgĩ calls language a carrier of culture, and so could not accept Achebe's trust in English. Option b changes the two names round. Option d is a mixture: it was Ngũgĩ who turned to Gikuyu in the later 1970s, after several novels in English such as *Weep Not, Child*.

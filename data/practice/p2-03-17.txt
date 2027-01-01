@@ -1,0 +1,166 @@
+# id: pr-p2-03-17
+# title: Practice: How stories are told: terms of fiction
+# paper: 2
+# lesson: p2-03-17
+
+N: 1
+U: 3
+T: Free indirect style
+Q: "He shut the door behind him. So that was that. He was finished with the lot of them, absolutely finished, and tomorrow they would be sorry!" Which technique do the second and third sentences use?
+a) Interior monologue
+b) Tagged indirect thought
+c) Free indirect discourse
+d) Objective narration
+ANS: c
+EXP: The pronoun is "he" and the tense is past, so the grammar is the narrator's, but the anger and the slang are the man's own. Interior monologue would say "I am finished with them". Tagged thought would need "he thought that", and a camera could not show his feelings.
+
+N: 2
+U: 3
+T: Theorists of fiction and their terms
+Q: Match the critic with the idea.
+| A. Wayne Booth | I. Flat and round characters |
+| B. Percy Lubbock | II. Method governed by point of view; showing preferred to telling |
+| C. E. M. Forster | III. Central consciousness |
+| D. Henry James | IV. Implied author |
+a) A-IV, B-II, C-I, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-IV, B-III, C-I, D-II
+d) A-III, B-II, C-I, D-IV
+ANS: a
+EXP: Forster is the same in all four options, so go on to Booth: the implied author and the unreliable narrator are both his, and A-IV leaves a and c. Lubbock turned the practice of James into a rule about point of view, while the single mind through which we see is James's own device. Option c exchanges these two close neighbours.
+
+N: 3
+U: 3
+T: Unreliable narrator
+Q: Read both statements.
+Assertion (A): A first-person narrator may be unreliable.
+Reason (R): An unreliable narrator is by definition one who deliberately lies to the reader.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: Booth measures the narrator against the norms of the whole book, not against honesty. Stevens the butler and Huck Finn mean what they say; they see too little. So R is false, and options a and b fall with it. The word "deliberately" is the clue that the definition has been made too narrow.
+
+N: 4
+U: 3
+T: Criticism of the novel, chronology
+Q: Arrange these books in the order of their publication.
+A. *The Rhetoric of Fiction*
+B. *Aspects of the Novel*
+C. *The Rise of the Novel*
+D. *The Craft of Fiction*
+a) B, D, C, A
+b) D, B, C, A
+c) D, B, A, C
+d) B, D, A, C
+ANS: b
+EXP: Lubbock 1921, Forster 1927, Watt 1957, Booth 1961. Forster's lectures argue with Lubbock, so Lubbock must come first, which removes a and d. Watt and Booth are only four years apart; remember that Booth opens the sixties.
+
+N: 5
+U: 3
+T: Forster, flat characters
+Q: Which character does Forster use as his example of a flat character who can be expressed in one sentence?
+a) Becky Sharp
+b) Emma Bovary
+c) Elizabeth Bennet
+d) Mrs Micawber
+ANS: d
+EXP: Her sentence is "I never will desert Mr Micawber", and there she is. Becky Sharp is the trap: Forster names her too, but as a round character, who can surprise us. Dickens is for him the great case of a novelist who works with flat people.
+
+N: 6
+U: 3
+T: Kinds of roman
+Q: Match the term with its meaning.
+| A. *Roman-fleuve* | I. A novel in which real persons appear under invented names |
+| B. *Roman à clef* | II. A novel written to prove a doctrine |
+| C. *Roman à thèse* | III. The French experimental novel of the 1950s |
+| D. *Nouveau roman* | IV. A long series of novels about one family or society |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-III, C-II, D-I
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Translate the words: river, key, thesis, new. A river flows on and on, so A-IV, and a key opens the secret of who is who, so B-I. Only d has both. Option a exchanges the key and the thesis.
+
+N: 7
+U: 3
+T: Witness narrators
+Q: In which of these works is the story told mainly by a witness, and not by the central figure?
+A. *The Great Gatsby*
+B. *Jane Eyre*
+C. *Wuthering Heights*
+D. *David Copperfield*
+E. *Great Expectations*
+F. *A Study in Scarlet*
+a) A, B and F only
+b) A, C and F only
+c) B, D and E only
+d) C, D and F only
+ANS: b
+EXP: Nick watches Gatsby, Nelly Dean and Lockwood tell of Heathcliff, and Watson writes of Holmes. Jane, David and Pip tell their own lives, so B, D and E are out, and with them a, c and d. The pronoun "I" does not decide here, since all six books have it; ask whose life is being told.
+
+N: 8
+U: 3
+T: Metafiction
+Q: Which of these is the surest sign of metafiction?
+a) The narrator stops to discuss how the novel that we are reading should go on.
+b) The events of the book are impossible in real life.
+c) The story is told in letters.
+d) The narrator knows the thoughts of every character.
+ANS: a
+EXP: Metafiction draws attention to its own making. Option b describes fantasy or magic realism, which can hide its art completely; c is the epistolary form, which usually pretends to be real; d is ordinary omniscience. Tristram Shandy, who talks about his own chapters, is the old model.
+
+N: 9
+U: 3
+T: Forster, story and plot
+Q: "The queen died, no one knew why, until it was discovered that it was through grief at the death of the king." What does Forster call this?
+a) A story, because the events follow in time
+b) A plot with a mystery in it
+c) A pattern, like an hour-glass
+d) A story with a flat character
+ANS: b
+EXP: The cause is there, grief, so it is a plot; but the cause is held back, and that makes the mystery. Option a would suit "The king died and then the queen died". In the sentence above the order of time has been suspended. Pattern is another of Forster's aspects and concerns the shape of a whole book.
+
+N: 10
+U: 3
+T: Dystopian fiction, chronology
+Q: Arrange these novels in the order of their first publication.
+A. *Fahrenheit 451*
+B. *The Handmaid's Tale*
+C. *Brave New World*
+D. *A Clockwork Orange*
+E. *Nineteen Eighty-Four*
+a) C, A, E, D, B
+b) E, C, A, D, B
+c) C, E, D, A, B
+d) C, E, A, D, B
+ANS: d
+EXP: Huxley 1932, Orwell 1949, Bradbury 1953, Burgess 1962, Atwood 1985. Huxley wrote before the Second World War and Orwell after it, which removes b. Option a puts Bradbury before Orwell and option c puts Burgess before Bradbury.
+
+N: 11
+U: 3
+T: Magic realism, origin of the term
+Q: When Franz Roh used the term "magic realism" in 1925, he was writing about
+a) painting
+b) the Latin American novel
+c) the cinema
+d) folk tales
+ANS: a
+EXP: Roh was a German art critic and described the new painting that followed Expressionism. Option b is the meaning that we know today, but the novels which made it famous came decades later: *One Hundred Years of Solitude* is of 1967. The date in the question is the clue.
+
+N: 12
+U: 3
+T: Giving thought in fiction
+Q: Which of these statements are correct?
+A. Free indirect discourse normally keeps the third person.
+B. Free indirect discourse needs words such as "he thought that".
+C. Interior monologue gives the thoughts of a character directly, without a reporting narrator.
+D. The last chapter of *Ulysses* is an interior monologue.
+E. Joyce coined the term "stream of consciousness".
+a) A, B and D only
+b) B, C and E only
+c) A, C and D only
+d) C, D and E only
+ANS: c
+EXP: "Free" means free of the tag "he thought that", so B is false and a and b go. The phrase in E was William James's and was carried into criticism by May Sinclair; Joyce only used the technique, so d goes. Molly Bloom's unpunctuated chapter is the standard example for C and D.

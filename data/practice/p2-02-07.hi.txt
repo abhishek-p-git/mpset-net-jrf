@@ -1,0 +1,100 @@
+N: 1
+T: अठारहवीं सदी की पंक्तियाँ
+Q: हर पंक्ति को उसके कवि से मिलाइए।
+[table]
+EXP: Scots spelling D को Burns का बताती है, पर यह हर विकल्प में है, इसलिए आगे बढ़िए। बर्बाद होते समय पर पंक्ति *Night Thoughts* की लगती है, और *The Task* की गाँव की सैर B को Cowper का बनाती है। विकल्प b लुभाता है, क्योंकि Crabbe भी गाँव पर लिखते हैं, पर वे उसकी तारीफ़ कभी न करते, और "as Bards will not" मीठी गाँव कविताओं पर उनका हमला है।
+
+N: 2
+T: अठारहवीं सदी की कविताएँ, क्रम
+Q: इन रचनाओं को पहली बार छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1726, 1742 (पहली Nights), 1751, 1765 और 1785। विकल्प b जाल है: Gray की कविता को अक्सर पहली बड़ी graveyard कविता कह दिया जाता है, पर Young की *Night Thoughts* और Blair की *The Grave* उससे पहले आईं। Percy का 1765 का संग्रह ballad के नए शौक के बीच में है, Gray के काफ़ी बाद।
+
+N: 3
+T: Gray, Ode on a Favourite Cat
+Q: Gray की "Ode on the Death of a Favourite Cat, Drowned in a Tub of Gold Fishes" जिस बिल्ली पर लिखी गई, वह किसकी थी?
+EXP: Selima Horace Walpole की बिल्ली थी, जो Eton के दिनों से Gray के दोस्त थे। Smart लुभाते हैं, क्योंकि *Jubilate Agno* में अपनी बिल्ली Jeoffry पर उनकी पंक्तियाँ मशहूर हैं, और Johnson की भी Hodge नाम की बिल्ली थी, पर इनमें से कोई Gray की कविता में नहीं डूबी। Cowper के पालतू जानवर खरगोश थे।
+
+N: 4
+T: Macpherson, Percy, Chatterton
+Q: कौन से कथन सही हैं?
+A. Macpherson ने *Fingal* को Gaelic कवि Ossian के अनुवाद के रूप में पेश किया।
+B. Chatterton ने दावा किया कि उनकी मध्यकालीन कविताएँ Thomas Rowley की हैं।
+C. Percy की *Reliques* Chatterton की मृत्यु के बाद छपी।
+D. Samuel Johnson ने खुलकर कहा कि Ossian की कविताएँ असली हैं।
+a) केवल A, B और C
+b) केवल A और B
+c) केवल B और D
+d) केवल A, C और D
+EXP: C गलत है, क्योंकि Percy की किताब 1765 में आई और Chatterton 1770 में मरे। D बात को उलट देता है: Ossian पर शक करने वालों में Johnson सबसे मशहूर थे। C हटाने से a और d जाते हैं, और D हटाने से c।
+
+N: 5
+T: Blake, The Tyger
+Q: "The Tyger" में "Did he who made the Lamb make thee?" सवाल मुख्य रूप से क्या दिखाता है?
+a) यह विश्वास कि बाघ को God ने नहीं, शैतान ने बनाया
+b) यह इच्छा कि मेमना बाघ जितना ताकतवर हो
+c) यह दुख कि बोलने वाले का God पर भरोसा टूट गया
+d) यह हैरानी कि एक ही बनाने वाला कोमलता और डर दोनों रच सकता है
+EXP: यह पंक्ति दोनों किताबों को जोड़ती है, क्योंकि मेमना *Songs of Innocence* का जीव है। वह पूछती है और जवाब नहीं देती, यानी बात contraries बनाने वाले पर हैरानी की है। विकल्प a ऐसा पक्का जवाब देता है जो कविता कभी नहीं देती, और c जिस टूटे भरोसे की बात करता है, उसके लिए कविता में कोई शब्द नहीं।
+
+N: 6
+T: Blake, Zoas
+Q: Blake की पौराणिक कथा के पात्रों को उनके अर्थ से मिलाइए।
+| A. Urizen | I. जोश, प्रेम (passion) |
+| B. Los | II. शरीर और उसकी इंद्रियाँ |
+| C. Luvah | III. बुद्धि और कानून (reason and law) |
+| D. Tharmas | IV. कल्पना (imagination) |
+EXP: "Urizen" ज़ोर से बोलिए तो "your reason" सुनाई देता है, इसलिए A-III, और c गया। Los लोहार और कवि है, धरती पर Urthona का रूप, इसलिए B-IV, और a गया। Luvah से "lover" याद आता है, जिससे C-I तय होता है और d हट जाता है।
+
+N: 7
+T: Burns, कविताएँ
+Q: Robert Burns के बारे में कौन सा कथन सही नहीं है?
+a) उनकी पहली किताब 1786 में Kilmarnock में छपी।
+b) "Holy Willie's Prayer" गाँव के एक संत का सच्चा भजन है।
+c) "To a Louse" में जूँ church में एक महिला की टोपी पर चलती है।
+d) Burns stanza में छह पंक्तियाँ होती हैं, जिनमें दो छोटी हैं।
+EXP: Willie God को धन्यवाद देता है कि उसे चुना गया, और बिना समझे अपने ही पाप खोल देता है। यानी कविता एक पाखंडी पर व्यंग्य है। शीर्षक भक्ति वाला लगता है, और यही जाल है। बाकी तीनों कथन सही हैं, और d aaabab वाले stanza की बात करता है, जिसकी चौथी और छठी पंक्ति छोटी है।
+
+N: 8
+T: Cowper, The Task
+Q: William Cowper ने *The Task* कैसे लिखी?
+a) Lady Austen ने उन्हें विषय के रूप में sofa दिया
+b) John Newton ने उनसे मेहनत पर भजन माँगा
+c) एक bookseller ने Goldsmith का जवाब लिखने के पैसे दिए
+d) वे गाँव के जीवन पर Horace की एक कविता का अनुवाद करना चाहते थे
+EXP: शीर्षक वाला "task" वही काम है जो दोस्त Lady Austen ने दिया था, यानी sofa पर blank verse लिखना, और पहली book का नाम "The Sofa" है। विकल्प b लुभाता है, क्योंकि *Olney Hymns* में Newton उनके साथी थे, पर वह किताब 1779 की है और उसका इस कविता से कोई संबंध नहीं।
+
+N: 9
+T: Gray, The Bard
+Q: Assertion (A): Gray की "The Bard" में Wales का एक कवि राजा Edward I को शाप देता है।
+Reason (R): कविता इस परंपरागत कथा पर टिकी है कि Edward I ने Wales के bards को मरवा दिया था।
+a) A सही है, पर R गलत है
+b) A गलत है, पर R सही है
+c) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+d) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+EXP: आखिरी bard राजा को इसीलिए शाप देता है कि उसके साथी कवि मार दिए गए, यानी R शाप का ठीक वही कारण है। इतिहासकार इस कहानी पर शक करते हैं, और इस वजह से आप a चुन सकते हैं, पर R केवल उस कथा की बात करता है जिस पर कविता टिकी है, और वह सही है।
+
+N: 10
+T: Blake, दोनों किताबों के शीर्षक
+Q: कौन सा शीर्षक *Songs of Innocence* में भी है और *Songs of Experience* में भी?
+EXP: पहला sweeper फ़रिश्ते का सपना देखता है, और दूसरा कहता है कि वह बर्फ़ में काम करता है जबकि उसके माँ बाप church गए हैं। "Holy Thursday" और "Nurse's Song" भी दोनों किताबों में हैं। विकल्प b लुभाता है, क्योंकि "The Divine Image" की उलटी जोड़ी मौजूद है, पर उस कविता का नाम "The Human Abstract" है।
+
+N: 11
+T: Duck और Collier
+Q: Mary Collier की "The Woman's Labour" (1739) किसके जवाब में लिखी गई?
+a) Hannah More की "Slavery, a Poem"
+b) Stephen Duck की "The Thresher's Labour"
+c) Goldsmith की *The Deserted Village*
+d) Crabbe की *The Village*
+EXP: खेत मज़दूर Duck ने घास के खेत में काम करती औरतों का मज़ाक उड़ाया था, और कपड़े धोने वाली Collier ने जवाब दिया कि औरतें खेत में काम करती हैं और फिर घर पर भी। तारीख से भी यही तय होता है: More ने 1788 में लिखा, Goldsmith ने 1770 में और Crabbe ने 1783 में, सब उनके बाद।
+
+N: 12
+T: Goldsmith और Crabbe
+Q: इन कथनों पर विचार कीजिए।
+Statement I: Crabbe की *The Village* गाँव के जीवन को एक सुखी हालत दिखाती है जिसे luxury ने नष्ट कर दिया।
+Statement II: *The Deserted Village* और *The Village* दोनों heroic couplets में हैं।
+a) Statement I गलत है, पर Statement II सही है
+b) दोनों कथन सही हैं
+c) Statement I सही है, पर Statement II गलत है
+d) दोनों कथन गलत हैं
+EXP: Statement I Goldsmith की कविता पर बैठता है। Crabbe कहते हैं कि सुखी गाँव कवियों की गढ़ी हुई चीज़ थी और गरीबों का जीवन हमेशा कठिन था। वे Goldsmith को Goldsmith के ही छंद में, यानी तुक वाले iambic pentameter में, जवाब देते हैं, इसलिए Statement II सही है।

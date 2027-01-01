@@ -1,0 +1,100 @@
+N: 1
+T: Hirsch, meaning और significance
+Q: एक critic लिखता है: "इस कहानी से Kipling का जो मतलब था, वह उनके लिखने के दिन से आज तक नहीं बदला। बदला यह है कि जो देश अब colony नहीं रहा, वहाँ यह कहानी किस बात की निशानी है।" critic किसका किया हुआ भेद इस्तेमाल कर रहा है?
+a) Gadamer का, prejudice और tradition के बीच
+b) Hirsch का, meaning और significance के बीच
+c) Iser का, artistic और aesthetic pole के बीच
+d) Rosenblatt का, efferent और aesthetic reading के बीच
+EXP: Hirsch मानते हैं कि लेखक का चाहा हुआ meaning वही रहता है, जबकि उसकी significance, यानी किसी पाठक या समय से उसका रिश्ता, बदलती है। Gadamer पहली बात ही नहीं मानेंगे, क्योंकि उनके लिए हर युग text को नए सिरे से समझता है। Iser के दो poles text और पाठक हैं, तब और अब नहीं।
+
+N: 2
+T: पाठक के प्रकार
+Q: पाठक की आकृति को critic से मिलाइए।
+[table]
+EXP: D के लिए Iser पक्के हैं, तो b गया। Fetterley की 1978 की किताब का नाम ही *The Resisting Reader* है, तो C, II है और a गया। Prince ने *narratee* का अध्ययन किया, यानी कहानी के अंदर के सुनने वाले का, और Eco ने model reader का, जिसे text पहले से सोचकर चलता है। इसलिए d ग़लत है।
+
+N: 3
+T: Hermeneutics और पाठक, समय का क्रम
+Q: इन रचनाओं को पहली बार छपने के क्रम में रखिए।
+[list]
+EXP: Heidegger 1927, Rosenblatt 1938, Gadamer 1960, Hirsch 1967, Fish 1980। दो जाँच काफ़ी हैं। Rosenblatt ने इस आंदोलन से बहुत पहले लिखा, इसलिए b ग़लत है। Hirsch, Gadamer को जवाब देते हैं, इसलिए वे Gadamer से पहले नहीं आ सकते, जैसा d में है।
+
+N: 4
+T: Jauss, horizon of expectations
+Q: assertion और reason पढ़िए।
+Assertion (A): Jauss के अनुसार जिस रचना ने अपने पहले पाठकों को उलझाया, वह बाद में classic बन सकती है।
+Reason (R): जिस horizon of expectations के सामने रचना पढ़ी जाती है, वह इतिहास के साथ बदलता रहता है।
+a) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+b) A सही है, पर R ग़लत है
+c) A ग़लत है, पर R सही है
+d) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+EXP: Jauss का अपना उदाहरण *Madame Bovary* है। शुरू में वह Feydeau के *Fanny* से कम लोकप्रिय था, और पाठकों की उम्मीदें बदलने पर उससे आगे निकल गया। A के बाद "क्यों?" पूछिए, तो R जवाब देता है। इसलिए दोनों सिर्फ़ साथ-साथ सही नहीं हैं, जैसा option a कहता है।
+
+N: 5
+T: Ricoeur, hermeneutics of suspicion
+Q: Paul Ricoeur "school of suspicion" के तीन गुरु बताते हैं। इनमें से कौन उन तीन में नहीं है?
+EXP: Marx, Nietzsche और Freud, तीनों सिखाते हैं कि चेतना ख़ुद को धोखा देती है: उसके पीछे वर्ग का हित, will to power या unconscious खड़ा है। Husserl चेतना पर भरोसा करते हैं और वही बताते हैं जो उसे दिखता है। उनका नाम इसलिए लुभाता है कि Ricoeur ने phenomenology से ही शुरुआत की थी।
+
+N: 6
+T: Rosenblatt, efferent और aesthetic reading
+Q: एक student Wordsworth की *The Prelude* सिर्फ़ इसलिए पढ़ता है कि कवि के France में रहने की तारीख़ें एक तालिका के लिए इकट्ठी कर ले। Louise Rosenblatt के शब्दों में यह पढ़ना है
+EXP: पाठक यहाँ से कुछ उठाकर ले जाना चाहता है, और *efferent* उस Latin शब्द से आता है जिसका अर्थ है "साथ ले जाना"। फँसाव यह है कि नज़र text पर चली जाती है, पाठक पर नहीं। कविता भी efferent ढंग से पढ़ी जा सकती है और अख़बार भी aesthetic ढंग से, क्योंकि फ़ैसला रवैया करता है।
+
+N: 7
+T: Ingarden, साहित्यिक रचना की परतें
+Q: Roman Ingarden साहित्यिक रचना में चार परतें (strata) देखते हैं। इनमें से कौन सी उन चार में नहीं है?
+a) शब्दों की ध्वनियाँ
+b) अर्थ की इकाइयाँ
+c) दिखाई गई चीज़ें
+d) लेखक की जीवनी
+EXP: चौथी परत उन दृश्य-कोणों (schematised views या aspects) की है जिनसे चीज़ें दिखती हैं। Ingarden लेखक के जीवन और भावनाओं को रचना के ढाँचे से बाहर रखते हैं। लेखक की चेतना खोजने वाले phenomenological critics Geneva के हैं।
+
+N: 8
+T: Austin, perlocutionary act
+Q: Meena दरवाज़े पर खड़े salesman से कहती है, "The dog is not tied up." वह मुड़कर चला जाता है। J. L. Austin के शब्दों में salesman का चला जाना किसका हिस्सा है?
+a) locutionary act का
+b) illocutionary act का
+c) perlocutionary act का
+d) constative का
+EXP: Meena कहने *में* जो चेतावनी देती है, वह illocutionary act है। कहने *से* जो असर होता है, वह perlocutionary act है। Option b पास लगता है, क्योंकि एक ही वाक्य दोनों काम करता है। पर प्रश्न सुनने वाले पर हुए असर के बारे में है।
+
+N: 9
+T: Fish, interpretive communities
+Q: Stanley Fish ने blackboard पर नामों की एक सूची छोड़ी और अगली class से कहा कि यह एक धार्मिक कविता है। students ने उसकी वैसे ही व्याख्या कर दी। Fish क्या दिखाना चाहते थे?
+a) कि धार्मिक कविता की रूप वाली कुछ तय ख़ूबियाँ होती हैं
+b) कि किसी समूह के पढ़ने के साझे ढंग ही वे ख़ूबियाँ पैदा करते हैं जो पाठकों को फिर "मिल" जाती हैं
+c) कि students अच्छी और बुरी कविता में फ़र्क़ नहीं कर सकते
+d) कि कविता का अर्थ वही है जो लेखक चाहता था
+EXP: सूची में अपनी कोई काव्य वाली ख़ूबी नहीं थी। उसे students ने पैदा किया, क्योंकि उन्होंने सीख रखा था कि कविता कैसे पढ़ी जाती है। Option a उलटी बात कहता है, कि ख़ूबियाँ पहले से होती हैं और हमें कविता पहचानवाती हैं। Fish यह नहीं कह रहे कि students मूर्ख थे।
+
+N: 10
+T: Gadamer, Truth and Method
+Q: इनमें से कौन से statements Hans-Georg Gadamer की *Truth and Method* पर बैठते हैं?
+A. Prejudices सिर्फ़ रुकावटें हैं, जिन्हें अच्छे interpreter को हटा देना चाहिए।
+B. समझना horizons का मिलना (fusion) है।
+C. सही पढ़ने की आख़िरी कसौटी लेखक की मंशा है।
+D. Interpreters एक परंपरा के होते हैं, जो उनके अंदर काम करती है।
+E. किसी text को समझना बातचीत में शामिल होने जैसा है।
+a) सिर्फ़ A, B और D
+b) सिर्फ़ B, C और E
+c) सिर्फ़ A, C और E
+d) सिर्फ़ B, D और E
+EXP: Gadamer prejudice को हर समझ की शुरुआत मानकर उसका बचाव करते हैं, इसलिए A उनका नहीं, Enlightenment का विचार है। C, Hirsch की बात है, जो उनके ख़िलाफ़ लिखी गई। A और C दोनों को ग़लत पहचान लिया, तो सिर्फ़ d बचता है।
+
+N: 11
+T: Poulet, Phenomenology of Reading
+Q: "I am someone who happens to have as objects of his own thought, thoughts which are part of a book I am reading, and which are therefore the cogitations of another." पढ़ने का यह वर्णन किसका है?
+a) Georges Poulet
+b) Stanley Fish
+c) David Bleich
+d) Wimsatt और Beardsley
+EXP: Poulet और Geneva School के लिए पढ़ना यानी किसी और के विचारों को अंदर से सोचना, जैसे दो मन एक ही चेतना में हों। Bleich और Fish अर्थ बनाने की ताक़त पाठक को, या पाठक के समूह को, देते हैं। यहाँ पाठक अपनी जगह किसी और के मन को दे देता है।
+
+N: 12
+T: Husserl, bracketing
+Q: Edmund Husserl जब *epoché* या "bracketing" की बात करते हैं, तो वे क्या करने को कहते हैं?
+a) यह मान लेना कि बाहर की दुनिया है ही नहीं
+b) text को उसके ऐतिहासिक समय में रखना
+c) बाहर की दुनिया के बारे में अपनी मान्यताओं को रोककर वह बताना जो चेतना को दिखता है
+d) किसी विचार के पीछे छिपा आर्थिक हित खोजना
+EXP: जो bracket में रखा जाता है, वह काटा नहीं जाता, बस कुछ देर के लिए अलग रखा जाता है। इसलिए a बहुत आगे चला जाता है: Husserl दुनिया से इनकार नहीं करते, सवाल को खुला छोड़ते हैं। b वही चीज़ अंदर ले आता है जिसे वे बाहर रखना चाहते हैं, और d hermeneutics of suspicion है।

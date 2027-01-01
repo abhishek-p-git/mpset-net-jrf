@@ -1,0 +1,99 @@
+N: 1
+T: Romantic निबंध और उनके लेखक
+Q: निबंधों को उनके लेखकों से मिलाइए।
+[table]
+EXP: खेल Hazlitt का विषय है, खाने पर विद्वानों जैसा मज़ाक Lamb का, और Latin देवी के साथ तीन Ladies of Sorrow केवल De Quincey के सपनों से आ सकती हैं। रोज़ की छोटी सी तकलीफ़ को हँसकर लेना Hunt है। विकल्प a Hazlitt और Hunt को आपस में बदल देता है, जो दोस्त थे और जिन्होंने एक किताब साथ लिखी।
+
+N: 2
+T: Lamb, The Two Races of Men
+Q: Lamb के निबंध "The Two Races of Men" में दो races (जातियाँ) कौन सी हैं?
+a) उधार लेने वाले और उधार देने वाले
+b) पढ़ने वाले और लिखने वाले
+c) Scots और English
+d) अमीर और गरीब
+EXP: Elia इंसानों को दो हिस्सों में बाँटते हैं: उधार लेने वाले, जो बड़े और खुले दिल के हैं, और उधार देने वाले, जो दुबले और शक्की दिखते हैं। किताबें उधार लेने वाले सबसे बुरे हैं, और उनके सरदार Coleridge हैं। विकल्प c एक दूसरे निबंध "Imperfect Sympathies" की ओर जाता है, जहाँ वे Scotland वालों की बात करते हैं।
+
+N: 3
+T: Dickens, Hunt और Landor के चित्र
+Q: Dickens की *Bleak House* के Harold Skimpole और Lawrence Boythorn किन दो लेखकों को देखकर गढ़े गए थे?
+a) Lamb और Hazlitt
+b) De Quincey और Coleridge
+c) Cobbett और Leigh Hunt
+d) Leigh Hunt और Landor
+EXP: Skimpole पैसे के मामले में खुद को बच्चा कहता है और दोस्तों के सहारे जीता है; इस चित्र से Hunt को बहुत चोट पहुँची। Boythorn में Landor की ऊँची आवाज़, गर्म दिल और पड़ोसी से झगड़े हैं। विकल्प c में Hunt का नाम है, पर गलत जगह पर।
+
+N: 4
+T: De Quincey, literature of knowledge और literature of power
+Q: Assertion (A): De Quincey के लिए खाना बनाने की किताब literature of knowledge में आती है और *Paradise Lost* literature of power में।
+Reason (R): वे मानते हैं कि पहली तरह का साहित्य सिखाने के लिए है और दूसरी तरह का मन को हिलाने के लिए।
+a) A और R दोनों सही हैं और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं पर R, A की सही व्याख्या नहीं है
+c) A सही है पर R गलत है
+d) A गलत है पर R सही है
+EXP: खाना बनाने की किताब हर पैराग्राफ़ में एक नई बात बताती है, और कविता कोई जानकारी नहीं देती पर हमारी भावना को बड़ा करती है। दोनों उदाहरण ठीक इसी कसौटी पर बँटे हैं कि कौन सिखाता है और कौन मन को हिलाता है, इसलिए R, A की व्याख्या है। विकल्प b तब सही होता जब इस बँटवारे का कोई और कारण होता, और De Quincey ऐसा कोई कारण नहीं देते।
+
+N: 5
+T: Romantic गद्य, किताबों का क्रम
+Q: इन किताबों को छपने के क्रम में लगाइए।
+[list]
+EXP: साल हैं 1807, 1817, किताब के रूप में *Confessions* 1822, फिर 1825 और 1830। *Tales* तब आई जब Lamb के Elia बनने में बहुत समय था। विकल्प d बहुत पास से चूकता है: Cobbett की यात्राएँ 1820 के दशक की हैं, पर किताब 1830 में ही आई।
+
+N: 6
+T: Cobbett, Rural Rides
+Q: कौन सा लेखक London को "the Great Wen" कहकर उस पर हमला करता है?
+EXP: Wen खाल पर उभरी गाँठ को कहते हैं, और Cobbett मानते हैं कि London एक बीमार गाँठ की तरह गाँवों का खून पीकर बढ़ता है। यह शब्द *Rural Rides* (1830) में बार बार आता है। Mitford ने भी *Our Village* में गाँव पर लिखा, पर उनके चित्र कोमल हैं और उनमें ऐसा गुस्सा नहीं है।
+
+N: 7
+T: Periodicals और उनके संपादक
+Q: Periodicals को उन संपादकों से मिलाइए जिन्होंने उन्हें मशहूर किया।
+[table]
+EXP: Scotland के वकील Jeffrey, Whig *Edinburgh* चलाते थे, और Gifford उसके Tory प्रतिद्वंद्वी को। John Scott ने Lamb और Hazlitt को छापा और 1821 में एक duel में मारे गए। विकल्प a दोनों बड़े reviews के संपादक आपस में बदल देता है, और यही गलती सबसे आसान है: याद रखिए, Scotland वाले Jeffrey Edinburgh के हैं।
+
+N: 8
+T: Lamb, Dream Children
+Q: Lamb के "Dream Children: A Reverie" के बारे में कौन से कथन सही हैं?
+A. दोनों बच्चों के नाम Alice और John हैं।
+B. सुनाने वाला उन्हें उनकी great-grandmother Field के बारे में बताता है।
+C. अंत में वह अपनी bachelor armchair में जागता है।
+D. यह निबंध उन दो बच्चों का शोक है जिन्हें Lamb ने बीमारी में खो दिया था।
+a) केवल A और B
+b) केवल A, B और C
+c) केवल B, C और D
+d) केवल A, C और D
+EXP: Lamb ने कभी शादी नहीं की। ये वे बच्चे हैं जो उनके हो सकते थे, और अंत में वे धुँधले होते जाते हैं और कहते हैं "We are nothing; less than nothing, and dreams"। D शीर्षक को शाब्दिक अर्थ में ले लेता है, और आखिरी पंक्तियों तक निबंध पाठक से यही करवाना चाहता है।
+
+N: 9
+T: Jeffrey, The Edinburgh Review
+Q: "This will never do." Francis Jeffrey ने इन शब्दों से किस रचना की समीक्षा शुरू की?
+a) Wordsworth की *The Excursion*
+b) Keats की *Endymion*
+c) Coleridge की *Christabel*
+d) Byron की *Hours of Idleness*
+EXP: यह समीक्षा 1814 में *The Edinburgh Review* में आई। Keats पर हमला *Quarterly* में Croker ने और *Blackwood's* में Lockhart ने किया, और Byron की पहली किताब का मज़ाक *Edinburgh* में पहले ही Brougham उड़ा चुके थे। b और d इसलिए लुभाते हैं कि दोनों की बुरी समीक्षाएँ मशहूर हैं।
+
+N: 10
+T: Hazlitt, gusto
+Q: कला में "gusto" से Hazlitt का क्या मतलब है?
+a) महफ़िल में खुशमिज़ाजी
+b) प्रकृति की हूबहू नकल
+c) किसी चीज़ को दिखाने में ताकत या जोश
+d) अच्छी रुचि के नियमों का पालन
+EXP: "On Gusto" में उन्हें यह गुण Titian में मिलता है, जिनके चित्रों का शरीर मानो महसूस करता है। Italian में इस शब्द का अर्थ "स्वाद" या "रुचि" है, और इसी से d लुभाता है, पर Hazlitt इसे तीव्रता के लिए इस्तेमाल करते हैं, नियम मानने के लिए नहीं। बिना भावना की हूबहू नकल में तो gusto होता ही नहीं।
+
+N: 11
+T: Dorothy Wordsworth, Grasmere Journal
+Q: Dorothy Wordsworth के *Grasmere Journal* के बारे में कौन सा कथन सही नहीं है (NOT true)?
+a) इसमें 1800 से 1803 तक के साल हैं
+b) इसमें उन daffodils का वर्णन है जिन्हें William बाद में कविता में लाए
+c) इसमें Dove Cottage में भाई बहन का रोज़ का जीवन दर्ज है
+d) उन्होंने इसे 1807 में William की *Poems* के साथ पढ़ने के लिए छपवाया
+EXP: Dorothy छपवाने के लिए नहीं लिखती थीं, और journal उन्नीसवीं सदी के अंत के आसपास ही छपा, 1855 में उनकी मृत्यु के बहुत बाद। 1807 वह साल है जब William की "I wandered lonely as a cloud" छपी, और इसी से गलत कथन सच जैसा दिखता है।
+
+N: 12
+T: Blackwood's और Cockney School
+Q: *Blackwood's Magazine* में 1817 से शुरू हुए लेख "On the Cockney School of Poetry" का पहला निशाना कौन था?
+a) Charles Lamb
+b) Wordsworth और Lake poets
+c) Leigh Hunt
+d) Robert Burns
+EXP: Lockhart ने "Z." नाम से Hunt का एक भद्दे Londoner के रूप में मज़ाक उड़ाया, और फिर उनके साथी मानकर Keats और Hazlitt पर टूट पड़े। Lamb London के सबसे पक्के आदमी थे, इसलिए a लुभाता है, पर निशाना वे नहीं थे। Lake poets दूसरा "school" थे, जिसे यह नाम पहले *Edinburgh Review* ने दिया था।

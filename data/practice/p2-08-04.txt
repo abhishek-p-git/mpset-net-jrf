@@ -1,0 +1,154 @@
+# id: pr-p2-08-04
+# title: Practice: The neoclassical critics
+# paper: 2
+# lesson: p2-08-04
+
+N: 1
+U: 8
+T: Corneille, the quarrel over Le Cid
+Q: Which body was asked to judge Corneille's *Le Cid* when his rivals attacked it in 1637?
+a) The Académie française
+b) The Sorbonne
+c) The Royal Society
+d) The Comédie-Française
+ANS: a
+EXP: Cardinal Richelieu turned to his new Academy, and Jean Chapelain wrote most of its verdict. The Comédie-Française is tempting because it is a theatre company, but it was founded only in 1680, and it acts plays and does not judge them.
+
+N: 2
+U: 8
+T: Critics and their comparisons
+Q: Match the critics with their comparisons.
+|! List I | List II |
+| A. Dryden's Neander | I. A play of Shakespeare is a forest, and a regular play is a garden |
+| B. Edward Young | II. French plays have the beauties of a statue, but not of a man |
+| C. Samuel Johnson | III. Expression is the dress of thought |
+| D. Alexander Pope | IV. An original work is of a vegetable nature |
+a) A-II, B-IV, C-I, D-III
+b) A-I, B-IV, C-II, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-II, B-III, C-I, D-IV
+ANS: a
+EXP: The word "French" leads to Neander, who answers Lisideius, and that removes b. The garden and the forest stand in Johnson's Preface to Shakespeare, which removes c. Young's original "grows, it is not made", and the dress of thought is from the *Essay on Criticism*. Option c tempts because Young too speaks of plants, but not of Shakespeare's forest.
+
+N: 3
+U: 8
+T: Eighteenth-century criticism, order
+Q: Arrange these works in the order of their publication.
+A. Johnson's Preface to Shakespeare
+B. Burke's *Philosophical Enquiry*
+C. Addison's papers on "The Pleasures of the Imagination"
+D. Young's *Conjectures on Original Composition*
+a) C, D, B, A
+b) B, C, D, A
+c) C, B, A, D
+d) C, B, D, A
+ANS: d
+EXP: The years are 1712, 1757, 1759 and 1765. Addison must come first, because *The Spectator* belongs to the reign of Queen Anne, so b goes. Burke stands two years before Young, which removes a, and Young six years before Johnson's Preface, which removes c.
+
+N: 4
+U: 8
+T: Addison, true and false wit
+Q: In his *Spectator* papers on wit, Addison calls a pun a case of false wit. Why?
+a) Because it is always indecent
+b) Because it rests on a likeness of words and not of ideas
+c) Because the ancients never used it
+d) Because it surprises the reader
+ANS: b
+EXP: True wit for Addison is a likeness of ideas that gives delight and surprise. False wit finds the likeness only in letters, syllables or words. Option d is wrong because surprise belongs to true wit as well.
+
+N: 5
+U: 8
+T: Hume, Of the Standard of Taste
+Q: In "Of the Standard of Taste" Hume tells of two men who find leather and iron in the taste of a wine, and of an old key found in the barrel. What does the story illustrate?
+a) That all taste is deceived by the senses
+b) That nobody can judge what he has not made
+c) Delicacy of taste
+d) The pleasure of tragedy
+ANS: c
+EXP: The key on its leather strap proves that both men had felt something real which others had missed. So some judges do perceive more finely than others, and that is delicacy. Option a turns the point round, for the senses of the two men were right.
+
+N: 6
+U: 8
+T: Burke, roots of the two feelings
+Q: Assertion (A): For Burke, terror can be a source of pleasure.
+Reason (R): For Burke, the sublime is rooted in the instinct of society, which makes us love what is small and smooth.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: c
+EXP: Terror delights when the danger is near only in idea, so A is right. R has changed the two sides: society, love, smallness and smoothness belong to the beautiful, and the sublime is rooted in self-preservation.
+
+N: 7
+U: 8
+T: Lessing, the shield of Achilles
+Q: Lessing praises Homer because he shows the shield of Achilles being made, piece by piece, and does not describe the finished shield. Which principle does the example support?
+a) Poetry should copy great works of sculpture
+b) Epic is a higher kind than tragedy
+c) Objects in a poem must have a moral meaning
+d) Poetry is at home with actions that follow one another in time
+ANS: d
+EXP: Words come one after another, so they suit events that come one after another, and Homer turns a thing into an action. Option a is the view that *Laocoon* was written to correct.
+
+N: 8
+U: 8
+T: Pope, grace beyond art
+Q: In the *Essay on Criticism* Pope says that great wits may "snatch a grace beyond the reach of art". What does he allow here?
+a) That critics may praise their friends
+b) That a great poet may sometimes depart from the rules
+c) That poets may copy the ancients word for word
+d) That religion gives the best subjects
+ANS: b
+EXP: The line admits beauties that no precept can teach, so the rules are not the whole of poetry. It shows that Pope is less strict than Rymer. Option d is closer to John Dennis.
+
+N: 9
+U: 8
+T: Johnson, Life of Pope
+Q: In the "Life of Pope" Johnson compares two poets. One man's page is "a natural field", the other's is "a velvet lawn". Who are they, in this order?
+a) Pope and Dryden
+b) Milton and Pope
+c) Dryden and Pope
+d) Shakespeare and Dryden
+ANS: c
+EXP: Dryden is uneven and full of growth, and Pope is shaven by the scythe and levelled by the roller. Option a has the right men in the wrong order, so go by the character of their verse: the lawn suits the poet of the polished couplet.
+
+N: 10
+U: 8
+T: Rymer, A Short View of Tragedy
+Q: Which play does Thomas Rymer ridicule in *A Short View of Tragedy* as "a bloody farce, without salt or savour"?
+a) *Othello*
+b) *King Lear*
+c) *Titus Andronicus*
+d) *The Silent Woman*
+ANS: a
+EXP: Rymer cannot forgive a tragedy that turns on a handkerchief. *Titus* is tempting because it is the bloodiest of the plays, and *The Silent Woman* is the comedy that Dryden's Neander examines with praise.
+
+N: 11
+U: 8
+T: Dryden, kinds of translation
+Q: In the Preface to Ovid's *Epistles* Dryden names three ways of translating. Match them with their meanings.
+|! List I | List II |
+| A. Metaphrase | I. Keeping the sense and not being tied to the words |
+| B. Paraphrase | II. Taking only hints from the original and writing freely |
+| C. Imitation | III. Turning the author word by word and line by line |
+a) A-I, B-II, C-III
+b) A-III, B-II, C-I
+c) A-II, B-I, C-III
+d) A-III, B-I, C-II
+ANS: d
+EXP: Metaphrase is the strict end, imitation the free end, and paraphrase the middle way that Dryden prefers. The word *imitation* misleads, because in this passage it means the greatest freedom and not the closest copy.
+
+N: 12
+U: 8
+T: Neoclassical critics, who held what
+Q: Which statements are correct?
+1. Boileau translated Longinus and wrote a verse art of poetry.
+2. Reynolds taught painters to record the small peculiarities of each face.
+3. Eugenius in Dryden's *Essay* argues that the moderns have improved on the ancients.
+4. Dennis held that religion weakens poetry.
+a) 1 and 4 only
+b) 1 and 3 only
+c) 2 and 3 only
+d) 1, 2 and 3 only
+ANS: b
+EXP: Both of Boileau's works came out in 1674, and Eugenius speaks for the moderns against Crites. Reynolds taught the general form and the grand style, for which Blake attacked him, and Dennis held that religion gives poetry its strongest passion.

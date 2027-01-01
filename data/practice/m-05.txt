@@ -1,0 +1,174 @@
+# id: pr-m-05
+# title: Practice: Which statements are true
+# paper: 2
+# lesson: m-05
+
+N: 1
+U: 1
+T: Girish Karnad
+Q: Which of these statements about Girish Karnad's plays are true?
+A. *Tughlaq* is about a Sultan of Delhi of the fourteenth century.
+B. *Hayavadana* draws on Thomas Mann's *The Transposed Heads*.
+C. *Hayavadana* was first written in English and then put into Kannada by another hand.
+D. *Nagamandala* is built on folk tales that Karnad heard from A. K. Ramanujan.
+E. In *Tughlaq* the Sultan moves his capital from Delhi to Daulatabad.
+Choose the correct option.
+a) A, B and C only
+b) A, B, D and E only
+c) B, C and D only
+d) A, C and E only
+ANS: b
+EXP: C stands in three options and is missing only in b, so it is the one to judge. Karnad wrote *Hayavadana* in Kannada and made the English version himself, so C is false and the question is over. Statement B tempts people to doubt, because the old source is Indian, but Mann's story retells the same Indian tale and Karnad used it.
+
+N: 2
+U: 2
+T: Hopkins
+Q: Which of these statements about Gerard Manley Hopkins are true?
+A. He saw a full collection of his poems in print.
+B. "The Wreck of the Deutschland" mourns five nuns drowned at sea.
+C. Sprung rhythm counts the stressed syllables of a line.
+D. His friend Robert Bridges published his poems in 1918.
+E. He was a bishop of the Church of England.
+Choose the correct option.
+a) A, B and C only
+b) B, D and E only
+c) B, C and D only
+d) A, C and D only
+ANS: c
+EXP: A is false because Hopkins died in 1889 almost unpublished, so a and d go. D says the same thing from the other side: a first collection in 1918 cannot have been seen by the poet, so A and D cannot both be true. E is false, since he left the Church of England and became a Jesuit, and b goes.
+
+N: 3
+U: 3
+T: Jean Rhys, Wide Sargasso Sea
+Q: Which of these statements about *Wide Sargasso Sea* are true?
+A. Antoinette tells the first part.
+B. Her husband is called Edward Rochester throughout the novel.
+C. It opens in Jamaica in the years after the Emancipation Act.
+D. It was Jean Rhys's first novel.
+E. The last part takes place in an English country house.
+Choose the correct option.
+a) A, C and E only
+b) A, B and C only
+c) C, D and E only
+d) A, B and E only
+ANS: a
+EXP: Each of B and D is spoiled at one point. The husband is never given a name, though every reader of *Jane Eyre* supplies it, and this removes b and d. Rhys had written four novels before the war and came back with this one in 1966, so D is false and c goes. Statement B is the trap, because what the reader knows is not what the text says.
+
+N: 4
+U: 4
+T: Milton, Areopagitica
+Q: Which of these statements about *Areopagitica* are true?
+A. Milton spoke it before Parliament in person.
+B. It attacks the licensing of books before they are printed.
+C. It asks that all opinions without any exception be allowed in print.
+D. Its title recalls a hill and a court of ancient Athens.
+E. It came out without the licence that the law required.
+Choose the correct option.
+a) A, B and D only
+b) B, C and E only
+c) A, D and E only
+d) B, D and E only
+ANS: d
+EXP: The pamphlet of 1644 has the form of a speech but was only printed, so A is false, and a and c go. C has the strong words "all" and "without any exception": Milton himself excludes "popery", so one exception is found and b goes. A is the tempting one, because the full text calls itself a speech "to the Parliament of England".
+
+N: 5
+U: 5
+T: English consonants
+Q: Which of these statements about English consonants are true?
+A. /p/ and /b/ are made at the same place.
+B. /m/ is made with the nasal passage closed.
+C. /f/ and /v/ differ in voicing.
+D. The first sound of *thin* is a dental fricative.
+E. /k/ is a voiced velar plosive.
+Choose the correct option.
+a) A, B and C only
+b) A, C and D only
+c) B, D and E only
+d) A, C and E only
+ANS: b
+EXP: B is false, because /m/ is a nasal and the air leaves through the nose, so a and c go. Options b and d share A and C, which therefore need no reading. The swing is D against E: /k/ is voiceless, and its voiced partner is /g/. Statement E is two thirds right (velar, plosive), and that is why it tempts.
+
+N: 6
+U: 6
+T: English in the Constitution and the law
+Q: Which of these statements about languages in India are true?
+A. English is one of the languages of the Eighth Schedule.
+B. Article 343 names Hindi in the Devanagari script as the official language of the Union.
+C. The Constitution at first allowed English for the Union's official work for fifteen years.
+D. The Official Languages Act of 1963 let English continue after that time.
+E. English is the official language of the State of Nagaland.
+Choose the correct option.
+a) A, B and C only
+b) A, C, D and E only
+c) B, C and D only
+d) B, C, D and E only
+ANS: d
+EXP: C is in every option and needs no thought. A is false: the Eighth Schedule lists Indian languages and leaves English out, so a and b go. Options c and d now differ only in E, which is true. Many choose c because it feels complete with Article 343 and its two consequences, and because E seems too small a fact to matter.
+
+N: 7
+U: 7
+T: Roland Barthes, Mythologies
+Q: Which of these statements about Roland Barthes's *Mythologies* are true?
+A. It contains an essay on professional wrestling.
+B. It describes myth as a second sign system built on a first one.
+C. It is a study of the gods of ancient Greece.
+D. It discusses a magazine cover with a young Black soldier who salutes.
+E. It came out after *S/Z*.
+Choose the correct option.
+a) A, B and D only
+b) A, C and D only
+c) B, D and E only
+d) A, B and E only
+ANS: a
+EXP: C plays with the title: the "myths" here are those of French daily life, such as wine, toys and soap powder, so b goes. E is false, since *Mythologies* (1957) belongs to the early Barthes and *S/Z* (1970) to the later one, so c and d go. Once E has fallen, nobody has to remember the soldier on the cover of *Paris Match*.
+
+N: 8
+U: 8
+T: Coleridge, Biographia Literaria
+Q: Which two of these statements about Coleridge's *Biographia Literaria* are NOT true?
+A. It speaks of "that willing suspension of disbelief for the moment".
+B. It agrees with Wordsworth that the best language for poetry is that of rustic life.
+C. It calls the primary imagination a repetition in the finite mind of the eternal act of creation.
+D. It ranks fancy above imagination.
+E. It was published in 1817.
+Choose the correct option.
+a) A and C only
+b) C and E only
+c) B and D only
+d) B and E only
+ANS: c
+EXP: Write T and F first. A and C are famous phrases from the book, both T, so a and b go. B is F, because Coleridge objects to Wordsworth on exactly this point, and it is in both options that are left. The swing is D against E: fancy only arranges what memory gives and stands below imagination, so D is F. Option a waits for those who overlook "NOT".
+
+N: 9
+U: 9
+T: Edward Said, Orientalism
+Q: Which of these statements about Edward Said's *Orientalism* are true?
+A. It uses Foucault's idea of discourse.
+B. It deals mainly with British, French and American writing on the Orient.
+C. It says that no Orientalist ever produced a work of real learning.
+D. Its main subject is the Western picture of China and Japan.
+E. It has an epigraph from Marx: "They cannot represent themselves; they must be represented."
+Choose the correct option.
+a) A, C and E only
+b) A, B and E only
+c) B, D and E only
+d) A, B and D only
+ANS: b
+EXP: E is in three options and A in three, so their truth brings little. C has the strong words "no" and "ever", and Said openly grants the learning of many Orientalists, so a goes. D is false because the book is mostly about the Arab and Islamic Near East, so c and d go. D tempts because in everyday English "Oriental" often means the Far East.
+
+N: 10
+U: 10
+T: Plagiarism, UGC regulations of 2018
+Q: Which of these statements about the UGC regulations of 2018 on plagiarism are true?
+A. Similarity of up to 10% carries no penalty.
+B. Similarity of more than 40% and up to 60% in a thesis is Level 2.
+C. The bibliography is counted when similarity is checked.
+D. The registration of a student can be cancelled when similarity in the thesis is above 60%.
+E. Properly attributed quotations are counted as plagiarism.
+Choose the correct option.
+a) A, B and D only
+b) A, C and D only
+c) B, C and E only
+d) A, D and E only
+ANS: a
+EXP: C and E hang together: both would count things that are openly borrowed, and the regulations exclude both the bibliography and properly attributed quotations. So b, c and d go and a is left. The levels are 10 to 40%, 40 to 60% and above 60%; whoever has forgotten them can still reach the answer through C and E.

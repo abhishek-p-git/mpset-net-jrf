@@ -1,0 +1,174 @@
+# id: pr-m-04
+# title: Practice: Put in order
+# paper: 2
+# lesson: m-04
+
+N: 1
+U: 1
+T: Modern European drama, first staging
+Q: Arrange these plays in the order in which they were first staged.
+A. *The Playboy of the Western World*
+B. *Ghosts*
+C. *The Cherry Orchard*
+D. *Six Characters in Search of an Author*
+E. *Mother Courage and Her Children*
+Choose the correct option.
+a) C, B, A, E, D
+b) B, A, D, C, E
+c) B, C, A, D, E
+d) B, C, D, E, A
+ANS: c
+EXP: Ibsen's *Ghosts* (1882) is the oldest, which cuts only a. Brecht's play belongs to the Second World War (1941), so it is last, and d goes. Options b and c now differ in the place of *The Cherry Orchard*: it was Chekhov's last play, staged in 1904, the year of his death, before Synge's *Playboy* (1907) and Pirandello (1921).
+
+N: 2
+U: 2
+T: Long poems, chronology
+Q: Arrange these long poems in order of publication.
+A. *The Prelude* (the version called by this name)
+B. *The Rape of the Lock*
+C. *Hero and Leander*
+D. *Aurora Leigh*
+E. *Hudibras*, Part I
+Choose the correct option.
+a) C, E, B, A, D
+b) E, C, B, D, A
+c) C, E, A, B, D
+d) C, B, E, A, D
+ANS: a
+EXP: *Hero and Leander* (1598) is Marlowe's, left unfinished at his death, so C is first and b goes. Butler's *Hudibras* (1663) mocks the Puritans just after the Restoration, a generation before Pope's poem (1712), so d goes. *The Prelude* is the trap: Wordsworth had a full version in 1805, but it was printed only after his death in 1850, six years before *Aurora Leigh*. Either way it comes after Pope, so c goes.
+
+N: 3
+U: 3
+T: Historical novels, publication
+Q: These novels are all set in the past. Arrange them in order of publication, not of the time they describe.
+A. *Wolf Hall*
+B. *A Tale of Two Cities*
+C. *Waverley*
+D. *The Siege of Krishnapur*
+E. *Romola*
+Choose the correct option.
+a) E, A, C, B, D
+b) C, E, D, B, A
+c) C, D, B, E, A
+d) C, B, E, D, A
+ANS: d
+EXP: Scott's *Waverley* (1814) began the kind, and *Wolf Hall* (2009) is the newest. Dickens (1859) and George Eliot (1862-63) are Victorians, while Farrell's *The Siege of Krishnapur* won the Booker Prize in 1973, so D stands next to last and only d fits. Option a orders the books by the time of the story, from Renaissance Florence and Tudor England to the Indian rising of 1857: it is there for those who overlook "not".
+
+N: 4
+U: 4
+T: The debate on the French Revolution
+Q: Arrange these works in order of publication.
+A. Thomas Paine, *Rights of Man*, Part I
+B. Mary Wollstonecraft, *A Vindication of the Rights of Woman*
+C. Edmund Burke, *Reflections on the Revolution in France*
+D. John Locke, *Two Treatises of Government*
+E. William Godwin, *Enquiry Concerning Political Justice*
+Choose the correct option.
+a) D, A, C, B, E
+b) D, C, A, B, E
+c) C, D, A, E, B
+d) D, C, E, B, A
+ANS: b
+EXP: Locke wrote a century before the others, which cuts c. Paine answers Burke, so C comes before A, and a goes. Options b and d differ at the end: Paine's first part came out in 1791, only months after Burke (1790), so it cannot stand last. Wollstonecraft is of 1792 and Godwin of 1793.
+
+N: 5
+U: 5
+T: Printing and dictionaries, chronology
+Q: Arrange these events in the history of English in chronological order.
+A. Johnson's *A Dictionary of the English Language* appears.
+B. Cawdrey's *A Table Alphabeticall* appears.
+C. The first part of what became the *Oxford English Dictionary* is published.
+D. Noah Webster's *An American Dictionary of the English Language* appears.
+E. Caxton sets up his press at Westminster.
+Choose the correct option.
+a) E, B, A, D, C
+b) B, E, A, D, C
+c) E, A, B, D, C
+d) E, B, D, A, C
+ANS: a
+EXP: No dictionary can be printed before there is a press, so E stands before B, and b goes. Cawdrey's small list of hard words (1604) is the first English dictionary, long before Johnson (1755), and c goes. Webster (1828) wrote for a nation that did not yet exist when Johnson's book came out, so a. The first part of the Oxford dictionary is of 1884.
+
+N: 6
+U: 6
+T: English and education in India, chronology
+Q: Arrange these in chronological order.
+A. The University Education Commission under S. Radhakrishnan
+B. The Hunter Commission
+C. Wood's Despatch
+D. The Charter Act that set aside one lakh rupees for education
+E. The Official Languages Act
+Choose the correct option.
+a) D, B, C, A, E
+b) C, D, B, E, A
+c) D, C, B, A, E
+d) D, C, A, B, E
+ANS: c
+EXP: The Charter Act of 1813 is the oldest and cuts b. Hunter's commission (1882) was set up to see how Wood's Despatch (1854) had been carried out, so C comes before B, and a goes. Radhakrishnan's commission belongs to free India (1948-49), so it cannot stand before Hunter's, and d goes. The Official Languages Act is of 1963.
+
+N: 7
+U: 7
+T: British cultural studies, chronology
+Q: Arrange these books in order of publication.
+A. *Subculture: The Meaning of Style*
+B. *The Making of the English Working Class*
+C. *The Uses of Literacy*
+D. *Policing the Crisis*
+E. *There Ain't No Black in the Union Jack*
+Choose the correct option.
+a) B, C, D, A, E
+b) C, B, D, A, E
+c) C, D, B, E, A
+d) C, B, D, E, A
+ANS: b
+EXP: Hoggart's *The Uses of Literacy* (1957) opens the field, and a goes. E. P. Thompson's history (1963) is also a founding book, older than the team work of the Birmingham Centre in *Policing the Crisis* (1978), so c goes. Options b and d differ in the last pair: Hebdige's *Subculture* is of 1979, Gilroy's book on race of 1987.
+
+N: 8
+U: 8
+T: English criticism, chronology
+Q: Arrange these works of criticism in order of publication.
+A. *Seven Types of Ambiguity*
+B. *Principles of Literary Criticism*
+C. *The Sacred Wood*
+D. *Studies in the History of the Renaissance*
+E. *The Well Wrought Urn*
+Choose the correct option.
+a) D, B, A, C, E
+b) C, D, B, A, E
+c) D, C, A, B, E
+d) D, C, B, A, E
+ANS: d
+EXP: Pater (1873) is the only Victorian here, so b goes. Empson was the pupil of Richards, so B comes before A, and c goes. Options a and d differ in Eliot's *The Sacred Wood*: it is of 1920, before the *Principles* (1924) and *Seven Types* (1930). Brooks's *The Well Wrought Urn* (1947) is last in every option and gives no help.
+
+N: 9
+U: 9
+T: Theory and criticism, latest first
+Q: Arrange these books by year of publication, starting with the most recent.
+A. *Orientalism*
+B. *Gender Trouble*
+C. *Anatomy of Criticism*
+D. *The Location of Culture*
+E. *Validity in Interpretation*
+Choose the correct option.
+a) C, E, A, B, D
+b) D, A, B, E, C
+c) D, B, A, E, C
+d) D, B, E, A, C
+ANS: c
+EXP: The order runs backwards, and option a is the right list upside down. Bhabha's book (1994) builds on Said's *Orientalism* (1978). Butler's *Gender Trouble* (1990) lies between the two, so b goes. Hirsch's *Validity in Interpretation* (1967) is older than Said, so d goes. Frye's *Anatomy* (1957) comes last.
+
+N: 10
+U: 10
+T: Steps of a scholarly edition
+Q: A scholar prepares a critical edition of a seventeenth-century play. Arrange the steps in a sensible order.
+A. Comparing the surviving copies and listing where they differ
+B. Finding out which manuscripts and printed copies survive
+C. Correcting the errors of the chosen text
+D. Choosing the copy on which the edition will be based
+E. Writing the notes that record every correction
+Choose the correct option.
+a) B, A, D, C, E
+b) D, B, A, C, E
+c) B, D, A, E, C
+d) A, B, D, C, E
+ANS: a
+EXP: Ask of each step what must already be there. Copies must be found before they can be compared, so d goes, and compared before the best can be chosen, so b and c go. Corrections can be recorded only when they have been made, which also speaks against c.

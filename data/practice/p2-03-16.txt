@@ -1,0 +1,161 @@
+# id: pr-p2-03-16
+# title: Practice: The short story
+# paper: 2
+# lesson: p2-03-16
+
+N: 1
+U: 3
+T: Characters and their stories
+Q: Match the character with the story.
+| A. Gabriel Conroy | I. "Toba Tek Singh" |
+| B. Mathilde Loisel | II. "The Dead" |
+| C. Laura Sheridan | III. "The Necklace" |
+| D. Bishan Singh | IV. "The Garden Party" |
+a) A-IV, B-III, C-II, D-I
+b) A-II, B-III, C-IV, D-I
+c) A-II, B-IV, C-III, D-I
+d) A-III, B-II, C-IV, D-I
+ANS: b
+EXP: All four options give D-I, so Manto does not help. Gabriel is the Dublin husband who hears about Michael Furey, so A-II, and Mathilde is the French clerk's wife, so B-III. Option c exchanges Mathilde and Laura, but Laura belongs to Mansfield's rich family on the hill.
+
+N: 2
+U: 3
+T: Collections, chronology
+Q: Arrange these collections in the order of their publication.
+A. *In Our Time* (Hemingway)
+B. *The Four Million* (O. Henry)
+C. *Twice-Told Tales* (Hawthorne)
+D. *The Garden Party and Other Stories* (Mansfield)
+E. *Dubliners* (Joyce)
+a) C, E, B, D, A
+b) B, C, E, A, D
+c) C, B, D, E, A
+d) C, B, E, D, A
+ANS: d
+EXP: The dates are 1837, 1906, 1914, 1922 and 1925. Hawthorne is the only one from Poe's time, which removes b. Joyce came out in the year the war began and Mansfield after it, so E stands before D, and c goes. Option a puts O. Henry after Joyce, though he died in 1910.
+
+N: 3
+U: 3
+T: Hemingway, iceberg theory
+Q: In which book does Hemingway compare good prose to an iceberg, of which only one-eighth is above water?
+a) *Death in the Afternoon*
+b) *Men Without Women*
+c) *A Moveable Feast*
+d) *Green Hills of Africa*
+ANS: a
+EXP: The passage is in his book on bullfighting, *Death in the Afternoon* (1932). Option b tempts because its story "Hills Like White Elephants" is the best example of the method, but it is fiction and states no theory. *A Moveable Feast* does speak of leaving things out, yet the iceberg is not there.
+
+N: 4
+U: 3
+T: Chekhov, assertion and reason
+Q: Read both statements.
+Assertion (A): Many stories by Chekhov seem to stop rather than to end.
+Reason (R): Chekhov held that a writer's duty is to put a question correctly and not to solve it.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: "The Lady with the Dog" closes when the lovers see that the most difficult part is only beginning. If the writer owes us only the question, he need not write the answer, so R gives the cause of A. Option d would suit Maupassant and O. Henry, whose stories close with a snap.
+
+N: 5
+U: 3
+T: Joyce, Dubliners
+Q: Which of these statements about *Dubliners* are correct?
+A. It contains fifteen stories.
+B. The stories move from childhood to public life.
+C. The last story is "Araby".
+D. Joyce's term "epiphany" names a sudden moment of insight.
+E. It was published in the same year as *Ulysses*.
+a) A, C and D only
+b) B, C and E only
+c) A, B and D only
+d) A, D and E only
+ANS: c
+EXP: The last story is "The Dead", so C is false and a and b go. *Ulysses* is of 1922 and *Dubliners* of 1914, so E is false and d goes too. Option a tempts because "Araby" is the story most often read in class, but it is the third, among the stories of childhood.
+
+N: 6
+U: 3
+T: Mahasweta Devi, characters
+Q: Jashoda, who feeds the children of a rich household and dies of cancer, is the central figure of
+a) "Draupadi"
+b) "Rudali"
+c) "Douloti the Bountiful"
+d) "Breast-Giver"
+ANS: d
+EXP: The Bengali title "Stanadayini" means the one who gives the breast, and the name Jashoda recalls Krishna's foster mother. "Draupadi" has Dopdi Mejhen, "Rudali" has Sanichari, and Douloti is a girl in bonded labour. All are by Mahasweta Devi, so the author alone does not help.
+
+N: 7
+U: 3
+T: Narayan, A Horse and Two Goats
+Q: What is the comic mistake on which R. K. Narayan's "A Horse and Two Goats" is built?
+a) Muni takes the American for a policeman and sells him a stolen horse.
+b) The American believes that he has bought the clay horse, and Muni that he has sold his goats.
+c) The American wants to buy the goats, and Muni gives him the horse as a present.
+d) Muni pretends to speak no English in order to get a better price.
+ANS: b
+EXP: The two men talk for a long time without one word in common, and each goes home content with a different bargain. Muni does fear at first that the man in khaki is an official, which makes option a tempting, but no horse is stolen: it is a village statue. Option d is wrong because his ignorance is real.
+
+N: 8
+U: 3
+T: Frame stories
+Q: Match the collection with its frame.
+| A. *Panchatantra* | I. Ten young people who have fled from the plague |
+| B. *Decameron* | II. A wife who saves her life by telling tales at night |
+| C. *The Arabian Nights* | III. A teacher who must instruct the sons of a king |
+| D. *The Canterbury Tales* | IV. Travellers on their way to a shrine |
+a) A-III, B-II, C-I, D-IV
+b) A-I, B-III, C-II, D-IV
+c) A-III, B-I, C-II, D-IV
+d) A-II, B-I, C-III, D-IV
+ANS: c
+EXP: *Deca* is ten, so the ten young people belong to Boccaccio: B-I leaves c and d. Vishnu Sharma is the teacher of the princes, which gives A-III and settles c. Option d gives Scheherazade's night tales to the *Panchatantra*, which has animals and lessons.
+
+N: 9
+U: 3
+T: Manto, Toba Tek Singh
+Q: Where does Bishan Singh fall at the end of Manto's "Toba Tek Singh"?
+a) On a strip of ground between the two borders
+b) In his cell in the asylum at Lahore
+c) In the town of Toba Tek Singh
+d) In a railway carriage near Amritsar
+ANS: a
+EXP: He refuses to go to either side, stands all night on the ground between the two wires, and falls there in the morning. That place without a name is the point of the story. Option c is the trap: the town gives the title, and he keeps asking where it now lies, but he never reaches it. The railway carriage belongs to Sahni's story.
+
+N: 10
+U: 3
+T: Story cycle
+Q: Which of these books is a cycle of linked stories about the people of one small town?
+a) *The Chronicles of Clovis*
+b) *Men Without Women*
+c) *The Celestial Omnibus*
+d) *Winesburg, Ohio*
+ANS: d
+EXP: Sherwood Anderson's book of 1919 follows the lonely people of Winesburg, and the young reporter George Willard links them. *The Chronicles of Clovis* is the tempting one, because a single young man appears in many of its tales, but they have no common town. The other two collect separate stories.
+
+N: 11
+U: 3
+T: Stories and authors
+Q: Which pair of story and author is NOT correct?
+a) "The Open Window" and Saki
+b) "The Last Leaf" and O. Henry
+c) "The Rocking-Horse Winner" and Katherine Mansfield
+d) "The Overcoat" and Nikolai Gogol
+ANS: c
+EXP: "The Rocking-Horse Winner" is by D. H. Lawrence: the boy Paul rides his toy horse until he knows which real horse will win. A child in the centre makes Mansfield tempting, but her well-known children are Laura in "The Garden Party" and Kezia in "The Doll's House". The other three pairs are right.
+
+N: 12
+U: 3
+T: Manto, life and work
+Q: Which of these statements about Saadat Hasan Manto are correct?
+A. He wrote his stories in Urdu.
+B. "Khol Do" is one of his Partition stories.
+C. He is the author of "Kafan".
+D. After Partition he lived in Lahore.
+E. He wrote the novel *Tamas*.
+a) A, C and D only
+b) A, B and D only
+c) B, D and E only
+d) A, B and E only
+ANS: b
+EXP: "Kafan" is Premchand's last great story, so C is false and a goes. *Tamas* is by Bhisham Sahni, so E is false and c and d go. Manto left Bombay for Lahore in 1948 and died there in 1955.

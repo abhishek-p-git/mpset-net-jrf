@@ -1,0 +1,82 @@
+N: 1
+T: Joyce, Ulysses के episodes
+Q: *Ulysses* के episodes को उन जगहों से मिलाइए जहाँ वे होते हैं।
+[table]
+EXP: Homer से चलिए: Hades मरे हुओं की दुनिया है, यानी अंतिम संस्कार, और Aeolus हवाओं का देवता है, यानी पत्रकारों की हवाई बातें। Circe आदमियों को सूअर बना देती थी, जो वेश्यालय पर बैठता है। विकल्प a आख़िरी दो को उलट देता है, पर Stephen *Hamlet* की व्याख्या library में करता है।
+
+N: 2
+T: Woolf, समय का क्रम
+Q: Virginia Woolf के इन उपन्यासों को छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1919, 1922, 1925, 1931 और 1941। *Between the Acts* उनकी मृत्यु के बाद आया और हर विकल्प उसी पर ख़त्म होता है, इसलिए शुरुआत देखिए। विकल्प a खींचता है क्योंकि *Jacob's Room* किसी नए लेखक का प्रयोग लगता है, पर पारंपरिक *Night and Day* उससे पहले आया।
+
+N: 3
+T: Joyce, Finnegans Wake
+Q: इतिहास चक्रों में चलता है, यह किसका सिद्धांत है जिस पर *Finnegans Wake* का ढाँचा बना है?
+EXP: Vico के देवताओं, नायकों और मनुष्यों के युग, और फिर वापसी, *Wake* की चार किताबों के पीछे हैं, और आख़िरी वाक्य पहले वाक्य में लौट जाता है। Bergson का नाम खींचता है, पर वे निजी, बहते समय के विचारक हैं, इतिहास के चक्रों के नहीं।
+
+N: 4
+T: Joyce, Dubliners
+Q: Joyce ने एक प्रकाशक को लिखा कि उन्होंने अपनी एक किताब "for the most part in a style of scrupulous meanness" लिखी है। कौन-सी किताब?
+EXP: यह उन्होंने 1906 में Grant Richards को *Dubliners* के बारे में लिखा, जिसके सादे, कम शब्दों वाले वाक्य उस जड़ शहर पर ठीक बैठते हैं। यहाँ "meanness" का मतलब है ज़रूरत से ज़्यादा कुछ न देना। *Finnegans Wake* इसका उलटा है, वह भरमार की किताब है।
+
+N: 5
+T: Lawrence, The Rainbow
+Q: *The Rainbow* के बारे में कौन-से कथन सही हैं?
+A. Polish विधवा Lydia Lensky, Tom Brangwen से शादी करती है।
+B. Anna, Tom और Lydia की बेटी है।
+C. Ursula, Anna और Will की बेटी है।
+D. उपन्यास Ursula और Skrebensky की शादी पर ख़त्म होता है।
+a) सिर्फ़ A और C
+b) सिर्फ़ A और B
+c) सिर्फ़ A, B और C
+d) सिर्फ़ B, C और D
+EXP: Anna, Lydia की पहली शादी की बेटी है और Tom की सिर्फ़ सौतेली बेटी, इसलिए B ग़लत है। यही बारीक बात है, और जो इसे चूकते हैं वे विकल्प c चुनते हैं। D भी ग़लत है: दोनों अलग हो जाते हैं, Skrebensky किसी और से शादी कर लेता है, और इंद्रधनुष देखते समय Ursula अकेली है।
+
+N: 6
+T: Lawrence के पात्र
+Q: पात्रों को D. H. Lawrence के उपन्यासों से मिलाइए।
+[table]
+EXP: Kate Leslie, Mexico में रहने आई Irish विधवा है, और Clara वह शादीशुदा औरत है जिससे Miriam के बाद Paul Morel प्रेम करता है। Hermione वह अमीर, ज़िद्दी महिला है जिससे Birkin अलग होता है। पहले उपन्यास का gamekeeper Annable आगे आने वाले Mellors की झलक है।
+
+N: 7
+T: पहली पंक्तियाँ
+Q: शुरुआती शब्दों को उपन्यासों से मिलाइए।
+[table]
+EXP: Moocow वाली बच्चे की कहानी *A Portrait* को खोलती है, और *Ulysses* की शुरुआत में Mulligan मीनार पर खड़ा है। विकल्प a फंदा है: "saddest" और "tragic" एक जैसे लगते हैं, पर पहला Ford में Dowell का बयान है और दूसरा युद्ध के बाद के इंग्लैंड पर Lawrence का वाक्य।
+
+N: 8
+T: Joyce, Oxen of the Sun
+Q: कथन और कारण पढ़िए।
+Assertion (A): *Ulysses* का "Oxen of the Sun" episode पुराने समय से आज के slang तक English गद्य की नक़लों से होकर गुज़रता है।
+Reason (R): Joyce चाहते थे कि भाषा का बढ़ना गर्भ में बच्चे के बढ़ने के साथ-साथ चले।
+a) (A) और (R) दोनों सही हैं, पर (R), (A) की सही व्याख्या नहीं है
+b) (A) सही है, पर (R) ग़लत है
+c) (A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है
+d) (A) ग़लत है, पर (R) सही है
+EXP: यह episode प्रसूति अस्पताल में चलता है जहाँ Mrs Purefoy बच्चे को जन्म दे रही हैं, और Joyce ने ख़ुद एक चिट्ठी में यह समानता समझाई। R बताता है कि शैलियाँ समय के क्रम में क्यों आती हैं, इसलिए वह A की व्याख्या करता है, और विकल्प a गिर जाता है।
+
+N: 9
+T: Woolf, The Waves
+Q: Woolf के *The Waves* में वह कौन-सा पात्र है जिसे अपना एक भी कथन नहीं मिलता, हालाँकि छहों बोलने वाले मन में उसी के चारों तरफ़ जमा होते हैं?
+EXP: Percival वह दोस्त है जिसे सब चाहते हैं; वह भारत जाता है और वहाँ गिरकर मर जाता है। उसकी चुप्पी उसे किताब का ख़ाली केंद्र बना देती है। Bernard इसका उलटा है: वह हर समय कहानियाँ बनाता है और पूरा आख़िरी हिस्सा अकेला बोलता है।
+
+N: 10
+T: Richardson, Pilgrimage
+Q: Dorothy Richardson की पूरी *Pilgrimage* किस नायिका के मन से सुनाई गई है?
+EXP: Miriam Henderson, *Pointed Roofs* (1915) में जवान teacher बनकर Germany जाती है, और पूरी कड़ी कभी उसके मन से बाहर नहीं आती। विकल्प b, Lawrence में Paul Morel की Miriam है। Rachel, Woolf के *The Voyage Out* में है, और Mary Olivier, May Sinclair के एक उपन्यास की नायिका है।
+
+N: 11
+T: Ford, Parade's End
+Q: Ford Madox Ford की *Parade's End* के चार उपन्यासों को छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1924, 1925, 1926 और 1928। *Last Post* नाम से ही अंत लगता है, पर चारों विकल्प उसी पर ख़त्म होते हैं, इसलिए आपको पहला शीर्षक चाहिए, *Some Do Not...*। विकल्प a खींचता है क्योंकि *No More Parades* में पूरी कड़ी के नाम वाला शब्द है।
+
+N: 12
+T: Lawrence, Garnett को चिट्ठी
+Q: "You mustn't look in my novel for the old stable ego of the character." यह किसने लिखा, और किसे?
+a) James Joyce ने Ezra Pound को
+b) D. H. Lawrence ने Edward Garnett को
+c) Virginia Woolf ने Vita Sackville-West को
+d) Ford Madox Ford ने Joseph Conrad को
+EXP: Lawrence ने यह जून 1914 में उस किताब के बचाव में लिखा जो आगे चलकर *The Rainbow* बनी। उनका मतलब सामाजिक इंसान के नीचे के गहरे "मैं" से था, जैसे कोयला और हीरा दोनों carbon हैं। टिके हुए पात्र पर शक Woolf को भी था, पर उनकी बात "Mr Bennett and Mrs Brown" जैसे निबंधों में है।

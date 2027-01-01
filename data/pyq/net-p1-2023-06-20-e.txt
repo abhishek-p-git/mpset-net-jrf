@@ -391,7 +391,7 @@ EXP: The speaker swaps her mild remark for an extreme one that is easy to attack
 
 N: 28
 U: 6
-L: p1-06-01
+L: p1-06-06
 T: Formal fallacies
 Q: Statement I: Formal fallacies can be found only by analysing the context of an argument.
 Statement II: Formal fallacies belong to deductive arguments that have identifiable forms.
@@ -421,7 +421,7 @@ EXP: Extension and denotation are two names for the set of objects a term covers
 
 N: 30
 U: 6
-L: p1-06-08
+L: p1-06-09
 T: Anumana, rain from a rising river
 Q: A farmer sees that the river is rising fast and concludes that it must have rained heavily on the hill. Which source of knowledge is he using?
 a) Perception (pratyaksha)

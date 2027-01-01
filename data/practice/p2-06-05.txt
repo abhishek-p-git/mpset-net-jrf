@@ -1,0 +1,160 @@
+# id: pr-p2-06-05
+# title: Practice: English studies and the debates
+# paper: 2
+# lesson: p2-06-05
+
+N: 1
+U: 6
+T: Histories of the discipline
+Q: Match the books with the place whose English teaching they study.
+| A. *Professing Literature* | I. India under British rule |
+| B. *The Muse Unchained* | II. India, mainly after independence |
+| C. *Masks of Conquest* | III. Cambridge |
+| D. *The Lie of the Land* | IV. The United States |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-II, D-I
+c) A-IV, B-III, C-I, D-II
+d) A-II, B-III, C-I, D-IV
+ANS: c
+EXP: Graff writes on American departments and Tillyard on the beginnings of Cambridge English. Of the two Indian books, *Masks of Conquest* has British rule in its subtitle, and Sunder Rajan's collection looks at the discipline after 1947. Option b exchanges exactly these two, so the subtitle is the thing to remember.
+
+N: 2
+U: 6
+T: Mukherjee, The Perishable Empire, title
+Q: The title of Meenakshi Mukherjee's *The Perishable Empire* turns round a phrase from:
+a) Macaulay's speech in Parliament in 1833
+b) Rudyard Kipling's poem "Recessional"
+c) Raja Rao's foreword to *Kanthapura*
+d) Edmund Gosse's introduction to *The Bird of Time*
+ANS: a
+EXP: Macaulay spoke of "the imperishable empire of our arts and our morals, our literature and our laws", and Mukherjee removes the first two letters. "Recessional" (1897) is tempting because it also warns that empires pass away, but the word is Macaulay's. Note the date: the speech is two years older than his Minute.
+
+N: 3
+U: 6
+T: Vikram Chandra, essay
+Q: Which writer answered critics of Indian fiction in English with the essay "The Cult of Authenticity" (2000)?
+a) Amit Chaudhuri
+b) Salman Rushdie
+c) G. N. Devy
+d) Vikram Chandra
+ANS: d
+EXP: Critics had questioned the Sanskrit titles in his *Love and Longing in Bombay*, and he asked who may decide what the real India is. Chaudhuri and Rushdie also joined the quarrel about Indian writing in English, but through anthologies. Devy's word is amnesia, not authenticity.
+
+N: 4
+U: 6
+T: Histories of Indian English literature, order
+Q: Arrange these books in order of publication.
+A. David McCutchion, *Indian Writing in English: Critical Essays*
+B. E. F. Oaten, *A Sketch of Anglo-Indian Literature*
+C. A. K. Mehrotra (ed.), *An Illustrated History of Indian Literature in English*
+D. K. R. Srinivasa Iyengar, *The Indian Contribution to English Literature*
+E. V. K. Gokak, *English in India: Its Present and Future*
+a) D, B, E, A, C
+b) B, D, E, A, C
+c) B, D, A, E, C
+d) B, E, D, A, C
+ANS: b
+EXP: 1908, 1945, 1964, 1969, 2003. Oaten is the pioneer, and Iyengar's first history came out before Independence, so the order begins B, D and options a and d go. Option c exchanges Gokak and McCutchion, which are only five years apart.
+
+N: 5
+U: 6
+T: Devy, After Amnesia, terms
+Q: In G. N. Devy's *After Amnesia*, what does *marga* stand for?
+a) The Western tradition that came with colonial education
+b) The regional traditions of the modern Indian languages
+c) The high, pan-Indian tradition linked with Sanskrit
+d) The tradition of Indian writing in English
+ANS: c
+EXP: Devy sorts the traditions into *marga* (the high Sanskrit way), *desi* (the way of the regions) and *videshi* (the foreign way). Option b is *desi*, and it tempts because Devy's sympathy lies there: for him the forgotten part is the bhasha centuries, not the Sanskrit age.
+
+N: 6
+U: 6
+T: Goddess English
+Q: Which statements about the Dalit "Goddess English" are correct?
+A. She was brought out in 2010 at Banka village in Uttar Pradesh.
+B. She holds a pen and the Constitution of India and stands on a computer.
+C. She was designed by the British Council for its rural schools.
+D. Chandra Bhan Prasad stands behind the idea.
+E. Her temple was completed with the support of the state government.
+a) A, B and D only
+b) A, C and E only
+c) B, C and D only
+d) A, D and E only
+ANS: a
+EXP: The figure was Prasad's plan, and each object in it has a meaning: literacy, equality before the law, modern work. The authorities stopped the building of the temple, so E is false. C is an invention, and with C and E struck out only one option is left.
+
+N: 7
+U: 6
+T: Viswanathan, assertion and reason
+Q: Read the assertion and the reason.
+Assertion A: According to Gauri Viswanathan, English literature took over in India a moral task that in Britain belonged largely to religious teaching.
+Reason R: The Company feared the effects of open Christian teaching in its schools and wished to appear neutral in religion.
+a) Both A and R are true, but R is not the correct explanation of A
+b) Both A and R are true, and R is the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: b
+EXP: This is the heart of *Masks of Conquest*: because the Bible could not be taught openly, literature had to bring its values in secular dress. R gives the cause of A, so option a is wrong. Ask "why literature and not scripture?" and R is the answer.
+
+N: 8
+U: 6
+T: Anthologies and the bhashas
+Q: Which anthology of 2001 gave translated writers a large place, and so served as an answer to Rushdie's high claim of 1997 for Indian prose in English?
+a) *Post-Colonial Translation*
+b) *The Golden Treasury of Indo-Anglian Poetry*
+c) *The Perishable Empire*
+d) *The Picador Book of Modern Indian Literature*
+ANS: d
+EXP: Amit Chaudhuri edited it. *Post-Colonial Translation* (Bassnett and Trivedi, 1999) is the tempting option because its subject is translation, but it is a book of theory and not an anthology. *The Golden Treasury* is Gokak's selection of poems written in English.
+
+N: 9
+U: 6
+T: Early Indian writing in English
+Q: Match the writers with their works.
+| A. Dean Mahomed | I. *Saguna* |
+| B. Krupabai Satthianadhan | II. *The Revelations of an Orderly* |
+| C. Kamala Satthianadhan | III. *Travels*, 1794 |
+| D. Panchkouree Khan | IV. *Stories from Indian Christian Life* |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-II, B-I, C-IV, D-III
+d) A-II, B-IV, C-I, D-III
+ANS: b
+EXP: Dean Mahomed's *Travels* of 1794 is the first book in English by an Indian, which leaves a and b. The two Satthianadhans are the trap: Krupabai wrote the novels *Saguna* and *Kamala*, while a different woman named Kamala wrote the *Stories* with her husband Samuel. Title *Kamala* and author Kamala are not the same thing.
+
+N: 10
+U: 6
+T: Dalit life writing and languages
+Q: Match the works with the languages in which they were written.
+| A. *Karukku* | I. Hindi |
+| B. *Joothan* | II. Marathi |
+| C. *Aaydan* | III. Kannada |
+| D. *Kusumabale* | IV. Tamil |
+a) A-IV, B-I, C-II, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-II, C-I, D-III
+d) A-IV, B-I, C-III, D-II
+ANS: a
+EXP: Bama wrote *Karukku* in Tamil, Omprakash Valmiki *Joothan* in Hindi, Urmila Pawar *Aaydan* in Marathi and Devanur Mahadeva *Kusumabale* in Kannada. Option b exchanges the two southern languages. The title *Kusumabale* could belong to several languages, so go by the author.
+
+N: 11
+U: 6
+T: Sarojini Naidu, introductions
+Q: Who wrote the introduction to Sarojini Naidu's first major volume, *The Golden Threshold* (1905)?
+a) Edmund Gosse
+b) W. B. Yeats
+c) Henry Newbolt
+d) Arthur Symons
+ANS: d
+EXP: Symons, the poet and critic of the 1890s, introduced *The Golden Threshold*. Gosse is the trap, since he advised her to write about India and introduced the next book, *The Bird of Time* (1912). Yeats introduced another Indian poet, Tagore, in the English *Gitanjali*.
+
+N: 12
+U: 6
+T: English and the future
+Q: Who is best known for the view that the world spread of English is a form of "linguistic imperialism", tied to the interests of powerful countries?
+a) David Graddol
+b) Braj B. Kachru
+c) Robert Phillipson
+d) Randolph Quirk
+ANS: c
+EXP: *Linguistic Imperialism* (1992) is Phillipson's book. Graddol also writes on world English, but as a forecaster: he asks what happens when everybody has it. Kachru is tempting for an Indian reader, yet he celebrates the many new Englishes, and Quirk defends one standard.

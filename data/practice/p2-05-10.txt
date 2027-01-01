@@ -1,0 +1,159 @@
+# id: pr-p2-05-10
+# title: Practice: Testing, syllabus, stylistics and technology
+# paper: 2
+# lesson: p2-05-10
+
+N: 1
+U: 5
+T: Kinds of test
+Q: A university in Canada wants to know whether foreign applicants can follow lectures in English. It does not ask where or how they learnt the language. Which kind of test does it need?
+a) An achievement test
+b) A proficiency test
+c) A diagnostic test
+d) An aptitude test
+ANS: b
+EXP: The test looks forward to a use of English and is tied to no course, so it is a proficiency test, like IELTS. An achievement test is the tempting option, but it looks back and asks whether the content of one particular course has been learnt. Aptitude would be a forecast of how well a person could learn, before any learning.
+
+N: 2
+U: 5
+T: Kinds of validity
+Q: Match the kind of validity with the question it asks.
+| A. Content | I. Does the test look right to candidates and the public? |
+| B. Concurrent | II. Do its results foretell later success? |
+| C. Predictive | III. Do its results agree with those of another trusted test taken now? |
+| D. Face | IV. Does the test sample what the course has taught? |
+a) A-IV, B-II, C-III, D-I
+b) A-I, B-III, C-II, D-IV
+c) A-III, B-IV, C-II, D-I
+d) A-IV, B-III, C-II, D-I
+ANS: d
+EXP: *Concurrent* means running at the same time, and *predict* means to say before. These two Latin hints fix B and C and remove option a, which exchanges them. Face validity is only about appearance, so A must be IV, the content of the course.
+
+N: 3
+U: 5
+T: Washback
+Q: After a speaking test was added to the school-leaving examination, teachers began to spend two lessons a week on conversation. What is this an example of?
+a) Positive washback
+b) High reliability
+c) Predictive validity
+d) Norm-referencing
+ANS: a
+EXP: Washback, or backwash, is the effect of a test on teaching and learning, and here the effect is a good one. Predictive validity tempts because the examination seems to cause something later, but that term means that the scores foretell future performance. Nothing is said about the consistency of the marks.
+
+N: 4
+U: 5
+T: Types of syllabus
+Q: Match the syllabus with a likely chapter title.
+| A. Structural | I. At the Railway Station |
+| B. Situational | II. Refusing an Invitation |
+| C. Functional | III. Design a Poster for the School Fair |
+| D. Task-based | IV. The Past Perfect |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-IV, B-I, C-III, D-II
+ANS: c
+EXP: Ask what the unit is made of: a tense is a structure, a station is a place, refusing is something done with words, and a poster is a task with a result. The hard pair is C and D. A function is a single use of language, while a task is an activity in which many uses of language may occur.
+
+N: 5
+U: 5
+T: Hutchinson and Waters, target needs
+Q: A hotel in Goa finds that its receptionists must be able to handle complaints on the telephone, that they cannot yet do so, and that they themselves would rather learn to write blogs. In the terms of Hutchinson and Waters, these are, in this order:
+a) wants, lacks, necessities
+b) necessities, lacks, wants
+c) lacks, necessities, wants
+d) necessities, wants, lacks
+ANS: b
+EXP: What the job demands is a necessity, what is missing is a lack, and what the learner would like is a want. Option d is the trap for quick readers, because people often confuse a lack (seen from outside) with a want (felt by the learner). All three are parts of the target needs in *English for Specific Purposes* (1987).
+
+N: 6
+U: 5
+T: Swales, CARS model
+Q: In John Swales's model for the introduction of a research article, which order of moves is correct?
+a) Establishing a niche, occupying the niche, establishing a territory
+b) Occupying the niche, establishing a territory, establishing a niche
+c) Establishing a territory, occupying the niche, establishing a niche
+d) Establishing a territory, establishing a niche, occupying the niche
+ANS: d
+EXP: First the writer shows that the field matters (territory), then that something in it is missing (niche), then that this paper supplies it (occupying). You cannot occupy a niche before it has been shown, and this rules out b and c. Option a forgets that a gap can only be seen inside a field.
+
+N: 7
+U: 5
+T: Cohesion, types of tie
+Q: Match the cohesive tie with the example.
+| A. Substitution | I. "I phoned Meera, but there was no answer." |
+| B. Ellipsis | II. "These shoes are tight. Have you bigger ones?" |
+| C. Conjunction | III. "He grows roses. The flowers go to Delhi." |
+| D. Lexical cohesion | IV. "Can you swim?" "Yes, I can." |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-IV, C-III, D-I
+d) A-II, B-III, C-I, D-IV
+ANS: a
+EXP: *Ones* stands in place of *shoes*, so II is substitution. After "I can" the verb *swim* is simply missing, so IV is ellipsis, and option b mixes these two up. The test is easy: in substitution there is a small word in the place, in ellipsis there is nothing. *Roses* and *flowers* are linked by vocabulary alone.
+
+N: 8
+U: 5
+T: Reliability and validity, assertion and reason
+Q: Read the assertion and the reason.
+Assertion A: A highly reliable test may still have little validity.
+Reason R: Reliability concerns the consistency of results, not whether the right ability is being measured.
+a) Both A and R are true, but R is not the correct explanation of A
+b) Both A and R are true, and R is the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: b
+EXP: A tape that always shows the same number may be held against the wrong part of the body. R says precisely this in general terms, so it explains A. The opposite sentence, that a valid test may be quite unreliable, would be false, because results that change by chance measure nothing.
+
+N: 9
+U: 5
+T: Leech, kinds of deviation
+Q: Match the deviation with the case.
+| A. Lexical | I. A poem printed without any capital letters |
+| B. Graphological | II. The metaphor "the child is father of the man" |
+| C. Semantic | III. An old word such as "eftsoons" in a modern poem |
+| D. Of historical period | IV. A word that the poet has invented |
+a) A-III, B-I, C-II, D-IV
+b) A-IV, B-II, C-I, D-III
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: Ask which rule is broken: the word stock, the spelling and layout, the sense, or the limits of one's own time. Option a is the serious rival, because an old word and an invented word are both strange words. But the old word once existed in the dictionary, while the invented one never did, and Leech keeps them apart.
+
+N: 10
+U: 5
+T: Order, 1953 to 1990
+Q: Arrange these in chronological order.
+A. John Swales, *Genre Analysis*
+B. Michael West, *A General Service List of English Words*
+C. D. A. Wilkins, *Notional Syllabuses*
+D. Beginning of the Survey of English Usage
+E. Bloom's taxonomy of educational objectives
+a) B, D, E, C, A
+b) E, B, D, C, A
+c) B, E, D, A, C
+d) B, E, D, C, A
+ANS: d
+EXP: 1953, 1956, 1959, 1976, 1990: the first three stand exactly three years apart. Option a exchanges Bloom and the Survey, the closest pair. Wilkins must come before Swales, since notions belong to the early communicative years and genre to the later growth of ESP.
+
+N: 11
+U: 5
+T: Warschauer, phases of CALL
+Q: In which of Mark Warschauer's phases of CALL is the computer mainly a tireless drill master that says "right" or "wrong"?
+a) Behaviouristic
+b) Communicative
+c) Integrative
+d) Blended
+ANS: a
+EXP: Drill with quick reward fits the theory of habit formation, and the PLATO system is the usual example. In the communicative phase the computer stimulates thought and talk, and in the integrative phase it opens the way to authentic texts and other people. *Blended* describes a mixture of classroom and online work and is not one of the phases.
+
+N: 12
+U: 5
+T: Cohesion and coherence
+Q: "There's someone at the door." "My hands are wet." "All right, I'll go." Which description fits this exchange best?
+a) It is cohesive but not coherent.
+b) It is neither cohesive nor coherent.
+c) It is coherent although it has hardly any cohesive ties.
+d) It is coherent only because of lexical repetition.
+ANS: c
+EXP: No word of one line points back to a word of another, yet we understand that wet hands are an excuse for not opening. Coherence lies in the mind of the reader, cohesion on the page. Option b tempts someone who thinks that the two always come together, and option d is false because no word is repeated.

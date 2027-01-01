@@ -1,0 +1,161 @@
+# id: pr-p2-09-12
+# title: Practice: Ecocriticism and the newer studies
+# paper: 2
+# lesson: p2-09-12
+
+N: 1
+U: 9
+T: Rueckert, the word ecocriticism
+Q: Who used the word "ecocriticism" in the title of an essay in 1978, years before the movement had an association or a journal?
+a) Joseph Meeker
+b) Cheryll Glotfelty
+c) William Rueckert
+d) Leo Marx
+ANS: c
+EXP: Rueckert's essay is "Literature and Ecology: An Experiment in Ecocriticism". Glotfelty is tempting because she gave the standard definition, but she took up the word later and edited the *Reader* in 1996. Meeker spoke of "literary ecology" in 1974, and Leo Marx wrote *The Machine in the Garden*.
+
+N: 2
+U: 9
+T: Environmental thinkers and terms
+Q: Match the terms with the thinkers.
+| A. Deep ecology | I. Murray Bookchin |
+| B. Social ecology | II. Rob Nixon |
+| C. Slow violence | III. Timothy Morton |
+| D. Hyperobjects | IV. Arne Naess |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-I, C-III, D-II
+d) A-III, B-I, C-II, D-IV
+ANS: b
+EXP: Naess gives nature value in itself (deep), while Bookchin traces the harm to rule inside human society (social). Option a exchanges these two, which is the usual slip. Nixon's slow violence spreads over time, and Morton's hyperobject is a thing too large to be seen whole; c exchanges them.
+
+N: 3
+U: 9
+T: Environmental writing, chronology
+Q: Arrange these books in the order of their first publication.
+A. *The Ecocriticism Reader*
+B. *Silent Spring*
+C. *Staying Alive*
+D. *Slow Violence and the Environmentalism of the Poor*
+E. *A Sand County Almanac*
+a) B, E, C, A, D
+b) E, B, A, C, D
+c) B, E, A, D, C
+d) E, B, C, A, D
+ANS: d
+EXP: Leopold's *Almanac* is from 1949, Carson from 1962, Shiva from 1988, Glotfelty and Fromm from 1996, Nixon from 2011. Carson is often called the beginning of modern environmentalism, so a and c put her first, but Leopold's land ethic is older. Between b and d remember that Shiva wrote before the *Reader* existed.
+
+N: 4
+U: 9
+T: Guha on deep ecology
+Q: Read the assertion and the reason.
+Assertion (A): Ramachandra Guha warns against carrying the American ideal of wilderness over to India.
+Reason (R): In a densely settled country, land set apart as empty wilderness can mean that poor people who live from it are driven out.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: In his essay of 1989 Guha says that wilderness protection moved to India takes resources from the poor and gives them to the rich, and tiger reserves are his example. R is thus the very reason of A. A learner who thinks that every environmentalist loves wilderness will doubt A and choose d.
+
+N: 5
+U: 9
+T: Garrard, tropes of ecocriticism
+Q: Greg Garrard's handbook *Ecocriticism* arranges the field by large tropes, one for each chapter. Which of these is NOT one of them?
+a) Apocalypse
+b) Hybridity
+c) Dwelling
+d) Wilderness
+ANS: b
+EXP: Garrard's tropes include pollution, pastoral, wilderness, apocalypse, dwelling, animals and the earth. Hybridity is Homi Bhabha's word in postcolonial theory. Dwelling looks like the stranger because it is an everyday word, but it comes from Heidegger and is a regular ecocritical term.
+
+N: 6
+U: 9
+T: Caruth, Tancred and Clorinda
+Q: A knight kills the woman he loves without knowing her. Later he strikes a tree, and her voice cries out that he has wounded her again. Which theorist reads this story from Tasso as an image of traumatic repetition?
+a) Cathy Caruth
+b) Marianne Hirsch
+c) Suzanne Keen
+d) Lauren Berlant
+ANS: a
+EXP: Caruth opens *Unclaimed Experience* (1996) with Tancred and Clorinda, a story that Freud had already used in *Beyond the Pleasure Principle*. The wound that returns and speaks is her picture of trauma. Hirsch is near in subject, but her postmemory is about the children of those who suffered.
+
+N: 7
+U: 9
+T: Memory studies, terms and critics
+Q: Match the critics with their terms.
+| A. Maurice Halbwachs | I. Postmemory |
+| B. Pierre Nora | II. Multidirectional memory |
+| C. Marianne Hirsch | III. Collective memory |
+| D. Michael Rothberg | IV. Sites of memory |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-I, C-IV, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Halbwachs founded the study of collective memory, and Nora followed with *lieux de mémoire*, the places where memory is stored. Option a turns these two Frenchmen round. Hirsch's "post" means the generation after, and Rothberg's memories go in many directions without competing, so b is wrong as well.
+
+N: 8
+U: 9
+T: Jakobson, three kinds of translation
+Q: A dancer turns a short story by Tagore into a ballet without words. In Roman Jakobson's scheme of 1959 this is
+a) intralingual translation
+b) interlingual translation
+c) intersemiotic translation
+d) not translation at all, since no second language is used
+ANS: c
+EXP: The story moves from the system of words to another system of signs, the moving body, and Jakobson calls this intersemiotic translation or transmutation. Option d follows the everyday meaning of translation, which is exactly what Jakobson widened. Intralingual is rewording inside one language.
+
+N: 9
+U: 9
+T: Damrosch, world literature
+Q: Which of these statements agree with David Damrosch's *What Is World Literature?*
+A. World literature is the sum of all the literatures of the world.
+B. World literature is writing that gains in translation.
+C. World literature is a mode of circulation and of reading.
+D. World literature is a fixed canon of masterpieces.
+a) A and D only
+b) B and C only
+c) A, B and C only
+d) B, C and D only
+ANS: b
+EXP: For Damrosch a work becomes world literature when it circulates actively beyond its home, and it may gain by the journey. He refuses both the endless heap (A) and the closed list (D). D tempts because older courses did teach "world literature" as a list of great books.
+
+N: 10
+U: 9
+T: Disability, social model
+Q: "A woman in a wheelchair can work in any office. It is the staircase at the door that keeps her out." Which idea does this remark express?
+a) The social model of disability
+b) The medical model of disability
+c) Narrative prosthesis
+d) The normate
+ANS: a
+EXP: The remark puts the problem in the building, that is in society, and not in the body. That is the social model; the medical model would speak of her legs and a cure. Narrative prosthesis is about the use that stories make of disability, and the normate is the figure who is taken as normal.
+
+N: 11
+U: 9
+T: Translation studies, works and authors
+Q: Match the books with their authors.
+| A. *After Babel* | I. Tejaswini Niranjana |
+| B. *Siting Translation* | II. Lawrence Venuti |
+| C. *The Translator's Invisibility* | III. Eugene Nida |
+| D. *Toward a Science of Translating* | IV. George Steiner |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-II, B-I, C-IV, D-III
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Steiner's *After Babel* (1975) is the large philosophical book; Nida, who worked on Bible translation, called his study a "science" in 1964. Option a exchanges the two books of the 1990s: "siting", placing translation in colonial history, is Niranjana, and the translator whom nobody sees is Venuti.
+
+N: 12
+U: 9
+T: Posthumanism and transhumanism
+Q: Consider these two statements.
+Statement I: Transhumanism hopes to improve human beings by technology and so keeps much of the humanist ideal.
+Statement II: In *How We Became Posthuman* N. Katherine Hayles welcomes the idea that mind can be pure information without a body.
+a) Both statements are true
+b) Both statements are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: c
+EXP: Transhumanism wants a stronger and longer-lived man, so the old hero stays at the centre, and I is true. Hayles tells the story of "how information lost its body" in order to object to it, since she insists on embodiment. The title sounds like a celebration, and that is why a attracts.

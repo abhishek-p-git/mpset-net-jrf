@@ -1,0 +1,97 @@
+N: 1
+T: Hulme, Romanticism and Classicism
+Q: "Romanticism and Classicism" में T. E. Hulme मानव स्वभाव के दो नज़रियों को दिखाने के लिए दो चीज़ों का सहारा लेते हैं। कौन सा जोड़ा सही है?
+a) romantic इंसान को mirror मानता है, classicist उसे lamp
+b) romantic इंसान को bucket मानता है, classicist उसे well
+c) romantic इंसान को halo मानता है, classicist उसे gig lamp
+d) romantic इंसान को well मानता है, classicist उसे bucket
+EXP: कुएँ (well) में छिपा हुआ भंडार होता है, और romantic इंसान को ऐसा ही मानता है। बाल्टी (bucket) में उतना ही आता है जितनी उसकी सीमा है, और उसे व्यवस्था और tradition चाहिए। option b इस जोड़े को उलट देता है, mirror और lamp M. H. Abrams के हैं, और halo Virginia Woolf का।
+
+N: 2
+T: I. A. Richards, terms
+Q: I. A. Richards के terms को उनके अर्थ से मिलाइए।
+| A. Tenor | I. सुनने वाले के प्रति बोलने वाले का रवैया |
+| B. Tone | II. ऐसा वाक्य जिसका काम भावना पर असर डालना है, तथ्य के प्रति सच्चा होना नहीं |
+| C. Stock response | III. वह चीज़ जिसके बारे में metaphor असल में बात करता है |
+| D. Pseudo-statement | IV. पहले से तैयार प्रतिक्रिया जो कविता में बाहर से लाई जाती है |
+EXP: tenor विषय है और vehicle वह image जो उसे ढोकर लाती है, इसलिए A का जोड़ III है और options c और d गिर जाते हैं। बचते हैं C और D: stock response पाठक की चीज़ है, pseudo-statement कविता की।
+
+N: 3
+T: Shakespeare की आलोचना, क्रम
+Q: Shakespeare पर इन रचनाओं को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: Bradley की किताब 1904 की है, Wilson Knight की 1930 की, Knights का निबंध 1933 का और Spurgeon की किताब 1935 की। Knights का शीर्षक Bradley का मज़ाक़ उड़ाता है, इसलिए Bradley पहले आएँगे और option c तुरंत बाहर। options b और d दोनों Knights को पड़ोसी के ग़लत तरफ़ रख देते हैं।
+
+N: 4
+T: Forster, story और plot
+Q: E. M. Forster की *Aspects of the Novel* के अर्थ में इनमें से कौन सा वाक्य सिर्फ़ *story* नहीं, *plot* देता है?
+a) The king died, and then the queen died.
+b) The king died in the morning and the queen died at night.
+c) The king died, and then the queen died of grief.
+d) First the king died, next the queen died, and last of all the prince was crowned.
+EXP: story घटनाओं को समय के क्रम में बताती है। plot उसमें कारण जोड़ता है, और कारण सिर्फ़ "of grief" देता है। option d में घटनाएँ ज़्यादा हैं, पर वह भी सिर्फ़ "और फिर?" का जवाब देता है।
+
+N: 5
+T: T. S. Eliot, Tradition and the Individual Talent
+Q: कौन से statements T. S. Eliot के "Tradition and the Individual Talent" से मेल खाते हैं?
+A. tradition हर कवि को विरासत में, बिना मेहनत के मिल जाती है।
+B. सचमुच नई रचना उन रचनाओं का क्रम बदल देती है जो उससे पहले खड़ी थीं।
+C. ईमानदार आलोचना का ध्यान कविता पर होता है, कवि पर नहीं।
+D. कलाकार जितना पूर्ण होगा, उसमें दुख सहने वाला आदमी और रचने वाला मन उतने ही पूरी तरह अलग होंगे।
+a) सिर्फ़ A, B और C
+b) सिर्फ़ A, C और D
+c) सिर्फ़ B, C और D
+d) सिर्फ़ A, B और D
+EXP: Eliot कहते हैं कि tradition विरासत में नहीं मिल सकती और बड़ी मेहनत से कमानी पड़ती है, इसलिए A ग़लत है। c को छोड़कर हर option में A है, यानी यही एक वाक्य काफ़ी है। B, C और D उनके अपने तर्क के तीन क़दम हैं।
+
+N: 6
+T: G. Wilson Knight, spatial reading
+Q: Assertion (A): G. Wilson Knight, Shakespeare को पढ़ने के अपने तरीके को "spatial" कहते हैं।
+Reason (R): वे चाहते हैं कि नाटक की images और themes एक साथ, एक पूरी चीज़ की तरह देखी जाएँ, सिर्फ़ समय में चलती कहानी की तरह नहीं।
+a) A और R दोनों सही हैं और R, A की व्याख्या करता है
+b) A और R दोनों सही हैं पर R, A की व्याख्या नहीं करता
+c) A सही है पर R ग़लत है
+d) A ग़लत है पर R सही है
+EXP: *spatial* शब्द *temporal* के सामने रखा गया है: नाटक का plot समय में चलता है, पर उसका माहौल हर बिंदु पर मौजूद रहता है, जैसे किसी तस्वीर के सारे हिस्से एक साथ मौजूद होते हैं। R ठीक यही कहता है, यानी यही इस नाम का कारण है, इसलिए b नहीं टिकता।
+
+N: 7
+T: Spurgeon, Shakespeare's Imagery
+Q: Caroline Spurgeon के अनुसार *Macbeth* में कौन सी image बार-बार लौटती है और नायक को उसकी चुराई हुई बड़ाई में दिखाती है?
+a) छिपा हुआ फोड़ा
+b) ऐसे कपड़े जो नाप के नहीं हैं
+c) अँधेरे के सामने मशालें और तारे
+d) चिकना खाना और रसोई
+EXP: Macbeth के नए सम्मान उस पर ऐसे लटकते हैं जैसे छोटे आदमी पर दानव का चोग़ा। फोड़ा और बीमारी *Hamlet* की images हैं, अँधेरे के सामने रोशनी *Romeo and Juliet* की, और खाना *Troilus and Cressida* का।
+
+N: 8
+T: Empson, ambiguity का पहला प्रकार
+Q: Shakespeare की पंक्ति "Bare ruined choirs, where late the sweet birds sang" पर William Empson की मशहूर टिप्पणी इस तुलना के बहुत से कारण खोजती है, जो सब एक ही समय में काम करते हैं। यह पंक्ति ambiguity के किस प्रकार का उदाहरण है?
+a) पहला
+b) तीसरा
+c) पाँचवाँ
+d) सातवाँ
+EXP: पहले प्रकार में एक ही बात कई तरह से एक साथ असर करती है। यहाँ सारे कारण एक दूसरे को सहारा देते हैं, जबकि तीसरा प्रकार ऐसे दो अर्थ जोड़ता है जिनका कोई रिश्ता नहीं, और सातवाँ लेखक के मन का विरोध दिखाता है।
+
+N: 9
+T: Pound, कविता के तीन प्रकार
+Q: Ezra Pound "the dance of the intellect among words" की बात करते हैं। यह वाक्यांश उनके किस term का वर्णन है?
+EXP: Logopoeia शब्द की आदतों और उसके आम इस्तेमाल से खेलकर काम करता है। Melopoeia शब्दों को ध्वनि से भरता है और phanopoeia आँखों के सामने बनने वाली image से। "Dance" सुनकर संगीत की याद आ सकती है, पर यहाँ नाचने वाली चीज़ बुद्धि है।
+
+N: 10
+T: Leavis और उनके आलोचक
+Q: 1937 में एक विद्वान ने F. R. Leavis की *Revaluation* की तारीफ़ की, पर उनसे कहा कि वे अपनी आलोचना की बुनियादी मान्यताएँ खुलकर बताएँ और उनका बचाव करें। Leavis का जवाब था कि आलोचना दर्शन नहीं है। वह विद्वान कौन था?
+EXP: Wellek की चिट्ठी और Leavis का जवाब *Scrutiny* में छपे, और जवाब *The Common Pursuit* में "Literary Criticism and Philosophy" नाम से फिर छपा। C. S. Lewis ने भी Leavis का विरोध किया, पर Milton और Christianity की जगह को लेकर। बाद में Wellek ने Austin Warren के साथ *Theory of Literature* लिखी।
+
+N: 11
+T: Woolf, आलोचनात्मक गद्य
+Q: Virginia Woolf के निबंधों और किताबों को उनके विचारों से मिलाइए।
+| A. "Modern Fiction" | I. महान मन androgynous होता है |
+| B. "Mr Bennett and Mrs Brown" | II. घर का अत्याचार और बाहर का युद्ध आपस में जुड़े हैं |
+| C. *A Room of One's Own* | III. रेल के डिब्बे में बैठी एक बूढ़ी महिला मानव स्वभाव का रूप है |
+| D. *Three Guineas* | IV. उपन्यासकार को एक आम दिन में एक आम मन को दर्ज करना चाहिए |
+EXP: Mrs Brown ही डिब्बे वाली महिला है, इसलिए B का जोड़ III है और options a और c गिर जाते हैं। androgynous मन का विचार, जो Woolf ने Coleridge से लिया, *A Room of One's Own* (1929) में है, और *Three Guineas* (1938) युद्ध रोकने के बारे में आई एक चिट्ठी का उनका जवाब है।
+
+N: 12
+T: T. S. Eliot, The Frontiers of Criticism
+Q: कविता की बहुत बारीक व्याख्या को "the lemon-squeezer school of criticism" कहकर उसका मज़ाक़ किसने उड़ाया?
+EXP: Eliot ने यह वाक्यांश "The Frontiers of Criticism" (1956) में उन आलोचकों के लिए इस्तेमाल किया जो हर पंक्ति से हर संभव अर्थ निचोड़ते हैं। यह बात चौंकाती है, क्योंकि ऐसी पढ़ाई को बढ़ाने में उनके अपने शुरुआती निबंधों का हाथ था। Empson उस तरह के पाठक हैं जिन पर यह मज़ाक़ बैठता है।

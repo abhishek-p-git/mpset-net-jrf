@@ -500,7 +500,7 @@ b) Total sulphur
 c) Calcium
 d) Total phosphorus
 ANS: c
-EXP: The key gives calcium, which can be high in sludge, especially where lime is used in treatment. Nitrogen is the tempting choice because sludge is valued as a nitrogen and phosphorus fertiliser.
+EXP: The key gives calcium, which can be high in sludge, especially where lime is used in treatment. Check: many tables of sludge composition put total nitrogen first, so a is easy to defend. Nitrogen is the tempting choice because sludge is valued as a nitrogen and phosphorus fertiliser.
 
 N: 39
 U: 9

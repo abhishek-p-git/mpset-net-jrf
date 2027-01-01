@@ -1,0 +1,96 @@
+N: 1
+T: Gellner, nationalism
+Q: किसने यह तर्क दिया कि nationalism औद्योगिक समाज की ज़रूरतों से पैदा होता है, जिसे ऐसे कर्मचारी चाहिए जो एक जगह से दूसरी जगह जा सकें और जिन्हें एक जैसे schools ने एक मानक culture में तैयार किया हो?
+EXP: उद्योग और सबके लिए शिक्षा Gellner की *Nations and Nationalism* (1983) की पहचान हैं। Anderson का नाम लुभाता है, पर उनका कारण print capitalism है। Smith पुरानी जातीय जड़ें ढूँढते हैं, और Renan साथ रहने की रोज़ की इच्छा की बात करते हैं।
+
+N: 2
+T: Nation, किताबें और लेखक
+Q: किताब को उसके लेखक या संपादक से मिलाइए।
+[table]
+EXP: *Invention of Tradition* Hobsbawm और Ranger की है, तो a और c बचे। दोनों में फ़र्क़ B और D का है: *narration* वाला शब्दों का खेल Bhabha का है, और *fragments* (औरतें, किसान, अछूत माने गए लोग) Chatterjee के।
+
+N: 3
+T: Chatterjee, nationalism के moments
+Q: *Nationalist Thought and the Colonial World* में Partha Chatterjee भारतीय nationalism के तीन moments देखते हैं। कौन सी जोड़ियाँ सही हैं?
+[list]
+a) सिर्फ़ A, B और C
+b) सिर्फ़ A, B और D
+c) सिर्फ़ B, C और D
+d) सिर्फ़ A, C और D
+EXP: Chatterjee के यहाँ ठीक तीन moments हैं, और nationalism तब "arrive" करता है जब वह Nehru के साथ राज्य की सोच बन जाता है। "Fragments" उनकी 1993 की बाद वाली किताब के शीर्षक का शब्द है, कोई moment नहीं।
+
+N: 4
+T: Nandy, The Intimate Enemy
+Q: *The Intimate Enemy* में Ashis Nandy दुश्मन को "intimate" क्यों कहते हैं?
+a) क्योंकि ब्रिटिश अफ़सर अक्सर भारतीय घरों में रहते थे
+b) क्योंकि भारतीय राजाओं ने Company से निजी संधियाँ कीं
+c) क्योंकि किताब औपनिवेशिक क़ानून में विवाह का मनोवैज्ञानिक अध्ययन है
+d) क्योंकि colonialism मन में घुस जाता है, और शासित लोग ख़ुद को शासक के मूल्यों से परखने लगते हैं
+EXP: Nandy के लिए सबसे गहरी जीत वह है जिसे शासित लोग अपने भीतर लिए चलते हैं, जैसे जब वे शासक की तरह कड़े और मर्दाना बनने की कोशिश करते हैं। option c इस बात को चारा बनाता है कि वे psychologist हैं, पर किताब colonialism में self के बारे में है, विवाह के बारे में नहीं।
+
+N: 5
+T: Clifford और Gilroy
+Q: कौन सा statement सही है?
+a) *Routes: Travel and Translation in the Late Twentieth Century* Paul Gilroy की है।
+b) जहाज़ James Clifford की *Writing Culture* की केंद्रीय तस्वीर है।
+c) *Routes* James Clifford की है, जबकि जहाज़ Paul Gilroy की *The Black Atlantic* की केंद्रीय तस्वीर है।
+d) Clifford और Gilroy दोनों शुद्ध और जड़ों से बँधी culture के विचार का बचाव करते हैं।
+EXP: *routes* और *roots* का खेल दोनों में है, और options ने उनकी रचनाएँ आपस में बदल दी हैं। Gilroy का जहाज़ Africa, America और Britain को जोड़ता है। दोनों शुद्ध जड़ों के विचार पर हमला करते हैं, इसलिए d उन्हें उलट देता है।
+
+N: 6
+T: Cohen, diaspora की क़िस्में
+Q: Robin Cohen की global diasporas वाली योजना में indenture पर Mauritius और Fiji भेजे गए भारतीय मज़दूर किस क़िस्म में आते हैं?
+EXP: उन्हें contract पर बाग़ानों में काम करने ले जाया गया, इसलिए Cohen उन्हें labour diaspora का मुख्य उदाहरण बनाते हैं। उनके दुख के कारण "victim" लुभाता है, पर उसे वे यहूदियों, अफ़्रीकियों और Armenian लोगों जैसे समुदायों के लिए रखते हैं, जिन्हें किसी तबाही ने उजाड़ा। चीनी उनके यहाँ व्यापारी हैं और ब्रिटिश imperial उदाहरण।
+
+N: 7
+T: Appadurai, scapes
+Q: एक देश विदेशी funds को आराम से shares ख़रीदने देता है, पर विदेशी मज़दूरों को सीमा पर रोक देता है। Appadurai के शब्दों में यह क्या दिखाता है?
+a) कि ideoscape और mediascape एक ही चीज़ हैं।
+b) financescape और ethnoscape के बीच disjuncture।
+c) technoscape का glocalization।
+d) print capitalism के सामने nation का अंत।
+EXP: पैसा financescape है, चलते-फिरते लोग ethnoscape, और *disjuncture* उन धाराओं के लिए उनका शब्द है जो साथ-साथ नहीं चलतीं। glocalization Robertson का शब्द है और global चीज़ों के local रूप के लिए है, जो यहाँ बात ही नहीं है।
+
+N: 8
+T: Phule, Gulamgiri
+Q: Jotirao Phule ने *Gulamgiri* (1873) किसे समर्पित की?
+a) Pune में लड़कियों के पहले school के शिक्षकों को
+b) Mahar regiment के सैनिकों को
+c) United States के उन लोगों को जिन्होंने ग़ुलामी ख़त्म करने के लिए काम किया
+d) Indian National Congress के नेताओं को
+EXP: Phule ने जाति को अमेरिका की ग़ुलामी के बराबर रखा और किताब उन्हें भेंट की जो उसके ख़िलाफ़ लड़े थे, इस उम्मीद में कि उनके अपने देशवासी भी यही करेंगे। लड़कियों का school उनके जीवन का सच्चा तथ्य है और इसलिए अच्छा जाल है। Congress तो 1885 से पहले थी ही नहीं।
+
+N: 9
+T: Ambedkar, जाति
+Q: assertion और reason पढ़िए।
+Assertion (A): "Castes in India" में Ambedkar endogamy को जाति-व्यवस्था की कुंजी मानते हैं।
+Reason (R): जो समूह सिर्फ़ अपने भीतर शादी करता है, वह ख़ुद को बंद और दूसरों से अलग रख सकता है।
+a) A सही है, पर R ग़लत है
+b) A ग़लत है, पर R सही है
+c) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+d) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+EXP: 1916 के paper में Ambedkar जाति की कई निशानियाँ देखते हैं और पाते हैं कि बंद इकाई सिर्फ़ बाहर शादी पर रोक से बनती है। R ठीक यही असर बताता है, इसलिए वह समझाता है कि वे endogamy को पहली जगह क्यों देते हैं।
+
+N: 10
+T: Dalit Panthers, manifesto
+Q: Dalit Panthers के manifesto (1973) ने "Dalit" शब्द को कैसे बरता?
+a) सिर्फ़ Maharashtra के Mahar लोगों के लिए
+b) सब शोषित लोगों के लिए: Scheduled Castes और Tribes, भूमिहीन मज़दूर, ग़रीब किसान, मज़दूर और औरतें
+c) सिर्फ़ उनके लिए जो 1956 में बौद्ध बने
+d) किसी भी नीची जाति से आए Marathi लेखकों के लिए
+EXP: Panthers ने Ambedkar की सोच को Left के विचारों से जोड़ा, और इस तरह *Dalit* उन सबका नाम बन गया जो जाति और वर्ग के नीचे पिसते हैं। options a और c यह बताते हैं कि बहुत से नेता कहाँ से आए थे, न कि उन्होंने क्या परिभाषा दी।
+
+N: 11
+T: Rajadhyaksha, Bollywoodization
+Q: भारतीय cinema के "Bollywoodization" पर Ashish Rajadhyaksha के निबंध की मुख्य बात क्या है?
+a) Bollywood एक बड़ा culture industry है, जिसे हिंदी cinema के बराबर नहीं मान लेना चाहिए।
+b) हिंदी cinema तभी शुरू हुआ जब Hollywood के studios ने Bombay में दफ़्तर खोले।
+c) हिंदी film एक feudal family romance है जो निजी प्रेम को रोकती है।
+d) हिंदी फ़िल्मों को बंगाली art film के realism पर चलना चाहिए।
+EXP: वे 1990 के दशक का वर्णन करते हैं, जब फ़िल्में दुनिया भर के दर्शकों के लिए music, fashion, shows और websites के व्यापार का एक हिस्सा बन गईं। option c एक असली तर्क है, पर वह M. Madhava Prasad का है, *Ideology of the Hindi Film* में।
+
+N: 12
+T: Race और culture, रचनाओं का क्रम
+Q: इन रचनाओं को पहली बार छपने के क्रम में रखिए।
+[list]
+EXP: Du Bois 1903, C. L. R. James 1938, bell hooks 1981, Gilroy 1987 और 1993। Gilroy की दोनों किताबें *Union Jack*, फिर *Atlantic* के क्रम में होनी चाहिए। a और d के बीच फ़ैसला hooks से होता है, जिनकी पहली बड़ी किताब Gilroy की पहली किताब से छह साल पहले आई।

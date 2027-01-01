@@ -1,0 +1,134 @@
+# id: pr-m-06
+# title: Practice: Assertion and reason, Statement I and II
+# paper: 2
+# lesson: m-06
+
+N: 1
+U: 1
+T: The London theatres, 1642 and 1660
+Q: Read the assertion and the reason.
+Assertion (A): The public theatres of London were closed by order of Parliament in 1642.
+Reason (R): After his return Charles II gave patents for two companies of actors, led by Killigrew and Davenant.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: b
+EXP: Both are facts, so the because test decides. R belongs to the years from 1660, and a later event cannot be the cause of an earlier one. Option a tempts because both sentences are about the state and the stage. The reason for A lies in the Civil War and the Puritan dislike of plays.
+
+N: 2
+U: 2
+T: Pope and the closed couplet
+Q: Read the assertion and the reason.
+Assertion (A): Single couplets of Pope are often quoted by themselves, like proverbs.
+Reason (R): In a closed couplet the sentence and the sense are complete within two rhyming lines.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Say it: they can be quoted by themselves, because each is complete in itself. R touches the words "by themselves" in A. Take R away, with sense running on from line to line as in Milton's blank verse, and the habit would go too. Option b is for those who have become too suspicious.
+
+N: 3
+U: 3
+T: Sterne, Tristram Shandy
+Q: Read the two statements about *Tristram Shandy*.
+Statement I: The narrator tells his life in strict order of time, beginning with his birth.
+Statement II: The book contains a page printed entirely in black, in mourning for Parson Yorick.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: Statement I says the opposite of what the novel is famous for: the story runs off in digressions, and Tristram is not born until the third volume. The word "strict" shows where to look. Statement II sounds invented, which makes b tempting, but the black page is real and comes in the first volume.
+
+N: 4
+U: 4
+T: Gibbon, The Decline and Fall
+Q: Read the assertion and the reason.
+Assertion (A): Gibbon ends *The History of the Decline and Fall of the Roman Empire* with the fall of the western empire in the fifth century.
+Reason (R): Gibbon's history came out in six volumes between 1776 and 1788.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: d
+EXP: Judge A with R covered. The western empire ended in 476, but Gibbon goes on for another thousand years, to the fall of Constantinople in 1453 and a last look at Rome in ruins. So A is false. R is exact and true, and that is why b tempts: the correct dates make the first sentence look reliable too.
+
+N: 5
+U: 5
+T: English spelling and silent letters
+Q: Read the assertion and the reason.
+Assertion (A): In English the words *knight* and *gnaw* are written with a first letter that is no longer spoken.
+Reason (R): English spelling was largely settled before certain sounds were lost from speech.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: R is a general rule and A a special case of it. The *k* and the *g* were once spoken, the spelling was fixed with them, and then the sounds fell silent. Without R the letters would have gone together with the sounds. The words "no longer" in A are what R explains, so b is wrong.
+
+N: 6
+U: 6
+T: The first Indian universities
+Q: Read the two statements.
+Statement I: The universities of Calcutta, Bombay and Madras were all founded in 1857.
+Statement II: In their early years they were mainly examining bodies, on the model of the University of London.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: Judge each by itself. The year 1857 is a peg, and the three followed Wood's Despatch of 1854. Statement II is also right: the teaching was done in the affiliated colleges, and the universities set the examinations. Option c tempts because we expect a university to teach, and because II does not "follow" from I; in this type it need not.
+
+N: 7
+U: 7
+T: Raymond Williams on culture
+Q: Read the assertion and the reason.
+Assertion (A): In an early essay Raymond Williams declares that culture is ordinary.
+Reason (R): For Williams the word culture should be kept for the best that has been thought and said.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: The essay "Culture is Ordinary" (1958) gives A. R has the wrong name on it: "the best which has been thought and said" is Matthew Arnold's phrase, and Williams widens culture to a whole way of life. R would even make A less likely. Option b tempts those who recognise the famous phrase and forget to ask whose it is.
+
+N: 8
+U: 8
+T: T. S. Eliot on Hamlet
+Q: Read the two statements about T. S. Eliot's essay on *Hamlet*.
+Statement I: It is in this essay that Eliot speaks of an "objective correlative".
+Statement II: Eliot holds up *Hamlet* as the play in which Shakespeare found the perfect objective correlative.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: Statement I is the textbook fact of 1919. Statement II turns the argument round: Eliot calls the play an artistic failure, because Hamlet's feeling is greater than anything in the play that could carry it. Option a is the trap for those who have learned the term together with the play, but not what Eliot says about it.
+
+N: 9
+U: 9
+T: Barthes and Foucault on the author
+Q: Read the two statements.
+Statement I: In "The Death of the Author" Barthes advises the critic to explain a text through the life of its writer.
+Statement II: In "What Is an Author?" Foucault says that the idea of the author has worked in the same way in every age and for every kind of text.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: b
+EXP: The title alone is enough against Statement I: Barthes attacks exactly this kind of criticism and gives the meaning to the reader. In Statement II look at "every age" and "every kind". Foucault shows the opposite, that the "author function" changes with time and differs, for instance, between science and literature. "Both false" is rare, so d tempts, but II has a clear fault.
+
+N: 10
+U: 10
+T: The list of works cited
+Q: Read the assertion and the reason.
+Assertion (A): In MLA style the list of works cited is arranged by the surnames of the authors.
+Reason (R): The entry for a printed book normally gives its publisher and year of publication.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: b
+EXP: Both are true of the same list, and that is the bait. A speaks of the order of the entries, R of what stands inside one entry, so they answer two different questions. The real reason for A is that the note in the text gives the surname, and the reader must be able to find it quickly.

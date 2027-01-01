@@ -1,0 +1,161 @@
+# id: pr-p2-04-05
+# title: Practice: Victorian prose
+# paper: 2
+# lesson: p2-04-05
+
+N: 1
+U: 4
+T: Victorian prose, phrases and writers
+Q: Match the phrases with the writers.
+|! List I | List II |
+| A. "There is no wealth but life" | I. J. S. Mill |
+| B. "Captains of Industry" | II. Matthew Arnold |
+| C. "spontaneity of consciousness" | III. John Ruskin |
+| D. "better to be Socrates dissatisfied than a fool satisfied" | IV. Thomas Carlyle |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-II, B-IV, C-III, D-I
+ANS: c
+EXP: D speaks of satisfied and dissatisfied people, so it weighs kinds of happiness: Mill. C is Arnold's definition of Hellenism. Option a exchanges the two critics of industry: Carlyle wants strong leaders ("Captains"), while Ruskin corrects the economists' idea of wealth in *Unto This Last*.
+
+N: 2
+U: 4
+T: Carlyle, Past and Present
+Q: Who is the hero of the medieval part of Carlyle's *Past and Present*?
+a) Abbot Samson of Bury St Edmunds
+b) John Ball
+c) Oliver Cromwell
+d) Diogenes Teufelsdröckh
+ANS: a
+EXP: Carlyle read the chronicle of the monk Jocelin of Brakelond and made its firm abbot the model of a true ruler. John Ball is tempting because he is medieval, but he belongs to a book by William Morris. Cromwell is a hero of Carlyle's too, in *On Heroes* and in the *Letters and Speeches*, but not a medieval one.
+
+N: 3
+U: 4
+T: Newman, Apologia Pro Vita Sua
+Q: Assertion (A): In the *Apologia Pro Vita Sua* Newman expresses his regret for having left the Church of England.
+Reason (R): The Greek word *apologia* means a speech made in defence.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: d
+EXP: Newman defends the honesty of his life against Kingsley and regrets nothing about his change of Church. R is true, and it is the very reason why A is false. Option a catches the reader who hears the modern English word "apology" in the title.
+
+N: 4
+U: 4
+T: Ruskin, order of works
+Q: Arrange these works by Ruskin in the order of publication.
+A. *Sesame and Lilies*
+B. *The Seven Lamps of Architecture*
+C. *Praeterita*
+D. *Unto This Last*
+E. *Modern Painters*, volume 1
+a) B, E, D, A, C
+b) E, B, D, A, C
+c) E, D, B, A, C
+d) E, B, A, D, C
+ANS: b
+EXP: 1843, 1849, 1860, 1865 and 1885-89. He moves from painters to buildings, then to wages, then to lectures, and closes with his memories. Option d is the near miss: the lectures on books and women came five years after the essays on economics.
+
+N: 5
+U: 4
+T: Mill and Bentham, utilitarianism
+Q: On which point does Mill's *Utilitarianism* depart from Bentham?
+a) It denies that happiness is the aim of action
+b) It makes the will of God the test of right and wrong
+c) It holds that only the happiness of the person who acts should be counted
+d) It holds that pleasures differ in quality as well as in quantity
+ANS: d
+EXP: Bentham measured only how much pleasure there is. Mill says that some pleasures, those of the mind, are higher in kind. He keeps happiness as the aim, so a is wrong, and both thinkers count everybody's happiness, so c is wrong.
+
+N: 6
+U: 4
+T: Butler, Erewhon
+Q: Which statements about Samuel Butler's *Erewhon* (1872) are correct?
+A. Its title is made from the letters of the word "nowhere".
+B. In Erewhon illness is punished and crime is treated as an illness.
+C. Its author also wrote *Hudibras*.
+D. It contains "The Book of the Machines".
+a) A, B and D only
+b) A and C only
+c) B, C and D only
+d) A, C and D only
+ANS: a
+EXP: *Hudibras* is by an older Samuel Butler, who died in 1680, so C is false and every option with C falls. The "Book of the Machines" asks whether machines may evolve as animals do. The two Butlers share a name and a love of satire, and that is the trap.
+
+N: 7
+U: 4
+T: Ruskin, The Nature of Gothic
+Q: Which statement does NOT agree with Ruskin's chapter "The Nature of Gothic"?
+a) The roughness of Gothic carving is a sign of the workman's freedom
+b) The division of labour really divides the men
+c) Perfect finish is the surest sign of a healthy society
+d) Modern workers suffer because they have no pleasure in their work
+ANS: c
+EXP: Ruskin says the opposite of c: the demand for perfect finish turns the worker into a tool, and noble work is always imperfect. Option a may seem strange at first, since roughness sounds like a fault, but it is his main point.
+
+N: 8
+U: 4
+T: Arnold, Hebraism and Hellenism
+Q: In *Culture and Anarchy* Arnold says that the governing idea of Hebraism is
+a) love of beauty
+b) strictness of conscience
+c) seeing things as they really are
+d) the wish to do as one likes
+ANS: b
+EXP: Hebraism stands for right acting, Hellenism for clear thinking, "spontaneity of consciousness". Option c is the aim of Hellenism, and it is the one that readers exchange. Option d is his description of anarchy.
+
+N: 9
+U: 4
+T: Newman, kinds of works
+Q: Match Newman's works with their kinds.
+|! List I | List II |
+| A. *Loss and Gain* | I. Poem about a soul after death |
+| B. *The Dream of Gerontius* | II. Lectures on education |
+| C. *The Idea of a University* | III. Philosophy of belief |
+| D. *The Grammar of Assent* | IV. Novel of Oxford life |
+a) A-IV, B-I, C-II, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-III, C-II, D-I
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: "Assent" means saying yes to a belief, so D is philosophy, and Gerontius is an old man who dies and meets his judge. Option b is for the reader who takes *Loss and Gain* for a treatise; it is a novel about an Oxford student who becomes a Catholic.
+
+N: 10
+U: 4
+T: Spencer, survival of the fittest
+Q: Who first used the phrase "survival of the fittest"?
+a) Charles Darwin
+b) T. H. Huxley
+c) Alfred Russel Wallace
+d) Herbert Spencer
+ANS: d
+EXP: Spencer used it in his *Principles of Biology* (1864) after reading Darwin. Darwin's own term was "natural selection", and he took over Spencer's phrase in a later edition of the *Origin*, which is why a is tempting. Huxley gave us another word, "agnostic".
+
+N: 11
+U: 4
+T: Mill, On Liberty, the harm principle
+Q: In which case does the principle of Mill's *On Liberty* allow society to use force against a grown person?
+a) He holds an opinion that everybody else thinks false
+b) He is about to do harm to another person
+c) He is ruining his own health by his habits
+d) His way of life offends the customs of his neighbours
+ANS: b
+EXP: The only good reason for force is to prevent harm to others. Option c is the hard one, because we want to help; Mill says that we may advise and beg such a man, but his own good is not enough reason to compel him. Opinions and customs, a and d, are what the book was written to protect.
+
+N: 12
+U: 4
+T: Victorian prose, order of works
+Q: Arrange these works in order of publication.
+A. Newman, *Apologia Pro Vita Sua*
+B. Carlyle, *Past and Present*
+C. Morris, *News from Nowhere*
+D. Pater, *Studies in the History of the Renaissance*
+E. Arnold, *Friendship's Garland*
+a) A, B, E, D, C
+b) B, E, A, D, C
+c) B, A, E, D, C
+d) B, A, D, E, C
+ANS: c
+EXP: 1843, 1864, 1871, 1873 and 1890. Carlyle belongs to the hungry forties and Morris to the socialist years near 1890, so the ends are easy. Options c and d differ only on Arnold and Pater: the *Garland* follows *Culture and Anarchy* (1869) closely, two years before the *Renaissance*.

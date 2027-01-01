@@ -1,0 +1,105 @@
+N: 1
+T: Kant, disinterested pleasure
+Q: चार लोग एक महल के सामने खड़े हैं। *Critique of Judgement* में Kant जिसे शुद्ध *aesthetic* आनंद कहते हैं, वह इनमें से किसे मिल रहा है?
+a) उसे जो सोच रहा है कि यह कितने में बिकेगा
+b) उसे जो इसे बनवाने वाले अमीरों के घमंड की निंदा कर रहा है
+c) उसे जो इसके रूप का आनंद ले रहा है और जिसे परवाह नहीं कि इसे ख़रीदा या इस्तेमाल किया जा सकता है या नहीं
+d) उसे जो ख़ुश है कि इसकी मोटी दीवारें ठंड को रोकेंगी
+EXP: judgement of taste disinterested होता है: वह मालिक होने, उपयोग या नैतिक मूल्य के बारे में कुछ नहीं पूछता। options a और d फ़ायदे के बारे में हैं, और b एक नैतिक फ़ैसला है, जो सही हो सकता है पर सुंदरता का फ़ैसला नहीं है। महल का उदाहरण Kant ने ख़ुद दिया है।
+
+N: 2
+T: Schiller, terms
+Q: Friedrich Schiller के terms को उनके अर्थ से मिलाइए।
+| A. Sense drive | I. सुंदरता के अनुभव में जीवन और नियम को जोड़ता है |
+| B. Form drive | II. ऐसे इंसान की तरह लिखता है जिसने प्रकृति को खो दिया है और जो उसके लिए तरसता है |
+| C. Play drive | III. बदलाव और समय में बहते जीवन की भरपूरता चाहता है |
+| D. Sentimental poet | IV. नियम, एकता और वह चीज़ चाहता है जो बदलती नहीं |
+EXP: play वह drive है जो बाक़ी दो को जोड़ती है, इसलिए C का जोड़ I है और option b गिर जाता है। इंद्रियाँ समय और बदलाव में जीती हैं, form को स्थिर चीज़ चाहिए, और इससे A और B तय हो जाते हैं। Schiller में "sentimental" का मतलब चिंतन करने वाला है, आँसुओं से इसका संबंध नहीं, इसलिए D का जोड़ II है।
+
+N: 3
+T: Wordsworth, कविता पर गद्य, क्रम
+Q: Wordsworth की इन रचनाओं को पहले प्रकाशन के क्रम में रखिए।
+A. "Essay, Supplementary to the Preface", जिसमें वह रुचि पैदा करने की बात है जिससे लेखक का आनंद लिया जाए
+B. *Lyrical Ballads* का Advertisement
+C. "What is a Poet?" वाले जोड़े गए हिस्से के साथ Preface
+D. अपने पहले रूप में Preface
+EXP: Advertisement 1798 का है, Preface 1800 की, उसका बढ़ा हुआ रूप 1802 का, और supplementary essay 1815 की *Poems* के साथ आया। option a उसे लुभाता है जो सोचता है कि पहले संस्करण में ही Preface थी। option b 1815 के निबंध को 1802 के जोड़े गए हिस्से से पहले रख देता है।
+
+N: 4
+T: Wordsworth के ख़िलाफ़ Coleridge, भाषा
+Q: Assertion (A): *Biographia Literaria* में Coleridge नहीं मानते कि कविता की भाषा के लिए गाँव के लोगों की बोली सबसे अच्छा नमूना है।
+Reason (R): उनका मानना है कि इंसानी भाषा का सबसे अच्छा हिस्सा तब बनता है जब मन अपने ही कामों पर सोचता है।
+a) A और R दोनों सही हैं और R, A की व्याख्या करता है
+b) A और R दोनों सही हैं पर R, A की व्याख्या नहीं करता
+c) A सही है पर R ग़लत है
+d) A ग़लत है पर R सही है
+EXP: यह तर्क अध्याय 17 में है। मन के भीतर के कामों के लिए शब्द वे लोग बनाते हैं जो सोचने के बारे में सोचते हैं, और अनपढ़ लोगों का इसमें बहुत कम हाथ होता है। यानी R ठीक वही कारण है जो वे A के लिए देते हैं, इसलिए option b नहीं टिकता। option d तो Wordsworth का अपना पक्ष होगा।
+
+N: 5
+T: Coleridge, symbol और allegory
+Q: *The Statesman's Manual* में Coleridge एक ढंग को "a translation of abstract notions into a picture-language" कहते हैं। यह कौन सा ढंग है?
+EXP: allegory में पहले विचार आता है और तस्वीर सिर्फ़ उसकी पोशाक होती है। symbol, जिसे वे ऊँचा मानते हैं, उसी सच्चाई का हिस्सा होता है जिसे वह दिखाता है, और शाश्वत सत्य उसके भीतर से चमकता है। "translation" शब्द ही उत्तर बता देता है: अनुवाद उस चीज़ का दूसरा रूप होता है जो पहले से मौजूद है।
+
+N: 6
+T: Wordsworth, Lyrical Ballads की Preface
+Q: कौन से statements *Lyrical Ballads* पर Wordsworth की Preface से मेल खाते हैं?
+A. Gray का एक sonnet यह दिखाने के लिए दिया गया है कि उसकी अच्छी पंक्तियाँ अच्छे गद्य से अलग नहीं हैं।
+B. Metre एक बेकार सजावट है जिसे नई कविता को छोड़ देना चाहिए।
+C. जो इंसान गहराई से महसूस करता है पर जिसने कभी देर तक सोचा नहीं, वह भी मूल्यवान कविता लिख सकता है।
+D. इन कविताओं में भावना घटना और स्थिति को महत्व देती है, इसका उल्टा नहीं।
+a) सिर्फ़ A और B
+b) सिर्फ़ B और D
+c) सिर्फ़ A, C और D
+d) सिर्फ़ A और D
+EXP: Wordsworth metre को रखते हैं, क्योंकि वह आनंद देता है और दर्द भरी भावना को नरम करता है, इसलिए B ग़लत है। C उनकी बात का दूसरा हिस्सा भूल जाता है: कवि ने "thought long and deeply" भी किया हो, और इसी वजह से लुभाने वाला option c गिर जाता है।
+
+N: 7
+T: Keats, चिट्ठियाँ और उनके पाने वाले
+Q: Keats ने जिसे चिट्ठी लिखी, उसे चिट्ठी के विचार से मिलाइए।
+| A. Richard Woodhouse | I. "We hate poetry that has a palpable design upon us" |
+| B. J. H. Reynolds | II. camelion Poet, जिसकी कोई Identity नहीं |
+| C. George और Tom Keats | III. हर दरार को क़ीमती धातु से भरने की सलाह |
+| D. P. B. Shelley | IV. बिना चिढ़कर जवाब के पीछे भागे, अनिश्चितता और संदेह में रहना |
+EXP: अपनी रचना को धातु से भरने की सलाह किसी साथी कवि को ही दी जा सकती है, इसलिए D का जोड़ III है और option c गिर जाता है। Negative capability उन्होंने दिसंबर 1817 में अपने दो भाइयों को समझाई, जिससे d हट जाता है। Woodhouse को लिखी chameleon वाली चिट्ठी अक्टूबर 1818 की है, और "design" वाली बात Reynolds को फ़रवरी 1818 में लिखी गई।
+
+N: 8
+T: Peacock, The Four Ages of Poetry
+Q: Peacock के "The Four Ages of Poetry" के आधुनिक चक्र में silver का युग किन लेखकों का है?
+a) Ariosto और Shakespeare
+b) Dryden और Pope
+c) Wordsworth और Southey
+d) मध्ययुग के romance रचने वाले
+EXP: silver, gold के महान युग के बाद आने वाला सफ़ाई और समझदारी का युग है। romance iron हैं, Ariosto और Shakespeare gold, और Lake poets brass। option c इसलिए लुभाता है कि सबसे नए कवि आख़िर में लगते हैं, पर Peacock में आख़िरी युग brass है।
+
+N: 9
+T: Shelley और Wordsworth के वाक्य
+Q: इनमें से कौन सा वाक्य Shelley की *A Defence of Poetry* का नहीं है?
+a) "Poetry is a sword of lightning, ever unsheathed"
+b) "A Poet is a nightingale, who sits in darkness and sings to cheer its own solitude"
+c) "Poetry is the breath and finer spirit of all knowledge"
+d) "Poetry lifts the veil from the hidden beauty of the world"
+EXP: "finer spirit of all knowledge" Wordsworth की Preface से है, जहाँ वे कवि की तुलना वैज्ञानिक से करते हैं। बाक़ी तीन में Shelley की आदत दिखती है, कविता को कोई दहकती या छिपी हुई image देना: तलवार, nightingale, परदा। option c इसलिए लुभाता है कि Shelley भी कविता को ज्ञान से ऊपर रखते हैं।
+
+N: 10
+T: Lamb, On the Tragedies of Shakespeare
+Q: Charles Lamb के अनुसार *King Lear* को मंच पर ठीक से क्यों नहीं खेला जा सकता?
+a) Lear की महानता उसके मन में है, और मंच सिर्फ़ तूफ़ान में खड़ा एक बूढ़ा दिखाता है
+b) नाटक समय और जगह की unities को बहुत बार तोड़ता है
+c) theatres जो text इस्तेमाल करते थे वह बदला हुआ था और उसका अंत सुखद था
+d) Cordelia की मृत्यु आधुनिक दर्शकों के लिए बहुत दर्दनाक है
+EXP: Lamb कहते हैं कि पढ़ते समय हम Lear को देखते नहीं, हम Lear *होते* हैं, जबकि अभिनेता सिर्फ़ कमज़ोर शरीर दे सकता है। Lamb को Nahum Tate के सुखद अंत से शिकायत है, इसलिए c लुभाता है, पर वह नाटक का एक और अपमान है, उसके न खेले जा सकने का कारण नहीं। Cordelia की मृत्यु का दर्द Johnson की परेशानी है।
+
+N: 11
+T: Poe, The Philosophy of Composition
+Q: "The Philosophy of Composition" में Poe "The Raven" के बनने का वर्णन करते हैं। उनके अनुसार उस कविता की योजना किस फ़ैसले से शुरू हुई?
+a) वह नैतिक सत्य जो कविता को सिखाना था
+b) मृत स्त्री का नाम
+c) बोलने वाले के रूप में raven को चुनना
+d) सही लंबाई, ताकि कविता एक बैठक में पढ़ी जा सके
+EXP: Poe लंबाई से सुंदरता के effect पर जाते हैं, फिर उदास tone पर, फिर refrain पर, और उसके बाद ही पक्षी पर। पहले उन्होंने तोते के बारे में सोचा था, यानी raven देर से आया। option a वह चीज़ है जिसे वे heresy of the Didactic कहते हैं।
+
+N: 12
+T: Romantic आलोचना, क्रम
+Q: इन्हें उस क्रम में रखिए जिसमें वे पहली बार *प्रकाशित* हुईं।
+[list]
+EXP: तारीख़ें हैं 1817, 1820, 1823 और 1840। option a 1821 लेकर चलता है, जब Shelley ने Peacock को अपना जवाब *लिखा* था; वह छपा 1840 में, Mary Shelley के हाथों। प्रश्न का शब्द *प्रकाशित* ही चेतावनी है।

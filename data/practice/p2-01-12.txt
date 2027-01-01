@@ -1,0 +1,164 @@
+# id: pr-p2-01-12
+# title: Practice: Indian, African and Caribbean drama
+# paper: 2
+# lesson: p2-01-12
+
+N: 1
+U: 1
+T: Sanskrit plays and playwrights
+Q: Match the Sanskrit plays with what they are known for.
+| A. *Mudrarakshasa* | I. It is written in Prakrit from end to end |
+| B. *Karpuramanjari* | II. A prince gives his body to save a snake |
+| C. *Nagananda* | III. A hero of the epic war dies on the stage |
+| D. *Urubhanga* | IV. A political plot works by means of a signet ring |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-II, B-I, C-III, D-IV
+ANS: b
+EXP: *Mudra* is a seal or signet ring, so A-IV, which removes a and d. *Naga* is a snake, so C-II, and c falls. *Urubhanga* shows the death of Duryodhana, which later rules of the Sanskrit stage would have kept out of sight. The ring of *Sakuntala* tempts some readers to think of love, but *Mudrarakshasa* has no love story.
+
+N: 2
+U: 1
+T: Bhasa, date
+Q: On what ground is Bhasa placed earlier than Kalidasa?
+a) Bharata quotes him in the *Natyashastra*
+b) He is the hero of a history by Kalhana
+c) His plays carry the date of writing in their prologues
+d) Kalidasa names him in the prologue of *Malavikagnimitram*
+ANS: d
+EXP: In that prologue an assistant asks why a new poet should be played when there are famous ones like Bhasa. So Bhasa was already a classic. Option a tempts because the *Natyashastra* is old, but it does not quote him, and Sanskrit plays carry no dates, which is why a mention like this counts for so much.
+
+N: 3
+U: 1
+T: Tagore, The Post Office
+Q: In Tagore's *The Post Office* (*Dak Ghar*), what does the sick boy Amal wait for?
+a) A letter from the King
+b) The breaking of a dam
+c) The return of his brother from the war
+d) A garland of red oleanders
+ANS: a
+EXP: Amal is kept indoors by the doctor and talks to people who pass his window. The new post office makes him hope for a letter from the King. The dam belongs to *Muktadhara* and the red oleanders to *Raktakarabi*, so two wrong options come from Tagore's other plays.
+
+N: 4
+U: 1
+T: Karnad, order of plays
+Q: Arrange these plays by Girish Karnad in the order in which they appeared.
+A. *Naga-Mandala*
+B. *Hayavadana*
+C. *Tughlaq*
+D. *Yayati*
+a) C, D, B, A
+b) D, B, C, A
+c) D, C, B, A
+d) D, C, A, B
+ANS: c
+EXP: The years are 1961, 1964, 1971 and 1988. He began with a story from the *Mahabharata*, went on to history, then to folk theatre. *Naga-Mandala* is the latest of the four, which removes d. *Tughlaq* is the most famous early play, and that makes a tempting, but *Yayati* came first.
+
+N: 5
+U: 1
+T: Sircar, Third Theatre
+Q: Assertion (A): Badal Sircar's Third Theatre does away with the raised stage, the set and the ticket.
+Reason (R): Sircar wanted to bring back the village folk theatre exactly as it had been.
+a) Both (A) and (R) are true, and (R) explains (A)
+b) Both (A) and (R) are true, but (R) does not explain (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: c
+EXP: The word "third" gives the answer: it stands beside two others, the folk theatre of the village and the proscenium theatre of the city, and it copies neither. He gave up stage and ticket so that actors and audience could meet directly and at little cost. Option a tempts because the folk theatre too is played in the open, but going back to it was not his aim.
+
+N: 6
+U: 1
+T: Mohan Rakesh, Adhe Adhure
+Q: Which modern Hindi play has one actor in the parts of all the men whom the heroine Savitri meets in her search for a complete man?
+a) *Andha Yug*
+b) *Adhe Adhure*
+c) *Ashadh Ka Ek Din*
+d) *Lahron Ke Rajhans*
+ANS: b
+EXP: The title means "half and incomplete", and the single actor shows that every man turns out to be the same man. *Ashadh Ka Ek Din* and *Lahron Ke Rajhans* are also by Mohan Rakesh, but they are set in the past, with Kalidasa and with Nanda. *Andha Yug* is Dharamvir Bharati's play on the *Mahabharata* war.
+
+N: 7
+U: 1
+T: Modern dramatists and folk forms
+Q: Match the dramatists with the folk form that each drew on.
+| A. Habib Tanvir | I. Jatra of Bengal |
+| B. Utpal Dutt | II. Tamasha and other forms of Maharashtra |
+| C. Vijay Tendulkar, *Ghashiram Kotwal* | III. Yakshagana of Karnataka |
+| D. Girish Karnad, *Hayavadana* | IV. Nacha of Chhattisgarh |
+a) A-IV, B-I, C-II, D-III
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-III, C-II, D-I
+d) A-I, B-IV, C-II, D-III
+ANS: a
+EXP: Use the map. Karnad is from Karnataka (D-III), which removes c. Dutt is Bengali (B-I), which removes d. Tendulkar wrote in Marathi (C-II), and a is left. Tanvir's company was made up of village actors of Chhattisgarh, whose own comic form is called Nacha.
+
+N: 8
+U: 1
+T: Mahasweta Devi, Mother of 1084
+Q: Which statements about Mahasweta Devi's *Mother of 1084* are correct?
+A. The number in the title is the year in which the story is set.
+B. Sujata is called to identify the body of her son.
+C. The son, Brati, had joined the Naxalite movement.
+D. The mother comes to know her son only after his death.
+E. The play was first written in English.
+a) A, B and C only
+b) B, C and E only
+c) A, D and E only
+d) B, C and D only
+ANS: d
+EXP: 1084 is the number given to the corpse in the morgue, not a year, so A is false and a and c go. Mahasweta Devi wrote in Bengali, so E is false and b goes. The play follows Sujata through one day on which she learns what her son had believed, and why she had not known it.
+
+N: 9
+U: 1
+T: Dattani, plays and subjects
+Q: Match the plays by Mahesh Dattani with their subjects.
+| A. *Tara* | I. Two dancers, and a father who is ashamed of his dancing son |
+| B. *Dance Like a Man* | II. Riots between two communities |
+| C. *Final Solutions* | III. The hijra community |
+| D. *Seven Steps Around the Fire* | IV. Joined twins, and a family that favours the boy |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-III, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: c
+EXP: Tara is a girl's name, and the play is about what was taken from her body for her brother: A-IV, which removes a and d. *Final Solutions* echoes the Nazi phrase for mass murder, so riots and not the hijras: C-II, which removes b. The fire in the last title is the fire of the wedding rite, and tempts one to think of burnt houses.
+
+N: 10
+U: 1
+T: Soyinka, Death and the King's Horseman
+Q: Consider the two statements on Wole Soyinka's *Death and the King's Horseman*.
+Statement I: Olunde, who has studied medicine in England, kills himself in place of his father.
+Statement II: In his note on the play Soyinka advises directors to present it as a clash of cultures.
+a) Statement I is true, but Statement II is false
+b) Statement I is false, but Statement II is true
+c) Both statements are true
+d) Both statements are false
+ANS: a
+EXP: Statement I is the end of the play: the educated son does what Elesin failed to do. Statement II turns Soyinka's note round. He says that the colonial officer is only an incident that sets things off and that the real conflict is inside the Yoruba world, between Elesin's will and his duty. Because Pilkings stops the rite, "clash of cultures" looks right, and that is why it is asked.
+
+N: 11
+U: 1
+T: Fugard, The Island
+Q: In which play do two prisoners under apartheid rehearse a performance of Sophocles's *Antigone*?
+a) Ama Ata Aidoo's *Anowa*
+b) Athol Fugard's *The Island*
+c) Athol Fugard's *The Blood Knot*
+d) Ola Rotimi's *The Gods Are Not to Blame*
+ANS: b
+EXP: The island is Robben Island, and Antigone, who obeys a higher law than the king's, speaks for the prisoners. Fugard made the play with John Kani and Winston Ntshona in 1973. Option d tempts because it too reworks Sophocles, but it takes *Oedipus the King* and moves it to the Yoruba.
+
+N: 12
+U: 1
+T: African plays and characters
+Q: Match the characters with the plays.
+| A. Sidi | I. *The Dilemma of a Ghost* |
+| B. Eulalie | II. *"Master Harold"... and the Boys* |
+| C. Elesin | III. *Death and the King's Horseman* |
+| D. Sam | IV. *The Lion and the Jewel* |
+a) A-I, B-IV, C-III, D-II
+b) A-IV, B-II, C-III, D-I
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-I, C-III, D-II
+ANS: d
+EXP: Sidi is the "jewel", so A-IV, which removes a and c. Eulalie is the Black American wife whom Ato brings home to Ghana, so B-I, and b falls. Two plays here are Soyinka's, so fix his two characters apart: Sidi in the comedy of 1959, Elesin in the tragedy of 1975.

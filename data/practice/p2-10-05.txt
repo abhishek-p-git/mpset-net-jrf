@@ -1,0 +1,159 @@
+# id: pr-p2-10-05
+# title: Practice: Methods, journals and measures
+# paper: 2
+# lesson: p2-10-05
+
+N: 1
+U: 10
+T: h-index
+Q: The eight papers of a scholar have been cited 3, 31, 5, 12, 0, 6, 5 and 2 times. What is the scholar's h-index?
+a) 4
+b) 5
+c) 6
+d) 8
+ANS: b
+EXP: Put the numbers in falling order: 31, 12, 6, 5, 5, 3, 2, 0. The fifth paper has 5 citations, which is enough, and the sixth has only 3, so h = 5. Option d is the number of papers, and a comes from stopping at the first 5 in the list instead of the second.
+
+N: 2
+U: 10
+T: Reliability and validity
+Q: To find out how well students understand poetry, a teacher counts how many lines they can write from memory. The test, repeated after a week, gives almost the same marks. The test is
+a) valid but not reliable
+b) both valid and reliable
+c) neither valid nor reliable
+d) reliable but not valid
+ANS: d
+EXP: The marks come out the same, so the test is consistent, that is, reliable. But it measures memory and not understanding, so it is not valid. Option a turns the two terms round: validity asks whether the right thing is measured.
+
+N: 3
+U: 10
+T: Scholars and their books
+Q: Match the scholar with the book.
+| A. Carolyn Steedman | I. *Soldier Heroes* |
+| B. Graham Dawson | II. *Visual Methodologies* |
+| C. Gillian Rose | III. *Reading the Romance* |
+| D. Janice A. Radway | IV. *Dust* |
+a) A-IV, B-I, C-II, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-IV, C-II, D-III
+ANS: a
+EXP: Steedman's *Dust* is about archives, Dawson's *Soldier Heroes* about war stories and memory, Rose's book about reading images, and Radway's about romance readers. Option d exchanges Steedman and Dawson, the two historians; the archive, where dust collects, gives you Steedman.
+
+N: 4
+U: 10
+T: Geertz, thick description
+Q: Clifford Geertz explains "thick description" with a boy whose eyelid closes for a moment. What does the example show?
+a) That a camera records a culture better than a written account
+b) That an observer should write down only what can be seen and measured
+c) That the same movement can be a twitch or a wink, and the ethnographer must explain which, and what it means there
+d) That gestures have one fixed meaning in all cultures
+ANS: c
+EXP: A thin description reports the movement, and a thick one explains the code that makes it a sign between two people. Option b describes the thin kind, which Geertz finds insufficient, and a camera (a) could not tell the twitch from the wink at all.
+
+N: 5
+U: 10
+T: Radway, Reading the Romance
+Q: Which statements about Janice A. Radway's *Reading the Romance* are correct?
+A. It is based on talks with real readers in a town that the author calls "Smithton".
+B. It was published in 1957, the same year as Hoggart's *The Uses of Literacy*.
+C. It finds that the act of reading is a small protest, while the stories themselves support patriarchy.
+D. It studies only the texts of the novels and leaves the readers aside.
+E. It is a standard example of ethnographic method in the study of literature.
+a) A, B and E only
+b) A, C and E only
+c) B, C and D only
+d) C, D and E only
+ANS: b
+EXP: The book came out in 1984, so B is false, and D contradicts A, since talking to readers is the whole point of the method. That leaves A, C and E. C surprises many readers, because it gives the romance a double effect.
+
+N: 6
+U: 10
+T: Oral history and wrong memories
+Q: Assertion (A): For Alessandro Portelli, a wrong date in an oral account can be valuable evidence.
+Reason (R): The way in which memory changes an event shows what the event meant to the people who remember it.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Workers of Terni moved the death of Luigi Trastulli from 1949 to 1953, because there it made more sense to them. The mistake shows the meaning, so R explains A. Option d is the view that oral history is only worth something when its facts are right.
+
+N: 7
+U: 10
+T: ISBN, ISSN, DOI, ORCID
+Q: Match the code with the thing it identifies.
+| A. ISSN | I. One article on the web, by an address that stays the same |
+| B. DOI | II. The paperback of a novel |
+| C. ORCID | III. *Critical Inquiry* as a whole |
+| D. ISBN | IV. A researcher with a common surname |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-IV, C-I, D-II
+c) A-I, B-III, C-IV, D-II
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: The S in ISSN is for *serial*, so it belongs to a journal, and the B in ISBN is for *book*. Option a exchanges these two. ORCID is the only one of the four that is given to a person.
+
+N: 8
+U: 10
+T: Kinds of interview
+Q: A student goes to meet ten playwrights with the same list of eight questions. When an answer is interesting, she asks for more and lets the talk go its own way for a while. What kind of interview is this?
+a) Structured
+b) Unstructured
+c) Semi-structured
+d) Focus group
+ANS: c
+EXP: A list that is the same for all, with freedom to follow up, is the mark of the semi-structured interview. The fixed list tempts you to say structured, but there nothing may be added. In an unstructured interview there would be no list, and a focus group needs several people in one talk.
+
+N: 9
+U: 10
+T: Emic and etic
+Q: A researcher describes a village festival in the words and categories that the villagers themselves use. This account is called
+a) etic
+b) emic
+c) deictic
+d) proxemic
+ANS: b
+EXP: Kenneth Pike made *emic* from *phonemic* for the view from inside a culture, and *etic* from *phonetic* for the view of the outside observer. Deictic words, such as *here* and *now*, and proxemics, the use of space between people, belong to other parts of language study.
+
+N: 10
+U: 10
+T: Books on research, order
+Q: Arrange these books in the order in which they first appeared.
+A. Gabriele Griffin (ed.), *Research Methods for English Studies*
+B. Umberto Eco, *How to Write a Thesis* (in Italian)
+C. Richard D. Altick, *The Art of Literary Research*
+D. James L. Harner, *Literary Research Guide*
+E. F. W. Bateson, *The Scholar-Critic*
+a) C, B, E, D, A
+b) E, C, B, D, A
+c) C, E, B, D, A
+d) C, E, D, B, A
+ANS: c
+EXP: The years are 1963, 1972, 1977, 1989 and 2005. Option d puts Harner before Eco, which looks right if you think of Eco's English translation of 2015 and not of the Italian book. Altick opens the list and Griffin closes it, and that removes b.
+
+N: 11
+U: 10
+T: Traditions of discourse analysis
+Q: Match the tradition of discourse analysis with a name linked with it.
+| A. Conversation analysis | I. Norman Fairclough |
+| B. Critical discourse analysis | II. Dell Hymes |
+| C. Discursive psychology | III. Harvey Sacks |
+| D. Ethnography of speaking | IV. Jonathan Potter |
+a) A-III, B-IV, C-I, D-II
+b) A-II, B-I, C-IV, D-III
+c) A-I, B-III, C-IV, D-II
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Sacks studied turns in real talk, Fairclough the link of language and power, Potter (with Wetherell) how talk presents the mind, and Hymes speech in its cultural setting. Option b exchanges Sacks and Hymes, both of whom worked on speech; *ethnography* points to Hymes, who was an anthropologist as well.
+
+N: 12
+U: 10
+T: Kinds of peer review
+Q: A journal sends your article, with your name on it, to two experts. You receive their reports but not their names. What is this form of review called?
+a) Single-blind
+b) Double-blind
+c) Open
+d) Post-publication
+ANS: a
+EXP: Only one side, the author, is kept in the dark, so the review is single-blind. In a double-blind review your name would have been removed as well. *Double* tempts because there are two experts, but the word counts the sides that do not know, not the reviewers.

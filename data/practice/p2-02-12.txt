@@ -1,0 +1,160 @@
+# id: pr-p2-02-12
+# title: Practice: British and Irish poetry since Auden
+# paper: 2
+# lesson: p2-02-12
+
+N: 1
+U: 2
+T: Heaney, order of books
+Q: Arrange these collections by Seamus Heaney in the order of their publication.
+A. *North*
+B. *Door into the Dark*
+C. *Station Island*
+D. *Wintering Out*
+a) B, A, D, C
+b) B, D, A, C
+c) D, B, A, C
+d) B, D, C, A
+ANS: b
+EXP: The years are 1969, 1972, 1975 and 1984. Follow the life: he opens the door of the forge, winters out the first bad years of the Troubles, goes north to the bog bodies, and later makes a pilgrimage to Station Island. Option a puts *North* before *Wintering Out*, but the first bog poem, "The Tollund Man", is already in the 1972 book.
+
+N: 2
+U: 2
+T: Anthologies and editors
+Q: Match the anthologies with their editors.
+| A. *New Lines* (1956) | I. A. Alvarez |
+| B. *The New Poetry* (1962) | II. Michael Roberts |
+| C. *The Faber Book of Modern Verse* (1936) | III. Philip Larkin |
+| D. *The Oxford Book of Twentieth-Century English Verse* (1973) | IV. Robert Conquest |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-III, D-II
+c) A-IV, B-II, C-I, D-III
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Conquest made the Movement's own book, and Alvarez answered it six years later with his charge of "gentility". Option a exchanges these two, which is the usual trap because both titles begin with "New". Larkin was 14 in 1936, so he cannot have edited the Faber book, and b falls.
+
+N: 3
+U: 2
+T: Keith Douglas
+Q: A tank soldier comes back to an old battlefield and finds on a dead German gunner the photograph of his girl, Steffi, with a German word for "forget me not" written on it. Who wrote this poem?
+a) Keith Douglas
+b) Henry Reed
+c) Alun Lewis
+d) Sidney Keyes
+ANS: a
+EXP: The poem is "Vergissmeinnicht". Douglas fought in tanks in the North African desert and was killed in Normandy in 1944. Reed tempts because "Naming of Parts" also joins weapons and tenderness, but it is set in a training lesson in an English spring, with no dead body in it.
+
+N: 4
+U: 2
+T: Laureateship, 1984
+Q: Philip Larkin refused the office of Poet Laureate in 1984. Who was appointed in that year, and whom did that poet follow?
+a) Andrew Motion, who followed Ted Hughes
+b) John Betjeman, who followed Cecil Day Lewis
+c) Ted Hughes, who followed John Betjeman
+d) Ted Hughes, who followed Cecil Day Lewis
+ANS: c
+EXP: Betjeman held the post from 1972 until he died in 1984. Every pair in a and b is true in itself, but those changes belong to 1999 and 1972, so read the year in the question first. Option d jumps over Betjeman.
+
+N: 5
+U: 2
+T: Dylan Thomas, villanelle
+Q: Read the two statements.
+Assertion (A): In "Do not go gentle into that good night" the first and the third line of the opening stanza stand together as the last two lines of the poem.
+Reason (R): The poem is a villanelle, a form of nineteen lines built on two rhymes and two refrains.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: In a villanelle the two refrains take turns at the end of the middle stanzas and meet only in the closing quatrain. So the form itself brings "Do not go gentle" and "Rage, rage" together at the end, and R is the cause of A. Option b would be right only if the form had nothing to do with the repetition.
+
+N: 6
+U: 2
+T: Auden, true statements
+Q: Which statements about W. H. Auden are correct?
+A. He was elected Professor of Poetry at Oxford in the 1950s.
+B. He received the Nobel Prize in Literature after he became an American citizen.
+C. His *The Sea and the Mirror* lets the characters of *The Tempest* speak after the play.
+D. He gave the Movement its name in *The Spectator*.
+a) A, B and C only
+b) A and C only
+c) B and D only
+d) A, C and D only
+ANS: b
+EXP: Auden was elected at Oxford in 1956, and *The Sea and the Mirror* (1944) is his commentary on *The Tempest*. He never won the Nobel Prize, so a is the tempting wrong choice: fame is not proof of a prize. J. D. Scott named the Movement in 1954.
+
+N: 7
+U: 2
+T: Poets and books after 1960
+Q: Match the books with their poets.
+| A. *Mercian Hymns* | I. Basil Bunting |
+| B. *The Man with Night Sweats* | II. Carol Ann Duffy |
+| C. *The World's Wife* | III. Geoffrey Hill |
+| D. *Briggflatts* | IV. Thom Gunn |
+a) A-I, B-IV, C-II, D-III
+b) A-III, B-II, C-IV, D-I
+c) A-III, B-IV, C-II, D-I
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: *Mercian Hymns* (1971) brings back King Offa of Mercia, a subject for Hill, the poet of history; that leaves b and c. Gunn's book of 1992 is on friends dying of AIDS in San Francisco, so B-IV. Option a exchanges Hill and Bunting, both hard poets with a Northern or Midland past; *Briggflatts* is named after a Quaker meeting house in Cumbria.
+
+N: 8
+U: 2
+T: Larkin, sources of titles
+Q: Which Philip Larkin poem takes its title from the epitaph that R. L. Stevenson wrote for himself?
+a) "Sad Steps"
+b) "An Arundel Tomb"
+c) "Church Going"
+d) "This Be the Verse"
+ANS: d
+EXP: Stevenson's "Requiem" says "This be the verse you grave for me". Larkin uses the solemn words as the title of a rude little poem on what parents hand down. "An Arundel Tomb" tempts because of the word epitaph, and "Sad Steps" does borrow its title, but from Sidney.
+
+N: 9
+U: 2
+T: Raine, A Martian Sends a Postcard Home
+Q: In Craig Raine's "A Martian Sends a Postcard Home", what does the visitor mean by "Caxtons"?
+a) Books
+b) Motor cars
+c) Telephones
+d) Clocks
+ANS: a
+EXP: William Caxton was the first English printer, so his name stands for what he made, and the Martian sees a book as a bird with many wings. Cars and telephones are in the poem too: the car has its own puzzle, "Model T", and the telephone is a sleeping ghost. The method is always the same: a familiar thing seen by someone who does not know its use.
+
+N: 10
+U: 2
+T: Heaney, bog bodies
+Q: Read the two statements.
+Assertion (A): The bodies in Heaney's "The Tollund Man" and "Punishment" were dug out of bogs in Ireland.
+Reason (R): Heaney met these bodies in P. V. Glob's book *The Bog People*.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: d
+EXP: Glob was a Danish archaeologist. Tollund is in Denmark, and the girl behind "Punishment" was found at Windeby in north Germany. The poems *compare* these old victims with the dead of Northern Ireland, and that comparison is what makes A sound true.
+
+N: 11
+U: 2
+T: Day Lewis as Nicholas Blake
+Q: Which poet of the Auden group wrote detective novels under the name Nicholas Blake and later became Poet Laureate?
+a) Louis MacNeice
+b) Cecil Day Lewis
+c) Stephen Spender
+d) Christopher Isherwood
+ANS: b
+EXP: Day Lewis was Laureate from 1968 to 1972, the only one of the four to hold the post. Isherwood tempts because he wrote novels, but he used his own name and was not a poet. MacNeice died in 1963, before the post was free.
+
+N: 12
+U: 2
+T: Irish poets and poems
+Q: Match the poems with the Irish poets.
+| A. "Ceasefire" | I. Patrick Kavanagh |
+| B. "A Disused Shed in Co. Wexford" | II. Seamus Heaney |
+| C. *The Great Hunger* | III. Michael Longley |
+| D. "Personal Helicon" | IV. Derek Mahon |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: c
+EXP: "Personal Helicon" closes Heaney's first book, so D-II and d goes. *The Great Hunger* (1942) is Kavanagh's long poem on a lonely farmer, C-I, and b goes. Longley, who was trained in the classics, lets Priam kiss the hand of Achilles in "Ceasefire"; option a exchanges him with his friend Mahon.

@@ -1,0 +1,163 @@
+# id: pr-p2-03-07
+# title: Practice: The modernists: Joyce, Woolf, Lawrence
+# paper: 2
+# lesson: p2-03-07
+
+N: 1
+U: 3
+T: Joyce, Ulysses, episodes
+Q: Match the episodes of *Ulysses* with the places where they happen.
+| A. Hades | I. National Library |
+| B. Aeolus | II. Brothel |
+| C. Scylla and Charybdis | III. Cemetery |
+| D. Circe | IV. Newspaper office |
+a) A-III, B-IV, C-II, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-III, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: b
+EXP: Use Homer: Hades is the land of the dead, so a funeral, and Aeolus is the god of winds, so the windy talk of journalists. Circe turned men into pigs, which fits the brothel. Option a swaps the last two, but Stephen explains *Hamlet* in the library.
+
+N: 2
+U: 3
+T: Woolf, chronology
+Q: Arrange these novels by Virginia Woolf in the order of publication.
+A. *The Waves*
+B. *Jacob's Room*
+C. *Night and Day*
+D. *Between the Acts*
+E. *Mrs Dalloway*
+a) B, C, E, A, D
+b) C, B, A, E, D
+c) C, E, B, A, D
+d) C, B, E, A, D
+ANS: d
+EXP: The years are 1919, 1922, 1925, 1931 and 1941. *Between the Acts* came after her death and ends every option, so look at the start. Option a tempts because *Jacob's Room* feels like a beginner's experiment, but the traditional *Night and Day* came before it.
+
+N: 3
+U: 3
+T: Joyce, Finnegans Wake
+Q: Whose theory that history moves in recurring cycles gives *Finnegans Wake* its plan?
+a) Giambattista Vico
+b) Henri Bergson
+c) Oswald Spengler
+d) Friedrich Nietzsche
+ANS: a
+EXP: Vico's ages of gods, heroes and men, followed by a return, lie behind the four books of the *Wake*, and the last sentence runs back into the first. Bergson is the tempting name, but he is the thinker of private, flowing time, not of cycles in history.
+
+N: 4
+U: 3
+T: Joyce, Dubliners
+Q: Joyce told a publisher that he had written one of his books "for the most part in a style of scrupulous meanness". Which book?
+a) *Exiles*
+b) *Finnegans Wake*
+c) *Dubliners*
+d) *Stephen Hero*
+ANS: c
+EXP: He wrote this in 1906 to Grant Richards about *Dubliners*, whose plain, sparing sentences suit the paralysed city. "Meanness" here means giving no more than is needed. *Finnegans Wake* is the opposite, a book of excess.
+
+N: 5
+U: 3
+T: Lawrence, The Rainbow
+Q: Which statements about *The Rainbow* are correct?
+A. Lydia Lensky, a Polish widow, marries Tom Brangwen.
+B. Anna is the daughter of Tom and Lydia.
+C. Ursula is the daughter of Anna and Will.
+D. The novel ends with the marriage of Ursula and Skrebensky.
+a) A and C only
+b) A and B only
+c) A, B and C only
+d) B, C and D only
+ANS: a
+EXP: Anna is Lydia's child from her first marriage and only Tom's stepdaughter, so B is false. That is the fine point, and option c waits for those who miss it. D is false too: the two part, Skrebensky marries another woman, and Ursula is alone when she sees the rainbow.
+
+N: 6
+U: 3
+T: Lawrence, characters
+Q: Match the characters with the novels by D. H. Lawrence.
+| A. Annable | I. *Women in Love* |
+| B. Clara Dawes | II. *The Plumed Serpent* |
+| C. Kate Leslie | III. *The White Peacock* |
+| D. Hermione Roddice | IV. *Sons and Lovers* |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: Kate Leslie is the Irish widow in Mexico, and Clara is the married woman whom Paul Morel loves after Miriam. Hermione is the rich, wilful lady from whom Birkin breaks away. Annable, the gamekeeper of the first novel, points forward to Mellors.
+
+N: 7
+U: 3
+T: Opening sentences
+Q: Match the opening words with the novels.
+| A. "This is the saddest story I have ever heard." | I. *Lady Chatterley's Lover* |
+| B. "Ours is essentially a tragic age, so we refuse to take it tragically." | II. *A Portrait of the Artist as a Young Man* |
+| C. "Once upon a time and a very good time it was" | III. *The Good Soldier* |
+| D. "Stately, plump Buck Mulligan" | IV. *Ulysses* |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-I, C-IV, D-II
+d) A-III, B-II, C-I, D-IV
+ANS: b
+EXP: The child's story of the moocow opens *A Portrait*, and Mulligan stands on the tower at the start of *Ulysses*. Option a is the trap: "saddest" and "tragic" sound alike, but the first is Dowell's confession in Ford and the second is Lawrence on England after the war.
+
+N: 8
+U: 3
+T: Joyce, Oxen of the Sun
+Q: Read the assertion and the reason.
+Assertion (A): The "Oxen of the Sun" episode of *Ulysses* moves through imitations of English prose from early times to modern slang.
+Reason (R): Joyce wanted the growth of the language to run beside the growth of a child in the womb.
+a) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+b) (A) is true, but (R) is false
+c) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+d) (A) is false, but (R) is true
+ANS: c
+EXP: The episode takes place in a maternity hospital while Mrs Purefoy gives birth, and Joyce himself explained the parallel in a letter. R answers the question why the styles follow one another in time, so it explains A, and option a falls.
+
+N: 9
+U: 3
+T: Woolf, The Waves
+Q: Which character in Woolf's *The Waves* is never given a speech of his own, though the six speakers all gather round him in thought?
+a) Bernard
+b) Neville
+c) Louis
+d) Percival
+ANS: d
+EXP: Percival is the admired friend who goes to India and dies there from a fall. His silence makes him the empty centre of the book. Bernard is the opposite: he tells stories all the time and speaks the whole last part alone.
+
+N: 10
+U: 3
+T: Richardson, Pilgrimage
+Q: Who is the heroine through whose mind the whole of Dorothy Richardson's *Pilgrimage* is told?
+a) Miriam Henderson
+b) Miriam Leivers
+c) Rachel Vinrace
+d) Mary Olivier
+ANS: a
+EXP: Miriam Henderson goes as a young teacher to Germany in *Pointed Roofs* (1915), and the sequence never leaves her mind. Option b is Paul Morel's Miriam in Lawrence. Rachel is in Woolf's *The Voyage Out*, and Mary Olivier is the heroine of a novel by May Sinclair.
+
+N: 11
+U: 3
+T: Ford, Parade's End
+Q: Arrange the four novels of Ford Madox Ford's *Parade's End* in the order of publication.
+A. *No More Parades*
+B. *Last Post*
+C. *Some Do Not...*
+D. *A Man Could Stand Up*
+a) A, C, D, B
+b) C, D, A, B
+c) C, A, D, B
+d) A, D, C, B
+ANS: c
+EXP: The years are 1924, 1925, 1926 and 1928. *Last Post* gives itself away as the end, but all four options use it, so you need the first title, *Some Do Not...*. Option a is tempting because *No More Parades* has the word of the general title in it.
+
+N: 12
+U: 3
+T: Lawrence, letter to Garnett
+Q: "You mustn't look in my novel for the old stable ego of the character." Who wrote this, and to whom?
+a) James Joyce to Ezra Pound
+b) D. H. Lawrence to Edward Garnett
+c) Virginia Woolf to Vita Sackville-West
+d) Ford Madox Ford to Joseph Conrad
+ANS: b
+EXP: Lawrence wrote it in June 1914 to defend the book that became *The Rainbow*. He meant a deeper self below the social person, as coal and diamond are both carbon. Woolf shared the doubt about fixed character, but her statement on it is in essays such as "Mr Bennett and Mrs Brown".

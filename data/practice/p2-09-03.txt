@@ -1,0 +1,157 @@
+# id: pr-p2-09-03
+# title: Practice: Foucault
+# paper: 2
+# lesson: p2-09-03
+
+N: 1
+U: 9
+T: Foucault, order of the French originals
+Q: Arrange these books by Michel Foucault in the order in which they first appeared in French.
+A. *Discipline and Punish*
+B. *The Order of Things*
+C. *The Birth of the Clinic*
+D. *The History of Sexuality*, volume 1
+E. *The Archaeology of Knowledge*
+a) C, B, E, A, D
+b) B, C, E, D, A
+c) B, E, C, A, D
+d) C, E, B, D, A
+ANS: a
+EXP: The years are 1963, 1966, 1969, 1975 and 1976. Option c follows the English translations (1970, 1972, 1973, 1977, 1978), so the words "in French" decide the question. The three archaeological books always come before the two books on power.
+
+N: 2
+U: 9
+T: Foucault, ideas in everyday life
+Q: Match the situation in List I with the idea of Foucault's in List II.
+| A. Shoppers behave well under a camera that may not even be switched on | I. Heterotopia |
+| B. A government runs campaigns to raise the birth rate and lower infant deaths | II. Panopticism |
+| C. A specialist studies a damaged lung and hardly notices the man it belongs to | III. Medical gaze |
+| D. A cemetery, a real place with its own time and rules, set apart from the town | IV. Biopolitics |
+a) A-III, B-IV, C-II, D-I
+b) A-II, B-IV, C-III, D-I
+c) A-II, B-I, C-III, D-IV
+d) A-IV, B-II, C-III, D-I
+ANS: b
+EXP: The camera that may or may not be watching is the tower of the Panopticon, the care of a whole population is biopolitics, the look that sees the organ is the medical gaze, and the "other" real place is a heterotopia. Option a tempts because both A and C are about looking; but in C the looker gains knowledge of a body, while in A the one looked at begins to control himself.
+
+N: 3
+U: 9
+T: Discipline and Punish
+Q: Assertion (A): For Foucault, the move from public torture to the prison is not simply a story of growing kindness.
+Reason (R): The new discipline acts without a break on conduct and habits, and so holds people more surely than a rare and bloody show.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: *Discipline and Punish* sets the execution of Damiens beside a prison timetable to show a change in the technique of power and not in its amount of mercy. R tells us why kindness is the wrong name for it, so it explains A. If you put "because" between the two sentences, they join without strain.
+
+N: 4
+U: 9
+T: Foucault, the author function
+Q: In "What Is an Author?" which of these has a writer but, in Foucault's sense, no author?
+a) *Capital*
+b) A private letter
+c) *The Interpretation of Dreams*
+d) A tragedy by Shakespeare
+ANS: b
+EXP: The author function belongs only to certain texts that circulate as discourse in a society; a private letter is signed but does not have it. Marx and Freud, in options a and c, are the opposite case: Foucault calls them founders of discursivity, authors of more than their own books.
+
+N: 5
+U: 9
+T: The Order of Things, the ending
+Q: At the end of *The Order of Things* something may be erased "like a face drawn in sand at the edge of the sea". What is it?
+a) The name of the author on the title page
+b) The memory of the mad who were locked away
+c) The memory of the colonies in European thought
+d) Man as the centre and the object of knowledge
+ANS: d
+EXP: The book argues that "man", who knows and is known at the same time, arrived only with the modern episteme, and so could go when that arrangement goes. Option a mixes in the essay on the author, which came three years later, and b belongs to *Madness and Civilization*.
+
+N: 6
+U: 9
+T: The repressive hypothesis
+Q: Read the two statements about Foucault's *The History of Sexuality*, volume 1.
+Statement I: "The repressive hypothesis" is Foucault's name for his own theory of modern sexuality.
+Statement II: Foucault says that from the seventeenth century onwards talk about sex multiplied in the West.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: The phrase names the common belief that he attacks, namely that power has simply silenced sex. His own claim is in Statement II: confession, medicine and law made people speak of it more and more. Option a tempts because the phrase is always quoted with his name.
+
+N: 7
+U: 9
+T: Foucault, genealogy
+Q: Which aim does NOT belong to Foucault's genealogy?
+a) To show how a present practice came about by accident and struggle
+b) To follow Nietzsche in distrusting the idea of steady progress
+c) To recover the pure origin in which the essence of a thing was still whole
+d) To admit that the historian too writes from a certain position
+ANS: c
+EXP: "Nietzsche, Genealogy, History" turns away from the search for a pure origin; at the start of things it finds quarrel and chance, not a lost essence. The everyday meaning of *genealogy*, tracing a family back to its first ancestor, is what makes c sound right.
+
+N: 8
+U: 9
+T: Foucault, how his works open
+Q: Match the opening in List I with the work in List II.
+| A. The public execution of a man who attacked the king | I. *The Order of Things* |
+| B. Laughter at a strange list of animals in Borges | II. "What Is an Author?" |
+| C. A line of Beckett on whether it matters who is speaking | III. *The History of Sexuality*, volume 1 |
+| D. The common story that the Victorians silenced sex | IV. *Discipline and Punish* |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: Foucault likes to begin with a scene or a quotation: Damiens in *Discipline and Punish*, Borges in *The Order of Things*, Beckett in the essay on the author, "we other Victorians" in the book on sexuality. Option a swaps the two writers; remember that Beckett asks about *speaking*, and so goes with the author.
+
+N: 9
+U: 9
+T: Derrida against Foucault
+Q: Who criticised Foucault's book on madness in the essay "Cogito and the History of Madness"?
+a) Jürgen Habermas
+b) Jacques Derrida
+c) Jean Baudrillard
+d) Giorgio Agamben
+ANS: b
+EXP: Derrida gave it as a lecture in 1963 and printed it in *Writing and Difference* (1967). He asks how the silence of the mad can be written in the language of reason. Baudrillard is the tempting one, since he wrote *Forget Foucault* (1977), but that is a later book and concerns power and desire.
+
+N: 10
+U: 9
+T: Foucault and the Marxists compared
+Q: Which of these statements would Foucault accept?
+A. Power produces kinds of people as well as forbidding things.
+B. Small relations in the family, the clinic and the classroom are places of power.
+C. Ideology is a false picture, and a true science can free us from it.
+D. Resistance arises inside the net of power and not in some free space outside it.
+a) A and C only
+b) A, C and D only
+c) B, C and D only
+d) A, B and D only
+ANS: d
+EXP: C is the older Marxist view: ideology on one side, science on the other. Foucault avoids the word *ideology* just because it supposes a truth that power has not touched. The other three are his main claims about power.
+
+N: 11
+U: 9
+T: The tools of discipline
+Q: In *Discipline and Punish* two instruments of discipline are hierarchical observation and normalizing judgement. Which third one joins the two?
+a) The examination
+b) The confession
+c) The public trial
+d) The great confinement
+ANS: a
+EXP: In an examination a person is watched and measured against a norm at the same time, and the result goes into a file. Confession is also a technique that draws out knowledge, but it is the key practice of *The History of Sexuality*; the great confinement comes from *Madness and Civilization*.
+
+N: 12
+U: 9
+T: How the Panopticon works
+Q: Assertion (A): The prisoner of the Panopticon comes to keep watch over himself.
+Reason (R): The plan makes sure that a guard is in fact looking at each prisoner at every moment.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: c
+EXP: The point of Bentham's plan is that nobody need be in the tower at all. The prisoner can always be seen and never knows whether he is, and this doubt does the guard's work. R sounds like a reason, but it describes an ordinary prison with very many guards.

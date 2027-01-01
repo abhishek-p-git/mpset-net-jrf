@@ -1,0 +1,157 @@
+# id: pr-p2-09-04
+# title: Practice: Psychoanalysis: Freud, Lacan and after
+# paper: 2
+# lesson: p2-09-04
+
+N: 1
+U: 9
+T: Freud, terms by example
+Q: Match the case in List I with Freud's term in List II.
+| A. A husband with secret longings accuses his wife of being unfaithful | I. Condensation |
+| B. A figure in a dream has a father's beard and a teacher's voice | II. Parapraxis |
+| C. A cruel boy grows up to be a fine surgeon | III. Projection |
+| D. A chairman opens a meeting with the words "I declare this meeting closed" | IV. Sublimation |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-III, D-II
+ANS: b
+EXP: Giving my own feeling to somebody else is projection, packing two people into one figure is condensation, turning a drive to a valued use is sublimation, and the slip of the tongue is a parapraxis. Option d swaps projection and sublimation; ask whether the drive is thrown onto another person or put to good work.
+
+N: 2
+U: 9
+T: Lacan, the mirror stage
+Q: Assertion (A): For Lacan the ego rests from the beginning on a misrecognition.
+Reason (R): The infant takes as itself an image that is outside it and more whole than the body it can feel and control.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: This is the mirror stage in two sentences. The child says "that is me" to a picture, and the error lies in the distance between the smooth image and the clumsy body, so R gives the reason for A. Option c tempts those who think that seeing oneself in a mirror must be true knowledge.
+
+N: 3
+U: 9
+T: Psychoanalytic theory, order of works
+Q: Arrange these works in the order of their first publication.
+A. *Écrits*
+B. *Anti-Oedipus*
+C. *The Ego and the Id*
+D. *The Sublime Object of Ideology*
+E. *Revolution in Poetic Language*
+a) C, B, A, E, D
+b) C, E, A, B, D
+c) C, A, B, E, D
+d) A, C, E, B, D
+ANS: c
+EXP: The years are 1923, 1966, 1972, 1974 and 1989. An attack on psychoanalysis needs its target first, so Deleuze and Guattari come after the *Écrits*, and this removes a. The pair B and E is the hard one: 1972, then 1974.
+
+N: 4
+U: 9
+T: Kristeva, abjection
+Q: The skin on warm milk, an open wound, a corpse: each disgusts us because it is neither clearly part of us nor clearly outside us. Which term belongs to this account?
+a) The uncanny
+b) The *chora*
+c) *Objet petit a*
+d) The abject
+ANS: d
+EXP: Abjection, in Kristeva's *Powers of Horror*, is the casting out of what troubles the border of the self. The uncanny is the near rival, but there the feeling is fear at something familiar that has come back, such as a double, and not disgust at a broken border.
+
+N: 5
+U: 9
+T: Deleuze and Guattari, minor literature
+Q: Which are the marks of a minor literature according to Deleuze and Guattari?
+A. It is written in the language of a small nation.
+B. Its language is pulled away from its home ground.
+C. Everything in it is political.
+D. It expresses the single voice of a master.
+E. What it says has a collective value.
+a) A, B and C only
+b) B, C and E only
+c) A, C and D only
+d) B, D and E only
+ANS: b
+EXP: The model is Kafka, a Jew in Prague who wrote in German, which is a *major* language; so A is the common mistake. D is wrong because there are few great masters in such a literature, and the writer speaks for a community. The three marks go together: language, politics, collective voice.
+
+N: 6
+U: 9
+T: Lacan and linguistics
+Q: Lacan linked condensation with metaphor and displacement with metonymy. Whose work on the two poles of language did he draw on for this?
+a) Roman Jakobson
+b) Noam Chomsky
+c) Mikhail Bakhtin
+d) Edward Sapir
+ANS: a
+EXP: Jakobson, in his study of aphasia (1956), described metaphor and metonymy as the two poles of language, and he linked them with Freud's dream-work in his own way. Saussure is Lacan's other source, for signifier and signified, but he is not offered. Bakhtin tempts because of Kristeva, who did use him.
+
+N: 7
+U: 9
+T: Desire, Deleuze and Guattari against Lacan
+Q: On which point do Deleuze and Guattari differ most clearly from Lacan?
+a) They hold that the ego should be made stronger.
+b) They hold that the unconscious does not exist.
+c) They hold that desire produces and does not spring from a lack.
+d) They hold that the Oedipus story is true of every society.
+ANS: c
+EXP: For Lacan desire begins where something is missing; for the authors of *Anti-Oedipus* it is a productive force that works straight in society. Option a is the aim of American ego psychology, which Lacan himself attacked, and d is the very claim that *Anti-Oedipus* denies.
+
+N: 8
+U: 9
+T: Lacan on "The Purloined Letter"
+Q: In Lacan's seminar on Poe's tale, why does it not matter that we never learn what the stolen letter says?
+a) Because the detective guesses its contents and tells us later
+b) Because the letter works as a signifier, and places people by its movement and not by its message
+c) Because Poe's own life supplies the missing contents
+d) Because the letter stands for the Real, which everybody in the tale can describe
+ANS: b
+EXP: Each person who holds the letter is changed by holding it, and this shows the signifier at work without its signified. Option c would be the older way of Marie Bonaparte, who read Poe through his life. Option d contradicts itself, as the Real is what nobody can describe.
+
+N: 9
+U: 9
+T: Psychoanalytic works, wrong pair
+Q: Which pair of work and author is NOT correct?
+a) *Hamlet and Oedipus*: Ernest Jones
+b) *5 Readers Reading*: Norman Holland
+c) *Black Sun*: Julia Kristeva
+d) "The Uncanny": Melanie Klein
+ANS: d
+EXP: "The Uncanny" (1919) is Freud's essay, built round Hoffmann's "The Sandman". Option c looks strange because *Black Sun* is less known than her other books, but it is Kristeva's study of depression (1987).
+
+N: 10
+U: 9
+T: Lacan, the Real and the Symbolic
+Q: Read the two statements about Lacan.
+Statement I: By the Real he means the solid everyday world that we all share.
+Statement II: By entering language the child gains a place in society and at the same time suffers a lack, out of which desire comes.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: The everyday world is already made of images and words, that is, of the Imaginary and the Symbolic; the Real is what these cannot catch. Statement II describes the price of the Symbolic order. The plain English sense of *real* makes a and c attractive.
+
+N: 11
+U: 9
+T: Jung, archetypes
+Q: Match Jung's term with its description.
+| A. Shadow | I. The mask that a person wears for society |
+| B. Persona | II. The joining of the parts of the mind into a whole self |
+| C. Anima | III. The dark side that a person will not admit |
+| D. Individuation | IV. The image of woman in a man's mind |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-I, C-III, D-II
+ANS: c
+EXP: *Persona* was the mask of the Roman actor, and that fixes B-I. The shadow is what the mask hides, and the anima has its partner in the animus, the image of man in a woman's mind. Individuation is a process and not an image, so it must take II.
+
+N: 12
+U: 9
+T: Freud, the uncanny
+Q: According to Freud's essay of 1919, what chiefly gives rise to the feeling of the uncanny?
+a) Something long familiar that was repressed and has come back
+b) Something wholly new for which we have no name
+c) Something beautiful that is too great for the senses
+d) Something comic that breaks the rules of good taste
+ANS: a
+EXP: The German word *unheimlich* holds *heimlich* (homely, secret) inside itself, and Freud builds on that: the homely thing returns as a stranger. Option b is the natural guess, and it is just the explanation that he finds insufficient. Option c describes the sublime.

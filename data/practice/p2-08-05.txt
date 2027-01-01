@@ -1,0 +1,157 @@
+# id: pr-p2-08-05
+# title: Practice: The Romantic critics
+# paper: 2
+# lesson: p2-08-05
+
+N: 1
+U: 8
+T: Kant, disinterested pleasure
+Q: Four people stand before a palace. Which of them feels what Kant, in the *Critique of Judgement*, calls a purely *aesthetic* pleasure?
+a) The one who thinks of the price that it would bring
+b) The one who blames the vanity of the rich who had it built
+c) The one who enjoys its form and does not care whether it can be owned or used
+d) The one who is glad because its thick walls would keep out the cold
+ANS: c
+EXP: The judgement of taste is disinterested: it asks nothing about possession, use or moral worth. Options a and d are about advantage, and b is a moral judgement, which may be right but is not a judgement of beauty. Kant himself uses the example of a palace.
+
+N: 2
+U: 8
+T: Schiller, terms
+Q: Match Friedrich Schiller's terms with their meanings.
+| A. Sense drive | I. Unites life and law in the experience of beauty |
+| B. Form drive | II. Writes as one who has lost nature and longs for it |
+| C. Play drive | III. Wants change and the fullness of life in time |
+| D. Sentimental poet | IV. Wants law, unity and what does not change |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-III, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: a
+EXP: Play is the drive that joins the other two, so C goes with I and option b falls. The senses live in time and change, form wants the permanent, which settles A and B. "Sentimental" in Schiller means reflective and is not about tears, so D goes with II.
+
+N: 3
+U: 8
+T: Wordsworth, prose on poetry, order
+Q: Arrange these texts by Wordsworth in the order of first publication.
+A. "Essay, Supplementary to the Preface", on creating the taste by which one is enjoyed
+B. The Advertisement to *Lyrical Ballads*
+C. The Preface with the added passage on "What is a Poet?"
+D. The Preface in its first form
+a) D, B, C, A
+b) B, D, A, C
+c) B, C, D, A
+d) B, D, C, A
+ANS: d
+EXP: The Advertisement is of 1798, the Preface of 1800, its enlarged form of 1802, and the supplementary essay belongs to the *Poems* of 1815. Option a tempts anyone who thinks that the first edition already had a Preface. Option b puts the essay of 1815 before the additions of 1802.
+
+N: 4
+U: 8
+T: Coleridge against Wordsworth, language
+Q: Assertion (A): In *Biographia Literaria* Coleridge denies that the speech of country people is the best model for the language of poetry.
+Reason (R): He holds that the best part of human language comes from the mind's reflection on its own acts.
+a) Both A and R are true and R explains A
+b) Both A and R are true but R does not explain A
+c) A is true but R is false
+d) A is false but R is true
+ANS: a
+EXP: The argument is in chapter 17. Words for inner acts are made by people who think about thinking, and the uneducated have little share in making them. So R is exactly his reason for A, and option b fails. Option d would be Wordsworth's own side.
+
+N: 5
+U: 8
+T: Coleridge, symbol and allegory
+Q: In *The Statesman's Manual* Coleridge calls one mode "a translation of abstract notions into a picture-language". Which mode is this?
+a) Symbol
+b) Allegory
+c) Organic form
+d) Secondary imagination
+ANS: b
+EXP: In allegory the idea comes first and the picture is only its dress. A symbol, which he ranks higher, takes part in the reality that it shows, and the eternal shines through it. The word "translation" gives the answer away: a translation is a second version of something that is already there.
+
+N: 6
+U: 8
+T: Wordsworth, Preface to Lyrical Ballads
+Q: Which statements agree with Wordsworth's Preface to *Lyrical Ballads*?
+A. A sonnet by Gray is quoted to show that its valuable lines do not differ from good prose.
+B. Metre is a useless ornament that the new poetry should give up.
+C. A poem of value can be written by a person who feels strongly but has never thought long.
+D. In these poems the feeling gives importance to the action and situation, and not the other way round.
+a) A and B only
+b) B and D only
+c) A, C and D only
+d) A and D only
+ANS: d
+EXP: Wordsworth keeps metre, because it gives pleasure and tempers painful feeling, so B is false. C forgets the second half of his thought: the poet must also have "thought long and deeply", and this is why the tempting option c falls.
+
+N: 7
+U: 8
+T: Keats, letters and their readers
+Q: Match the person to whom Keats wrote with the idea in the letter.
+| A. Richard Woodhouse | I. "We hate poetry that has a palpable design upon us" |
+| B. J. H. Reynolds | II. The camelion Poet, who has no Identity |
+| C. George and Tom Keats | III. Advice to load every rift with ore |
+| D. P. B. Shelley | IV. Being in uncertainties and doubts without irritable reaching |
+a) A-I, B-II, C-IV, D-III
+b) A-II, B-I, C-IV, D-III
+c) A-II, B-I, C-III, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: b
+EXP: Only a fellow poet could be told to load his own work with ore, so D goes with III and option c falls. Negative capability was explained to his two brothers in December 1817, which removes d. The chameleon letter to Woodhouse is of October 1818, and Reynolds got the remark about "design" in February 1818.
+
+N: 8
+U: 8
+T: Peacock, The Four Ages of Poetry
+Q: In the modern cycle of Peacock's "The Four Ages of Poetry", which writers stand for the age of silver?
+a) Ariosto and Shakespeare
+b) Dryden and Pope
+c) Wordsworth and Southey
+d) The makers of medieval romance
+ANS: b
+EXP: Silver is the age of polish and good sense after the great age of gold. The romances are iron, Ariosto and Shakespeare gold, and the Lake poets brass. Option c tempts because the modern poets seem to be the last, but in Peacock the last age is brass.
+
+N: 9
+U: 8
+T: Shelley and Wordsworth, sentences
+Q: Which of these sentences is NOT from Shelley's *A Defence of Poetry*?
+a) "Poetry is a sword of lightning, ever unsheathed"
+b) "A Poet is a nightingale, who sits in darkness and sings to cheer its own solitude"
+c) "Poetry is the breath and finer spirit of all knowledge"
+d) "Poetry lifts the veil from the hidden beauty of the world"
+ANS: c
+EXP: The "finer spirit of all knowledge" is from Wordsworth's Preface, where he compares the poet with the man of science. The other three show Shelley's habit of giving poetry a burning or hidden image: sword, nightingale, veil. Option c tempts because Shelley, too, sets poetry above knowledge.
+
+N: 10
+U: 8
+T: Lamb, On the Tragedies of Shakespeare
+Q: Why, according to Charles Lamb, can *King Lear* not be properly acted?
+a) Lear's greatness is in the mind, and the stage shows only an old man in a storm
+b) The play breaks the unities of time and place too often
+c) The text that the theatres used was a changed one with a happy ending
+d) The death of Cordelia is too painful for a modern audience
+ANS: a
+EXP: Lamb says that in reading we do not see Lear but *are* Lear, while the actor can offer only the weak body. Lamb does complain of Nahum Tate's happy ending, so c tempts, but that is a further insult to the play and not the reason why it cannot be acted. The pain of Cordelia's death is Johnson's trouble.
+
+N: 11
+U: 8
+T: Poe, The Philosophy of Composition
+Q: In "The Philosophy of Composition" Poe describes the making of "The Raven". With which decision, by his account, did the plan of that poem begin?
+a) The moral truth that it should teach
+b) The name of the dead woman
+c) The choice of the raven as speaker
+d) The proper length, for reading at one sitting
+ANS: d
+EXP: Poe moves from the length to the effect of beauty, then to the sad tone, the refrain and only then to the bird. He first thought of a parrot, so the raven came late. Option a is what he calls the heresy of the Didactic.
+
+N: 12
+U: 8
+T: Romantic criticism, chronology
+Q: Arrange these in the order in which they were first *published*.
+A. De Quincey, "On the Knocking at the Gate in *Macbeth*"
+B. Coleridge, *Biographia Literaria*
+C. Shelley, *A Defence of Poetry*
+D. Peacock, "The Four Ages of Poetry"
+a) B, D, C, A
+b) D, B, A, C
+c) B, D, A, C
+d) B, A, D, C
+ANS: c
+EXP: The dates are 1817, 1820, 1823 and 1840. Option a uses 1821, the year in which Shelley *wrote* his answer to Peacock; it was printed only in 1840, by Mary Shelley. The word *published* in the question is the warning.

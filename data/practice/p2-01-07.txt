@@ -1,0 +1,157 @@
+# id: pr-p2-01-07
+# title: Practice: Ben Jonson and the Jacobeans
+# paper: 2
+# lesson: p2-01-07
+
+N: 1
+U: 1
+T: Dekker, The Shoemaker's Holiday
+Q: In which play does a young nobleman hide as a Dutch shoemaker in a London workshop so that he can stay near the girl he loves?
+a) *The Dutch Courtesan*
+b) *Every Man in His Humour*
+c) *The Shoemaker's Holiday*
+d) *Bartholomew Fair*
+ANS: c
+EXP: Lacy takes the name Hans and works for Simon Eyre in Dekker's comedy of 1599, because he wants to marry Rose, the Lord Mayor's daughter. *The Dutch Courtesan* tempts by its title, but there the Dutch person is Marston's Franceschina, a prostitute.
+
+N: 2
+U: 1
+T: Jacobean plays, characters
+Q: Match the characters with the plays.
+| A. Evadne | I. *The Changeling* |
+| B. Calantha | II. *The Alchemist* |
+| C. De Flores | III. *The Maid's Tragedy* |
+| D. Abel Drugger | IV. *The Broken Heart* |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-I, B-IV, C-III, D-II
+ANS: b
+EXP: Evadne is the king's mistress in Beaumont and Fletcher, Calantha the princess of Sparta who dances on in Ford, De Flores the hated servant in Middleton and Rowley, and Drugger the tobacco seller in Jonson. Drugger is II in every option, so he does not help. Option a changes round the two court ladies: fix Calantha by the Greek setting of *The Broken Heart*.
+
+N: 3
+U: 1
+T: Jonson, order of plays
+Q: Arrange these plays by Ben Jonson in the order of their first performance.
+A. *Epicoene*
+B. *The Staple of News*
+C. *Poetaster*
+D. *Bartholomew Fair*
+E. *Sejanus*
+a) E, C, A, D, B
+b) C, A, E, D, B
+c) C, E, A, B, D
+d) C, E, A, D, B
+ANS: d
+EXP: The dates are *Poetaster* 1601, *Sejanus* 1603, *Epicoene* 1609, *Bartholomew Fair* 1614 and *The Staple of News* 1626. Option a puts *Sejanus* first, but *Poetaster* belongs to the War of the Theatres, which was over before Elizabeth died in 1603.
+
+N: 4
+U: 1
+T: Masque and antimasque
+Q: Read the two statements.
+Assertion (A): In Jonson's court masques the antimasque comes before the main masque.
+Reason (R): The antimasque shows disorder, which the royal figures of the main masque then drive away.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: The witches of *The Masque of Queens* must come first, because the queens have to scatter them. The order follows from the meaning, so R explains A. Option b would fit only if R were a fact about something else, such as the cost of the scenery.
+
+N: 5
+U: 1
+T: Webster, The Duchess of Malfi, events
+Q: Which statements about *The Duchess of Malfi* are correct?
+A. Cariola, the maid, is the witness of the secret marriage.
+B. Ferdinand goes mad and believes that he is a wolf.
+C. Bosola murders Antonio on purpose to earn a reward from the Cardinal.
+D. Delio brings in the eldest son of Antonio and the Duchess at the end.
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: Bosola kills Antonio by mistake in the dark, just when he has decided to save him, so C is false and only b leaves it out. C tempts because the Cardinal had in fact asked Bosola to kill Antonio, but that is not how the death happens.
+
+N: 6
+U: 1
+T: War of the Theatres
+Q: Which play was Dekker's answer to Jonson's *Poetaster*?
+a) *Satiromastix*
+b) *Histriomastix*
+c) *The Malcontent*
+d) *Cynthia's Revels*
+ANS: a
+EXP: *Satiromastix* means the whipping of the satirist, and the satirist is Jonson. *Histriomastix* is the look-alike: a play of that name is usually given to Marston, and William Prynne used the title in 1633 for his attack on the stage. *Cynthia's Revels* is by Jonson himself.
+
+N: 7
+U: 1
+T: Fletcher, tragicomedy
+Q: According to Fletcher's preface to *The Faithful Shepherdess*, what makes a play a tragicomedy?
+a) It has equal parts of mirth and killing
+b) It joins a tragic main plot to a comic subplot
+c) Nobody dies in it, but some come near to death
+d) Its heroes are kings in the first half and shepherds in the second
+ANS: c
+EXP: Fletcher says that it "wants deaths", that is, lacks them, and yet "brings some near it". Option a is the view that he rejects in the same sentence: the name does not come from mixing "mirth and killing". Option b describes plays like *The Changeling*.
+
+N: 8
+U: 1
+T: Jacobean and Caroline playwrights
+Q: Match the plays with the playwrights.
+| A. *The Atheist's Tragedy* | I. John Ford |
+| B. *The Roman Actor* | II. John Marston |
+| C. *Perkin Warbeck* | III. Cyril Tourneur |
+| D. *The Dutch Courtesan* | IV. Philip Massinger |
+a) A-II, B-IV, C-I, D-III
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-III, C-I, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Tourneur is now left with only one certain play, *The Atheist's Tragedy*. *The Roman Actor* (1626) was Massinger's own favourite, *Perkin Warbeck* is Ford's history play on a pretender to the throne, and *The Dutch Courtesan* is Marston's comedy. Option b changes round the two later writers, Ford and Massinger.
+
+N: 9
+U: 1
+T: Jonson, The Alchemist
+Q: Who among these does NOT come to the house in Blackfriars to be cheated in *The Alchemist*?
+a) Dapper
+b) Tribulation Wholesome
+c) Sir Epicure Mammon
+d) Corbaccio
+ANS: d
+EXP: Corbaccio, the raven, is one of the legacy-hunters of *Volpone*, and his Italian name belongs to Venice. Dapper the clerk, Tribulation the Puritan and Mammon the dreamer are all visitors of Subtle and Face. Both plays have a line of greedy callers, so they are easy to mix.
+
+N: 10
+U: 1
+T: Massinger, A New Way to Pay Old Debts
+Q: Massinger's *A New Way to Pay Old Debts*, with the monstrous Sir Giles Overreach, takes the main idea of its plot from which earlier comedy?
+a) Jonson's *Volpone*
+b) Middleton's *A Trick to Catch the Old One*
+c) Dekker's *The Shoemaker's Holiday*
+d) Beaumont's *The Knight of the Burning Pestle*
+ANS: b
+EXP: In both plays a ruined young man pretends that he will marry a rich widow, and his greedy uncle begins to help him. *Volpone* is also about greed, which makes it tempting, but its trick is a false sickbed and not a false marriage.
+
+N: 11
+U: 1
+T: Middleton and The Waste Land
+Q: In his notes to *The Waste Land*, T. S. Eliot points the game of chess in Part II to a scene in which play?
+a) *Women Beware Women*
+b) *A Game at Chess*
+c) *The Tempest*
+d) *The Changeling*
+ANS: a
+EXP: In *Women Beware Women* Livia plays chess with the mother-in-law while the Duke seduces Bianca in the same house, and the moves comment on the seduction. *A Game at Chess* has the closer title, but it is a political allegory on England and Spain. In *The Tempest* Ferdinand and Miranda play chess, but they are innocent lovers.
+
+N: 12
+U: 1
+T: Jonson, the Works of 1616
+Q: Read the two statements.
+Assertion (A): Some people laughed at Ben Jonson when he published his *Works* in 1616.
+Reason (R): The volume left out his plays and printed only his poems and masques.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: People laughed for the opposite reason: he had put plays into a learned folio and called them "works". So A is true and R is false. R is made to sound likely, because poems and masques were thought more respectable than plays.

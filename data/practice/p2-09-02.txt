@@ -1,0 +1,161 @@
+# id: pr-p2-09-02
+# title: Practice: Derrida, deconstruction and the Yale critics
+# paper: 2
+# lesson: p2-09-02
+
+N: 1
+U: 9
+T: Derrida, terms by example
+Q: Match the everyday case in List I with the term of Derrida's in List II that it illustrates best.
+| A. The gilt border round a painting, part neither of the picture nor of the wall | I. Supplement |
+| B. Extra lessons sold to a pupil whose schooling is said to be complete | II. *Sous rature* |
+| C. A drug that cures in one dose and kills in another | III. *Parergon* |
+| D. A word printed with a cross through it, still legible | IV. *Pharmakon* |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: The frame is the *parergon*, the addition that betrays a lack is the supplement, remedy and poison in one is the *pharmakon*, and the crossed-out word is under erasure. Option a tempts because a frame is also "added" to a picture, but then the extra lessons would have to be a frame, which makes no sense.
+
+N: 2
+U: 9
+T: Bloom, tessera
+Q: A later poet takes up an older poet's theme and treats the older poem as a piece that stopped too soon and still needs its other half. Which of Harold Bloom's revisionary ratios is this?
+a) Clinamen
+b) Tessera
+c) Kenosis
+d) Askesis
+ANS: b
+EXP: A tessera was a token broken in two whose halves fit together, so it stands for completion. Clinamen is the tempting one, since it comes first in the book, but there the poet swerves away at a certain point and does not complete anything.
+
+N: 3
+U: 9
+T: Yale critics, order of works
+Q: Arrange these works in the order of their first publication.
+A. *Blindness and Insight*
+B. *Criticism in the Wilderness*
+C. *Writing and Difference* (in French)
+D. *The Anxiety of Influence*
+E. *Fiction and Repetition*
+a) C, D, A, E, B
+b) A, C, D, B, E
+c) A, D, C, E, B
+d) C, A, D, B, E
+ANS: d
+EXP: The years are 1967, 1971, 1973, 1980 and 1982. Derrida's three books of 1967 come before every major book of the Yale critics, so C must stand first and b and c go. Option a puts Bloom before de Man and Miller's book before Hartman's.
+
+N: 4
+U: 9
+T: Derrida, différance
+Q: Assertion (A): Derrida writes *différance* with an *a* where ordinary French has an *e*.
+Reason (R): In French the change can be seen on the page but not heard, so the word itself shows writing doing something that speech cannot do.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: The silent *a* is a small trick against the old belief that speech is the full form of language and writing only its copy. Option b tempts those who remember only the double sense, to differ and to defer; but that sense comes from the verb *différer*, while the odd spelling is there to be seen and not heard.
+
+N: 5
+U: 9
+T: Derrida, "nothing outside the text"
+Q: Which statements are fair accounts of Derrida's "There is nothing outside the text"?
+A. Books are real, and the world outside them is an illusion.
+B. We never reach a meaning that is free of all context.
+C. What we call the real thing is known to us through signs that refer to other signs.
+D. A critic must leave history out and look at the words on the page alone.
+a) A and D only
+b) A, B and C only
+c) B and C only
+d) B, C and D only
+ANS: c
+EXP: The sentence is about signs and context, not about printed books, so B and C are right. A is the common caricature, and D is closer to the New Critics' close reading. Derrida widens the word "text" to take in history and institutions; he does not shut them out.
+
+N: 6
+U: 9
+T: Barthes, scriptor and reader
+Q: Read the two statements about Roland Barthes's "The Death of the Author".
+Statement I: The modern scriptor exists before the text and feeds it with his own life.
+Statement II: The reader is the place where all the quotations of the text come together, and is not a person with a biography.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: Statement I describes the old Author, who stands to the work as a father to a child; the scriptor is born together with the text. Statement II is true, and it surprises people: Barthes's reader is not you or me with our private history but the space where the threads meet. Hence a is the trap.
+
+N: 7
+U: 9
+T: French theory in English, translators
+Q: Match the book with its translator into English.
+| A. *Of Grammatology* | I. Alan Bass |
+| B. *Writing and Difference* | II. Stephen Heath |
+| C. *Dissemination* | III. Gayatri Chakravorty Spivak |
+| D. *Image-Music-Text* | IV. Barbara Johnson |
+a) A-IV, B-I, C-III, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-II, C-IV, D-I
+d) A-I, B-IV, C-III, D-II
+ANS: b
+EXP: Spivak did *Of Grammatology* (1976) and Johnson *Dissemination* (1981); Heath chose and translated Barthes's essays (1977). That leaves Alan Bass for *Writing and Difference* (1978). Option a swaps the two women, which is the usual slip.
+
+N: 8
+U: 9
+T: Critics and works, wrong pair
+Q: Which pair of critic and work is NOT correct?
+a) Allan Bloom: *A Map of Misreading*
+b) M. H. Abrams: "The Deconstructive Angel"
+c) Christopher Norris: *Deconstruction: Theory and Practice*
+d) Geoffrey Hartman: *Saving the Text*
+ANS: a
+EXP: *A Map of Misreading* (1975) is by Harold Bloom, the sequel to *The Anxiety of Influence*. Allan Bloom wrote *The Closing of the American Mind* (1987). Abrams's essay looks odd in this list, but it is an attack on deconstruction, and the pair is right.
+
+N: 9
+U: 9
+T: De Man, grammar and rhetoric
+Q: In *Allegories of Reading* Paul de Man looks again at the line of Yeats that asks how we can know the dancer from the dance. What does he want to show?
+a) That the line is a rhetorical question, and that only this reading can be defended
+b) That the poem heals the split between body and soul in one perfect image
+c) That the poet's letters settle which meaning he had in mind
+d) That a literal reading and a figurative reading are both possible, exclude each other, and cannot be ranked by the grammar
+ANS: d
+EXP: Read as rhetoric, the line says that dancer and dance are one; read literally, it is an urgent question about how to tell them apart. Grammar cannot choose, and this is de Man's point about rhetoric in all language. Option a gives the traditional reading that he questions, and b is the New Critical account of the same poem.
+
+N: 10
+U: 9
+T: Bloom and Eliot
+Q: Assertion (A): Harold Bloom's view of poetic tradition differs sharply from T. S. Eliot's.
+Reason (R): For Bloom the strong poet grows through a continual surrender of himself to the poets of the past.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: c
+EXP: The surrender in R is Eliot's idea in "Tradition and the Individual Talent". Bloom's strong poet fights and misreads the father-poet to win room for himself. A true assertion with the other man's doctrine as its reason is a favourite design, so ask of R whose idea it is.
+
+N: 11
+U: 9
+T: Derrida, White Mythology
+Q: What is the subject of Derrida's essay "White Mythology"?
+a) The way European historians wrote the rest of the world out of history
+b) Metaphor in the texts of philosophy, which claims to do without it
+c) The myths about race in American advertising
+d) The myths of South America and their variants
+ANS: b
+EXP: The essay, in *Margins of Philosophy* (1972), shows that philosophy's plain concepts are worn-out metaphors. Option a describes Robert Young's *White Mythologies* (1990), which borrowed the title, and d points to Lévi-Strauss.
+
+N: 12
+U: 9
+T: Steps of a deconstructive reading
+Q: Arrange the moves of a deconstructive reading in the order in which Derrida's treatment of speech and writing makes them.
+A. Show that the favoured term needs the term it pushes away.
+B. Find a wider term, such as arche-writing, that belongs to neither side and loosens the pair.
+C. Find the pair of opposites and see which side is favoured.
+D. Turn the order over, so that the lower term comes first.
+a) C, A, D, B
+b) A, C, B, D
+c) C, B, A, D
+d) D, C, A, B
+ANS: a
+EXP: You must find the pair before you can work on it, so b and d go. The dependence (A) gives the reason for turning the order over (D), and only then is the pair itself loosened (B). Stopping at D would merely put a new master in the old one's place, which is why B has to come last.
