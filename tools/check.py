@@ -16,7 +16,7 @@ def check(path):
     for k in ('id', 'title', 'exam', 'cycle', 'paper', 'held', 'key', 'source', 'complete') if 'pyq' in str(path) else ('id', 'title', 'paper'):
         if not meta.get(k):
             err.append(f'header: missing "# {k}:"')
-    if meta.get('id') and meta['id'] != path.stem:
+    if meta.get('id') and meta['id'] not in (path.stem, 'pr-' + path.stem):
         err.append(f'header: id {meta["id"]} does not match the file name')
     seen, texts = set(), {}
     for q in qs:
@@ -41,7 +41,7 @@ def check(path):
 
 
 if __name__ == '__main__':
-    files = [pathlib.Path(a).resolve() for a in sys.argv[1:]] or sorted((ROOT / 'data').glob('p[yr]*/*.txt'))
+    files = [pathlib.Path(a).resolve() for a in sys.argv[1:]] or sorted(x for x in (ROOT / 'data').glob('p[yr]*/*.txt') if not x.name.endswith('.hi.txt'))
     bad = 0
     for f in files:
         e, w, info = check(f)

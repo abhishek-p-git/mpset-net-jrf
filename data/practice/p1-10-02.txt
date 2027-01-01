@@ -1,0 +1,156 @@
+# id: pr-p1-10-02
+# title: Practice: Commissions and acts from 1813 to today
+# paper: 1
+# lesson: p1-10-02
+
+N: 1
+U: 10
+T: Colonial commissions, order
+Q: Arrange these in the order in which they were appointed.
+A. Hartog Committee
+B. Hunter Commission
+C. Sadler Commission
+D. Raleigh Commission
+a) B, D, C, A
+b) B, C, D, A
+c) D, B, C, A
+d) B, D, A, C
+ANS: a
+EXP: Hunter 1882, Raleigh 1902, Sadler 1917, Hartog 1929. Raleigh led to Curzon's Act of 1904, so it must stand before Sadler, which removes b. Hunter is the earliest, which removes c.
+
+N: 2
+U: 10
+T: Commissions and key ideas
+Q: Match the commission or committee in List I with its key idea in List II.
+| A. Mudaliar Commission | I. Wastage and stagnation |
+| B. Hartog Committee | II. Learning through a craft |
+| C. Zakir Husain Committee | III. Multipurpose schools |
+| D. Radhakrishnan Commission | IV. Rural universities |
+a) A-IV, B-I, C-II, D-III
+b) A-III, B-II, C-I, D-IV
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-III, C-IV, D-II
+ANS: c
+EXP: Mudaliar dealt with secondary schools, so multipurpose schools go with that name, and a and d are out. Hartog coined the talk of wastage and stagnation, while Zakir Husain worked out the Wardha scheme of basic education. Option a swaps the school-level and university-level commissions.
+
+N: 3
+U: 10
+T: Charter Act 1813
+Q: The Charter Act of 1813 is important in the history of Indian education because it
+a) made English the only medium of instruction
+b) asked the East India Company to set aside one lakh rupees a year for education
+c) set up universities at Calcutta, Bombay and Madras
+d) ended the grants given to Sanskrit and Arabic colleges
+ANS: b
+EXP: The Act made the Company responsible for spending on education for the first time, with one lakh rupees a year. It did not settle the medium, and that silence led to the quarrel which Macaulay's Minute closed in 1835. The universities came in 1857.
+
+N: 4
+U: 10
+T: Downward filtration
+Q: An assertion and a reason are given.
+Assertion (A): Mass education got little attention in the years just after Macaulay's Minute.
+Reason (R): The filtration theory held that educating a small upper group was enough, because learning would pass down from it.
+a) (A) is correct but (R) is not correct
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is not correct but (R) is correct
+d) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+ANS: d
+EXP: If a small group is expected to teach the rest, there is no reason to pay for village schools, so R explains A. Option b would fit only if R were a true but unrelated fact. Wood's Despatch of 1854 later turned away from this theory.
+
+N: 5
+U: 10
+T: Wood's Despatch, what it did not say
+Q: Which of these was NOT a recommendation of Wood's Despatch (1854)?
+a) Basic education centred on a craft
+b) A system of grants-in-aid
+c) A department of public instruction in each province
+d) Training of teachers
+ANS: a
+EXP: Craft-centred basic education is Gandhi's Wardha scheme of 1937. Grants-in-aid, provincial departments and teacher training are all in the Despatch, which planned a whole graded system. Check the date of the idea, not only whether it sounds like a school reform.
+
+N: 6
+U: 10
+T: Yash Pal, two reports
+Q: Two statements are given.
+Statement I: The Yash Pal Committee report *Learning without Burden* dealt with the academic load on school students.
+Statement II: The Yash Pal Committee of 2009 proposed one national commission for higher education.
+a) Both Statement I and Statement II are false
+b) Statement I is true but Statement II is false
+c) Both Statement I and Statement II are true
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: Yash Pal headed two committees. The report of 1993 was about the school bag and the load of learning, and the one of 2009 about renewing higher education under a single commission. Option b tempts those who know only the first.
+
+N: 7
+U: 10
+T: Sadler Commission
+Q: Which commission advised that students should enter the university after twelve years of schooling, and that the first degree should take three years, in the years 1917 to 1919?
+a) Hunter Commission
+b) Raleigh Commission
+c) Sargent Committee
+d) Sadler Commission
+ANS: d
+EXP: The Sadler Commission studied Calcutta University and gave this advice, though it took decades to become general. Raleigh is tempting because it too dealt with universities, but that was in 1902. Sargent's plan came in 1944.
+
+N: 8
+U: 10
+T: Association of Indian Universities
+Q: The Association of Indian Universities grew out of which earlier body?
+a) The University Grants Committee of 1945
+b) The Inter-University Board of 1925
+c) The Central Advisory Board of Education of 1920
+d) The National Council of Education of 1906
+ANS: b
+EXP: The Inter-University Board was set up in 1925 so that universities could work together, and it later took the present name. The University Grants Committee is the forerunner of the UGC, and CABE is an advisory board of the Centre and the States that still has its own name.
+
+N: 9
+U: 10
+T: Kothari Commission, statements
+Q: Which statements about the Education Commission of 1964-66 are correct?
+A. Its report is called *Education and National Development*.
+B. It dealt with all stages of education, and not with one stage only.
+C. It first recommended the setting up of the UGC.
+D. It was followed by the National Policy on Education of 1968.
+a) A, B and D only
+b) A, C and D only
+c) B, C and D only
+d) A, B and C only
+ANS: a
+EXP: The UGC was inaugurated in 1953, long before this commission, so C is false and every option with C goes. Earlier commissions took one level each; Kothari took the whole system, and the policy of 1968 followed its report.
+
+N: 10
+U: 10
+T: Operation Blackboard
+Q: Operation Blackboard, a programme linked with the National Policy on Education of 1986, was meant to
+a) put computers in all secondary schools
+b) give grants to state universities
+c) provide basic facilities such as rooms, teachers and teaching material in primary schools
+d) train college teachers in the use of audio-visual aids
+ANS: c
+EXP: The programme set a minimum for every primary school: rooms, teachers, blackboards and learning material. The word "blackboard" makes d tempting, but the aim was the village primary school and not the college teacher. Grants to state universities are the work of RUSA.
+
+N: 11
+U: 10
+T: RUSA and its successor
+Q: Rashtriya Uchchatar Shiksha Abhiyan, which supports state universities and colleges, was continued from 2023 under the name
+a) PM SHRI
+b) PM-Vidyalaxmi
+c) PM e-VIDYA
+d) PM-USHA
+ANS: d
+EXP: PM-USHA is the Pradhan Mantri Uchchatar Shiksha Abhiyan, and "Uchchatar" in both names shows the link. PM SHRI is for model schools, PM-Vidyalaxmi for education loans, and PM e-VIDYA for digital learning.
+
+N: 12
+U: 10
+T: Policies and their sources
+Q: Match the event in List I with the person in List II.
+| A. Review of the 1986 policy, 1990 | I. Sam Pitroda |
+| B. National Knowledge Commission, 2005 | II. K. Kasturirangan |
+| C. Draft of the new policy, 2019 | III. Lord Curzon |
+| D. Indian Universities Act, 1904 | IV. Acharya Ramamurti |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-I, B-IV, C-II, D-III
+ANS: b
+EXP: Curzon is the same in every option, so he does not help. Ramamurti reviewed the 1986 policy, which leaves b and c, and Pitroda headed the Knowledge Commission, which settles b. Option a swaps the two policy committees.

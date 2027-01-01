@@ -1,0 +1,184 @@
+# id: pr-p1-03-02
+# title: Practice: Passages for practice
+# paper: 1
+# lesson: p1-03-02
+
+P: The post office stood where the road gave up. Beyond it there was only a path, and beyond the path the three villages for which the office had been built. Masterji, as everyone called the postmaster although he had never taught, opened the shutter at nine whether or not there was anyone to see him do it. On most mornings there was not. The young people had telephones, and the old people had nobody left who wrote. Still the bag came up on the noon bus, flat as a sleeping cat, and he signed for it as gravely as if it held the letters of a whole city. Once a month it was fat with pension forms, and then the courtyard filled and there was tea. On other days he swept the floor, wound the clock and wrote the date on a clean page. I asked him why he did not lock up and go home at noon. He looked at me as one looks at a child who has asked why the hill is there. "The office is open until five," he said.
+
+N: 1
+U: 3
+T: Passage, the post office: fact
+Q: What does the passage tell us about the name "Masterji"?
+a) The postmaster had once been the village teacher.
+b) The postmaster taught children in the courtyard.
+c) People used it although the postmaster had never been a teacher.
+d) The postmaster had asked people to use it.
+ANS: c
+EXP: The line is "as everyone called the postmaster although he had never taught". The word *although* warns you that the usual meaning of the name does not hold, which rules out a and b. Nothing is said about who chose the name.
+
+N: 2
+U: 3
+T: Passage, the post office: cause
+Q: On most mornings nobody came to the post office because
+a) the young used telephones and the old had no one to write to them
+b) the road to the villages had been closed
+c) the shutter was opened too late in the day
+d) the villagers did not like the postmaster
+ANS: a
+EXP: Both causes stand in one sentence, one for the young and one for the old. Option b misreads "where the road gave up": a path went on to the villages, and the bus still came. The full courtyard on pension day rules out d.
+
+N: 3
+U: 3
+T: Passage, the post office: fact
+Q: When did the courtyard fill with people?
+a) Every day at noon, when the bus arrived
+b) Whenever the postmaster made tea
+c) On market days
+d) When the pension forms came
+ANS: d
+EXP: "Once a month it was fat with pension forms, and then the courtyard filled." Option a takes the daily bus from another sentence, and b turns the order round: there was tea because people had come.
+
+N: 4
+U: 3
+T: Passage, the post office: comparison
+Q: The bag was "flat as a sleeping cat". This tells us that
+a) the bag was soft and made of fur
+b) the bag held very few letters
+c) the bus had run over the bag
+d) the postmaster kept a cat in the office
+ANS: b
+EXP: A flat bag is an empty one, and the next lines set it against the day when the bag was "fat" with forms. The other options take the comparison literally.
+
+N: 5
+U: 3
+T: Passage, the post office: inference
+Q: The postmaster's reply at the end suggests that he
+a) had not understood the question
+b) was afraid of being punished
+c) saw his duty as something that needed no reason
+d) expected many letters in the afternoon
+ANS: c
+EXP: He looks at the speaker as at a child who asks why the hill is there: for him the hours of the office are simply a fact, like the hill. His answer fits the question, so a is wrong; fear and hope (b and d) are guesses without a line.
+
+P: When a woman cooks in a hotel, the nation grows richer by her wages. When she cooks the same meal at home, nothing has happened, or so the national accounts would have us believe. The difference lies not in the work but in the payment. Economists have known of this gap for a long time; the old joke was that a man who married his housekeeper reduced the national income. In recent years surveys have begun to ask people how they spend the hours of a day, and the answers put figures to what every household knew. In most countries women do far more of the cooking, washing and care than men do. To measure such work is not to demand a salary for it. The purpose is nearer to that of a lamp: what can be seen can be planned for. A tap in the yard, a nursery in the lane or a bus that runs on time may set free more hours than a speech on equality. The accounts leave out the kitchen. The planners need not.
+
+N: 6
+U: 3
+T: Passage, unpaid work: cause
+Q: The national accounts treat the same meal differently in a hotel and at home because
+a) hotel food is of better quality
+b) hotel cooks are trained for the work
+c) the work at home takes less time
+d) only the work in the hotel is paid for
+ANS: d
+EXP: "The difference lies not in the work but in the payment." That sentence also rules out a, b and c, which all look for the difference in the work itself.
+
+N: 7
+U: 3
+T: Passage, unpaid work: purpose of an example
+Q: The joke about the man who married his housekeeper shows that
+a) the same work drops out of the national income when it is no longer paid
+b) married men spend less than unmarried men
+c) housekeepers were paid too much
+d) marriage makes people work less
+ANS: a
+EXP: She goes on doing the work, but as a wife she gets no wages, so the income of the nation seems to fall. Option d is tempting, but the joke works only because the amount of work stays the same.
+
+N: 8
+U: 3
+T: Passage, unpaid work: list
+Q: Which of these does the writer name as things that could save hours of housework?
+A. A tap in the yard
+B. A salary for housework
+C. A nursery in the lane
+D. A bus that runs on time
+E. Speeches on equality
+a) A, B and C only
+b) A, C and D only
+c) B, D and E only
+d) C, D and E only
+ANS: b
+EXP: The three things stand together in one sentence. Speeches are named only to say that they save less, which strikes c and d, and a salary is what the writer does not ask for, which strikes a.
+
+N: 9
+U: 3
+T: Passage, unpaid work: figure of speech
+Q: The purpose of measuring housework is "nearer to that of a lamp". This means that measuring
+a) is a cheap and simple method
+b) warns people of a danger
+c) makes the work visible, so that plans can take note of it
+d) brings electricity to the home
+ANS: c
+EXP: The colon is the clue: after it comes the explanation, "what can be seen can be planned for". A lamp may also warn, but the passage speaks of seeing and planning, not of danger.
+
+N: 10
+U: 3
+T: Passage, unpaid work: statements
+Q: Read the two statements in the light of the passage.
+Statement I: The writer demands that housework should be paid for by the state.
+Statement II: The surveys told households something that they had not known before.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: b
+EXP: Statement I is denied by "not to demand a salary for it". Statement II is denied by "put figures to what every household knew": the surveys gave numbers, not news. Statement II is the trap, because surveys usually do find out new things.
+
+P: We praise a leader for standing firm and mock one who has turned about. Yet nobody praises a doctor who holds to the first diagnosis after the blood report has come. What we admire in the leader we would fear in the doctor, and the difference deserves thought. Firmness is a virtue of promises. If I have given my word, new inconvenience does not release me from it. Opinion is another matter. An opinion is a judgement on the evidence, and when the evidence changes, the person who does not change with it is no longer being loyal to the truth but only to a former self. There is, of course, a cheap way of changing one's mind, which is to follow the crowd or the reward. It can be told from the honest way by a simple sign. The honest changer can say what was learnt, and when. Perhaps we should ask our leaders that question, instead of asking whether they have ever been wrong.
+
+N: 11
+U: 3
+T: Passage, changing one's mind: purpose of an example
+Q: The writer brings in the doctor in order to show that
+a) a change of view is right when new evidence comes in
+b) doctors often make a wrong diagnosis
+c) blood reports cannot be trusted
+d) leaders should study medicine
+ANS: a
+EXP: The blood report is the new evidence, and a doctor who ignores it is feared, not admired. Option b may be true in life, but the passage does not blame the first diagnosis, only the refusal to change it.
+
+N: 12
+U: 3
+T: Passage, changing one's mind: assertion and reason
+Q: Read the assertion and the reason in the light of the passage.
+Assertion (A): A person who has given a promise should keep it even when this becomes inconvenient.
+Reason (R): An opinion is a judgement on the evidence.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: b
+EXP: Both statements are in the passage. But R tells us why *opinions* may change; it says nothing of why *promises* must stand. Say "keep your promise because an opinion is a judgement" and you hear that the link is missing. Option a tempts because the two lines stand close together.
+
+N: 13
+U: 3
+T: Passage, changing one's mind: fact
+Q: How can an honest change of mind be told from a cheap one?
+a) The honest person changes only once.
+b) The honest person agrees with the majority.
+c) The honest person is rewarded for it.
+d) The honest person can say what new thing was learnt.
+ANS: d
+EXP: The "simple sign" is that the honest changer "can say what was learnt, and when". Options b and c describe the cheap way, to follow the crowd or the reward, so they belong to the wrong half of the contrast.
+
+N: 14
+U: 3
+T: Passage, changing one's mind: phrase in context
+Q: To be loyal "only to a former self" means
+a) to keep a view merely because one used to hold it
+b) to remember one's childhood with love
+c) to be true to one's promises
+d) to trust one's own evidence and no one else's
+ANS: a
+EXP: The former self is the person who formed the opinion before the evidence changed. Option c is the trap: loyalty to promises is praised earlier in the passage, but this sentence is about opinions.
+
+N: 15
+U: 3
+T: Passage, changing one's mind: main idea
+Q: Which statement best gives the central idea of the passage?
+a) Good leaders never change their minds.
+b) Promises have to be kept at any cost.
+c) Doctors are more honest than leaders.
+d) Opinions should follow the evidence, and an honest change can give its reason.
+ANS: d
+EXP: Only d covers both halves: why opinions should change, and how to know an honest change. Option a is the common view that the writer attacks, b is one step in the argument, and c compares persons, while the passage compares what we expect of them.

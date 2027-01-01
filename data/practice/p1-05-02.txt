@@ -1,0 +1,200 @@
+# id: pr-p1-05-02
+# title: Practice: Letter series and coding
+# paper: 1
+# lesson: p1-05-02
+
+N: 1
+U: 5
+T: Letter series, steps back
+Q: Which letter comes next in the series Z, X, U, Q, L, ?
+a) G
+b) F
+c) E
+d) H
+ANS: b
+EXP: The places are 26, 24, 21, 17, 12, so the gaps are -2, -3, -4, -5 and the next is -6. 12 - 6 = 6, which is F. Option a repeats the last gap of 5.
+
+N: 2
+U: 5
+T: Letter series, groups of three
+Q: Find the next term in the series BCE, FGI, JKM, NOQ, ?
+a) QRT
+b) RST
+c) SRU
+d) RSU
+ANS: d
+EXP: First letters B, F, J, N go up by 4, so R. Options b and d are left. Inside each group the steps are +1 and +2 (B, C, E), so R, S, U. Option b uses three letters in a row, which no group does.
+
+N: 3
+U: 5
+T: Coding, fixed shift backwards
+Q: In a code, FRIEND is written as COFBKA. How is MOTHER written in that code?
+a) JLQEBO
+b) PRWKHU
+c) JLQFBO
+d) KMRFCP
+ANS: a
+EXP: F to C, R to O, I to F are all three steps back. So M becomes J, O becomes L, T becomes Q, H becomes E, E becomes B and R becomes O. Option b goes three steps forward, which is decoding; option c differs only in the fourth letter.
+
+N: 4
+U: 5
+T: Coding, mirror letters
+Q: If TABLE is coded as GZYOV, what is the code for CHAIR?
+a) XSYRI
+b) WSZRI
+c) XSZRI
+d) XSZIR
+ANS: c
+EXP: T (20) and G (7) add up to 27, and so do A and Z. Each letter is replaced by its mirror letter: C-X, H-S, A-Z, I-R, R-I. Option d keeps I and R as they are, a slip that is easy to make because they are mirror letters of each other.
+
+N: 5
+U: 5
+T: Coding, sum of places
+Q: In a code, BAG is written as 10 and FIG as 22. How is CAGE written in that code?
+a) 16
+b) 15
+c) 17
+d) 26
+ANS: a
+EXP: The code is the sum of the places: 2 + 1 + 7 = 10 and 6 + 9 + 7 = 22. So CAGE = 3 + 1 + 7 + 5 = 16. The number of letters cannot be the rule, since BAG and FIG both have three.
+
+N: 6
+U: 5
+T: Coding, sentences
+Q: In a code language:
+"pens write well" is written as "zo ra li"
+"old pens leak" is written as "ba zo mu"
+"old friends write" is written as "li mu ke"
+What is the code for "leak"?
+a) zo
+b) mu
+c) li
+d) ba
+ANS: d
+EXP: "leak" is only in the second sentence, "ba zo mu", so option c goes. "pens" is shared by the first and second, so it is zo. "old" is shared by the second and third, so it is mu. What is left is ba.
+
+N: 7
+U: 5
+T: Letter series, fill the blanks
+Q: Which letters, placed in the blanks in order, complete the series?
+a a b _ a _ b c _ a b c a a _ c
+a) a c a b
+b) c a b a
+c) c a a b
+d) b a a c
+ANS: c
+EXP: With c, a, a, b the row reads aabc aabc aabc aabc. Sixteen letters suggest four blocks of four. The third block gives a quick test: the 9th letter must be a, which removes option b at once, and the first blank must be c, which removes a and d.
+
+N: 8
+U: 5
+T: Series of letters and numbers
+Q: Find the next term in the series B4, D16, F36, H64, ?
+a) J100
+b) J81
+c) I81
+d) K121
+ANS: a
+EXP: The letters move by 2: B, D, F, H, J, so c and d go. The number is the square of the letter's place: 2, 4, 6, 8 squared, and J is 10, so 100. Option b goes on with the next square after 64 and forgets that the odd squares are skipped.
+
+N: 9
+U: 5
+T: Coding, growing shift backwards
+Q: If PLANT is coded as OJXJO, what is the code for WATER?
+a) VZSDQ
+b) XCWIW
+c) VYQBM
+d) VYQAM
+ANS: d
+EXP: The steps are -1, -2, -3, -4, -5 (A - 3 goes round the end to X). So W - 1 = V, A - 2 = Y, T - 3 = Q, E - 4 = A, R - 5 = M. Option a moves every letter back by only one; option c is wrong in the fourth letter alone.
+
+N: 10
+U: 5
+T: Coding, rules matched
+Q: The word FILE is coded in four ways. Match each code in List I with its rule in List II.
+|! List I | List II |
+| A. GJMF | I. Each letter is replaced by its mirror letter |
+| B. UROV | II. Each letter moves one step back |
+| C. ELIF | III. Each letter moves one step forward |
+| D. EHKD | IV. The word is written backwards |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: b
+EXP: F to G is one step forward (A-III), which leaves b and c. C has the same letters as FILE, so it is only reversed (C-IV), and that leaves b. For B, F (6) and U (21) add up to 27, the sign of a mirror code.
+
+N: 11
+U: 5
+T: Coding, mirror places
+Q: In a code A = 26, B = 25, C = 24 and so on down to Z = 1, and a word is written as the sum of its letters. How is GOD written?
+a) 26
+b) 54
+c) 55
+d) 81
+ANS: c
+EXP: G is 20, O is 12 and D is 23, which makes 55. Short way: the ordinary sum is 7 + 15 + 4 = 26, and 3 x 27 - 26 = 55, because each letter and its mirror make 27. Option a is the ordinary sum.
+
+N: 12
+U: 5
+T: Coding, pairs exchanged
+Q: If PLANET is coded as LPNATE, what is the code for SILVER?
+a) ISVLRE
+b) REVLIS
+c) ISLVRE
+d) ISVLER
+ANS: a
+EXP: The code has the same letters, so only the order changed. Each pair is turned round: PL to LP, AN to NA, ET to TE. So SI, LV, ER become IS, VL, RE. Options c and d each leave one pair as it was, and b turns round the whole word.
+
+N: 13
+U: 5
+T: Places in the alphabet, statements
+Q: Which of these statements about the English alphabet are correct?
+A. The tenth letter to the left of T is J.
+B. The mirror letter of K is P.
+C. The seventh letter to the right of the twelfth letter from the left is S.
+D. The eighth letter from the right end is R.
+a) A and B only
+b) A, B and C only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: A: 20 - 10 = 10, J. B: 27 - 11 = 16, P. C: 12 + 7 = 19, S. D is wrong: 27 - 8 = 19, so the letter is S; R comes from taking 26 - 8 = 18. The count from the right uses 27, not 26.
+
+N: 14
+U: 5
+T: Mirror code, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): If a word is put into the mirror code (A for Z, B for Y and so on) and the result is coded once more, the first word comes back.
+Reason (R): In the mirror code no letter stands for itself.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: b
+EXP: A is true because the mirror of a mirror is the letter itself: 27 - (27 - n) = n. R is also true, since n = 27 - n would need a place of 13.5. But R does not explain A: in a shift by one no letter stands for itself either, yet coding twice does not bring the word back.
+
+N: 15
+U: 5
+T: Letter series, pairs
+Q: Find the next term in the series AZ, CX, FU, JQ, ?
+a) NM
+b) OM
+c) OL
+d) PK
+ANS: c
+EXP: First letters A, C, F, J move by 2, 3, 4, so + 5 gives O. Second letters are mirror letters of the first: A-Z, C-X, F-U, J-Q, so O goes with L (15 + 12 = 27). Option a repeats the step of 4, and option b breaks the mirror.
+
+N: 16
+U: 5
+T: Coding, order by value
+Q: A word's value is the sum of the places of its letters (A = 1, B = 2 and so on). Arrange these words in ascending order of value.
+A. FAN
+B. CAB
+C. ICE
+D. BED
+a) B, C, D, A
+b) D, B, C, A
+c) A, C, D, B
+d) B, D, C, A
+ANS: d
+EXP: FAN = 6 + 1 + 14 = 21, CAB = 3 + 1 + 2 = 6, ICE = 9 + 3 + 5 = 17, BED = 2 + 5 + 4 = 11. So B, D, C, A. CAB is smallest at a glance, which leaves a and d; then BED against ICE decides. Option c is the descending order.

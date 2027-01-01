@@ -1,0 +1,708 @@
+# id: net-p1-2023-06-20-e
+# title: UGC NET Paper 1, 20 June 2023, evening
+# exam: UGC NET
+# cycle: June 2023
+# short: 20 Jun 2023 E
+# paper: 1
+# held: 20 June 2023, second shift
+# sort: 2023.06
+# key: Answer key published with the paper by Vision JRF; Human Peritus prints the same 50 answers (coaching sites, not NTA, and neither says whether it is NTA's final key)
+# source: https://visionjrf.com/previous-year-papers/p1-2023-06-20-e (questions 21, 37 and 40, images there, and the wording of question 14 from https://humanperitus.in/wp-content/uploads/2026/11/UGC-NET-Paper-1-20-June-2023-Evening-Question-Paper.pdf)
+# complete: yes
+
+// Table for 1-5: both sources print 35000 for Newspaper Y in City 1 and 500 as the print run of W. All five marked answers work only with 3500 and 5000, so those figures are used and the change is stated in the passage.
+
+P: Newspapers distributed in one day in four cities. The figure in brackets is the number of copies printed. (The online copies of this paper print 35000 for Y in City 1 and 500 as the print run of W. These look like typing mistakes: all the marked answers come out only with 3500 and 5000, so those figures are given here.)
+|! City | W (printed 5000) | X (printed 10000) | Y (printed 10000) | Z (printed 5000) |
+| City 1 | 1500 | 3000 | 3500 | 1000 |
+| City 2 | 1000 | 3500 | 3000 | 1000 |
+| City 3 | 500 | 1500 | 1500 | 500 |
+| City 4 | 500 | 1000 | 500 | 1500 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Ratio, table
+Q: What is the ratio of the total copies of newspaper W distributed to the total copies of newspaper Z distributed?
+a) 7 : 8
+b) 8 : 9
+c) 6 : 7
+d) 4 : 5
+ANS: a
+EXP: W = 1500 + 1000 + 500 + 500 = 3,500. Z = 1000 + 1000 + 500 + 1500 = 4,000. 3,500 : 4,000 = 7 : 8. Add down the columns, and do not mix in the printed figures.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Percentages of a total, table
+Q: What percentage of the total distribution is newspaper Y?
+a) 33%
+b) 37%
+c) 34%
+d) 35%
+ANS: c
+EXP: Column totals: W = 3,500, X = 9,000, Y = 8,500, Z = 4,000, together 25,000. 8,500/25,000 = 34%. With 25,000 as the base, multiply by 4 and drop three zeros: 8.5 x 4 = 34.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: Which newspaper has the highest percentage of distribution?
+a) Newspaper Z
+b) Newspaper W
+c) Newspaper Y
+d) Newspaper X
+ANS: d
+EXP: X has the largest column total: 9,000 of 25,000 = 36%. Y comes next with 34%, W has 14% and Z 16%. Measured against copies printed, X also leads, with 90%.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: What percentage of the newspapers printed is not distributed to any city?
+a) About 15.2
+b) About 16.7
+c) About 17.7
+d) About 14.7
+ANS: b
+EXP: Printed = 5,000 + 10,000 + 10,000 + 5,000 = 30,000. Distributed = 25,000. Left over = 5,000, and 5,000/30,000 = 1/6 = 16.7%. The base is the number printed, because the question says "of the newspapers printed".
+
+N: 5
+U: 7
+L: p1-07-02
+T: Averages, table
+Q: What is the average number of newspapers distributed per city?
+a) 6200
+b) 6250
+c) 1200
+d) 6230
+ANS: b
+EXP: Total distributed = 25,000 in four cities, so 25,000/4 = 6,250. City totals are 9,000, 8,500, 4,000 and 3,500, which add up to the same 25,000, a useful way to test your adding.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-04
+T: Mnemonics
+Q: Teachers use mnemonic strategies so that students can take part in which of these?
+a) Scientific inquiry
+b) Memorising and assimilating information
+c) Testing hypotheses
+d) Problem solving and writing activities
+ANS: b
+EXP: A mnemonic is a memory aid, such as VIBGYOR for the colours of the rainbow. It helps to store and recall information. Inquiry and hypothesis testing need reasoning, and no memory trick does that work.
+
+N: 7
+U: 1
+L: p1-01-04
+T: Concept teaching
+Q: Statement I: To teach a concept, its defining attributes must be very clear.
+Statement II: Concepts that are defined by the presence of one or more attributes together are called disjunctive concepts.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: c
+EXP: Concepts that need certain attributes to be present together are conjunctive (a triangle: closed figure and three sides). Disjunctive concepts work by "either ... or", such as a strike in baseball, which can happen in different ways. So Statement II has the wrong name.
+
+N: 8
+U: 1
+L: p1-01-05
+T: ICT in special needs education
+Q: Which of these are ICT tools used in special needs education?
+A. Braille
+B. Flash discs
+C. Head wands
+D. Text magnifier
+E. Popplet
+a) B, C and E only
+b) A, C and E only
+c) A, B and E only
+d) A, C and D only
+ANS: d
+EXP: Braille and the text magnifier help learners with low or no vision, and a head wand lets a person who cannot use the hands press keys. Flash discs only store files, and Popplet is a general mind-mapping app.
+
+N: 9
+U: 1
+L: p1-01-04
+T: Learner-centred classroom
+Q: What do students do, or how are they seen, in a learner-centred classroom?
+A. They take an active part in their own learning.
+B. They are passive listeners.
+C. They are considered to have similar abilities.
+D. They decide what and how they will learn.
+a) A and C only
+b) A, B and C only
+c) A, C and D only
+d) A and D only
+ANS: d
+EXP: Learner-centred teaching gives students an active role and a say in what and how they learn. It starts from the fact that learners differ, so C is false, and passive listening (B) belongs to the teacher-centred class.
+
+N: 10
+U: 1
+L: p1-01-06
+T: CBCS grade points
+Q: Under the UGC guidelines for the Choice Based Credit System, the letter grade "B" corresponds to which grade point?
+a) 4
+b) 5
+c) 6
+d) 7
+ANS: c
+EXP: The ten-point scale runs: O (outstanding) 10, A+ 9, A 8, B+ 7, B (above average) 6, C 5, P (pass) 4, F 0. Count down from O = 10 and you reach B at 6. Option d is B+.
+
+N: 11
+U: 2
+L: p1-02-02
+T: Experimental method
+Q: Which research method identifies cause and effect and tests possible explanations?
+a) Correlational
+b) Ethnography
+c) Case studies
+d) Experimental
+ANS: d
+EXP: Only an experiment changes one variable on purpose while keeping the others under control, so it can show causes. Correlation shows that two things go together, not that one causes the other. Ethnography and case studies describe in depth.
+
+N: 12
+U: 2
+L: p1-02-02
+T: Ethnography in classrooms
+Q: A researcher studying ten classrooms picks the classes with the fewest behaviour problems and then examines, through interviews and videos made from the start of the session, how the teachers in them built a positive climate. Which method is this?
+a) Correlational
+b) Ethnography
+c) Case studies
+d) Experimental
+ANS: b
+EXP: The researcher studies natural classroom life over a long time through observation and interviews, and wants to understand how a climate is made, which is ethnographic work. A case study goes deep into one person or one situation. Nothing is manipulated, so it is not an experiment.
+
+N: 13
+U: 2
+L: p1-02-01
+T: Realism, empirical and critical
+Q: Which of these are forms of realism in research?
+A. Empirical
+B. Critical
+C. Semiotic
+D. Ordinal
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and C only
+ANS: a
+EXP: Empirical (or naive) realism holds that the right methods show reality as it is. Critical realism, linked with Roy Bhaskar, looks for the hidden structures behind events. Semiotics is the study of signs, and ordinal is a level of measurement.
+
+N: 14
+U: 2
+L: p1-02-08
+T: Research ethics
+Q: Statement I: An ethics committee does not ask researchers to say whether their research involves procedures of the kind that professional guidelines deal with.
+Statement II: Ethical issues can arise in research, but they do not arise at all stages of it.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: b
+EXP: Ethics committees ask exactly such questions, usually in a form or checklist, so Statement I is wrong. Ethical issues can come up at every stage, from choosing the topic to collecting data, storing it and publishing, so Statement II is wrong too.
+
+N: 15
+U: 2
+L: p1-02-08
+T: Software for data analysis
+Q: Which of these software programs are used for data analysis?
+A. SPSS
+B. Microsoft Teams
+C. Microsoft Excel
+D. Prezi
+E. PSPP
+a) A, B and C only
+b) A, C and E only
+c) B, D and E only
+d) C, D and E only
+ANS: b
+EXP: SPSS is the standard statistics package, PSPP is its free open source substitute, and Excel has statistical functions and charts. Teams is for meetings and chat, and Prezi is for presentations.
+
+N: 16
+U: 4
+L: p1-04-01
+T: Personal meaning
+Q: In communication, what does the personal meaning of information tend to be?
+a) Critical
+b) Passive
+c) Objective
+d) Subjective
+ANS: d
+EXP: Each person reads a message through his or her own experience, feelings and values, so personal meaning is subjective. Objective meaning would be the same for everyone, like a dictionary definition.
+
+N: 17
+U: 4
+L: p1-04-04
+T: Classroom communication
+Q: Which of these are essential for successful classroom communication?
+A. Define the purpose
+B. Be pretentious
+C. Use low-risk humour
+D. Avoid rehearsal
+E. Repeat speech tags
+a) A, C and E only
+b) B, C and D only
+c) C, D and E only
+d) A, B and D only
+ANS: a
+EXP: A clear purpose, light humour that hurts nobody, and repeated key phrases help a class to follow. Pretension puts students off and good teachers do rehearse, so B and D are wrong. Every other option has B or D in it.
+
+N: 18
+U: 4
+L: p1-04-02
+T: Effects of communication
+Q: Statement I: The effects of communication are sometimes simple and direct.
+Statement II: Depending on the context, the effects are often complex and controlled.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: a
+EXP: A fire alarm has a simple, direct effect: people leave. The effect of an election campaign depends on family, friends and earlier beliefs, so it is complex. "Sometimes" and "often" are careful words, and both statements can be true together.
+
+N: 19
+U: 4
+L: p1-04-02
+T: Communication models, order
+Q: Put these communication models in the correct order in which they came.
+A. Linear
+B. Helical
+C. Aristotelian
+D. Circular
+a) A, B, C, D
+b) C, A, D, B
+c) B, D, A, C
+d) D, A, C, B
+ANS: b
+EXP: Aristotle's model is from ancient Greece; the linear models (Lasswell 1948, Shannon and Weaver 1949) follow; the circular model of Osgood and Schramm is from 1954; and Dance's helical model is from 1967. Aristotle first and the helix last is enough to choose b.
+
+N: 20
+U: 4
+L: p1-04-01
+T: Contexts of communication, matching
+Q: Match the contexts of communication in List I with the descriptions in List II.
+| (a) Physical | (i) Deals with status relationships |
+| (b) Cultural | (ii) A message's position within a sequence of events |
+| (c) Socio-psychological | (iii) Tangible environment |
+| (d) Temporal | (iv) Involves values |
+a) (a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)
+b) (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)
+c) (a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)
+d) (a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)
+ANS: c
+EXP: Tangible means that it can be touched, so physical goes with (iii). Temporal is about time, so it goes with the place in a sequence. Culture carries values, and status between people is socio-psychological.
+
+N: 21
+U: 5
+L: p1-05-04
+T: Comparing sums of fractions
+Q: Put these sums in ascending order.
+A. 16/19 + 1/4
+B. 11/14 + 1/5
+C. 19/21 + 1/3
+a) A < B < C
+b) B < A < C
+c) A < C < B
+d) C < A < B
+ANS: b
+EXP: A = 0.842 + 0.25 = 1.092. B = 0.786 + 0.2 = 0.986. C = 0.905 + 0.333 = 1.238. So B < A < C. In fact both parts of B are the smallest and both parts of C the largest, so you can answer without adding.
+
+N: 22
+U: 5
+L: p1-05-08
+T: Statements on numbers and circles
+Q: Statement I: The sum of the integers from 110 to 630 is more than 3,00,000.
+Statement II: The ratio of the circumference of a circle to its area is inversely proportional to its diameter.
+Choose the most appropriate option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement II is correct, but Statement I is incorrect
+ANS: d
+EXP: There are 630 - 110 + 1 = 521 integers with average (110 + 630)/2 = 370, so the sum is 521 x 370 = 1,92,770, less than 3,00,000. Circumference/area = 2πr/πr² = 2/r = 4/d, which is inversely proportional to d.
+
+N: 23
+U: 5
+L: p1-05-02
+T: Letters with closed loops
+Q: Which letter completes the sequence A, B, D, O, P, Q, ?
+a) T
+b) S
+c) Z
+d) R
+ANS: d
+EXP: These are the capital letters, in alphabetical order, that have a closed space inside them: A, B, D, O, P, Q, R. T, S and Z enclose nothing. When positions in the alphabet give no pattern, look at the shape of the letters.
+
+N: 24
+U: 5
+L: p1-05-03
+T: Faulty watch
+Q: A watch gains 5 seconds every 3 minutes. It was set right at 8 a.m. What is the actual time when the faulty watch shows 5.15 p.m. on the same day?
+a) 6 p.m.
+b) 5.30 p.m.
+c) 5.00 p.m.
+d) 5.05 p.m.
+ANS: c
+EXP: In 180 true seconds the watch moves 185. It shows 9 h 15 min = 555 min, so true time = 555 x 180/185 = 540 min = 9 hours after 8 a.m., that is 5 p.m. A fast watch shows a time ahead of the real one, so options a and b cannot be right.
+
+N: 25
+U: 5
+L: p1-05-07
+T: Speed and time
+Q: A bus takes two hours less for a journey of 300 km when its speed is raised by 5 km/hr. What is its normal speed?
+a) 20 km/hr
+b) 25 km/hr
+c) 35 km/hr
+d) 50 km/hr
+ANS: b
+EXP: Try the options: at 25 km/hr the journey takes 12 hours, and at 30 km/hr 10 hours, which is two hours less. By equation: 300/v - 300/(v + 5) = 2 gives v² + 5v - 750 = 0, so v = 25. At 20 km/hr the saving would be 15 - 12 = 3 hours.
+
+N: 26
+U: 6
+L: p1-06-09
+T: Middle term in Nyaya
+Q: Statement I: In Nyaya philosophy, the middle term (hetu or linga) must be found in the minor term (paksha) in a case of inference.
+Statement II: In Nyaya philosophy, the middle term must not be found wherever the major term (sadhya) is absent.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: a
+EXP: These are two of the marks of a good reason. Smoke must be on the hill (pakshasattva), and smoke must not be found where there is no fire, as in a lake (vipakshasattva is denied). If the first fails the reason is asiddha; if the second fails it is the too wide (sadharana) kind.
+
+N: 27
+U: 6
+L: p1-06-06
+T: Straw man
+Q: Ms Quintal had said that logic is not the most important thing in life. A speaker replies that she supports irrationality and would throw away two million years of human progress. Which fallacy is this?
+a) Slippery slope
+b) Straw man
+c) Red herring
+d) Hasty generalisation
+ANS: b
+EXP: The speaker swaps her mild remark for an extreme one that is easy to attack, which is the straw man. A red herring changes the subject altogether. A slippery slope needs a chain of steps from one event to a disaster, and none is given here.
+
+N: 28
+U: 6
+L: p1-06-01
+T: Formal fallacies
+Q: Statement I: Formal fallacies can be found only by analysing the context of an argument.
+Statement II: Formal fallacies belong to deductive arguments that have identifiable forms.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: d
+EXP: A formal fallacy is a fault in the form, such as affirming the consequent, so it can be seen even when the words are replaced by P and Q. It is the informal fallacies that need attention to content and context. So Statement I is wrong and Statement II right.
+
+N: 29
+U: 6
+L: p1-06-07
+T: Extension and denotation
+Q: What is the collection of all the objects to which a term may correctly be applied called?
+A. Intension
+B. Connotation
+C. Extension
+D. Denotation
+a) A and B only
+b) A and D only
+c) B and C only
+d) C and D only
+ANS: d
+EXP: Extension and denotation are two names for the set of objects a term covers (all actual planets, for the word "planet"). Intension and connotation are two names for the qualities that the term implies. The words pair up, so an option that mixes the pairs cannot be right.
+
+N: 30
+U: 6
+L: p1-06-08
+T: Anumana, rain from a rising river
+Q: A farmer sees that the river is rising fast and concludes that it must have rained heavily on the hill. Which source of knowledge is he using?
+a) Perception (pratyaksha)
+b) Inference (anumana)
+c) Comparison (upamana)
+d) Extraordinary perception (alaukika pratyaksha)
+ANS: b
+EXP: He sees the river but not the rain; the rain is inferred from its effect. Going from effect to cause is the sheshavat kind of inference. Upamana would need a likeness to something already known, such as a gavaya that looks like a cow.
+
+N: 31
+U: 8
+L: p1-08-01
+T: Strengths of a computer
+Q: Which of these are strengths of a computer?
+A. Speed
+B. Accuracy
+C. Reliability
+D. Policy making
+a) B and D only
+b) B and C only
+c) A, B and C only
+d) B, C and D only
+ANS: c
+EXP: Computers are fast, accurate and can repeat a task without tiring. Making policy calls for judgement and values, which remain with people. Option b is true as far as it goes but leaves out speed.
+
+N: 32
+U: 8
+L: p1-08-01
+T: MIDI
+Q: What does MIDI stand for?
+a) Multimedia Interface Data Interchange
+b) Musical Instrument Digital Interface
+c) Multi Interface Data Input
+d) Media Interchange for Data Interface
+ANS: b
+EXP: MIDI lets keyboards, synthesisers and computers talk to one another. A MIDI file holds instructions (which note, how long, how loud) and not recorded sound, so it is very small compared with MP3.
+
+N: 33
+U: 8
+L: p1-08-03
+T: ICT jobs
+Q: Statement I: A hardware engineer plans, sets up, configures and administers a database management system.
+Statement II: A network administrator manages and maintains the LAN of an organisation.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: d
+EXP: The work in Statement I is that of a database administrator (DBA). A hardware engineer deals with the physical parts of computers. Statement II is a correct description of a network administrator.
+
+N: 34
+U: 8
+L: p1-08-02
+T: CPU, RAM and ROM
+Q: Which of these statements are true?
+A. The CPU can store data for a long time.
+B. Adding RAM improves the performance of a computer.
+C. RAM is volatile memory.
+D. ROM is the processing unit.
+E. The CPU is the brain of the computer.
+a) B, C and E only
+b) A, C and D only
+c) A, D and E only
+d) A, B, C and D only
+ANS: a
+EXP: The CPU processes data and keeps only tiny amounts for a moment in registers and cache, so A is false. ROM is memory, not a processor, so D is false. That removes the other three options together.
+
+N: 35
+U: 8
+L: p1-08-02
+T: Volatile memory
+Q: Which is a correct definition of volatile memory?
+a) It does not lose its contents when the power fails
+b) Its contents evaporate
+c) Heat causes loss of its data
+d) It loses its contents when the power fails
+ANS: d
+EXP: RAM and cache are volatile: switch off the power and the data are gone. ROM, hard disks and flash memory are non-volatile. Options b and c play on the everyday sense of "volatile" in chemistry.
+
+N: 36
+U: 9
+L: p1-09-05
+T: Hydroelectric power
+Q: On what does the total power output of a hydroelectric plant depend?
+A. The total flow of water
+B. The electrical conductivity of water
+C. The temperature of the air
+D. The vertical distance through which the water falls
+a) A, B and C only
+b) B and C only
+c) A and D only
+d) A, B and D only
+ANS: c
+EXP: Power = density of water x g x flow x head, so it grows with the amount of water and the height of its fall. The electricity is made by a turning generator, not by the water carrying current, so conductivity does not matter.
+
+N: 37
+U: 9
+L: p1-09-04
+T: Climate observations of the 20th century
+Q: Which of these observations about the climate in the 20th century are correct? (Carbon dioxide is compared with its level in 1750.)
+A. The global average surface temperature rose by 0.6 °C.
+B. Day temperatures rose more than night temperatures.
+C. The global average sea level rose by 0.1 m, mainly because of thermal expansion.
+D. The concentration of carbon dioxide in the atmosphere increased by 31%.
+E. Precipitation in the Northern Hemisphere fell by 1% per decade.
+a) A, B, D and E only
+b) A, C and D only
+c) B, C and D only
+d) A, B, C and D only
+ANS: b
+EXP: These figures come from the IPCC's Third Assessment Report of 2001. That report found that nights warmed more than days, and that precipitation increased over much of the Northern Hemisphere land, so B and E are false. Without B and E only option b remains.
+
+N: 38
+U: 9
+L: p1-09-03
+T: Chlorine and pH
+Q: At pH values above 7.5, what happens to the disinfecting power of chlorine?
+a) It is greatly reduced
+b) It is greatly increased
+c) It is slightly increased
+d) It does not change
+ANS: a
+EXP: In water chlorine forms hypochlorous acid (HOCl), which kills germs well. As the pH rises, HOCl turns into the hypochlorite ion (OCl-), which is a much weaker disinfectant. So chlorination works best in water that is slightly acidic or neutral.
+
+N: 39
+U: 9
+L: p1-09-03
+T: Toxic agents, matching
+Q: Match the agents in List I with their effects in List II.
+| (a) Neurotoxins | (i) Cause cancer |
+| (b) Mutagens | (ii) Attack nerve cells |
+| (c) Teratogens | (iii) Damage or alter DNA |
+| (d) Carcinogens | (iv) Cause abnormalities in the growth and development of the embryo |
+a) (a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)
+b) (a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)
+c) (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)
+d) (a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)
+ANS: c
+EXP: Neuro means nerve, a mutation is a change in DNA, and carcinoma is cancer, so three pairs follow from the words. Teratogens harm the baby in the womb; thalidomide is the best-known case.
+
+N: 40
+U: 9
+L: p1-09-02
+T: Fuel NOx and thermal NOx
+Q: Statement I: Fuel NOx is formed when nitrogen and oxygen in the combustion chamber are heated to a temperature as high as 1000 °C.
+Statement II: Thermal NOx is often the dominant source of total NOx emissions.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: b
+EXP: The two names have been exchanged. Thermal NOx forms when nitrogen and oxygen of the air combine at very high temperature. Fuel NOx comes from nitrogen that is chemically part of the fuel, such as coal, and textbooks describe it as often the larger source.
+
+N: 41
+U: 10
+L: p1-10-05
+T: Students from disadvantaged communities
+Q: Which measure does NOT help students from disadvantaged communities to feel at ease in class?
+a) Encouraging them to take part in cultural activities
+b) Asking them to concentrate only on their studies
+c) Inviting successful people from disadvantaged communities
+d) Genuinely trying to understand their struggles
+ANS: b
+EXP: Telling them to do nothing but study cuts them off from the life of the class and ignores what they face. The other three give them a share in activities, role models and understanding. Notice the NOT in the question.
+
+N: 42
+U: 10
+L: p1-10-06
+T: NEP 2020, commercialisation of education
+Q: Under NEP 2020, which measures are to curb the commercialisation of education? (Option d mentions an item E that is missing from both online copies of this paper.)
+A. Making all transactions online
+B. Holding all institutions to similar standards of audit
+C. Requiring disclosure as a "not for profit" entity
+D. Requiring private institutions to donate funds to charity
+a) A, B and C only
+b) B, C and D only
+c) A, C and D only
+d) B, C and E only
+ANS: d
+EXP: The policy says that all institutions will be held to similar standards of audit and disclosure as a "not for profit" entity, which gives B and C. It says nothing of online-only transactions or forced donations, so A and D are out and only option d is left. The policy also wants any surplus to be put back into education.
+
+N: 43
+U: 10
+L: p1-10-05
+T: Environmental awareness
+Q: Statement I: The growing pollution of the environment can be tackled by making common people more aware of its results.
+Statement II: Research should find out which kinds of behaviour are responsible for pollution.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: a
+EXP: Awareness changes what people do, and research tells us which habits need to change, so the two statements support each other. Statement I says awareness is a way to tackle the problem, not the only way, so there is no reason to reject it.
+
+N: 44
+U: 10
+L: p1-10-03
+T: Oriental Research Institute, Mysore
+Q: With which area of research is the Oriental Research Institute, Mysore, associated?
+a) Folk literature
+b) Palm-leaf manuscripts
+c) Painting
+d) Visual arts
+ANS: b
+EXP: The Institute, founded in 1891, collects, edits and publishes old Sanskrit and Kannada manuscripts, many of them on palm leaf. Its most famous find is Kautilya's *Arthashastra*, which R. Shamasastry recognised there and published in 1909.
+
+N: 45
+U: 10
+L: p1-10-04
+T: Types of universities, numbers
+Q: Which type of university is the least numerous in India?
+a) State
+b) Private
+c) Deemed
+d) Central
+ANS: d
+EXP: Central universities number a little over fifty. Deemed universities are well over a hundred, and state public and private universities run into several hundreds each. The order from most to least is state, private, deemed, central.
+
+P: (Passage summarised in our own words.) The writer asks how democracy and authoritarian rule should be judged, and says that two things matter: how we understand development, and how we understand democracy, above all the place of voting and of public reasoning in it. Development must be measured by the lives people really lead and the freedoms they really enjoy. Gross national product, personal income and industrialisation matter only as means to that end. The link between development and democracy is constitutive, that is, political liberty and democratic rights are themselves parts of development and not only tools for raising the national product. Even so, democracy must also be judged by its results, including other freedoms such as freedom from economic poverty.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: development and democracy, detail
+Q: On what does the interpretation of democracy depend?
+a) Political convenience
+b) Issues other than development
+c) The use of the vote, linked with public reasoning
+d) Development seen as a separate thing
+ANS: c
+EXP: The passage names voting and public reasoning together as the heart of how democracy is understood. Options b and d cut democracy off from development, which is the opposite of the writer's point.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: development and democracy, measure
+Q: In terms of what should development be measured in a complete way?
+a) Increase in lifeless objects
+b) Rise in personal incomes
+c) Industrialisation
+d) The freedom of the people concerned
+ANS: d
+EXP: The writer measures development by real lives and real freedoms. Income, goods and industry are called means, not ends, so the other three options name the tools and miss the goal.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: development and democracy, relation
+Q: Through what can the relation between democracy and development be seen?
+a) Their external links
+b) Their constitutive connection
+c) Their indirect relation
+d) An abstract assessment
+ANS: b
+EXP: "Constitutive" means that one is part of what the other is made of: political rights are part of development itself. "External" and "indirect" both say that the two are separate things, which the passage denies.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: development and democracy, results
+Q: What should an analysis of democracy by its consequences, in relation to development, take into account?
+a) Political rights only
+b) Civil rights
+c) Freedom from poverty
+d) Policy initiatives
+ANS: c
+EXP: The passage says that the results to be looked at go beyond political liberties and civil rights and include freedom from economic poverty. Options a and b are just what the writer wants to go beyond.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: development and democracy, main idea
+Q: What is the central theme of the passage?
+a) Development and freedom are related to each other
+b) Industrialisation is essential for political freedom
+c) Development and human lives are not linked
+d) Development is purely an economic matter
+ANS: a
+EXP: The whole passage shows freedom as a part and a measure of development, an idea known from Amartya Sen's work. Options c and d contradict it directly, and option b turns a mere means into a condition.
+
+P: end

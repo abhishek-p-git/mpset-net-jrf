@@ -1,0 +1,698 @@
+# id: net-p1-2026-06-24-m
+# title: UGC NET Paper 1, 24 June 2026, morning
+# exam: UGC NET
+# cycle: June 2026
+# short: 24 Jun 2026 M
+# paper: 1
+# held: 24 June 2026, first shift
+# sort: 2026.06
+# key: Provisional answer key, as given with the paper by Vision JRF; NTA's final key may differ
+# source: https://visionjrf.com/previous-year-papers/p1-2026-06-24-m
+# complete: no, questions 21, 23, 24 and 25 left out because the source shows them only as pictures
+
+P: Books of six types in two shops, in percent of all books in each shop. Shop I has 12,600 books and Shop II has 14,500.
+|! Type of book | A | B | C | D | E | F |
+| Shop I (% of 12,600) | 19 | 21 | 8 | 16 | 11 | 25 |
+| Shop II (% of 14,500) | 15 | 14 | 18 | 12 | 14 | 27 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: What percent of all the books in the two shops together are of Type F?
+a) 38.36%
+b) 26.07%
+c) 52%
+d) 28%
+ANS: b
+EXP: Type F: 25% of 12600 + 27% of 14500 = 3150 + 3915 = 7065. All books: 27100. 7065/27100 = 26.07%. The answer must lie between 25 and 27, so the options alone give b; 52 comes from simply adding the two.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Percentage difference, table
+Q: For which type of book is the difference between the numbers in the two shops the smallest?
+a) A
+b) B
+c) D
+d) Data insufficient
+ANS: a
+EXP: A: 2394 - 2175 = 219. B: 2646 - 2030 = 616. D: 2016 - 1740 = 276. C, E and F differ by 1602, 644 and 765. Compare the numbers of books, not the percentages, because the two shops have different totals.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Averages, table
+Q: The average number of books per type in Shop I is what percent of all the books in Shop I?
+a) 16.67%
+b) 20%
+c) 18.23%
+d) 12.22%
+ANS: a
+EXP: Six types share 100% of the books, so the average is 100/6 = 16.67%. No multiplication with 12600 is needed, because the total cancels out.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Totals, table
+Q: How many books of Type D are there in the two shops together?
+a) 3618
+b) 3576
+c) 3816
+d) 3756
+ANS: d
+EXP: 16% of 12600 = 2016 and 12% of 14500 = 1740; together 3756. The options use the same digits in different order, so copy the result with care.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Percentage difference, table
+Q: By what percent is the number of Type A books in Shop I more than the number in Shop II?
+a) 9.15%
+b) 4%
+c) 10.07%
+d) 15.10%
+ANS: c
+EXP: 2394 - 2175 = 219, and 219/2175 = 10.07%. Dividing by 2394 gives 9.15%, option a; the words "more than Shop II" tell you to divide by Shop II. Option b only subtracts 15 from 19.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-01
+T: Levels of teaching, reflective
+Q: A teacher shows a documentary film and asks the students to review it critically. What is this an example of?
+a) Memory level teaching
+b) Understanding level teaching
+c) Reflective level teaching
+d) Multi-sensory instruction
+ANS: c
+EXP: A critical review asks students to judge and to think for themselves, which is the reflective level. Option d describes the film (ear and eye), but the question turns on the task given to the students.
+
+N: 7
+U: 1
+L: p1-01-03
+T: Leadership, accountability
+Q: What can the head of an institution not delegate?
+a) Responsibilities
+b) Roles
+c) Accountability
+d) Authorities
+ANS: c
+EXP: Duties, roles and powers can be handed to others, but the head still has to answer for the result. This is a basic rule of management: you can delegate authority, never final accountability.
+
+N: 8
+U: 1
+L: p1-01-01
+T: Bloom's taxonomy
+Q: Arrange these cognitive objectives of Bloom from the lowest to the highest.
+A. Knowledge
+B. Analysis
+C. Comprehension
+D. Application
+E. Synthesis
+a) A, C, D, B, E
+b) A, B, C, D, E
+c) E, B, A, D, C
+d) E, C, A, D, B
+ANS: a
+EXP: Bloom's order of 1956 is knowledge, comprehension, application, analysis, synthesis, evaluation. Options a and b both start with knowledge, but one must understand before one can analyse. The revised taxonomy of 2001 uses verbs and puts "create" at the top.
+
+N: 9
+U: 1
+L: p1-01-01
+T: Nature of teaching, teaching as science
+Q: Which statements describe "teaching as a science"?
+A. The ends of teaching are often created in the process.
+B. It is systematic, and is planned and carried out logically.
+C. Objectives are fixed in order to bring about desired changes in behaviour.
+D. It is done with grace and skill, as an aesthetic process.
+E. It is impersonal.
+a) A, D and E only
+b) C and E only
+c) B, C and E only
+d) A, B and D only
+ANS: c
+EXP: Science means system, fixed objectives and an impersonal method: B, C and E. Ends that arise on the way (A) and grace (D) describe teaching as an art. Option b is true but leaves out B, so it is not complete.
+
+N: 10
+U: 1
+L: p1-01-02
+T: Freud, stages of development
+Q: Match the stage of personality development with its characteristic.
+| A. Oral stage | I. Over-indulgence causes fixation |
+| B. Genital stage | II. Activities of achievement come first |
+| C. Phallic stage | III. Biting and babbling |
+| D. Latency stage | IV. Fear of castration |
+a) A-II, B-IV, C-III, D-I
+b) A-III, B-I, C-IV, D-II
+c) A-I, B-IV, C-II, D-III
+d) A-III, B-II, C-IV, D-I
+ANS: b
+EXP: In Freud's scheme the mouth rules the oral stage (A-III), castration fear belongs to the phallic stage (C-IV), and in the quiet latency years energy goes into school and achievement (D-II). Options b and d share the first two pairs; latency decides. The pair B-I is left over and is not a typical mark of the genital stage.
+
+N: 11
+U: 2
+L: p1-02-05
+T: Sociometry
+Q: In sociometry, small groups of persons who choose one another are called
+a) stars
+b) isolates
+c) cliques
+d) pairs
+ANS: c
+EXP: A clique is a small group, usually of three or more, whose members choose each other. A star is chosen by many, an isolate by none, and a pair has only two people.
+
+N: 12
+U: 2
+L: p1-02-02
+T: Grounded theory, steps
+Q: Arrange the steps of research by grounded theory in order.
+A. Relations between the categories are explored
+B. Categories are saturated
+C. Coding
+D. General research questions
+E. Relevant data are collected
+a) D, E, C, B, A
+b) A, B, C, D, E
+c) B, D, C, A, E
+d) E, A, B, C, D
+ANS: a
+EXP: The study opens with a broad question, then data are collected, coded and grouped in categories until nothing new appears (saturation), and then the links between categories are explored, which leads to theory. Only option a begins with the question.
+
+N: 13
+U: 2
+L: p1-02-06
+T: Type I error
+Q: Arrange these tests in decreasing order of the likelihood of a Type I error.
+A. Two-tailed test at the 0.05 level
+B. One-tailed test at the 0.05 level
+C. Two-tailed test at the 0.01 level
+D. One-tailed test at the 0.01 level
+a) A, B, D, C
+b) A, D, C, B
+c) B, A, D, C
+d) B, D, A, C
+ANS: c
+EXP: The easier it is to reject the null hypothesis, the greater the risk of rejecting a true one. The critical values of z are B 1.645, A 1.96, D 2.33 and C 2.58, so the order is B, A, D, C. Strictly, the overall risk equals the level (0.05 or 0.01) in both kinds of test; the key orders them by how easily a result in the expected direction is accepted.
+
+N: 14
+U: 2
+L: p1-02-02
+T: Quasi-experimental designs
+Q: Which of these are quasi-experimental designs?
+A. Non-equivalent control group design with pre-test and post-test
+B. Post-test only control group design
+C. Solomon four-group design
+D. Interrupted time-series design with a single group
+E. Interrupted time-series design with a control group
+a) A, B, D and E only
+b) A, D and E only
+c) A, B and C only
+d) A, B and D only
+ANS: b
+EXP: Quasi-experiments have no random assignment of subjects to groups: non-equivalent groups and time series. The post-test only control group and the Solomon four-group designs use random groups, so they are true experiments, and every other option contains one of them.
+
+N: 15
+U: 2
+L: p1-02-01
+T: Research paradigms
+Q: Match the concept with its feature.
+| A. Interpretivism | I. Social phenomena exist apart from social actors |
+| B. Realism | II. Social phenomena are continually made by social actors |
+| C. Objectivism | III. It has two forms, empirical and critical |
+| D. Constructionism | IV. A view of knowledge that stands against positivism |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-III, C-IV, D-I
+d) A-I, B-III, C-II, D-IV
+ANS: a
+EXP: Objectivism and constructionism are opposite answers to one question, whether the social world exists apart from us (C-I) or is made by us (D-II). That leaves a and b, and "empirical and critical" are the two forms of realism. Interpretivism seeks to understand meaning, against the natural science model of positivism.
+
+N: 16
+U: 4
+L: p1-04-01
+T: Denotative meaning
+Q: The very general or direct meaning of a word, as the dictionary gives it, is called its
+a) connotative meaning
+b) obligatory meaning
+c) objective meaning
+d) denotative meaning
+ANS: d
+EXP: Denotation is the plain dictionary sense; connotation is the feelings and ideas that gather round the word. "Home" denotes the place where one lives and connotes warmth and safety. "Objective" sounds right but is not the technical term.
+
+N: 17
+U: 4
+L: p1-04-04
+T: Listening, types
+Q: Which kind of listening means judging what we hear, testing its accuracy, legitimacy and value, without being negative?
+a) Engaged listening
+b) Disengaged listening
+c) Relational listening
+d) Critical listening
+ANS: d
+EXP: "Critical" here means weighing the message, not finding fault with the speaker. Relational listening tries to understand and support the other person, and engaged listening is attention in general.
+
+N: 18
+U: 4
+L: p1-04-02
+T: Communication books, order
+Q: Arrange these works by year of first publication.
+A. Harold Innis, *The Bias of Communication*
+B. Paul Lazarsfeld and E. Katz, *Personal Influence*
+C. Marshall McLuhan, *Understanding Media*
+D. Laura Mulvey, *Visual Pleasure and Narrative Cinema*
+E. Norbert Wiener, *Cybernetics*
+a) E, C, D, B, A
+b) E, B, A, C, D
+c) E, A, B, C, D
+d) E, A, B, D, C
+ANS: c
+EXP: Cybernetics 1948, The Bias of Communication 1951, Personal Influence 1955, Understanding Media 1964, Mulvey's essay 1975. McLuhan built on Innis, so A comes before C, and Mulvey's feminist film theory belongs to the 1970s, so D is last.
+
+N: 19
+U: 4
+L: p1-04-01
+T: Group communication
+Q: Which of these are examples of group communication?
+A. Posters
+B. Classroom discussion
+C. Talking to oneself
+D. Deliberations of a committee
+E. A team meeting
+a) A, B and D only
+b) C, D and E only
+c) A, B, D and E only
+d) B, C, D and E only
+ANS: c
+EXP: Talking to oneself is intrapersonal, so C must go, and with it options b and d. Classroom, committee and team are clear groups, so E has to be included, which leaves option c. Posters are the doubtful item; they are counted here as an aid for reaching a group.
+
+N: 20
+U: 4
+L: p1-04-02
+T: Communication books, authors
+Q: Match the book with its author.
+| A. *Empire and Communications* | I. Harold A. Innis |
+| B. *The Gutenberg Galaxy* | II. Walter J. Ong |
+| C. *Orality and Literacy* | III. Neil Postman |
+| D. *Technopoly: The Surrender of Culture to Technology* | IV. Marshall McLuhan |
+a) A-I, B-IV, C-II, D-III
+b) A-II, B-III, C-I, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: a
+EXP: McLuhan wrote The Gutenberg Galaxy (1962) on the effects of print, Ong studied speech and writing, and Postman warned against the rule of technology. Options a and d differ in A and B, and McLuhan's Gutenberg settles it. Innis is the early member of this Toronto line of thought.
+
+N: 22
+U: 5
+L: p1-05-05
+T: Percentages, ordering
+Q: Arrange these values in increasing order.
+A. 7% of 22/7
+B. 3% of 2.71
+C. 17% of 5.1
+D. 15% of 0.5
+E. 4% of 15/2
+a) A < B < C < D < E
+b) D < B < A < E < C
+c) B < A < D < E < C
+d) D < B < A < C < E
+ANS: b
+EXP: A = 0.22, B = 0.0813, C = 0.867, D = 0.075, E = 0.30. So D < B < A < E < C. D and B are close, so work out those two exactly; the rest can be estimated.
+
+N: 26
+U: 6
+L: p1-06-02
+T: Propositions, copula
+Q: Which part of a proposition shows the relation between the subject and the predicate?
+a) Quantifier
+b) Quality
+c) Minor term
+d) Copula
+ANS: d
+EXP: The copula is the form of "to be" that joins the two terms, as "are" in "All men are mortal". The quantifier (all, some, no) tells how much of the subject is meant, and quality is whether the proposition affirms or denies.
+
+N: 27
+U: 5
+L: p1-05-03
+T: Logical order, parts of a book
+Q: Arrange these parts in the order in which they come in a book.
+A. Subject index
+B. Contents
+C. Title
+D. Chapters
+E. Introduction
+a) B, E, C, A, D
+b) C, B, E, D, A
+c) A, C, B, E, D
+d) D, A, C, B, E
+ANS: b
+EXP: A book opens with its title and closes with the index; only option b has both ends right. In such questions fix the first and the last item before you look at the middle.
+
+N: 28
+U: 6
+L: p1-06-09
+T: Nyaya syllogism, members
+Q: Which of these are members of the Nyaya syllogism?
+A. Pratijna
+B. Nigamana
+C. Abhidha
+D. Hetu
+E. Nirvikalpaka
+a) A, C and D only
+b) B, C and E only
+c) A, B and D only
+d) C, E and A only
+ANS: c
+EXP: The five members are pratijna (statement), hetu (reason), udaharana (example), upanaya (application) and nigamana (conclusion). Abhidha is the literal power of a word, and nirvikalpaka is a kind of perception.
+
+N: 29
+U: 6
+L: p1-06-09
+T: Hetvabhasa, names
+Q: Which of these are hetvabhasas (fallacies of the reason)?
+A. Pakshadharmata
+B. Asiddha
+C. Savyabhichara
+D. Satpratipaksha
+E. Arthakriyakaritva
+a) A, B and C only
+b) B, C and D only
+c) A, D and E only
+d) B, D and E only
+ANS: b
+EXP: The five are asiddha, viruddha, savyabhichara (anaikantika), satpratipaksha and badhita. Pakshadharmata, the presence of the reason in the subject, is a condition of good inference, and arthakriyakaritva, the power to produce an effect, is the Buddhist test of what is real.
+
+N: 30
+U: 6
+L: p1-06-08
+T: Pramanas, schools
+Q: Match the school with the means of knowledge (pramanas) that it accepts.
+| A. Carvaka | I. Perception, inference, comparison, verbal testimony, implication (arthapatti) and non-apprehension |
+| B. Buddhism | II. Only perception |
+| C. Nyaya | III. Perception and inference |
+| D. Advaita Vedanta | IV. Perception, inference, verbal testimony and comparison |
+a) A-II, B-III, C-IV, D-I
+b) A-I, B-II, C-III, D-IV
+c) A-III, B-I, C-II, D-IV
+d) A-IV, B-II, C-III, D-I
+ANS: a
+EXP: Count them: Carvaka one, Buddhism two, Nyaya four, Advaita Vedanta six. Carvaka with perception alone (A-II) is the surest pair and is found only in option a.
+
+N: 31
+U: 8
+L: p1-08-04
+T: Cyber grooming
+Q: What is the aim of cyber grooming?
+a) Economic fraud
+b) Hacking
+c) Exploitation or abuse
+d) Networking
+ANS: c
+EXP: In grooming an adult wins the trust of a child or young person online in order to exploit or abuse them. Fraud for money is the aim of phishing, and hacking breaks into systems, not into trust.
+
+N: 32
+U: 8
+L: p1-08-04
+T: Mail merge
+Q: Arrange the steps of a mail merge in order.
+A. Attach the source file to the master document.
+B. Insert the merge fields.
+C. Create a master document.
+D. Check that the data source is attached.
+E. Run the mail merge.
+a) C, A, B, D, E
+b) E, C, D, A, B
+c) C, A, D, B, E
+d) A, C, B, D, E
+ANS: c
+EXP: First the master letter, then the file of names is attached and checked, then the fields go in, and last the merge is run. Options a and c differ in B and D: the check comes before the fields, because the field names are taken from the source.
+
+N: 33
+U: 8
+L: p1-08-03
+T: RFID
+Q: Which frequency bands are defined for RFID?
+A. Low frequency (125 kHz)
+B. High frequency (13.56 MHz)
+C. Very low frequency (25 kHz)
+D. Very high frequency (100 to 200 MHz)
+E. Ultra high frequency (800 to 900 MHz)
+a) B, D and E only
+b) A, B and C only
+c) A, B and E only
+d) C, D and E only
+ANS: c
+EXP: RFID works in three bands: low, high and ultra high. 13.56 MHz is also the band of contactless cards and NFC, and the ultra high band reads tags from several metres, as in toll collection. The two bands that begin with "very" are the false ones.
+
+N: 34
+U: 8
+L: p1-08-03
+T: Multiplexing
+Q: Which of these are basic methods of multiplexing?
+A. Space division multiplexing (SDM)
+B. Frequency division multiplexing (FDM)
+C. Time division multiplexing (TDM)
+D. Network division multiplexing (NDM)
+E. Access division multiplexing (ADM)
+a) A and B only
+b) D and E only
+c) A, B and C only
+d) C, D and E only
+ANS: c
+EXP: Several signals can share one medium by separate paths (space), separate bands (frequency) or separate time slots (time). "Network" and "access" division are made-up names, so D and E go out.
+
+N: 35
+U: 8
+L: p1-08-03
+T: IP address, IPv4 and IPv6
+Q: Match the item with its description.
+| A. IPv4 | I. Internet protocol proposed as the next version |
+| B. QR | II. Standard format for image files |
+| C. IPv6 | III. Internet protocol in current use |
+| D. GIF | IV. Used to store the URLs of websites |
+a) A-III, B-I, C-IV, D-II
+b) A-I, B-III, C-II, D-IV
+c) A-I, B-II, C-III, D-IV
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: GIF is an image format (D-II) and a QR code often holds a web address (B-IV), which together give option d. IPv4 has 32-bit addresses; IPv6 has 128-bit ones and was made because addresses were running out. In fact IPv6 is already in use beside IPv4.
+
+N: 36
+U: 9
+L: p1-09-02
+T: Lead pollution
+Q: What can lead, a pollutant from vehicles, cause?
+a) Irritation of the eyes, nose and throat
+b) Minamata disease
+c) Leukaemia
+d) Problems of the reproductive and nervous systems
+ANS: d
+EXP: Lead gathers in the body and harms the nerves, the brain of children above all, and reproduction. Minamata disease comes from mercury, leukaemia is linked with benzene, and irritation of the eyes and throat with gases such as sulphur dioxide and ozone.
+
+N: 37
+U: 9
+L: p1-09-03
+T: Toxicity
+Q: Arrange these substances by their toxicity rating for human beings, from high to low.
+A. Caffeine
+B. Table sugar
+C. Household cleansers
+D. Nicotine
+E. Mercury salts
+a) E, C, D, B, A
+b) D, E, A, C, B
+c) C, E, D, A, B
+d) A, D, E, B, C
+ANS: b
+EXP: Toxicity is rated by the dose that kills: the smaller the dose, the higher the rating. Nicotine is deadly in very small amounts, mercury salts come next, then caffeine and cleansers, and sugar is practically harmless. Sugar must be last, which leaves b and c; a cleanser is not more toxic than nicotine.
+
+N: 38
+U: 9
+L: p1-09-03
+T: Microplastics
+Q: Arrange these sources of microplastics in the oceans from the most to the least abundant.
+A. Plastic pellets
+B. Personal care products
+C. Synthetic textiles
+D. Car tyres
+E. Marine coatings
+a) A, B, C, D, E
+b) B, C, A, E, D
+c) D, A, C, E, B
+d) C, D, E, B, A
+ANS: d
+EXP: The order follows the IUCN report of 2017: washing of synthetic textiles about 35%, wear of tyres about 28%, marine coatings near 4%, personal care products 2% and plastic pellets well below 1%. Microbeads in cosmetics are the best known source, but not a large one.
+
+N: 39
+U: 9
+L: p1-09-05
+T: Forests, functions
+Q: Which of these are regulatory functions of forests?
+A. Production of fuel wood
+B. Keeping the balance of gases
+C. Prevention from pollution
+D. Moderation of climate
+E. Regulation of the hydrological cycle
+a) A, C and D only
+b) B, D and E only
+c) A, B and D only
+d) C, D and E only
+ANS: b
+EXP: Regulatory functions keep natural cycles steady: gases, climate and water. Fuel wood is a productive function. Prevention from pollution is usually listed with the protective functions, along with saving the soil, and that is what makes option d a trap.
+
+N: 40
+U: 9
+L: p1-09-03
+T: Solid waste management
+Q: Match the method of dealing with solid waste with its feature.
+| A. Recycling | I. Waste is heated in surroundings with little oxygen |
+| B. Incineration | II. Reusable articles are separated by hand |
+| C. Pyrolysis | III. Produces fly ash |
+| D. Salvage | IV. Creates employment |
+a) A-IV, B-III, C-I, D-II
+b) A-II, B-I, C-III, D-IV
+c) A-I, B-II, C-IV, D-III
+d) A-III, B-IV, C-II, D-I
+ANS: a
+EXP: Pyrolysis is heating without oxygen (C-I), found only in option a. Incineration is burning in plenty of air, which leaves fly ash, and to salvage is to pick out what can be used again.
+
+N: 41
+U: 10
+L: p1-10-03
+T: NITI Aayog
+Q: What replaced the former Planning Commission?
+a) NITI Aayog
+b) Yojana Aayog
+c) PM-Viksit Bharat Aayog
+d) PM-Amritkal Aayog
+ANS: a
+EXP: NITI Aayog (National Institution for Transforming India) took its place on 1 January 2015. "Yojana Aayog" is only the Hindi name of the old Planning Commission, which makes option b a trap.
+
+N: 42
+U: 10
+L: p1-10-05
+T: Value education, Ashtanga Yoga
+Q: Arrange these limbs of Ashtanga Yoga in the right order.
+A. Niyama
+B. Pranayama
+C. Yama
+D. Dharana
+E. Samadhi
+a) A, D, B, E, C
+b) A, B, C, D, E
+c) C, A, B, D, E
+d) E, A, C, B, D
+ANS: c
+EXP: The eight limbs are yama, niyama, asana, pranayama, pratyahara, dharana, dhyana and samadhi. The order goes from conduct to body, breath, senses and mind. Yama first and samadhi last give option c.
+
+N: 43
+U: 9
+L: p1-09-05
+T: Population and environment
+Q: Which statements about the pressure of population on India's environment are correct?
+A. The fast growth of the human and livestock population has steadily degraded the soil.
+B. Farm production grows in arithmetic progression, while population grows in geometric progression.
+C. Population, food and natural resources are not closely linked.
+D. The triangle of population, poverty and pollution should be encouraged, to lower the impact.
+E. The pressure of population has put mineral resources under severe strain.
+a) A, C and D only
+b) A, B and E only
+c) A, D and E only
+d) A, C and E only
+ANS: b
+EXP: C is false, since the three are closely linked, and D is absurd, because that triangle is the problem itself. Without C and D only option b is left. Statement B is the famous argument of Malthus (1798).
+
+N: 44
+U: 10
+L: p1-10-02
+T: Education commissions, recommendations
+Q: Match the policy or commission with what it stands for.
+| A. National Policy on Education, 1986 | I. 6% of GDP to be spent on education |
+| B. Acharya Ramamurti Committee | II. Setting up of the UGC |
+| C. Radhakrishnan Commission | III. Operation Blackboard |
+| D. Kothari Commission | IV. Setting up of Gramshalas |
+a) A-IV, B-III, C-II, D-I
+b) A-I, B-IV, C-III, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: Operation Blackboard, to equip primary schools, came with the policy of 1986 (A-III), which only option c has. The Radhakrishnan Commission (1948-49) led to the UGC, and the Kothari Commission first asked for 6% of national income, a target NEP 2020 repeats.
+
+N: 45
+U: 10
+L: p1-10-01
+T: Ancient universities, scholars
+Q: Match the scholar with the centre of learning.
+| A. Raghunatha Siromani | I. Mithila |
+| B. Prabhakara | II. Vikramasila |
+| C. Vidyapati | III. Nadia |
+| D. Dharmakirti | IV. Odantapuri |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-II, C-I, D-IV
+ANS: b
+EXP: Raghunatha Siromani taught the new logic (Navya-Nyaya) at Nadia, and the poet Vidyapati belonged to Mithila, which leaves b and d. Check: the key puts Dharmakirti at Vikramasila, but he lived about the seventh century and is usually linked with Nalanda, while Vikramasila was founded about 800, so learn this pair only as the paper's answer.
+
+P: (Passage summarised in our own words.) In many societies farming works like an extractive industry: crop after crop draws nutrients out of the soil, and land becomes poorer everywhere. When land is turned over to farming the whole ecosystem changes: the structure and fertility of the soil, the amount and quality of water on and under the ground, and the variety of life on land and in water. All this lowers production now and in the future. Crop rotation and animal manure help to reduce soil erosion. But in some regions growing numbers of people burn even cow dung for cooking and for warmth, so that the soil loses this too. Eroded soil does not vanish. It settles in riverbeds and on lake bottoms and causes new trouble, such as filled reservoirs.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: soil and farming
+Q: What is the result of practising agriculture as an extractive industry?
+a) Nutrients are drawn out of the soil because it is not left fallow
+b) Nutrients are drawn out of the soil by the use of machinery
+c) Nutrients of the soil are replaced by natural means
+d) Nutrients of the soil are kept up by crop nutrition
+ANS: a
+EXP: To extract is to take out: repeated crops with no rest draw out the nutrients. Machinery is not mentioned, and options c and d say that the soil keeps its nutrients, the opposite of the passage.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: soil and farming
+Q: Turning land over to agriculture indirectly
+a) reduces the death rate of livestock
+b) reduces future productivity
+c) increases the fertility of the soil
+d) increases biodiversity
+ANS: b
+EXP: The changes in soil, water and living things lower production now and later. Options c and d name things that the passage says are harmed, so both reverse it.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: soil and farming
+Q: Crop rotation helps to reduce
+a) the death rate of livestock
+b) soil erosion
+c) soil-related diseases of crops
+d) cow dung
+ANS: b
+EXP: The passage names crop rotation together with manure as ways to reduce erosion. Option c is true in farming practice, but it is not what the passage says.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: soil and farming
+Q: Where does eroded soil end up?
+a) In waterfalls
+b) In riverbeds and lake bottoms
+c) In forests and glaciers
+d) In valleys and forests
+ANS: b
+EXP: Eroded soil is carried away by water and settles where the water slows down, in riverbeds and lakes. From there comes the secondary problem named in the passage, reservoirs filled with silt.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: soil and farming
+Q: In some parts of the world the land is robbed even of cow dung, which is used for
+a) fuel and medicinal purposes
+b) fuel and manure
+c) fuel and rituals
+d) fuel and keeping warm
+ANS: d
+EXP: The dung is burnt for cooking and for warmth. Option b cannot be right, since dung used as manure would go back to the land and not be taken from it.

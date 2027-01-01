@@ -1,0 +1,717 @@
+# id: net-2016-08-p3
+# title: UGC NET English, August 2016, Srinagar, Paper 3
+# exam: UGC NET
+# cycle: August 2016, Srinagar
+# short: Aug 2016 P3
+# paper: 2
+# held: 28 August 2016, Srinagar
+# sort: 2016.08
+# key: EnglishFolio's answers, checked against sources it cites; the page says CBSE's key for this sitting survives only as a coaching site's copy, not as an official file
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/august-2016-srinagar-paper-3/
+# complete: no, 56 of 75; questions 58-75 left out because the page text is cut off before them, and 38 because its match list could not be read reliably
+
+N: 1
+U: 9
+L: p2-09-02
+T: Derrida, Of Grammatology
+Q: Who first translated Derrida's *Of Grammatology* into English?
+a) Samuel Weber
+b) Gayatri Chakravorty Spivak
+c) Paul de Man
+d) Jean-Luc Nancy
+ANS: b
+EXP: Spivak's translation came out in 1976, and its long preface introduced Derrida to many English readers and made her name. De Man spread deconstruction in America, but as a critic and not as the translator of this book.
+
+N: 2
+U: 1
+L: p2-01-02
+T: Everyman
+Q: Which figure gives the closing lesson in *Everyman*?
+a) Angel
+b) Knowledge
+c) Doctor
+d) Good Deeds
+ANS: c
+EXP: The Doctor, a learned teacher of religion, comes on last and tells the audience that only Good Deeds will go with them. The Angel speaks just before him and welcomes Everyman's soul, which makes option a tempting.
+
+N: 3
+U: 3
+L: p2-03-06
+T: Conrad, The Secret Agent
+Q: Who wrote the preface to Conrad's *The Secret Agent* which says that modern art sees life as tragicomedy?
+a) August Strindberg
+b) Luigi Pirandello
+c) D. H. Lawrence
+d) Thomas Mann
+ANS: d
+EXP: Mann wrote it for the German translation of 1926, and argued that modern art no longer keeps the tragic and the comic apart. Pirandello also mixed the two in his plays and essays, but he did not introduce Conrad.
+
+N: 4
+U: 1
+L: p2-01-08
+T: Comedy of manners and sentimental comedy
+Q: Which of these best states the difference between comedy of manners and sentimental comedy?
+a) Comedy of manners makes us laugh at folly, while sentimental comedy makes us weep for people's faults
+b) Their commercial success
+c) Their critical success
+d) Their use of verse
+ANS: a
+EXP: Congreve and Wycherley mock fashionable people, while Steele's *The Conscious Lovers* wants the audience to feel pity and admire virtue. Goldsmith drew the same line in his essay comparing laughing and sentimental comedy.
+
+N: 5
+U: 2
+L: p2-02-13
+T: Dickinson, epitaph
+Q: Which epitaph did Emily Dickinson compose for herself?
+a) "The List is done"
+b) "Redemption - Brittle Lady"
+c) "Judge tenderly - of Me"
+d) "Called Back"
+ANS: d
+EXP: The two words come from her last short letter, sent to her Norcross cousins in May 1886, and they are carved on her gravestone in Amherst. Option c is also hers, but it ends the poem "This is my letter to the World".
+
+N: 6
+U: 3
+L: p2-03-07
+T: Woolf, Orlando
+Q: In which Virginia Woolf novel does the character Shel appear?
+a) *Mrs Dalloway*
+b) *To the Lighthouse*
+c) *The Waves*
+d) *Orlando*
+ANS: d
+EXP: Shel is Marmaduke Bonthrop Shelmerdine, the sea captain whom Orlando marries in the nineteenth century. Each half suspects the other of being of the opposite sex, which suits this playful "biography" (1928).
+
+N: 7
+U: 3
+L: p2-03-15
+T: Mann, Death in Venice
+Q: Which work by Thomas Mann is described as being about the fascination of death?
+a) *Buddenbrooks*
+b) *Death in Venice*
+c) *The Magic Mountain*
+d) *Doctor Faustus*
+ANS: b
+EXP: In this novella (1912) the writer Aschenbach stays on in a city struck by cholera because he is under the spell of the boy Tadzio. *The Magic Mountain* is the one to weigh, and Mann first planned it as a comic companion piece to *Death in Venice*.
+
+N: 8
+U: 3
+L: p2-03-01
+T: Behn, Oroonoko
+Q: What reason does the narrator of *Oroonoko* give for her digressions?
+a) To show the riches of Surinam
+b) To relieve dullness
+c) To give proof of Oroonoko's daring and curiosity
+d) To prove that she was an eyewitness
+ANS: c
+EXP: After telling of adventures such as the tiger hunts, she says she includes them because they prove the "curiosity and daring of this great man". The stories do make her sound like an eyewitness, but that is their effect and not the reason she states.
+
+N: 9
+U: 4
+L: p2-04-08
+T: Nehru, autobiography
+Q: Under which title was Nehru's autobiography published in New York by John Day in 1941?
+a) *Toward Freedom*
+b) *In Search of Freedom*
+c) *Toward Independence*
+d) *In Search of Independence*
+ANS: a
+EXP: The book first came out in London in 1936 as *An Autobiography*; Nehru had written it in prison. "In Search of" is there to recall his later book *The Discovery of India*, but no such title exists.
+
+N: 10
+U: 2
+L: p2-02-09
+T: Shelley, To Wordsworth
+Q: Who wrote the poem "To Wordsworth"?
+a) Coleridge
+b) Shelley
+c) Byron
+d) Keats
+ANS: b
+EXP: In this sonnet, published with *Alastor* in 1816, Shelley mourns the older poet as if he were dead, because he has given up his early love of liberty. Coleridge's poem for him is called "To William Wordsworth", and it is full of praise.
+
+N: 11
+U: 2
+L: p2-02-14
+T: Ramanujan, Speaking of Siva
+Q: A. K. Ramanujan's *Speaking of Siva* translates Virasaiva poems. In which language were they written?
+a) Konkani
+b) Tamil
+c) Telugu
+d) Kannada
+ANS: d
+EXP: The poems are *vachanas*, free-verse sayings by saints such as Basavanna and Mahadeviyakka. Tamil is the tempting answer, because Ramanujan also translated Tamil classics in *The Interior Landscape* and *Poems of Love and War*.
+
+N: 12
+U: 2
+L: p2-02-01
+T: Beowulf, Unferth
+Q: Which two charges does Beowulf make against Unferth?
+I. Holding pagan beliefs
+II. Killing his own kin
+III. Letting Grendel's crimes go unchecked
+IV. Starting a war without cause
+a) I and II
+b) II and III
+c) I and IV
+d) I and III
+ANS: b
+EXP: Unferth mocks Beowulf over his swimming match with Breca. Beowulf replies that Unferth killed his own brothers, and that Grendel would never have done so much harm if Unferth were as brave as he says.
+
+N: 13
+U: 3
+L: p2-03-04
+T: George Eliot, pen name
+Q: Of which writer did Dickens say that no man ever had such an art of making himself "mentally so like a woman"?
+a) Walter Scott
+b) Thackeray
+c) George Meredith
+d) George Eliot
+ANS: d
+EXP: Dickens wrote this in January 1858 after reading *Scenes of Clerical Life*, and he guessed that the author must be a woman. The other three were men writing under their own names, so the remark would have no point with them.
+
+N: 14
+U: 4
+L: p2-04-06
+T: Orwell, Politics and the English Language
+Q: In "Politics and the English Language", which two faults does Orwell find in all his sample passages?
+a) Staleness of imagery and lack of precision
+b) Lack of precision and wrong formatting
+c) Wrong formatting and staleness
+d) Staleness of precision and lack of imagery
+ANS: a
+EXP: Orwell quotes five pieces of bad prose and says that, apart from plain ugliness, they share stale images and vague meaning. Option d uses the same words but swaps them round, so read it slowly.
+
+N: 15
+U: 9
+L: p2-09-01
+T: Barthes, S/Z
+Q: What does Barthes mean by a "writerly" text?
+a) One that expresses individual genius
+b) One that is consumed through a single meaning
+c) One that depends on the reader's active part in it
+d) One that can be understood at once
+ANS: c
+EXP: In *S/Z* (1970) the writerly (*scriptible*) text makes the reader a producer of meaning. Options b and d describe its opposite, the readerly (*lisible*) text, which we only consume.
+
+N: 16
+U: 3
+L: p2-03-15
+T: Munro, short stories
+Q: For which form is the Nobel Prize winner Alice Munro known?
+a) Novels
+b) Poems
+c) Short stories
+d) Novellas
+ANS: c
+EXP: The Nobel committee in 2013 called her "master of the contemporary short story". *Lives of Girls and Women* was sold as a novel, but it too is made of linked stories.
+
+N: 17
+U: 2
+L: p2-02-11
+T: T. S. Eliot, The Love Song of J. Alfred Prufrock
+Q: What is the crucial question in "The Love Song of J. Alfred Prufrock"?
+a) "To be or not to be?"
+b) "What are you thinking of?"
+c) "Do I dare?"
+d) "Is there nothing in your head?"
+ANS: c
+EXP: Prufrock repeats "Do I dare?" and even asks "Do I dare / Disturb the universe?", but he never acts. Options b and d are from "A Game of Chess" in *The Waste Land*, and Prufrock says outright that he is not Prince Hamlet.
+
+N: 18
+U: 5
+L: p2-05-10
+T: Testing, listening
+Q: What does a listening comprehension test measure?
+a) A receptive skill
+b) A productive skill
+c) Hearing
+d) Phonology
+ANS: a
+EXP: Listening and reading are receptive skills, because the learner takes language in; speaking and writing are productive. Hearing is only the physical side and does not show whether the message was understood.
+
+N: 19
+U: 2
+L: p2-02-02
+T: Spenser, The Shepheardes Calender
+Q: In which two of these eclogues of *The Shepheardes Calender* does Colin Clout appear?
+I. June
+II. February
+III. November
+IV. December
+a) I and IV
+b) II and III
+c) III and IV
+d) I and III
+ANS: a
+EXP: Colin complains of lost love to Hobbinol in "June" and looks back on his life in "December". He is not in "February", the fable of the oak and the briar, so option b is out. Check: Colin also sings the elegy for Dido in "November", so options c and d are just as defensible and the question is faulty.
+
+N: 20
+U: 3
+L: p2-03-15
+T: Dostoevsky, Crime and Punishment
+Q: In *Crime and Punishment*, who says that St Petersburg is a city of half-crazy people?
+a) Razumikhin
+b) Luzhin
+c) Raskolnikov
+d) Svidrigailov
+ANS: d
+EXP: Svidrigailov says it to Raskolnikov in Part VI, after noticing how many people there walk along talking to themselves. Raskolnikov is the best example of such a person, which makes option c tempting, but he is the listener.
+
+N: 21
+U: 4
+L: p2-04-03
+T: Swift, A Modest Proposal
+Q: What proof does the speaker of *A Modest Proposal* give that he has nothing to gain from his plan?
+I. He is an Irishman and a sworn bachelor
+II. He has no children who would be affected
+III. His wife is past the age of bearing children
+IV. He is English
+a) I and II
+b) II and III
+c) IV and III
+d) I and III
+ANS: b
+EXP: At the end he says that his youngest child is nine, too old to be sold, and that his wife is past childbearing. A man with a wife cannot be a bachelor, so I and III cannot go together.
+
+N: 22
+U: 5
+L: p2-05-09
+T: Grammar-Translation Method
+Q: Which languages was the Grammar-Translation Method first used to teach?
+a) Greek and French
+b) Greek and Latin
+c) Latin and Scandinavian
+d) French and German
+ANS: b
+EXP: The method is also called the Classical Method, because it grew out of the way dead languages were taught for reading. It was later carried over to French and German, which explains options a and d.
+
+N: 23
+U: 3
+L: p2-03-08
+T: Aldous Huxley, titles
+Q: Match each Aldous Huxley title with the writer it is taken from.
+| I. *Brave New World* | A. Blake |
+| II. *The Doors of Perception* | B. Marlowe |
+| III. *Antic Hay* | C. Wordsworth |
+| IV. *Those Barren Leaves* | D. Shakespeare |
+a) I-D, II-C, III-A, IV-B
+b) I-D, II-A, III-B, IV-C
+c) I-C, II-D, III-A, IV-B
+d) I-D, II-B, III-C, IV-A
+ANS: b
+EXP: Miranda says "O brave new world" in *The Tempest*, and "the doors of perception" comes from *The Marriage of Heaven and Hell*. "Antic hay" is in Marlowe's *Edward II*, and "those barren leaves" closes Wordsworth's "The Tables Turned".
+
+N: 24
+U: 1
+L: p2-01-09
+T: Pirandello, Six Characters in Search of an Author
+Q: Which play's opening stage directions ask for no set, no wings and almost complete darkness?
+a) Ionesco's *The Chairs*
+b) Strindberg's *A Dream Play*
+c) Pirandello's *Six Characters in Search of an Author*
+d) Beckett's *Krapp's Last Tape*
+ANS: c
+EXP: The audience is meant to see a bare stage where a company is about to rehearse, and then the six Characters walk in. Beckett also uses darkness, but Krapp sits at a table in strong white light.
+
+N: 25
+U: 4
+L: p2-04-01
+T: Hobbes, Leviathan
+Q: Which image does Hobbes use for the commonwealth in *Leviathan*?
+a) A great ship steered by one man
+b) An artificial man with the strength of many
+c) An octopus
+d) An ostrich
+ANS: b
+EXP: The Introduction calls the state an "artificial man", stronger than the natural man it protects, with the sovereign as its soul. The famous title page shows a king whose body is made of his subjects. The ship of state is an old image that goes back to Plato.
+
+N: 26
+U: 2
+L: p2-02-13
+T: Whitman, Calamus
+Q: The reed named in the title of Whitman's "Calamus" poems is a symbol of
+a) water nymphs
+b) male companions
+c) the spirit of American democracy
+d) the coming American Civil War
+ANS: b
+EXP: Whitman uses the tall marsh plant for "manly attachment", the love of comrades, in this group added to *Leaves of Grass* in 1860. He hoped such love would also hold democracy together, which makes option c tempting, but the plant itself stands for the companions.
+
+N: 27
+U: 5
+L: p2-05-06
+T: Multilingualism
+Q: Read the assertion and the reason.
+Assertion (A): The world is becoming more multilingual.
+Reason (R): People who speak only English may think that everyone is learning English.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: b
+EXP: People who add English to their own languages do make the world more multilingual. R only reports what some English speakers believe, and a belief of that kind cannot be the cause of A. Put "because" between the two and the sentence does not work.
+
+N: 28
+U: 1
+L: p2-01-12
+T: Karnad, Tughlaq
+Q: In front of what is the first scene of Girish Karnad's *Tughlaq* set?
+a) A court
+b) A temple
+c) A tavern
+d) A shop
+ANS: a
+EXP: A crowd waits outside the Chief Court of Justice in Delhi, where a Brahmin has won a case against the Sultan himself. The scene shows Tughlaq's ideal of equal justice, and the Brahmin turns out to be the trickster Aziz.
+
+N: 29
+U: 3
+L: p2-03-07
+T: Joyce, Ulysses
+Q: What is the last word of Joyce's *Ulysses*?
+a) Love
+b) Sex
+c) Death
+d) Yes
+ANS: d
+EXP: Molly Bloom's long inner monologue in "Penelope" begins and ends with "yes", as she remembers accepting Bloom on Howth Head. The last word of *Finnegans Wake* is "the".
+
+N: 30
+U: 3
+L: p2-03-04
+T: Kingsley, Hypatia
+Q: Which Victorian novel has the subtitle "New Foes with an Old Face"?
+a) *Hypatia*
+b) *Sybil*
+c) *Pendennis*
+d) *Phineas Finn*
+ANS: a
+EXP: Charles Kingsley's novel (1853) is set in Alexandria in the fifth century, and the subtitle hints that the old quarrels are alive in his own day. *Sybil* by Disraeli also has a famous subtitle, "The Two Nations".
+
+N: 31
+U: 2
+L: p2-02-12
+T: Auden, September 1, 1939
+Q: In which poem does Auden call the 1930s "a low dishonest decade"?
+a) "September 1, 1939"
+b) "In Memory of W. B. Yeats"
+c) "No Change of Place"
+d) "The Watershed"
+ANS: a
+EXP: The speaker sits in a New York bar as war begins in Europe and looks back on ten years of failed hopes. "In Memory of W. B. Yeats" is from the same year, but it mourns a poet, and its best-known line is "poetry makes nothing happen".
+
+N: 32
+U: 1
+L: p2-01-08
+T: Closet drama
+Q: Which two of these are examples of closet drama?
+I. Byron's *Manfred*
+II. Shelley's *The Cenci*
+III. Marlowe's *Edward II*
+IV. Shaw's *Widowers' Houses*
+a) I and II
+b) I and III
+c) II and III
+d) II and IV
+ANS: a
+EXP: A closet drama is a play mainly read and not staged. Byron said *Manfred* was not for the theatre, and *The Cenci*, though Shelley hoped to see it acted, was kept off the public stage for about a century. Marlowe and Shaw wrote for working theatres.
+
+N: 33
+U: 9
+L: p2-09-08
+T: Said, early work on Conrad
+Q: Which postcolonial critic worked on Conrad's fiction early in his or her career?
+a) Edward Said
+b) Gayatri Chakravorty Spivak
+c) Homi Bhabha
+d) Dipesh Chakrabarty
+ANS: a
+EXP: Said's first book was *Joseph Conrad and the Fiction of Autobiography* (1966), and he came back to Conrad in *Culture and Imperialism*. Spivak's early work was on Yeats, and Chakrabarty is a historian.
+
+N: 34
+U: 3
+L: p2-03-15
+T: Kafka, The Trial
+Q: What is Joseph K.'s job in Kafka's *The Trial*?
+a) He works in a bank
+b) He is a politician
+c) He works in a government office
+d) He is an entomologist
+ANS: a
+EXP: K. is a senior clerk in a bank, arrested one morning without being told why. Option c sounds right because the novel is full of officials, but they belong to the court that pursues him.
+
+N: 35
+U: 9
+L: p2-09-01
+T: Structuralism
+Q: Which is the best summary of the structuralist approach to literature?
+a) Meaning lies inside the word itself
+b) The history of a language explains how it works
+c) Meaning comes from relations within a system of signs
+d) Binary oppositions should be avoided
+ANS: c
+EXP: This is Saussure's idea that in language there are only differences, applied to literature. He also put the present state of a language before its history, so b is wrong, and structuralists look for binary oppositions, so d is the reverse of the truth.
+
+N: 36
+U: 2
+L: p2-02-15
+T: A. D. Hope
+Q: For which two kinds of poem is A. D. Hope best known?
+I. Elegies
+II. Satires
+III. Sonnets
+IV. Doggerel
+a) I and II
+b) II and IV
+c) I and III
+d) II and III
+ANS: a
+EXP: The Australian poet kept to strict traditional forms, and wrote both grave poems of loss, such as "The Death of the Bird", and sharp satire, such as "Australia". Doggerel is clumsy comic verse, the opposite of his polished style.
+
+N: 37
+U: 3
+L: p2-04-03
+T: Swift, Gulliver's Travels
+Q: At the end of *Gulliver's Travels*, what does Gulliver give as his reason for telling his story?
+a) To entertain his readers
+b) To inform and instruct mankind
+c) To help Britain add to her colonies
+d) To write a travel book of genius and learning
+ANS: b
+EXP: In the last chapter he says his main purpose was "to inform, and not to amuse". He also refuses to claim the lands for the Crown and attacks the cruelty of colonisers, which rules out option c.
+
+N: 39
+U: 3
+L: p2-03-14
+T: Farah, Gifts
+Q: Which Nuruddin Farah novel deals with foreign aid?
+a) *Maps*
+b) *Gifts*
+c) *Secrets*
+d) *Links*
+ANS: b
+EXP: *Gifts* follows Duniya, a nurse in Mogadishu, and asks what giving and receiving do to people and to nations. It is the middle book of the *Blood in the Sun* trilogy, between *Maps* and *Secrets*.
+
+N: 40
+U: 2
+L: p2-02-02
+T: Spenser, The Faerie Queene
+Q: In Spenser's House of Holiness, who are the daughters of Dame Caelia?
+a) Fidelia, Speranza and Charissa
+b) Fidelia, Speranza and Una
+c) Fidelia, Speranza and Humilita
+d) Fidelia, Speranza and Zele
+ANS: a
+EXP: The names stand for Faith, Hope and Charity, the three Christian virtues, so the third must be Charissa. Una brings Redcrosse to the house, and Humilta is the porter and Zele the man who welcomes them in the court.
+
+N: 41
+U: 9
+L: p2-09-09
+T: New Historicism, Foucault
+Q: Which thinker's philosophy has influenced New Historicism most?
+a) Jacques Derrida
+b) Jacques Lacan
+c) Michel Foucault
+d) Theodor Adorno
+ANS: c
+EXP: Greenblatt and others take from Foucault the idea that power moves through all the texts and practices of an age. Derrida's close reading also left a mark, but the stress on power and discourse is Foucault's.
+
+N: 42
+U: 5
+L: p2-05-08
+T: Behaviourism
+Q: In what terms does behaviourist theory explain learning?
+a) Conditioning
+b) Behaviour
+c) Attitude
+d) Personality
+ANS: a
+EXP: For Skinner a habit is formed by stimulus, response and reinforcement, which is conditioning. "Behaviour" is the trap: it is the thing being explained, and conditioning is the explanation.
+
+N: 43
+U: 2
+L: p2-02-12
+T: Keyes, Second World War poets
+Q: Who wrote "Elegy for Mrs Virginia Woolf" and "William Yeats in Limbo" (printed in the paper as "William Butler in Limbo")?
+a) Keith Douglas
+b) W. H. Auden
+c) Sidney Keyes
+d) Stephen Spender
+ANS: c
+EXP: Keyes was killed in Tunisia in 1943, before he was 21, and his poems often speak to dead writers. Auden is tempting because of his own elegy for Yeats, and Douglas is the other major English poet killed in that war.
+
+N: 44
+U: 8
+L: p2-08-04
+T: Dryden, Of Dramatick Poesie
+Q: In what form is Dryden's *An Essay of Dramatic Poesy* written?
+a) An essay
+b) An epic poem
+c) A dialogue
+d) A play
+ANS: c
+EXP: Four friends, Crites, Eugenius, Lisideius and Neander, argue about drama in a boat on the Thames, and Neander speaks for Dryden. The title says "essay", but the form is a conversation in the manner of Plato and Cicero.
+
+N: 45
+U: 9
+L: p2-09-02
+T: Derrida, life
+Q: To which Flemish poet is Derrida said to be related?
+a) Anton Bergmann
+b) Karel Lodewijk Ledeganck
+c) Jan Frans Willems
+d) Jan van Beers
+ANS: d
+EXP: The key names Jan van Beers, a nineteenth-century poet from Antwerp. Check: van Beers was an ancestor of Paul de Man, who was born in Antwerp, while Derrida came from a Jewish family in Algeria, so no option is correct for Derrida.
+
+N: 46
+U: 3
+L: p2-03-01
+T: Bunyan, The Pilgrim's Progress
+Q: What is found in the Slough of Despond in Bunyan's *The Pilgrim's Progress*?
+a) Hope, great expectations and dreams of the future
+b) Joy and happiness
+c) Fears, doubts, discouraging thoughts and sinful ideas
+d) False doctrines
+ANS: c
+EXP: Help, who pulls Christian out, explains that the bog cannot be mended, because the fears and doubts of sinners keep running into it. "Despond" means loss of hope, which already rules out options a and b.
+
+N: 47
+U: 4
+L: p2-04-06
+T: Waugh, Rossetti
+Q: Which writer published a book on the life and works of Dante Gabriel Rossetti?
+a) Graham Greene
+b) Evelyn Waugh
+c) William Golding
+d) Kingsley Amis
+ANS: b
+EXP: *Rossetti: His Life and Works* (1928) was Waugh's first full book and came out some months before *Decline and Fall*. Greene also wrote a literary life, but his subject was Lord Rochester.
+
+N: 48
+U: 2
+L: p2-02-07
+T: Blake, engravings
+Q: William Blake made many engravings in his last years. Which of these did he NOT illustrate?
+a) The Book of Job
+b) The rape of Leda
+c) Virgil's *Pastorals*
+d) The works of Dante
+ANS: b
+EXP: Blake made small woodcuts for a school Virgil in 1821, finished the Job plates in 1826 and was still at work on Dante when he died in 1827. Leda belongs to Yeats's sonnet "Leda and the Swan".
+
+N: 49
+U: 6
+L: p2-06-01
+T: William Jones, translations
+Q: Which two Indian texts did William Jones translate?
+I. *Abhijnanasakuntalam*
+II. *Kathasaritsagara*
+III. *Mahabharata*
+IV. *Manusmriti*
+a) I and II
+b) II and III
+c) I and IV
+d) III and IV
+ANS: c
+EXP: His *Sacontala* appeared in 1789 and was admired by Goethe, and his version of Manu's laws in 1794. As a judge in Calcutta he needed Hindu law, which is a good way to remember the second. The *Bhagavad Gita*, a part of the *Mahabharata*, was translated by Charles Wilkins.
+
+N: 50
+U: 8
+L: p2-08-04
+T: Pope, An Essay on Criticism
+Q: Which work does De Quincey call "the feeblest and least interesting" of its author's writings, a "metrical multiplication table" of commonplaces?
+a) John Dryden's *An Essay of Dramatic Poesy*
+b) Alexander Pope's *An Essay on Criticism*
+c) Shelley's *A Defence of Poetry*
+d) Sidney's *An Apologie for Poetry*
+ANS: b
+EXP: The word "metrical" gives it away, because Pope's essay is in heroic couplets and the other three works are in prose. De Quincey felt that the poem only strings together well-known rules.
+
+N: 51
+U: 3
+L: p2-03-07
+T: Lawrence, Kangaroo
+Q: Virginia Woolf dated the great change to 1910, but another novelist wrote that "It was in 1915 the old world ended". Who was it, and in which novel?
+a) D. H. Lawrence, *Kangaroo*
+b) Aldous Huxley, *Brave New World*
+c) Virginia Woolf, *Mrs Dalloway*
+d) James Joyce, *Ulysses*
+ANS: a
+EXP: The line is in the chapter "The Nightmare", where Somers remembers wartime England as Lawrence himself had known it. Woolf's claim, that human character changed "on or about December 1910", is in her essay "Mr Bennett and Mrs Brown".
+
+N: 52
+U: 9
+L: p2-09-01
+T: Semiotics, founders
+Q: From which two thinkers does semiotics trace its descent?
+I. Edmund Husserl
+II. Charles Sanders Peirce
+III. Ferdinand de Saussure
+IV. Claude Levi-Strauss
+a) II and III
+b) I and III
+c) III and IV
+d) II and IV
+ANS: a
+EXP: Peirce in America ("semiotic": icon, index, symbol) and Saussure in Switzerland ("semiology": signifier and signified) worked at about the same time without knowing each other's ideas. Levi-Strauss came later and applied Saussure to anthropology, and Husserl founded phenomenology.
+
+N: 53
+U: 5
+L: p2-05-07
+T: Norman Conquest, French in England
+Q: After the Norman Conquest of 1066, which group mainly used Norman French?
+a) Ordinary people
+b) Religious clerics
+c) The upper classes
+d) Farmers
+ANS: c
+EXP: The new nobles and the court spoke French, the common people went on speaking English, and the church and scholars wrote Latin. Pairs such as "pork" and "pig" are often used to show this: a French word at the table, an English one on the farm.
+
+N: 54
+U: 3
+L: p2-03-04
+T: George Eliot, Adam Bede
+Q: Which George Eliot novel did Queen Victoria enjoy so much that she ordered two paintings based on it?
+a) *Romola*
+b) *Scenes of Clerical Life*
+c) *Adam Bede*
+d) *Middlemarch*
+ANS: c
+EXP: The queen had Edward Henry Corbould paint two scenes in 1861, Dinah Morris preaching and Hetty Sorrel in the dairy. *Adam Bede* (1859) was Eliot's first full novel and a great success; *Scenes of Clerical Life* is a set of three stories.
+
+N: 55
+U: 4
+L: p2-04-01
+T: More, Utopia
+Q: Who does the farm work in More's *Utopia*?
+a) Slaves
+b) Adulterers and other criminals who are forced to do it
+c) All citizens, who take two-year turns on the farms
+d) Workers brought in from allied countries
+ANS: c
+EXP: Groups of citizens move from the towns to the country for two years and then change places with others, so everyone learns farming. Utopia does have slaves, many of them criminals, but they are given the unpleasant jobs such as butchering.
+
+N: 56
+U: 5
+L: p2-05-09
+T: Direct Method
+Q: By what other name is the Direct Method known?
+a) Functional Method
+b) Natural Method
+c) Indirect Approach
+d) Inductive Approach
+ANS: b
+EXP: It tries to teach a new language as children learn their first one, through speech and without translation. Grammar is taught inductively in this method, which makes option d tempting, but that describes one feature and is not its name.
+
+N: 57
+U: 4
+L: p2-04-08
+T: Vikram Seth, From Heaven Lake
+Q: What kind of book is Vikram Seth's *From Heaven Lake*?
+a) A verse novel
+b) An exhibition of poster poetry
+c) A travel book
+d) A collection of philosophical essays
+ANS: c
+EXP: It tells of Seth's journey as a student in 1981, hitch-hiking home to Delhi from China through Tibet and Nepal, and won the Thomas Cook Travel Book Award. His verse novel is *The Golden Gate* (1986).

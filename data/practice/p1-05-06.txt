@@ -1,0 +1,195 @@
+# id: pr-p1-05-06
+# title: Practice: Profit, loss, discount and interest
+# paper: 1
+# lesson: p1-05-06
+
+N: 1
+U: 5
+T: Profit, cost of some equals price of others
+Q: The cost price of 15 notebooks is equal to the selling price of 12 notebooks. What is the profit per cent?
+a) 20%
+b) 30%
+c) 25%
+d) 12.5%
+ANS: c
+EXP: Selling 12 brings back the cost of 15, so the gain is the cost of 3 on every 12 sold: 3/12 = 25%. Option a divides by 15, but profit is counted on the cost of what was sold, and 12 were sold.
+
+N: 2
+U: 5
+T: Marked price and discount
+Q: A trader marks an article 50% above its cost. What discount on the marked price leaves a profit of 20%?
+a) 20%
+b) 30%
+c) 25%
+d) 16 2/3%
+ANS: a
+EXP: Cost 100, marked price 150, selling price 120. The discount is 30 on 150, which is 20%. Option b subtracts 20 from 50, but the 30 rupees must be measured against the marked price of 150, not against the cost.
+
+N: 3
+U: 5
+T: Same selling price, gain and loss
+Q: Two chairs are sold for Rs 1,000 each, one at a gain of 25% and the other at a loss of 20%. What is the result of the whole sale?
+a) A gain of Rs 50
+b) A loss of Rs 50
+c) Neither gain nor loss
+d) A gain of Rs 25
+ANS: b
+EXP: Cost prices: 1000/1.25 = 800 and 1000/0.8 = 1250, together 2050. The sale brings 2000, so the loss is Rs 50. Option a sees only that 25% is more than 20%, but the 20% is counted on a much larger cost.
+
+N: 4
+U: 5
+T: Discount, free goods
+Q: A shop offers "Buy 4, get 1 free". To what discount on the marked price is this equal?
+a) 25%
+b) 16 2/3%
+c) 22.5%
+d) 20%
+ANS: d
+EXP: You carry five and pay for four, so 1/5 of the goods is free: 20%. Option a divides 1 by the 4 you pay for. The discount is counted on the marked price of all five.
+
+N: 5
+U: 5
+T: Simple interest, growth in multiples
+Q: At simple interest a sum becomes 1.5 times itself in 6 years. In how many years will it become 2.5 times itself at the same rate?
+a) 10 years
+b) 12 years
+c) 18 years
+d) 30 years
+ANS: c
+EXP: In 6 years the interest is 0.5 of the principal. To become 2.5 times, the interest must be 1.5 of the principal, three times as much, so 18 years. Option a comes from 6 x 2.5/1.5, which wrongly treats the whole amount as growing in proportion to time.
+
+N: 6
+U: 5
+T: Compound interest, doubling
+Q: A sum doubles in 5 years at compound interest. In how many years will it become eight times itself?
+a) 15 years
+b) 20 years
+c) 35 years
+d) 40 years
+ANS: a
+EXP: It doubles every 5 years: 2 times in 5, 4 times in 10, 8 times in 15, since 8 is 2 x 2 x 2. Option c, (8 - 1) x 5, is the answer for simple interest.
+
+N: 7
+U: 5
+T: Simple and compound interest, finding the rate
+Q: The simple interest on a sum for 2 years is Rs 400, and the compound interest on the same sum for the same time at the same rate is Rs 410. What is the yearly rate?
+a) 2.5%
+b) 5%
+c) 4%
+d) 10%
+ANS: b
+EXP: One year's simple interest is 200. The extra Rs 10 is one year's interest on that 200, so the rate is 10/200 = 5%. Option a divides by 400, the interest of both years. The principal, 4,000, is not needed.
+
+N: 8
+U: 5
+T: Compound interest, half-yearly
+Q: What is the compound interest on Rs 10,000 for one year at 10% a year, if the interest is added every half year?
+a) Rs 1,000
+b) Rs 1,050
+c) Rs 2,100
+d) Rs 1,025
+ANS: d
+EXP: Half the rate, twice the periods: 10,000 x 1.05 x 1.05 = 11,025, so the interest is Rs 1,025. Option a is the yearly interest. The extra 25 is 5% on the first half year's 500. Option c uses 10% for each half year.
+
+N: 9
+U: 5
+T: Simple interest, money in two parts
+Q: Rs 12,000 is lent in two parts, one at 8% and one at 10% simple interest. The yearly interest is Rs 1,060. How much is lent at 10%?
+a) Rs 5,000
+b) Rs 7,000
+c) Rs 6,000
+d) Rs 4,800
+ANS: a
+EXP: If all were lent at 8%, the interest would be 960. The missing 100 comes from the 2% more on the other part: 100/0.02 = Rs 5,000. Check: 560 + 500 = 1,060. Option b is the part lent at 8%. Equal parts would bring 1,080.
+
+N: 10
+U: 5
+T: Loss and profit, new selling price
+Q: By selling a table for Rs 720 a dealer loses 10%. At what price must it be sold to gain 15%?
+a) Rs 828
+b) Rs 900
+c) Rs 936
+d) Rs 920
+ANS: d
+EXP: Cost = 720/0.9 = 800, and 800 x 1.15 = Rs 920. Option a takes 15% on the old selling price, and option b takes 25% on it. Both per cents must stand on the cost price.
+
+N: 11
+U: 5
+T: Successive discounts matched
+Q: Match the discounts given one after another in List I with the single discount equal to them in List II.
+|! List I | List II |
+| A. 20% and 10% | I. 44% |
+| B. 30% and 20% | II. 27.1% |
+| C. 10%, 10% and 10% | III. 40% |
+| D. 25% and 20% | IV. 28% |
+a) A-IV, B-III, C-II, D-I
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: c
+EXP: What is left: 0.8 x 0.9 = 0.72, 0.7 x 0.8 = 0.56, 0.9 x 0.9 x 0.9 = 0.729, 0.75 x 0.8 = 0.60. So 28, 44, 27.1 and 40 per cent. A and C look alike, both near 28: only three discounts can give the figure with a decimal.
+
+N: 12
+U: 5
+T: Profit, discount and interest, statements
+Q: Which of these statements are correct?
+A. Profit per cent is counted on the cost price.
+B. Discount per cent is counted on the cost price.
+C. With yearly compounding, simple and compound interest on the same sum at the same rate are equal for the first year.
+D. If two articles of equal cost price are sold, one at a gain of 10% and one at a loss of 10%, there is neither gain nor loss.
+a) A, B and C only
+b) A, C and D only
+c) B and D only
+d) A and C only
+ANS: b
+EXP: B is wrong: a discount is counted on the marked price. D is right because the cost prices are equal, so the gain and the loss are the same sum. The rule of a loss of 1% is for equal selling prices. That is why option d tempts.
+
+N: 13
+U: 5
+T: Compound interest, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): For the same sum, the same rate and a time of three years, yearly compound interest is more than simple interest.
+Reason (R): Under compound interest the rate per cent goes up every year.
+a) A is true but R is false
+b) Both A and R are true and R is the correct explanation of A
+c) Both A and R are true but R is not the correct explanation of A
+d) A is false but R is true
+ANS: a
+EXP: A is true. But the rate stays the same all the time; it is the principal that grows, because each year's interest is added to it. So R is false, and option b confuses a growing interest with a growing rate.
+
+N: 14
+U: 5
+T: False weight
+Q: A dealer sells sugar at its cost price but gives only 800 g for every kilogram. What is the dealer's gain per cent?
+a) 20%
+b) 22.5%
+c) 25%
+d) 12.5%
+ANS: c
+EXP: The dealer spends money on 800 g and is paid for 1,000 g. The gain is 200 g on 800 g, which is 25%. Option a divides by 1,000, the weight that was paid for and not the weight that was given.
+
+N: 15
+U: 5
+T: Falling value
+Q: A machine is bought for Rs 50,000 and loses 10% of its value every year. What is its value after 3 years?
+a) Rs 35,000
+b) Rs 36,450
+c) Rs 40,500
+d) Rs 32,805
+ANS: b
+EXP: 50,000 x 0.9 x 0.9 x 0.9 = 50,000 x 0.729 = Rs 36,450. Option a takes away 5,000 three times, but each year's 10% is counted on a smaller value. Option c is the value after 2 years, option d after 4.
+
+N: 16
+U: 5
+T: Amounts of interest in order
+Q: Arrange these amounts of interest in ascending order.
+A. Simple interest on Rs 5,000 at 6% for 2 years
+B. Simple interest on Rs 4,000 at 5% for 4 years
+C. Compound interest on Rs 5,000 at 10% for 2 years, compounded yearly
+D. Simple interest on Rs 10,000 at 3.5% for 2 years
+a) D, A, B, C
+b) A, B, D, C
+c) C, B, D, A
+d) A, D, B, C
+ANS: d
+EXP: A = 12% of 5,000 = 600. B = 20% of 4,000 = 800. C = 21% of 5,000 = 1,050. D = 7% of 10,000 = 700. So A, D, B, C. Option c is the descending order. Use rate x time as one per cent and each line takes five seconds.

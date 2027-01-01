@@ -1,0 +1,630 @@
+# id: net-2011-12-p2
+# title: UGC NET English, December 2011, Paper 2
+# exam: UGC NET
+# cycle: December 2011
+# short: Dec 2011 P2
+# paper: 2
+# held: December 2011 (the page gives no exact date)
+# sort: 2011.12
+# key: EnglishFolio's own answers, worked out from sources it cites; the page says UGC published no answer key for this session
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2011-paper-2/
+# complete: yes
+
+N: 1
+U: 2
+L: p2-02-09
+T: Clare, Poems Descriptive of Rural Life
+Q: Who wrote *Poems Descriptive of Rural Life and Scenery*?
+a) William Wordsworth
+b) Robert Southey
+c) John Clare
+d) Thomas Gray
+ANS: c
+EXP: This was the first book (1820) of John Clare, the farm labourer from Northamptonshire who was sold to readers as a "peasant poet". Wordsworth is tempting because of the rural theme, but his early book is *Lyrical Ballads*.
+
+N: 2
+U: 3
+L: p2-03-11
+T: Hemingway, A Farewell to Arms
+Q: Into how many books is Hemingway's *A Farewell to Arms* divided?
+a) two books
+b) three books
+c) four books
+d) five books
+ANS: d
+EXP: The novel (1929) has five books, and critics often compare them with the five acts of a tragedy. They take Frederic Henry from the Italian front to Catherine's death in Switzerland.
+
+N: 3
+U: 9
+L: p2-09-03
+T: Foucault, panopticism
+Q: "Panopticism" is the title of a chapter in a well-known book by
+a) Roman Jakobson
+b) Jacques Lacan
+c) Michel Foucault
+d) Jacques Derrida
+ANS: c
+EXP: The chapter is in *Discipline and Punish* (1975). Foucault takes Bentham's plan for a prison, where inmates never know if they are being watched, as a picture of how modern power makes people control themselves.
+
+N: 4
+U: 2
+L: p2-02-16
+T: Chaucer, heroic couplet
+Q: "She was a worthy womman al hir lyve: / Housbondes at chirche dore she hadde fyve." These lines are an example of
+a) blank verse
+b) clerihew
+c) heroic couplet
+d) free verse
+ANS: c
+EXP: Two lines of five beats rhyme together (lyve, fyve), which is the heroic couplet Chaucer brought into English. The lines describe the Wife of Bath in the General Prologue. Blank verse has the same metre but no rhyme.
+
+N: 5
+U: 4
+L: p2-04-06
+T: Woolf, A Room of One's Own
+Q: Which woman writer famously imagined the plight of Shakespeare's sister?
+a) George Eliot
+b) Virginia Woolf
+c) Iris Murdoch
+d) Frances Burney
+ANS: b
+EXP: In *A Room of One's Own* (1929) Woolf invents Judith Shakespeare, as gifted as her brother, who is denied schooling and the stage and ends by killing herself. The story shows how conditions, and not lack of talent, kept women from writing.
+
+N: 6
+U: 3
+L: p2-03-03
+T: Dickens, Newgate novels
+Q: Read the assertion and the reason, then choose the right answer.
+Assertion (A): Dickens's novels are called "Newgate Novels".
+Reason (R): They are called so because in them Dickens adulates the careers and adventures of criminals.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: *Oliver Twist* was classed by some reviewers with the Newgate novels, crime stories of the 1830s by writers such as Ainsworth and Bulwer-Lytton. Dickens replied that he showed crime as ugly and wretched, so R is false. Check: the page calls this question defective, since the label was used for *Oliver Twist* and not for Dickens's novels in general.
+
+N: 7
+U: 1
+L: p2-01-03
+T: University Wits
+Q: Which of these writers was NOT one of the University Wits?
+a) John Lyly
+b) Thomas Nashe
+c) George Peele
+d) Thomas Kyd
+ANS: d
+EXP: The Wits were Lyly, Peele, Greene, Lodge, Nashe and Marlowe, all from Oxford or Cambridge. Kyd wrote for the same theatres and is often listed near them, but he had no university education that we know of.
+
+N: 8
+U: 1
+L: p2-01-07
+T: Webster, The White Devil
+Q: Which character in Webster's *The White Devil* says, "Oft gay and honour'd robes those tortures try: / We think cag'd birds sing, when indeed they cry"?
+a) Vittoria Corombona
+b) Bracciano
+c) The Cardinal
+d) Flamineo
+ANS: d
+EXP: Flamineo, Vittoria's brother and Bracciano's pander, says this near the end of Act 5, scene 4, when he admits that he has sometimes felt his conscience behind a smiling face. The sharp, bitter couplet is typical of this cynical commentator.
+
+N: 9
+U: 8
+L: p2-08-06
+T: Arnold, criticism of life
+Q: To whom is the statement "All great literature is, at bottom, a criticism of life" attributed?
+a) Thomas Carlyle
+b) Matthew Arnold
+c) J. S. Mill
+d) John Ruskin
+ANS: b
+EXP: "Criticism of life" is Arnold's phrase. He says in his essay on Wordsworth that poetry is at bottom a criticism of life, and in "Joubert" he says the same of literature. By it he means that great writing helps us to judge how to live.
+
+N: 10
+U: 3
+L: p2-03-11
+T: Jewish American novelists
+Q: Who among these is NOT a Jewish-American novelist?
+a) J. D. Salinger
+b) Henry Greene
+c) William Faulkner
+d) Philip Roth
+ANS: b/c
+EXP: Henry Green (the paper spells it Greene) was an English novelist, author of *Loving*, so he is neither American nor Jewish. Faulkner was American but not Jewish, so option c fits as well, and the page accepts both. Salinger had a Jewish father, and Roth's fiction is full of Jewish Newark.
+
+N: 11
+U: 1
+L: p2-01-03
+T: Marlowe, Tamburlaine
+Q: Which of these works by Christopher Marlowe has epic features?
+a) *Doctor Faustus*
+b) *Edward II*
+c) *Hero and Leander*
+d) *Tamburlaine*
+ANS: d
+EXP: *Tamburlaine* has an epic scale: a shepherd turned conqueror, wars across Asia, long lists of places and high, sounding speeches. *Hero and Leander* is a love poem and not a play, and the other two plays keep to one man's fall.
+
+N: 12
+U: 1
+L: p2-01-08
+T: Etherege, The Man of Mode
+Q: Sir Fopling is a character in
+a) Wycherley's *The Plain Dealer*
+b) Congreve's *The Way of the World*
+c) Etherege's *The Man of Mode*
+d) Davenant's *The Platonick Lovers*
+ANS: c
+EXP: The full title is *The Man of Mode, or, Sir Fopling Flutter* (1676). He is the model of the Restoration fop, just back from Paris and proud of his clothes, while Dorimant is the play's real hero.
+
+N: 13
+U: 3
+L: p2-03-02
+T: Austen, letters
+Q: Who said, "Three or four families in a Country Village is the very thing to work on"?
+a) Clara Reeve
+b) Maria Edgeworth
+c) Frances Burney
+d) Jane Austen
+ANS: d
+EXP: Austen gave this advice in a letter of 1814 to her niece Anna, who was trying to write a novel. It is a fair description of Austen's own small stage. Connect it with her other image for her art, the "little bit (two inches wide) of ivory".
+
+N: 14
+U: 3
+L: p2-03-14
+T: Achebe, Things Fall Apart
+Q: Ikemefuna is a character in which novel?
+a) *When Rain Clouds Gather*
+b) *The Mimic Men*
+c) *Things Fall Apart*
+d) *The Interpreters*
+ANS: c
+EXP: Ikemefuna is the boy given to Umuofia as a peace settlement. He grows up in Okonkwo's home and calls him father, and Okonkwo strikes him down for fear of looking weak. The other novels are by Bessie Head, V. S. Naipaul and Wole Soyinka.
+
+N: 15
+U: 2
+L: p2-02-16
+T: Metre, trochee
+Q: What is a foot made of a strong syllable followed by a weak syllable called?
+a) Trochee
+b) Iambic
+c) Spondee
+d) Terza rima
+ANS: a
+EXP: A trochee falls from strong to weak, as in "TY-ger". The iamb is the reverse, weak then strong, and the spondee has two strong syllables. Terza rima is a rhyme scheme (aba bcb) and not a foot at all.
+
+N: 16
+U: 2
+L: p2-02-01
+T: Chaucer, The Wife of Bath
+Q: What does Chaucer stress in his picture of the Wife of Bath in *The Canterbury Tales*?
+a) Meekness
+b) Defiance
+c) Chastity
+d) Experience
+ANS: d/b
+EXP: The first word of her Prologue is "Experience", which she sets against the authority of books written by men. Since she uses it to defy the clerics, option b also fits, and the page accepts both. Meekness and chastity are the very virtues she laughs at.
+
+N: 17
+U: 2
+L: p2-02-06
+T: Pope, chronology
+Q: Put these works by Pope in the order in which they were published.
+(i) *The Dunciad*
+(ii) *The Rape of the Lock*
+(iii) *An Essay on Man*
+(iv) *An Essay on Criticism*
+a) (ii), (iii), (i), (iv)
+b) (i), (ii), (iii), (iv)
+c) (iv), (ii), (i), (iii)
+d) (ii), (i), (iv), (iii)
+ANS: c
+EXP: *An Essay on Criticism* is the young Pope's work of 1711, followed by *The Rape of the Lock* (1712, enlarged 1714), *The Dunciad* (1728) and *An Essay on Man* (1733-34). Only one option begins with (iv), so that first date is enough.
+
+N: 18
+U: 3
+L: p2-03-04
+T: George Eliot, Adam Bede
+Q: Dinah Morris is a character in which novel by George Eliot?
+a) *Middlemarch*
+b) *Silas Marner*
+c) *Daniel Deronda*
+d) *Adam Bede*
+ANS: d
+EXP: Dinah is the Methodist preacher of *Adam Bede* (1859). She stays with Hetty Sorrel in prison and later marries Adam. For the others think of Dorothea Brooke, Eppie and Gwendolen Harleth.
+
+N: 19
+U: 3
+L: p2-03-09
+T: Booker Prize
+Q: The Booker Prize is awarded by a panel of judges to the best novel by a citizen of
+a) the United Kingdom
+b) the British Commonwealth or the Republic of Ireland
+c) the United Kingdom or the British Commonwealth
+d) the United Kingdom or the British Commonwealth or the Republic of Ireland
+ANS: d/b
+EXP: When the paper was set, writers from the Commonwealth and Ireland could win. The United Kingdom is itself in the Commonwealth, so b and d say the same thing and the page accepts both. Since 2014 the prize has been open to writers of any nationality for novels in English published in the UK, and later in Ireland too.
+
+N: 20
+U: 2
+L: p2-02-16
+T: Hopkins, curtal sonnet
+Q: How many lines does a "curtal sonnet" have?
+a) 11 lines
+b) 12 lines
+c) 13 lines
+d) 14 lines
+ANS: a
+EXP: "Curtal" means cut short. Hopkins shrank the sonnet to six lines plus four and a half, as in "Pied Beauty", and since the last short line is counted the total is given as 11. An ordinary sonnet has 14.
+
+N: 21
+U: 3
+L: p2-03-01
+T: Nashe, The Unfortunate Traveller
+Q: Who wrote *The Unfortunate Traveller*?
+a) Robert Greene
+b) Thomas Deloney
+c) Thomas Nashe
+d) Thomas Lodge
+ANS: c
+EXP: Nashe's tale of 1594 follows the page Jack Wilton through Europe and is often called the first picaresque novel in English. Deloney wrote *Jack of Newbury*, Greene *Pandosto* and Lodge *Rosalynde*.
+
+N: 22
+U: 1
+L: p2-01-07
+T: Jacobean tragedy
+Q: Who among these did NOT write Jacobean tragedy?
+a) George Villiers
+b) John Marston
+c) John Webster
+d) Thomas Middleton
+ANS: a
+EXP: George Villiers, second Duke of Buckingham, belongs to the Restoration. His play *The Rehearsal* (1671) makes fun of the heroic drama of Dryden and others. The other three wrote under James I, Webster being the best known for *The Duchess of Malfi*.
+
+N: 23
+U: 9
+L: p2-09-08
+T: Bhabha, Nation and Narration
+Q: Who is the author of *Nation and Narration*?
+a) Edward Said
+b) Gayatri Chakravorty Spivak
+c) Frantz Fanon
+d) Homi Bhabha
+ANS: d
+EXP: Bhabha edited this collection of essays in 1990 and wrote its introduction and the closing essay, "DissemiNation". Its theme is that nations are made through the stories told about them. His own book of essays is *The Location of Culture* (1994).
+
+N: 24
+U: 3
+L: p2-03-01
+T: Sterne, Tristram Shandy
+Q: Which of these novels has had a great effect on formal experiment in contemporary fiction?
+a) Thomas Nashe's *The Unfortunate Traveller*
+b) Henry Fielding's *Tom Jones*
+c) Laurence Sterne's *Tristram Shandy*
+d) Samuel Richardson's *Pamela*
+ANS: c
+EXP: Sterne (1759-67) breaks the time order, digresses all the time, and plays with black, blank and marbled pages, so modern and postmodern novelists claim him as an ancestor. Shklovsky called it the most typical novel in world literature. Fielding also talks to the reader, but his plot is famously orderly.
+
+N: 25
+U: 3
+L: p2-03-06
+T: Forster, Howards End
+Q: With whom is the phrase "Only connect" associated?
+a) D. H. Lawrence
+b) James Joyce
+c) E. M. Forster
+d) Virginia Woolf
+ANS: c
+EXP: "Only connect" is the epigraph of Forster's *Howards End* (1910). In the novel Margaret Schlegel wants to join the prose and the passion, the practical life of the Wilcoxes and the inner life of the Schlegels.
+
+N: 26
+U: 3
+L: p2-03-15
+T: Atwood, The Edible Woman
+Q: Which of these books is by Margaret Atwood?
+a) *The Stone Angel*
+b) *No Fixed Address*
+c) *The Edible Woman*
+d) *Halfbreed*
+ANS: c
+EXP: *The Edible Woman* (1969) was Atwood's first novel, about a woman who finds she can no longer eat. The other three are also by Canadian women: Margaret Laurence, Aritha van Herk and Maria Campbell. Laurence is the easy one to confuse, as she is also a Margaret.
+
+N: 27
+U: 2
+L: p2-02-16
+T: Figures of speech, oxymoron
+Q: The expression "murderous innocence" is an example of
+a) Oxymoron
+b) Zeugma
+c) Chiasmus
+d) Pun
+ANS: a
+EXP: An oxymoron puts two opposite words side by side, and here a word for killing meets a word for harmlessness. Yeats uses the phrase of the sea in "A Prayer for My Daughter". Zeugma is different: one verb governs two unlike objects.
+
+N: 28
+U: 1
+L: p2-01-05
+T: Shakespeare, Othello
+Q: Read the assertion and the reason, then choose the right answer.
+Assertion (A): Othello killed Desdemona.
+Reason (R): Because Desdemona was unfaithful to him.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: Othello smothers his wife in the last act, but she was faithful. He only believed the lie that Iago built around a handkerchief. Test each statement by the facts of the play and not by what a character thinks.
+
+N: 29
+U: 4
+L: p2-04-03
+T: Enlightenment
+Q: In whose universal authority did the Enlightenment believe?
+a) Religion
+b) Tradition
+c) Reason
+d) Sentiments
+ANS: c
+EXP: Thinkers of the eighteenth century held that human reason, working through evidence, could judge every claim, those of church and custom included. That rules out a and b. The stress on sentiment came as a reaction, in the age of sensibility and the Romantics.
+
+N: 30
+U: 2
+L: p2-02-05
+T: Milton, Lycidas
+Q: Which of these works by John Milton is an elegy?
+a) *Lycidas*
+b) *L'Allegro*
+c) *Comus*
+d) *Paradise Lost*
+ANS: a
+EXP: *Lycidas* (written in 1637) is a pastoral elegy for Edward King, a Cambridge friend who drowned in the Irish Sea. *L'Allegro* praises the cheerful life, *Comus* is a masque and *Paradise Lost* an epic.
+
+N: 31
+U: 2
+L: p2-02-09
+T: Keats, The Eve of St. Agnes
+Q: Which poem by Keats is in Spenserian stanzas?
+a) *Endymion*
+b) *The Fall of Hyperion*
+c) *The Eve of St. Agnes*
+d) *Lamia*
+ANS: c
+EXP: The Spenserian stanza has nine lines, rhymed ababbcbcc, with a longer last line, and its slow richness suits this medieval love story. *Endymion* and *Lamia* are in couplets, and *The Fall of Hyperion* is in blank verse.
+
+N: 32
+U: 1
+L: p2-01-08
+T: Eighteenth-century authors and works
+Q: Match the authors with their works. (Item 3 is printed in the paper with two titles.)
+| I. Oliver Goldsmith | 1. *The Vanity of Human Wishes* |
+| II. John Gay | 2. *The Vicar of Wakefield* |
+| III. Samuel Johnson | 3. *She Stoops to Conquer* / *The School for Scandal* |
+| IV. Richard Sheridan | 4. *The Beggar's Opera* |
+The codes give the numbers for I, II, III, IV in that order.
+a) 1, 4, 3, 2
+b) 2, 4, 1, 3
+c) 3, 2, 4, 1
+d) 4, 3, 2, 1
+ANS: b
+EXP: Gay wrote *The Beggar's Opera* (II-4) and Johnson *The Vanity of Human Wishes* (III-1), and only option b has both. Item 3 has to be read as Sheridan's *The School for Scandal*, because *She Stoops to Conquer* is Goldsmith's and he is already paired with *The Vicar of Wakefield*.
+
+N: 33
+U: 8
+L: p2-08-05
+T: Keats, letters
+Q: Who coined the term "egotistical sublime"?
+a) S. T. Coleridge
+b) John Keats
+c) William Wordsworth
+d) William Hazlitt
+ANS: b
+EXP: Keats used it in a letter of October 1818 to Richard Woodhouse. He meant Wordsworth, whose poetry is always full of himself, and set against it the poet who has no fixed self. Option c is the person described and not the one who coined the phrase.
+
+N: 34
+U: 3
+L: p2-03-04
+T: George Eliot, chronology
+Q: Put these novels by George Eliot in order of publication.
+(i) *Middlemarch*
+(ii) *Daniel Deronda*
+(iii) *Felix Holt, the Radical*
+(iv) *Romola*
+a) (i), (iii), (iv), (ii)
+b) (ii), (i), (iii), (iv)
+c) (iv), (iii), (i), (ii)
+d) (iv), (i), (iii), (ii)
+ANS: c
+EXP: *Romola* (1862-63), *Felix Holt* (1866), *Middlemarch* (1871-72), *Daniel Deronda* (1876). *Deronda* was her last novel, so b goes, and *Felix Holt* comes before *Middlemarch*, which settles it between c and d.
+
+N: 35
+U: 3
+L: p2-03-08
+T: Wodehouse, comic fiction
+Q: Which of these writers is known for an unforgettable sense of humour and comedy?
+a) D. H. Lawrence
+b) P. G. Wodehouse
+c) Thomas Hardy
+d) John Galsworthy
+ANS: b
+EXP: Wodehouse created Bertie Wooster, his valet Jeeves and the world of Blandings Castle. The other three wrote serious fiction: Lawrence on passion and class, Hardy on fate, and Galsworthy on the property-loving Forsytes.
+
+N: 36
+U: 3
+L: p2-03-08
+T: Apocalyptic and dystopian novels
+Q: Which of these is NOT an apocalyptic novel?
+a) Doris Lessing's *The Four-Gated City*
+b) L. P. Hartley's *Facial Justice*
+c) Anthony Burgess's *The Wanting Seed*
+d) V. S. Naipaul's *A House for Mr Biswas*
+ANS: d
+EXP: Naipaul's novel (1961) is the comic and sad story of one man in Trinidad who wants a house of his own. The other three look at a ruined or nightmare future, Hartley's after a nuclear war and Burgess's in an overcrowded world.
+
+N: 37
+U: 2
+L: p2-02-04
+T: Donne, The Good-Morrow
+Q: Who wrote the lines that begin "Let sea-discoverers to new worlds have gone"?
+a) Shakespeare
+b) George Herbert
+c) John Donne
+d) Henry Vaughan
+ANS: c
+EXP: The line is from "The Good-Morrow", where the lovers need no new lands because each is a world to the other. Turning maps and voyages into an argument about love is a mark of Donne. Herbert and Vaughan wrote mainly religious verse.
+
+N: 38
+U: 8
+L: p2-08-04
+T: Addison, The Pleasures of the Imagination
+Q: In the summer of 1712 *The Spectator* ran a series of essays on "The Pleasures of the Imagination". Who wrote them?
+a) Richard Steele
+b) John Dennis
+c) John Locke
+d) Joseph Addison
+ANS: d
+EXP: These are Addison's papers, numbers 411 to 421. He traces the pleasures to sight, and to what is great, new or beautiful. Steele was his partner on the paper, and Locke supplied some of the ideas but had died in 1704.
+
+N: 39
+U: 3
+L: p2-03-01
+T: Swift, Gulliver's Travels
+Q: Read the assertion and the reason, then choose the right answer.
+Assertion (A): *Gulliver's Travels* earned Jonathan Swift the bad name of being a misanthrope.
+Reason (R): In the novel Swift was neutral about the image of man.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: The filthy Yahoos of the fourth voyage made many readers feel that Swift hated mankind. A writer who draws humans that way is anything but neutral, so the reason is false.
+
+N: 40
+U: 8
+L: p2-08-07
+T: Leavis, The Great Tradition
+Q: Who does NOT belong to the "great tradition" described by F. R. Leavis?
+a) Joseph Conrad
+b) James Joyce
+c) Jane Austen
+d) George Eliot
+ANS: b
+EXP: *The Great Tradition* (1948) names Jane Austen, George Eliot, Henry James and Conrad as the great English novelists, and adds Lawrence as their heir. Leavis thought Joyce's *Ulysses* lacked their moral centre and called it a dead end.
+
+N: 41
+U: 3
+L: p2-03-11
+T: Singer, Jewish American fiction
+Q: Isaac Bashevis Singer is an
+a) African-American writer
+b) American-Jewish writer
+c) American-Indian writer
+d) American-Asian writer
+ANS: b
+EXP: Singer was born in Poland, moved to New York in 1935 and went on writing in Yiddish about Jewish life. He won the Nobel Prize in 1978. "Gimpel the Fool" is his best known story.
+
+N: 42
+U: 1
+L: p2-01-10
+T: Beckett, Waiting for Godot
+Q: How many acts does Samuel Beckett's *Waiting for Godot* have?
+a) Three acts
+b) Five acts
+c) Four acts
+d) Two acts
+ANS: d
+EXP: The second act repeats the first with small changes, which makes the waiting feel endless. The critic Vivian Mercier joked that it is a play in which nothing happens, twice. Remember the joke and you remember the number.
+
+N: 43
+U: 1
+L: p2-01-09
+T: Joyce, Exiles
+Q: What is James Joyce's *Exiles*?
+a) Short story
+b) Poem
+c) Play
+d) Novel
+ANS: c
+EXP: *Exiles* (1918) is Joyce's only surviving play, about a writer back in Dublin and the jealousy around his partner, and it shows the influence of Ibsen. His stories are in *Dubliners* and his poems in *Chamber Music* and *Pomes Penyeach*.
+
+N: 44
+U: 3
+L: p2-03-08
+T: Orwell, Nineteen Eighty-Four
+Q: "It was a bright cold day in April, and the clocks were striking thirteen." This is the opening sentence of
+a) *Ulysses*
+b) *Nostromo*
+c) *Crome Yellow*
+d) *Nineteen Eighty-Four*
+ANS: d
+EXP: Orwell starts with an ordinary spring day and then jolts us with a clock striking thirteen, so we know at once that this world is wrong. *Ulysses* opens with "Stately, plump Buck Mulligan".
+
+N: 45
+U: 3
+L: p2-03-02
+T: Godwin, Caleb Williams
+Q: What is the other title of William Godwin's *Caleb Williams*?
+a) Man As He Is Not
+b) Man As He Is
+c) Things As They Are
+d) The Pupil of Nature
+ANS: c
+EXP: The novel came out in 1794 as *Things as They Are; or, The Adventures of Caleb Williams*, and the title announces an attack on the injustice of its time. Options a and b are from novels by Robert Bage, another radical writer of the 1790s.
+
+N: 46
+U: 9
+L: p2-09-06
+T: Wittig, radical feminism
+Q: Who among these belongs to the group of radical feminists?
+a) Hélène Cixous
+b) Monique Wittig
+c) Simone de Beauvoir
+d) Luce Irigaray
+ANS: b
+EXP: Wittig saw heterosexuality as a political system and argued that lesbians stand outside the category "woman". Cixous and Irigaray are the theorists of feminine writing and sexual difference, which Wittig rejected, and Beauvoir is the existentialist who came before them all.
+
+N: 47
+U: 8
+L: p2-08-05
+T: De Quincey, On the Knocking at the Gate
+Q: Who wrote the essay "On the Knocking at the Gate in *Macbeth*"?
+a) G. Wilson Knight
+b) A. C. Bradley
+c) Thomas De Quincey
+d) F. R. Leavis
+ANS: c
+EXP: De Quincey's essay (1823) explains that the knocking marks the return of ordinary human life after the murder of Duncan, and so makes us feel the horror. Bradley also wrote on *Macbeth*, in *Shakespearean Tragedy* (1904), which makes him the tempting choice.
+
+N: 48
+U: 2
+L: p2-02-16
+T: Figures of speech, transferred epithet
+Q: The expression "dreaming house" is an example of
+a) Zeugma
+b) Transferred epithet
+c) Chiasmus
+d) Apostrophe
+ANS: b
+EXP: A house cannot dream, but the people in it can, so the adjective has been moved from the people to the building. "Sleepless night" works in the same way. An apostrophe would speak to the house.
+
+N: 49
+U: 8
+L: p2-08-07
+T: Richards, practical criticism
+Q: Who coined the term "practical criticism"?
+a) William Empson
+b) W. K. Wimsatt, Jr.
+c) I. A. Richards
+d) F. R. Leavis
+ANS: c
+EXP: Richards made it a name for a method in *Practical Criticism* (1929), where students wrote on poems with no author or date given. Coleridge had used the two words earlier in *Biographia Literaria*, but he is not among the options. Empson was Richards's pupil.
+
+N: 50
+U: 8
+L: p2-08-08
+T: Shklovsky, Russian Formalism
+Q: With which movement is Victor Shklovsky's name associated?
+a) Postmodernism
+b) New Historicism
+c) Reader Response Theory
+d) Russian Formalism
+ANS: d
+EXP: Shklovsky was a leader of the Petersburg group OPOYAZ. His essay "Art as Technique" (1917) says that art makes familiar things strange, which is defamiliarisation or *ostranenie*.

@@ -1,0 +1,987 @@
+# id: net-2014-12-p3
+# title: UGC NET English, December 2014, Paper 3
+# exam: UGC NET
+# cycle: December 2014
+# short: Dec 2014 P3
+# paper: 2
+# held: 28 December 2014
+# sort: 2014.12
+# key: CBSE's official final key, as given on the source page; questions 73 to 75 were read, with their answers, on the solved paper at arpitakarwa.com
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2014-paper-3/
+# complete: yes
+
+N: 1
+U: 2
+L: p2-02-09
+T: Byron, The Vision of Judgment
+Q: Which poem in ottava rima is a satire on George III and Robert Southey?
+a) *The Dunciad*
+b) *The Vision of Judgment*
+c) *Childe Harold's Pilgrimage*
+d) *Alastor*
+ANS: b
+EXP: Southey, the Poet Laureate, praised the dead king in *A Vision of Judgement* (1821), and Byron answered with this parody in 1822. Byron also used ottava rima (abababcc) in *Don Juan*, while *Childe Harold* is in Spenserian stanzas.
+
+N: 2
+U: 3
+L: p2-03-05
+T: Doyle, Silver Blaze
+Q: In Arthur Conan Doyle's "Silver Blaze", what does Holmes reply when he is told "The dog did nothing in the night-time"?
+a) "Nothing? Nothing at all? Rather unbelievable."
+b) "That was the curious incident."
+c) "Anything else, at all?"
+d) "That sounds rather curious, don't you think?"
+ANS: b
+EXP: The dog did not bark because it knew the night visitor, so the silence itself is the clue. Mark Haddon took the title of *The Curious Incident of the Dog in the Night-Time* (2003) from this exchange, which is an easy way to remember the wording.
+
+N: 3
+U: 2
+L: p2-02-11
+T: Owen, Anthem for Doomed Youth
+Q: Which poem by Wilfred Owen contains the lines "The shrill, demented choirs of wailing shells; / And bugles calling for them from sad shires"?
+a) "Strange Meeting"
+b) "Futility"
+c) "Anthem for Doomed Youth"
+d) "Dulce et Decorum Est"
+ANS: c
+EXP: The sonnet replaces each part of a funeral with a sound of war: guns for bells, shells for choirs. The word "choirs" fits the "Anthem" of the title. "Dulce et Decorum Est" describes a gas attack instead.
+
+N: 4
+U: 3
+L: p2-03-01
+T: Behn, Oroonoko
+Q: How does the hero of Aphra Behn's *Oroonoko* die?
+a) He disembowels himself
+b) He is whipped to death
+c) He is hanged in the public square
+d) He is cut to pieces slowly by the executioner
+ANS: d
+EXP: Oroonoko is tied to a post and cut up limb by limb while he calmly smokes a pipe. He had wounded himself in the belly earlier, and he had been whipped after the slave revolt, so a and b are real events but not his death.
+
+N: 5
+U: 3
+L: p2-03-08
+T: Spark, The Driver's Seat
+Q: Which novel is a careful, present-tense account of a woman with a death wish who plans her own violent murder?
+a) Iris Murdoch's *A Fairly Honourable Defeat*
+b) Muriel Spark's *The Driver's Seat*
+c) Doris Lessing's *Children of Violence*
+d) Angela Carter's *The Passion of New Eve*
+ANS: b
+EXP: In Spark's short novel of 1970 Lise travels south looking for the man who will kill her, and the narrator tells us early that she will be found dead. *Children of Violence* is a five-book sequence about Martha Quest, chosen here as a trap for its title.
+
+N: 6
+U: 4
+L: p2-04-03
+T: Swift, The Battle of the Books
+Q: In which library does Swift's "Battle of the Books" take place?
+a) St James's Library
+b) King's Library
+c) Sir William's Library
+d) Christ Church Library
+ANS: b
+EXP: The fight between ancient and modern books happens in the royal library, whose keeper was Richard Bentley, Swift's target. Check: Swift's own full title places the battle "in St James's Library", where the king's books were kept, so option a is at least as good.
+
+N: 7
+U: 1
+L: p2-01-01
+T: Sophocles, Oedipus Rex
+Q: What is Oedipus doing in the first scene of Sophocles' *Oedipus Rex*?
+a) Talking with a priest
+b) Consulting a general
+c) Receiving an ambassador
+d) Consulting a minister
+ANS: a
+EXP: The Priest of Zeus leads a crowd of suppliants to the palace and begs Oedipus to save Thebes from the plague. Creon, back from Delphi with the oracle's answer, enters only after this talk.
+
+N: 8
+U: 1
+L: p2-01-03
+T: Lyly
+Q: Which of these contemporaries of Shakespeare did NOT write tragedies?
+a) Thomas Kyd
+b) John Lyly
+c) Christopher Marlowe
+d) Ben Jonson
+ANS: b
+EXP: Lyly wrote elegant court comedies such as *Endymion*, *Campaspe* and *Gallathea*. Jonson is the tempting choice because he is famous for comedy, but he wrote two Roman tragedies, *Sejanus* and *Catiline*.
+
+N: 9
+U: 3
+L: p2-03-15
+T: Hosseini, The Kite Runner
+Q: Whose story does Khaled Hosseini tell in *The Kite Runner*?
+a) Ahmed
+b) Nadira
+c) Amir
+d) Amourrah
+ANS: c
+EXP: Amir, a rich man's son in Kabul, betrays his friend Hassan and returns years later to make up for it by saving Hassan's son Sohrab. Amir is also the narrator.
+
+N: 10
+U: 3
+L: p2-03-13
+T: Rushdie, The Moor's Last Sigh
+Q: Which novel by Salman Rushdie mentions Thomas Babington Macaulay, author of the Minute of 1835?
+a) *Midnight's Children*
+b) *Shame*
+c) *The Moor's Last Sigh*
+d) *Fury*
+ANS: c
+EXP: In *The Moor's Last Sigh* (1995) the painter Vasco Miranda mocks English-speaking Indians as Macaulay's "minutemen", a pun on the Minute. The Minute wanted a class "Indian in blood and colour, but English in taste".
+
+N: 11
+U: 8
+L: p2-08-01
+T: Plato, Phaedrus
+Q: In which work does Plato discuss the superiority of speech over writing?
+a) *Ion*
+b) *Republic*, Book III
+c) *Republic*, Book X
+d) *Phaedrus*
+ANS: d
+EXP: In the *Phaedrus* Socrates tells the myth of Theuth, whose gift of writing is refused because it will weaken memory. Derrida studies this passage in "Plato's Pharmacy". *Ion* is about inspiration, and *Republic* Book X about banishing the poets.
+
+N: 12
+U: 7
+L: p2-07-04
+T: McLuhan
+Q: Who gave us the idea that "the medium is the message"?
+a) Ernest Hemingway
+b) Sylvia Plath
+c) Seymour Hersh
+d) Marshall McLuhan
+ANS: d
+EXP: The phrase is from McLuhan's *Understanding Media* (1964). He means that a medium such as print or television changes society more than anything it says. He also gave us "global village" and "hot" and "cool" media.
+
+N: 13
+U: 2
+L: p2-02-12
+T: Heaney, Digging
+Q: In which collection does Seamus Heaney's "Digging" appear?
+a) *North*
+b) *Death of a Naturalist*
+c) *Field Work*
+d) *Door into the Dark*
+ANS: b
+EXP: "Digging" opens Heaney's first major book, *Death of a Naturalist* (1966), and sets his pen beside his father's spade. The order of his early books is worth learning: this one, then *Door into the Dark* (1969), *Wintering Out* (1972), *North* (1975) and *Field Work* (1979).
+
+N: 14
+U: 6
+L: p2-06-05
+T: Newbolt Report
+Q: What is the 1921 report on the teaching of English in England called, and after which chairman is it named?
+a) The Newbolt Report; Sir Henry Newbolt
+b) Wood's Despatch; Charles Wood, Lord Halifax
+c) The Chatham Report; Earl John Chatham
+d) The Landow Document; Sir George Landow
+ANS: a
+EXP: The Newbolt Report, *The Teaching of English in England*, put English literature at the centre of national education after the First World War. Wood's Despatch is real too, but it dates from 1854 and concerns India.
+
+N: 15
+U: 5
+L: p2-05-01
+T: Chomsky, competence
+Q: Who first developed the notion of "competence" in the study of language?
+a) Dell Hymes
+b) Noam Chomsky
+c) Leech and Svartvik
+d) Henry Sweet
+ANS: b
+EXP: Chomsky set competence (what a speaker knows) against performance (what a speaker does) in *Aspects of the Theory of Syntax* (1965). Hymes is the trap: he answered Chomsky with the wider idea of communicative competence.
+
+N: 16
+U: 5
+L: p2-05-04
+T: Participles
+Q: Look at two sentences: "The fruit was eaten." "The fruit is ripening." Which statements are correct?
+1. English has two kinds of participle, present and past.
+2. English has three kinds of participle, present, past and future.
+3. The first sentence has a verb in the past participle.
+4. The first sentence has a verb in the perfect tense.
+5. The second sentence has a verb in the present participle.
+6. The second sentence has a verb in the continuous tense.
+a) 2, 4 and 6
+b) 1, 5 and 6
+c) 1, 3 and 5
+d) 3, 4 and 5
+ANS: c
+EXP: "Eaten" is a past participle and "ripening" a present participle, and English has only these two. Statement 4 is false because "was eaten" is simple past passive, not perfect. Check: statement 6 is also true, since "is ripening" is present continuous, so b can be defended as well.
+
+N: 17
+U: 4
+L: p2-04-03
+T: Swift, The Drapier's Letters
+Q: In *The Drapier's Letters* Swift attacked a patent given in 1722 to make copper coins for Ireland. Who held the patent?
+a) Isaac Bickerstaff
+b) William Bickerstaff
+c) William Wood
+d) William Sacheverell
+ANS: c
+EXP: The coins were known as "Wood's halfpence". Swift, writing as M. B., a Dublin draper, argued that they would ruin Ireland, and the patent was withdrawn in 1725. Isaac Bickerstaff is the mask Swift used against the almanac-maker Partridge.
+
+N: 18
+U: 2
+L: p2-02-11
+T: T. S. Eliot, Burnt Norton
+Q: Which poem has the lines in which the world moves "in appetency, on its metalled ways" of time past and time future?
+a) "Little Gidding"
+b) "The Dry Salvages"
+c) "Burnt Norton"
+d) "East Coker"
+ANS: c
+EXP: "Burnt Norton" is the first of the *Four Quartets* and opens on time present and time past, so a line about time past and future points there. The metalled ways suggest the tracks of the London Underground, the setting of its third section.
+
+N: 19
+U: 1
+L: p2-01-10
+T: Pinter, The Dumb Waiter
+Q: A stage direction describes a basement room with two beds, a closed serving hatch between them, and doors to a kitchen and a passage. Which play is it?
+a) *The Importance of Being Earnest*
+b) *Travesties*
+c) *The Dumb Waiter*
+d) *Look Back in Anger*
+ANS: c
+EXP: The serving hatch is the clue, because a "dumb waiter" is a small lift for food. In Pinter's one-act play two hired killers, Ben and Gus, wait for orders and the lift sends down odd requests for meals. *Look Back in Anger* is set in an attic flat.
+
+N: 20
+U: 5
+L: p2-05-05
+T: Homonyms
+Q: What are homonyms?
+a) Words pronounced differently but with the same meaning
+b) Words that refer to both the male and the female of the human species
+c) Words spelt alike but with different meanings
+d) Words for people who live in houses of similar structure
+ANS: c
+EXP: A homonym pair shares its form but not its meaning, as in *bank* (river) and *bank* (money). Words that only sound alike, such as *sea* and *see*, are homophones. Option a describes synonyms.
+
+N: 21
+U: 1
+L: p2-01-06
+T: Shakespearean actors
+Q: Match the Shakespearean actors with their periods.
+| I. David Garrick | 1. The 19th century |
+| II. John Gielgud | 2. The 18th century |
+| III. Henry Irving | 3. The Restoration |
+| IV. Thomas Betterton | 4. The 20th century |
+a) I-2, II-4, III-1, IV-3
+b) I-4, II-2, III-1, IV-3
+c) I-3, II-4, III-1, IV-2
+d) I-2, II-3, III-4, IV-1
+ANS: a
+EXP: Garrick was Johnson's pupil and friend, so he is 18th century, and Betterton was the star Pepys admired after 1660. Irving was the first actor to be knighted (1895), and Gielgud died in 2000.
+
+N: 22
+U: 9
+L: p2-09-02
+T: Derrida, Structure, Sign and Play
+Q: In Derrida's "Structure, Sign, and Play", with whom is Lévi-Strauss's bricoleur contrasted?
+a) The botanist
+b) The anthropologist
+c) The engineer
+d) The semiotician
+ANS: c
+EXP: The bricoleur makes do with whatever tools are at hand, while the engineer is supposed to build everything from the start. Derrida goes further and says the engineer is a myth produced by the bricoleur, since nobody invents a whole language.
+
+N: 23
+U: 4
+L: p2-04-09
+T: Enright, on Heinrich Böll
+Q: In an extract quoted in the paper, D. J. Enright says that Heinrich Böll has something to say, and not only about Germans. But Böll shares the habit of writers who think that saying a thing four times makes it four times as effective. Having something to say, Enright adds, is rare. Which two statements fit this?
+I. Enright mildly disapproves of Böll's saying not merely something about Germans.
+II. Enright is disappointed that Böll has almost nothing to say about people other than Germans.
+III. Enright agrees that Böll shares a weakness with writers who would rather say something four times than once.
+IV. Enright does not believe that saying something four times will necessarily make it as many times more effective.
+a) I and II
+b) II and III
+c) III and IV
+d) I and IV
+ANS: c
+EXP: Enright praises Böll for having a subject wider than Germany, so I and II both reverse his point. His one complaint is repetition, which is what III and IV describe. Once I and II are out, only c is left.
+
+N: 24
+U: 9
+L: p2-09-03
+T: Foucault, The Birth of the Clinic
+Q: Which of these is Foucault's earlier "archaeological" study?
+a) *Power/Knowledge*
+b) *Social Theory and Transgression*
+c) *The Birth of the Clinic*
+d) *Beyond Structuralism and Hermeneutics*
+ANS: c
+EXP: The subtitle of *The Birth of the Clinic* (1963) is "An Archaeology of Medical Perception". *Power/Knowledge* collects interviews and essays from his later, genealogical phase, and the last title is a study of Foucault by Dreyfus and Rabinow.
+
+N: 25
+U: 3
+L: p2-03-11
+T: Ellison, Invisible Man
+Q: Of which kind of novel is Ralph Ellison's *Invisible Man* one of the finest examples?
+a) Science fiction
+b) Picaresque novel
+c) Coming-of-age novel
+d) Crime thriller
+ANS: c
+EXP: The unnamed narrator moves from a southern school to Harlem and loses one illusion after another, which is the pattern of a coming-of-age novel (1952). Its episodes make b tempting, but he grows in understanding, and a picaro usually does not. Do not confuse it with Wells's *The Invisible Man*.
+
+N: 26
+U: 3
+L: p2-03-12
+T: Indian writers and their works
+Q: Match the authors with their works.
+| I. Mulk Raj Anand | 1. *Premashram* |
+| II. Raja Rao | 2. *The Cat and Shakespeare* |
+| III. Premchand | 3. *Coolie* |
+| IV. Girish Karnad | 4. *Nagamandala* |
+a) I-3, II-2, III-4, IV-1
+b) I-2, II-3, III-1, IV-4
+c) I-3, II-2, III-1, IV-4
+d) I-4, II-3, III-2, IV-1
+ANS: c
+EXP: Anand's *Coolie* (1936) and Karnad's play *Nagamandala* (1988) settle it, since only c has both. *Premashram* (1922) is a Hindi novel about peasants and landlords, and *The Cat and Shakespeare* (1965) is Raja Rao's comic tale set in Kerala.
+
+N: 27
+U: 1
+L: p2-01-08
+T: Sheridan, The School for Scandal
+Q: In an extract quoted in the paper, Lady Sneerwell and Snake talk about Mrs Clackitt and her skill in spreading gossip. Which play by Sheridan is it from?
+a) *The Rivals*
+b) *The School for Scandal*
+c) *St Patrick's Day*
+d) *The Critic*
+ANS: b
+EXP: This is the opening scene of *The School for Scandal* (1777). The names are the clue: Sneerwell, Snake and Clackitt all belong to a circle that lives on slander. *The Rivals* has Mrs Malaprop and Lydia Languish instead.
+
+N: 28
+U: 9
+L: p2-09-06
+T: Beauvoir, The Second Sex
+Q: Which writer is NOT one of the five discussed by Simone de Beauvoir in "The Myth of Woman in Five Authors" in *The Second Sex*?
+a) Montherlant
+b) Lawrence
+c) Stendhal
+d) Kafka
+ANS: d
+EXP: The five are Montherlant, D. H. Lawrence, Claudel, Breton and Stendhal. Beauvoir treats Stendhal with the most sympathy, because his women are free beings and not myths.
+
+N: 29
+U: 4
+L: p2-04-06
+T: Pamuk, Other Colors
+Q: Which book by Orhan Pamuk is an essay collection that covers how he writes novels, his daughter, loneliness and happiness?
+a) *Other Colors*
+b) *The Silent House*
+c) *The Black Book*
+d) *The White Castle*
+ANS: a
+EXP: *Other Colors* (English translation 2007) gathers essays, sketches and his Nobel lecture "My Father's Suitcase". The other three are novels, so the word "essay" is enough to find the answer.
+
+N: 30
+U: 1
+L: p2-01-12
+T: Sultan Padamsee Prize
+Q: Which two of these plays won the Sultan Padamsee Prize for Indian plays in English?
+I. *Princes*
+II. *Where There's a Will*
+III. *Larins Sahib*
+IV. *Doongaji House*
+a) III and IV
+b) I and III
+c) II and III
+d) I and IV
+ANS: a
+EXP: *Larins Sahib*, about Henry Lawrence in the Punjab, is by Gurcharan Das, and *Doongaji House*, about a decaying Parsi family, is by Cyrus Mistry. *Where There's a Will* is by Mahesh Dattani and *Princes* by Gieve Patel. Check: the source page says that three of the four plays are recorded as winners, so the question is not exact.
+
+N: 31
+U: 3
+L: p2-03-15
+T: Australian writers
+Q: Which of these is NOT an Australian writer?
+a) Morris West
+b) Patrick White
+c) Thomas Keneally
+d) Bill Pearson
+ANS: d
+EXP: Bill Pearson was a New Zealander, known for the novel *Coal Flat* and the essay "Fretful Sleepers". White won the Nobel Prize in 1973, Keneally wrote *Schindler's Ark* and West wrote *The Shoes of the Fisherman*.
+
+N: 32
+U: 3
+L: p2-03-12
+T: Anand, autobiographical novels
+Q: After Independence Mulk Raj Anand wrote semi-autobiographical works through an invented character. What is this character called?
+a) Lal Singh
+b) Krishan Chander
+c) Puran Singh
+d) Rahul Singh
+ANS: b
+EXP: Krishan Chander is the hero of *Seven Summers*, *Morning Face*, *Confession of a Lover* and *The Bubble*. Lal Singh is also Anand's, but he is the peasant hero of the earlier trilogy that starts with *The Village*.
+
+N: 33
+U: 2
+L: p2-02-08
+T: Wordsworth, The Prelude
+Q: In an extract from *The Prelude* the poet cries "What a mockery this / Of history, the past and that to come!" and says that people who read about nations and their works are deceived. Which book is it from?
+a) Book 9, Residence in France
+b) Book 7, Residence in London
+c) Book 3, Residence at Cambridge
+d) Book 4, Summer Vacation
+ANS: a
+EXP: Wordsworth is living through the French Revolution and finds that books of history never showed him what such an hour feels like. The subject, nations and history in the making, points to France. Book 7 is about the crowds and shows of London.
+
+N: 34
+U: 4
+L: p2-04-06
+T: Woolf, A Room of One's Own
+Q: In *A Room of One's Own* Virginia Woolf quotes a *History of England* to show how little place women have in history. Whose book is it?
+a) Campbell's
+b) Trevelyan's
+c) Sander's
+d) Carter's
+ANS: b
+EXP: She takes down G. M. Trevelyan's *History of England* (1926) and finds women mentioned mainly for arranged marriages and wife-beating. She sets this against the grand women of literature, and then imagines Judith Shakespeare.
+
+N: 35
+U: 1
+L: p2-01-09
+T: Wilde, Salomé
+Q: In which language did Oscar Wilde write his play *Salomé*?
+a) English
+b) Irish
+c) French
+d) Italian
+ANS: x
+EXP: CBSE dropped this question in its final key and gave the mark to everyone; the paper had misprinted the title as "Salonie". The fact is still worth knowing: Wilde wrote the play in French, it was published in 1893, and an English version followed in 1894 with Beardsley's drawings.
+
+N: 36
+U: 4
+L: p2-04-01
+T: More, Utopia
+Q: The traveller in Thomas More's *Utopia* is called Raphael Hythloday. What does his surname mean in Greek?
+a) Dispenser of justice
+b) Dispenser of nonsense
+c) Dispenser of grace
+d) Dispenser of mercy
+ANS: b
+EXP: The name joins Greek words for "nonsense" and "to distribute", so More hints that we should not trust the speaker fully. The book is full of such jokes: *Utopia* itself means "no place".
+
+N: 37
+U: 2
+L: p2-02-12
+T: Hill, Lachrimae
+Q: In an extract from Geoffrey Hill's "Lachrimae" the speaker tells someone that, however much he honours the name, that person does not live in him, nor he in that person. Who is addressed?
+a) Christ
+b) The Devil
+c) The poet's beloved
+d) The poet's enemy
+ANS: a
+EXP: "Lachrimae" is a set of seven sonnets from *Tenebrae* (1978), addressed to the crucified Christ by a man who cannot fully believe. The wording turns round the Bible's promise that Christ dwells in the believer. The language of love poetry is what makes c tempting.
+
+N: 38
+U: 9
+L: p2-09-08
+T: Fanon, Black Skin, White Masks
+Q: Who wrote *Black Skin, White Masks*?
+a) Ngũgĩ wa Thiong'o
+b) Frantz Fanon
+c) Richard Wright
+d) Martin Luther King Jr
+ANS: b
+EXP: Fanon, a psychiatrist from Martinique, published it in French in 1952. It studies how colonial rule makes the black person see himself through white eyes. His other key book is *The Wretched of the Earth* (1961).
+
+N: 39
+U: 2
+L: p2-02-09
+T: Poets and birds
+Q: Match the poets with the birds in their poems.
+| I. Keats | 1. Hawk |
+| II. Shelley | 2. Falcon |
+| III. Hopkins | 3. Skylark |
+| IV. Hughes | 4. Nightingale |
+a) I-4, II-3, III-2, IV-1
+b) I-4, II-3, III-1, IV-2
+c) I-3, II-4, III-2, IV-1
+d) I-3, II-4, III-1, IV-2
+ANS: a
+EXP: The poems are "Ode to a Nightingale", "To a Skylark", "The Windhover" and "Hawk Roosting". The only real choice is between a and b: a windhover is a kestrel, and Hopkins calls it a "dapple-dawn-drawn Falcon".
+
+N: 40
+U: 3
+L: p2-03-15
+T: Maniam, The Return
+Q: Who wrote the novel *The Return*?
+a) Bapsi Sidhwa
+b) V. S. Naipaul
+c) K. S. Maniam
+d) Pankaj Mishra
+ANS: c
+EXP: Maniam was a Malaysian writer of Tamil descent, and *The Return* (1981) follows a boy from an immigrant Indian family who gets an English education. Naipaul tempts because of "The Return of Eva Perón" and his themes of exile.
+
+N: 41
+U: 8
+L: p2-08-08
+T: Chicago critics
+Q: Which of these is a well-known Neo-Aristotelian critic?
+a) R. P. Blackmur
+b) John Crowe Ransom
+c) R. S. Crane
+d) Lionel Trilling
+ANS: c
+EXP: Crane led the Chicago School, which went back to Aristotle and studied plot, genre and the whole form of a work; he edited *Critics and Criticism* (1952). Ransom and Blackmur are linked with the New Criticism, which the Chicago critics attacked as too narrow.
+
+N: 42
+U: 9
+L: p2-09-10
+T: Iser, the act of reading
+Q: Consider the assertion and the reason.
+Assertion (A): Reading a text is both determinate and indeterminate.
+Reason (R): In reading we have a sense of the narrative's unity, settled by its ending, together with the many wishes and guesses we form on the way.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: The fixed ending gives the determinate side and the reader's changing guesses give the indeterminate side, so R explains exactly the two halves of A. This is close to Wolfgang Iser's view that the reader fills the gaps in a text. Test such items by asking "why?" after A and seeing whether R answers.
+
+N: 43
+U: 1
+L: p2-01-12
+T: Karnad, Hayavadana
+Q: Who translated Girish Karnad's Kannada play *Hayavadana* into English?
+a) U. R. Ananthamurthy
+b) The playwright himself
+c) G. S. Amur
+d) A. K. Ramanujan
+ANS: b
+EXP: Karnad translated most of his own plays, *Tughlaq* and *Nagamandala* among them. Ramanujan is the trap because he translated Ananthamurthy's *Samskara* and gave Karnad the folk tales behind *Nagamandala*.
+
+N: 44
+U: 9
+L: p2-09-08
+T: Said, Orientalism
+Q: In which year was Edward Said's *Orientalism* published?
+a) 1978
+b) 1968
+c) 2008
+d) 1988
+ANS: a
+EXP: *Orientalism* (1978) is usually taken as the start of postcolonial studies. It uses Foucault's idea of discourse to show how the West produced "the Orient". *Culture and Imperialism* followed in 1993.
+
+N: 45
+U: 2
+L: p2-02-04
+T: Jonson, To the Memory of Shakespeare
+Q: Who wrote the ode "To the Memory of My Beloved, the Author Mr William Shakespeare"?
+a) John Milton
+b) Ben Jonson
+c) Andrew Marvell
+d) John Suckling
+ANS: b
+EXP: Jonson's poem stands at the front of the First Folio (1623) and contains "He was not of an age, but for all time!" and "small Latin and less Greek". Milton's sixteen-line poem "On Shakespeare" came out in the Second Folio of 1632.
+
+N: 46
+U: 2
+L: p2-02-14
+T: Agha Shahid Ali
+Q: Who wrote *Call Me Ishmael Tonight*?
+a) A. K. Ramanujan
+b) Agha Shahid Ali
+c) Saleem Peeradina
+d) Nissim Ezekiel
+ANS: b
+EXP: It is a book of ghazals in English, published in 2003 after the Kashmiri-American poet's death. He insisted on keeping the strict rhyme and refrain of the form. The title plays on the opening words of *Moby-Dick*.
+
+N: 47
+U: 3
+L: p2-03-08
+T: Wilson (Angus), on fiction
+Q: Which writer said that all fiction, for him, is a kind of magic and trickery, a confidence trick?
+a) Angus Wilson
+b) Anthony Powell
+c) John Fowles
+d) George Orwell
+ANS: a
+EXP: Angus Wilson, author of *Anglo-Saxon Attitudes*, said this in an interview with *The Paris Review*. Fowles is the natural guess, because *The Magus* is about a magician and his novels show their own tricks, but the remark is Wilson's.
+
+N: 48
+U: 5
+L: p2-05-03
+T: American word-makers
+Q: Match these American word-makers with the words credited to them, as printed in the paper.
+| I. H. L. Mencken | 1. Babbit |
+| II. Philip Wylie | 2. Yes man |
+| III. Jack Conway | 3. Bible belt |
+| IV. Sinclair Lewis | 4. Monism |
+a) I-4, II-3, III-2, IV-1
+b) I-3, II-4, III-1, IV-2
+c) I-3, II-4, III-2, IV-1
+d) I-4, II-3, III-1, IV-2
+ANS: x
+EXP: CBSE dropped this question and gave the mark to everyone. The list had misprints: Wylie's word is "momism", not monism, and Lewis's is "Babbitt", from his novel of 1922. The match meant was probably c, with "Bible belt" for Mencken.
+
+N: 49
+U: 9
+L: p2-09-02
+T: Derrida, Structure, Sign and Play
+Q: Which epigraph opens Derrida's "Structure, Sign and Play in the Discourse of the Human Sciences"?
+a) Hélène Cixous, saying that more body means more writing
+b) Montaigne, saying that we need to interpret interpretations more than to interpret things
+c) Claude Lévi-Strauss, on rays whose only source is hypothetical
+d) Blaise Pascal, saying that a shorter nose on Cleopatra would have changed the history of the world
+ANS: b
+EXP: Montaigne's remark suits the essay, which argues that we never reach a fixed centre or origin, only further interpretations. Lévi-Strauss is the trap, because the essay discusses his work at length. It was first read at Johns Hopkins University in 1966.
+
+N: 50
+U: 3
+L: p2-03-15
+T: Mann, Death in Venice
+Q: Where does the hero of Thomas Mann's *Death in Venice* die?
+a) In a bar
+b) On a beach
+c) In a church
+d) On a highway
+ANS: b
+EXP: Gustav von Aschenbach, a famous writer, collapses in his chair on the Lido beach while watching the boy Tadzio at the edge of the sea. He had stayed on in the city although he knew about the cholera.
+
+N: 51
+U: 2
+L: p2-02-07
+T: Goldsmith and Crabbe, village poems
+Q: Which two poets wrote the "Village" poems about rural poverty? (Names as printed in the paper.)
+I. Oliver Goldsmith
+II. William Collins
+III. Samuel Johnson
+IV. George Gabbe
+a) I and III
+b) II and III
+c) I and IV
+d) I and II
+ANS: x
+EXP: CBSE dropped this question and gave the mark to everyone; "Gabbe" is a misprint for George Crabbe. The pair meant was c: Goldsmith's *The Deserted Village* (1770) mourns a lost happy village, and Crabbe's *The Village* (1783) replies that village life was always hard.
+
+N: 52
+U: 2
+L: p2-02-11
+T: Yeats, A Vision
+Q: In which work did Yeats develop his theory of "gyres"?
+a) *A Vision*
+b) *The Secret Rose*
+c) *John Sherman and Dhoya*
+d) *The Celtic Twilight*
+ANS: a
+EXP: *A Vision* (1925, revised 1937) pictures history as two cones, or gyres, turning inside each other in cycles of about two thousand years. "The Second Coming" uses the same idea. The other three are early books of stories and folklore from the 1890s.
+
+N: 53
+U: 1
+L: p2-01-02
+T: Mystery and miracle plays
+Q: On what were the English mystery and miracle plays based?
+a) English folklore
+b) English legends
+c) Biblical stories
+d) Anglo-Saxon myths
+ANS: c
+EXP: Trade guilds acted cycles of plays from the Creation to the Last Judgement in towns such as York, Chester and Wakefield. Strictly, miracle plays show the lives of saints, but in England the two names were often used for the same thing.
+
+N: 54
+U: 9
+L: p2-09-12
+T: Translation studies
+Q: What is the rewriting of a text from one script into another called?
+a) Translation
+b) Transliteration
+c) Transcreation
+d) Transformation
+ANS: b
+EXP: The word "script" decides it: writing Hindi words in Roman letters is transliteration. Translation moves the meaning into another language, and transcreation, a word linked with P. Lal, is a free creative version.
+
+N: 55
+U: 2
+L: p2-02-17
+T: Unseen passage
+Q: The question asks for the meaning of the words "No wonder then", said to come from a passage in the paper.
+a) No wonder that the words here begin to mean
+b) No wonder that you now find the words menacing
+c) No wonder that the words find you menacing
+d) No wonder the words still mean and are tame
+ANS: x
+EXP: CBSE dropped this question and gave the mark to everyone. The source page points out that the quoted words do not appear in any passage printed in the paper, so it cannot be answered. Skip such an item in the hall and come back to it only if time is left.
+
+N: 56
+U: 9
+L: p2-09-06
+T: Walker, womanism
+Q: Who first used the term "womanism"?
+a) Hélène Cixous
+b) Gayatri Spivak
+c) Kate Millett
+d) Alice Walker
+ANS: d
+EXP: Walker defined "womanist" in *In Search of Our Mothers' Gardens* (1983), for a feminism rooted in the lives of black women: "Womanist is to feminist as purple is to lavender." Cixous is known for *écriture féminine* and Millett for *Sexual Politics*.
+
+N: 57
+U: 9
+L: p2-09-06
+T: Chodorow and Gilligan
+Q: Which two critics dealt with the reproduction of motherhood in feminist theory?
+I. Nancy Chodorow
+II. Judith Fetterley
+III. Catharine R. Stimpson
+IV. Carol Gilligan
+a) I and II
+b) II and IV
+c) I and IV
+d) III and IV
+ANS: c
+EXP: Chodorow wrote *The Reproduction of Mothering* (1978), and Gilligan drew on her work in *In a Different Voice* (1982), on the ethics of care. Fetterley is known for *The Resisting Reader*, which is about how women read men's books.
+
+N: 58
+U: 1
+L: p2-01-12
+T: Karnad, Flowers
+Q: Who wrote the short play *Flowers*?
+a) Mahesh Dattani
+b) Asif Currimbhoy
+c) Girish Karnad
+d) Poile Sengupta
+ANS: c
+EXP: *Flowers* is a monologue by Karnad, based on a Karnataka legend about a priest torn between his god and a courtesan. It was published with his other one-person play, *Broken Images*.
+
+N: 59
+U: 3
+L: p2-03-03
+T: Nineteenth-century novels, characters
+Q: Match the characters with their novels.
+| I. Lady Dedlock | 1. *Vanity Fair* |
+| II. Lady Bertram | 2. *Wives and Daughters* |
+| III. Lady Harriet | 3. *Mansfield Park* |
+| IV. Lady Jane | 4. *Bleak House* |
+a) I-4, II-2, III-3, IV-1
+b) I-3, II-2, III-1, IV-4
+c) I-4, II-3, III-2, IV-1
+d) I-3, II-4, III-1, IV-2
+ANS: c
+EXP: Lady Dedlock, with her secret past, is from Dickens's *Bleak House*, and the sleepy Lady Bertram on her sofa is from Austen's *Mansfield Park*. Those two are enough for c. Lady Harriet is Gaskell's, and Lady Jane marries Pitt Crawley in Thackeray.
+
+N: 60
+U: 3
+L: p2-03-15
+T: Calvino, If on a Winter's Night a Traveller
+Q: An extract in the paper lists the books that face you in a shop: books you need not read, books made for purposes other than reading, and books already read before they are opened. Which work is it from?
+a) Jorge Luis Borges's "The Library of Babel"
+b) Italo Calvino's *If on a Winter's Night a Traveller*
+c) Umberto Eco's *The Name of the Rose*
+d) Francis Bacon's "Of Studies"
+ANS: b
+EXP: The first chapter of Calvino's novel (1979) speaks to "you", the Reader, who is buying the very book you hold. Borges and Eco also write about libraries, but the playful second person is Calvino's sign.
+
+N: 61
+U: 3
+L: p2-03-14
+T: Novels that rewrite classics
+Q: Match each novel with the earlier work that it answers.
+| I. Peter Carey's *Jack Maggs* | 1. Daniel Defoe's *Robinson Crusoe* |
+| II. J. M. Coetzee's *Foe* | 2. Charlotte Brontë's *Jane Eyre* |
+| III. Jean Rhys's *Wide Sargasso Sea* | 3. R. M. Ballantyne's *The Coral Island* |
+| IV. William Golding's *Lord of the Flies* | 4. Charles Dickens's *Great Expectations* |
+a) I-4, II-1, III-3, IV-2
+b) I-4, II-3, III-1, IV-2
+c) I-4, II-1, III-2, IV-3
+d) I-4, II-2, III-1, IV-3
+ANS: c
+EXP: *Jack Maggs* retells the story of the convict Magwitch, but all four options have that pair, so use another. Rhys tells the early life of Bertha Mason from *Jane Eyre*, and only c gives III-2. Golding even lets his boys mention *The Coral Island*.
+
+N: 62
+U: 1
+L: p2-01-07
+T: Jacobean and Caroline drama, chronology
+Q: Which option puts these plays in the order of their dates?
+a) *A Game at Chess*, *Volpone*, *The Duchess of Malfi*, *The City Madam*
+b) *The City Madam*, *The Duchess of Malfi*, *Volpone*, *A Game at Chess*
+c) *Volpone*, *The Duchess of Malfi*, *A Game at Chess*, *The City Madam*
+d) *The Duchess of Malfi*, *Volpone*, *A Game at Chess*, *The City Madam*
+ANS: c
+EXP: The dates are *Volpone* about 1606 (Jonson), *The Duchess of Malfi* about 1613 (Webster), *A Game at Chess* 1624 (Middleton) and *The City Madam* 1632 (Massinger). Massinger is the latest of the four writers, so his play should come last.
+
+N: 63
+U: 5
+L: p2-05-06
+T: Accents of English
+Q: Which variety of English is marked by a "nasal tone"?
+a) British English
+b) Scottish English
+c) Australian English
+d) American English
+ANS: d
+EXP: Textbooks commonly describe the American accent by its nasal quality (the "twang") and by sounding *r* after vowels, as in *car*. The label is a rough one, since it fits some regions of the United States better than others.
+
+N: 64
+U: 3
+L: p2-03-14
+T: Nobel Prize in Literature
+Q: Which writer did NOT receive the Nobel Prize in Literature?
+a) Wole Soyinka
+b) Chinua Achebe
+c) J. M. Coetzee
+d) Nadine Gordimer
+ANS: b
+EXP: Achebe won the Man Booker International Prize in 2007 but never the Nobel. Soyinka won in 1986, Gordimer in 1991 and Coetzee in 2003.
+
+N: 65
+U: 4
+L: p2-04-03
+T: Gibbon, Decline and Fall
+Q: How many volumes does Edward Gibbon's *The Decline and Fall of the Roman Empire* have?
+a) 3
+b) 4
+c) 5
+d) 6
+ANS: d
+EXP: The first volume came out in 1776, the next two in 1781 and the last three in 1788, which makes six. Remember 1776 as the year of Adam Smith's *The Wealth of Nations* too.
+
+N: 66
+U: 3
+L: p2-03-08
+T: Greene, The Man Within
+Q: What was Graham Greene's first novel?
+a) *Stamboul Train*
+b) *England Made Me*
+c) *The Heart of the Matter*
+d) *The Man Within*
+ANS: d
+EXP: *The Man Within* (1929) is a story about smugglers, and its title comes from Sir Thomas Browne. *Stamboul Train* (1932) was his first popular success, which is why a is tempting.
+
+N: 67
+U: 2
+L: p2-02-01
+T: Chaucer, The General Prologue
+Q: Which group of Canterbury pilgrims counts as "upper class"?
+a) The Pardoner, the Miller, the Nun's Priest
+b) The Franklin, the Parson, the Wife of Bath
+c) The Knight, the Squire, the Prioress
+d) The Reeve, the Manciple, the Clerk
+ANS: c
+EXP: The Knight and his son the Squire are the highest lay pilgrims, and the Prioress is a lady of courtly manners. Chaucer places them first in the Prologue. The Franklin is a rich landowner, but he is grouped here with a poor parson and a cloth-maker.
+
+N: 68
+U: 10
+L: p2-10-04
+T: Plagiarism, origin of the word
+Q: What did the Latin word *plagiarius* mean?
+a) A trickster, a cheat
+b) A quack, a swindler
+c) A loafer, a lout
+d) A torturer, a plunderer
+ANS: x
+EXP: CBSE dropped this question and gave the mark to everyone, because none of the options is right. The word meant a kidnapper, one who stole children or slaves. The Roman poet Martial used it for a man who passed off Martial's verses as his own.
+
+N: 69
+U: 2
+L: p2-02-09
+T: Keats, The Eve of St Agnes
+Q: Which superstition about St Agnes' Eve is central to Keats's poem?
+a) If a virgin performed the proper ritual, she would dream of her future husband
+b) If a virgin performed the proper ritual, she would marry her lover
+c) If a married woman performed the proper ritual, she would be reunited with her husband
+d) If a woman performed the proper ritual, she would dream of her future lover
+ANS: a
+EXP: Madeline goes to bed without supper and without looking behind her, hoping to see her future husband in a dream, and Porphyro steps into that dream. St Agnes is the patron saint of virgins, so the ritual is for them, and it promises a dream and not a wedding.
+
+N: 70
+U: 1
+L: p2-01-07
+T: Beaumont, The Knight of the Burning Pestle
+Q: In *The Knight of the Burning Pestle*, who sets himself up as a knight with a pestle in place of a sword?
+a) Ralph
+b) Tim
+c) George
+d) Squire
+ANS: a
+EXP: Ralph (Rafe) is the grocer's apprentice whom the Citizen and his Wife push on to the stage to play a "Grocer Errant". Tim and George are the boys who serve as his squire and dwarf. The play mocks both chivalric romance and the taste of the audience.
+
+N: 71
+U: 2
+L: p2-02-10
+T: Pre-Raphaelites
+Q: With which movement are *The Earthly Paradise*, *Dante and His Circle*, *Goblin Market and Other Poems* and the journal *The Germ* associated?
+a) The Pre-Raphaelites
+b) Higher Criticism
+c) The Cavalier poets
+d) The Pre-Romantics
+ANS: a
+EXP: They are by William Morris, D. G. Rossetti and Christina Rossetti, and *The Germ* (1850) was the group's short-lived magazine. The movement began in 1848 with painters who admired Italian art before Raphael.
+
+P: (Questions 72 to 75 are on this poem by Emily Dickinson, first printed in 1891.)
+A bird came down the walk:
+He did not know I saw;
+He bit an angle-worm in halves
+And ate the fellow, raw.
+
+And then he drank a dew
+From a convenient grass,
+And then hopped sidewise to the wall
+To let a beetle pass.
+
+He glanced with rapid eyes
+That hurried all abroad,
+They looked like frightened beads, I thought;
+He stirred his velvet head
+
+Like one in danger; cautious,
+I offered him a crumb,
+And he unrolled his feathers
+And rowed him softer home
+
+Than oars divide the ocean,
+Too silver for a seam,
+Or butterflies, off banks of noon,
+Leap, plashless, as they swim.
+
+N: 72
+U: 2
+L: p2-02-16
+T: Dickinson, A Bird came down the Walk
+Q: Is "a convenient grass" an example of transferred epithet?
+a) Yes. The "convenience" is transferred from the bird to the poet, who finds the grass easy to reach
+b) Yes. The grass is not "convenient" in itself; the quality is transferred from the bird, which finds the grass easy to reach
+c) No. It is a regular epithet
+d) No. It is not an epithet in the strict sense
+ANS: b
+EXP: A transferred epithet moves an adjective from the one who feels it to a thing nearby, as in "sleepless night". Here the bird is the one who finds drinking convenient, and the word is fixed to the grass. Option a names the right figure but the wrong owner.
+
+N: 73
+U: 2
+L: p2-02-17
+T: Dickinson, A Bird came down the Walk
+Q: Which phrase from the poem is NOT an example of kinetic imagery?
+a) "unrolled his feathers"
+b) "hopped sidewise"
+c) "velvet head"
+d) "rowed him"
+ANS: c
+EXP: Kinetic images show movement, and unrolled, hopped and rowed are all verbs of motion. "Velvet head" has no verb; it appeals to sight and touch.
+
+N: 74
+U: 2
+L: p2-02-17
+T: Dickinson, A Bird came down the Walk
+Q: Between whom or what does the poem stage an encounter?
+a) The human and the non-human
+b) The distrust that the non-human feels towards humans
+c) Two old friends
+d) Two old enemies
+ANS: a/b
+EXP: A human watcher meets a wild bird, which makes a the plain answer. The bird's frightened eyes and its flight from the offered crumb show its distrust, so b was accepted as well. Nothing in the poem suggests that they have met before.
+
+N: 75
+U: 2
+L: p2-02-17
+T: Dickinson, A Bird came down the Walk
+Q: In the phrase "Like one in danger", who is in danger?
+a) The bird
+b) The poet
+c) The angle-worm
+d) The frightened beads
+ANS: a
+EXP: The phrase completes "He stirred his velvet head", and "he" is the bird. The word "cautious" that follows can be read with the bird or with the speaker, which is the only reason to hesitate. The beads are just a comparison for its eyes.
+
+P: end

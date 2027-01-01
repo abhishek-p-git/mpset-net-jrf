@@ -6,7 +6,7 @@
   'use strict';
   var L = 'abcd';
   var app, T, st, tick, view = 'home', lastR = null, lastF = 'all';
-  var LANG = 'en';
+  var LANG = window.SITE ? SITE.lang() : 'both';
   function sv(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function ld(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   function rm(k) { try { localStorage.removeItem(k); } catch (e) {} }
@@ -60,13 +60,12 @@
   }
   function H(q, f, i) { if (!q.h) return ''; return i == null ? q.h[f] : (q.h[f] || [])[i]; }
   function langBar() {
-    if (!T.hi) return '';
     return '<div class="langbar" role="group" aria-label="Language">' + [['en', 'EN'], ['hi', 'हिन्दी'], ['both', 'EN + हिं']].map(function (p) {
       return '<button data-lang="' + p[0] + '"' + (LANG === p[0] ? ' class="on"' : '') + '>' + p[1] + '</button>'; }).join('') + '</div>';
   }
   function wireLang(root) {
     (root || document).querySelectorAll('.langbar button').forEach(function (b) {
-      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('sn-lang', LANG); var c = document.body.classList; c.remove('lang-en', 'lang-hi', 'lang-both'); c.add('lang-' + LANG); refresh(); };
+      b.onclick = function () { SITE.setLang(b.getAttribute('data-lang')); };
     });
   }
   function crumb() {
@@ -247,8 +246,8 @@
     } catch (e) {}
   }
   // Papers that mix subjects (previous papers, mocks) are reported by subject; single-subject tests by topic.
-  function PASS(q) { return q.p ? '<div class="pass">' + QTEXT({ q: q.p }, 'en') + '</div>' : ''; }
-  var SUB_HI = { 'Polity': 'राजव्यवस्था', 'History': 'इतिहास', 'Art & Culture': 'कला एवं संस्कृति', 'Geography': 'भूगोल', 'Economy': 'अर्थव्यवस्था', 'Environment': 'पर्यावरण', 'Science & Technology': 'विज्ञान एवं प्रौद्योगिकी', 'Security & Defence': 'सुरक्षा एवं रक्षा', 'Society & Social Justice': 'समाज एवं सामाजिक न्याय', 'Current Affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT' };
+  function PASS(q) { return q.p ? '<div class="pass">' + QTEXT({ q: q.p, h: q.h && q.h.p ? { q: q.h.p } : null }, LANG, 'hi') + '</div>' : ''; }
+  var SUB_HI = {"Teaching Aptitude": "शिक्षण अभिवृत्ति", "Research Aptitude": "शोध अभिवृत्ति", "Comprehension": "बोधगम्यता", "Communication": "संप्रेषण", "Mathematical Reasoning and Aptitude": "गणितीय तर्क और अभिवृत्ति", "Logical Reasoning": "युक्तियुक्त तर्क", "Data Interpretation": "आँकड़ों की व्याख्या", "Information and Communication Technology": "सूचना और संचार प्रौद्योगिकी (ICT)", "People, Development and Environment": "लोग, विकास और पर्यावरण", "Higher Education System": "उच्च शिक्षा प्रणाली", "Drama": "नाटक (Drama)", "Poetry": "कविता (Poetry)", "Fiction and Short Story": "उपन्यास और कहानी (Fiction)", "Non-Fictional Prose": "कथेतर गद्य (Prose)", "Language, Pedagogy and English in Use": "भाषा और शिक्षण (Language)", "English in India": "भारत में अंग्रेज़ी", "Cultural Studies": "सांस्कृतिक अध्ययन (Cultural Studies)", "Literary Criticism": "साहित्यिक आलोचना (Criticism)", "Literary Theory": "साहित्य सिद्धांत (Theory)", "Research Methods and Materials": "शोध विधियाँ और सामग्री"};
   function YR(q) { return q.y ? ' · ' + esc(q.y) : ''; }   // year of a real question shown outside its paper
   function grp(q) { return q.s || q.t; }
   function grpHi(q) { return q.s ? SUB_HI[q.s] : q.h && q.h.t; }
@@ -300,7 +299,7 @@
     var h = '<div class="expl">';
     if (q.x) h += '<b>' + lb('drop') + '</b>\n' + bi(q.ex, hiEx, true);
     else if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(q.o[q.a])) + '</b>\n' + esc(q.ex);
-    if (!q.x && LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(hiOpt)) + '</b>\n' + esc(hiEx) + '</div>';
+    if (!q.x && LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(hiOpt || q.o[q.a])) + '</b>\n' + esc(hiEx) + '</div>';
     h += '</div>';
     if (q.k) h += '<p class="small muted">' + esc(q.k) + '</p>';
     if (q.w && q.w.length) {
@@ -327,5 +326,6 @@
     var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
   }
 
-  window.SN = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('sn-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };
+  window.SN = { start: function (test) { T = test; app = document.getElementById('app'); LANG = SITE.lang(); home(); } };
+  document.addEventListener('langchange', function () { LANG = SITE.lang(); if (T) refresh(); });
 })();

@@ -1,0 +1,152 @@
+# id: pr-p1-02-06
+# title: Practice: Statistics and testing a hypothesis
+# paper: 1
+# lesson: p1-02-06
+
+N: 1
+U: 2
+T: Coefficient of variation, consistency
+Q: The mean runs and the standard deviations of four batters are given. Who is the most consistent?
+|! Batter | Mean | SD |
+| P | 50 | 10 |
+| Q | 40 | 6 |
+| R | 60 | 15 |
+| S | 25 | 6 |
+a) P
+b) Q
+c) R
+d) S
+ANS: b
+EXP: CV = SD / mean x 100 gives P 20%, Q 15%, R 25% and S 24%. The smallest CV means the most consistent, so Q. S has the same SD as Q, which is the bait, but its mean is much smaller.
+
+N: 2
+U: 2
+T: Mean, median and mode
+Q: In a mildly skewed set of marks the mean is 30 and the median is 32. What is the approximate mode?
+a) 28
+b) 31
+c) 34
+d) 36
+ANS: d
+EXP: Mode = 3 x median - 2 x mean = 96 - 60 = 36. The order also fits: mean 30, median 32, mode 36 is a negative skew, in which the mean is the lowest. 34 would come from simply adding 2 again.
+
+N: 3
+U: 2
+T: Variance from mean of squares
+Q: The mean of a set of numbers is 12 and the mean of their squares is 169. What is the standard deviation?
+a) 5
+b) 13
+c) 25
+d) 157
+ANS: a
+EXP: Variance = 169 - 12 x 12 = 169 - 144 = 25, and the SD is its square root, 5. Option c stops at the variance. Option d subtracts the mean without squaring it.
+
+N: 4
+U: 2
+T: Change of origin and scale
+Q: A teacher first adds 5 marks to every score and then doubles every new score. What happens to the standard deviation?
+a) It increases by 5 and then doubles
+b) It does not change
+c) It becomes twice the old value
+d) It becomes four times the old value
+ANS: c
+EXP: Adding the same number moves all scores together, so the distances between them, and the SD, stay the same. Doubling doubles the distances, so the SD doubles. Four times would be true of the variance, which is the SD squared.
+
+N: 5
+U: 2
+T: Normal curve, number of cases
+Q: The scores of 2,000 candidates are normally distributed with mean 60 and standard deviation 8. By the 68-95-99.7 rule, about how many candidates scored above 76?
+a) 100
+b) 50
+c) 320
+d) 5
+ANS: b
+EXP: 76 is 2 SD above the mean. About 95 per cent lie within 2 SD, so 5 per cent lie outside, and half of them, 2.5 per cent, lie at the upper end: 2.5 per cent of 2,000 = 50. Option a forgets to halve the 5 per cent.
+
+N: 6
+U: 2
+T: Type I error
+Q: A new teaching method really makes no difference, but a researcher concludes from the sample that it does. This is
+a) a Type I error
+b) a Type II error
+c) a non-sampling error
+d) the power of the test
+ANS: a
+EXP: The null hypothesis (no difference) is true and was rejected, which is a false alarm, a Type I error. A Type II error is the opposite, missing a difference that exists. Power is the chance of finding a real difference.
+
+N: 7
+U: 2
+T: Choosing a statistical test
+Q: Match the situation in List I with the suitable technique in List II.
+|! List I | List II |
+| A. Comparing the mean marks of four classes | I. Chi-square test |
+| B. Comparing the mean marks of boys and girls | II. Spearman's rank correlation |
+| C. Seeing whether choice of subject depends on gender, from counts of students | III. F-test (ANOVA) |
+| D. Seeing how far two judges agree in their ranking of ten singers | IV. t-test |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-I, C-IV, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Four means need F (A-III), which removes a. Two means need t (B-IV), which removes c. Counts in categories go with chi-square and two sets of ranks with Spearman, so d and not b.
+
+N: 8
+U: 2
+T: Chi-square, degrees of freedom
+Q: In a chi-square test on a table with 3 rows and 4 columns, the number of degrees of freedom is
+a) 12
+b) 7
+c) 6
+d) 5
+ANS: c
+EXP: The rule is (rows - 1) x (columns - 1) = 2 x 3 = 6. 12 is the number of cells. 5 comes from adding the two numbers in place of multiplying them.
+
+N: 9
+U: 2
+T: Alpha and Type II error
+Q: Read the assertion and the reason.
+Assertion (A): With the same sample size, lowering the level of significance from 0.05 to 0.01 raises the risk of a Type II error.
+Reason (R): A lower level of significance makes it harder to reject the null hypothesis, even when it is false.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: a
+EXP: If rejecting becomes harder, a false null hypothesis is more often kept, and keeping a false null is a Type II error. So R explains A. A stricter court convicts fewer innocent people and lets more guilty ones go.
+
+N: 10
+U: 2
+T: Correlation from covariance
+Q: The covariance of two variables is 24, and their standard deviations are 6 and 5. What is the coefficient of correlation?
+a) 1.25
+b) 0.4
+c) 0.5
+d) 0.8
+ANS: d
+EXP: r = covariance / (SD x SD) = 24 / 30 = 0.8. Option a turns the fraction upside down, and it can be struck out at sight, because r can never be larger than 1.
+
+N: 11
+U: 2
+T: Binomial distribution, SD
+Q: A fair coin is tossed 400 times. What is the standard deviation of the number of heads?
+a) 200
+b) 10
+c) 100
+d) 20
+ANS: b
+EXP: SD = square root of n x p x (1 - p) = square root of (400 x 0.5 x 0.5) = square root of 100 = 10. Option a is the mean, n x p, and option c is the variance. Option d is the root of 400 and leaves out p.
+
+N: 12
+U: 2
+T: Steps of hypothesis testing
+Q: Arrange the steps of testing a hypothesis in order.
+A. Computing the test statistic from the sample
+B. Stating the null and the alternative hypothesis
+C. Deciding whether to reject the null hypothesis
+D. Fixing the level of significance
+a) B, A, D, C
+b) D, A, B, C
+c) B, D, A, C
+d) A, B, D, C
+ANS: c
+EXP: The level of significance has to be fixed before the result is known, otherwise one could move it to suit the result. So D comes before A, which leaves b and c, and there is no level to fix until the hypotheses are stated. Option a is the tempting mistake.

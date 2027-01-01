@@ -1,0 +1,191 @@
+# id: pr-p1-05-03
+# title: Practice: Relations, directions, clocks and arrangements
+# paper: 1
+# lesson: p1-05-03
+
+N: 1
+U: 5
+T: Blood relations, pointing
+Q: Pointing to a boy, a man says, "He is the son of the wife of my mother's only son." How is the boy related to the man?
+a) Brother
+b) Nephew
+c) Son
+d) Grandson
+ANS: c
+EXP: Start at the end: "my mother's only son", said by a man, is the speaker himself. His wife's son is his son. Option b would need a second son of the mother, and the word "only" rules that out.
+
+N: 2
+U: 5
+T: Blood relations in code
+Q: P + Q means P is the mother of Q. P - Q means P is the brother of Q. P x Q means P is the husband of Q. In K x L + M - N, how is N related to K?
+a) Son
+b) Nephew
+c) Daughter
+d) Son or daughter, the sex is not told
+ANS: d
+EXP: K is the husband of L, L is the mother of M, and M is the brother of N. So N is a child of K. The signs tell us that M is male but say nothing about N. Option a takes the sex of M and gives it to N.
+
+N: 3
+U: 5
+T: Direction sense, turns
+Q: Meera is facing north-east. She turns 135° clockwise, then 90° anticlockwise, then turns right round through 180°. Which direction is she facing now?
+a) West
+b) East
+c) South
+d) North-West
+ANS: a
+EXP: Net turn: 135 - 90 + 180 = 225° clockwise, that is five steps of 45° from north-east: E, SE, S, SW, W. Option b is where she stands before the last turn.
+
+N: 4
+U: 5
+T: Direction sense, distance
+Q: Ravi walks 14 m north, turns right and walks 20 m, turns right and walks 6 m, and turns right again and walks 5 m. How far is he from the start, and in which direction?
+a) 23 m, north-east
+b) 17 m, north-east
+c) 17 m, south-west
+d) 45 m, north-east
+ANS: b
+EXP: North-south: 14 - 6 = 8 north. East-west: 20 - 5 = 15 east. 8-15-17 is a triple, so 17 m to the north-east. Option a adds 8 and 15, option d adds all the legs, and option c is the direction of the start as seen from Ravi.
+
+N: 5
+U: 5
+T: Direction sense, shadow
+Q: Soon after sunrise on a level road, Anil's shadow falls exactly to his left. Which direction is he facing?
+a) South
+b) East
+c) North
+d) West
+ANS: c
+EXP: In the morning the sun is in the east, so the shadow points west. If west is on his left, he faces north. Facing south, his left would be east, which fits the evening.
+
+N: 6
+U: 5
+T: Clock angles
+Q: What is the angle between the hands of a clock at 8:25?
+a) 102.5°
+b) 90°
+c) 107.5°
+d) 77.5°
+ANS: a
+EXP: 30 x 8 - 5.5 x 25 = 240 - 137.5 = 102.5°. Option b (240 - 150 = 90) leaves the hour hand exactly on 8, but in 25 minutes it has moved on by 12.5°.
+
+N: 7
+U: 5
+T: Clock seen in a mirror
+Q: A clock seen in a mirror shows 4:35. What is the real time?
+a) 8:25
+b) 7:35
+c) 6:25
+d) 7:25
+ANS: d
+EXP: The real time and the mirror time add up to 12 hours: 11:60 - 4:35 = 7:25. Option a takes 4 from 12 and 35 from 60 and forgets the hour that was borrowed.
+
+N: 8
+U: 5
+T: Clock, hands together
+Q: At what time between 4 and 5 o'clock do the two hands of a clock lie exactly on each other?
+a) 20 minutes past 4
+b) 21 3/11 minutes past 4
+c) 21 9/11 minutes past 4
+d) 24 minutes past 4
+ANS: c
+EXP: At 4 the gap is 120°, and the minute hand gains 5.5° a minute. 120/5.5 = 240/11 = 21 9/11 minutes. Option a is the moment when the minute hand points at the 4, but the hour hand has then moved on by 10°.
+
+N: 9
+U: 5
+T: Calendar, odd days
+Q: 15 August 2027 is a Sunday. What day of the week is 15 August 2029?
+a) Tuesday
+b) Wednesday
+c) Thursday
+d) Monday
+ANS: b
+EXP: From August 2027 to August 2028 the day passes 29 February 2028, so it moves by 2: Tuesday. From August 2028 to August 2029 there is no leap day, so it moves by 1: Wednesday. Option a counts one day for each year. What matters is whether a 29 February lies between the two dates.
+
+N: 10
+U: 5
+T: Calendar, days after
+Q: The day before yesterday was Monday. What day will it be 100 days from today?
+a) Wednesday
+b) Thursday
+c) Friday
+d) Saturday
+ANS: c
+EXP: Today is Wednesday. 100 = 14 x 7 + 2, so only 2 days count, and Wednesday + 2 is Friday. Option b counts from the wrong day: it treats yesterday as Monday and makes today Tuesday.
+
+N: 11
+U: 5
+T: Ranks, exchange of places
+Q: In a row, Asha is 17th from the left and Bina is 22nd from the right. They exchange places, and Asha is now 25th from the left. How many people are in the row?
+a) 46
+b) 38
+c) 47
+d) 41
+ANS: a
+EXP: Asha now has Bina's old seat, which is 22nd from the right and 25th from the left. Total = 22 + 25 - 1 = 46. Option b uses Asha's old place, 17, and option c forgets to take away the 1.
+
+N: 12
+U: 5
+T: Seating in a row
+Q: Five friends sit in a row, all facing north. Tara is in the middle. Uma sits just to the right of Tara. Ravi is at the left end. Sana is not next to Ravi. The fifth friend is Veer. Who sits between Ravi and Tara?
+a) Uma
+b) Veer
+c) Sana
+d) No one
+ANS: b
+EXP: Seat 3 is Tara, seat 4 is Uma, seat 1 is Ravi. Seats 2 and 5 are left. Seat 2 is next to Ravi, so Sana cannot have it: she is in seat 5 and Veer is in seat 2. Facing north, right on paper is right for them too, which puts Uma in seat 4.
+
+N: 13
+U: 5
+T: Seating in a circle
+Q: A, B, C, D, E and F sit round a table, all facing the centre. A is opposite D. B is just to the right of A. C is opposite B. F is between A and C. Who sits just to the left of D?
+a) B
+b) C
+c) F
+d) E
+ANS: d
+EXP: Put A at the bottom. Facing the centre, left is the next place clockwise. Clockwise from A the order is A, F, C, D, E, B: B is on A's right, C is three places from B, and F is between A and C. The next place clockwise after D is E. Option b is the person on D's right.
+
+N: 14
+U: 5
+T: Direction sense, turns matched
+Q: Match the start and turn in List I with the final direction in List II.
+|! List I | List II |
+| A. Facing north, turns 135° clockwise | I. South-West |
+| B. Facing west, turns 90° anticlockwise | II. North-West |
+| C. Facing south, turns 45° clockwise | III. South-East |
+| D. Facing east, turns 225° clockwise | IV. South |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-I, B-IV, C-III, D-II
+ANS: a
+EXP: In steps of 45°: north + 3 is south-east, west - 2 is south, south + 1 is south-west, east + 5 is north-west. Start with A: only a and b have III. Then B, a left turn from west, gives south and settles it.
+
+N: 15
+U: 5
+T: Clock, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): In every 12 hours the two hands of a clock lie on each other 11 times.
+Reason (R): Between 11 o'clock and 1 o'clock the hands lie on each other only once.
+a) Both A and R are true but R is not the correct explanation of A
+b) Both A and R are true and R is the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: b
+EXP: You would expect one meeting in each of the 12 hours. But the hours 11 to 12 and 12 to 1 share a single meeting, at exactly 12, so the count falls to 11. That is just what R says, and it explains A. The gap between meetings is 12/11 hours, a little over 65 minutes.
+
+N: 16
+U: 5
+T: Ranks, statements
+Q: In a class list Ravi is 12th from the top and 30th from the bottom. Which of these statements are correct?
+A. The class has 42 students.
+B. Eleven students are above Ravi.
+C. Twenty-nine students are below Ravi.
+D. If five new students come in below Ravi, he is 35th from the bottom.
+a) A, B and C only
+b) A and D only
+c) B and C only
+d) B, C and D only
+ANS: d
+EXP: Total = 12 + 30 - 1 = 41, so A is wrong; 42 counts Ravi twice. Above him are 12 - 1 = 11, below him 30 - 1 = 29. Five more below push his place from the bottom to 35, while his place from the top stays 12. Once A is out, a and b go.

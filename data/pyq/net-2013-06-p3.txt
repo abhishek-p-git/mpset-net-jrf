@@ -1,0 +1,800 @@
+# id: net-2013-06-p3
+# title: UGC NET English, June 2013, Paper 3
+# exam: UGC NET
+# cycle: June 2013
+# short: Jun 2013 P3
+# paper: 2
+# held: 30 June 2013
+# sort: 2013.06
+# key: UGC's official final answer key for 30 June 2013, as given on the source page (Q6 and Q21 deleted)
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2013-paper-3/
+# complete: no, 61 of 75: questions 63-75 left out because the source page could not be read past question 62, and question 30 because its quoted lines could not be read
+
+N: 1
+U: 2
+L: p2-02-10
+T: Browning, dramatic monologues
+Q: Match the poems by Browning with their speakers.
+| I. "Abt Vogler" | 1. Medieval knight |
+| II. "Andrea del Sarto" | 2. Musician |
+| III. "Childe Roland to the Dark Tower Came" | 3. Poet |
+| IV. "Cleon" | 4. Artist |
+a) I-4, II-2, III-3, IV-1
+b) I-2, II-4, III-1, IV-3
+c) I-3, II-1, III-2, IV-4
+d) I-1, II-3, III-4, IV-2
+ANS: b
+EXP: "Childe" is an old title for a young knight, so III-1, and that appears only in option b. Andrea del Sarto was the "faultless" Florentine painter, Abt Vogler improvises on a keyboard instrument, and Cleon is a Greek poet who writes to a king.
+
+N: 2
+U: 9
+L: p2-09-06
+T: Feminism, shared claims
+Q: Which of these statements are held by all forms of feminism?
+I. Relations between the sexes are unequal and oppressive.
+II. There should be an end to all wars.
+III. Women need financial independence.
+IV. All men are prone to violence.
+a) I and II
+b) III and IV
+c) I and III
+d) II and IV
+ANS: c
+EXP: Inequality between the sexes is the starting point of every kind of feminism, and economic freedom has been a common demand since Wollstonecraft and Woolf. "All men" in IV and "all wars" in II are sweeping claims that only some groups make, so cut every option that holds them.
+
+N: 3
+U: 1
+L: p2-01-10
+T: Brecht, The Threepenny Opera
+Q: Which work by Brecht was meant to lampoon the usual sentimental musical, though the audience lapped up its sentiment and missed the humour?
+a) *Man is Man*
+b) *The Threepenny Opera*
+c) *The Mother*
+d) *Life of Galileo*
+ANS: b
+EXP: *The Threepenny Opera* (1928), with music by Kurt Weill, reworks John Gay's *The Beggar's Opera* to mock bourgeois taste, and the bourgeois public loved its songs. The word "musical" in the question is the clue, since *Galileo* and *The Mother* are not musicals of that kind.
+
+N: 4
+U: 4
+L: p2-04-01
+T: Burton, The Anatomy of Melancholy
+Q: Under which pseudonym was *The Anatomy of Melancholy* published?
+a) Vox Populi
+b) Epicurus Senior
+c) Democritus Junior
+d) Jesting Pilate
+ANS: c
+EXP: Robert Burton (1621) calls himself Democritus Junior after Democritus, the "laughing philosopher" of Greece, who was said to have studied the cause of melancholy. "Jesting Pilate" comes from the opening of Bacon's essay "Of Truth".
+
+N: 5
+U: 3
+L: p2-03-02
+T: Walpole, The Castle of Otranto
+Q: Which of these describes the story of *The Castle of Otranto*?
+a) A defiant tyrant who mercilessly kills his own son
+b) A usurper and tyrant who kills his own daughter by mistake
+c) A castle that collapses and crushes the young prince
+d) A tyrant who retires to a monastery and lives happily with his queen
+ANS: b
+EXP: Manfred stabs his daughter Matilda because he takes her for Isabella. The prince Conrad is crushed at the start, but by a giant helmet and not by the castle, which makes option c the trap. Walpole's book (1764) is usually called the first Gothic novel.
+
+N: 6
+U: 2
+L: p2-02-08
+T: Romantic dream visions
+Q: Many Romantic works are dream visions. Which of these is the exception?
+a) "Kubla Khan"
+b) *Confessions of an English Opium Eater*
+c) "The Ruined Cottage"
+d) "The Fall of Hyperion"
+ANS: x
+EXP: UGC dropped this question and gave everyone the marks. For your reading, "Kubla Khan", De Quincey's *Confessions* and Keats's "The Fall of Hyperion: A Dream" all rest on dreams, while Wordsworth's "The Ruined Cottage" is a plain tale of Margaret's suffering.
+
+N: 7
+U: 3
+L: p2-03-07
+T: Joyce, Ulysses
+Q: A novel was banned for obscenity in Britain and the United States. Its central character is a Catholic Jew in Ireland, and its author said that he meant it to make readers laugh. Which novel is it?
+a) *The Picture of Dorian Gray*
+b) *Herzog*
+c) *Portnoy's Complaint*
+d) *Ulysses*
+ANS: d
+EXP: Leopold Bloom of Dublin has a Jewish father and has been baptised, and *Ulysses* (1922) stayed banned in the United States until the court ruling of 1933. *Herzog* and *Portnoy's Complaint* also have Jewish heroes, but they are American novels.
+
+N: 8
+U: 3
+L: p2-03-09
+T: Byatt, Possession
+Q: Which prize-winning novel of 1990 by A. S. Byatt sets past against present through a search into a Victorian poet's life?
+a) *The Virgin in the Garden*
+b) *Possession*
+c) *Babel Tower*
+d) *Still Life*
+ANS: b
+EXP: *Possession: A Romance* won the Booker Prize in 1990. Two modern scholars, Roland Michell and Maud Bailey, trace the secret love of the invented poets Randolph Henry Ash and Christabel LaMotte. The other three titles belong to Byatt's Frederica Potter quartet.
+
+N: 9
+U: 3
+L: p2-03-14
+T: Coetzee, Disgrace
+Q: Which statement best describes J. M. Coetzee's *Disgrace*?
+a) A murder mystery set in South Africa after apartheid
+b) A complex narrative of sin and redemption that involves White and Black South Africans
+c) A story whose protagonist, David Lurie, is a priest
+d) A schematic and reductive view of relations between White and Black people
+ANS: b
+EXP: David Lurie, a professor in Cape Town, loses his post over an affair with a student, and then his daughter Lucy is attacked on her farm. He is not a priest, and there is no mystery to solve. The novel won Coetzee his second Booker Prize in 1999.
+
+N: 10
+U: 1
+L: p2-01-12
+T: Dattani, Final Solutions
+Q: Which statement is not true of Mahesh Dattani's *Final Solutions*?
+a) It centres on a middle-class Hindu family during a communal riot
+b) It challenges communalism
+c) It is concerned with a homosexual relationship
+d) It promotes religious pluralism in South Asia
+ANS: c
+EXP: The Gandhi family shelters two Muslim young men, Bobby and Javed, from a mob, and the old grandmother Hardika remembers Partition. Same-sex love is the subject of other plays by Dattani, such as *On a Muggy Night in Mumbai*, which is why option c tempts.
+
+N: 11
+U: 8
+L: p2-08-08
+T: Bakhtin, carnivalesque
+Q: Which of these is not a feature of Bakhtin's carnivalesque?
+a) Freedom from the prevailing truth and the established order
+b) A harking back to the past
+c) Stress on play, parody, pleasure and the body
+d) Suspension of rank, norms and prohibitions
+ANS: b
+EXP: In *Rabelais and His World* carnival is a feast of becoming, change and renewal, so it looks forward and is against all that claims to be finished. The other three options are its main signs: the world upside down, laughter and the grotesque body.
+
+N: 12
+U: 3
+L: p2-03-15
+T: Patrick White
+Q: Which statement is not true of Patrick White?
+a) He is remembered for his epic and psychological narrative art
+b) He is the only Australian to have received the Nobel Prize in Literature
+c) He opened up a new landscape for fiction
+d) His style is noted for being lucid and simple
+ANS: d
+EXP: White's prose is dense, broken and full of symbols, as readers of *Voss* know. He won the Nobel Prize in 1973 for an "epic and psychological narrative art", which makes option a almost the prize citation itself.
+
+N: 13
+U: 5
+L: p2-05-07
+T: Early Modern English
+Q: Around which year is Early Modern English usually said to begin?
+a) 450
+b) 1066
+c) 1500
+d) 1800
+ANS: c
+EXP: The usual divisions are Old English from about 450, Middle English from about 1100 after the Norman Conquest, and Early Modern English from about 1500 to 1700. Printing, which Caxton brought to England in 1476, and the Great Vowel Shift mark the change.
+
+N: 14
+U: 3
+L: p2-03-12
+T: Narayan, The Man-Eater of Malgudi
+Q: "Every demon carries within him a tiny seed of self-destruction", and he meets his end when it is least expected. Which character of R. K. Narayan fits this remark?
+a) Raju in *The Guide*
+b) Jagan in *The Vendor of Sweets*
+c) Vasu in *The Man-Eater of Malgudi*
+d) Margayya in *The Financial Expert*
+ANS: c
+EXP: Vasu, the violent taxidermist, kills himself by accident when he slaps a mosquito on his own forehead. The novel (1961) follows the myth of Bhasmasura, the demon who burned himself with his own touch. Raju, Jagan and Margayya are flawed men, not demons.
+
+N: 15
+U: 9
+L: p2-09-02
+T: Post-structuralism
+Q: Which statement is not true of post-structuralism?
+a) It tries to undermine the idea that meaning exists before it is put into words
+b) There is no meaning outside formulation, and no formulation reaches beyond language
+c) A text has no origin that lies outside textuality
+d) Every sign refers to every other sign adequately
+ANS: d
+EXP: The word "adequately" gives it away. For post-structuralists signs do refer to other signs, but meaning is always deferred and never complete, which is what Derrida calls *différance*. Options a to c all say that nothing stands outside language to fix meaning.
+
+N: 16
+U: 1
+L: p2-01-12
+T: Soyinka, The Swamp Dwellers
+Q: Which statement is not true of Wole Soyinka's *The Swamp Dwellers*?
+a) It deals with the family and the extended family in African society
+b) It shows a clash between traditional and modern society
+c) It deals with migration, the crossing of borders and the pain of diaspora
+d) It sets the modern city against the ancient rural swamp
+ANS: c
+EXP: The movement in the play is only between village and city inside Nigeria: Igwezu comes home ruined by the city, where his twin brother has cheated him, and finds his crops lost to the flood. No one crosses a national border, so diaspora is the wrong word.
+
+N: 17
+U: 2
+L: p2-02-02
+T: English literary periods, chronology
+Q: Put these periods of English literature in order of time.
+I. Elizabethan
+II. Caroline
+III. Anglo-Norman
+IV. Early Tudor
+a) III, II, IV, I
+b) III, IV, II, I
+c) II, III, IV, I
+d) III, IV, I, II
+ANS: d
+EXP: Anglo-Norman writing follows 1066, Early Tudor begins in 1485, the Elizabethan age runs from 1558 to 1603 and the Caroline from 1625 to 1649. "Caroline" is from Carolus, Latin for Charles I, so it must come last, and only option d ends with II.
+
+N: 18
+U: 1
+L: p2-01-12
+T: Tagore, plays
+Q: Which of these plays is not by Rabindranath Tagore?
+a) *Sacrifice*
+b) *Chandalika*
+c) *Muktadhara*
+d) *Eknath*
+ANS: d
+EXP: Eknath was a Marathi saint-poet, and the title is not among Tagore's plays. *Sacrifice* is the English version of *Visarjan*, *Chandalika* tells of an untouchable girl and a Buddhist monk, and *Muktadhara* is about a dam that chokes a free stream.
+
+N: 19
+U: 10
+L: p2-10-02
+T: Quarto and folio
+Q: Assertion (A): A quarto is a text in which each leaf is a quarter of the size of the original sheet.
+Reason (R): Eight pages were printed on large sheets, which were folded four times to make four leaves.
+a) (A) is correct and (R) is wrong
+b) Both (A) and (R) are correct
+c) (A) is wrong and (R) is correct
+d) Both (A) and (R) are wrong
+ANS: a
+EXP: A quarto sheet is folded twice, not four times, and that gives four leaves and eight pages. Remember the folds: one for a folio (2 leaves), two for a quarto (4 leaves), three for an octavo (8 leaves). The number of leaves is right in R, so read the number of folds with care.
+
+N: 20
+U: 2
+L: p2-02-10
+T: Pre-Raphaelites
+Q: What was the main aim of the Pre-Raphaelites?
+a) To promote complexity and ambivalence
+b) To promote simplicity and naturalness
+c) To promote symbolic and classical modes
+d) To promote psychological and mythic modes
+ANS: b
+EXP: Dante Gabriel Rossetti, Millais, Holman Hunt and others formed the Brotherhood in 1848 to return to the fresh detail and truth to nature of Italian painting before Raphael. They were in revolt against the academic classical style, which rules out option c.
+
+N: 21
+U: 1
+L: p2-01-13
+T: Play within the play
+Q: Which of these plays does not use the device of a play within the play?
+a) *Hamlet*
+b) *Women Beware Women*
+c) *The Spanish Tragedy*
+d) *A Midsummer Night's Dream*
+ANS: x
+EXP: UGC dropped this question, because all four plays use the device. *Hamlet* has "The Murder of Gonzago", *The Spanish Tragedy* has Hieronimo's "Soliman and Perseda", *A Midsummer Night's Dream* has "Pyramus and Thisbe", and *Women Beware Women* ends with a deadly masque.
+
+N: 22
+U: 1
+L: p2-01-10
+T: Theatre of the Absurd
+Q: Assertion (A): Lack of communication is a main theme in the Absurd plays of Pinter and Beckett.
+Reason (R): Existentialist philosophy influenced these dramatists and brought nihilism and meaninglessness to the fore.
+a) Both are true and (R) explains (A)
+b) Both are true but (R) does not explain (A)
+c) (A) is true but (R) is false
+d) (A) is false but (R) is true
+ANS: a
+EXP: If life has no given meaning, language loses its ground too, and so the characters talk without reaching each other. That "so" is the link you need for option a. Martin Esslin made the same connection with Camus when he named the Theatre of the Absurd.
+
+N: 23
+U: 3
+L: p2-03-15
+T: Culleton, In Search of April Raintree
+Q: Which observations are true of *In Search of April Raintree*?
+I. It is a fictional account of two Métis sisters growing up in Winnipeg.
+II. April has a darker complexion and identifies with the Métis.
+III. The sisters are taken from their home and placed with foster families.
+IV. Cheryl has a lighter complexion and identifies with the white population.
+a) I and III
+b) I and II
+c) II and III
+d) III and IV
+ANS: a
+EXP: Statements II and IV swap the sisters. In Beatrice Culleton's novel (1983) April is fair and tries to pass as white, while Cheryl is darker and proud of her Métis people. Once one of the two is seen to be false, only option a is left.
+
+N: 24
+U: 2
+L: p2-02-09
+T: Keats, Ode on Melancholy
+Q: "She dwells with Beauty, Beauty that must die." Whom does "She" refer to in Keats's line?
+a) Indolence
+b) Autumn
+c) Melancholy
+d) Psyche
+ANS: c
+EXP: The line opens the last stanza of "Ode on Melancholy", where Melancholy has her shrine in the very temple of Delight, because every joy is already passing away. Psyche is also a "she" in Keats, but she is an immortal goddess to be worshipped, not a companion of dying beauty.
+
+N: 25
+U: 3
+L: p2-03-15
+T: Kafka, The Trial
+Q: Which quality is missing from Kafka's *The Trial*?
+a) It is vivid yet surreal
+b) It is dystopian
+c) It uses historical details of setting
+d) It depicts a totalitarian society
+ANS: c
+EXP: Kafka never names the city or the year, and the court's law is never explained, so the nightmare could happen anywhere. That lack of place and date is a large part of its effect. The arrest of Joseph K. without a charge supports options b and d.
+
+N: 26
+U: 2
+L: p2-02-11
+T: Yeats, famous lines
+Q: Match the phrases from Yeats with the poems.
+| I. "Sound of a stick upon the floor" | 1. "Byzantium" |
+| II. "Hades' bobbin bound in mummy-cloth" | 2. "Sailing to Byzantium" |
+| III. "With beauty like a tightened bow" | 3. "Coole and Ballylee, 1931" |
+| IV. "A tattered coat upon a stick" | 4. "No Second Troy" |
+a) I-4, II-1, III-3, IV-2
+b) I-3, II-2, III-1, IV-4
+c) I-4, II-3, III-2, IV-1
+d) I-3, II-1, III-4, IV-2
+ANS: d
+EXP: "A tattered coat upon a stick" is the aged man of "Sailing to Byzantium", which leaves options a and d. Then "beauty like a tightened bow" describes Maud Gonne in "No Second Troy" and fixes d. The stick on the floor is that of the old Lady Gregory at Coole.
+
+N: 27
+U: 1
+L: p2-01-07
+T: Jacobean drama
+Q: Assertion (A): The literature of the Jacobean age is dominated by melodrama and sensationalism.
+Reason (R): The Jacobean age is generally ruled by the spirit of decadence.
+a) Both are true and (R) explains (A)
+b) Both are true but (R) does not explain (A)
+c) (A) is true but (R) is false
+d) (A) is false but (R) is true
+ANS: b
+EXP: Webster, Tourneur and Middleton fill the stage with murder, madness and lust, so both statements describe a familiar view of the age. The key treats them as two separate descriptions, not as cause and effect. In such items ask whether "because" fits between A and R before you choose option a.
+
+N: 28
+U: 9
+L: p2-09-02
+T: Deconstruction
+Q: Which statement describes deconstruction best?
+a) It seeks to expose the problematic nature of "centered" discourses
+b) It advocates subjective or free interpretation
+c) It stresses historical context
+d) It is a method of critical analysis
+ANS: a
+EXP: Derrida shows that every system rests on a centre, such as God, reason or speech, that cannot hold, and that is why a is the exact answer. Option b is the common misunderstanding, since deconstruction reads very closely. Derrida also denied that it was a method, which goes against d.
+
+N: 29
+U: 4
+L: p2-04-07
+T: Slave narratives
+Q: Which of these is not a writer of African American slave narratives?
+a) Solomon Northup
+b) Frederick Douglass
+c) Phillis Wheatley
+d) Sojourner Truth
+ANS: c
+EXP: Wheatley was enslaved, but she is known as a poet: her *Poems on Various Subjects, Religious and Moral* came out in 1773. Northup wrote *Twelve Years a Slave*, Douglass wrote his *Narrative* of 1845, and Sojourner Truth dictated hers.
+
+N: 31
+U: 3
+L: p2-03-15
+T: Flaubert, Madame Bovary
+Q: Assertion (A): One of Flaubert's main motives for writing *Madame Bovary* was his dislike of the bourgeoisie.
+Reason (R): Flaubert believed that the bourgeoisie think and act in utilitarian terms and reject the uniqueness of the individual.
+a) Both are true and (R) explains (A)
+b) Both are true but (R) does not explain (A)
+c) (A) is true but (R) is false
+d) (A) is false but (R) is true
+ANS: a
+EXP: R gives the ground for the dislike in A, so "because" fits between them. In the novel the pompous chemist Homais stands for this class, and he wins the Legion of Honour while Emma is destroyed.
+
+N: 32
+U: 2
+L: p2-02-06
+T: Dryden, Mac Flecknoe
+Q: "A tun of man in thy large bulk is writ, / But sure thou'rt but a kilderkin of wit." What does "kilderkin" mean in Dryden's lines on Shadwell?
+a) A trivial instance
+b) A small barrel of wine
+c) Kith and kin
+d) A small amount, as contrasted with "tun"
+ANS: b
+EXP: A kilderkin is a small cask, and a tun is a very large one, so Shadwell has a huge body and little wit. "Kith and kin" only plays on the sound of the word. Check: the source page also accepts option d, because in the poem the small cask stands for a small amount of wit set against the tun.
+
+N: 33
+U: 3
+L: p2-03-09
+T: Ishiguro, The Remains of the Day
+Q: Which statement is not true of Kazuo Ishiguro's *The Remains of the Day*?
+a) It uses a butler as a central character
+b) It uses the form of the classic English detective story
+c) It refers to England in the 1930s
+d) It became a very successful film
+ANS: b
+EXP: The novel (1989) is the travel diary and memory of the butler Stevens, who served the Nazi sympathiser Lord Darlington. A butler and a country house suggest Agatha Christie, which is the trap. Ishiguro turned to detective fiction later, in *When We Were Orphans*.
+
+N: 34
+U: 7
+L: p2-07-05
+T: Soja, Secondspace
+Q: Which statement does not apply to the Secondspace perspective described by Edward Soja?
+a) It tends to be more subjective
+b) It is concerned with the symbolic representation of reality
+c) It is concerned with a fundamentally materialist approach
+d) It deals with "thoughts about space"
+ANS: c
+EXP: The material, measurable world is Firstspace. Secondspace is space as it is conceived in maps, plans, images and ideas, and Thirdspace is space as it is lived, real and imagined at once. Soja builds this on Lefebvre's perceived, conceived and lived space.
+
+N: 35
+U: 2
+L: p2-02-14
+T: Naidu, Palanquin-Bearers
+Q: "Lightly, O lightly we bear her along, / She sways like a flower in the wind of our song." These lines open which poem by Sarojini Naidu?
+a) "Palanquin Bearers"
+b) "The Illusion of Love"
+c) "Indian Love Song"
+d) "Cradle Song"
+ANS: a
+EXP: The speakers are the "we" who carry the bride in her palanquin, and the swinging rhythm copies their steps. The poem is in Naidu's first major book, *The Golden Threshold* (1905). "Cradle Song" is also light and musical, but its speaker is a mother.
+
+N: 36
+U: 3
+L: p2-03-12
+T: Anita Desai, The Village by the Sea
+Q: Which of these books by Anita Desai was written for children?
+a) *Fire on the Mountain*
+b) *Fasting, Feasting*
+c) *The Zigzag Way*
+d) *The Village by the Sea*
+ANS: d
+EXP: *The Village by the Sea* (1982) follows Hari and his sister Lila, who keep a poor family going in a fishing village near Bombay, and it won the Guardian children's fiction award. *Fire on the Mountain* won the Sahitya Akademi Award, and *Fasting, Feasting* was on the Booker shortlist.
+
+N: 37
+U: 8
+L: p2-08-07
+T: Woolf, On Re-reading Novels
+Q: Who wrote that a novel is "not form which you see, but emotion which you feel"?
+a) D. H. Lawrence
+b) Jean Rhys
+c) Virginia Woolf
+d) Joseph Conrad
+ANS: c
+EXP: Woolf says it in "On Re-reading Novels", where she argues with Percy Lubbock's stress on form in *The Craft of Fiction*. Conrad is tempting because of his own famous aim, "before all, to make you see", which puts the weight on seeing.
+
+N: 38
+U: 2
+L: p2-02-05
+T: Milton, Paradise Lost
+Q: In *Paradise Lost* Milton invokes the "Heav'nly Muse", Urania, at the beginning of which books?
+I. Book One
+II. Book Four
+III. Book Nine
+IV. Book Seven
+a) I and II
+b) I, III and IV
+c) II and III
+d) I and IV
+ANS: d
+EXP: Book I opens with "Sing, Heav'nly Muse", and Book VII calls on Urania by name: "Descend from Heav'n, Urania". Book III has a famous invocation too, but it is to holy Light. Book IX speaks of his "celestial patroness" without calling her down in the same way, so b is the trap.
+
+N: 39
+U: 8
+L: p2-08-08
+T: New Criticism
+Q: Which statement gives the basic principle of New Criticism?
+a) It stresses the distinctive style and personality of authors
+b) It stresses the virtues of discipline, order and the ethical mean
+c) It finds meaning in the internal relations of the language that makes up a text
+d) It judges a literary text against a background of historical events
+ANS: c
+EXP: New Critics such as Brooks and Ransom read the poem as a self-contained object of tension, irony and paradox. Options a and d are the author and the history that they set aside, and option b sounds more like the New Humanism of Irving Babbitt.
+
+N: 40
+U: 3
+L: p2-03-15
+T: Mann, Death in Venice
+Q: Which figures in Thomas Mann's *Death in Venice* foreshadow Aschenbach's death?
+I. The stranger at the graveyard
+II. The governess
+III. The barber
+IV. The gondolier
+a) III and IV
+b) I and IV
+c) II and III
+d) I and III
+ANS: b
+EXP: The stranger by the Munich cemetery starts Aschenbach's wish to travel, and the gondolier with his coffin-black boat recalls Charon, who rows the dead. Both look oddly alike. The barber only paints his face near the end, and the governess just looks after Tadzio and his sisters.
+
+N: 41
+U: 9
+L: p2-09-04
+T: Lacan, three orders
+Q: Jacques Lacan describes three "orders" that structure human existence. Which of these is not one of them?
+a) Imaginary
+b) Unconscious
+c) Real
+d) Symbolic
+ANS: b
+EXP: The three are the Imaginary (images, the mirror stage), the Symbolic (language and law) and the Real (what resists language). The unconscious matters greatly to Lacan, who says that it is structured like a language, but it is not an order.
+
+N: 42
+U: 9
+L: p2-09-02
+T: Deconstruction and politics
+Q: Assertion (A): Deconstructive reading is apolitical.
+Reason (R): It looks only at language, and since it holds that texts carry a principle of their own destabilisation, it cannot assign historical agency.
+a) (A) is correct and (R) is wrong
+b) Both (A) and (R) are correct
+c) (A) is wrong and (R) is correct
+d) Both (A) and (R) are wrong
+ANS: b
+EXP: The key gives the charge that Marxist critics such as Terry Eagleton bring against deconstruction, that it stays inside language and leaves power alone. Check: this is a disputed charge and not a settled fact, since Spivak and the later Derrida use deconstruction for political ends.
+
+N: 43
+U: 2
+L: p2-02-13
+T: American poems and poets
+Q: Match the poems with the poets.
+| I. "I heard a Fly buzz" | 1. Wallace Stevens |
+| II. "Birches" | 2. Emily Dickinson |
+| III. "Sunday Morning" | 3. Allen Ginsberg |
+| IV. "A Supermarket in California" | 4. Robert Frost |
+a) I-2, II-4, III-3, IV-1
+b) I-2, II-1, III-3, IV-4
+c) I-2, II-4, III-1, IV-3
+d) I-3, II-2, III-1, IV-4
+ANS: c
+EXP: In "A Supermarket in California" Ginsberg meets Walt Whitman among the groceries, so IV-3, which only option c has. "Birches" is a New England poem by Frost, and "Sunday Morning" is Stevens on a woman who stays home from church.
+
+N: 44
+U: 5
+L: p2-05-03
+T: Lexis
+Q: What does "lexis" refer to?
+a) All word forms that have meaning or grammatical functions
+b) The history of words
+c) The study of select word forms
+d) The selection of words
+ANS: a
+EXP: Lexis is the whole stock of words in a language. The history of words is etymology, the choice of words in a text is diction, and the making of dictionaries is lexicography.
+
+N: 45
+U: 3
+L: p2-03-13
+T: Indian writers and activism
+Q: Which of these writers are involved in social activism along with their creative writing?
+I. Mahasweta Devi
+II. Shashi Deshpande
+III. Arundhati Roy
+IV. Shobhaa De
+a) I and II
+b) III and IV
+c) I and III
+d) II and IV
+ANS: c
+EXP: Mahasweta Devi worked for tribal groups such as the Kheria Sabars of Bengal, and Roy has written and marched for the Narmada movement and other causes. Deshpande and De also comment on women's lives, but chiefly as writers and not as activists in the field.
+
+N: 46
+U: 2
+L: p2-02-02
+T: Spenser, The Faerie Queene
+Q: Which set links the virtues and the knights of Spenser's *The Faerie Queene* correctly?
+a) Justice, Artegall; Courtesy, Guyon; Temperance, Calidore
+b) Chastity, Britomart; Justice, Guyon; Temperance, Talus
+c) Courtesy, Calidore; Temperance, Guyon; Justice, Artegall
+d) Courtesy, Calidore; Temperance, Artegall; Justice, Britomart
+ANS: c
+EXP: Learn the six books in order: Redcrosse (Holiness), Guyon (Temperance), Britomart (Chastity), Cambel and Triamond (Friendship), Artegall (Justice), Calidore (Courtesy). Guyon belongs with Temperance, and that alone leaves option c. Talus is Artegall's iron servant, not a knight.
+
+N: 47
+U: 2
+L: p2-02-15
+T: Dante, The Divine Comedy
+Q: *The Divine Comedy* has three canticas. How many cantos are there in each?
+a) 30 cantos
+b) 33 cantos
+c) 24 cantos
+d) 28 cantos
+ANS: b
+EXP: Three times 33 gives 99, and one opening canto, printed with the *Inferno*, makes the perfect 100. The number three runs through the whole design, down to the three-line terza rima. The 24 in option c is the number of books in Homer's epics.
+
+N: 48
+U: 3
+L: p2-03-02
+T: Mary Shelley, Frankenstein
+Q: *The Modern Prometheus* is the alternative title of
+a) *Dracula*
+b) *Frankenstein*
+c) *Caleb Williams*
+d) *The Italian*
+ANS: b
+EXP: Prometheus made man from clay and stole fire for him, and Victor Frankenstein makes a living being and is punished for it. *Caleb Williams*, by Mary Shelley's father Godwin, has the alternative title *Things as They Are*.
+
+N: 49
+U: 5
+L: p2-05-01
+T: Saussure, language change
+Q: Saussure is quoted as saying that the actual birth of a new language has never been reported anywhere in the world. What does he mean?
+a) Old languages die and make way for new ones
+b) The birth and death of a language do not follow human laws
+c) Languages are not born; they evolve out of linguistic situations that existed before
+d) Old patterns of speech set off the birth of a new language
+ANS: c
+EXP: For Saussure a language is always inherited from the past and changes little by little, so there is no first day of French after Latin. Options a and d still speak of a birth, which is the very idea that he denies.
+
+N: 50
+U: 8
+L: p2-08-06
+T: Henry James, loose baggy monsters
+Q: What did Henry James call "loose baggy monsters"?
+a) Novels
+b) The Spaniards
+c) Epic poems
+d) His trousers
+ANS: a
+EXP: James used the phrase in the preface to *The Tragic Muse* for long novels such as Thackeray's *The Newcomes* and Tolstoy's *War and Peace*, which in his view lacked artistic shape. He himself wanted one central consciousness and a tight design.
+
+N: 51
+U: 3
+L: p2-03-09
+T: Lodge, Changing Places
+Q: Which novel by David Lodge opens high above the North Pole on the first day of 1969, with two professors of English literature flying towards each other?
+a) *Nice Work*
+b) *Changing Places*
+c) *Small World*
+d) *The British Museum is Falling Down*
+ANS: b
+EXP: Philip Swallow of Rummidge and Morris Zapp of Euphoric State cross in the air because they are changing posts for a term, and the title tells you as much. *Small World* and *Nice Work* complete the campus trilogy, and *Small World* has many more travelling professors than two.
+
+N: 52
+U: 3
+L: p2-03-06
+T: Henry James, The Portrait of a Lady
+Q: What does Isabel Archer do at the end of Henry James's *The Portrait of a Lady*?
+I. She goes back to the house from the garden.
+II. She accepts Caspar Goodwood's proposal.
+III. She straight away refuses Goodwood's offer.
+IV. She probably goes back to Rome and to Osmond.
+a) I and II
+b) III and IV
+c) I and IV
+d) I and III
+ANS: c
+EXP: Goodwood kisses her in the garden at Gardencourt, and she runs to the house without a clear answer. Two days later he learns that she has left for Rome. The ending is left open, which is why IV says "probably" and why the flat refusal in III is not accepted.
+
+N: 53
+U: 1
+L: p2-01-04
+T: Shakespeare, As You Like It
+Q: "I'll put myself in poor and mean attire / And with a kind of umber smirch my face." What does "umber" mean in Celia's lines from *As You Like It*?
+a) A dusty yellow or brown pigment
+b) A dark brown pigment
+c) A light brown powder
+d) A yellow paste
+ANS: a
+EXP: Umber is an earth colour, and Celia wants to look sunburnt like a country girl so that she and Rosalind can travel safely. Editors gloss it as a brown or yellowish earth, which covers both colours in option a. Options b and c each give only part of this.
+
+N: 54
+U: 9
+L: p2-09-04
+T: Lacan, Descartes reworked
+Q: Which psychoanalyst rewrote Descartes's "I think, therefore I am" as "I am not where I think, and I think where I am not"?
+a) Lacan
+b) Freud
+c) Jung
+d) Cixous
+ANS: a
+EXP: Lacan means that the subject is split: the conscious "I" that thinks is not the place where our being lies, because the unconscious speaks in us. Freud discovered the unconscious, but this play on the *cogito* is Lacan's. Cixous is a feminist writer and critic, not a psychoanalyst.
+
+N: 55
+U: 2
+L: p2-02-10
+T: Tennyson, In Memoriam
+Q: What has the speaker of *In Memoriam* done by the end of the poem?
+a) He embraces again a Christian vision of the afterlife
+b) He asserts again his religious doubt and scientific scepticism
+c) He repeats the Darwinian view of social life
+d) He affirms again his faith in universal brotherhood
+ANS: a
+EXP: The poem moves from grief and doubt over Hallam's death to trust in "one far-off divine event, / To which the whole creation moves". Option b describes the middle, with its "Nature, red in tooth and claw". Darwin's *Origin* (1859) came nine years after the poem, which weakens option c.
+
+N: 56
+U: 5
+L: p2-05-05
+T: Pragmatics
+Q: What do we call the system of social rules that a speaker knows about language and uses?
+a) Grammar
+b) Morphology
+c) Orthography
+d) Pragmatics
+ANS: d
+EXP: Pragmatics studies how meaning depends on context and on the people speaking, as in politeness or a hint. Grammar and morphology deal with the form of sentences and words, and orthography with spelling. The word "social" is the clue.
+
+N: 57
+U: 9
+L: p2-09-12
+T: Crosby, ecological imperialism
+Q: Who coined the term "ecological imperialism"?
+a) Vandana Shiva
+b) Lawrence Buell
+c) Paulo Freire
+d) Alfred Crosby
+ANS: d
+EXP: Alfred W. Crosby's *Ecological Imperialism* (1986) shows how European plants, animals and diseases helped to conquer the Americas and Australia. Shiva is linked with *Staying Alive* and ecofeminism, Buell with *The Environmental Imagination*, and Freire with *Pedagogy of the Oppressed*.
+
+N: 58
+U: 3
+L: p2-03-01
+T: Defoe, protagonists
+Q: Most of Defoe's protagonists have no family. Which one has a family but leaves it at an early age?
+a) Moll Flanders
+b) Colonel Jacque
+c) Robinson Crusoe
+d) Captain Singleton
+ANS: c
+EXP: Crusoe runs off to sea against the advice of his father, who praises the quiet "middle station" of life, and he later calls this his original sin. Moll is born in Newgate prison, Singleton is stolen as a small child, and Jacque grows up without knowing his parents.
+
+N: 59
+U: 3
+L: p2-03-08
+T: Greene, settings
+Q: Match the novels by Graham Greene with their settings.
+| I. *The Power and the Glory* | 1. Vietnam |
+| II. *The Quiet American* | 2. Haiti |
+| III. *The Honorary Consul* | 3. Paraguay |
+| IV. *The Comedians* | 4. Mexico |
+a) I-4, II-1, III-3, IV-2
+b) I-1, II-2, III-3, IV-4
+c) I-4, II-3, III-2, IV-1
+d) I-3, II-4, III-1, IV-2
+ANS: a
+EXP: *The Quiet American* and Vietnam is the surest pair, and II-1 stands only in option a. The whisky priest is hunted in Mexico, and *The Comedians* shows Haiti under Duvalier. *The Honorary Consul* takes place in an Argentine town on the border with Paraguay, and its rebels are Paraguayan.
+
+N: 60
+U: 2
+L: p2-02-14
+T: Kolatkar, Jejuri
+Q: Which work says that every other stone is "god or his cousin"?
+a) Jayanta Mahapatra's "Konarak"
+b) Arun Kolatkar's *Jejuri*
+c) P. Lal's "Being Very Simple, God"
+d) R. Parthasarathy's "Under Another Sky"
+ANS: b
+EXP: *Jejuri* (1976) is a sequence about a trip to the temple town of Khandoba in Maharashtra, where it is hard to tell god from stone. The dry, joking tone is Kolatkar's. Mahapatra also writes of temples, but in a grave and inward voice.
+
+N: 61
+U: 3
+L: p2-03-06
+T: Forster, A Passage to India
+Q: With which of these are major symbols of E. M. Forster's *A Passage to India* linked?
+I. Mountains
+II. Tigers
+III. Echoes
+IV. Clouds
+a) I and II
+b) I, II and IV
+c) I and III
+d) II and IV
+ANS: c
+EXP: The Marabar Hills hold the caves, and in the caves every sound comes back as the same dull echo, "boum", which breaks Mrs Moore's faith. Echo is the best-known symbol of the book, and only option c has III.
+
+N: 62
+U: 3
+L: p2-03-15
+T: Dostoevsky, Crime and Punishment
+Q: Which features are present in Dostoevsky's *Crime and Punishment*?
+I. Nihilism
+II. Utilitarianism
+III. Rationalism
+IV. Christian symbolism
+a) I and II
+b) I and IV
+c) III and IV
+d) I and III
+ANS: b
+EXP: Raskolnikov's rejection of common morality is the nihilist side, and Sonya, her cross and the raising of Lazarus give the Christian side that saves him. Check: utilitarian and rationalist ideas are in the novel too, since Raskolnikov reasons that one death can help many, so all four fit and the question is weak.

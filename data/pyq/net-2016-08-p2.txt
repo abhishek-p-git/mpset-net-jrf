@@ -1,0 +1,627 @@
+# id: net-2016-08-p2
+# title: UGC NET English, August 2016, Srinagar, Paper 2
+# exam: UGC NET
+# cycle: August 2016, Srinagar
+# short: Aug 2016 P2
+# paper: 2
+# held: 28 August 2016, Srinagar
+# sort: 2016.08
+# key: EnglishFolio's answers, checked against sources it cites; the page says CBSE's key for this sitting survives only as a coaching site's copy, not as an official file
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/august-2016-srinagar-paper-2/
+# complete: yes
+
+N: 1
+U: 3
+L: p2-03-01
+T: Bunyan, The Pilgrim's Progress
+Q: What happens to Ignorance in Bunyan's *The Pilgrim's Progress*?
+a) He drowns in the River of Death
+b) He enters the Celestial City
+c) He finds the Truth
+d) He discovers the way to Hell
+ANS: d
+EXP: Ignorance crosses the river easily in Vain-hope's ferry boat, but he has no certificate at the gate and is thrown through a door in the side of a hill. Bunyan ends by saying that there is a way to Hell even from the gates of Heaven.
+
+N: 2
+U: 3
+L: p2-03-05
+T: Hardy, Tess of the d'Urbervilles
+Q: In which work is God called "the President of the Immortals"?
+a) *Paradise Lost*
+b) *Waiting for Godot*
+c) *Tess of the d'Urbervilles*
+d) *The White Devil*
+ANS: c
+EXP: After Tess is hanged, Hardy writes that the President of the Immortals "had ended his sport with Tess". He takes the phrase from Aeschylus, and the bitter tone fits neither Milton's God nor Beckett's absent one.
+
+N: 3
+U: 2
+L: p2-02-09
+T: Romantic poets and characters
+Q: Match each character with the poet who created or used the figure.
+| I. Madeline | A. Blake |
+| II. Prometheus | B. Byron |
+| III. Urizen | C. Shelley |
+| IV. Childe Harold | D. Keats |
+a) I-B, II-C, III-A, IV-D
+b) I-C, II-D, III-A, IV-B
+c) I-D, II-C, III-A, IV-B
+d) I-C, II-D, III-B, IV-A
+ANS: c
+EXP: Childe Harold is Byron's and Urizen belongs to Blake's private myth, which leaves options b and c. Madeline is the heroine of Keats's "The Eve of St. Agnes", so c is right, and Shelley wrote *Prometheus Unbound*.
+
+N: 4
+U: 2
+L: p2-02-16
+T: Figures of speech, synaesthesia
+Q: The phrase "loud colour" is an example of which figure?
+a) Synecdoche
+b) Synaesthesia
+c) Redundancy
+d) Paraleipsis
+ANS: b
+EXP: Synaesthesia mixes the senses: "loud" belongs to hearing and "colour" to sight. Synecdoche looks similar on the page but means using a part for the whole, such as "hands" for workers.
+
+N: 5
+U: 1
+L: p2-01-03
+T: Marlowe, Doctor Faustus
+Q: Which Marlowe play carries the warning not "to practise more than heavenly power permits"?
+a) *The Jew of Malta*
+b) *Edward the Second*
+c) *Doctor Faustus*
+d) *Tamburlaine the Great*
+ANS: c
+EXP: These are the closing words of the final Chorus, which tells the audience to take the fall of Faustus as a lesson. "Practise" here means to work magic, and only Faustus is a magician.
+
+N: 6
+U: 3
+L: p2-03-08
+T: Graham Greene, settings
+Q: Match each Graham Greene novel with its setting.
+| I. *The Ministry of Fear* | A. Vienna |
+| II. *The Third Man* | B. Mexico |
+| III. *The Power and the Glory* | C. Vietnam |
+| IV. *The Quiet American* | D. London |
+a) I-D, II-A, III-B, IV-C
+b) I-B, II-A, III-C, IV-D
+c) I-D, II-B, III-A, IV-C
+d) I-C, II-D, III-B, IV-A
+ANS: a
+EXP: *The Ministry of Fear* takes place in London during the Blitz and *The Third Man* in occupied Vienna after the war. The whisky priest of *The Power and the Glory* is hunted in Mexico, and Fowler and Pyle meet in Vietnam.
+
+N: 7
+U: 3
+L: p2-03-16
+T: Joyce, Dubliners
+Q: What is the title of the book of short stories that James Joyce published in 1914?
+a) *Dubliners*
+b) *Londoners*
+c) *New Yorkers*
+d) *Berliners*
+ANS: a
+EXP: *Dubliners* has fifteen stories, from "The Sisters" to "The Dead". Joyce said he wanted to write a chapter of the moral history of his country, with Dublin as the centre of its paralysis.
+
+N: 8
+U: 3
+L: p2-03-15
+T: Patrick White, Voss
+Q: Patrick White's *Voss* is based on the story of an explorer. Which nationality was he?
+a) Flemish
+b) Australian
+c) German
+d) Spanish
+ANS: c
+EXP: The model is Ludwig Leichhardt, a Prussian explorer who disappeared in 1848 while trying to cross Australia. "Australian" is the tempting choice because the novel is set there, but Johann Ulrich Voss is clearly a German outsider.
+
+N: 9
+U: 8
+L: p2-08-07
+T: T. S. Eliot, Tradition and the Individual Talent
+Q: In "Tradition and the Individual Talent", which comparison does Eliot use to describe how the poet's mind works?
+a) Natural selection
+b) A chemical reaction
+c) A flowing river
+d) A cornucopia
+ANS: b
+EXP: The poet's mind is like a thread of platinum: it makes two gases combine into an acid and remains unchanged itself. The image supports his theory that poetry is impersonal.
+
+N: 10
+U: 1
+L: p2-01-10
+T: Friel, Translations
+Q: Who wrote a powerful play about the remapping of Irish places with new British names?
+a) J. M. Synge
+b) Seamus Heaney
+c) Brian Friel
+d) G. B. Shaw
+ANS: c
+EXP: Friel's *Translations* (1980) is set in Donegal in 1833, when army surveyors turn Gaelic place names into English ones. Heaney wrote poems about Irish place names, such as "Anahorish", but not this play.
+
+N: 11
+U: 2
+L: p2-02-11
+T: Modernism, art movements
+Q: Which of these terms does NOT name a movement in art or literature?
+a) Cubism
+b) Empiricism
+c) Expressionism
+d) Surrealism
+ANS: b
+EXP: Empiricism is a theory of knowledge, linked with Locke, Berkeley and Hume, which says that ideas come from experience. The other three are art movements of the early twentieth century.
+
+N: 12
+U: 2
+L: p2-02-08
+T: Coleridge, Kubla Khan
+Q: "Kubla Khan" is thought to have been written in 1797 but was published only in 1816. Who persuaded Coleridge to publish it?
+a) Wordsworth
+b) Byron
+c) Keats
+d) Wordsworth's sister
+ANS: b
+EXP: Coleridge's preface says the fragment was printed at the request of a famous poet, meaning Byron, who also helped with the publisher John Murray. The Wordsworths are tempting because of 1797, but the question is about 1816.
+
+N: 13
+U: 1
+L: p2-01-08
+T: Congreve, The Way of the World
+Q: In Restoration comedy names often show character. Which trait does the name Sir Wilfull Witwoud suggest?
+a) Woodenness
+b) Miserliness
+c) A wish to be thought witty
+d) Bad temper
+ANS: c
+EXP: "Witwoud" means "would be a wit". In the play the name fits his half-brother Anthony Witwoud even better, since Sir Wilfull himself is a blunt and good-hearted country squire.
+
+N: 14
+U: 4
+L: p2-04-05
+T: Newman, works
+Q: Which two of these books by John Henry Newman are novels?
+I. *The Grammar of Assent*
+II. *Apologia pro Vita Sua*
+III. *Loss and Gain*
+IV. *Callista*
+a) I and II
+b) II and III
+c) III and IV
+d) I and IV
+ANS: c
+EXP: *Loss and Gain* (1848) is about an Oxford student who becomes a Catholic, and *Callista* (1855) is set among early Christians in Africa. The *Apologia* tells a life story, but it is Newman's own spiritual autobiography.
+
+N: 15
+U: 2
+L: p2-02-16
+T: Figures of speech, personification
+Q: In a translation of *Beowulf*, a frost-covered wood "waits and keeps watch" above a lake. Which device is this?
+a) Personification
+b) Pathetic fallacy
+c) Metaphor
+d) Litotes
+ANS: a
+EXP: The wood is given the human acts of waiting and watching, and that is personification. Pathetic fallacy is close, but it means nature sharing or reflecting human feelings, and no feeling is named here.
+
+N: 16
+U: 1
+L: p2-01-09
+T: Shaw, Back to Methuselah
+Q: Which play by Bernard Shaw attacks Darwinism?
+a) *You Never Can Tell*
+b) *Man and Superman*
+c) *Saint Joan*
+d) *Back to Methuselah*
+ANS: d
+EXP: In this cycle of five plays (1921) and its long preface, Shaw sets "Creative Evolution", driven by will, against Darwin's blind natural selection. *Man and Superman* also deals with the Life Force and is the option to weigh, but the direct attack is in the later work.
+
+N: 17
+U: 1
+L: p2-01-05
+T: Shakespeare, King Lear
+Q: In *King Lear*, to which woman has Edmund sworn his love?
+a) Cordelia
+b) Goneril
+c) Regan
+d) Both Goneril and Regan
+ANS: d
+EXP: In Act V Edmund says "To both these sisters have I sworn my love" and wonders which to take. The rivalry ends when Goneril poisons Regan and kills herself.
+
+N: 18
+U: 2
+L: p2-02-16
+T: Metre, spondee
+Q: The line "Break, break, break" is an example of which foot?
+a) Spondee
+b) Trochee
+c) Iambus
+d) Pyrrhic
+ANS: a
+EXP: A spondee is made of stressed syllables only, and every word in this line of Tennyson's is stressed. An iambus or a trochee needs one unstressed syllable, and a pyrrhic has no stress at all.
+
+N: 19
+U: 1
+L: p2-01-07
+T: Jonson, masques
+Q: What kind of work is Ben Jonson's *Pleasure Reconciled to Virtue*?
+a) Domestic tragedy
+b) Masque
+c) Villanelle
+d) Closet drama
+ANS: b
+EXP: It was danced at the court of James I in 1618, with Prince Charles among the masquers, and its figure of Comus looks ahead to Milton's masque. A closet drama is written to be read, while a masque is all about performance.
+
+N: 20
+U: 2
+L: p2-02-16
+T: Sonnet, Shakespearean
+Q: What is the rhyme scheme of the Shakespearean sonnet?
+a) abcb cbca bcbc dd
+b) abba abbc decd ee
+c) abab cdcd efef gg
+d) aa bb cc dd aa bb dd
+ANS: c
+EXP: The form has three quatrains, each with its own pair of rhymes, and a closing couplet, which makes seven rhymes in all. An opening of abba points to the Petrarchan sonnet.
+
+N: 21
+U: 4
+L: p2-04-01
+T: More, Utopia
+Q: What religion do the people of More's *Utopia* follow?
+a) Belief in one infinite power, along with worship of the sun, moon and planets
+b) Islam
+c) Judaism
+d) Buddhism
+ANS: a
+EXP: Hythloday reports several beliefs living side by side: some worship the sun, the moon or a planet, and most believe in one unknown, infinite being. Utopia is known for this tolerance, so a single named religion cannot be right.
+
+N: 22
+U: 2
+L: p2-02-08
+T: Wordsworth, The Prelude
+Q: In Book V of *The Prelude*, there is a dream of an Arab in the desert. Which great work had been read just before it?
+a) Cervantes's *Don Quixote*
+b) Coleridge's "The Rime of the Ancient Mariner"
+c) Euclid's *Elements*
+d) Shakespeare's *The Tempest*
+ANS: a
+EXP: The dreamer falls asleep by the sea over *Don Quixote*, and the Arab he sees is half that knight. Euclid is the trap: the *Elements* appears inside the dream, as the stone the Arab carries.
+
+N: 23
+U: 3
+L: p2-03-03
+T: Dickens, Bleak House
+Q: In which Dickens novel does Lady Dedlock appear?
+a) *Bleak House*
+b) *Great Expectations*
+c) *David Copperfield*
+d) *Hard Times*
+ANS: a
+EXP: Lady Dedlock hides the secret that Esther Summerson is her daughter, and the lawyer Tulkinghorn hunts it out. Her name suggests the deadlock of the Chancery case that runs through the book.
+
+N: 24
+U: 2
+L: p2-02-09
+T: Keats, Isabella
+Q: Which Keats poem was first meant for a collection of verse tales based on stories by Boccaccio?
+a) *The Eve of St. Agnes*
+b) *Lamia*
+c) *Isabella*
+d) *Hyperion*
+ANS: c
+EXP: Keats and his friend J. H. Reynolds planned the book together, and *Isabella; or, the Pot of Basil* retells a tale from the *Decameron*. *Lamia* also retells a story, but Keats found that one in Burton's *The Anatomy of Melancholy*.
+
+N: 25
+U: 3
+L: p2-03-06
+T: Conrad, Heart of Darkness
+Q: Where does Conrad's *Heart of Darkness* begin?
+a) The Congo
+b) The Thames
+c) Belgium
+d) The Atlantic
+ANS: b
+EXP: The friends sit on the yawl *Nellie* in the Thames estuary, waiting for the tide, while Marlow talks. The setting matters, because Marlow starts by saying that London too was once "one of the dark places of the earth".
+
+N: 26
+U: 3
+L: p2-04-03
+T: Swift, Gulliver's Travels
+Q: Which idea in *Gulliver's Travels* does NOT come from the Academy of Lagado?
+a) A machine that produces sentences at random
+b) Giving up speech and carrying the things one wants to talk about
+c) Shortening words by leaving out verbs
+d) A digestible dictionary on a wafer
+ANS: d
+EXP: The Academy does use wafers, but what the students swallow is a mathematical proposition, not a dictionary. The other three are real projects of the professors in Part III, where Swift laughs at useless science.
+
+N: 27
+U: 3
+L: p2-03-10
+T: Hawthorne, short stories
+Q: Which of these stories was NOT written by Nathaniel Hawthorne?
+a) "The Minister's Black Veil"
+b) "Young Goodman Brown"
+c) "The Purloined Letter"
+d) "My Kinsman, Major Molineux"
+ANS: c
+EXP: "The Purloined Letter" (1844) is by Edgar Allan Poe and is the third of his tales about the detective Dupin. The other three share Hawthorne's interest in old New England and hidden guilt.
+
+N: 28
+U: 8
+L: p2-08-04
+T: Johnson, Preface to Shakespeare
+Q: Which quality of Shakespeare's characters does Johnson admire in his *Preface*?
+a) They represent particular times and places
+b) They show humours or the odd habits of professions
+c) They act from the general passions and principles of human nature
+d) They are portraits of real individuals
+ANS: c
+EXP: Johnson says that "nothing can please many, and please long, but just representations of general nature", and that a Shakespeare character is commonly a species. Options a, b and d all describe the particular, which Johnson sets against the general.
+
+N: 29
+U: 9
+L: p2-09-03
+T: Foucault, sexuality
+Q: According to Foucault, discourses on sexuality include all of these EXCEPT which one?
+a) Medicine
+b) Anthropology
+c) Psychology
+d) Criminology
+ANS: b
+EXP: In *The History of Sexuality*, volume 1, Foucault shows talk about sex growing in medicine, in the sciences of the mind and in criminal justice. All three judge people as healthy or sick, lawful or criminal, and anthropology is not on his list.
+
+N: 30
+U: 2
+L: p2-02-16
+T: Pope, The Rape of the Lock
+Q: Which figure is used in "And all Arabia breathes from yonder box", from *The Rape of the Lock*?
+a) Periphrasis
+b) Innuendo
+c) Metonymy
+d) Chiasmus
+ANS: c
+EXP: The place, Arabia, stands for the perfumes that come from it, and naming a thing by something linked with it is metonymy. Periphrasis, a roundabout phrase, is common in Pope, but here one word simply replaces another.
+
+N: 31
+U: 4
+L: p2-04-01
+T: Burton, The Anatomy of Melancholy
+Q: Who speaks to the reader in the preface to Burton's *The Anatomy of Melancholy*?
+a) Zelotopia
+b) Democritus Junior
+c) Democritus
+d) Solitudo
+ANS: b
+EXP: Burton takes the mask of Democritus Junior, heir of the Greek "laughing philosopher" who mocked human folly. Option c is the ancient thinker himself, so the word "Junior" is what matters.
+
+N: 32
+U: 2
+L: p2-02-07
+T: Gray, Elegy
+Q: Which is the best paraphrase of Gray's line "The paths of glory lead but to the grave"?
+a) Those who look for glory often die in the attempt
+b) Everyone dies, even the famous and glorious
+c) Looking for glory is useless
+d) Looking for glory is dangerous
+ANS: b
+EXP: The stanza names birth, power, beauty and wealth and says that all "await alike th' inevitable hour", so the point is that death treats everyone equally. Options a and d turn the line into a warning about risk, which Gray does not give.
+
+N: 33
+U: 3
+L: p2-03-01
+T: Defoe, Robinson Crusoe
+Q: Which novel is Joyce said to have called "the English Ulysses"?
+a) *Robinson Crusoe*
+b) *Clarissa*
+c) *Vanity Fair*
+d) *Great Expectations*
+ANS: a
+EXP: Crusoe, like Ulysses, is a shipwrecked traveller who lives by his wits and comes home after many years. Joyce admired Defoe and lectured on him in Trieste in 1912. The source page could not find the exact phrase in Joyce's own writings.
+
+N: 34
+U: 2
+L: p2-02-01
+T: Chaucer, General Prologue
+Q: Which narrative point of view opens Chaucer's "General Prologue"?
+a) First person, "I"
+b) Omniscient
+c) Third person
+d) Free indirect discourse
+ANS: a
+EXP: The pilgrim Chaucer tells how he was staying at the Tabard in Southwark when the company arrived. He often seems to know too much about the pilgrims, which makes option b tempting, but he speaks as one of the group.
+
+N: 35
+U: 3
+L: p2-03-04
+T: Charlotte Bronte, Emma fragment
+Q: Who wrote the unfinished fragment *Emma* that was printed in the *Cornhill Magazine*?
+a) Elizabeth Gaskell
+b) Charlotte Bronte
+c) Emily Bronte
+d) George Eliot
+ANS: b
+EXP: Thackeray, editor of the *Cornhill*, printed it in 1860, five years after Charlotte's death, with his own short tribute. Do not confuse it with Jane Austen's finished novel of 1815. Gaskell wrote Charlotte's biography.
+
+N: 36
+U: 8
+L: p2-08-07
+T: Leavis, The Great Tradition
+Q: What is the chief standard of judgement in F. R. Leavis's *The Great Tradition*?
+a) Moral purpose
+b) Sublime subject matter
+c) The reader's response
+d) Truth to life
+ANS: a
+EXP: Leavis values novelists for their moral seriousness and their "reverent openness before life", and so picks Austen, George Eliot, James and Conrad. Truth to life sounds close, but plain realism is not enough for him.
+
+N: 37
+U: 3
+L: p2-03-14
+T: Rhys, Wide Sargasso Sea
+Q: In Jean Rhys's *Wide Sargasso Sea*, what is the name of Rochester's Creole wife-to-be?
+a) Bertha
+b) Martha
+c) Jane
+d) Barbara
+ANS: a
+EXP: Bertha is the name of the "madwoman in the attic" in *Jane Eyre*, and the other names do not fit Rochester's first wife. Check: in Rhys's novel she is Antoinette Cosway before the marriage, and Bertha is a name her husband gives her later, so the question is faulty.
+
+N: 38
+U: 2
+L: p2-02-11
+T: T. S. Eliot, The Waste Land
+Q: Which nursery rhyme is heard at the end of *The Waste Land*?
+a) "Ring-a-Ring o' Roses"
+b) "London Bridge Is Falling Down"
+c) "Humpty Dumpty"
+d) "Jack and Jill"
+ANS: b
+EXP: The line comes among the broken quotations that close Part V, "What the Thunder Said", and recalls the crowd that flowed over London Bridge in Part I. Eliot uses a changed nursery rhyme in "The Hollow Men" as well, but that is "Here we go round the mulberry bush".
+
+N: 39
+U: 3
+L: p2-03-14
+T: Adichie, Purple Hibiscus
+Q: Who wrote *Purple Hibiscus*?
+a) Cyprian Ekwensi
+b) Chimamanda Ngozi Adichie
+c) Sefi Atta
+d) Chukwuemeka Ike
+ANS: b
+EXP: It is Adichie's first novel (2003), told by fifteen-year-old Kambili, whose father is a harsh Catholic. Its opening words, "Things started to fall apart", salute Achebe.
+
+N: 40
+U: 9
+L: p2-09-02
+T: Derrida, life
+Q: In which country was Jacques Derrida born?
+a) France
+b) South Africa
+c) Algeria
+d) Belgium
+ANS: c
+EXP: Derrida was born in 1930 to a Jewish family at El Biar, near Algiers, when Algeria was under French rule. He moved to France only as a student. Belgium is the birthplace of Paul de Man.
+
+N: 41
+U: 1
+L: p2-01-10
+T: Wesker, trilogy
+Q: Which play is NOT part of Arnold Wesker's trilogy?
+a) *I'm Talking about Jerusalem*
+b) *Chips with Everything*
+c) *Roots*
+d) *Chicken Soup with Barley*
+ANS: b
+EXP: *Chips with Everything* (1962) is a separate play about class among air force recruits. The trilogy follows the Kahn family and Ronnie's circle, in the order *Chicken Soup with Barley*, *Roots*, *I'm Talking about Jerusalem*.
+
+N: 42
+U: 1
+L: p2-01-08
+T: Sheridan, The School for Scandal
+Q: In which play does a spendthrift auction the portraits of his ancestors?
+a) *The Taming of the Shrew*
+b) *The School for Scandal*
+c) *Strife*
+d) *The Philanderer*
+ANS: b
+EXP: Charles Surface sells the family pictures to his uncle Sir Oliver, who is in disguise, but refuses to part with Sir Oliver's own portrait. That one refusal wins him his uncle's fortune.
+
+N: 43
+U: 3
+L: p2-03-06
+T: Kipling, works
+Q: Which of these was NOT written by Rudyard Kipling?
+a) *Just So Stories*
+b) *Puck of Pook's Hill*
+c) *The Secret Garden*
+d) *Rewards and Fairies*
+ANS: c
+EXP: *The Secret Garden* (1911) is by Frances Hodgson Burnett. Its heroine Mary Lennox comes from India, which may suggest Kipling. *Rewards and Fairies* is his sequel to *Puck of Pook's Hill*.
+
+N: 44
+U: 2
+L: p2-02-02
+T: Spenser, The Faerie Queene
+Q: In *The Faerie Queene*, what reward does the Redcrosse Knight win for killing the Dragon?
+a) The Dragon's hoard of treasure
+b) The satisfaction of a good quest
+c) Eternal salvation
+d) Una's hand and her parents' kingdom
+ANS: d
+EXP: In Canto 12 Una's father betroths the knight to her and names him heir. Redcrosse must first go back to serve the Faerie Queene for six years. Salvation is the allegorical meaning, but the story itself gives him a bride and a kingdom.
+
+N: 45
+U: 3
+L: p2-03-15
+T: Hanif, A Case of Exploding Mangoes
+Q: Which novel centres on the death of General Zia ul-Haq?
+a) *The Kite Runner*
+b) *A Case of Exploding Mangoes*
+c) *Shame*
+d) *Kartography*
+ANS: b
+EXP: Mohammed Hanif's satire (2008) plays with theories about the plane crash that killed Zia in 1988. Rushdie's *Shame* also has a figure based on Zia, Raza Hyder, but it came out in 1983, when Zia was alive.
+
+N: 46
+U: 3
+L: p2-03-04
+T: Lewis Carroll, pen name
+Q: "Lewis Carroll" is the pen name of which writer?
+a) E. L. Woodward
+b) Charles Lutwidge Dodgson
+c) Michael Brock
+d) W. E. Houghton
+ANS: b
+EXP: Dodgson taught mathematics at Christ Church, Oxford, and made the pen name by turning his first two names into Latin and reversing them. The other three are modern scholars who wrote about nineteenth-century Britain.
+
+N: 47
+U: 2
+L: p2-02-13
+T: Lowell, Life Studies
+Q: Which book of poems began confessional poetry in America?
+a) *Live or Die*
+b) *Words for the Wind*
+c) *Life Studies*
+d) *Ariel*
+ANS: c
+EXP: The word "confessional" was first applied to this kind of verse by M. L. Rosenthal in a review of Robert Lowell's *Life Studies* (1959). Plath's *Ariel* (1965) and Sexton's *Live or Die* (1966) belong to the same movement but came later.
+
+N: 48
+U: 2
+L: p2-02-07
+T: Blake, The Marriage of Heaven and Hell
+Q: What is *The Marriage of Heaven and Hell*?
+a) A novel by Nathaniel Hawthorne
+b) A play by Mrs Radcliffe
+c) A poem by William Blake
+d) A sermon by Laurence Sterne
+ANS: c
+EXP: Blake etched the book in the early 1790s, mixing verse, prose visions and the "Proverbs of Hell". Its key idea is "Without Contraries is no progression", and it says that Milton was of the Devil's party without knowing it.
+
+N: 49
+U: 2
+L: p2-02-05
+T: Milton, Paradise Lost
+Q: In the invocation that opens Book III of *Paradise Lost*, Milton asks for divine help. Which disability does he speak of?
+a) Lameness
+b) Deafness
+c) Prolixity
+d) Blindness
+ANS: d
+EXP: Book III begins "Hail holy Light", and the poet, blind since about 1652, asks that the light shine inward so that he may "see and tell / Of things invisible to mortal sight". Prolixity means wordiness and is not a disability.
+
+N: 50
+U: 2
+L: p2-02-12
+T: British and Irish poets, collections
+Q: Match each poet with his collection.
+| I. Philip Larkin | A. *Lupercal* |
+| II. Geoffrey Hill | B. *Door into the Dark* |
+| III. Ted Hughes | C. *The Less Deceived* |
+| IV. Seamus Heaney | D. *For the Unfallen* |
+a) I-C, II-D, III-B, IV-A
+b) I-C, II-B, III-D, IV-A
+c) I-C, II-D, III-A, IV-B
+d) I-D, II-C, III-B, IV-A
+ANS: c
+EXP: *Lupercal* (1960) is Hughes's second book, and only option c gives it to him. *The Less Deceived* (1955) is Larkin's, *For the Unfallen* (1959) is Hill's first book, and *Door into the Dark* (1969) is Heaney's second.

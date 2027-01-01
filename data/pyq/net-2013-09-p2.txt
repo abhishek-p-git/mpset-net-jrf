@@ -1,0 +1,643 @@
+# id: net-2013-09-p2
+# title: UGC NET English, September 2013, Paper 2
+# exam: UGC NET
+# cycle: September 2013
+# short: Sep 2013 P2
+# paper: 2
+# held: 8 September 2013 (the June 2013 paper, conducted again)
+# sort: 2013.09
+# key: UGC's final answer key dated 8 September 2013, as given on the source page
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/september-2013-paper-2/
+# complete: yes
+
+N: 1
+U: 2
+L: p2-02-09
+T: Shelley, Alastor
+Q: Which poem by Shelley uses the motif of a voyage?
+a) *Adonais*
+b) *The Revolt of Islam*
+c) "Ode to the West Wind"
+d) *Alastor*
+ANS: d
+EXP: In *Alastor, or The Spirit of Solitude* (1816) a young poet travels through strange lands and then by boat down a river to his lonely death, searching for the woman of his dream. *Adonais* is an elegy for Keats and the ode is a prayer to the wind.
+
+N: 2
+U: 2
+L: p2-02-02
+T: Sidney, Astrophil and Stella
+Q: What does the last sonnet (number 108) of Sidney's *Astrophil and Stella* do?
+a) It brings no resolution
+b) It ends in joy
+c) It brings a definite resolution
+d) It promises another sonnet sequence
+ANS: a
+EXP: The sequence stops with Astrophil still caught between sorrow and joy: Stella is his joy in grief and his grief in joy. Nothing is settled, which suits a hopeless love. Spenser's *Amoretti* differs, because it leads to marriage in the *Epithalamion*.
+
+N: 3
+U: 4
+L: p2-04-02
+T: Milton, Areopagitica
+Q: Which English writer opposed the Licensing Act (the Licensing Order of Parliament) of 1643?
+a) John Milton
+b) Thomas Browne
+c) Andrew Marvell
+d) Abraham Cowley
+ANS: a
+EXP: Milton's *Areopagitica* (1644) asks Parliament to let books be printed without permission in advance. It is written as a speech, and it is famous for the line that killing a good book is almost like killing a man. Marvell was his friend, but he did not write against the order.
+
+N: 4
+U: 4
+L: p2-04-03
+T: Addison, The Spectator
+Q: Which writer claimed that none of his published papers was written without "a spirit of benevolence" and "a love of mankind"?
+a) Pope
+b) Dryden
+c) Swift
+d) Addison
+ANS: d
+EXP: "Paper" is the clue: it means a number of a periodical such as *The Spectator*, which Addison wrote with Steele. His satire corrects manners gently and avoids naming people. Swift said that he hated mankind and loved only individuals, and Pope attacked people by name.
+
+N: 5
+U: 3
+L: p2-03-05
+T: Hardy, Tess of the d'Urbervilles
+Q: Which heroine writes a letter of confession that slips under a carpet and is found again at the time of the wedding?
+a) Bathsheba
+b) Lucetta
+c) Sue
+d) Tess
+ANS: d
+EXP: Tess pushes the letter about her past under Angel's door, but it goes under the carpet and he never reads it. It is one of Hardy's cruel accidents of fate. Lucetta also has trouble with letters, in *The Mayor of Casterbridge*, but those are old love letters read aloud by others.
+
+N: 6
+U: 2
+L: p2-02-16
+T: Transferred epithet
+Q: "In an age of pressurized happiness, we sometimes grow insensitive to subtle joys." What figure of speech do the italicised words show? (Our copy of the paper has lost the italics; "pressurized happiness" seems to be meant.)
+a) A transferred epithet
+b) A simile
+c) A metaphor
+d) Hyperbaton
+ANS: a
+EXP: In a transferred epithet an adjective is moved from the word it really belongs to. It is the age, or its people, that is under pressure, not the happiness. Gray's ploughman who plods his "weary way" is the standard example, while hyperbaton is a change in normal word order.
+
+N: 7
+U: 3
+L: p2-03-08
+T: Greene, Brighton Rock
+Q: In Graham Greene's *Brighton Rock*, Hale is murdered with "brighton rock". What is it?
+a) A kind of sugar-candy
+b) A form of grenade
+c) A baton
+d) A kind of rock
+ANS: a
+EXP: Brighton rock is a hard stick of sweet sold at the seaside, with the name of the town running all the way through it. Ida uses it in the novel (1938) as an image of human nature, which never changes wherever you bite. Option d takes the word "rock" literally.
+
+N: 8
+U: 2
+L: p2-02-12
+T: The Auden generation
+Q: Which of these poets does NOT belong to the "Auden Generation"?
+a) Stephen Spender
+b) Alun Lewis
+c) Cecil Day Lewis
+d) Louis MacNeice
+ANS: b
+EXP: Roy Campbell mocked the group of the 1930s as "MacSpaunday": MacNeice, Spender, Auden and Day Lewis. Alun Lewis was a Welsh poet of the Second World War, who died in Burma in 1944. The shared surname Lewis is the trap.
+
+N: 9
+U: 3
+L: p2-03-08
+T: Golding, Lord of the Flies
+Q: In *Lord of the Flies*, who understands that the "beast" is really the evil inside the boys themselves?
+a) Jack
+b) Simon
+c) Roger
+d) Ralph
+ANS: b
+EXP: Simon suggests that the beast may be "only us", and hears the same from the pig's head, the Lord of the Flies. He is killed when he comes to tell the others the truth. Ralph sees it only at the end, when he weeps for the darkness of man's heart.
+
+N: 10
+U: 4
+L: p2-04-06
+T: Anti-Victorian writing
+Q: Which texts show the anti-Victorian feeling of the early twentieth century?
+I. *Eminent Victorians*
+II. *Jungle Book*
+III. *Philistine Victorians*
+IV. *The Way of All Flesh*
+a) II and IV
+b) I and IV
+c) III and IV
+d) II and III
+ANS: b
+EXP: Strachey's *Eminent Victorians* (1918) mocks four Victorian heroes, and Samuel Butler's *The Way of All Flesh* (published 1903) attacks the Victorian family and Church. Kipling's *Jungle Book* dates from 1894 and has no such aim. Item III is not a known book and looks invented.
+
+N: 11
+U: 1
+L: p2-01-10
+T: Theatre censorship, 1968
+Q: What allowed mainstream British theatre to show controversial work without fear of censorship?
+a) The end of the Lord Chamberlain's power over plays in 1968
+b) Illegal performances of plays by Howard Brenton and Edward Bond
+c) The collapse of the liberal humanist consensus in the late 1960s
+d) A joint appeal to the Queen by London dramatists
+ANS: a
+EXP: Under an Act of 1737 every new play had to be passed by the Lord Chamberlain, until the Theatres Act of 1968 ended this. Edward Bond's *Saved* (1965) helped to bring the change about, which makes b tempting, but it was the law that gave the freedom.
+
+N: 12
+U: 2
+L: p2-02-01
+T: Chaucer, The Wife of Bath
+Q: What does the Wife of Bath's philosophy of marriage show about her?
+a) She is a strong person who is keenly aware of her own rights
+b) She tends to say one thing and do the opposite
+c) She cares only for pleasure, not for right and wrong
+d) She trusts thought too much instead of feeling
+ANS: a
+EXP: She argues from her own experience and from the Bible that a wife may marry again and should have "maistrie", or control, in marriage. Her tale makes the same point: women most want sovereignty. Option c leaves out that she argues a case and defends it.
+
+N: 13
+U: 3
+L: p2-03-14
+T: Achebe, Things Fall Apart
+Q: In Chinua Achebe's *Things Fall Apart*, which character is killed in accordance with tribal custom?
+a) Okonkwo
+b) Obierika
+c) Ikemefuna
+d) Nwoye
+ANS: c
+EXP: Ikemefuna, a boy given to Umuofia to avoid a war, lives three years with Okonkwo until the Oracle orders his death. Okonkwo strikes him down himself so as not to seem weak. Okonkwo later hangs himself, which custom forbids, so option a is wrong.
+
+N: 14
+U: 2
+L: p2-02-16
+T: Diacope
+Q: "We will do it, I tell you; we will do it." What is this kind of repetition of a phrase called?
+a) Antiphrasis
+b) Diacope
+c) Aposiopesis
+d) Enumeratio
+ANS: b
+EXP: Diacope repeats a word or phrase with a few words in between, here "I tell you". Aposiopesis is breaking off in the middle of a sentence, and antiphrasis is using a word in the opposite of its real sense.
+
+N: 15
+U: 2
+L: p2-02-13
+T: Confessional poets
+Q: Which poet is the odd one out?
+a) Wallace Stevens
+b) Robert Lowell
+c) Sylvia Plath
+d) Anne Sexton
+ANS: a
+EXP: Lowell, Plath and Sexton are the best-known confessional poets; Plath and Sexton both sat in on Lowell's class in Boston. Stevens was an older modernist who wrote about imagination and reality and kept his private life out of his poems.
+
+N: 16
+U: 1
+L: p2-01-06
+T: Shakespeare, The Tempest
+Q: Which character in Shakespeare's *The Tempest* is linked with Earth?
+a) Ferdinand
+b) Ariel
+c) Caliban
+d) Prospero
+ANS: c
+EXP: Prospero calls him "Thou earth, thou!", and Caliban carries logs and digs for food with his nails. Ariel, his opposite, is a spirit of air and fire. The name Ariel sounds like "aerial", which helps you to remember the pair.
+
+N: 17
+U: 4
+L: p2-04-01
+T: Bacon, The Advancement of Learning
+Q: In *The Advancement of Learning* Bacon studies the main obstacles to learning. Which of these does he NOT name as an obstacle?
+a) Rhetoric
+b) Medieval scholasticism
+c) The inductive method
+d) Pseudo-sciences
+ANS: c
+EXP: Induction, moving from observed facts to general laws, is Bacon's own remedy. His three "diseases" of learning (1605) are fantastical, contentious and delicate learning, which match false science, scholastic quarrels and empty fine style.
+
+N: 18
+U: 3
+L: p2-03-02
+T: Austen, young men and university
+Q: Which young man in Jane Austen's novels is NOT sent to university?
+a) Tom Bertram
+b) John Thorpe
+c) James Morland
+d) Henry Tilney
+ANS: d
+EXP: The official key gives d, and it is hard to defend. The three names b, c and d are all from *Northanger Abbey*, where Thorpe and James Morland are friends at Oxford. Check: Henry Tilney says himself that he studied at Oxford, so the better answer is a, Tom Bertram of *Mansfield Park*.
+
+N: 19
+U: 3
+L: p2-03-03
+T: Dickens, Hard Times
+Q: Dickens made fun of utilitarian thinking in his portrait of
+a) Paul Dombey
+b) Thomas Gradgrind
+c) Philip Pirrip
+d) Harold Skimpole
+ANS: b
+EXP: Gradgrind in *Hard Times* (1854) wants nothing but Facts and brings up his children without imagination. Skimpole, in *Bleak House*, is the selfish man who pretends to be a child, and Philip Pirrip is the full name of Pip in *Great Expectations*.
+
+N: 20
+U: 1
+L: p2-01-10
+T: Theatre of the Absurd
+Q: Which dramatist is NOT covered by the term "Theatre of the Absurd"?
+a) Jean Genet
+b) Jean Giraudoux
+c) Samuel Beckett
+d) Eugène Ionesco
+ANS: b
+EXP: Martin Esslin's *The Theatre of the Absurd* (1961) gave chapters to Beckett, Adamov, Ionesco and Genet. Giraudoux belongs to an earlier, poetic French theatre, with plays such as *The Madwoman of Chaillot*; he died in 1944. The two Jeans are there to confuse you.
+
+N: 21
+U: 2
+L: p2-02-12
+T: Modern poems and their lines
+Q: Match the lines with the poems.
+| I. The line comparing the "squat pen" to a gun | 1. "Church Going" |
+| II. The line about "a serious house on serious earth" | 2. "Hawk Roosting" |
+| III. The line in which Time holds the speaker "green and dying" | 3. "Digging" |
+| IV. The line in which the speaker holds creation in his foot | 4. "Fern Hill" |
+a) I-4, II-1, III-2, IV-3
+b) I-2, II-3, III-4, IV-1
+c) I-1, II-2, III-3, IV-4
+d) I-3, II-1, III-4, IV-2
+ANS: d
+EXP: The poets are Heaney ("Digging"), Larkin ("Church Going"), Dylan Thomas ("Fern Hill") and Ted Hughes ("Hawk Roosting"). The pen belongs to "Digging", where Heaney decides to dig with it, and only option d has I-3.
+
+N: 22
+U: 2
+L: p2-02-16
+T: Onomatopoeia
+Q: What do we call the use of words whose sound imitates the thing they describe?
+a) Alliteration
+b) Onomatopoeia
+c) Oxymoron
+d) Enthymeme
+ANS: b
+EXP: *Buzz*, *hiss* and *murmur* are onomatopoeic, as in Tennyson's "murmuring of innumerable bees". Alliteration only repeats first consonants, whether or not they imitate anything. An enthymeme is an argument with one step left out.
+
+N: 23
+U: 4
+L: p2-04-03
+T: Johnson, works in order
+Q: Arrange these works by Samuel Johnson in the order in which they appeared.
+I. *The Dictionary of the English Language*
+II. *The History of Rasselas*
+III. *The Vanity of Human Wishes*
+IV. *Lives of the English Poets*
+a) III, I, II, IV
+b) I, II, III, IV
+c) IV, III, II, I
+d) II, III, I, IV
+ANS: a
+EXP: The dates are *Vanity* 1749, *Dictionary* 1755, *Rasselas* 1759 and *Lives* 1779-81. He was first a poet, then the dictionary maker, then a storyteller, and the *Lives* is his last great work. Only one option starts with III.
+
+N: 24
+U: 1
+L: p2-01-13
+T: Literary forms, order
+Q: Arrange these forms in the order in which they appeared.
+I. commedia dell'arte
+II. confessional poetry
+III. agitprop
+IV. picaresque novel
+a) IV, I, II, III
+b) I, IV, III, II
+c) II, IV, I, III
+d) I, III, IV, II
+ANS: b
+EXP: The two modern forms settle it: agitprop comes from Soviet Russia around 1920 and confessional poetry from America around 1959, so III must be before II at the end. Commedia dell'arte and the Spanish picaresque (*Lazarillo de Tormes*, 1554) both belong to the mid-sixteenth century.
+
+N: 25
+U: 2
+L: p2-02-13
+T: Frost, Mending Wall
+Q: Which poem by Robert Frost deals with relations between neighbours?
+a) "Birches"
+b) "Home Burial"
+c) "Mending Wall"
+d) "Stopping by Woods on a Snowy Evening"
+ANS: c
+EXP: In "Mending Wall" (1914) two farmers rebuild the wall between their lands each spring. One keeps repeating "Good fences make good neighbours" while the speaker doubts it. "Home Burial" is about a husband and wife after the death of their child.
+
+N: 26
+U: 3
+L: p2-03-15
+T: Australian writers and works
+Q: Match the Australian writers with their works.
+| I. Katharine Susannah Prichard | 1. *Barungin* |
+| II. Colin Johnson | 2. *My Place* |
+| III. Sally Morgan | 3. *Wild Cat Falling* |
+| IV. Jack Davis | 4. *Coonardoo* |
+a) I-3, II-2, III-1, IV-4
+b) I-4, II-3, III-2, IV-1
+c) I-2, II-1, III-4, IV-3
+d) I-1, II-4, III-3, IV-2
+ANS: b
+EXP: Sally Morgan's *My Place* (1987) is the best-known item, an autobiography about finding out that her family is Aboriginal, and only option b has III-2. Colin Johnson later wrote as Mudrooroo. *Coonardoo* (1929) is a novel about an Aboriginal woman, and *Barungin* is a play by Jack Davis.
+
+N: 27
+U: 4
+L: p2-04-05
+T: Mill, Utilitarianism
+Q: How does John Stuart Mill define "happiness"?
+a) Doing what one wants to do
+b) Leading a fulfilling life
+c) Pleasure and the absence of pain
+d) Virtuous activity
+ANS: c
+EXP: In *Utilitarianism* (1861) Mill says "By happiness is intended pleasure, and the absence of pain". He differs from Bentham in ranking pleasures by quality as well as quantity. Option d is closer to Aristotle, for whom happiness is activity in accordance with virtue.
+
+N: 28
+U: 2
+L: p2-02-04
+T: Marvell, To His Coy Mistress
+Q: Which theme do these lines stress?
+"Had we but world enough, and time,
+This coyness, lady, were no crime."
+"But at my back I always hear
+Time's winged chariot hurrying near"
+a) Love
+b) Love and transience
+c) Love and political passion
+d) Love and flattery
+ANS: b
+EXP: The first lines speak of love and the second of time running out, so the theme is love and transience, the *carpe diem* (seize the day) idea. Option a is true but leaves out half the quotation. The flattery comes in other lines of the poem.
+
+N: 29
+U: 1
+L: p2-01-08
+T: Restoration dramatists and plays
+Q: Match the Restoration dramatists with their plays.
+| I. George Etherege | 1. *The Country Wife* |
+| II. William Wycherley | 2. *The Man of Mode* |
+| III. John Vanbrugh | 3. *The Double Dealer* |
+| IV. William Congreve | 4. *The Provok'd Wife* |
+a) I-2, II-3, III-4, IV-1
+b) I-3, II-2, III-1, IV-4
+c) I-4, II-3, III-2, IV-1
+d) I-2, II-1, III-4, IV-3
+ANS: d
+EXP: *The Country Wife* (1675) is Wycherley's, and II-1 is only in option d. *The Man of Mode* (1676) has the rake Dorimant and the fop Sir Fopling Flutter. Two "wife" titles, by Wycherley and Vanbrugh, are easy to mix up.
+
+N: 30
+U: 3
+L: p2-03-15
+T: Diaspora writers and works
+Q: Match the writers of the diaspora with their works.
+| I. Uma Parameswaran | 1. *Drums of My Flesh* |
+| II. Bharati Mukherjee | 2. *Trishanku* |
+| III. Michael Ondaatje | 3. *Jasmine* |
+| IV. Cyril Dabydeen | 4. *Anil's Ghost* |
+a) I-1, II-3, III-2, IV-4
+b) I-3, II-4, III-1, IV-2
+c) I-2, II-3, III-4, IV-1
+d) I-4, II-1, III-3, IV-2
+ANS: c
+EXP: *Anil's Ghost* (2000), set in the Sri Lankan civil war, is Ondaatje's, and III-4 is only in option c. All four writers have links with Canada. The paper calls the works novels, but *Trishanku* is a set of poems, named after the king who hangs between earth and heaven.
+
+N: 31
+U: 1
+L: p2-01-08
+T: Dryden, The State of Innocence
+Q: What is the title of Dryden's dramatic version of *Paradise Lost*?
+a) *All for Love*
+b) *The State of Innocence*
+c) *Annus Mirabilis*
+d) *Religio Medici*
+ANS: b
+EXP: *The State of Innocence, and Fall of Man* is an opera in rhymed verse, printed in 1677 and never staged. *All for Love* reworks another great work, Shakespeare's *Antony and Cleopatra*. *Religio Medici* is not by Dryden at all but by Sir Thomas Browne.
+
+N: 32
+U: 9
+L: p2-09-06
+T: Millett and Greer, 1970
+Q: In which year were Kate Millett's *Sexual Politics* and Germaine Greer's *The Female Eunuch* published?
+a) 1969
+b) 1968
+c) 1970
+d) 1967
+ANS: c
+EXP: Both came out in 1970, the high point of second-wave feminism. Millett reads Lawrence, Henry Miller and Mailer as writers of male power. Note also Mary Ellmann's *Thinking About Women* (1968), which came just before them.
+
+N: 33
+U: 8
+L: p2-08-05
+T: Coleridge, definition of poetry
+Q: Who defined poetry as "the best words in the best order"?
+a) Wordsworth
+b) Coleridge
+c) Keats
+d) Shelley
+ANS: b
+EXP: It is from Coleridge's *Table Talk* (1827): prose is "words in their best order" and poetry "the best words in the best order". Wordsworth's definition is "the spontaneous overflow of powerful feelings", and Shelley calls poetry "the expression of the imagination".
+
+N: 34
+U: 4
+L: p2-04-05
+T: Carlyle, Sartor Resartus
+Q: What did Carlyle mean by "Close thy Byron; open thy Goethe"?
+a) Britain's power depends on mastering foreign languages
+b) Give up Romantic brooding on oneself and turn to the higher moral purpose found in Goethe
+c) A foreign author is better than a home-grown scoundrel
+d) Leave England and emigrate to Germany
+ANS: b
+EXP: The words are in "The Everlasting Yea", a chapter of *Sartor Resartus*. Byron stands for complaint and the self, Goethe for work, duty and giving up the claim to happiness. The chapter moves the hero from despair to action.
+
+N: 35
+U: 3
+L: p2-03-06
+T: Conrad, Heart of Darkness
+Q: Which two conflicting discourses of his own culture does Conrad present in *Heart of Darkness*?
+a) Modernism and anti-colonialism
+b) Modernism and structuralism
+c) Anti-colonialism and Eurocentrism
+d) Material culturalism and tribalism
+ANS: c
+EXP: The tale attacks the greed of the Belgian Congo, yet it still sees Africa through European eyes as dark and voiceless. That is why Achebe could call Conrad a racist while others praise the book as anti-imperial. Modernism is its style, not one side of the conflict.
+
+N: 36
+U: 2
+L: p2-02-13
+T: Frost, free verse
+Q: Who compared writing free verse to playing tennis without a net?
+a) Robert Frost
+b) Ezra Pound
+c) Philip Larkin
+d) William Carlos Williams
+ANS: a
+EXP: Frost kept to metre and rhyme and liked the challenge of fitting natural speech to them. Pound and Williams were on the other side and made free verse popular, so they could hardly have made the joke.
+
+N: 37
+U: 1
+L: p2-01-03
+T: Marlowe, plays
+Q: Christopher Marlowe wrote all of these plays except
+a) *Tamburlaine the Great*
+b) *The Jew of Malta*
+c) *Richard III*
+d) *Edward II*
+ANS: c
+EXP: *Richard III* is Shakespeare's. Marlowe's history play is *Edward II*, which influenced Shakespeare's *Richard II*. Do not let the two English kings mix: Edward is Marlowe's and the two Richards are Shakespeare's.
+
+N: 38
+U: 9
+L: p2-09-01
+T: Barthes, readerly and writerly texts
+Q: According to Roland Barthes, a text that draws attention to its own artifice and structure is
+a) writerly
+b) aesthetic
+c) readerly
+d) formal
+ANS: a
+EXP: In *S/Z* (1970) the writerly (*scriptible*) text makes the reader take part in producing the meaning. The readerly (*lisible*) text, such as the classic realist novel, hides its workings and lets the reader consume it. So "draws attention to itself" points to writerly.
+
+N: 39
+U: 2
+L: p2-02-06
+T: Pope, The Rape of the Lock
+Q: Which description does NOT fit Pope's *The Rape of the Lock*?
+a) A mock-heroic poem
+b) Written in heroic couplets
+c) Pope's tribute to Queen Anne
+d) Produced in two versions, of 2 and 5 cantos
+ANS: c
+EXP: The poem is dedicated to Arabella Fermor, whose lock was really cut off by Lord Petre. Queen Anne appears only in a joke: she "Dost sometimes counsel take, and sometimes tea". The two-canto version came out in 1712 and the five-canto one, with the sylphs, in 1714.
+
+N: 40
+U: 3
+L: p2-03-06
+T: Forster, works
+Q: Which of these was NOT written by E. M. Forster?
+a) *Where Angels Fear to Tread*
+b) *Maurice*
+c) *A Room of One's Own*
+d) *The Longest Journey*
+ANS: c
+EXP: *A Room of One's Own* (1929) is by Virginia Woolf. It is easy to mistake for Forster's *A Room with a View*. *Maurice*, his novel of love between men, was published only in 1971, after his death.
+
+N: 41
+U: 4
+L: p2-04-01
+T: The Vulgate Bible
+Q: The Vulgate Bible was prepared to make the Bible available to
+a) the clergy
+b) the elite class
+c) courtiers
+d) the common people
+ANS: d
+EXP: "Vulgate" comes from the Latin *vulgus*, the common people. St Jerome made this Latin version around 400, when Latin was the everyday language of the western Empire. Later only the educated could read it, which is why a looks right from our distance.
+
+N: 42
+U: 3
+L: p2-03-17
+T: Bildungsroman
+Q: *David Copperfield*, *The Way of All Flesh* and *A Portrait of the Artist as a Young Man* are examples of which form of the novel?
+a) Nouveau roman
+b) Epistolary novel
+c) Bildungsroman
+d) Historical novel
+ANS: c
+EXP: A Bildungsroman follows the growth of a young person into an adult; the model is Goethe's *Wilhelm Meister*. When the hero becomes an artist, as Stephen Dedalus does, it is also called a Künstlerroman. The *nouveau roman* is the French experimental novel of the 1950s.
+
+N: 43
+U: 2
+L: p2-02-09
+T: Shelley, Ode to the West Wind
+Q: "I fall upon the thorns of life! I bleed!" The poem from which this line comes is made up of
+a) fourteen-line terza rima stanzas
+b) four-line stanzas marked by swift action
+c) the rhyme scheme of a villanelle
+d) an unstressed syllable followed by a stressed one
+ANS: a
+EXP: "Ode to the West Wind" has five sections of fourteen lines, each made of four tercets and a couplet: aba bcb cdc ded ee. Dante's terza rima is thus fitted into the length of a sonnet. Option d describes an iamb, which is a foot and not a stanza.
+
+N: 44
+U: 2
+L: p2-02-09
+T: Keats, The Fall of Hyperion
+Q: Who is the Muse figure in Keats's *The Fall of Hyperion*?
+a) Thea
+b) Moneta
+c) Lamia
+d) Calliope
+ANS: b
+EXP: Moneta, priestess of Saturn's ruined temple, tests the dreamer and asks whether he is a true poet or only a dreamer. In the first *Hyperion* the same role belongs to Mnemosyne. Thea is also in the poem, but as the companion of the fallen Saturn.
+
+N: 45
+U: 2
+L: p2-02-06
+T: Dryden and Butler, religious satire
+Q: Which work best shows the political turmoil over religion just after the Restoration?
+a) Gay's *Beggar's Opera*
+b) Butler's *Hudibras*
+c) Pope's *Dunciad*
+d) Dryden's *Absalom and Achitophel*
+ANS: d
+EXP: Dryden's poem (1681) is about the fight to keep the king's Catholic brother James from the throne. Gay and Pope write in the next century, so a and c go at once. Check: Butler's *Hudibras* (from 1663), which mocks the Puritans, fits "just after the Restoration" better in date.
+
+N: 46
+U: 3
+L: p2-03-04
+T: Victorian writers and agnosticism
+Q: Which Victorian author called himself or herself an agnostic?
+a) Matthew Arnold
+b) Charles Dickens
+c) George Eliot
+d) Thomas Hardy
+ANS: c
+EXP: George Eliot gave up Christian belief as a young woman and translated Strauss and Feuerbach, which is the reason for the key. The word "agnostic" was coined by T. H. Huxley in 1869. Check: Hardy is the one who used the word of himself, while it is mostly others who use it of George Eliot.
+
+N: 47
+U: 9
+L: p2-09-08
+T: Fanon, The Wretched of the Earth
+Q: Who wrote the preface to Frantz Fanon's *The Wretched of the Earth*?
+a) Aimé Césaire
+b) Ania Loomba
+c) Jean-Paul Sartre
+d) Edward Said
+ANS: c
+EXP: Sartre's preface (1961) speaks to European readers and defends the violence of the colonised even more strongly than Fanon does. Césaire was Fanon's teacher in Martinique and wrote *Discourse on Colonialism*, so he is the tempting choice.
+
+N: 48
+U: 8
+L: p2-08-02
+T: Horace, Ars Poetica
+Q: Who formed the idea of *utile dulci*, profit joined with delight?
+a) Plato
+b) Aristotle
+c) Horace
+d) Longinus
+ANS: c
+EXP: In the *Ars Poetica* Horace says that the poet who mixes the useful with the sweet wins every vote. Sidney's "to teach and delight" goes back to him. The phrase is Latin, and the other three wrote in Greek, so the language alone gives the answer.
+
+N: 49
+U: 1
+L: p2-01-07
+T: The four humours
+Q: Of the four humours, which did the Jacobeans think they were especially prone to?
+a) Choler
+b) Blood
+c) Phlegm
+d) Melancholy
+ANS: d
+EXP: Melancholy, caused by black bile, was almost a fashion of the age: think of Hamlet, Jaques, Webster's Bosola and Burton's *The Anatomy of Melancholy* (1621). Choler makes a person angry, blood cheerful and phlegm slow.
+
+N: 50
+U: 2
+L: p2-02-08
+T: Coleridge, life
+Q: Which Romantic poet was known at the end of his life as "The Sage of Highgate"?
+a) William Blake
+b) S. T. Coleridge
+c) P. B. Shelley
+d) William Wordsworth
+ANS: b
+EXP: From 1816 Coleridge lived at Highgate in London with Dr James Gillman, who helped him to control his opium habit, and visitors came to hear him talk. Carlyle left a famous, rather mocking picture of him there. Wordsworth's later home was Rydal Mount in the Lake District.

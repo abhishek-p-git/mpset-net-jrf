@@ -1,0 +1,158 @@
+# id: pr-p1-01-06
+# title: Practice: Evaluation
+# paper: 1
+# lesson: p1-01-06
+
+N: 1
+U: 1
+T: SGPA
+Q: In one semester a student earns these grades. Grade points: A+ = 9, A = 8, B+ = 7, B = 6. What is the SGPA?
+|! Course | Credits | Grade |
+| 1 | 4 | A |
+| 2 | 3 | A+ |
+| 3 | 3 | B+ |
+| 4 | 2 | B |
+a) 7.50
+b) 7.25
+c) 7.67
+d) 8.00
+ANS: c
+EXP: Multiply and add: 4 x 8 + 3 x 9 + 3 x 7 + 2 x 6 = 92. Divide by 12 credits: 7.67. Option a is the plain average of 8, 9, 7 and 6, which forgets that the courses carry different credits.
+
+N: 2
+U: 1
+T: Diagnostic evaluation
+Q: After three weeks a teacher sees that a few pupils still mix up metaphor and simile. She gives them a short special test to find out which step of the idea they have missed, and plans extra work on it. This special test is best called
+a) diagnostic
+b) formative
+c) summative
+d) placement
+ANS: a
+EXP: The test is given because trouble has shown, and it looks for the cause so that a remedy can be planned: that is diagnostic. Formative is tempting, since teaching is still going on, but a formative check follows the progress of all and does not go into causes.
+
+N: 3
+U: 1
+T: Item analysis
+Q: An item is tried out on an upper group of 40 and a lower group of 40. It is answered correctly by 30 of the upper and 14 of the lower group. What are its discrimination index and its difficulty index?
+a) 0.55 and 40 per cent
+b) 0.16 and 44 per cent
+c) 0.40 and 44 per cent
+d) 0.40 and 55 per cent
+ANS: d
+EXP: Discrimination = (30 - 14) / 40 = 0.40, dividing by the size of one group. Difficulty = (30 + 14) / 80 = 55 per cent, dividing by both groups together. Option a has the two figures crossed, and 44 is only the number of right answers.
+
+N: 4
+U: 1
+T: Ways to estimate reliability
+Q: Match List I (method) with List II (what is done).
+|! List I | List II |
+| A. Test-retest | I. Scores on odd and even items of one test are compared |
+| B. Parallel forms | II. Two examiners mark the same scripts |
+| C. Split-half | III. The same test is given to the same group after a gap |
+| D. Inter-rater | IV. Two equal versions of a test are given to the same group |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: b
+EXP: The names explain themselves: again the same test (III), two forms (IV), one test in two halves (I), two raters (II). Option a swaps the first two; in test-retest there is one test used twice, in parallel forms two tests used once each.
+
+N: 5
+U: 1
+T: Reliability and validity
+Q: Assertion (A): A test of spelling that gives the same results every time may still be a poor test of creative writing.
+Reason (R): A test can be reliable without being valid for the purpose for which it is used.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: a
+EXP: The spelling test is consistent, so it is reliable, but spelling is not creative writing, so it is not valid for that use. The reason states the general rule of which the assertion is one case, and so explains it. The reverse, valid without reliable, is not possible.
+
+N: 6
+U: 1
+T: Making an achievement test
+Q: Arrange the steps in making a standard achievement test.
+A. Trying out the items on a sample of pupils
+B. Preparing a blueprint that gives weight to topics and objectives
+C. Analysing the items and keeping the good ones
+D. Writing the items
+E. Giving the final form and working out norms
+a) D, B, A, C, E
+b) B, D, C, A, E
+c) B, D, A, C, E
+d) B, A, D, C, E
+ANS: c
+EXP: First the plan, then the items, then the try-out, then the analysis of its results, and at last the final form with norms. Option b puts the analysis before the try-out, but there is nothing to analyse until pupils have answered.
+
+N: 7
+U: 1
+T: Computer-adaptive testing
+Q: Which statements about computer-adaptive tests are correct?
+A. The next question depends on how the candidate has answered so far.
+B. All candidates of one shift get the same questions in the same number and order.
+C. They need a large bank of items whose difficulty is known.
+D. They can find a candidate's level with fewer questions than a fixed test.
+a) A, B and C only
+b) A, C and D only
+c) B and D only
+d) A, B, C and D
+ANS: b
+EXP: If each answer changes what comes next, candidates cannot all see the same questions, so A and B cannot both be true. B describes a fixed computer-based test. With B gone, only one option is left.
+
+N: 8
+U: 1
+T: Absolute and relative grading
+Q: A university gives the grade O to the best five per cent of each class, whatever their marks. This way of grading is
+a) absolute and criterion-referenced
+b) relative and criterion-referenced
+c) absolute and norm-referenced
+d) relative and norm-referenced
+ANS: d
+EXP: The grade depends on the position in the class, so it is relative and compares people, which is norm-referenced. Absolute grading would fix a mark, say 90, and give O to everybody who reaches it. The words "whatever their marks" are the signal.
+
+N: 9
+U: 1
+T: Kinds of validity
+Q: The marks of an entrance test are compared with the marks that the same students earn two years later in the course. This is done to study the test's
+a) predictive validity
+b) content validity
+c) concurrent validity
+d) split-half reliability
+ANS: a
+EXP: The question is whether the test foretells later success, which is predictive validity. Concurrent validity also compares with an outside measure, but one taken at about the same time. Content validity is judged by looking at the syllabus, without waiting two years.
+
+N: 10
+U: 1
+T: Essay and objective items
+Q: Read the two statements.
+Statement I: Essay questions sample less of the syllabus than the same time spent on objective items.
+Statement II: Objective items are easier to write than essay questions but harder to score in the same way for all.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: An hour allows few essays but many short items, so Statement I is right. Statement II turns the facts round: good objective items are hard to write, because of the distractors, and simple to score alike. In essays the work lies in the marking.
+
+N: 11
+U: 1
+T: Assessment as learning
+Q: Students use a checklist to judge their own first drafts and then decide what to change. This is best described as
+a) assessment of learning
+b) assessment as learning
+c) norm-referenced assessment
+d) placement assessment
+ANS: b
+EXP: When learners monitor and judge their own work, the act of assessing is itself a way of learning: assessment as learning. Assessment of learning would be a final mark given by the teacher. No comparison with others is made, so option c fails.
+
+N: 12
+U: 1
+T: Percentile
+Q: In a shift of 8,000 candidates, 7,600 scored the same as or less than Meera, who got 61 per cent marks. Her percentile score in that shift is
+a) 61
+b) 76
+c) 5
+d) 95
+ANS: d
+EXP: Percentile counts people, not marks: 7,600 / 8,000 x 100 = 95. The 61 per cent is given to tempt you, but it is a share of marks. Option c is the share of candidates above her.

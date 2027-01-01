@@ -1,0 +1,150 @@
+# id: pr-p1-06-05
+# title: Practice: Venn diagrams
+# paper: 1
+# lesson: p1-06-05
+
+N: 1
+U: 6
+T: Number of areas
+Q: Three overlapping circles are drawn to test a categorical syllogism. Into how many areas do they divide the page, counting the area outside all the circles?
+a) Six
+b) Seven
+c) Nine
+d) Eight
+ANS: d
+EXP: Each thing is in or out of each of three circles, which gives 2 x 2 x 2 = 8 possibilities. Seven areas lie inside the circles and one outside. Option b forgets the area outside.
+
+N: 2
+U: 6
+T: Marking propositions
+Q: Match List I (Proposition) with List II (Mark on a two-circle Venn diagram).
+|! List I | List II |
+| A. All S are P | I. Cross in the common part of S and P |
+| B. No S are P | II. Shade the part of S outside P |
+| C. Some S are P | III. Cross in the part of S outside P |
+| D. Some S are not P | IV. Shade the common part of S and P |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-IV, C-III, D-I
+d) A-III, B-I, C-IV, D-II
+ANS: a
+EXP: Universals shade and particulars take a cross, which removes d. "All S are P" leaves nothing in S outside P, so that part is shaded; option b shades the common part, which would say "No S are P". "Some S are P" puts a member in the common part.
+
+N: 3
+U: 6
+T: Cross on a line
+Q: While testing a syllogism you find that the cross for the particular premise has to be placed on the line between two areas. What does this show?
+a) The particular premise is false.
+b) Something exists in both areas.
+c) The premises do not tell in which of the two areas the thing lies.
+d) The argument is valid in the traditional view only.
+ANS: c
+EXP: A cross on the line says that at least one thing is in one area or the other, and we cannot tell which. Option b is the tempting misreading: it would need a cross in each area. Truth of the premises and the traditional view have nothing to do with it.
+
+N: 4
+U: 6
+T: Testing validity
+Q: "All mangoes are fruits. Some things in the basket are not mangoes. Therefore, some things in the basket are not fruits." What does the Venn diagram show?
+a) Valid, because the cross falls outside fruits
+b) Invalid, because the cross may fall inside fruits
+c) Invalid, because both premises are negative
+d) Valid, because all mangoes are shaded
+ANS: b
+EXP: The things that are not mangoes may be bananas, which are still fruits, so the cross sits on the line between fruits and non-fruits. Option a takes one possible place as the only one. Only one premise is negative, so c gives a wrong reason.
+
+N: 5
+U: 6
+T: Circles for everyday classes
+Q: Two separate circles lie inside one larger circle. Which set of words does this drawing show?
+a) Teachers, poets, human beings
+b) Ujjain, Madhya Pradesh, India
+c) Rivers, lakes, mountains
+d) Snakes, cows, animals
+ANS: d
+EXP: No snake is a cow, and both are animals, so two separate circles lie in a big one. In option a a teacher can also be a poet, so the two inner circles would cross. Option b gives nested circles, and option c gives three separate ones.
+
+N: 6
+U: 6
+T: Counting with two sets
+Q: Of 120 farmers, 70 grow wheat, 65 grow soybean and 10 grow neither. How many grow both?
+a) 15
+b) 25
+c) 35
+d) 5
+ANS: b
+EXP: Farmers who grow at least one: 120 - 10 = 110. Both = 70 + 65 - 110 = 25. If you forget the 10 who grow neither, you get 135 - 120 = 15, which is option a.
+
+N: 7
+U: 6
+T: Counting with three sets
+Q: In a town of 200 households, 110 take newspaper X, 90 take Y and 70 take Z. X and Y are both taken by 40, X and Z by 30, Y and Z by 25, and all three by 10. How many households take exactly one newspaper?
+a) 110
+b) 185
+c) 65
+d) 95
+ANS: a
+EXP: Only X = 110 - 40 - 30 + 10 = 50, only Y = 90 - 40 - 25 + 10 = 35, only Z = 70 - 30 - 25 + 10 = 25, and the sum is 110. Option b is the number that take at least one, and option c is the number that take exactly two.
+
+N: 8
+U: 6
+T: Least overlap
+Q: In a survey 80% of the students had a smartphone and 65% had a library card. What is the least percentage that must have had both?
+a) 15%
+b) 65%
+c) 45%
+d) 20%
+ANS: c
+EXP: If the two groups overlap as little as possible they still fill more than the whole: 80 + 65 - 100 = 45. Option b is the *greatest* possible overlap, when all card holders have a phone. Option a only subtracts the two figures.
+
+N: 9
+U: 6
+T: Order of entering premises
+Q: An assertion and a reason are given.
+Assertion (A): In a Venn test the universal premise is entered before the particular premise.
+Reason (R): The shading may close one of the two areas in which the cross could fall.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: A cross for a particular premise can usually go in two areas. If the universal premise has already shaded one, the cross has only one home, and the conclusion can be read. Entered in the other order, the cross would stay on the line and a valid argument could look invalid.
+
+N: 10
+U: 6
+T: Reading the conclusion
+Q: Two statements are given about the Venn diagram test.
+Statement I: If the conclusion can be read off once the premises are entered, the argument is valid.
+Statement II: After the premises are entered, the conclusion must also be entered by shading or a cross.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: The test is whether the premises already contain the conclusion, so only the premises are drawn. If you entered the conclusion yourself, every argument would look valid. So I is right and II is wrong.
+
+N: 11
+U: 6
+T: Which conclusion follows
+Q: Premises: No carpenters in the village are weavers. Some weavers in the village are potters. Which conclusion follows?
+a) Some carpenters in the village are not potters.
+b) No carpenters in the village are potters.
+c) Some carpenters in the village are potters.
+d) Some potters in the village are not carpenters.
+ANS: d
+EXP: Take the potters who are weavers. Since no weaver is a carpenter, those potters are not carpenters, which is d. Option a looks like its twin but speaks about carpenters, and all of them may be potters of another kind. Options b and c go further than the premises.
+
+N: 12
+U: 6
+T: Steps of the test
+Q: Arrange the steps for testing a syllogism that has one universal and one particular premise.
+A. Put a cross for the particular premise
+B. Draw three overlapping circles and label them
+C. See whether the conclusion is already shown
+D. Shade for the universal premise
+Choose the correct option.
+a) B, A, D, C
+b) B, C, D, A
+c) B, D, A, C
+d) D, B, A, C
+ANS: c
+EXP: The circles come first, then the shading, then the cross, and last you only look. Option a puts the cross in before the shading, so you might have to leave it on a line that the shading would have settled.

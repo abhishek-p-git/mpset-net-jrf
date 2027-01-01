@@ -1,0 +1,213 @@
+# id: pr-p1-07-03
+# title: Practice: Graphs and how to read them
+# paper: 1
+# lesson: p1-07-03
+
+P: A pie chart shows how a student hostel spent Rs 5,00,000 in one month. The angles of the slices are given. Data made up for practice.
+|! Head | Food | Salaries | Power | Repairs | Books |
+| Angle | 144° | 90° | 54° | 36° | 36° |
+
+N: 1
+U: 7
+T: Pie chart, angle to amount
+Q: How much did the hostel spend on power?
+a) Rs 54,000
+b) Rs 75,000
+c) Rs 1,25,000
+d) Rs 1,50,000
+ANS: b
+EXP: 54/360 = 15%, and 15% of 5,00,000 is 75,000. Option a reads the angle as if it were money in thousands. Know 54° = 15% by heart.
+
+N: 2
+U: 7
+T: Pie chart, comparing slices
+Q: By what per cent was the spending on food higher than the spending on salaries?
+a) 15%
+b) 37.5%
+c) 54%
+d) 60%
+ANS: d
+EXP: Two slices of one pie can be compared by their angles: (144 - 90)/90 = 60%. Option b divides by 144 instead of 90, option c is the difference in degrees and option a the difference in points (40% - 25%).
+
+N: 3
+U: 7
+T: Pie chart, changed total
+Q: Next month the total rises by 20%, and the whole rise is spent on food. The other heads spend the same rupees as before. What will be the angle of food in the new pie chart?
+a) 180°
+b) 172.8°
+c) 164°
+d) 216°
+ANS: a
+EXP: Food was 40% = Rs 2,00,000. The new total is 6,00,000 and food is 3,00,000, which is half of it: 180°. Option b raises the angle by 20%, but an angle is a share and does not grow with the total.
+
+P: Ages of 120 visitors to a book fair. Data made up for practice.
+|! Age (years) | 10-20 | 20-30 | 30-40 | 40-50 | 50-60 |
+| Number of visitors | 18 | 30 | 36 | 24 | 12 |
+
+N: 4
+U: 7
+T: Frequency polygon, points
+Q: Which of these points lies on the frequency polygon of these data?
+a) (20, 18)
+b) (30, 48)
+c) (25, 30)
+d) (40, 36)
+ANS: c
+EXP: The polygon joins class marks (middles) with frequencies, so the class 20-30 gives (25, 30). The point (30, 48) lies on the less than ogive: upper limit with cumulative frequency. Options a and d use upper limits with plain frequencies, which belongs to neither graph.
+
+N: 5
+U: 7
+T: Ogive and median
+Q: The two ogives (less than and more than) of these data are drawn. At about what age do they cross?
+a) 30.0
+b) 33.3
+c) 35.0
+d) 40.0
+ANS: b
+EXP: They cross at the median. Half of 120 is 60. Below 30 there are 48 visitors, so 12 more are needed out of the 36 in the class 30-40: 30 + 12/36 x 10 = 33.3. Option c is only the middle of the class.
+
+N: 6
+U: 7
+T: Histogram, unequal classes
+Q: The last two classes are joined into one class, 40-60. The classes that are 10 years wide are drawn with height equal to frequency. How high must the bar of the class 40-60 be?
+a) 18
+b) 36
+c) 24
+d) 12
+ANS: a
+EXP: In a histogram the area shows the frequency. The joined class has 24 + 12 = 36 visitors but is twice as wide, so its height is 36/2 = 18. A height of 36 would make the class look as big as 72 visitors.
+
+N: 7
+U: 7
+T: Reading a cumulative total
+Q: What per cent of the visitors were 20 years or older but younger than 50?
+a) 55%
+b) 70%
+c) 85%
+d) 75%
+ANS: d
+EXP: 30 + 36 + 24 = 90, and 90/120 = 75%. Option b is the share of those below 40 (84 of 120), and option c counts everyone who is 20 or older (102 of 120).
+
+P: A line chart was drawn from these figures: books issued in a year by two libraries, in hundreds. Data made up for practice.
+|! Library | 2021 | 2022 | 2023 | 2024 | 2025 |
+| X | 200 | 240 | 300 | 330 | 396 |
+| Y | 150 | 210 | 210 | 252 | 315 |
+
+N: 8
+U: 7
+T: Line chart, slope and growth
+Q: In which years was the line of library X the steepest (compared with the year before) and its per cent growth the highest, respectively?
+a) 2023 and 2025
+b) 2025 and 2025
+c) 2025 and 2023
+d) 2023 and 2023
+ANS: c
+EXP: The rises are 40, 60, 30 and 66, so the line is steepest in 2025. The growth is 20%, 25%, 10% and 20%, so 2023 is highest. The slope shows the change in numbers; the per cent depends also on the base.
+
+N: 9
+U: 7
+T: Line chart, flat line
+Q: What does the line of library Y do between 2022 and 2023, and how does the ratio of X to Y change in that time?
+a) The line is flat and the ratio rises
+b) The line is flat and the ratio stays the same
+c) The line falls and the ratio rises
+d) The line is flat and the ratio falls
+ANS: a
+EXP: Y stays at 210, so the line is flat. X goes from 240 to 300, so X : Y goes from 1.14 to 1.43. A flat line for one library does not mean that the ratio is flat, because the other one moves.
+P: end
+
+N: 10
+U: 7
+T: Graphs and their use
+Q: Match the graph with what it is mainly used for.
+|! List I | List II |
+| A. Histogram | I. Finding the median and quartiles |
+| B. Ogive | II. Showing the relation of two variables |
+| C. Pie chart | III. Frequencies of continuous classes |
+| D. Scatter diagram | IV. Shares of one whole |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-III, D-II
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Scatter = two variables and pie = shares leave only a and d. The histogram shows class frequencies and the ogive the running total, from which the median is read, so d.
+
+N: 11
+U: 7
+T: Histogram, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): In a histogram the bars touch each other.
+Reason (R): The classes are continuous, so that one class begins where the last one ends.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: There is no space between 20-30 and 30-40 on a number line, so there is none between the bars. In a bar chart the gaps show that the categories are separate.
+
+N: 12
+U: 7
+T: Ogive, properties
+Q: Which statements about ogives are correct?
+I. A less than ogive never falls from left to right.
+II. A less than ogive is plotted at the upper limits of the classes.
+III. The less than and the more than ogives cross above the mean.
+a) I only
+b) II and III only
+c) I and II only
+d) I, II and III
+ANS: c
+EXP: A running total can only grow or stay level, and all members of a class are counted only when its upper limit is reached, so I and II hold. The two curves cross at the median, not at the mean.
+
+N: 13
+U: 7
+T: Choosing a graph
+Q: Match the data with the graph that suits them best.
+|! List I | List II |
+| A. Temperature, hour by hour, in one day | I. Grouped bar chart |
+| B. How one rupee of tax is spent | II. Line chart |
+| C. Men and women teachers in five colleges | III. Choropleth map |
+| D. Literacy rate of the districts of a state | IV. Pie chart |
+a) A-II, B-I, C-IV, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-III, B-IV, C-I, D-II
+d) A-I, B-IV, C-II, D-III
+ANS: b
+EXP: Time calls for a line, shares of one whole for a pie, two groups in each of several colleges for grouped bars, and values of places for a shaded map. Option a fails because five separate colleges are not parts of one whole rupee.
+
+N: 14
+U: 7
+T: Pie chart, steps
+Q: Arrange the steps of drawing a pie chart in order.
+A. Multiply each share by 360 to get the angle
+B. Add all the values to get the total
+C. Draw the angles from the centre one after another
+D. Divide each value by the total
+a) D, B, A, C
+b) B, A, D, C
+c) A, D, B, C
+d) B, D, A, C
+ANS: d
+EXP: The total comes first, since each share is value/total. The share times 360 gives the angle, and then you draw. Option b turns a value into an angle before its share is known.
+
+N: 15
+U: 7
+T: Two pies with different totals
+Q: Two pie charts show the yearly spending of two firms. Firm M spends Rs 40 lakh in all, with a rent slice of 90°. Firm N spends Rs 30 lakh in all, with a rent slice of 108°. Which statement is correct?
+a) N pays more rent than M, because its slice is larger
+b) M and N pay the same rent
+c) M pays Rs 1 lakh more rent than N
+d) The rents cannot be compared
+ANS: c
+EXP: M: 90/360 = 25% of 40 lakh = 10 lakh. N: 108/360 = 30% of 30 lakh = 9 lakh. The larger slice gives the smaller amount, because the pies stand for different totals. Option d would be right if the totals were not given.
+
+N: 16
+U: 7
+T: Truncated axis
+Q: On a bar chart the y-axis starts at 90, and each centimetre stands for 5 units. Bar P is 2 cm high and bar Q is 6 cm high. By what per cent is the value of Q higher than that of P?
+a) 200%
+b) 20%
+c) 16.7%
+d) 66.7%
+ANS: b
+EXP: P = 90 + 2 x 5 = 100 and Q = 90 + 6 x 5 = 120, so Q is 20% higher. Option a compares the bars by eye (6 cm against 2 cm), which fails when the axis does not start at zero. Option c takes Q as the base.

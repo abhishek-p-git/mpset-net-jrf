@@ -1,0 +1,195 @@
+# id: pr-p1-05-05
+# title: Practice: Percentage and average
+# paper: 1
+# lesson: p1-05-05
+
+N: 1
+U: 5
+T: Percentage, successive change
+Q: The price of a ticket is raised by 25% and then reduced by 20%. What is the change from the first price?
+a) A rise of 5%
+b) No change
+c) A fall of 5%
+d) A rise of 4%
+ANS: b
+EXP: 1.25 x 0.80 = 1.00, so the first price comes back. The 20% is taken from the larger price, and 20% of 125 is 25, just what was added. Option a subtracts the two per cents although they stand on different bases.
+
+N: 2
+U: 5
+T: Percentage, chain of parts
+Q: 40% of 60% of three-fourths of a number is 90. What is the number?
+a) 375
+b) 450
+c) 500
+d) 600
+ANS: c
+EXP: 0.4 x 0.6 x 0.75 = 0.18, and 90/0.18 = 500. Or go back step by step: 90/0.4 = 225, 225/0.6 = 375, 375 x 4/3 = 500. Option a stops one step early.
+
+N: 3
+U: 5
+T: Percentage, votes
+Q: In an election between two candidates 20% of the votes cast were invalid. The winner got 58% of the valid votes and won by 3,200 votes. How many votes were cast in all?
+a) 25,000
+b) 20,000
+c) 24,000
+d) 32,000
+ANS: a
+EXP: The loser got 42% of the valid votes, so the lead is 16% of them. 16% = 3,200 gives 20,000 valid votes. These are 80% of all votes cast, so 20,000/0.8 = 25,000. Option b is the number of valid votes only.
+
+N: 4
+U: 5
+T: Percentage, price and use
+Q: The price of cooking gas goes up by 20%. A family is ready to spend only 8% more on it than before. By what per cent must it reduce its use?
+a) 8%
+b) 12%
+c) 16 2/3%
+d) 10%
+ANS: d
+EXP: Bill = price x use, so use = 1.08/1.20 = 0.90 of the old, a cut of 10%. Option b just subtracts 8 from 20. Option c would be right if the bill had to stay the same (20/120).
+
+N: 5
+U: 5
+T: Percentage, area of a circle
+Q: The radius of a circle is increased by 50%. By what per cent does its area increase?
+a) 50%
+b) 125%
+c) 100%
+d) 225%
+ANS: b
+EXP: Area depends on radius x radius: 1.5 x 1.5 = 2.25, a rise of 125%. With the short form: 50 + 50 + 25 = 125. Option c forgets the last part, and option d is the new area as a per cent of the old, not the increase.
+
+N: 6
+U: 5
+T: Average, some numbers removed
+Q: The average of six numbers is 24. Two of them, whose average is 30, are removed. What is the average of the other four?
+a) 18
+b) 22
+c) 27
+d) 21
+ANS: d
+EXP: Total 6 x 24 = 144. The two removed add up to 60, so 84 is left for four numbers: 21. Short way: each of the two was 6 above the average, 12 in all, so the other four lie 12/4 = 3 below 24. Option a takes off 6 from the average itself.
+
+N: 7
+U: 5
+T: Weighted average, size of a group
+Q: In a class the 24 boys have an average of 50 marks and the girls an average of 60 marks. The average of the whole class is 54. How many girls are there?
+a) 16
+b) 36
+c) 12
+d) 24
+ANS: a
+EXP: Distances from 54: the boys are 4 below, the girls 6 above. So boys : girls = 6 : 4 = 3 : 2, and 24 boys go with 16 girls. Option b forgets to swap the distances. Since 54 is nearer to 50, there must be fewer girls than boys, which removes b and d.
+
+N: 8
+U: 5
+T: Average, a new score
+Q: A batter's average for 11 innings goes up by 3 when the batter scores 82 in the 12th. What is the average after 12 innings?
+a) 46
+b) 52
+c) 49
+d) 43
+ANS: c
+EXP: The 82 supplies the new average and 3 more for each of the 11 earlier innings: new average = 82 - 11 x 3 = 49. Check: 11 x 46 + 82 = 588 = 12 x 49. Option a is the old average.
+
+N: 9
+U: 5
+T: Average, a misread number
+Q: The average of 25 numbers was found to be 40. Later it was seen that 63 had been read as 36. What is the correct average?
+a) 38.92
+b) 41.08
+c) 40.27
+d) 41.8
+ANS: b
+EXP: The total was 63 - 36 = 27 too small. Shared by 25 numbers that is 1.08, so the average is 41.08. Option a moves the wrong way: the number was read too small, so the true average is larger.
+
+N: 10
+U: 5
+T: Average, one person added
+Q: The average age of 29 students is 15 years. When the teacher's age is included, the average becomes 16 years. How old is the teacher?
+a) 31 years
+b) 44 years
+c) 46 years
+d) 45 years
+ANS: d
+EXP: The teacher supplies 16 for the teacher's own place and 1 more for each of 29 students: 16 + 29 = 45. In full: 30 x 16 - 29 x 15 = 480 - 435 = 45. Option b uses the old average, 15, for the teacher's place.
+
+N: 11
+U: 5
+T: Per cents and fractions matched
+Q: Match each per cent in List I with its fraction in List II.
+|! List I | List II |
+| A. 37.5% | I. 5/8 |
+| B. 16 2/3% | II. 1/12 |
+| C. 62.5% | III. 3/8 |
+| D. 8 1/3% | IV. 1/6 |
+a) A-III, B-II, C-I, D-IV
+b) A-I, B-IV, C-III, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: 12.5% is 1/8, so 37.5% is 3/8 and 62.5% is 5/8. 16 2/3% is 1/6 and half of it, 8 1/3%, is 1/12. C is more than a half, and only 5/8 is more than a half, so b and d go at once. Option a swaps 1/6 and 1/12.
+
+N: 12
+U: 5
+T: Percentage and average, statements
+Q: Which of these statements are correct?
+A. 30% of 80 is equal to 80% of 30.
+B. If a salary rises by 10% and then falls by 10%, it is back at the old figure.
+C. The average of the first 15 odd numbers is 15.
+D. The average of the first 10 even numbers is 11.
+a) A, C and D only
+b) A and B only
+c) B, C and D only
+d) A and C only
+ANS: a
+EXP: A: both are 24. C: the average of the first n odd numbers is n. D: the average of the first n even numbers is n + 1. B is wrong: 1.1 x 0.9 = 0.99, a fall of 1%. Once B is out, b and c go, and D decides.
+
+N: 13
+U: 5
+T: Average, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): If 5 is added to every number in a set, the average of the set rises by 5%.
+Reason (R): If the same number is added to each of n numbers, their total rises by n times that number.
+a) Both A and R are true and R is the correct explanation of A
+b) A is true but R is false
+c) Both A and R are true but R is not the correct explanation of A
+d) A is false but R is true
+ANS: d
+EXP: R is true: n numbers each get the same addition. Divide by n and the average rises by 5, the number, not by 5 per cent. It would be 5% only if the average was 100. So R itself shows why A is false.
+
+N: 14
+U: 5
+T: Averages over time, ages
+Q: Three years ago the average age of a family of five was 17 years. A baby has been born since, and the average age of the six is again 17 years today. How old is the baby?
+a) 1 year
+b) 2 years
+c) 3 years
+d) 1 1/2 years
+ANS: b
+EXP: Total three years ago: 85. The five are now 85 + 15 = 100. Six people with average 17 have a total of 102, so the baby is 2. The common slip is to add only 3 years, and not 3 for each of the five.
+
+N: 15
+U: 5
+T: Per cent values in order
+Q: Arrange these values in ascending order.
+A. 12.5% of 640
+B. One-third of 1% of 27,000
+C. 35% of 200
+D. 150% of 50
+a) C, A, D, B
+b) B, A, D, C
+c) C, D, A, B
+d) D, C, A, B
+ANS: c
+EXP: A = 640/8 = 80. B = 270/3 = 90. C = 70. D = 75. So C, D, A, B. B looks tiny but 1% of 27,000 is already 270. Option b is the descending order.
+
+N: 16
+U: 5
+T: Percentage, comparing two incomes
+Q: A's income is 40% less than B's. By what per cent is B's income more than A's?
+a) 66 2/3%
+b) 40%
+c) 60%
+d) 28 4/7%
+ANS: a
+EXP: Let B have 100, so A has 60. B has 40 more than A, and 40/60 = 66 2/3%. Option b keeps the same per cent although the base has changed. Option d is 40/140, which answers the question for "40% more".

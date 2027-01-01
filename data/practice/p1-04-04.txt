@@ -1,0 +1,150 @@
+# id: pr-p1-04-04
+# title: Practice: Classroom communication
+# paper: 1
+# lesson: p1-04-04
+
+N: 1
+U: 4
+T: Flanders, category of teacher talk
+Q: A teacher says, "Ravi told us that hot air needs more room. Let us use his thought to explain why a balloon rises." In Flanders's system this talk belongs to the category
+a) lecturing
+b) giving directions
+c) accepting or using ideas of students
+d) student initiation
+ANS: c
+EXP: The teacher takes up what a student has said and builds on it, which is category 3 and a form of indirect influence. It sounds like the beginning of a lecture, but the source of the idea is the student. Option d is for talk by students themselves.
+
+N: 2
+U: 4
+T: Flanders, calculation
+Q: An observer using Flanders's system made 300 tallies in 15 minutes: 60 in categories 1 to 4, 150 in categories 5 to 7, 60 in categories 8 and 9, and 30 in category 10. What was the percentage of teacher talk?
+a) 50
+b) 70
+c) 80
+d) 90
+ANS: b
+EXP: Teacher talk is categories 1 to 7: 60 + 150 = 210, and 210 out of 300 is 70 per cent. The answer 50 counts only the direct categories (150 out of 300), and 90 adds the talk of the students.
+
+N: 3
+U: 4
+T: Wait time
+Q: Read the assertion and the reason.
+Assertion (A): After asking a question a teacher should wait for three seconds or more before speaking again.
+Reason (R): When they have time to think, students give longer answers and support them with reasons.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: This is the finding of Mary Budd Rowe on wait time. The advice in A rests on the effect described in R, so "A because R" holds. Option b would need some other ground for the advice.
+
+N: 4
+U: 4
+T: Kinds of classroom questions
+Q: Match the kind of question in List I with the example in List II.
+|! List I | List II |
+| A. Probing | I. "Sita, would you answer the question that I put to Arun?" |
+| B. Prompting | II. "Who does not want to live in clean surroundings?" |
+| C. Redirecting | III. "Remember yesterday's experiment. What did the water do?" |
+| D. Rhetorical | IV. "You say that the poem is sad. What in it makes you think so?" |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-I, C-III, D-II
+c) A-II, B-III, C-I, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: Probing digs into an answer already given (A-IV), prompting gives a hint (B-III), redirecting passes the question on (C-I), and a rhetorical question expects no answer (D-II). Option a exchanges probing and prompting, the pair that is most often confused.
+
+N: 5
+U: 4
+T: Bernstein, restricted code
+Q: Which statement describes Basil Bernstein's "restricted code"?
+a) Language used by children of low intelligence
+b) Speech in which everything is made explicit for a stranger
+c) Short speech that leans on what the people present already share
+d) Language that the school does not allow
+ANS: c
+EXP: The restricted code works well among people who share a situation, because much can be left out. Option b describes the elaborated code. Option a is the common misreading: Bernstein spoke of habits of speech, not of intelligence.
+
+N: 6
+U: 4
+T: Hattie and Timperley, feedback
+Q: In the model of Hattie and Timperley, feedback that answers the learner's question "Where to next?" is called
+a) feed up
+b) feed back
+c) feed in
+d) feed forward
+ANS: d
+EXP: Feed up tells the learner about the goal ("Where am I going?"), feed back about the present state ("How am I doing?") and feed forward about the next step. "Feed in" is not one of the three.
+
+N: 7
+U: 4
+T: Gibb, supportive climate
+Q: Which of these belong to a supportive climate of communication, as described by Jack Gibb?
+A. Description
+B. Superiority
+C. Empathy
+D. Equality
+E. Certainty
+a) A, B and C only
+b) A, C and D only
+c) B, D and E only
+d) C, D and E only
+ANS: b
+EXP: Superiority and certainty put the other person down and make people defensive, so every option with B or E is out. Certainty is the tempting one, because it sounds like a strength; Gibb means the manner of someone who cannot be wrong.
+
+N: 8
+U: 4
+T: Kinds of listening, empathetic
+Q: A teacher lets a worried student talk, does not judge, and now and then says, "That must have been hard for you." This is an example of
+a) empathetic listening
+b) critical listening
+c) appreciative listening
+d) discriminative listening
+ANS: a
+EXP: The aim is to support the speaker and to see the matter from that person's side, which is empathetic or therapeutic listening. Critical listening would weigh whether the story is true. Appreciative listening sounds kind, but it means listening for pleasure, as to music.
+
+N: 9
+U: 4
+T: Flanders, scope
+Q: Read the two statements about Flanders's interaction analysis.
+Statement I: Lecturing and giving directions both count as direct influence of the teacher.
+Statement II: The teacher's gestures are recorded in a separate category.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Categories 5, 6 and 7 (lecturing, directions, criticism) are direct influence. The system records verbal behaviour only, so gestures have no category; that is one of its known limits. Category 10 is silence or confusion, not non-verbal signs.
+
+N: 10
+U: 4
+T: Open questions
+Q: Which of these is an open question that asks for thinking of a higher order?
+a) "In which year did the railway reach Bhopal?"
+b) "Is the sun a star?"
+c) "What is the formula of common salt?"
+d) "How might your town look today if the railway had never come?"
+ANS: d
+EXP: Only d allows many good answers and asks the student to reason from a changed condition. The other three have one right answer each; b can even be answered by a guess between yes and no.
+
+N: 11
+U: 4
+T: Feedback, specific
+Q: Which comment on a student's essay is the best feedback?
+a) "Your second paragraph makes a claim without evidence. Add one example from the text."
+b) "Excellent! You are a born writer."
+c) "Weak. Work harder next time."
+d) "Seventh in the class."
+ANS: a
+EXP: It names the place, the fault and the next step, and it speaks of the work. Option b is pleasant but praises the person and teaches nothing; c and d give a verdict or a rank without showing what to change.
+
+N: 12
+U: 4
+T: Cognitive load in presentation
+Q: A teacher fills a slide with text and, while the class is reading it, speaks about something else. What is the most likely effect?
+a) Better reception through two channels
+b) Overload, because reading and listening compete for the same attention
+c) Higher motivation through variety
+d) A move from one-way to two-way communication
+ANS: b
+EXP: Two different streams of words at once raise the cognitive load and lower the reception of both. Option a would be right if the slide and the voice supported each other, for instance a picture with a spoken explanation.

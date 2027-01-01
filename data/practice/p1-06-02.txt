@@ -1,0 +1,154 @@
+# id: pr-p1-06-02
+# title: Practice: Propositions and the square of opposition
+# paper: 1
+# lesson: p1-06-02
+
+N: 1
+U: 6
+T: Translation into standard form
+Q: "All that glitters is not gold." Taken in its usual sense, what is its standard form?
+a) All glittering things are gold.
+b) No glittering things are gold.
+c) Some glittering things are not gold.
+d) Some gold things do not glitter.
+ANS: c
+EXP: The proverb denies that *all* glittering things are gold, and the denial of an A proposition is the O proposition. Option b takes the words too literally and claims that gold never glitters. Option d changes the subject from glittering things to gold things.
+
+N: 2
+U: 6
+T: Distribution of terms
+Q: In which of these sentences are both the subject term and the predicate term distributed?
+a) Not a single bus on this route is electric.
+b) Every bus on this route is electric.
+c) Not every bus on this route is electric.
+d) A few buses on this route are electric.
+ANS: a
+EXP: "Not a single" makes an E proposition, and only E distributes both terms. Option c is the trap: "not every" gives O, which distributes the predicate only. Option b is A (subject only), and option d is I (neither).
+
+N: 3
+U: 6
+T: I proposition given as false
+Q: "Some tanks in this village are covered" is given as false. Which of these must be true?
+A. All tanks in this village are covered.
+B. No tanks in this village are covered.
+C. Some tanks in this village are not covered.
+Choose the correct option.
+a) A only
+b) B only
+c) A and C only
+d) B and C only
+ANS: d
+EXP: A particular given as false settles all four. Its contradictory E is true (B), and truth goes down from E to O, so C is true as well. Option b stops at the diagonal, which is right only for weak news such as a false universal.
+
+N: 4
+U: 6
+T: Relations and their rules
+Q: Match List I (Relation) with List II (Rule).
+|! List I | List II |
+| A. Contraries | I. If the universal is true the particular is true, but not the other way round |
+| B. Subcontraries | II. Exactly one of the two is true |
+| C. Contradictories | III. Both may be true, but both cannot be false |
+| D. Subalterns | IV. Both may be false, but both cannot be true |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-III, C-II, D-I
+c) A-IV, B-II, C-III, D-I
+d) A-II, B-III, C-IV, D-I
+ANS: b
+EXP: Contradictories take II, which leaves a and b. Contraries are the two universals: if only some S are P, both are false, so A-IV. Option a swaps contraries and subcontraries, the commonest slip on this topic.
+
+N: 5
+U: 6
+T: E proposition given as false
+Q: "Not a single clerk was absent on Monday" is false. What follows?
+a) All the clerks were absent on Monday.
+b) At least one clerk was present on Monday.
+c) Most of the clerks were absent on Monday.
+d) At least one clerk was absent on Monday.
+ANS: d
+EXP: The statement is an E proposition, and its contradictory is I: some, that is at least one, clerk was absent. Options a and c claim more than a false E can give. Option b is also open, since for all we know every clerk was absent.
+
+N: 6
+U: 6
+T: Contraries
+Q: An assertion and a reason are given.
+Assertion (A): "All the wells are dry" and "No wells are dry" can both be false.
+Reason (R): Contrary propositions differ in both quantity and quality.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: c
+EXP: If some wells are dry and some are not, both statements fail, so A is correct. Contraries are both universal and differ in quality only, so R is wrong. Differing in both quantity and quality is the mark of contradictories.
+
+N: 7
+U: 6
+T: Modern square of opposition
+Q: In the modern (Boolean) square of opposition, which relation still holds?
+a) Contradiction only
+b) Contradiction and contrariety only
+c) Contradiction and subalternation only
+d) All four relations
+ANS: a
+EXP: Boole does not assume that the classes have members. With an empty subject class A and E are both true, so they are no longer contraries, and I does not follow from A. Only the diagonals, A with O and E with I, still give exactly one truth.
+
+N: 8
+U: 6
+T: Subalternation
+Q: Two statements are given about a traditional square of opposition.
+Statement I: If the I proposition is true, the A proposition is true.
+Statement II: If the I proposition is false, the A proposition is false.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: Truth goes down and falsity goes up. From "some came" you cannot climb to "all came", so I is false. If not even some came, then it is false that all came, so II is true.
+
+N: 9
+U: 6
+T: Undetermined propositions
+Q: "Several members did not vote" is given as true. Which pair is left undetermined by the square of opposition?
+a) "All members voted" and "No member voted"
+b) "Some members voted" and "No member voted"
+c) "All members voted" and "Some members voted"
+d) No pair; everything is settled
+ANS: b
+EXP: The statement is O, a particular given as true, which is weak news. It makes A, "All members voted", false and leaves E and I open. Options a and c include A, which is settled. Option d would be right only if a universal were true or a particular false.
+
+N: 10
+U: 6
+T: Singular propositions
+Q: In traditional logic, how is the sentence "Kalidasa was not a novelist" classed?
+a) As a universal negative (E)
+b) As a particular negative (O)
+c) As a particular affirmative (I)
+d) As a proposition that has no place in the scheme
+ANS: a
+EXP: A singular subject is taken in its whole extent, since there is only one Kalidasa, so the sentence is treated as universal. It denies, so it is E. Option b tempts because one person looks like "some", but "some" leaves part of the class unspoken of.
+
+N: 11
+U: 6
+T: Identifying subcontraries
+Q: Which two of these sentences are subcontraries?
+A. Most of the boats are leaking.
+B. None of the boats are leaking.
+C. Every boat is leaking.
+D. Not all the boats are leaking.
+Choose the correct option.
+a) A and B only
+b) B and C only
+c) A and D only
+d) C and D only
+ANS: c
+EXP: Letters first: A is I ("most" = at least one), B is E, C is A and D is O. Subcontraries are I and O, so A and D. B and C are contraries, while A with B and C with D are the two diagonals.
+
+N: 12
+U: 6
+T: Two propositions given as false
+Q: Both "All the guards were awake" and "No guard was awake" are false. What can be concluded in the traditional square?
+a) Nothing at all, because both are false
+b) Some guards were awake and some were not
+c) Most of the guards were awake
+d) The two statements are contradictories
+ANS: b
+EXP: A false gives its contradictory O: some guards were not awake. E false gives I: some guards were awake. Contradictories can never both be false, so d is wrong, and the square says nothing about "most" beyond "at least one".

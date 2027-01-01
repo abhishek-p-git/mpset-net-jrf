@@ -1,0 +1,206 @@
+# id: pr-p1-05-08
+# title: Practice: Types of reasoning and mixed practice
+# paper: 1
+# lesson: p1-05-08
+
+N: 1
+U: 5
+T: Types of reasoning, induction
+Q: "Copper, iron, silver and tin expand when heated. So all metals expand when heated." What type of reasoning is this?
+a) Deductive
+b) Inductive
+c) Analogical
+d) Abductive
+ANS: b
+EXP: It goes from some cases to a rule about all, and the conclusion says more than the premises do. The premises could be true and the conclusion false if some other metal behaved differently. Deduction would go the other way: all metals expand, tin is a metal, so tin expands.
+
+N: 2
+U: 5
+T: Types of reasoning, abduction
+Q: "The classroom lights are on, the board is half written and a bag lies on the desk. The best account of all this is that the teacher has just stepped out." What type of reasoning is this?
+a) Abductive
+b) Deductive
+c) Inductive
+d) Analogical
+ANS: a
+EXP: The argument goes back from facts to the explanation that fits them best. It is not induction from many like cases to a rule or a next case. The conclusion may be false (someone may have forgotten the bag), so it is not deductive.
+
+N: 3
+U: 5
+T: Types of reasoning, deduction picked out
+Q: Which of these is an example of deductive reasoning?
+a) The sun has risen every morning so far, so it will rise tomorrow.
+b) Ants store food as careful people store grain, so ants must plan for the future.
+c) The window is broken and a ball lies inside, so the ball broke the window.
+d) Every rhombus is a parallelogram and this figure is a rhombus, so it is a parallelogram.
+ANS: d
+EXP: Only in d is the conclusion forced by the premises. Option a goes from past cases to the next one (inductive), b rests on a likeness (analogical) and c offers the best explanation of what is seen (abductive).
+
+N: 4
+U: 5
+T: Number series and induction, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): Finding the next term of a number series from its first few terms is a piece of inductive reasoning.
+Reason (R): In inductive reasoning the conclusion goes beyond what the observed cases strictly prove.
+a) Both A and R are true but R is not the correct explanation of A
+b) A is true but R is false
+c) Both A and R are true and R is the correct explanation of A
+d) A is false but R is true
+ANS: c
+EXP: From 3, 7, 11, 15 you guess "add 4" and go on to 19. The four terms make the rule likely but do not prove it, since another rule could fit them too. That step beyond the cases is just what R describes, so R explains A.
+
+N: 5
+U: 5
+T: Two number statements
+Q: Two statements are given.
+Statement I: The sum of the whole numbers from 1 to 40 is 820.
+Statement II: The average of the squares of the first five natural numbers is 11.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: a
+EXP: I: 40 x 41/2 = 820. II: 1 + 4 + 9 + 16 + 25 = 55, and 55/5 = 11. By formula 6 x 11/6 = 11. The tempting slip in II is to take the average of 1 to 5, which is 3, and square it: 9.
+
+N: 6
+U: 5
+T: Four number statements
+Q: Which of these statements are correct?
+A. If 3 to the power x is 243 divided by the square root of 3, then x = 9/2.
+B. In a row of 50 people, the 18th from the left is the 32nd from the right.
+C. 25% of one-fifth of 400 is 20.
+D. The square root of 625, plus 1, is greater than one-fourth of 104.
+a) A, B and C only
+b) A and C only
+c) B and D only
+d) A, C and D only
+ANS: b
+EXP: B: 50 - 18 + 1 = 33, so B is false, and a and c go. D: 25 + 1 = 26 and 104/4 = 26. Equal is not greater, so D is false. A: 243 is 3 to the power 5, and 5 - 1/2 = 9/2. C: one-fifth of 400 is 80, a quarter of that is 20.
+
+N: 7
+U: 5
+T: Sum of a run of numbers
+Q: What is the sum of all whole numbers from 51 to 150, both included?
+a) 9,950
+b) 10,000
+c) 10,100
+d) 10,050
+ANS: d
+EXP: There are 150 - 51 + 1 = 100 numbers, and their average is (51 + 150)/2 = 100.5. So 100 x 100.5 = 10,050. Option b takes 100 as the average, which is halfway between 50 and 150, not between 51 and 150.
+
+N: 8
+U: 5
+T: Last digit of a power
+Q: What is the last digit of 3 to the power 34?
+a) 1
+b) 3
+c) 9
+d) 7
+ANS: c
+EXP: The last digits of the powers of 3 run 3, 9, 7, 1 and start again. 34 = 8 x 4 + 2, so take the second place: 9. Option d is the last digit for the power 35.
+
+N: 9
+U: 5
+T: LCM, events that meet again
+Q: Three bells ring at intervals of 12, 18 and 24 minutes. They ring together at 9:00 a.m. When will they next ring together?
+a) 10:12 a.m.
+b) 9:54 a.m.
+c) 10:24 a.m.
+d) 9:06 a.m.
+ANS: a
+EXP: The time must be a multiple of 12, 18 and 24. The LCM is 72 minutes, so 10:12 a.m. Option b adds the three numbers (54), and option d uses the HCF, 6. An HCF is for cutting into equal pieces, not for meeting again.
+
+N: 10
+U: 5
+T: Four short sums matched
+Q: Match each question in List I with its answer in List II.
+|! List I | List II |
+| A. The average of the first 11 odd numbers | I. 15 |
+| B. The years in which a sum becomes four times itself at simple interest, if it doubles in 5 years | II. 20 |
+| C. 12.5% of 160 | III. 13 |
+| D. The smaller of two numbers whose sum is 30 and whose difference is 4 | IV. 11 |
+a) A-IV, B-II, C-I, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-II, C-IV, D-III
+ANS: b
+EXP: C is easiest: 160/8 = 20, so C-II, and a and d go. A: the average of the first n odd numbers is n, so 11. B: (4 - 1) x 5 = 15; the trap is 4 x 5 = 20, which leads to option a. D: (30 - 4)/2 = 13.
+
+N: 11
+U: 5
+T: Values in ascending order
+Q: Arrange these values in ascending order.
+A. 2 to the power 6
+B. The sum of the first ten natural numbers
+C. Half of the cube of 5
+D. 15% of 440
+a) B, A, C, D
+b) D, A, C, B
+c) B, C, A, D
+d) C, B, A, D
+ANS: c
+EXP: A = 64, B = 55, C = 125/2 = 62.5, D = 66. So B, C, A, D. B is the smallest by far, which removes b and d. Then only C against A matters: 62.5 is less than 64. Option b is the descending order.
+
+N: 12
+U: 5
+T: Circle and per cent, two statements
+Q: Two statements are given.
+Statement I: If the radius of a circle grows by 10%, its circumference grows by 10%.
+Statement II: If the radius of a circle grows by 10%, its area grows by 20%.
+a) Both Statement I and Statement II are true
+b) Statement I is false but Statement II is true
+c) Both Statement I and Statement II are false
+d) Statement I is true but Statement II is false
+ANS: d
+EXP: The circumference depends on the radius once, so it also grows by 10%. The area depends on radius x radius: 1.1 x 1.1 = 1.21, a growth of 21%. Statement II forgets the 1% that comes from 10% of 10%.
+
+N: 13
+U: 5
+T: Per cents in a chain
+Q: A is 20% more than B, and B is 20% less than C. Which statement is true?
+a) A is equal to C
+b) A is 4% less than C
+c) A is 4% more than C
+d) A is 2% less than C
+ANS: b
+EXP: Let C be 100. Then B is 80 and A is 80 x 1.2 = 96, which is 4% less than C. Option a takes it that 20% up and 20% down cancel, but the 20% up is counted on the smaller number, 80.
+
+N: 14
+U: 5
+T: Divisibility
+Q: The product of any three whole numbers in a row, such as 7 x 8 x 9, can always be divided by which of these?
+a) 6
+b) 9
+c) 12
+d) 4
+ANS: a
+EXP: Of three numbers in a row one is a multiple of 3 and at least one is even, so 6 always divides. Kill the other options with the smallest case: 1 x 2 x 3 = 6, and 4, 9 and 12 do not divide 6. The example 504 can be divided by all four, which shows that one example proves nothing.
+
+N: 15
+U: 5
+T: Types of reasoning matched
+Q: Match the type of reasoning in List I with its mark in List II.
+|! List I | List II |
+| A. Deductive | I. A point is carried from one case to a similar case |
+| B. Inductive | II. The conclusion follows of necessity |
+| C. Analogical | III. The likeliest explanation of a fact is accepted for the time being |
+| D. Abductive | IV. A general claim is drawn from a number of cases |
+a) A-IV, B-II, C-I, D-III
+b) A-II, B-IV, C-III, D-I
+c) A-II, B-III, C-I, D-IV
+d) A-II, B-IV, C-I, D-III
+ANS: d
+EXP: Necessity marks deduction (A-II), which removes a. Similar cases mark analogy (C-I), which removes b. A general claim from cases is induction (B-IV). The pair most often mixed up is B and D: induction gives a rule, abduction gives an explanation.
+
+N: 16
+U: 5
+T: Average of two-digit numbers, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): The average of all two-digit numbers is 54.5.
+Reason (R): When numbers follow one another in equal steps, their average is half of the sum of the first and the last.
+a) Both A and R are true but R is not the correct explanation of A
+b) Both A and R are true and R is the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: b
+EXP: The two-digit numbers run from 10 to 99 in steps of 1, so their average is (10 + 99)/2 = 54.5, and R is the very rule used. R is true for any equal steps because each pair from the two ends has the same sum. Starting from 1 or ending at 100 would give another value.

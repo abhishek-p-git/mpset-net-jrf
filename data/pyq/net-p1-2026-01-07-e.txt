@@ -1,0 +1,658 @@
+# id: net-p1-2026-01-07-e
+# title: UGC NET Paper 1, 7 January 2026, evening
+# exam: UGC NET
+# cycle: December 2025
+# short: 7 Jan 2026 E
+# paper: 1
+# held: 7 January 2026, second shift
+# sort: 2025.12
+# key: Answer key given with the paper by Vision JRF (its page does not say whether it is NTA's final key)
+# source: https://visionjrf.com/previous-year-papers/p1-2026-01-07-e
+# complete: no, 47 of 50; questions 33, 35 and 39 left out because they are given only as pictures
+
+P: Marks of six students, A to F, in six subjects. Maximum marks are given in the first row.
+|! Student | S1 | S2 | S3 | S4 | S5 | S6 |
+| Maximum | 160 | 160 | 120 | 120 | 200 | 240 |
+| A | 80 | 84 | 66 | 56 | 154 | 150 |
+| B | 120 | 100 | 84 | 76 | 136 | 132 |
+| C | 128 | 72 | 64 | 70 | 144 | 160 |
+| D | 84 | 130 | 96 | 84 | 104 | 168 |
+| E | 64 | 128 | 90 | 92 | 174 | 70 |
+| F | 70 | 96 | 60 | 56 | 164 | 100 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: What are the overall percentages of marks of student A and student B in all subjects taken together?
+a) 55% and 62.8%
+b) 56% and 63.8%
+c) 57% and 61.8%
+d) 59% and 64.8%
+ANS: d
+EXP: The maximum marks add up to 1000, so the total divided by 10 is the percentage. A: 590, which is 59%. B: 648, which is 64.8%. A's total alone is enough to choose.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Averages, table
+Q: What are the average marks of all the students in S5 and in S6, in that order?
+a) 142 and 130
+b) 144 and 128
+c) 146 and 130
+d) 148 and 126
+ANS: c
+EXP: S5: 154 + 136 + 144 + 104 + 174 + 164 = 876, and 876/6 = 146. S6: 150 + 132 + 160 + 168 + 70 + 100 = 780, and 780/6 = 130. The four first numbers are all different, so S5 alone decides.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Ratio, table
+Q: What is the ratio of the total marks of student B in all subjects to the total marks of student E in all subjects?
+a) 26 : 27
+b) 108 : 103
+c) 16 : 17
+d) 46 : 47
+ANS: b
+EXP: B has 648 and E has 618. Divide both by 6: 108 : 103. B's total is the larger, and option b is the only ratio whose first number is larger.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: If at least 65% in the aggregate is needed for a first division, how many students get a first division?
+a) 5
+b) 3
+c) 2
+d) 1
+ANS: d
+EXP: Out of 1000, the totals are A 590, B 648, C 638, D 666, E 618 and F 546. Only D reaches 650. B misses by 2 marks, so do not round 64.8% up to 65%.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: In S1, the marks of B and C together are about what percentage more than the marks of A, D and E together?
+a) 8.77
+b) 9.66
+c) 10.53
+d) 11.67
+ANS: a
+EXP: B and C: 120 + 128 = 248. A, D and E: 80 + 84 + 64 = 228. The difference is 20, and 20/228 = 8.77%.
+
+P: end
+N: 6
+U: 1
+L: p1-01-02
+T: CASEL, social and emotional learning
+Q: Which of these are core social and emotional competencies in the CASEL framework?
+A. Self-management
+B. Self-awareness
+C. Relationship skills
+D. Social awareness
+E. Responsible decision making
+a) C, D and E only
+b) A, B, C, D and E
+c) A and D only
+d) B, C and E only
+ANS: b
+EXP: CASEL names exactly these five: two about the self, two about others, and responsible decision making. When a list matches a known set of five, take the option with all of them.
+
+N: 7
+U: 1
+L: p1-01-02
+T: Heuristics and biases
+Q: Overestimating the chance of an event because of how often it has happened in the past is known as
+a) hindsight bias
+b) availability heuristic
+c) representativeness heuristic
+d) divergent thinking
+ANS: b
+EXP: We judge as likely whatever comes to mind easily, and frequent events come to mind first. Hindsight bias is "I knew it all along" after the event, and representativeness judges by likeness to a typical case.
+
+N: 8
+U: 8
+L: p1-08-05
+T: SWAYAM Prabha, channels
+Q: What is the name of SWAYAM Prabha channel 05, whose theme is "Information, Communication and Management Studies"?
+a) SANSKRITI
+b) SAARASWAT
+c) PRABANDHAN
+d) PRABODH
+ANS: c
+EXP: Prabandhan is the Hindi word for management, so the name contains the theme. Sanskriti means culture, and it suits arts and humanities.
+
+N: 9
+U: 1
+L: p1-01-02
+T: Self-directed learning
+Q: Which of these are main features of self-directed learning?
+A. Passive learning
+B. Extension of learning
+C. Taking ownership of learning
+D. Teacher-centred learning
+E. Self-monitoring
+a) A, D and E only
+b) B and D only
+c) B, C and E only
+d) A and E only
+ANS: c
+EXP: In self-directed learning the learner sets goals, takes charge and checks progress. Passive and teacher-centred learning are the opposite, and cutting A and D leaves one option.
+
+N: 10
+U: 1
+L: p1-01-05
+T: Online teaching tools
+Q: In a live online tutorial in mathematics, a teacher wants to show visually how to solve problems and equations. Which software or tool supports this best?
+a) Adobe Illustrator
+b) Camtasia
+c) Jamboard
+d) Kahoot
+ANS: c
+EXP: Jamboard was Google's digital whiteboard, on which a teacher can write out the steps live. Camtasia records and edits the screen, Kahoot runs quizzes and Illustrator is for graphic design. Google closed Jamboard at the end of 2024, so today another whiteboard app would take its place.
+
+N: 11
+U: 2
+L: p1-02-02
+T: Longitudinal research
+Q: Which statements are correct?
+A. A panel study is a type of longitudinal research.
+B. A cohort study is a type of longitudinal research.
+C. A panel study is a type of cross-sectional research.
+D. A cohort study is a type of cross-sectional research.
+a) A and B only
+b) A and D only
+c) B and C only
+d) C and D only
+ANS: a
+EXP: Both return to people over time. A panel follows the same individuals, and a cohort study follows a group with something in common, such as the year of birth. Cross-sectional research looks only once.
+
+N: 12
+U: 2
+L: p1-02-02
+T: Experimental group
+Q: In a research study, the group that receives the manipulated independent variable is generally called the
+a) placebo group
+b) control group
+c) independent group
+d) experimental group
+ANS: d
+EXP: The experimental group gets the treatment, and the control group does not, so that the two can be compared. A placebo group gets a dummy treatment.
+
+N: 13
+U: 2
+L: p1-02-03
+T: Variables, discrete
+Q: Which of these are discrete variables?
+A. Number of students in each class of a school
+B. Number of heads in ten tosses of a coin
+C. Marks in an objective examination with negative marking
+D. Height of the students in a school
+a) A, B and C only
+b) A and B only
+c) A, B and D only
+d) C and D only
+ANS: a
+EXP: A discrete variable moves in separate jumps. Marks with negative marking may be fractions or below zero, but they still take only certain fixed values, so C is discrete. Height can take any value, so it is continuous. Option b tempts those who think that discrete means whole numbers.
+
+N: 14
+U: 2
+L: p1-02-06
+T: Quantiles, order
+Q: Arrange these measures in increasing order of value for a given set of data.
+A. 6th decile
+B. 3rd quartile
+C. Median
+D. 70th percentile
+a) A, B, C, D
+b) C, A, D, B
+c) C, B, A, D
+d) B, C, A, D
+ANS: b
+EXP: Turn each into a percentile: median 50, 6th decile 60, 70th percentile 70, 3rd quartile 75. Then the order is plain.
+
+N: 15
+U: 2
+L: p1-02-06
+T: t-test, uses
+Q: Student's t-test is useful for testing
+A. the significance of the difference between two sample means
+B. the independence of attributes
+C. the significance of a correlation coefficient
+D. the analysis of variance
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and C only
+ANS: d
+EXP: The t-test compares two means and also tests whether r differs from zero. Independence of attributes is tested by chi-square, and the analysis of variance uses the F-test.
+
+N: 16
+U: 4
+L: p1-04-05
+T: Audience attention
+Q: In mediated communication, the attention of the audience is considered
+a) a human liability
+b) a scarce resource
+c) a visibility product
+d) a regulated liability
+ANS: b
+EXP: People have limited time, and many media compete for it, so attention is scarce and valuable. This idea is called the attention economy. Two options use "liability", which is a burden, while every medium wants attention.
+
+N: 17
+U: 4
+L: p1-04-05
+T: Turkle, the second self
+Q: Which of these has been called the "second self"?
+a) The telephone
+b) The radio
+c) The television
+d) The computer
+ANS: d
+EXP: *The Second Self: Computers and the Human Spirit* (1984) is a book by Sherry Turkle. She studied how people see themselves through the computers they use.
+
+N: 18
+U: 4
+L: p1-04-05
+T: Castells, interactive society
+Q: Which of these are features of the "interactive society"?
+A. Non-electronic communication
+B. Networked integration
+C. Multimedia
+D. Digitisation
+E. Uncultured media environment
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, B and E only
+ANS: b
+EXP: Manuel Castells used this phrase for a society built on digital, networked and multimedia communication. "Non-electronic" goes against all of that, so A is out, and "uncultured" is a made-up description.
+
+N: 19
+U: 4
+L: p1-04-05
+T: Electronic communication, forms
+Q: Which of these can be placed under electronically based communication?
+A. Typographic
+B. Audio-visual
+C. Computer-mediated
+D. Personal conversation
+E. Cylinder press
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, D and E only
+ANS: a
+EXP: Castells lists typographic, audio-visual and computer-mediated as forms of electronically based communication. "Typographic" means text here, and text can be electronic too. A personal conversation needs no machine, and a cylinder press is a mechanical printing press.
+
+N: 20
+U: 4
+L: p1-04-01
+T: Signs, signals and symbols
+Q: Match the term with its description.
+| A. Natural sign | I. An artificial sign to which the response is less certain |
+| B. Artificial sign | II. Something represented in nature |
+| C. Signal | III. Something constructed in the social world |
+| D. Symbol | IV. An artificial sign that produces a predictable response |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-II, C-III, D-IV
+ANS: a
+EXP: Dark clouds are a natural sign of rain (A-II), and that pair gives the answer. A red traffic light is a signal, since everybody stops, while a symbol such as a flag or a word can mean different things to different people.
+
+N: 21
+U: 5
+L: p1-05-04
+T: Simple equations, hits and misses
+Q: A person gets Rs. 1 for each hit on a target and loses Rs. 1 for each miss. After 100 shots the person has Rs. 40. How many shots missed?
+a) 30
+b) 40
+c) 60
+d) 70
+ANS: a
+EXP: Hits + misses = 100 and hits - misses = 40, so misses = (100 - 40)/2 = 30. Option d is the number of hits.
+
+N: 22
+U: 5
+L: p1-05-06
+T: Successive discounts
+Q: Three successive discounts of 10%, 25% and 35% on the marked price are equal to a single discount of about
+a) 56.1%
+b) 43.9%
+c) 70%
+d) 50.2%
+ANS: a
+EXP: 0.90 x 0.75 x 0.65 = 0.43875, so the buyer pays 43.9% and the discount is 56.1%. Option b is the price paid, not the discount, and option c is the simple sum.
+
+N: 23
+U: 5
+L: p1-05-07
+T: Speed and time
+Q: A car travels from city A to city B at a constant speed. If the speed is raised by 20 km/h, it arrives 1 hour early. If the speed is lowered by 20 km/h, it arrives 2 hours late. What is the usual travel time?
+a) 2 hours
+b) 4 hours
+c) 8 hours
+d) 10 hours
+ANS: b
+EXP: With speed v and time t: (v + 20)(t - 1) = vt gives 20t - v = 20, and (v - 20)(t + 2) = vt gives 2v - 20t = 40. Adding them, v = 60 and t = 4. Test it: 240 km takes 3 hours at 80 km/h and 6 hours at 40 km/h.
+
+N: 24
+U: 5
+L: p1-05-04
+T: Ages, ratio
+Q: The present ages of three persons are in the ratio 4 : 5 : 7. Seven years ago the sum of their ages was 59 years. What is the present age of the youngest?
+a) 15 years
+b) 20 years
+c) 25 years
+d) 35 years
+ANS: b
+EXP: All three were 7 years younger, so the present sum is 59 + 21 = 80. 16 parts = 80, one part = 5, and the youngest is 4 x 5 = 20. Adding 7 only once is the usual slip.
+
+N: 25
+U: 5
+L: p1-05-02
+T: Letter coding, alternate shift
+Q: In a code, "DRIVE" is written as "GOLSH". How will "COINS" be written?
+a) FKKOU
+b) EKLPV
+c) FLLKV
+d) ELKPU
+ANS: c
+EXP: The letters move +3, -3, +3, -3, +3: D to G, R to O, I to L, V to S, E to H. So C to F, O to L, I to L, N to K, S to V, which is FLLKV.
+
+N: 26
+U: 6
+L: p1-06-06
+T: Fallacy, begging the question
+Q: "The world is so intelligently organised that it must have been made by an intelligent God." Which fallacy does this argument commit?
+a) Hasty generalisation
+b) Begging the question
+c) Equivocation
+d) Slippery slope
+ANS: b
+EXP: To call the world "intelligently organised" already takes for granted an intelligent organiser, which is what has to be proved. The conclusion is hidden in the premise, and that is begging the question (petitio principii).
+
+N: 27
+U: 6
+L: p1-06-02
+T: Square of opposition, E false
+Q: If the statement "No fishes are mammals" is false, which proposition can be immediately inferred to be true?
+a) Some fishes are mammals
+b) All fishes are mammals
+c) Some fishes are not mammals
+d) All mammals are fishes
+ANS: a
+EXP: The contradictory of E is I, so a false "No S is P" makes "Some S is P" true. Nothing certain follows about "all", so option b goes too far. Use only the logic here and forget what you know about fish.
+
+N: 28
+U: 6
+L: p1-06-03
+T: Equivalent propositions
+Q: Which of these statements are logically equivalent?
+A. All non-bovines are cats.
+B. No cats are bovines.
+C. All cats are non-bovines.
+D. No bovines are cats.
+a) B, C and D only
+b) A and C only
+c) B and D only
+d) A, B and C only
+ANS: a
+EXP: An E proposition can be converted, so B and D are the same, and the obverse of B is C. A is C turned round, and an A proposition cannot simply be turned round. Option c is correct as far as it goes but leaves out C.
+
+N: 29
+U: 6
+L: p1-06-01
+T: Validity, statements
+Q: Which of these statements are true?
+A. Validity is an attribute of deductive arguments.
+B. Validity can be attributed to a single proposition.
+C. In a valid argument all the premises must be true.
+D. A valid deductive argument cannot have all true premises and a false conclusion.
+a) B and C only
+b) A, C and D only
+c) A and D only
+d) C and D only
+ANS: c
+EXP: A valid argument may have false premises; what matters is that the conclusion would follow if they were true, so C is false. An argument that is valid and has true premises is called sound. Propositions are true or false, never valid, so B is false.
+
+N: 30
+U: 6
+L: p1-06-09
+T: Hetvabhasa, savyabhicara
+Q: Which argument is fallacious because its middle term is found in both positive and negative instances, which breaks the rule that it must not be present in negative instances?
+a) Fire is cold because it is a substance
+b) The hill has fire because it is knowable
+c) Sound is eternal because it is produced
+d) Wherever there is fire there is smoke
+ANS: b
+EXP: Everything is knowable, things with fire (a kitchen) and things without fire (a lake), so the reason proves nothing. This is sādhāraṇa savyabhicāra, the reason that is too wide. Option c is viruddha, and option a is bādhita, because we can feel that fire is hot.
+
+N: 31
+U: 8
+L: p1-08-03
+T: Semantic web
+Q: Which term describes the stage in the evolution of the World Wide Web in which information can be read and understood by machines, far beyond what is possible now?
+a) Dynamic web
+b) Web browser
+c) Semantic web
+d) Static web
+ANS: c
+EXP: Semantic means to do with meaning: data are tagged so that computers can work with what they mean. Tim Berners-Lee gave the idea. A browser is only the program with which we open web pages.
+
+N: 32
+U: 8
+L: p1-08-03
+T: Bluetooth
+Q: What is Bluetooth technology?
+a) A technology that travels with its users and lets them download software, e-mail and web pages to a laptop or mobile device
+b) Any operation that is carried out without a hard-wired connection
+c) A wireless Personal Area Network technology that sends signals over short distances among cell phones, computers and other devices
+d) Communication for devices owned by a single user that works over a short distance
+ANS: c
+EXP: The key words are wireless, personal area network and short distance. Option b describes wireless technology in general, and option d gives the idea of a personal area network without the wireless part.
+
+N: 34
+U: 8
+L: p1-08-03
+T: World Wide Web, versions
+Q: Which statements about the evolution of the World Wide Web are true?
+A. Web 2.0 is the "participative social web".
+B. Web 1.0 is the "read-only web".
+C. Three main applications of Web 2.0 are YouTube, wikis and blogs.
+D. Web 3.0 is the "read, write, execute web".
+a) A, B and C only
+b) A and C only
+c) B and D only
+d) A, B, C and D
+ANS: d
+EXP: The steps are easy to remember: Web 1.0 read, Web 2.0 read and write, Web 3.0 read, write and execute. YouTube, wikis and blogs all run on what users add, which is the mark of Web 2.0. All four statements hold.
+
+N: 36
+U: 9
+L: p1-09-07
+T: Convention on Biological Diversity
+Q: In which year did India become a party to the Convention on Biological Diversity (CBD)?
+a) 1992
+b) 1993
+c) 1994
+d) 1995
+ANS: c
+EXP: The convention was opened for signature at the Rio Earth Summit in 1992 and came into force in 1993. India ratified it and became a party in 1994, and passed its Biological Diversity Act in 2002. Option a is the year of signing.
+
+N: 37
+U: 9
+L: p1-09-06
+T: Earthquake waves
+Q: Which of these waves is produced during an earthquake?
+a) N-wave
+b) O-wave
+c) P-wave
+d) Q-wave
+ANS: c
+EXP: P stands for primary: these waves are the fastest and reach the instrument first. S-waves (secondary) follow, and surface waves, which come last, do most of the damage.
+
+N: 38
+U: 9
+L: p1-09-05
+T: Geothermal power plants
+Q: Geothermal power plants are much like fossil fuel and nuclear plants, except that they do not need
+A. vapour-dominated hydrothermal resources
+B. a boiler
+C. a fission reactor
+D. a turbine generator
+a) A, B and C only
+b) B and C only
+c) A and D only
+d) B, C and D only
+ANS: b
+EXP: The Earth supplies the heat and steam, so there is nothing to burn in a boiler and no reactor. The steam must still turn a turbine, so D is needed. A is the source on which such plants run.
+
+N: 40
+U: 9
+L: p1-09-03
+T: Water treatment, secondary
+Q: In which water treatment process is additional BOD (Biological Oxygen Demand) provided for, in order to remove biological material?
+a) Primary treatment process
+b) Secondary treatment process
+c) Tertiary treatment process
+d) Advanced treatment process
+ANS: b
+EXP: Secondary treatment is the biological stage: microbes are given plenty of air and eat up the organic matter, so the BOD of the water falls. Primary treatment is physical (screening and settling), and tertiary treatment removes nutrients, germs and what is left.
+
+N: 41
+U: 10
+L: p1-10-02
+T: Curzon, Simla Conference 1901
+Q: How did Lord Curzon describe the Simla Conference of 1901?
+a) High-level Education Commission
+b) High Power Education Commission
+c) Secret Education Commission
+d) Confidential Education Commission
+ANS: c
+EXP: The conference of September 1901 met behind closed doors and no Indian was invited, which made people suspicious of Curzon's plans. "Secret" fits that story. It led to the Indian Universities Commission of 1902 and the Universities Act of 1904.
+
+N: 42
+U: 10
+L: p1-10-01
+T: Ancient universities, Sridhanya Katak
+Q: Which ancient university stood on the banks of the river Krishna in Vidarbha?
+a) Sridhanya Katak
+b) Takshashila
+c) Nalanda
+d) Sakya
+ANS: a
+EXP: Sridhanya Katak (Dhanyakataka) was a Buddhist centre on the Krishna, near Amaravati. The river is the surest clue: Takshashila was in the far north-west and Nalanda in Bihar.
+
+N: 43
+U: 10
+L: p1-10-04
+T: Institutions of National Importance
+Q: Which universities were institutions of national importance at the commencement of the Constitution?
+A. Benares Hindu University
+B. Aligarh Muslim University
+C. Delhi University
+D. Hyderabad University
+E. Calicut University
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, D and E only
+ANS: a
+EXP: Entry 63 of the Union List names BHU, AMU and Delhi University. The universities of Hyderabad (1974) and Calicut (1968) did not exist in 1950, so D and E fall without any knowledge of the entry.
+
+N: 44
+U: 10
+L: p1-10-05
+T: Environmental education, topics
+Q: Which topics must environmental education include?
+A. Personal hygiene
+B. Biological diversity
+C. Waste management
+D. Pollution
+E. Wildlife conservation
+a) A, B and C only
+b) B, C, D and E only
+c) A, B, D and E only
+d) A, C, D and E only
+ANS: b
+EXP: Biodiversity, waste, pollution and wildlife are all about the environment that we share. Personal hygiene is about one's own body and belongs to health education. Drop A and only one option remains.
+
+N: 45
+U: 10
+L: p1-10-02
+T: Commissions, chairpersons
+Q: Match the commission or body with the person who headed it.
+| A. First Indian Education Commission | I. T. Raleigh |
+| B. Indian Universities Commission | II. M. E. Sadler |
+| C. Calcutta University Commission | III. J. E. D. Bethune |
+| D. Council of Education | IV. W. W. Hunter |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Hunter headed the first commission in 1882 (A-IV), and this pair alone gives the answer. Raleigh's commission came in 1902 and Sadler's in 1917. Bethune also founded a well-known school for girls in Calcutta in 1849.
+
+P: (Passage summarised in our own words.) Christian missionaries had been active in the Indian subcontinent since the 1700s, and their work grew as British rule grew, first under the East India Company and then under the Crown. A change in the Company's charter in 1813 opened India to them. Their deepest influence was through education. The first educational missionaries looked on Western learning mainly as a way to win converts, but by the 1870s the hope of converting Brahmans and other high castes in this way had been given up. The large Anglican societies, such as the CMS, the LMS, the SPG and the Cambridge Mission to Delhi, mostly taught in high schools and colleges in North India, and in the United Provinces they ran half of these. American societies worked mainly with lower-caste communities and did less in higher education. So the Anglican schools taught the communities that later became central to the Indian nationalist movement.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: missionaries and education
+Q: Which society or societies took part in teaching in the high schools and colleges of North India?
+a) American Missionary Society
+b) European Missionary Society
+c) Anglican missionary societies
+d) Central Indian Missionary Society
+ANS: c
+EXP: The passage links high schools and colleges with the large Anglican societies. The American societies are mentioned for a different kind of work, and the other two names do not occur at all.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: missionaries and education
+Q: At first, educational missionaries saw Western learning as
+a) a way to spread business
+b) a way to improve the health of the community
+c) a way to have political control
+d) a way to spread Christianity
+ANS: d
+EXP: The passage says that they saw it mainly as a way to win converts. Political control may come to mind because British rule is mentioned, but the passage does not give it as their aim.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: missionaries and education
+Q: When did Christian missionaries begin their activities in the Indian subcontinent?
+a) 1600s
+b) 1700s
+c) 1800s
+d) 1900s
+ANS: b
+EXP: The first sentence says 1700s. The year 1813 is the trap: it is when the charter gave them open access, not when they began.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: missionaries and education
+Q: Which of these was NOT an active Anglican missionary society?
+a) The Church Missionary Society (CMS)
+b) The London Missionary Society (LMS)
+c) The Society for the Propagation of the Gospel (SPG)
+d) American Missionary Society (AMS)
+ANS: d
+EXP: The passage lists CMS, LMS and SPG among the Anglican societies and sets the American ones apart from them. Answer from the list in the passage.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: missionaries and education
+Q: Which society worked mainly with the lower-caste communities in India?
+a) The Church Missionary Society (CMS)
+b) American Missionary Society (AMS)
+c) The London Missionary Society (LMS)
+d) The Society for the Propagation of the Gospel (SPG)
+ANS: b
+EXP: The passage gives this work to the American societies. The other three are Anglican in the passage and taught mostly in high schools and colleges, so they can be ruled out together.

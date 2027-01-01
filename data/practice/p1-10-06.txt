@@ -1,0 +1,157 @@
+# id: pr-p1-10-06
+# title: Practice: NEP 2020
+# paper: 1
+# lesson: p1-10-06
+
+N: 1
+U: 10
+T: NEP 2020, target years
+Q: Match the target of NEP 2020 in List I with its year in List II.
+| A. All higher education institutions to be multidisciplinary | I. 2025 |
+| B. Gross Enrolment Ratio of 50% in higher education | II. 2030 |
+| C. Foundational literacy and numeracy for all in primary school | III. 2035 |
+| D. A large multidisciplinary institution in or near every district | IV. 2040 |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-II, D-I
+c) A-IV, B-III, C-I, D-II
+d) A-II, B-III, C-I, D-IV
+ANS: c
+EXP: The ladder runs from the smallest child upwards: 2025 for basic reading, 2030 for one institution in each district, 2035 for enrolment, 2040 for all institutions. Option d is tempting because it gives the district target the last year, but one good institution in a district comes before all of them change.
+
+N: 2
+U: 10
+T: NEP 2020, kinds of university
+Q: In NEP 2020 a research-intensive university is one that
+a) places equal emphasis on teaching and research
+b) does research and no undergraduate teaching
+c) places greater emphasis on teaching but conducts significant research
+d) is funded only by industry for applied research
+ANS: a
+EXP: The policy defines it by *equal* weight to teaching and research. Option c is the definition of a teaching-intensive university. Option b describes a research institute, and the policy wants to end that separation of teaching from research.
+
+N: 3
+U: 10
+T: National Credit Framework, calculation
+Q: A learner completes 1,800 notional learning hours under the National Credit Framework. How many credits has the learner earned, and which qualification can be claimed on leaving an undergraduate programme at this point?
+a) 45 credits, a certificate
+b) 60 credits, a diploma
+c) 90 credits, a diploma
+d) 60 credits, a certificate
+ANS: d
+EXP: One credit is 30 hours, so 1800/30 = 60 credits. A certificate needs 40 credits and a diploma 80, so the learner has crossed the first step but not the second. Option b has the right credits but counts one and a half years as two.
+
+N: 4
+U: 10
+T: NEP 2020, B.Ed. routes
+Q: Under NEP 2020, for whom is the one-year B.Ed. meant?
+a) Anyone who has passed class 12
+b) Those who hold a four-year Bachelor's degree or a Master's degree in a subject
+c) Those who hold a three-year Bachelor's degree only
+d) Teachers with ten years of service and no degree
+ANS: b
+EXP: The longer the earlier study, the shorter the B.Ed.: four years after class 12, two years after a three-year degree, one year after a four-year degree or a Master's. Option c describes the two-year course.
+
+N: 5
+U: 10
+T: NEP 2020, NHERC
+Q: The National Higher Education Regulatory Council proposed in NEP 2020 is to be a single point regulator for higher education, but not for
+a) teacher education and engineering
+b) management and architecture
+c) medical and legal education
+d) private and deemed universities
+ANS: c
+EXP: The policy keeps medical and legal education outside the council. Teacher education is clearly included, which makes a wrong, and private institutions are to be regulated on the same footing as public ones, which makes d wrong.
+
+N: 6
+U: 10
+T: NEP 2020, language in schools
+Q: Two statements are given on NEP 2020.
+Statement I: Wherever possible, the medium of instruction is to be the home language or mother tongue at least until Grade 5.
+Statement II: Of the three languages a child learns, at least one is to be native to India.
+a) Statement I is true but Statement II is false
+b) Statement I is false but Statement II is true
+c) Both Statement I and Statement II are true
+d) Both Statement I and Statement II are false
+ANS: a
+EXP: The policy asks for at least *two* of the three languages to be native to India, so Statement II changes a number. Statement I gives the policy's wording, which adds "preferably till Grade 8 and beyond".
+
+N: 7
+U: 10
+T: NEP 2020, school examinations
+Q: Besides the board examinations, NEP 2020 wants all students to take school examinations in which grades?
+a) 2, 4 and 6
+b) 1, 5 and 9
+c) 4, 7 and 11
+d) 3, 5 and 8
+ANS: d
+EXP: Grades 3, 5 and 8 are to be tested by the appropriate authority, to follow progress and not to fail children. Grades 5 and 8 are also the last classes of the preparatory and middle stages, which makes them easy to remember. Grade 3 checks that basic reading and number skills are in place.
+
+N: 8
+U: 10
+T: Academic Bank of Credits
+Q: An assertion and a reason are given.
+Assertion (A): A student who leaves a degree programme after two years can come back later and finish the degree.
+Reason (R): The Academic Bank of Credits stores the credits that a student has earned at recognised institutions.
+a) (A) is not correct but (R) is correct
+b) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+c) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+d) (A) is correct but (R) is not correct
+ANS: b
+EXP: Coming back is possible only if the earlier work still counts, and the bank keeps it on record. So R tells us how A works. Option c would need a reason that is true but does not help the student to return.
+
+N: 9
+U: 10
+T: NEP 2020, equity measures
+Q: Which of these does NEP 2020 propose for Socio-Economically Disadvantaged Groups?
+A. Gender Inclusion Fund
+B. Special Education Zones
+C. Separate universities for each disadvantaged group
+D. Pupil-teacher ratio under 25 to 1 in areas with many such children
+a) A, B and C only
+b) A, C and D only
+c) A, B and D only
+d) B, C and D only
+ANS: c
+EXP: The policy wants inclusion in common, multidisciplinary institutions, so separate universities (C) go against its spirit, and the three options with C fall. The fund, the zones and the smaller classes are all in its chapters on teachers and on equity in schools.
+
+N: 10
+U: 10
+T: NEP 2020 in practice, order
+Q: Arrange these steps in the order in which they were taken.
+A. Anusandhan National Research Foundation Act
+B. NIPUN Bharat mission
+C. Viksit Bharat Shiksha Adhishthan Bill introduced in the Lok Sabha
+D. CUET held for undergraduate admission for the first time
+E. Cabinet approval of One Nation One Subscription
+a) B, D, E, A, C
+b) D, B, A, E, C
+c) B, A, D, E, C
+d) B, D, A, E, C
+ANS: d
+EXP: NIPUN Bharat 2021, CUET 2022, ANRF Act 2023, One Nation One Subscription November 2024, the Bill December 2025: one step for each year. Option a puts the subscription before the research foundation, but the foundation had its Act a year earlier.
+
+N: 11
+U: 10
+T: NEP 2020, classical languages
+Q: For which group of languages does NEP 2020 propose a national institute, or institutes?
+a) Pali, Persian and Prakrit
+b) Punjabi, Persian and Portuguese
+c) Pali, Punjabi and Pashto
+d) Sanskrit, Arabic and Greek
+ANS: a
+EXP: The three P languages that carry much of India's older literature are Pali, Persian and Prakrit. Options b and c use the same letter to confuse, with languages that are living regional or foreign tongues. Sanskrit is supported through its own universities.
+
+N: 12
+U: 10
+T: NEP 2020, school stages
+Q: Which statements about the 5+3+3+4 design are correct?
+A. It adds up to 15 years.
+B. The foundational stage ends with class 2.
+C. The preparatory stage covers classes 6 to 8.
+D. The secondary stage covers four classes.
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: Classes 6 to 8 make the middle stage; the preparatory stage is classes 3 to 5. So C is false and only b is without it. The foundational stage has three years of pre-school with classes 1 and 2, and the secondary stage has classes 9 to 12.

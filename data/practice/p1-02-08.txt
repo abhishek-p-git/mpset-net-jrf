@@ -1,0 +1,158 @@
+# id: pr-p1-02-08
+# title: Practice: ICT in research and research ethics
+# paper: 1
+# lesson: p1-02-08
+
+N: 1
+U: 2
+T: h-index, sum
+Q: The seven papers of an author have been cited 5, 40, 2, 9, 18, 6 and 5 times. What is the author's h-index?
+a) 4
+b) 5
+c) 6
+d) 7
+ANS: b
+EXP: In falling order: 40, 18, 9, 6, 5, 5, 2. The fifth paper has 5 citations, which is enough; the sixth also has 5, but it would need 6. So h = 5. Option c comes from counting the sixth paper, and 7 is only the number of papers.
+
+N: 2
+U: 2
+T: Impact factor, sum
+Q: A journal published 100 articles in 2024 and 80 in 2025. In 2026 these articles were cited 450 times. What is its two-year impact factor for 2026?
+a) 4.5
+b) 5.6
+c) 2.5
+d) 0.4
+ANS: c
+EXP: Divide the citations of the year by the articles of the two years before it: 450 / 180 = 2.5. Options a and b divide by one year's articles only. Option d turns the fraction upside down.
+
+N: 3
+U: 2
+T: INFLIBNET services
+Q: Match the service in List I with its work in List II.
+|! List I | List II |
+| A. Shodhganga | I. Synopses of research in progress |
+| B. ShodhGangotri | II. Research output pages of an institution |
+| C. ShodhShuddhi | III. Full text of Indian doctoral theses |
+| D. IRINS | IV. Plagiarism-checking software |
+a) A-III, B-I, C-IV, D-II
+b) A-I, B-III, C-IV, D-II
+c) A-III, B-I, C-II, D-IV
+d) A-III, B-II, C-IV, D-I
+ANS: a
+EXP: The river Ganga begins at Gangotri: the synopsis comes first (B-I) and the full thesis later (A-III). That leaves a and c. Shuddhi means purification, so it is the plagiarism check (C-IV), and a is right.
+
+N: 4
+U: 2
+T: UGC plagiarism rules, Level 2
+Q: A similarity of 52 per cent is found in a doctoral thesis. What follows under the UGC Regulations of 2018?
+a) The student submits a revised script within six months
+b) The registration of the student is cancelled
+c) There is no penalty, because the work can be corrected
+d) The student may not submit a revised script for one year
+ANS: d
+EXP: 52 lies above 40 and up to 60, so it is Level 2, for which the student is kept from submitting a revised script for one year. Option a is the rule for Level 1 and option b for Level 3.
+
+N: 5
+U: 2
+T: Forms of misconduct
+Q: Match the practice in List I with the case in List II.
+|! List I | List II |
+| A. Fabrication | I. One study is cut into five very thin papers |
+| B. Falsification | II. Answers are written for people who were never interviewed |
+| C. Salami slicing | III. A head of department who did no work is named as an author |
+| D. Gift authorship | IV. Three results that do not fit are quietly removed |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-II, B-IV, C-III, D-I
+ANS: a
+EXP: Fabrication invents what was never there (A-II); falsification bends what was there (B-IV). Option b swaps these two, which is the usual confusion. Thin slices are salami, and a name given as a present is a gift.
+
+N: 6
+U: 2
+T: Boolean operators
+Q: A scholar types "plagiarism" into a database and gets far too many results. Which search will surely not give more results, and will most probably give fewer?
+a) plagiarism OR copying
+b) plagiarism OR ethics
+c) plagiarism AND India
+d) copying OR plagiarism OR ethics
+ANS: c
+EXP: AND demands both words in every result, so the new list can only be a part of the old one. OR accepts either word, so each OR adds results. AND narrows, OR widens.
+
+N: 7
+U: 2
+T: Breach of ethics and technical mistake
+Q: Which of these is a breach of research ethics and not merely a technical mistake?
+a) Using the mean where the median would have been better
+b) Studying too small a sample
+c) Choosing interviews where a questionnaire would have been quicker
+d) Publishing the same data in two journals without telling either of them
+ANS: d
+EXP: In d the editors and the readers are misled, so honesty is broken; this is duplicate publication. The first three are weak or slow choices of method by a person who hides nothing.
+
+N: 8
+U: 2
+T: DOI
+Q: Read the assertion and the reason.
+Assertion (A): In a reference list a DOI is preferred to an ordinary web address.
+Reason (R): A DOI goes on leading to the document even when the document moves to another web page.
+a) Both A and R are true but R is not the correct explanation of A
+b) Both A and R are true and R is the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: b
+EXP: Web addresses change and links break, while a DOI is a lasting name that is directed to the present place of the document. That is why styles such as APA and MLA prefer it, so R explains A.
+
+N: 9
+U: 2
+T: Qualitative data software
+Q: A researcher has transcripts of 45 long interviews and wants to mark passages with codes and call up all the passages on one theme. Which program is made for this?
+a) Minitab
+b) EndNote
+c) NVivo
+d) Stata
+ANS: c
+EXP: NVivo is made for organising and coding words, pictures and sound. Minitab and Stata are programs for statistics, and EndNote manages references. The program helps to sort; the interpretation remains the researcher's.
+
+N: 10
+U: 2
+T: Milestones of research ethics
+Q: Arrange these documents in the order in which they first appeared.
+A. Belmont Report
+B. Nuremberg Code
+C. UGC Regulations on academic integrity and plagiarism
+D. Declaration of Helsinki
+a) B, D, A, C
+b) B, A, D, C
+c) D, B, A, C
+d) B, D, C, A
+ANS: a
+EXP: Nuremberg 1947, Helsinki 1964, Belmont 1979, UGC 2018. The first followed the trial of doctors after the Second World War. Options a and b differ only in the middle pair, so fix the sixties for Helsinki and the seventies for Belmont.
+
+N: 11
+U: 2
+T: Informed consent
+Q: Which of these belong to informed consent?
+A. The participant is told the purpose of the study.
+B. The participant may leave the study at any time.
+C. The participant gives up the right to complain.
+D. The participant is told of possible risks.
+a) A and B only
+b) A, C and D only
+c) B, C and D only
+d) A, B and D only
+ANS: d
+EXP: Consent is informed when people know the purpose and the risks, and it is free when they may refuse or leave. Nobody can be made to sign away the right to complain, so C goes, and options b and c with it. Option a leaves out the risks.
+
+N: 12
+U: 2
+T: Measures of journals and authors
+Q: Read the two statements.
+Statement I: The impact factor is a measure of a journal and not of a single researcher.
+Statement II: An author's h-index can be higher than the number of papers the author has published.
+a) Both Statement I and Statement II are true
+b) Statement I is true but Statement II is false
+c) Statement I is false but Statement II is true
+d) Both Statement I and Statement II are false
+ANS: b
+EXP: An h-index of 8 needs eight papers with at least eight citations each, so it can never be larger than the number of papers. Statement I is true: the impact factor divides the citations of a journal's articles by their number.

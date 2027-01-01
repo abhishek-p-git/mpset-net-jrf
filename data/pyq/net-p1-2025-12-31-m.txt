@@ -1,0 +1,698 @@
+# id: net-p1-2025-12-31-m
+# title: UGC NET Paper 1, 31 December 2025, morning
+# exam: UGC NET
+# cycle: December 2025
+# short: 31 Dec 2025 M
+# paper: 1
+# held: 31 December 2025, first shift
+# sort: 2025.12
+# key: Answer key given with the paper by Vision JRF (its page does not say whether it is NTA's final key)
+# source: https://visionjrf.com/previous-year-papers/p1-2025-12-31-m
+# complete: no, 46 of 50; questions 22, 23 and 27 left out because they are given only as pictures, and question 16 because the page prints its statements in place of the answer options
+
+P: Number of students admitted to five programmes of a college from 2021 to 2025.
+|! Year | B.A. | B.Sc. | B.B.A. | B.Com. | B.C.A. |
+| 2021 | 150 | 25 | 50 | 45 | 75 |
+| 2022 | 225 | 40 | 45 | 62 | 70 |
+| 2023 | 450 | 65 | 30 | 90 | 73 |
+| 2024 | 470 | 73 | 35 | 105 | 70 |
+| 2025 | 500 | 80 | 36 | 132 | 74 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentage growth, table
+Q: In which year did admissions to one of the programmes double when compared with the year before?
+a) 2022
+b) 2023
+c) 2024
+d) 2025
+ANS: b
+EXP: B.A. went from 225 in 2022 to 450 in 2023, which is exactly double. Scan for a number that is twice the one above it; in 2022 the biggest jump is B.Sc., 25 to 40, which is only 1.6 times.
+
+
+N: 2
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: In how many of the years is half of the total admissions of that year less than the B.A. admissions of the same year?
+a) 1
+b) 2
+c) 3
+d) 4
+ANS: d
+EXP: Totals are 345, 442, 708, 753 and 822, so the halves are 172.5, 221, 354, 376.5 and 411. B.A. (150, 225, 450, 470, 500) is above the half in every year except 2021, which gives 4 years. The year 2022 is close (225 against 221), so work it out instead of guessing.
+
+
+N: 3
+U: 7
+L: p1-07-02
+T: Percentage growth, table
+Q: Which programme had the second highest percentage increase in admissions from 2021 to 2025?
+a) B.A.
+b) B.Sc.
+c) B.B.A.
+d) B.Com.
+ANS: b
+EXP: B.A.: 350/150 = 233%. B.Sc.: 55/25 = 220%. B.Com.: 87/45 = 193%. B.B.A. fell. B.Sc. is second, although its rise in numbers (55) is smaller than that of B.Com. (87), because its base is small.
+
+
+N: 4
+U: 7
+L: p1-07-02
+T: Ratio, table
+Q: In which year is the ratio of total admissions to the total admissions of the previous year the highest?
+a) 2022
+b) 2023
+c) 2024
+d) 2025
+ANS: b
+EXP: 2022: 442/345 = 1.28. 2023: 708/442 = 1.60. 2024: 753/708 = 1.06. 2025: 822/753 = 1.09. So 2023 is the highest.
+
+
+N: 5
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: In which year does B.A. have the lowest share of all admissions?
+a) 2021
+b) 2022
+c) 2023
+d) 2024
+ANS: a
+EXP: 2021: 150/345 = 43.5%. 2022: 225/442 = 50.9%. 2023: 450/708 = 63.6%. 2024: 470/753 = 62.4%. In 2021 alone B.A. is less than half of the total, so no exact division is needed.
+
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-02
+T: Metacognition
+Q: Which statements about metacognition are correct?
+A. Metacognition is thinking about one's own thinking.
+B. Metacognition helps a person control their cognitive and motivational processes.
+C. Teaching people how to learn builds agency and responsibility.
+D. Metacognition does not help in teaching people how to learn.
+E. Metacognitive knowledge and self-regulation are related.
+a) A, D and E only
+b) A, C and D only
+c) B, D and E only
+d) A, B, C and E only
+ANS: d
+EXP: Metacognition means knowing and steering one's own thinking: planning, checking and correcting. Statement D contradicts C, since learning how to learn is exactly what metacognition supports. Cut every option with D and only the last one is left.
+
+
+N: 7
+U: 1
+L: p1-01-01
+T: Psychomotor domain, order
+Q: Arrange these levels of the psychomotor domain from simple to complex.
+A. Perception
+B. Set
+C. Guided response
+D. Mechanism
+E. Complex overt response
+a) A, B, C, D, E
+b) A, C, D, E, B
+c) A, B, D, E, C
+d) B, D, A, C, E
+ANS: a
+EXP: This is Simpson's order: perception, set (readiness), guided response, mechanism, complex overt response, then adaptation and origination. Think of learning to drive: you notice, get ready, copy the trainer, make it a habit, then do it smoothly.
+
+
+N: 8
+U: 1
+L: p1-01-06
+T: Test qualities and errors
+Q: Match the quality of a test with the kind of error it reduces.
+| A. Reliability | I. Reducing personal error |
+| B. Validity | II. Reducing constant error |
+| C. Objectivity | III. Reducing variable error |
+| D. Norms | IV. Reducing error of interpretation |
+a) A-III, B-II, C-I, D-IV
+b) A-I, B-II, C-III, D-IV
+c) A-III, B-IV, C-II, D-I
+d) A-IV, B-II, C-I, D-III
+ANS: a
+EXP: Start with the surest pair: objectivity removes the examiner's personal error (C-I). Reliability is about scores that vary from one time to the next (variable error), validity about a steady bias away from the target (constant error), and norms help us interpret a score.
+
+
+N: 9
+U: 1
+L: p1-01-01
+T: Affective domain
+Q: Which of these abilities belongs to the affective domain of a learner?
+a) Evaluation
+b) Synthesis
+c) Characterization
+d) Skilled movements
+ANS: c
+EXP: Krathwohl's affective levels are receiving, responding, valuing, organisation and characterization, where a value becomes part of the person's character. Evaluation and synthesis are cognitive levels from Bloom, and skilled movements are psychomotor.
+
+
+N: 10
+U: 1
+L: p1-01-06
+T: Criterion-referenced test
+Q: Which statement about criterion-referenced testing is NOT correct?
+a) It is also called domain-referenced testing
+b) It is also called objective-referenced testing
+c) It is used mainly in mastery tests
+d) It measures a person's relative position in a group
+ANS: d
+EXP: A criterion-referenced test compares a learner with a fixed standard, such as 80% correct in a driving theory test. Relative position in a group is the work of a norm-referenced test, so the last statement is the wrong one.
+
+
+N: 11
+U: 2
+L: p1-02-04
+T: Probability sampling
+Q: Given below are two statements.
+Assertion (A): Probability sampling is suitable for quantitative research.
+Reason (R): Probability sampling reduces selection bias.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: Quantitative research wants to generalise from a sample to a population. Random selection gives every unit a known chance, which keeps the researcher's preference out, and that is the very reason it suits such research.
+
+
+N: 12
+U: 2
+L: p1-02-06
+T: Levels of significance, order
+Q: Arrange these p-values from the lowest to the highest level of significance.
+A. 0.0001
+B. 0.01
+C. 0.05
+D. 0.001
+E. 0.5
+a) A, B, D, C, E
+b) A, D, B, C, E
+c) E, C, B, D, A
+d) E, C, D, B, A
+ANS: c
+EXP: The smaller the p-value, the stronger the evidence against the null hypothesis and the higher the significance. So begin with the largest number: 0.5, 0.05, 0.01, 0.001, 0.0001. Option b is the trap, because it arranges the numbers and not the significance.
+
+
+N: 13
+U: 2
+L: p1-02-05
+T: Scales of measurement
+Q: Match the scale of measurement with its feature.
+| A. Nominal | I. Ranks items from least to most |
+| B. Ordinal | II. States the exact distance between items |
+| C. Ratio | III. Only names categories |
+| D. Interval | IV. Makes it easy to work out proportions |
+a) A-III, B-I, C-IV, D-II
+b) A-IV, B-II, C-III, D-I
+c) A-I, B-II, C-IV, D-III
+d) A-III, B-II, C-I, D-IV
+ANS: a
+EXP: Nominal only names (III) and ordinal ranks (I); these two pairs already leave one option. Ratio has a true zero, so "twice as much" makes sense, while interval gives equal distances but no true zero.
+
+
+N: 14
+U: 2
+L: p1-02-01
+T: Qualitative research, nature
+Q: Qualitative research is best understood as a strategy that
+a) uses a deductive approach to link theory and research
+b) follows the practices and norms of the natural scientific model
+c) sees social reality as constantly shifting and created by individuals
+d) sees social reality as an external, objective reality
+ANS: c
+EXP: Qualitative work is usually inductive, interpretivist and constructionist: people create their social world, so it keeps changing. The other three options describe the quantitative strategy.
+
+
+N: 15
+U: 2
+L: p1-02-02
+T: Research designs, cross-sectional
+Q: A survey carried out on a sample at a single point in time belongs to which research design?
+a) Cross-sectional
+b) Experimental
+c) Longitudinal
+d) Case study
+ANS: a
+EXP: One look at many people at one time is cross-sectional, like a photograph. A longitudinal design returns to the same topic or people over time, like a film.
+
+
+N: 17
+U: 4
+L: p1-04-01
+T: Levels of communication, order
+Q: Arrange these levels of communication, starting from the most personal.
+A. Intergroup
+B. Interpersonal
+C. Intragroup
+D. Intrapersonal
+E. Institutional
+a) B, D, A, C, E
+b) B, A, D, C, E
+c) D, B, E, C, A
+d) D, B, C, A, E
+ANS: d
+EXP: Move from the self outwards: within oneself, between two people, inside one group, between groups, and then the institution. Only options c and d start with intrapersonal, and the institution has to come last.
+
+
+N: 18
+U: 4
+L: p1-04-03
+T: Noise, types
+Q: Match the type of noise with its example.
+| A. Physiological | I. Words that are not understood |
+| B. Physical | II. Fatigue |
+| C. Psychological | III. Prejudice |
+| D. Semantic | IV. Bright lights |
+a) A-III, B-IV, C-II, D-I
+b) A-II, B-IV, C-III, D-I
+c) A-I, B-IV, C-II, D-III
+d) A-III, B-II, C-IV, D-I
+ANS: b
+EXP: Physiological noise comes from the body (fatigue), psychological noise from the mind (prejudice). Option a swaps these two and is the usual trap. Semantic noise is about meaning, and physical noise comes from the surroundings.
+
+
+N: 19
+U: 4
+L: p1-04-05
+T: Viral advertising
+Q: Planned publicity that spreads fast by word of mouth and through social networks is called
+a) News
+b) Viral advertising
+c) Communique
+d) Rejoinder
+ANS: b
+EXP: It spreads from person to person like a virus, hence the name. A communique is an official statement, and a rejoinder is a reply to something published.
+
+
+N: 20
+U: 4
+L: p1-04-03
+T: Selective perception
+Q: When a person mentally reshapes a message so that it fits their own beliefs and attitudes, it is called
+a) Selective perception
+b) Assertion
+c) Lobbying
+d) Reflection
+ANS: a
+EXP: We often see and hear what we already believe; that is selective perception, a psychological barrier. Lobbying means trying to influence decision makers, and assertion means stating something firmly.
+
+
+N: 21
+U: 5
+L: p1-05-02
+T: Number coding, cubes
+Q: Match each number with its code.
+| A. 4 | I. 126 |
+| B. 5 | II. 65 |
+| C. 7 | III. 1332 |
+| D. 11 | IV. 344 |
+a) A-II, B-I, C-IV, D-III
+b) A-I, B-II, C-III, D-IV
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-II, C-III, D-I
+ANS: a
+EXP: The rule is cube plus 1: 64 + 1 = 65, 125 + 1 = 126, 343 + 1 = 344, 1331 + 1 = 1332. One pair, 4 with 65, is enough to pick the option.
+
+
+N: 24
+U: 5
+L: p1-05-01
+T: Number series, multiplication
+Q: Complete the series: 4, 36, 252, 1260, ?
+a) 2520
+b) 3780
+c) 2780
+d) 3520
+ANS: b
+EXP: The multipliers are 9, 7, 5, so the next one is 3: 1260 x 3 = 3780. Option a (2520) comes from multiplying by 2, which breaks the pattern of odd numbers.
+
+
+N: 25
+U: 5
+L: p1-05-07
+T: Trains, platform
+Q: A train running at 54 km/h crosses a platform in 20 seconds. It passes a man walking in the same direction at 6 km/h in 15 seconds. How long is the platform?
+a) 200 m
+b) 100 m
+c) 160 m
+d) 140 m
+ANS: b
+EXP: Relative speed is 54 - 6 = 48 km/h = 40/3 m/s, so the train is 40/3 x 15 = 200 m long. At 54 km/h = 15 m/s it covers 15 x 20 = 300 m, which is train plus platform, so the platform is 100 m. Option a is the length of the train.
+
+N: 26
+U: 6
+L: p1-06-03
+T: Contraposition
+Q: For which categorical proposition does contraposition not hold?
+a) A
+b) O
+c) I
+d) E
+ANS: c
+EXP: Contraposition works fully for A and O, and for E only by limitation. It fails for I: "Some animals are non-dogs" is true, but its contrapositive "Some dogs are non-animals" is false.
+
+
+N: 28
+U: 6
+L: p1-06-09
+T: Hetvabhasa, meaning
+Q: Given below are two statements.
+Assertion (A): In Indian logic a material fallacy is called hetvābhāsa.
+Reason (R): In a fallacious inference (anumāna) the middle term looks like a valid reason but is not one.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: Hetvābhāsa is hetu (reason) plus ābhāsa (mere appearance). R says just that, so it explains why the fallacy has this name.
+
+
+N: 29
+U: 6
+L: p1-06-04
+T: Syllogism, AAA-2
+Q: Given below are two statements.
+Assertion (A): The categorical syllogism AAA-2 is invalid.
+Reason (R): The categorical syllogism AAA-2 commits the fallacy of exclusive premises.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: In AAA-2 the middle term is the predicate of two A propositions, so it is never distributed: that is the fallacy of undistributed middle. Exclusive premises means two negative premises, and AAA has none.
+
+
+N: 30
+U: 6
+L: p1-06-04
+T: Syllogism, valid forms
+Q: Which of the following is or are true?
+A. The syllogism AAA-2 commits the fallacy of exclusive premises.
+B. The syllogism EIO-3 commits the fallacy of four terms.
+C. The syllogism AAA-1 commits no fallacy.
+D. The syllogism EAA-1 commits no fallacy.
+a) A only
+b) B and C only
+c) C only
+d) A and D only
+ANS: c
+EXP: AAA-1 (Barbara) is valid, and so is EIO-3. AAA-2 has an undistributed middle, not exclusive premises. EAA-1 draws an affirmative conclusion from a negative premise, which is a fallacy; do not confuse it with the valid EAE-1.
+
+
+N: 31
+U: 8
+L: p1-08-04
+T: File formats, image
+Q: Which of these is NOT an image file format?
+a) .bmp
+b) .tiff
+c) .jpg
+d) .wav
+ANS: d
+EXP: A .wav file holds sound. Bitmap (.bmp), TIFF and JPEG files all hold pictures.
+
+
+N: 32
+U: 8
+L: p1-08-04
+T: Programming languages, scripting
+Q: Which of these is a scripting language?
+a) FORTRAN 95
+b) COBOL
+c) C++
+d) Visual Basic
+ANS: d
+EXP: FORTRAN, COBOL and C++ are compiled, general programming languages. Visual Basic is the closest to scripting, since its family includes VBScript and the VBA macros used in MS Office.
+
+
+N: 33
+U: 8
+L: p1-08-01
+T: Keyboard, kinds of keys
+Q: Match the type of key with its examples.
+| A. Digit keys | I. Backspace, return, spacebar |
+| B. Special character keys | II. Numeric keypad |
+| C. Non-printable keys | III. F1 to F12 |
+| D. Function keys | IV. +, @, & |
+a) A-I, B-II, C-III, D-IV
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-I, C-III, D-IV
+d) A-II, B-IV, C-I, D-III
+ANS: d
+EXP: Function keys are F1 to F12 (D-III) and digits are on the numeric keypad (A-II). Only the last option has both pairs.
+
+
+N: 34
+U: 8
+L: p1-08-01
+T: Computers, processing power
+Q: Arrange these computers in decreasing order of processing power.
+A. Mainframe
+B. Super computer
+C. Mini computer
+D. Micro computer
+a) B, C, A, D
+b) B, A, C, D
+c) A, B, C, D
+d) A, B, D, C
+ANS: b
+EXP: The order from strongest to weakest is super, mainframe, mini, micro. Memory hook: "Some Men Make Mistakes" gives S, M(ain), M(ini), M(icro).
+
+
+N: 35
+U: 8
+L: p1-08-02
+T: Computer memory, ROM
+Q: Given below are two statements.
+Assertion (A): ROM is a non-volatile memory.
+Reason (R): ROM keeps its contents even when the power is switched off.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: Non-volatile means that the contents stay without power, so R is the meaning of A. RAM is the volatile one: it loses everything when the power goes.
+
+
+N: 36
+U: 9
+L: p1-09-01
+T: Sustainable development, features
+Q: Which of these are features of sustainable development?
+A. Fairness between generations in the use of natural resources
+B. Fair distribution of natural resources within society
+C. Economic growth at the cost of the environment
+D. Less use of non-renewable resources across society
+a) A and D only
+b) A and B only
+c) A, B and C only
+d) A, B and D only
+ANS: d
+EXP: Sustainable development meets present needs without harming future generations, so it asks for fairness between and within generations and for saving non-renewables. C is the very thing it opposes; drop it and choose the fullest option left.
+
+
+N: 37
+U: 9
+L: p1-09-05
+T: Solar power, leading states
+Q: Arrange these states in descending order of total installed solar power capacity as of August 2025.
+A. Gujarat
+B. Rajasthan
+C. Maharashtra
+D. Tamil Nadu
+a) A, B, C, D
+b) A, B, D, C
+c) B, A, D, C
+d) B, A, C, D
+ANS: d
+EXP: Rajasthan, with its desert land and strong sun, leads in solar power and Gujarat is second. Maharashtra comes third, ahead of Tamil Nadu, which is better known for wind power.
+
+
+N: 38
+U: 9
+L: p1-09-04
+T: Mission LiFE, actions
+Q: Match the objective of Mission LiFE with an action listed for it.
+| A. Energy saved | I. Use menstrual cups instead of sanitary napkins |
+| B. E-waste reduced | II. Start biodiversity conservation at community level |
+| C. Healthy lifestyles adopted | III. Use carpooling with friends and colleagues |
+| D. Single use plastic reduced | IV. Prefer cloud storage over a pen drive or hard drive |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-II, D-I
+c) A-III, B-IV, C-II, D-I
+d) A-I, B-III, C-IV, D-II
+ANS: a
+EXP: Carpooling saves fuel (A-III) and cloud storage means fewer devices to throw away (B-IV), which leaves options a and c. The source marks a. Check: the Mission LiFE action list puts menstrual cups under single use plastic reduced and community biodiversity conservation under healthy lifestyles, which is option c.
+
+
+N: 39
+U: 9
+L: p1-09-02
+T: Ozone, pollutant and greenhouse gas
+Q: Which of these is both a criteria air pollutant and a greenhouse gas?
+a) N₂O
+b) CO₂
+c) O₃
+d) NO₂
+ANS: c
+EXP: Ground-level ozone is on the list of criteria pollutants and it also traps heat. NO₂ is a criteria pollutant but not a main greenhouse gas; CO₂ and N₂O are greenhouse gases but not criteria pollutants.
+
+
+N: 40
+U: 9
+L: p1-09-03
+T: Landfill, leachate
+Q: What is the name of the liquid that seeps through a landfill and carries dissolved and suspended matter out of it?
+a) Activated sludge
+b) Leachate
+c) Ultrafiltration
+d) Refuse
+ANS: b
+EXP: Leachate forms when rain and moisture pass through waste, and it can pollute groundwater, so modern landfills have a lining. Activated sludge belongs to sewage treatment, and refuse is the solid waste itself.
+
+
+N: 41
+U: 10
+L: p1-10-06
+T: NEP 2020, principles
+Q: Which of these is NOT a fundamental principle of the National Education Policy 2020?
+a) Giving the highest priority to foundational literacy and numeracy
+b) Emphasis on conceptual understanding
+c) Promoting translingualism and the power of language
+d) Respect for diversity and for the local context
+ANS: c
+EXP: The policy speaks of promoting multilingualism and the power of language, not translingualism. The setter changed one word, so read every option to its end. The other three are in the policy's list of principles.
+
+
+N: 42
+U: 10
+L: p1-10-06
+T: National Credit Framework
+Q: Under the National Credit Framework (NCrF), one credit equals how many notional learning hours?
+a) 30
+b) 40
+c) 45
+d) 60
+ANS: a
+EXP: One credit is 30 notional hours. A full year is 1200 hours, and 1200/30 = 40 credits, which is where the tempting figure 40 comes from.
+
+
+N: 43
+U: 10
+L: p1-10-03
+T: Leadership in higher education
+Q: Given below are two statements.
+Assertion (A): Leaders in higher education institutions set the tone for excellence in teaching and research.
+Reason (R): Effective leadership is essential for allocating and managing resources well in higher education.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: Leaders shape excellence largely through where they put money, staff and time. So R gives a way in which A comes about, and the key treats it as the explanation.
+
+
+N: 44
+U: 10
+L: p1-10-04
+T: Distance and open education, order
+Q: Arrange these developments in chronological order.
+A. SWAYAM MOOCs
+B. Open education
+C. Distance education
+D. Correspondence education
+E. Credit transfer through the Academic Bank of Credits
+a) C, B, D, A, E
+b) D, C, A, B, E
+c) B, D, C, E, A
+d) D, C, B, A, E
+ANS: d
+EXP: It began with lessons by post (correspondence), grew into distance education with other media, and then into open universities. SWAYAM came in 2017 and the Academic Bank of Credits in 2021, so A, E must stand at the end.
+
+
+N: 45
+U: 10
+L: p1-10-02
+T: Commissions, recommendations
+Q: Match the commission with its recommendation.
+| A. The Education Commission | I. Setting up the University Grants Commission |
+| B. University Education Commission | II. Attaching the 12th class to the universities |
+| C. The Knowledge Commission | III. Creating the Indian Educational Service |
+| D. Secondary Education Commission | IV. An independent regulator for higher education |
+a) A-III, B-I, C-IV, D-II
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-IV, C-II, D-III
+ANS: a
+EXP: The surest pairs are Radhakrishnan's University Education Commission with the UGC (B-I) and the National Knowledge Commission with an independent regulator (C-IV). Only option a has both. The Education Commission here is Kothari's (1964-66), and the Secondary Education Commission is Mudaliar's.
+
+
+P: (Passage summarised in our own words.) The passage questions the popular idea that every person has one fixed learning style. The idea is out of date, and it can even become an excuse for not working hard at something new. In his book *Soft-Wired*, Michael Merzenich argues that the plasticity of the brain covers learning itself, so people can learn how to learn. Besides reading and lectures, a learner should build up many learning strategies. Micromastery, which means mastering one small skill at a time, lets a person try out and apply many strategies, since each small task is meant to succeed with some persistence. This builds ideational fluency, the ability to move between opposed or contradictory sets of ideas. When one strategy fails, a fluent learner moves smoothly to another. Such fluency is essential in fast-changing settings where people must learn quickly.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: micromastery
+Q: According to the passage, what becomes an excuse for not learning something new?
+a) The plasticity of the brain
+b) The rationale of ideational fluency
+c) The presence of micromastery
+d) The idea that each person has a unique learning style
+ANS: d
+EXP: The passage says that belief in a fixed style lets people avoid hard work on new material. The other three are things the writer recommends, so they cannot be the excuse.
+
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: micromastery
+Q: How does the passage define ideational fluency?
+a) The ability to switch between contradictory sets of ideas
+b) Having various kinds of learning strategies and ideas
+c) Being skilled in one kind of learning strategy
+d) The ability to avoid many kinds of idea sets
+ANS: a
+EXP: The key word is movement: a fluent learner switches between opposed sets of ideas. Option b is tempting, but having many strategies is the result of micromastery, not the definition of fluency.
+
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: micromastery
+Q: Which word is closest in meaning to "seamlessly"?
+a) Speedily
+b) Slowly
+c) Smoothly
+d) Gracefully
+ANS: c
+EXP: A seam is a join that you can see, so "seamlessly" means without a visible break, smoothly. Something can be fast or graceful and still have breaks.
+
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: micromastery
+Q: According to the passage, micromastery refers to
+a) the ability to master both macro and micro skills
+b) the ability to experiment with and apply diverse learning strategies
+c) the aptitude to learn better and achieve all goals
+d) the ability to master both process and product
+ANS: b
+EXP: Mastering small skills one at a time gives the learner room to try many strategies. "Macro" in option a is only a word game with "micro", and "all goals" in option c is too strong.
+
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: micromastery
+Q: According to the passage, which skill suits a fast-changing environment in which people must learn quickly?
+a) Ideational fluency
+b) A unique learning style
+c) Plasticity of the brain
+d) Capacity for hard work
+ANS: a
+EXP: The passage ends by calling this fluency essential for such settings. Brain plasticity makes learning possible, but it is a feature of the brain and not a skill.

@@ -1,0 +1,150 @@
+# id: pr-p1-08-02
+# title: Practice: Memory and number systems
+# paper: 1
+# lesson: p1-08-02
+
+N: 1
+U: 8
+T: Octal to decimal
+Q: What is the decimal value of the octal number 345?
+a) 229
+b) 165
+c) 345
+d) 531
+ANS: a
+EXP: 3 x 64 + 4 x 8 + 5 = 192 + 32 + 5 = 229. Option d is the other way round: 345 in decimal written in base 8. A number in base 8 is always smaller in decimal than it looks, which removes c and d.
+
+N: 2
+U: 8
+T: Hexadecimal to octal
+Q: The hexadecimal number 3C is equal to which octal number?
+a) 60
+b) 36
+c) 74
+d) 170
+ANS: c
+EXP: Go through binary: 3C = 0011 1100 = 111 100 in threes, which is 74. Option a is the value in decimal (3 x 16 + 12 = 60), the trap for those who stop half way.
+
+N: 3
+U: 8
+T: Binary fraction
+Q: What is the decimal value of the binary number 1101.011?
+a) 13.75
+b) 13.3
+c) 11.375
+d) 13.375
+ANS: d
+EXP: 1101 is 8 + 4 + 1 = 13, and .011 is 0 + 1/4 + 1/8 = 0.375. Option a reads the fraction as .11, and option b reads the last three bits as the number 3.
+
+N: 4
+U: 8
+T: Memory, order of speed
+Q: Arrange these from the slowest to the fastest to reach.
+A. Cache memory
+B. Hard disk
+C. Main memory (RAM)
+D. CPU registers
+E. Solid state drive
+a) B, E, C, D, A
+b) B, E, C, A, D
+c) E, B, C, A, D
+d) D, A, C, E, B
+ANS: b
+EXP: The hard disk has moving parts and is the slowest, then the SSD, RAM, cache, and the registers inside the CPU. Option d is the same order from the fastest to the slowest, so read which end the question wants first.
+
+N: 5
+U: 8
+T: Storage sum
+Q: How many photos of 2 MB each fit on a card with 64 GB of free space? (Take 1 K = 1024.)
+a) 32,000
+b) 65,536
+c) 32,768
+d) 31,250
+ANS: c
+EXP: 64 x 1,024 = 65,536 MB, and 65,536/2 = 32,768. Option a uses 1,000 in place of 1,024, and option b forgets to divide by 2.
+
+N: 6
+U: 8
+T: Address bits
+Q: A memory has 1,048,576 places, each with its own address. How many address bits are needed?
+a) 16
+b) 20
+c) 24
+d) 32
+ANS: b
+EXP: 1,048,576 is 1,024 x 1,024 = 2^10 x 2^10 = 2^20, so 20 bits are needed. Learn 2^10 = 1,024 and add the powers; 16 bits reach only 65,536 places.
+
+N: 7
+U: 8
+T: SRAM and DRAM
+Q: Read the assertion and the reason.
+Assertion (A): Cache memory is usually made of static RAM and not of dynamic RAM.
+Reason (R): Static RAM is faster, since it does not have to be refreshed again and again.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: Cache must keep up with the processor, so speed decides, and static RAM is the faster kind. It costs more, which is why main memory, being much larger, uses dynamic RAM.
+
+N: 8
+U: 8
+T: Kinds of ROM
+Q: Match the kind of memory with its property.
+| A. PROM | I. Can be wiped with ultraviolet light |
+| B. EPROM | II. Needs power all the time to keep its data |
+| C. EEPROM | III. Can be written only once by the user |
+| D. DRAM | IV. Can be wiped electrically |
+a) A-III, B-IV, C-I, D-II
+b) A-I, B-III, C-IV, D-II
+c) A-III, B-I, C-II, D-IV
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: P is programmable (once), the first E is erasable (by ultraviolet light), the double E is electrically erasable. DRAM is volatile. Option a swaps the two erasable kinds.
+
+N: 9
+U: 8
+T: ASCII codes
+Q: In ASCII the letter A has the code 65 in decimal. What is the code of the letter F in binary?
+a) 1000110
+b) 1000101
+c) 1000111
+d) 1100110
+ANS: a
+EXP: F is five letters after A, so its code is 70 = 64 + 4 + 2 = 1000110. Option b is 69, the letter E, for those who count A itself as the first step. Option d is 102, the small f.
+
+N: 10
+U: 8
+T: ASCII and Unicode, statements
+Q: Which statements are correct?
+I. Standard ASCII uses 7 bits and has 128 characters.
+II. Unicode has codes for Devanagari letters.
+III. The first 128 characters of Unicode are the same as in ASCII.
+a) I only
+b) I and II only
+c) II and III only
+d) I, II and III
+ANS: d
+EXP: Seven bits give 2^7 = 128 codes. Unicode was made to cover the scripts of the world and kept the ASCII characters in their old places, so that old English files can still be read.
+
+N: 11
+U: 8
+T: Finding the base
+Q: In which base does the number 24 have the decimal value 20?
+a) 6
+b) 8
+c) 12
+d) 16
+ANS: b
+EXP: 24 in base b is 2b + 4. Set 2b + 4 = 20, so b = 8. In base 16 it would be 36 and in base 6 it would be 16; trying the options works as well.
+
+N: 12
+U: 8
+T: Binary addition
+Q: What is the sum of the binary numbers 10111 and 1101?
+a) 110100
+b) 100010
+c) 100100
+d) 11000
+ANS: c
+EXP: From the right: 1 + 1 = 10, and the carry runs on: 10111 + 01101 = 100100. Check in decimal: 23 + 13 = 36 = 32 + 4. The same check removes the others at once: they are 52, 34 and 24.

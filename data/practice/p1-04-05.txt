@@ -1,0 +1,160 @@
+# id: pr-p1-04-05
+# title: Practice: Mass media and society
+# paper: 1
+# lesson: p1-04-05
+
+N: 1
+U: 4
+T: Propaganda devices
+Q: Match the appeal in List I with the propaganda device in List II.
+|! List I | List II |
+| A. "Nine homes out of ten have already changed. Why not you?" | I. Plain folks |
+| B. "I too grew up in a mud house, just like you." | II. Testimonial |
+| C. "A champion cricketer drinks it every morning." | III. Glittering generalities |
+| D. "For purity, honour and a golden tomorrow." | IV. Bandwagon |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-IV, C-II, D-III
+ANS: c
+EXP: "Everybody has joined" is the bandwagon, "I am one of you" is plain folks, a famous name is a testimonial, and fine words without content are glittering generalities. Option a exchanges B and C, but the cricketer speaks as a star, not as a common person.
+
+N: 2
+U: 4
+T: Misinformation and disinformation
+Q: A grandmother, full of good will, forwards to her family a message that lemon water cures every fever. She believes it. In the strict sense this is an example of
+a) misinformation
+b) disinformation
+c) malinformation
+d) propaganda
+ANS: a
+EXP: The content is false, but the sender does not know it, and that is the mark of misinformation. Disinformation is spread by someone who knows that it is false, and malinformation is true but is used to do harm.
+
+N: 3
+U: 4
+T: Broadcasting in India, order
+Q: Arrange these events in the history of Indian broadcasting from the earliest to the latest.
+A. Prasar Bharati comes into being
+B. Vividh Bharati begins
+C. The name All India Radio is adopted
+D. Satellite Instructional Television Experiment
+E. The Indian Broadcasting Company starts work
+a) C, E, B, D, A
+b) E, B, C, D, A
+c) C, B, E, A, D
+d) E, C, B, D, A
+ANS: d
+EXP: Indian Broadcasting Company 1927, All India Radio 1936, Vividh Bharati 1957, SITE 1975, Prasar Bharati 1997. A private company came before the state service, so E is first; that leaves b and d, and Vividh Bharati is a service of All India Radio, so it cannot be older than the name.
+
+N: 4
+U: 4
+T: McLuhan, the medium is the message
+Q: Which statement comes closest to Marshall McLuhan's meaning in "the medium is the message"?
+a) A message must be clear if the medium is to succeed.
+b) The kind of medium changes society more than any single content does.
+c) Every medium should carry a moral message.
+d) The same message has the same effect in all media.
+ANS: b
+EXP: McLuhan looked away from programmes and at the medium itself: the coming of television or print alters habits and relations whatever is shown or printed. Option d is the view he fought against, since for him a change of medium changes the effect.
+
+N: 5
+U: 4
+T: Functions of the media, correlation
+Q: A newspaper prints an article that explains what a new tax will mean for small farmers. Which function of the media does the article mainly serve?
+a) Surveillance
+b) Correlation (interpretation)
+c) Entertainment
+d) Narcotising dysfunction
+ANS: b
+EXP: To explain an event and connect it with people's lives is correlation, also called interpretation. Surveillance would be the plain news that the tax has been passed, which is why a is the close rival.
+
+N: 6
+U: 4
+T: Media laws of India
+Q: Match the Act in List I with the year in List II.
+|! List I | List II |
+| A. Cinematograph Act | I. 1995 |
+| B. Press Council Act, now in force | II. 1990 |
+| C. Prasar Bharati Act | III. 1978 |
+| D. Cable Television Networks (Regulation) Act | IV. 1952 |
+a) A-IV, B-II, C-III, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-IV, B-III, C-I, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: d
+EXP: Films 1952, Press Council 1978, Prasar Bharati 1990, cable television 1995. The Prasar Bharati Act is the slippery one: it was passed in 1990 and came into force only in 1997. Cable television is the youngest medium here, so it takes the latest year.
+
+N: 7
+U: 4
+T: Narcotising dysfunction
+Q: Read the assertion and the reason.
+Assertion (A): A constant flood of news about a social problem may make citizens less active in solving it.
+Reason (R): People may mistake knowing about a problem for doing something about it.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: This is the narcotising dysfunction described by Lazarsfeld and Merton in 1948. R states the mechanism by which the flood of news leads to inaction, so it explains A. Option d tempts those who think that more information must always mean more action.
+
+N: 8
+U: 4
+T: Filter bubble and echo chamber
+Q: Read the two statements.
+Statement I: In an echo chamber people hear mostly opinions like their own.
+Statement II: A filter bubble arises only when the user consciously blocks other people's views.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Statement I is the definition of an echo chamber. Statement II fails on "only" and "consciously": Eli Pariser's point was that a program filters for us on the basis of our past clicks, usually without our noticing.
+
+N: 9
+U: 4
+T: Social responsibility theory
+Q: Which of these fit the social responsibility theory of the press?
+A. Freedom of the press carries duties to the public.
+B. The press should be owned and run by the ruling party.
+C. Reports should be accurate and fair.
+D. The press should control itself through codes and councils.
+E. A paper may be printed only with the licence of the king.
+a) A, B and C only
+b) B, D and E only
+c) A, C and D only
+d) C, D and E only
+ANS: c
+EXP: B belongs to the Soviet communist theory and E to the authoritarian theory, so every option with B or E is out. Social responsibility keeps the freedom of the libertarian theory but adds duties and self-control.
+
+N: 10
+U: 4
+T: Folk theatre of Malwa
+Q: Which form of folk theatre belongs to the Malwa region of Madhya Pradesh?
+a) Maach
+b) Nautanki
+c) Bhavai
+d) Dashavtar
+ANS: a
+EXP: Maach is the sung folk theatre of Malwa, linked above all with Ujjain. Nautanki belongs to Uttar Pradesh, Bhavai to Gujarat, which borders on Malwa and therefore tempts, and Dashavtar to the Konkan.
+
+N: 11
+U: 4
+T: Press and Registration of Periodicals Act, 2023
+Q: Under the Press and Registration of Periodicals Act, 2023, periodicals in India are registered by the
+a) Press Council of India
+b) Audit Bureau of Circulations
+c) Press Trust of India
+d) Press Registrar General
+ANS: d
+EXP: The Act has been in force since 1 March 2024, and the former Registrar of Newspapers became the Press Registrar General. The Press Council watches over standards, the Audit Bureau certifies sales figures, and the Press Trust is a news agency.
+
+N: 12
+U: 4
+T: Gandhi, journals
+Q: Which journal is linked with Gandhi's years in South Africa?
+a) Harijan
+b) Indian Opinion
+c) Young India
+d) Navajivan
+ANS: b
+EXP: *Indian Opinion* was started in Natal in 1903 and served the struggle of the Indians there. *Young India* and *Navajivan* belong to the years after his return to India, and *Harijan* was begun in 1933.

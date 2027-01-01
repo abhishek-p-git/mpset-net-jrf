@@ -1,0 +1,193 @@
+# id: pr-p1-05-04
+# title: Practice: Fractions, ratio, proportion and ages
+# paper: 1
+# lesson: p1-05-04
+
+N: 1
+U: 5
+T: Ratio, joining two ratios
+Q: Rs 7,000 is shared among A, B and C so that A : B = 2 : 3 and B : C = 4 : 5. What is C's share?
+a) Rs 2,400
+b) Rs 2,500
+c) Rs 3,000
+d) Rs 3,500
+ANS: c
+EXP: Make B the same in both: 8 : 12 and 12 : 15, so A : B : C = 8 : 12 : 15, 35 parts. One part is Rs 200 and C gets 15 x 200 = Rs 3,000. Option a is B's share, and option d (half) comes from reading the ratio as 2 : 3 : 5.
+
+N: 2
+U: 5
+T: Ratio from equal products
+Q: If 3A = 4B = 6C, what is A : B : C?
+a) 4 : 3 : 2
+b) 3 : 4 : 6
+c) 6 : 4 : 3
+d) 2 : 3 : 4
+ANS: a
+EXP: Put all three equal to 12, the LCM of 3, 4 and 6: A = 4, B = 3, C = 2. Option b copies the multipliers, but the larger multiplier belongs to the smaller number. Option c only turns the row round.
+
+N: 3
+U: 5
+T: Proportionals matched
+Q: Match the problem in List I with its answer in List II.
+|! List I | List II |
+| A. Fourth proportional to 4, 6 and 10 | I. 12 |
+| B. Mean proportional between 4 and 36 | II. 24 |
+| C. Third proportional to 8 and 12 | III. 15 |
+| D. The value of x in 3 : 5 = x : 40 | IV. 18 |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-III, C-IV, D-I
+ANS: b
+EXP: A = 6 x 10/4 = 15. B = root of 144 = 12. C = 12 x 12/8 = 18. D = 3 x 8 = 24. Row B is the quickest: I for B leaves b and c, and A then settles it. The plain middle of 4 and 36 would be 20, which is not in the list.
+
+N: 4
+U: 5
+T: Ratio, same number added
+Q: Two numbers are in the ratio 3 : 7. If 12 is added to each, the ratio becomes 5 : 9. What is the larger number?
+a) 18
+b) 54
+c) 30
+d) 42
+ANS: d
+EXP: The difference does not change, and it is 4 parts in both ratios. So 3 parts have become 5, that is 2 parts = 12, and one part = 6. The larger number is 7 x 6 = 42. Option a is the smaller number, option b the larger one after adding 12.
+
+N: 5
+U: 5
+T: Ages, fixed difference
+Q: A father is 32 years older than his daughter. In 4 years he will be three times as old as she will be then. How old is the daughter now?
+a) 12 years
+b) 16 years
+c) 20 years
+d) 44 years
+ANS: a
+EXP: In 4 years the ages are 3 parts and 1 part, a difference of 2 parts = 32 years. So she will be 16 and is 12 now. Option b is her age in 4 years, and option d is the father's age now.
+
+N: 6
+U: 5
+T: Ages, ratio now and then
+Q: The ages of P and Q are in the ratio 5 : 4. Six years ago they were in the ratio 4 : 3. What is the sum of their present ages?
+a) 42 years
+b) 48 years
+c) 54 years
+d) 63 years
+ANS: c
+EXP: In both ratios the difference is 1 part, so the parts have the same size. 5 parts were 4 parts six years ago, so one part = 6. Now they are 30 and 24, together 54. Option a is the sum six years ago.
+
+N: 7
+U: 5
+T: Mixture, adding water
+Q: 60 litres of a mixture hold milk and water in the ratio 7 : 3. How much water must be added to make the ratio 3 : 2?
+a) 6 litres
+b) 10 litres
+c) 12 litres
+d) 28 litres
+ANS: b
+EXP: The milk stays at 42 litres. In 3 : 2 that is 3 parts, so one part is 14 and water must be 28 litres. There are 18 already, so add 10. Option d is the whole of the water, not what is added.
+
+N: 8
+U: 5
+T: Partnership, money and time
+Q: A starts a business with Rs 20,000. After 4 months B joins with Rs 30,000. At the end of the year the profit is Rs 54,000. What is B's share?
+a) Rs 32,400
+b) Rs 21,600
+c) Rs 36,000
+d) Rs 27,000
+ANS: d
+EXP: Share by money x time: A has 2 x 12 = 24 and B has 3 x 8 = 24. The shares are equal, so B gets half, Rs 27,000. Option a divides the profit 2 : 3 and forgets that B's money worked for only 8 months.
+
+N: 9
+U: 5
+T: Fractions in order
+Q: Arrange these fractions in ascending order.
+A. 5/7
+B. 7/10
+C. 8/11
+D. 3/4
+a) B, A, C, D
+b) A, B, C, D
+c) D, C, A, B
+d) B, C, A, D
+ANS: a
+EXP: As decimals: 0.714, 0.700, 0.727, 0.750. B is smallest, which leaves a and d. Then A against C: 5 x 11 = 55 and 8 x 7 = 56, so 5/7 is smaller than 8/11. Option c is the descending order.
+
+N: 10
+U: 5
+T: Fractions, per cent change in top and bottom
+Q: When the numerator of a fraction is reduced by 20% and its denominator is raised by 20%, it becomes 4/9. What was the fraction?
+a) 8/27
+b) 4/9
+c) 2/3
+d) 16/27
+ANS: c
+EXP: The fraction has been multiplied by 0.8/1.2 = 2/3. So the old one is 4/9 divided by 2/3 = 4/9 x 3/2 = 2/3. Option a multiplies again in place of dividing. Option b assumes that the two changes cancel, but one acts on the top and one on the bottom and both make the fraction smaller.
+
+N: 11
+U: 5
+T: Simple equations, adding two bills
+Q: 3 pens and 2 notebooks cost Rs 170. 2 pens and 3 notebooks cost Rs 180. What do one pen and one notebook cost together?
+a) Rs 35
+b) Rs 70
+c) Rs 75
+d) Rs 80
+ANS: b
+EXP: Add the bills: 5 pens and 5 notebooks cost Rs 350, so one of each costs Rs 70. You need not find the single prices (Rs 30 and Rs 40). Option a halves this by mistake, as if 10 pairs had been bought.
+
+N: 12
+U: 5
+T: Sum of reciprocals
+Q: The sum of two numbers is 15 and their product is 54. What is the sum of their reciprocals?
+a) 18/5
+b) 1/15
+c) 2/15
+d) 5/18
+ANS: d
+EXP: 1/a + 1/b = (a + b)/ab = 15/54 = 5/18. The numbers are 6 and 9, and 1/6 + 1/9 = 3/18 + 2/18 agrees. Option a is upside down, and option b wrongly turns the sum itself over.
+
+N: 13
+U: 5
+T: Ratio, two statements
+Q: Two statements are given.
+Statement I: If the same positive number is added to both terms of the ratio 2 : 3, the value of the ratio comes nearer to 1.
+Statement II: The mean proportional between 4 and 25 is 14.5.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: I: add 7 and 2 : 3 becomes 9 : 10. The difference stays 1 while the numbers grow, so the ratio moves towards 1. II: the mean proportional is the root of 4 x 25 = 10. 14.5 is the ordinary average.
+
+N: 14
+U: 5
+T: Decimals, common factor
+Q: What is the value of (7.5 x 2.4 - 2.4 x 5.5) divided by 0.48?
+a) 10
+b) 1
+c) 4.8
+d) 100
+ANS: a
+EXP: Take out 2.4: 2.4 x (7.5 - 5.5) = 4.8. Then 4.8/0.48 = 10. Option c stops before the division, and options b and d come from a slip with the decimal point.
+
+N: 15
+U: 5
+T: Mixture, draw off and fill up
+Q: A vessel holds 80 litres of milk. 20 litres are taken out and replaced by water. Then 20 litres of the mixture are taken out and again replaced by water. How much milk is left?
+a) 40 litres
+b) 60 litres
+c) 50 litres
+d) 45 litres
+ANS: d
+EXP: Each time 3/4 of the milk stays: 80 x 3/4 x 3/4 = 45 litres. Option a takes 20 litres of milk away twice, but the second 20 litres hold only 15 litres of milk. Option b is the milk after the first step.
+
+N: 16
+U: 5
+T: Ratio and parts, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): If Rs 700 is shared between P and Q in the ratio 3 : 4, P gets three-fourths of the money.
+Reason (R): In the ratio 3 : 4 the whole is made of 7 equal parts.
+a) Both A and R are true and R is the correct explanation of A
+b) A is false but R is true
+c) A is true but R is false
+d) Both A and R are true but R is not the correct explanation of A
+ANS: b
+EXP: There are 3 + 4 = 7 parts of Rs 100, so P gets Rs 300, which is 3/7 of the money. R is true and shows at once that A is false. Three-fourths is P's share compared with Q's share, not with the whole.

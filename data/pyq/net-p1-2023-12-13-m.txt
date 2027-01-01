@@ -1,0 +1,689 @@
+# id: net-p1-2023-12-13-m
+# title: UGC NET Paper 1, 13 December 2023, morning
+# exam: UGC NET
+# cycle: December 2023
+# short: 13 Dec 2023 M
+# paper: 1
+# held: 13 December 2023, first shift
+# sort: 2023.12
+# key: Answer key published with the paper by Vision JRF; Human Peritus prints the same 50 answers (coaching sites, not NTA, and neither says whether it is NTA's final key)
+# source: https://visionjrf.com/previous-year-papers/p1-2023-12-13-m (questions 25 and 33, images there, from https://humanperitus.in/wp-content/uploads/2026/11/UGC-NET-Paper-1-13-Dec-2023-Morning-Question-Paper.pdf)
+# complete: yes
+
+P: Students of six schools, A to F, who scored high marks in an examination. In all, 6,000 students scored 95% and above, and 10,000 students scored from 90% to below 95%. The table gives each school's share of these totals and the ratio of girls to boys.
+|! School | 95% and above: share | 95% and above: girls : boys | 90% to 95%: share | 90% to 95%: girls : boys |
+| A | 13% | 11 : 5 | 16% | 3 : 2 |
+| B | 18% | 5 : 7 | 6% | 1 : 4 |
+| C | 17% | 3 : 5 | 10% | 5 : 3 |
+| D | 8% | 7 : 1 | 28% | 2 : 3 |
+| E | 24% | 5 : 4 | 21% | 9 : 5 |
+| F | 20% | 5 : 3 | 19% | 3 : 4 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentages and ratio, table
+Q: For school E, what is the difference between the number of boys who scored 95% and above and the number of boys who scored from 90% to 95%?
+a) 115
+b) 120
+c) 110
+d) 105
+ANS: c
+EXP: 95% and above: 24% of 6,000 = 1,440, boys = 1,440 x 4/9 = 640. 90% to 95%: 21% of 10,000 = 2,100, boys = 2,100 x 5/14 = 750. Difference = 110. The ratio is girls : boys, so the boys are the second number.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Percentages and ratio, table
+Q: The girls of school B who scored from 90% to 95% are about what percent of the girls of school D who scored 95% and above?
+a) 28.57%
+b) 22.46%
+c) 29.95%
+d) 32.46%
+ANS: a
+EXP: School B: 6% of 10,000 = 600, girls = 600 x 1/5 = 120. School D: 8% of 6,000 = 480, girls = 480 x 7/8 = 420. 120/420 = 2/7 = 28.57%. Knowing that 1/7 = 14.28% gives the answer at once.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Percentage less than, table
+Q: The boys of schools E and F together who scored 95% and above are about what percent less than the girls of schools B and E together who scored from 90% to 95%?
+a) 24%
+b) 26%
+c) 20%
+d) 22%
+ANS: b
+EXP: Boys: E = 640, F = 1,200 x 3/8 = 450, total 1,090. Girls: B = 120, E = 2,100 x 9/14 = 1,350, total 1,470. (1,470 - 1,090)/1,470 = 380/1,470 = 25.9%, about 26%. Divide by the number that comes after "than".
+
+N: 4
+U: 7
+L: p1-07-02
+T: Averages, table
+Q: What is the average number of boys who scored from 90% to 95% in schools A to E?
+a) 746
+b) 718
+c) 745
+d) 785
+ANS: d
+EXP: Boys: A = 1,600 x 2/5 = 640, B = 600 x 4/5 = 480, C = 1,000 x 3/8 = 375, D = 2,800 x 3/5 = 1,680, E = 2,100 x 5/14 = 750. Total 3,925, and 3,925/5 = 785. School F is not in the question, so leave it out.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Ratio, table
+Q: What is the ratio of the boys of school C who scored from 90% to 95% to the boys of school C who scored 95% and above?
+a) 5 : 9
+b) 10 : 17
+c) 10 : 13
+d) 12 : 17
+ANS: b
+EXP: The boys' share is 5/8 in one group and 3/8 in the other. 90% to 95%: 1,000 x 3/8 = 375. 95% and above: 17% of 6,000 = 1,020, and 1,020 x 5/8 = 637.5 (the table gives a half here, but the ratio still works). 375 : 637.5 = 10 : 17.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-03
+T: Reflex action
+Q: A pin pricks a person's finger and the person pulls the hand away. What is this behaviour called?
+a) Emotional instinct
+b) Reflex action
+c) Biological instinct
+d) Intellectual instinct
+ANS: b
+EXP: A reflex is a quick, automatic, unlearned response to a stimulus, controlled by the spinal cord without thinking. An instinct is a longer, more complex inborn pattern of behaviour, such as a bird building a nest.
+
+N: 7
+U: 1
+L: p1-01-04
+T: Problem-based and guided discovery learning
+Q: Statement I: Problem-based learning is learner-centred.
+Statement II: In guided discovery learning, students build their understanding without any questions or directions from the teacher.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: c
+EXP: Problem-based learning starts from a real problem that students work on themselves, so it is learner-centred. The word "guided" settles Statement II: the teacher leads with questions, hints and directions. Working with no guidance would be pure (unguided) discovery.
+
+N: 8
+U: 1
+L: p1-01-04
+T: Teacher-centred and learner-centred methods
+Q: Statement I: Teacher-centred methods are more effective than learner-centred methods for deep learning.
+Statement II: The lecture method uses open-ended problems to encourage critical thinking and problem solving.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: b
+EXP: Deep learning needs the student to think, discuss and apply, which learner-centred methods allow better. Open-ended problems belong to problem-based learning, not to the lecture, which passes on information to a large group in a short time. So both statements are wrong.
+
+N: 9
+U: 1
+L: p1-01-05
+T: ICT tools, mind maps
+Q: Mr. Johnson wants to use a mind map to help students understand photosynthesis. Which tool suits this best?
+a) Mindmeister
+b) Edpuzzle
+c) Nearpod
+d) Hot Potato
+ANS: a
+EXP: MindMeister is an online tool made for mind maps. Edpuzzle adds questions to videos, Nearpod makes interactive slide lessons, and Hot Potatoes makes quizzes and crosswords.
+
+N: 10
+U: 8
+L: p1-08-05
+T: SWAYAM Prabha channels
+Q: Which DTH channel covers Social Science-1 (social and behavioural sciences)?
+a) Channel-02 Sanskriti
+b) Channel-06 Vidhik
+c) Channel-03 Prabodh
+d) Channel-05 Prabandhan
+ANS: c
+EXP: In the SWAYAM Prabha list, Channel 3 Prabodh is for social and behavioural sciences. The names give hints for the rest: Sanskriti is arts, history and culture, Vidhik (from vidhi, law) is law, and Prabandhan (management) is for management subjects.
+
+N: 11
+U: 2
+L: p1-02-05
+T: Closed questions in surveys
+Q: Which of these are advantages of closed-ended questions in survey research?
+(a) They allow unusual responses.
+(b) The answers are easy to process.
+(c) They reduce variability in the recording of answers.
+a) (a) and (b)
+b) (b) and (c)
+c) (a) and (c)
+d) (a), (b) and (c)
+ANS: b
+EXP: With fixed choices, answers can be coded quickly and every interviewer records them in the same way. Unusual or unexpected answers are an advantage of open questions, because there the respondent uses his or her own words.
+
+N: 12
+U: 2
+L: p1-02-05
+T: Ambiguity in response options
+Q: Which of these response options in a survey question suffer from ambiguity?
+(a) Very often
+(b) Quite often
+(c) Not very often
+(d) Not at all
+a) (a), (b) and (c)
+b) (b), (c) and (d)
+c) (a), (c) and (d)
+d) (a), (b), (c) and (d)
+ANS: a
+EXP: "Often" means different things to different people, so the first three are vague. "Not at all" means zero for everybody, so it is clear. A better scale uses numbers, such as "every day" or "once a week".
+
+N: 13
+U: 2
+L: p1-02-02
+T: Content analysis
+Q: Which of these are advantages of content analysis?
+(a) It is a very transparent method.
+(b) It is favourably described as an unobtrusive method.
+(c) It is a highly flexible method.
+a) (a) and (b)
+b) (b) and (c)
+c) (a) and (c)
+d) (a), (b) and (c)
+ANS: d
+EXP: The coding rules can be shown and repeated by others (transparent), the texts already exist so nobody is disturbed or changes behaviour (unobtrusive), and it works on newspapers, films, speeches or posts (flexible). All three are listed in standard research books.
+
+N: 14
+U: 2
+L: p1-02-06
+T: Positive correlation
+Q: Two variables are related in such a way that when one increases, the other increases too. What can be concluded?
+a) There is no problem of directionality
+b) They are positively associated
+c) No latent variable affects the relationship
+d) A third variable causes the relationship
+ANS: b
+EXP: Moving in the same direction is all that the data show, and that is a positive association. Correlation does not tell which variable causes which (the directionality problem) or whether some third variable lies behind both, so options a, c and d claim more than we know.
+
+N: 15
+U: 2
+L: p1-02-06
+T: Measures of dispersion
+Q: Which of these are measures of dispersion?
+(a) Range
+(b) Quartile deviation
+(c) Sum of the deviations about the mean
+(d) Standard deviation
+a) (a), (b) and (c)
+b) (b), (c) and (d)
+c) (a), (b) and (d)
+d) (a), (c) and (d)
+ANS: c
+EXP: The sum of deviations about the mean is always zero, for any data, so it cannot measure spread. Mean deviation uses absolute values and standard deviation uses squares exactly to avoid that zero. Range and quartile deviation are the simple measures.
+
+N: 16
+U: 4
+L: p1-04-01
+T: Mediated communication
+Q: What do we call a process in which a message is sent through some medium?
+a) Formative communication
+b) Inter-connective communication
+c) Mediated communication
+d) Formal communication
+ANS: c
+EXP: The word itself carries the answer: "mediated" means passing through a medium, such as a phone, a letter or television. Formal communication is about following official channels and may also be face to face.
+
+N: 17
+U: 4
+L: p1-04-05
+T: Analogue and digital media
+Q: In analogue media, what are the contents like?
+a) Non-linear
+b) Linear
+c) Interactive
+d) Customised
+ANS: b
+EXP: A film reel, an audio tape or a radio programme runs from start to end in a fixed order, so its content is linear. Jumping about through links, taking part and making it one's own (non-linear, interactive, customised) are features of digital media.
+
+N: 18
+U: 4
+L: p1-04-02
+T: Western model of communication
+Q: Which features mark the western concept of communication?
+(a) Many directions at once
+(b) One-way direction
+(c) Transfer of meaning
+(d) Centred on the message
+(e) Flexible sequence
+a) (a), (b) and (c)
+b) (b), (c) and (e)
+c) (a), (b) and (e)
+d) (b), (c) and (d)
+ANS: d
+EXP: Classic western models, from Aristotle to Shannon and Weaver, show a sender passing a message to a receiver in a straight line: one-way, message-centred transfer of meaning. Sharing in many directions and a flexible order fit Indian ideas such as sadharanikaran better. (a) and (b) contradict each other, which removes options a and c.
+
+N: 19
+U: 4
+L: p1-04-05
+T: Technology and mass communication
+Q: Statement I: Developments in technology have turned communication into mass communication.
+Statement II: With satellites and computers, communication has become more efficient and more complex than before.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: a
+EXP: Printing, radio, television and the internet each made it possible to reach huge numbers of people at once, so Statement I is right. Satellites and computers added speed and reach and also more layers and systems, so "efficient" and "complex" can both be true.
+
+N: 20
+U: 4
+L: p1-04-05
+T: Environmental communication
+Q: Statement I: Environmental communication includes the ways in which human beings represent nature.
+Statement II: Only mainstream, conventional media should be used to promote environmental communication.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: c
+EXP: How people speak, write, film and picture nature is a central part of environmental communication. Statement II fails on the word "only": folk media, community radio, social media and campaigns are all useful. Words such as "only" and "always" often mark the false statement.
+
+N: 21
+U: 5
+L: p1-05-06
+T: Profit, greatest possible
+Q: Books are bought at prices from Rs. 400 to Rs. 500 each and are sold at prices from Rs. 500 to Rs. 700 each. What is the greatest possible profit on selling 10 books?
+a) Rs. 4000
+b) Rs. 3000
+c) Rs. 3800
+d) Rs. 7000
+ANS: b
+EXP: The profit is greatest when buying is cheapest and selling is dearest: 700 - 400 = 300 a book, and 10 x 300 = Rs. 3,000. Rs. 7,000 is the sale money, not the profit.
+
+N: 22
+U: 5
+L: p1-05-03
+T: Blood relations
+Q: A woman says about a man, "His wife is the only daughter of my father." How is the man related to the woman?
+a) Father-in-law
+b) Brother-in-law
+c) Husband
+d) Brother
+ANS: c
+EXP: Start from the end: "the only daughter of my father" is the woman herself. So the man's wife is the speaker, and the man is her husband. Brother-in-law would fit only if her father had another daughter.
+
+N: 23
+U: 5
+L: p1-05-01
+T: Number series, alternate terms
+Q: Which number should replace the question mark? 1, 3, 2, 5, 3, 7, 4, 9, 5, 11, 6, 13, ?
+a) 15
+b) 7
+c) 19
+d) 8
+ANS: b
+EXP: Two series are mixed: 1, 2, 3, 4, 5, 6, ... in the odd places and 3, 5, 7, 9, 11, 13 in the even places. The 13th place is odd, so the next term is 7. Option a continues the wrong series. Numbers that go up and down again usually mean two series.
+
+N: 24
+U: 5
+L: p1-05-02
+T: Number codes for words
+Q: In a certain code, "3245" means "you must study hard", "567" means "hard work pays" and "614" means "work and study". What are the codes for "pays" and "work", in that order?
+a) 1 and 5
+b) 5 and 6
+c) 7 and 6
+d) 4 and 5
+ANS: c
+EXP: "Hard" is common to the first two sentences and so is 5. "Work" is common to the last two and so is 6. In 567, 5 = hard and 6 = work, so pays = 7.
+
+N: 25
+U: 5
+L: p1-05-03
+T: Direction and distance
+Q: A policeman walks 20 metres towards the south, turns right and walks 40 metres, then turns left and walks 10 metres. How far is he from his starting point?
+a) 37.5 metres
+b) 50 metres
+c) 30√2 metres
+d) 40 metres
+ANS: b
+EXP: Facing south, a right turn leads west, and a left turn from west leads south again. So he is 20 + 10 = 30 m south and 40 m west. By the 3-4-5 triangle the distance is 50 m. Facing south, your right hand points to the west: that is where most mistakes happen.
+
+N: 26
+U: 6
+L: p1-06-02
+T: Square of opposition, subalternation
+Q: If "No professors are materialists" is true, which of these can be inferred to be true?
+a) All professors are materialists
+b) Some professors are materialists
+c) Some professors are not materialists
+d) Some materialists are professors
+ANS: c
+EXP: The given sentence is an E proposition. From a true E, its subaltern O follows: some professors are not materialists. Option b (I) is the contradictory of E and is false, option d is only b turned round, and option a (A) is the contrary and is false as well.
+
+N: 27
+U: 6
+L: p1-06-03
+T: Obversion
+Q: Which statement is logically equivalent to "No professors are materialists"?
+a) Some non-materialists are not non-professors
+b) Some professors are non-materialists
+c) All professors are non-materialists
+d) All non-materialists are non-professors
+ANS: c
+EXP: Use obversion: change the quality (no to all) and replace the predicate by its complement (materialists to non-materialists). "No S is P" = "All S are non-P". Option b follows from it but says less, so it is not equivalent.
+
+N: 28
+U: 6
+L: p1-06-02
+T: Square of opposition, contraries
+Q: Which two propositions cannot both be true but can both be false?
+(a) No professors are materialists
+(b) Some professors are materialists
+(c) All professors are materialists
+(d) Some professors are not materialists
+a) (a) and (c)
+b) (b) and (d)
+c) (b) and (c)
+d) (a) and (d)
+ANS: a
+EXP: That is the definition of contraries, the two universal propositions A (all) and E (no). If some professors are materialists and some are not, both are false together. (b) and (d) are subcontraries: they can both be true but not both false.
+
+N: 29
+U: 6
+L: p1-06-06
+T: Appeal to inappropriate authority
+Q: "To solve our transport problems we must put more money into making bicycles. The CEO of ABCD Company Limited says so." Which fallacy does this argument commit?
+a) Slippery slope
+b) Appeal to inappropriate authority
+c) Ad hominem
+d) Hasty generalization
+ANS: b
+EXP: The only reason given is that a CEO said it, and a company head is not shown to be an expert on transport planning (and may have an interest in it). Ad hominem is the reverse move: it attacks the speaker to reject a claim.
+
+N: 30
+U: 6
+L: p1-06-09
+T: Hetvabhasa, asrayasiddha
+Q: According to Nyaya logic, which fallacy is found in "The sky rose is fragrant, because it is a rose, like the rose on the earth"?
+a) Asadharana
+b) Badhita
+c) Viruddha
+d) Asraya-siddha
+ANS: d
+EXP: There is no such thing as a rose growing in the sky, so the subject (paksha or asraya) in which the reason should live does not exist. This is asrayasiddha, one kind of asiddha, the unproved reason. Viruddha is a reason that proves the opposite, and badhita is one set aside by stronger evidence.
+
+N: 31
+U: 8
+L: p1-08-01
+T: ICT abbreviations
+Q: Which abbreviation is matched with a wrong full form?
+a) LED: Light Emitting Diode
+b) CRT: Cathode Ray Tube
+c) LCD: Liquid Control Display
+d) VDU: Video Display Unit
+ANS: c
+EXP: LCD stands for Liquid Crystal Display, because liquid crystals control the light. VDU is also read as Visual Display Unit in many books, which may tempt you, but the clear mistake is in option c.
+
+N: 32
+U: 8
+L: p1-08-04
+T: ICT in business
+Q: How do businesses use ICT to build good relations with their customers?
+a) By calling customers at home
+b) By creating targeted marketing campaigns
+c) By placing pop-up advertisements on websites
+d) By sending unsolicited e-mails
+ANS: b
+EXP: Targeted campaigns use data on a customer's interests to send offers that are useful to him or her. Cold calls, pop-ups and spam mail use technology too, but they annoy people and harm the relation. The word "good" in the question decides.
+
+N: 33
+U: 8
+L: p1-08-02
+T: Hexadecimal and binary
+Q: Statement I: (25) in base 16 is equal to (00100101) in base 2.
+Statement II: (00011011) in base 2 is equal to (1B) in base 16.
+Choose the most appropriate option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: a
+EXP: One hexadecimal digit is four bits. 2 = 0010 and 5 = 0101, so 25 = 00100101. 0001 = 1 and 1011 = 11 = B, so 00011011 = 1B. Convert digit by digit, with no need to go through base 10.
+
+N: 34
+U: 8
+L: p1-08-04
+T: Software types, malware
+Q: Which of these statements are true?
+(a) BIOS is application software.
+(b) Utility software is a kind of firmware.
+(c) Spyware is a kind of malware.
+a) (a) only
+b) (b) only
+c) (c) only
+d) (b) and (c) only
+ANS: c
+EXP: BIOS is firmware, stored on a chip, and starts the computer. Utility software (disk cleaner, antivirus) is system software on the disk. Spyware secretly collects a user's data, so it is malware.
+
+N: 35
+U: 8
+L: p1-08-03
+T: Guided and unguided media
+Q: Which statements about guided and unguided transmission media are correct?
+(a) Guided media support higher speeds than unguided media.
+(b) Guided media suffer less interference than unguided media.
+(c) Unguided media are more secure than guided media.
+a) (a) and (b)
+b) (a) and (c)
+c) (b) and (c)
+d) (a), (b) and (c)
+ANS: a
+EXP: Guided media are cables: twisted pair, coaxial and optical fibre. The signal stays inside the cable, so it is faster, cleaner and harder to tap. Unguided media (radio, microwave, infrared) spread through the air, where anyone in range may pick them up, so (c) is wrong.
+
+N: 36
+U: 9
+L: p1-09-03
+T: Hardness of water
+Q: Which statements about the hardness of water are true?
+(a) It is caused by calcium and magnesium ions.
+(b) It is of two types, temporary and permanent.
+(c) Permanent hardness is easily removed by heating.
+(d) It forms scale in hot water pipes.
+(e) It reduces the use of soap.
+a) (a), (b), (c) and (d)
+b) (a), (b) and (d)
+c) (b), (c), (d) and (e)
+d) (c), (d) and (e)
+ANS: b
+EXP: Boiling removes temporary hardness (bicarbonates) only. Permanent hardness, caused by sulphates and chlorides, needs washing soda or ion exchange, so (c) is false. Hard water wastes soap because scum forms before lather, so (e) is false.
+
+N: 37
+U: 9
+L: p1-09-03
+T: CBOD
+Q: What is the full form of CBOD?
+a) Comparative Biochemical Oxygen Demand
+b) Common Biochemical Oxygen Demand
+c) Carbonaceous Biochemical Oxygen Demand
+d) Classified Biochemical Oxygen Demand
+ANS: c
+EXP: CBOD is the oxygen that microbes use to break down the carbon compounds in waste water. The oxygen used to oxidise nitrogen compounds is counted separately as NBOD (nitrogenous).
+
+N: 38
+U: 9
+L: p1-09-02
+T: Particulate matter sizes
+Q: Statement I: RSPM is suspended particulate matter with an aerodynamic diameter of more than 10 microns.
+Statement II: Fine particles are suspended particulate matter with an aerodynamic diameter of less than 2.5 microns.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: d
+EXP: RSPM is respirable matter, small enough to be breathed in, so its size is below 10 microns (PM10), not above. Larger particles are stopped in the nose and throat. Fine particles are PM2.5, which reach deep into the lungs, so Statement II is right.
+
+N: 39
+U: 9
+L: p1-09-04
+T: Radiative forcing
+Q: Which of these causes negative radiative forcing, that is, cooling of the atmosphere?
+a) Water vapour
+b) Tropospheric ozone
+c) Stratospheric ozone
+d) Black carbon
+ANS: c
+EXP: The loss of ozone in the stratosphere has had a small cooling effect, so stratospheric ozone appears with a negative sign in climate tables. Ozone near the ground (tropospheric) is a greenhouse gas and warms, black carbon absorbs sunlight and warms, and water vapour is the most plentiful greenhouse gas.
+
+N: 40
+U: 9
+L: p1-09-07
+T: Montreal Protocol
+Q: Statement I: The Montreal Protocol is a multilateral environmental agreement that regulates the production and consumption of nearly 100 man-made chemicals.
+Statement II: The Montreal Protocol is an international treaty made to protect the environment.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: a
+EXP: The Montreal Protocol (1987) controls nearly 100 man-made ozone-depleting substances, such as CFCs and halons, to protect the ozone layer. The two statements describe the same treaty, one in detail and one in general. Do not confuse it with Kyoto (1997), which is about greenhouse gases.
+
+N: 41
+U: 10
+L: p1-10-02
+T: Indian Universities Commission 1902
+Q: Who headed the first Indian Universities Commission of 1902?
+a) Gurudas Bannerjee
+b) Syed Hasan Bilgrami
+c) William Adam
+d) Thomas Raleigh
+ANS: d
+EXP: Lord Curzon appointed the Commission under Sir Thomas Raleigh, and it led to the Indian Universities Act of 1904. Gurudas Banerjee and Syed Hasan Bilgrami were its Indian members, which is why they look tempting. William Adam reported on indigenous education in Bengal in the 1830s.
+
+N: 42
+U: 10
+L: p1-10-02
+T: Colleges under the East India Company
+Q: Which of these colleges were set up during the rule of the East India Company?
+(a) St. Stephen's College, Delhi
+(b) Hislop College, Nagpur
+(c) Fort William College, Calcutta
+(d) Serampore College
+(e) Poona Sanskrit College
+a) (a), (b) and (c)
+b) (b), (c) and (d)
+c) (a), (b) and (e)
+d) (c), (d) and (e)
+ANS: d
+EXP: Company rule ended in 1858. Fort William College (1800), Serampore College (1818) and Poona Sanskrit College (1821) are earlier. St. Stephen's (1881) and Hislop (1883) belong to the time of the Crown.
+
+N: 43
+U: 10
+L: p1-10-02
+T: Committees and chairmen, matching
+Q: Match the committees in List I with their chairmen in List II.
+| (a) Scientific Manpower Committee (1947) | (I) K. L. Shrimali |
+| (b) Committee on Higher Education in Rural Areas | (II) S. S. Bhatnagar |
+| (c) Committee on Model Act for Universities, 1961 | (III) Suniti Kumar Chatterji |
+| (d) Sanskrit Commission | (IV) D. S. Kothari |
+a) (a)-(I), (b)-(II), (c)-(III), (d)-(IV)
+b) (a)-(II), (b)-(I), (c)-(IV), (d)-(III)
+c) (a)-(III), (b)-(IV), (c)-(I), (d)-(II)
+d) (a)-(IV), (b)-(III), (c)-(II), (d)-(I)
+ANS: b
+EXP: Go by each person's field. Suniti Kumar Chatterji was a linguist, so the Sanskrit Commission is his, and S. S. Bhatnagar was the scientist who built up the CSIR, so scientific manpower is his. Either match alone points to option b.
+
+N: 44
+U: 10
+L: p1-10-01
+T: Sridhanya Kataka
+Q: Statement I: The ancient university of Sridhanya Katak stood on the bank of the river Yamuna.
+Statement II: Sridhanya Katak became a seat of both Brahmanical and Buddhist learning under Siddha Nagarjuna.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: d
+EXP: Sridhanya Kataka (Dhanyakataka) was near Amaravati in today's Andhra Pradesh, on the river Krishna, not the Yamuna. Its link with Nagarjuna makes Statement II right.
+
+N: 45
+U: 10
+L: p1-10-02
+T: University Education Commission 1948
+Q: Who was the chairman of the University Commission of 1948, set up to rebuild university education so that it could supply scientific, technical and other manpower?
+a) Dr. Zakir Husain
+b) Dr. S. Radhakrishnan
+c) Dr. A. L. Mudaliar
+d) Dr. D. S. Kothari
+ANS: b
+EXP: The University Education Commission (1948-49) was headed by Dr. S. Radhakrishnan and was the first education commission of free India. Mudaliar headed the Secondary Education Commission (1952-53) and Kothari the Education Commission (1964-66). Zakir Husain was a member in 1948, not the chairman.
+
+P: (Passage summarised in our own words.) India's tigers rose from 2,967 in 2018 to 3,167 in 2022, a success for Project Tiger. The writer says it hides a bitter truth: middle-class Indians will not give up second homes, car travel or highways for the tiger. A tigress needs about 15 sq km with enough prey, and about 30% of tigers live outside protected areas, which roads and industry are eating up. For the project's 75th year, a quarter century away, the writer suggests three aims: hold the number near today's level, because 1,000 tigers already live among farms and villages and many more would be a disaster; keep present habitats undisturbed; and reduce conflict through monitoring and quick payment for lost livestock at market rates. The stress should be on quality.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: Project Tiger, detail
+Q: What has happened to the tiger population over the last few years?
+a) It has decreased
+b) It has remained static
+c) It has increased
+d) It has declined substantially
+ANS: c
+EXP: The figures give it directly: 2,967 in 2018 and 3,167 in 2022, a rise of 200. The writer's worry about the future does not change this fact, and options a and d say the same thing, so neither could be the one right answer.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: Project Tiger, result
+Q: According to the passage, what will an increase in the tiger population lead to?
+a) Tigers killing each other
+b) Tigers dying
+c) Tigers becoming a close threat to farms and villages
+d) Tigers eating their cubs
+ANS: c
+EXP: The writer says that about 1,000 tigers already live among farms and villages and that many more would be a disaster. The other options are never mentioned in the passage.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: Project Tiger, phrase
+Q: What does "the bitter truth" refer to?
+a) Tigers living outside protected areas
+b) Human beings killing tigers
+c) The conflict between the needs of humans and the needs of tigers
+d) Tigers killing human beings
+ANS: c
+EXP: The truth is that people want houses, cars and highways while tigers need the same land, so the two needs clash. Option a is one detail that results from this clash, not the truth itself. For a phrase question, read the sentence just after the phrase.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: Project Tiger, aim
+Q: According to the writer, what should be an aim of Project Tiger for the next quarter of a century?
+a) Increasing the tiger population
+b) Training tigers to live in a limited area
+c) Protecting the existing tiger population
+d) Making sure that the government stops building highways
+ANS: c
+EXP: The writer wants the number held near today's level and the present habitats kept safe. Option a is exactly what the writer warns against. Highways are named as a problem, but stopping them is not one of the three aims.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: Project Tiger, NOT question
+Q: According to the writer, which of these should NOT be an aim for the 75th anniversary?
+(a) Keeping protected habitats intact
+(b) Keeping the tiger population about the same as now
+(c) Paying proper compensation for livestock killed by tigers
+(d) Giving attention to quantity instead of quality
+a) (a) and (b)
+b) (b), (c) and (d)
+c) (c) and (d)
+d) (d) only
+ANS: d
+EXP: (a), (b) and (c) are the writer's own three aims. The passage ends by asking for quality, so (d) turns the writer's view upside down. Underline NOT in the question before you look at the options.
+
+P: end

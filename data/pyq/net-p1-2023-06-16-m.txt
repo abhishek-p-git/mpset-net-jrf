@@ -1,0 +1,702 @@
+# id: net-p1-2023-06-16-m
+# title: UGC NET Paper 1, 16 June 2023, morning
+# exam: UGC NET
+# cycle: June 2023
+# short: 16 Jun 2023 M
+# paper: 1
+# held: 16 June 2023, first shift
+# sort: 2023.06
+# key: Answer key published with the paper by Vision JRF; Human Peritus prints the same 50 answers (coaching sites, not NTA, and neither says whether it is NTA's final key)
+# source: https://visionjrf.com/previous-year-papers/p1-2023-06-16-m (questions 24, 32 and 37, images there, from https://humanperitus.in/wp-content/uploads/2026/11/UGC-NET-Paper-1-16-June-2023-Morning-Question-Paper.pdf)
+# complete: yes
+
+P: Candidates of six states, A to F, in an examination. In 2021, 1,42,000 candidates appeared from the six states and 45% of them qualified. In 2022, 1,80,000 appeared and 52% of them qualified. The table gives each state's share of the qualified candidates and the ratio of males to females among them.
+|! State | 2021: share of qualified | 2021: male : female | 2022: share of qualified | 2022: male : female |
+| A | 18% | 5 : 4 | 20% | 28 : 17 |
+| B | 16% | 3 : 1 | 12% | 5 : 3 |
+| C | 12% | 7 : 5 | 16% | 11 : 5 |
+| D | 16% | 13 : 11 | 15% | 15 : 11 |
+| E | 25% | 13 : 12 | 22% | 15 : 9 |
+| F | 13% | 8 : 1 | 15% | 11 : 9 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentages and ratio, table
+Q: The number of female candidates who qualified from state B in 2021 is about what percent of the number of male candidates who qualified from state A in 2022?
+a) 16
+b) 22
+c) 20
+d) 18
+ANS: b
+EXP: Qualified: 2021 = 45% of 1,42,000 = 63,900; 2022 = 52% of 1,80,000 = 93,600. Females of B = 16% of 63,900 x 1/4 = 4% of 63,900 = 2,556. Males of A = 18,720 x 28/45 = 11,648. 2,556/11,648 = about 22%. Write the two totals down first, because all five questions use them.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Averages, table
+Q: In 2022, four of the female candidates who qualified from state A are found not eligible and are left out. What is the average number of eligible female candidates who qualified across all six states?
+a) 5990
+b) 5900
+c) 5920
+d) 5940
+ANS: a
+EXP: Females in 2022: A = 18,720 x 17/45 = 7,072, B = 11,232 x 3/8 = 4,212, C = 14,976 x 5/16 = 4,680, D = 14,040 x 11/26 = 5,940, E = 20,592 x 9/24 = 7,722, F = 14,040 x 9/20 = 6,318. Total 35,944, less 4 = 35,940, and 35,940/6 = 5,990. Option d is the figure of state D alone.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Ratio, table
+Q: What is the ratio of the female candidates who qualified from states A and C together in 2021 to the male candidates who qualified from states A and C together in 2022?
+a) 8307 : 21844
+b) 8407 : 21944
+c) 8307 : 21944
+d) 8307 : 20894
+ANS: c
+EXP: Females 2021: A = 11,502 x 4/9 = 5,112, C = 7,668 x 5/12 = 3,195, together 8,307. Males 2022: A = 11,648, C = 14,976 x 11/16 = 10,296, together 21,944. The options differ by one digit, so this one has to be worked out exactly.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Percentage more than, table
+Q: The number of male candidates who qualified from state E in 2022 is about what percent more than the number of male candidates who qualified from state F in 2021?
+a) 72
+b) 74
+c) 70
+d) 76
+ANS: b
+EXP: Males of E in 2022 = 20,592 x 15/24 = 12,870. Males of F in 2021 = 13% of 63,900 = 8,307, x 8/9 = 7,384. (12,870 - 7,384)/7,384 = 5,486/7,384 = about 74%.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Counting from a table
+Q: In exactly how many states was the number of female qualified candidates more than 5,000 in 2021?
+a) Five
+b) Four
+c) Three
+d) Two
+ANS: d
+EXP: Females in 2021: A = 5,112, B = 2,556, C = 3,195, D = 10,224 x 11/24 = 4,686, E = 15,975 x 12/25 = 7,668, F = 8,307 x 1/9 = 923. Only A and E cross 5,000. D is close, so it must be worked out and not guessed.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-04
+T: Collaborative learning, fishbowl
+Q: Which collaborative e-learning method mainly aims at developing the listening skills of students?
+a) Circle of voices
+b) Problem solving
+c) Fishbowl strategy
+d) Jigsaw strategy
+ANS: c
+EXP: In a fishbowl, a small inner group discusses while the others sit around it, watch and listen, and later change places. Listening with attention is therefore its main gain. In the circle of voices everyone gets a turn to speak, and in jigsaw each member teaches one part.
+
+N: 7
+U: 1
+L: p1-01-02
+T: Individual differences
+Q: Which of these individual differences may not affect learning?
+A. Cultural background
+B. Height
+C. Blood group
+D. Age
+E. Complexion
+a) A, D and E only
+b) B, C and E only
+c) B only
+d) A, C and D only
+ANS: b
+EXP: Height, blood group and complexion are bodily features with no bearing on how a person learns. Age affects readiness and maturity, and culture affects language, interests and earlier knowledge. Since A and D do matter, every option with A or D is out.
+
+N: 8
+U: 1
+L: p1-01-05
+T: Mind maps
+Q: Which of these are characteristics of mind-mapping?
+A. It is built around a central topic.
+B. It uses long sentences and paragraphs.
+C. The branches of a topic form a connected structure.
+D. It uses images and symbols to represent ideas.
+a) A only
+b) B and D only
+c) A, C and D only
+d) B and C only
+ANS: c
+EXP: A mind map (made popular by Tony Buzan) starts from one idea in the centre, and connected branches spread out from it with key words, colours and pictures. Long sentences and paragraphs are just what it avoids, so B is false.
+
+N: 9
+U: 8
+L: p1-08-05
+T: SWAYAM Prabha channels
+Q: Match the channel numbers in List I with the channel names in List II.
+| (a) CH-04 | (i) Prabandhan |
+| (b) CH-05 | (ii) Kautilya |
+| (c) CH-06 | (iii) Saaraswat |
+| (d) CH-07 | (iv) Vidhik |
+a) (a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)
+b) (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)
+c) (a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)
+d) (a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)
+ANS: c
+EXP: These are SWAYAM Prabha channels. In order, 4 is Saaraswat (education and home science), 5 Prabandhan (management), 6 Vidhik (law) and 7 Kautilya (economics and commerce). The names are clues: Kautilya wrote the *Arthashastra*.
+
+N: 10
+U: 1
+L: p1-01-06
+T: Rubrics
+Q: What is a benefit of using rubrics for evaluation?
+a) Greater ease of grading
+b) Increased consistency in grading
+c) Increased subjectivity
+d) Greater test security
+ANS: b
+EXP: A rubric lists the criteria and describes each level of quality, so different answers and different examiners are judged by the same standard. It reduces subjectivity. Grading may even take more time at first, so "ease" is not its main benefit.
+
+N: 11
+U: 2
+L: p1-02-08
+T: Plagiarism levels, UGC 2018
+Q: Under the UGC Regulations of 2018 on plagiarism, a similarity of 42% falls under which level?
+a) 0
+b) 1
+c) 2
+d) 3
+ANS: c
+EXP: Level 2 covers similarity above 40% and up to 60%. Level 0 is up to 10%, Level 1 above 10% to 40%, Level 3 above 60%. 42% is only just above the border, so learn the three cut-off points 10, 40 and 60.
+
+N: 12
+U: 2
+L: p1-02-05
+T: Measurement validity
+Q: Whether a measure devised for a concept really reflects that concept is a question of which validity?
+a) Measurement validity
+b) Ecological validity
+c) Internal validity
+d) External validity
+ANS: a
+EXP: Measurement (construct) validity is about the fit between a concept and its measure: does an intelligence test really measure intelligence? Internal validity asks whether the cause really produced the effect, and external validity whether the result can be generalised.
+
+N: 13
+U: 2
+L: p1-02-04
+T: Internet surveys and sampling bias
+Q: Assertion A: The number of surveys conducted over the internet has grown enormously since the late 1990s.
+Reason R: Internet users always form an unbiased sample of the population.
+Choose the correct option.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: c
+EXP: Online surveys have grown because they are cheap and quick. But internet users tend to be younger, better educated and better off than the population as a whole, so they are a biased sample. The word "always" in R is another warning.
+
+N: 14
+U: 2
+L: p1-02-04
+T: Purposive sampling
+Q: Which sampling technique is also called "judgemental" sampling?
+a) Quota sampling
+b) Convenience sampling
+c) Cluster sampling
+d) Purposive sampling
+ANS: d
+EXP: In purposive sampling the researcher uses his or her own judgement to choose people who suit the purpose. Convenience sampling takes whoever is at hand, quota sampling fills fixed numbers from each group, and cluster sampling is a probability method.
+
+N: 15
+U: 7
+L: p1-07-03
+T: Line chart for time series
+Q: Which chart best shows the variations in time series data?
+a) Line chart
+b) Pie chart
+c) Bar chart
+d) Scatter plot
+ANS: a
+EXP: A line chart joins values in order of time, so a rise, a fall or a trend is seen at once. A pie chart shows parts of one whole, a bar chart compares categories, and a scatter plot shows the relation between two variables.
+
+N: 16
+U: 4
+L: p1-04-05
+T: Media ecology
+Q: Who studies the symbolic relationship between people and the media technologies that they create and use?
+a) Media influencer
+b) Media sociologist
+c) Media anthropologist
+d) Media ecologist
+ANS: d
+EXP: Media ecology looks at media as an environment in which people live and by which they are shaped. The idea is linked with Marshall McLuhan and Neil Postman. "Ecology" always means the relation between living beings and their surroundings.
+
+N: 17
+U: 4
+L: p1-04-05
+T: Open and closed texts
+Q: What kind of text is a political party broadcast considered to be?
+a) Open text
+b) Closed text
+c) Lengthy text
+d) Liberal text
+ANS: b
+EXP: The terms are Umberto Eco's. A closed text pushes the audience towards one fixed meaning, as party broadcasts and advertisements do. An open text, such as a poem or an art film, allows many readings.
+
+N: 18
+U: 4
+L: p1-04-01
+T: Buddhist view of communication
+Q: What does the Buddhist concept of interpersonal communication stress?
+A. Flexible morality
+B. Total isolation
+C. Sensitive use of language
+D. Truthfulness
+E. Reaching consensus
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, B and E only
+ANS: c
+EXP: Right speech, a part of the Eightfold Path, asks for words that are true, kind and not divisive, and the sangha settled matters by agreement. Isolation cannot be interpersonal communication, and flexible morality goes against the precepts, so A and B fall out.
+
+N: 19
+U: 4
+L: p1-04-01
+T: Hindu view of communication
+Q: Statement I: The Hindu view of communication rests on the idea that reality is undivided.
+Statement II: In the ancient Hindu view, language is a means of gaining knowledge.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: a
+EXP: The Advaita idea of one undivided reality (brahman) lies behind this view: communication leads people to realise their oneness. Word or testimony (shabda) is accepted as a means of knowledge, so language is a path to knowledge. Both statements are true.
+
+N: 20
+U: 4
+L: p1-04-02
+T: Indian thinkers on communication, matching
+Q: Match the scholars in List I with their fields in List II.
+| (a) Bharata | (i) Grammar |
+| (b) Bhartrihari | (ii) Sadharanikaran |
+| (c) Bhattanayaka | (iii) Rasa theory |
+| (d) Panini | (iv) Speech theory |
+a) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)
+b) (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)
+c) (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)
+d) (a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)
+ANS: c
+EXP: Bharata's *Natyashastra* gives the rasa theory, Bhartrihari's *Vakyapadiya* deals with speech and meaning (sphota), Bhattanayaka used sadharanikaran (making an emotion common to all) to explain rasa, and Panini wrote the grammar *Ashtadhyayi*. Panini and grammar alone cut the options to b and c, and Bharata and rasa settle it.
+
+N: 21
+U: 5
+L: p1-05-07
+T: Work and wages
+Q: X alone can finish a piece of work worth Rs. 3000 in 6 days. With Y as assistant, the work takes 4 days. What is Y's share of the money?
+a) Rs. 800
+b) Rs. 1000
+c) Rs. 1500
+d) Rs. 1200
+ANS: b
+EXP: In 4 days X does 4/6 = 2/3 of the work, so Y does the remaining 1/3. Money is divided by work done: 1/3 of 3,000 = Rs. 1,000. There is no need to find how long Y would take alone.
+
+N: 22
+U: 5
+L: p1-05-03
+T: Counting family members
+Q: A family has a husband and wife, their 3 daughters and 2 sons, and the wives of the 2 sons. How many females and how many males are there, in that order?
+a) 5 and 4
+b) 3 and 4
+c) 4 and 5
+d) 6 and 3
+ANS: d
+EXP: Females: mother 1 + daughters 3 + sons' wives 2 = 6. Males: father 1 + sons 2 = 3. Total 9. A quick sketch of the family tree avoids leaving someone out.
+
+N: 23
+U: 5
+L: p1-05-01
+T: Number series, sum of two terms
+Q: Which number should replace the question mark? 1, 6, 14, 40, 108, 296, 808, ?
+a) 2208
+b) 1104
+c) 1212
+d) 1804
+ANS: a
+EXP: Each term is twice the sum of the two terms before it: 2(1 + 6) = 14, 2(6 + 14) = 40, 2(14 + 40) = 108. So the next is 2(296 + 808) = 2 x 1,104 = 2,208. Option b is the sum without the doubling.
+
+N: 24
+U: 5
+L: p1-05-03
+T: Direction and distance
+Q: A house faces south. A man starts at the front door, walks 20 m straight ahead, turns left and walks 50 m, then turns right and walks 80 m and stops. How far is he from the front door?
+a) 25√5 m
+b) 50√5 m
+c) 50 m
+d) 100 m
+ANS: b
+EXP: He goes 20 m south, 50 m east (left of south), then 80 m south again. In all he is 100 m south and 50 m east. Distance = √(100² + 50²) = √12,500 = 50√5 m.
+
+N: 25
+U: 5
+L: p1-05-02
+T: Letter and number coding
+Q: In a coding language, ON is coded as 210 and OFF is coded as 540. How is SET coded?
+a) 1600
+b) 1850
+c) 1700
+d) 1900
+ANS: d
+EXP: The code is the product of the letters' places in the alphabet. ON: 15 x 14 = 210. OFF: 15 x 6 x 6 = 540. SET: 19 x 5 x 20 = 1,900. When a code number is large, try multiplying before adding.
+
+N: 26
+U: 6
+L: p1-06-02
+T: Square of opposition, contraries
+Q: Which of these statements are contrary to each other?
+A. All movies are thrillers.
+B. Some movies are not thrillers.
+C. No movies are thrillers.
+D. Some movies are thrillers.
+a) A and C only
+b) B and C only
+c) A and D only
+d) C and D only
+ANS: a
+EXP: Contraries are the two universal propositions, "All S are P" and "No S is P": both can be false but not both true. C and D are contradictories, A and D are a universal and its subaltern, and so are C and B.
+
+N: 27
+U: 6
+L: p1-06-02
+T: Square of opposition, inference from false O
+Q: If "Some trucks are not polluting vehicles" is false, which statements can be immediately inferred to be true?
+A. All trucks are non-polluting vehicles.
+B. All trucks are polluting vehicles.
+C. Some trucks are polluting vehicles.
+D. All polluting vehicles are trucks.
+a) A and C only
+b) C and D only
+c) B, C and D only
+d) B and C only
+ANS: d
+EXP: The false statement is an O proposition, so its contradictory A is true: all trucks are polluting vehicles (B). From a true A its subaltern I follows: some trucks are polluting vehicles (C). D is B turned round, and an A proposition cannot simply be turned round.
+
+N: 28
+U: 6
+L: p1-06-03
+T: Obversion
+Q: Which statement is logically equivalent to "All philosophers are realists"?
+a) No philosopher is a non-realist
+b) No realists are non-philosophers
+c) No non-philosophers are non-realists
+d) No non-realists are non-philosophers
+ANS: a
+EXP: Obversion: change "all" to "no" and the predicate to its complement, so "All S are P" = "No S is non-P". Option b would mean that all realists are philosophers, which is the unlawful simple conversion of the given sentence.
+
+N: 29
+U: 6
+L: p1-06-06
+T: Hasty generalization
+Q: "I have listened once to a speech in parliament by the President of country XYZ, and from that I must conclude that he is a lousy speaker." Which fallacy does this commit?
+a) Begging the question
+b) Hasty generalization
+c) Slippery slope
+d) Ad hominem
+ANS: b
+EXP: One speech is too small a sample for a judgement about how someone speaks in general. It may look like ad hominem because a person is criticised, but that fallacy attacks a person in order to reject his argument, and no argument of the President is being rejected here.
+
+N: 30
+U: 6
+L: p1-06-09
+T: Nyaya and Aristotelian syllogism
+Q: Statement I: The Nyaya syllogism is only inductive and material.
+Statement II: The Aristotelian syllogism is only deductive and formal.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: d
+EXP: The Nyaya syllogism joins both sides: the example (udaharana) brings in observed fact, and the conclusion is then drawn deductively. So "only" makes Statement I false. Aristotle's syllogism looks only at form and not at whether the premises are true in fact, so Statement II is true.
+
+N: 31
+U: 8
+L: p1-08-04
+T: ICT in business
+Q: Which of these is a benefit that businesses get from using the internet?
+a) Easier use of satellite radio
+b) Faster connection with suppliers
+c) Improved methods of manufacturing
+d) The ability to call employees who are on the road
+ANS: b
+EXP: Orders, stock levels and payments can be exchanged with suppliers at once over the internet. Satellite radio and ordinary phone calls do not need it, and better manufacturing comes from machines and design, not directly from the internet.
+
+N: 32
+U: 8
+L: p1-08-02
+T: Binary arithmetic
+Q: L = (100011) in base 2 and N = (101000) in base 2. If L + M = N, what is M in decimal?
+a) 40
+b) 35
+c) 10
+d) 5
+ANS: d
+EXP: L = 32 + 2 + 1 = 35 and N = 32 + 8 = 40, so M = 40 - 35 = 5. Options a and b are the values of N and L, placed there for those who stop too early.
+
+N: 33
+U: 8
+L: p1-08-03
+T: How a web page loads
+Q: A web page has a link to another page that contains HTML and JavaScript. Put these steps in the right order.
+A. The requested page is displayed on the client computer.
+B. The user clicks the link and the page is requested from the server.
+C. The requested content is sent to the client.
+D. The client's browser processes the JavaScript.
+E. The web server finds the requested page.
+a) B, E, C, A, D
+b) B, E, D, C, A
+c) E, B, C, D, A
+d) B, E, C, D, A
+ANS: d
+EXP: Click, find, send, process, show: B, E, C, D, A. JavaScript runs in the client's browser, so D can come only after C, which rules out option b. In this question the page counts as displayed once the script has been processed, so A is last.
+
+N: 34
+U: 8
+L: p1-08-04
+T: Shareware and open source
+Q: Statement I: Shareware is software given free with limited use, which normally expires after a week or a month.
+Statement II: The code of shareware can be modified and redistributed.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: c
+EXP: Shareware is "try before you buy": free for a trial time or with some features locked. Permission to change and pass on the code belongs to open source software, so Statement II is false. Freeware is free for ever, but its code is closed too.
+
+N: 35
+U: 8
+L: p1-08-04
+T: Security risks
+Q: Which of these should always be treated as security risks to a computer system?
+A. Chat rooms
+B. Cookies
+C. Pharming
+D. Virus
+E. VoIP
+a) A and D only
+b) C and D only
+c) B and D only
+d) A, D and E only
+ANS: b
+EXP: The word "always" decides. Pharming (sending users to a fake site even when they type the right address) and viruses are harmful by nature. Chat rooms, cookies and VoIP are normal tools that can be misused but are not in themselves attacks.
+
+N: 36
+U: 9
+L: p1-09-03
+T: Eutrophication
+Q: What is the process called in which a water body becomes enriched with nutrients?
+a) Oligotrophication
+b) Eutrophication
+c) Mesotrophication
+d) Dystrophication
+ANS: b
+EXP: "Eu" means well and "trophic" means fed. Nitrates and phosphates from fertilisers and sewage cause algal bloom, and when the algae rot, the dissolved oxygen falls and fish die. Oligotrophic is the opposite state, poor in nutrients.
+
+N: 37
+U: 9
+L: p1-09-04
+T: Greenhouse gases
+Q: Which statements about greenhouse gases are correct?
+A. They are generally light green in colour.
+B. They absorb the thermal radiation given off by the Earth.
+C. Water vapour is a greenhouse gas.
+D. Greenhouse gases cause global warming.
+E. Ammonia (NH3) is a greenhouse gas.
+a) A, B, C and D only
+b) A, C and E only
+c) B, C and D only
+d) A, B, D and E only
+ANS: c
+EXP: The name comes from the glass house for plants, not from a colour, so A is false, and that removes options a, b and d at once. The main gases are water vapour, carbon dioxide, methane, nitrous oxide, ozone and the fluorinated gases. Ammonia is an air pollutant and is not counted among them.
+
+N: 38
+U: 9
+L: p1-09-02
+T: Photochemical smog
+Q: Which air pollutants help to form photochemical smog?
+a) Carbon monoxide
+b) Methane
+c) Oxides of sulphur
+d) Oxides of nitrogen
+ANS: d
+EXP: In strong sunlight, nitrogen oxides and volatile organic compounds react to form ozone and PAN, the brown haze of Los Angeles. Oxides of sulphur with smoke and fog make the other kind, the classical or London smog.
+
+N: 39
+U: 9
+L: p1-09-05
+T: Uranium enrichment
+Q: Enrichment increases the share of which isotope in natural uranium?
+a) U-234
+b) U-235
+c) U-238
+d) U-239
+ANS: b
+EXP: U-235 is the isotope that splits easily with slow neutrons, but it makes up only about 0.7% of natural uranium. Most reactors need about 3% to 5%. U-238 is over 99% of natural uranium, so there is no need to increase it.
+
+N: 40
+U: 9
+L: p1-09-03
+T: Three Rs of solid waste
+Q: Which are the three Rs used to cut down solid waste?
+A. Recover
+B. Reduce
+C. Reuse
+D. Restrict
+E. Recycle
+a) A, B and C only
+b) B, C and D only
+c) B, C and E only
+d) C, D and E only
+ANS: c
+EXP: Reduce, reuse, recycle, in that order of preference: the best waste is the waste not made. "Recover" (energy from waste) is added in longer lists such as the 4 Rs, but the classic three do not include it.
+
+N: 41
+U: 10
+L: p1-10-02
+T: First commission of free India
+Q: Which was the first education commission of independent India?
+a) Sargent Commission
+b) Kothari Commission
+c) Radhakrishnan Commission
+d) Mudaliar Commission
+ANS: c
+EXP: Radhakrishnan (University Education Commission) 1948-49, Mudaliar (Secondary Education Commission) 1952-53, Kothari 1964-66. The Sargent Report came in 1944, before independence, which is the trap.
+
+N: 42
+U: 10
+L: p1-10-02
+T: NPE 1986
+Q: What did the National Education Policy of 1986, revised in 1992, suggest?
+a) Use of multimedia for distance education
+b) Linking degrees with jobs
+c) Abolition of AICTE
+d) Focus on research only for degrees
+ANS: a
+EXP: The 1986 policy backed open and distance learning (IGNOU had opened in 1985) and the use of educational technology. On the other points it said the opposite: degrees should be delinked from jobs, and AICTE should be made stronger with statutory powers.
+
+N: 43
+U: 10
+L: p1-10-02
+T: Limit on affiliated colleges
+Q: According to the committee for the new education policy, no university in India should have more than how many affiliated colleges?
+a) 50
+b) 60
+c) 75
+d) 100
+ANS: d
+EXP: The T. S. R. Subramanian Committee (2016) put the ceiling at 100 affiliated colleges, because universities with several hundred colleges become mere examining bodies. NEP 2020 goes further and wants the affiliation system to be phased out over fifteen years.
+
+N: 44
+U: 10
+L: p1-10-01
+T: Ancient universities of Bihar
+Q: Which of these ancient universities were in Bihar?
+A. Valabhi
+B. Vikramashila
+C. Sridhanya Kataka
+D. Odantapuri
+a) A and D only
+b) B and D only
+c) A and B only
+d) B and C only
+ANS: b
+EXP: Nalanda, Vikramashila and Odantapuri were all in today's Bihar. Valabhi was in Gujarat and Sridhanya Kataka near Amaravati in Andhra Pradesh. Putting these places on a map once saves many marks.
+
+N: 45
+U: 10
+L: p1-10-02
+T: Universities of 1857
+Q: Which universities were established in 1857?
+A. Calcutta University
+B. Bombay University
+C. Madras University
+D. Allahabad University
+a) A, B and D only
+b) A, B and C only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: Following Wood's Despatch of 1854, universities were set up in the three presidency towns, Calcutta, Bombay and Madras, in 1857. The University of the Punjab came in 1882 and Allahabad in 1887.
+
+P: (Passage summarised in our own words.) Even in Roman Britain smoke harmed people. Britain was the first country to industrialise widely on coal. Coal brought into London rose sharply between 1580 and 1680, and the city became known for its "great stinking fogs". In December 1952 cold, moist air trapped the coal smoke. The fog over a 20-mile radius was so thick that nothing could be seen through it, and there were 2,851 more deaths than usual in the week ending 13 December. The Clean Air Acts of 1956 and 1968 dealt mainly with smoke in cities. The Control of Pollution Act of 1974 began wider, long-term improvement of air quality and protection of the environment. Europe and North America went through much the same in the twentieth century.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: London fog, cause
+Q: What made London a city of "great stinking fogs"?
+a) Household fires
+b) Cold temperatures
+c) Burning of coal
+d) Too much moisture in the air
+ANS: c
+EXP: The passage links the fogs with the sharp rise in coal brought to London. Cold and damp air trapped the smoke in 1952, but they were not the source of it. Look for the cause, not for the conditions that made it worse.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: London fog, vocabulary
+Q: How did the coal brought into London increase between 1580 and 1680?
+a) Marginally
+b) Insignificantly
+c) Negligibly
+d) Substantially
+ANS: d
+EXP: "Rose sharply" means a large increase, that is, substantially. The other three words all mean "very little", and since they mean the same thing none of them could be the single right answer.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: London fog, effects
+Q: What did the London fog of the second week of December 1952 do?
+A. It reduced the number of deaths.
+B. It increased the number of deaths.
+C. It made the air over a 20-mile radius free of smoke.
+D. It made the air over a 20-mile radius opaque.
+E. It made no difference to air quality or deaths.
+a) B, C and D only
+b) B and D only
+c) C, D and E only
+d) D and E only
+ANS: b
+EXP: There were 2,851 extra deaths (B), and the fog could not be seen through, which is what opaque means (D). C and E contradict the passage, so every option that contains either of them goes.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: Control of Pollution Act
+Q: Which statements about the Control of Pollution Act are right?
+A. It came almost 20 years after the Clean Air Act of 1956.
+B. It stopped all industrial activity.
+C. It aimed at improving the quality of air.
+D. It dealt mainly with smoke in cities.
+E. It gave attention to protecting the environment.
+a) A and E only
+b) B, C and D only
+c) A, C and E only
+d) A, B, C and D only
+ANS: c
+EXP: 1974 is 18 years after 1956, so "almost 20" fits. Air quality and environmental protection are both named as its aims. Smoke in cities was the concern of the Clean Air Acts, so D belongs to another law, and B is nowhere in the passage.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: London fog, main idea
+Q: What does the passage mainly bring out?
+a) The link between vehicle pollution and development
+b) Air pollution and human health
+c) The industrial development of the UK
+d) Similarities in the development of the UK, Europe and North America
+ANS: b
+EXP: From Roman smoke to the deaths of 1952 and the laws that followed, the thread is polluted air and what it does to people. Industry is the background, Europe and North America get one sentence, and vehicles are not mentioned.
+
+P: end

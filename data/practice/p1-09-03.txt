@@ -1,0 +1,157 @@
+# id: pr-p1-09-03
+# title: Practice: Water, soil and waste
+# paper: 1
+# lesson: p1-09-03
+
+N: 1
+U: 9
+T: BOD and COD compared
+Q: Two samples of waste water were tested.
+|! Sample | BOD, mg/L | COD, mg/L |
+| P | 300 | 400 |
+| Q | 40 | 600 |
+Which conclusion is right?
+a) Q is easier to treat with bacteria than P
+b) The waste in P can mostly be broken down by bacteria
+c) Both samples have the same kind of waste
+d) The test of Q must be wrong, because BOD is always higher than COD
+ANS: b
+EXP: BOD counts what bacteria can break down and COD counts nearly all organic matter. In P the ratio is 300 to 400, so most of the waste is food for bacteria; in Q it is only 40 to 600. Option d turns the rule round: it is COD that is higher.
+
+N: 2
+U: 9
+T: Eutrophication, order of events
+Q: Arrange the events of eutrophication in a lake from first to last.
+A. Bacteria multiply on dead algae
+B. Nitrates and phosphates enter the water
+C. Fish die
+D. Algae cover the surface
+E. Dissolved oxygen falls
+a) B, D, E, A, C
+b) D, B, A, E, C
+c) B, A, D, E, C
+d) B, D, A, E, C
+ANS: d
+EXP: Nutrients feed the algae, the algae die, bacteria feed on them and use up the oxygen, and the fish die last. Option a puts the fall of oxygen before the bacteria, but it is the bacteria that use the oxygen.
+
+N: 3
+U: 9
+T: Poisons and diseases
+Q: Match the pollutant in List I with the disease in List II.
+|! List I | List II |
+| A. Mercury | I. Blue baby syndrome |
+| B. Cadmium | II. Blackfoot disease |
+| C. Nitrate | III. Minamata disease |
+| D. Arsenic | IV. Itai-itai disease |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-I, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-III, B-II, C-I, D-IV
+ANS: a
+EXP: Mercury caused Minamata disease and cadmium itai-itai disease, both in Japan, which is why option b swaps them. Nitrate harms babies' blood and arsenic causes blackfoot disease.
+
+N: 4
+U: 9
+T: Biomagnification in a food chain
+Q: A lake contains a very small amount of DDT. In which of these will the amount of DDT per kilogram of body be the highest?
+a) Floating plants, because they make up the largest mass in the lake
+b) Small fish, because they breathe the water all day
+c) Birds that eat large fish
+d) Tiny animals that eat the floating plants
+ANS: c
+EXP: The poison becomes more concentrated at each step of the food chain, so the animal at the top has the most per kilogram. Option a mixes up the total mass of the plants with the concentration in each body.
+
+N: 5
+U: 9
+T: Thermal pollution
+Q: Assertion (A): Clean but hot water from a power plant can kill fish in a river.
+Reason (R): Warm water can hold less dissolved oxygen than cold water.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: a
+EXP: The water carries no poison, yet it lowers the oxygen that fish need, and R says why. Heat also makes fish use more oxygen, which adds to the harm, but the loss of dissolved oxygen is the standard reason.
+
+N: 6
+U: 9
+T: Biomedical waste, colour codes
+Q: Under the Bio-medical Waste Management Rules of 2016, a used needle and a broken glass medicine bottle belong in which containers?
+a) Red and yellow
+b) White and blue
+c) Yellow and white
+d) Blue and red
+ANS: b
+EXP: Sharps such as needles go into the white puncture-proof container and glass into the blue one. Red is for plastic that can be recycled, such as tubes, and yellow is for body parts and soiled matter. The needle is tempting for red because the plastic syringe goes there.
+
+N: 7
+U: 9
+T: pH scale, calculation
+Q: The pH of a lake falls from 7 to 4. The concentration of hydrogen ions, which makes water acid, has become
+a) 3 times as high
+b) 30 times as high
+c) 1,000 times lower
+d) 1,000 times as high
+ANS: d
+EXP: Each step of pH means a factor of ten, so three steps mean 10 x 10 x 10 = 1,000, and a lower pH means more acid. Option c has the right number but the wrong direction; option a reads the scale as a simple ruler.
+
+N: 8
+U: 9
+T: Salt-affected soils
+Q: A soil has an electrical conductivity of 2 dS/m and a sodium adsorption ratio of 20. It is
+a) saline
+b) saline-sodic
+c) sodic
+d) a normal soil
+ANS: c
+EXP: The conductivity is below 4, so it is not saline; the ratio is above 13, so sodium is the problem: a sodic soil. Option b would need both values above their limits.
+
+N: 9
+U: 9
+T: Solid Waste Management Rules, 2026
+Q: The Solid Waste Management Rules, 2026 ask households to keep waste in four streams. Which of these is not one of the four?
+a) Sanitary waste
+b) Special care waste
+c) Wet waste
+d) Industrial hazardous waste
+ANS: d
+EXP: The four streams are wet, dry, sanitary and special care. Industrial hazardous waste has its own rules of 2016 and does not come from homes. Special care waste tempts as the odd one because the name is new, but it covers household items such as old medicines and bulbs.
+
+N: 10
+U: 9
+T: Hepatitis, ways of infection
+Q: Which two types of hepatitis are spread mainly through water or food dirtied by faeces?
+a) A and E
+b) A and B
+c) B and C
+d) C and E
+ANS: a
+EXP: Hepatitis A and E pass through dirty water and food. B and C pass through blood and other body fluids. Hook: the two vowels, A and E, go by way of the mouth.
+
+N: 11
+U: 9
+T: Stages of sewage treatment
+Q: Match the stage of sewage treatment in List I with its main work in List II.
+|! List I | List II |
+| A. Primary | I. Bacteria break down dissolved organic matter |
+| B. Secondary | II. Nitrogen and phosphorus are removed and germs are killed |
+| C. Tertiary | III. Solids settle out by their weight |
+a) A-I, B-III, C-II
+b) A-III, B-II, C-I
+c) A-III, B-I, C-II
+d) A-II, B-I, C-III
+ANS: c
+EXP: Primary treatment is physical, secondary is biological and tertiary is mainly chemical. Settling must come first, because bacteria work on what is left dissolved in the water; option a reverses these two.
+
+N: 12
+U: 9
+T: Extended producer responsibility
+Q: Two statements are given.
+Statement I: Under extended producer responsibility, the buyer of a phone must pay a fine when the phone stops working.
+Statement II: In India this responsibility applies to electronic waste and also to batteries.
+a) Both Statement I and Statement II are true
+b) Statement I is false but Statement II is true
+c) Statement I is true but Statement II is false
+d) Both Statement I and Statement II are false
+ANS: b
+EXP: The duty lies with the producer, who must see that old goods are collected and recycled, not with the buyer. It is part of the e-waste rules and the battery rules, both of 2022, and of the plastic waste rules as well.

@@ -1,0 +1,155 @@
+# id: pr-p1-02-03
+# title: Practice: Steps, problem, hypothesis and variables
+# paper: 1
+# lesson: p1-02-03
+
+N: 1
+U: 2
+T: Moderator variable
+Q: A study finds that extra tuition raises marks a great deal among day scholars but only a little among hostel students. In this study, place of residence acts as
+a) a dependent variable
+b) an intervening variable
+c) a moderator variable
+d) a control variable
+ANS: c
+EXP: Residence changes how strong the effect of tuition is, and that is the work of a moderator. An intervening variable would be a link in the chain between tuition and marks, such as confidence. A control variable is held constant, but here it varies.
+
+N: 2
+U: 2
+T: Intervening variable
+Q: "Praise raises self-confidence, and self-confidence raises marks." In this explanation self-confidence is
+a) an intervening variable
+b) an independent variable
+c) an extraneous variable
+d) a moderator variable
+ANS: a
+EXP: Self-confidence stands between the cause (praise) and the effect (marks) and tells how the effect comes about. A moderator would tell for whom the effect is strong or weak. An extraneous variable comes from outside the explanation.
+
+N: 3
+U: 2
+T: Directional hypothesis
+Q: Which of these is a directional hypothesis?
+a) There is no difference between the reading speeds of boys and girls.
+b) Reading speed is related to age.
+c) Boys and girls differ in reading speed.
+d) Pupils who read daily have a higher reading speed than pupils who do not.
+ANS: d
+EXP: Only d says which side is higher, so it would be tested with a one-tailed test. Option c says that there is a difference but not in which direction. Option a is a null hypothesis, and b names a relation without saying whether it is positive or negative.
+
+N: 4
+U: 2
+T: Research process, order
+Q: Arrange these activities in the usual order.
+A. Trying out the questionnaire on twenty people
+B. Framing the hypothesis
+C. Collecting data from the whole sample
+D. Preparing the questionnaire
+E. Reviewing earlier studies
+a) B, E, D, A, C
+b) E, B, D, A, C
+c) E, B, A, D, C
+d) E, D, B, C, A
+ANS: b
+EXP: Reading earlier studies suggests the hypothesis (E, B), the tool is made to test it (D), and the try-out comes after the tool exists and before the main collection (A, C). Option c pilots a questionnaire that has not been written yet.
+
+N: 5
+U: 2
+T: Threats to internal validity
+Q: Match the threat in List I with the event in List II.
+|! List I | List II |
+| A. History | I. The least interested members leave before the final test |
+| B. Instrumentation | II. A new law on the topic is passed in the middle of the study |
+| C. Experimental mortality | III. The children become steadier simply because they are older |
+| D. Maturation | IV. The observers become stricter in the second round |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-IV, C-III, D-I
+d) A-II, B-IV, C-I, D-III
+ANS: d
+EXP: Mortality means loss of subjects, so C-I removes a and c. History is an outside event (A-II), which removes b. Observers count as part of the instrument, so a change in how they judge is instrumentation.
+
+N: 6
+U: 2
+T: Delimitation and limitation
+Q: A scholar writes: "This study deals only with government colleges in Indore." This sentence states
+a) a limitation of the study
+b) a delimitation of the study
+c) an operational definition
+d) a hypothesis of the study
+ANS: b
+EXP: A delimitation is a boundary that the researcher chooses. A limitation is a weakness beyond the researcher's control, such as a low rate of reply. Option a tempts because both words speak of limits; ask who set the limit.
+
+N: 7
+U: 2
+T: Operational definition
+Q: In a study on "punctuality", the researcher writes that punctuality will be taken as the number of days in a month on which a pupil enters before the first bell. This is
+a) an operational definition
+b) a null hypothesis
+c) a conceptual model
+d) a reference period
+ANS: a
+EXP: An operational definition says how an idea will be observed or measured. Option d tempts because a month is mentioned, but a reference period is only a time-frame and defines nothing. No claim about a result is made, so it is no hypothesis.
+
+N: 8
+U: 2
+T: Random assignment, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): Random assignment raises the internal validity of an experiment.
+Reason (R): Random assignment tends to spread differences between people, even unknown ones, evenly over the groups.
+a) Both A and R are true but R is not the correct explanation of A
+b) A is true but R is false
+c) Both A and R are true and R is the correct explanation of A
+d) A is false but R is true
+ANS: c
+EXP: If the groups are alike at the start, a later difference can be put down to the treatment, which is internal validity. So R gives the very reason for A. Matching can only balance the factors the researcher has thought of.
+
+N: 9
+U: 2
+T: Random selection and assignment
+Q: Read the two statements.
+Statement I: Random selection of participants mainly serves external validity.
+Statement II: Random assignment of participants to groups mainly serves internal validity.
+a) Statement I is true but Statement II is false
+b) Statement I is false but Statement II is true
+c) Both Statement I and Statement II are false
+d) Both Statement I and Statement II are true
+ANS: d
+EXP: Selection decides who gets into the study, so it decides for whom the result can speak (external). Assignment decides who gets the treatment, so it decides whether the cause is clear (internal). The two are often confused because both use chance.
+
+N: 10
+U: 2
+T: Double-blind study
+Q: In a double-blind trial of a new learning app,
+a) the participants are tested twice
+b) two groups of participants are kept apart from each other
+c) neither the participants nor those who deal with them know who got the new app
+d) only the researcher knows that a study is going on
+ANS: c
+EXP: "Double" refers to two sets of people who are kept in the dark, the participants and the staff who treat or assess them. This cuts both demand characteristics and experimenter effects. In a single-blind study only the participants do not know.
+
+N: 11
+U: 2
+T: Reference period
+Q: A researcher studies the school records of a group of pupils for the last three years and then follows the same pupils for the next two years. By its reference period, this study is
+a) retrospective-prospective
+b) retrospective only
+c) cross-sectional
+d) prospective only
+ANS: a
+EXP: The records look back (retrospective) and the follow-up looks ahead (prospective), so the study is both. A cross-sectional study takes one look at one time. Options b and d each describe only half of the work.
+
+N: 12
+U: 2
+T: Kinds of research question
+Q: Match the kind of research question in List I with the example in List II.
+|! List I | List II |
+| A. Descriptive | I. Will pupils who skip breakfast drop out more often next year? |
+| B. Evaluative | II. How well has the midday meal scheme met its aims in this block? |
+| C. Predictive | III. Why do girls leave school after class 8, and what follows from it? |
+| D. Causes and consequences | IV. What do hostel pupils usually eat in the morning? |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-IV, B-II, C-III, D-I
+d) A-I, B-II, C-IV, D-III
+ANS: b
+EXP: "What do they usually eat" only describes (A-IV), which leaves b and c. "Will they drop out" looks ahead, so C-I, and b is right. Question III asks why and with what result, which is the pattern of causes and consequences.

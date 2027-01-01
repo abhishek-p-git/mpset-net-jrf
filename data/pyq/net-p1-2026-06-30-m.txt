@@ -1,0 +1,635 @@
+# id: net-p1-2026-06-30-m
+# title: UGC NET Paper 1, 30 June 2026, morning
+# exam: UGC NET
+# cycle: June 2026
+# short: 30 Jun 2026 M
+# paper: 1
+# held: 30 June 2026, first shift
+# sort: 2026.06
+# key: Provisional answer key, as given with the paper by Vision JRF; NTA's final key may differ
+# source: https://visionjrf.com/previous-year-papers/p1-2026-06-30-m
+# complete: no, questions 24, 34, 36, 38 and 40 left out because the source shows them only as pictures
+
+P: Six cities, A to F. The second row gives the percentage of people who are illiterate; the third gives the populations as a ratio, A:B:C:D:E:F = 8:7:4:5:10:6.
+|! City | A | B | C | D | E | F |
+| Illiterate (%) | 36 | 40 | 32 | 45 | 50 | 30 |
+| Share in the ratio of populations | 8 | 7 | 4 | 5 | 10 | 6 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Ratio and percentages, table
+Q: If 1.8 lakh people in City D are illiterate, what is the population of City F in lakh?
+a) 3.2
+b) 4.2
+c) 4.8
+d) 5.4
+ANS: c
+EXP: 45% of D is 1.8 lakh, so D = 4 lakh. D is 5 parts, so one part is 0.8 lakh, and F, with 6 parts, has 4.8 lakh.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Ratio and percentages, table
+Q: If the six cities together have 80 lakh people, the population of City F is what percent of the population of City A?
+a) 60
+b) 75
+c) 80
+d) 120
+ANS: b
+EXP: F:A = 6:8, and 6/8 = 75%. The total of 80 lakh is not needed, because it cancels out. Spotting such a spare figure saves time.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Ratio and percentages, table
+Q: If the six cities together have 96 lakh people, how many lakh people in City B are literate?
+a) 8.42
+b) 9.20
+c) 9.60
+d) 10.08
+ANS: d
+EXP: The ratio adds up to 40, so one part is 96/40 = 2.4 lakh and B = 7 x 2.4 = 16.8 lakh. Literate = 100 - 40 = 60%, which is 10.08 lakh. The table gives the illiterate, so remember to subtract.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Ratio and percentages, table
+Q: If Cities A and C together have 6 lakh people, how many people in City C are illiterate?
+a) 48000
+b) 64000
+c) 72000
+d) 80000
+ANS: b
+EXP: A and C make 8 + 4 = 12 parts = 6 lakh, so one part is 0.5 lakh and C has 2 lakh. 32% of 2 lakh = 64000.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Percentage difference, table
+Q: If City E has 2.5 lakh people, the number of illiterate people in City A is what percent more than in City C?
+a) 120
+b) 64
+c) 96
+d) 125
+ANS: d
+EXP: Work with parts alone: A = 8 x 36 = 288 and C = 4 x 32 = 128. (288 - 128)/128 = 160/128 = 125%. The population of E is not needed, since only a comparison is asked.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-05
+T: ICT in teaching
+Q: Which of these is not a part of ICT-based teaching?
+a) Chalk and talk
+b) Learning management system (LMS)
+c) Smart boards
+d) Presentation of slides
+ANS: a
+EXP: Chalk and talk needs no information or communication technology. The other three all work through a computer or a digital screen.
+
+N: 7
+U: 1
+L: p1-01-01
+T: Levels of teaching
+Q: Which of these is not a level of teaching?
+a) Memory
+b) Reflective
+c) Analytical
+d) Understanding
+ANS: c
+EXP: The three levels are memory (Herbart), understanding (Morrison) and reflective (Hunt). "Analytical" sounds like a level because analysis is one of Bloom's objectives, but that is another list.
+
+N: 8
+U: 1
+L: p1-01-05
+T: Lesson plan, steps
+Q: Arrange the steps of planning before teaching in order.
+A. List the teaching aids to be used.
+B. List all resources and references.
+C. Put the topics in an order that suits the students.
+D. Look closely at the subject matter.
+E. List the important topics to be taught.
+a) D, E, C, A, B
+b) E, D, A, B, C
+c) A, B, C, E, D
+d) B, C, A, D, E
+ANS: a
+EXP: Study the matter, pick the main topics, put them in order, then choose the aids and note the sources. A teacher cannot list topics (E) before looking at the matter (D), and that removes option b.
+
+N: 9
+U: 1
+L: p1-01-06
+T: Evaluation, instruments
+Q: Which of these are instruments of assessment?
+A. Tests
+B. Examinations
+C. Rubrics
+D. Work sheets
+E. Quizzes
+a) A, B and E only
+b) B, C, D and E only
+c) D and E only
+d) A, B, D and E only
+ANS: d
+EXP: Tests, examinations, work sheets and quizzes all draw answers from the learner. A rubric is a scoring guide: it tells the teacher how to judge the work but does not itself collect any. Option a leaves out work sheets.
+
+N: 10
+U: 1
+L: p1-01-02
+T: Piaget, stages and ages
+Q: Match the stage of development with the age in years.
+| A. Sensorimotor | I. 2 to 7 |
+| B. Intuitive | II. 7 to 16 |
+| C. Preoperational | III. 0 to 2 |
+| D. Operational | IV. 4 to 7 |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-IV, B-III, C-I, D-II
+d) A-IV, B-I, C-III, D-II
+ANS: a
+EXP: Sensorimotor is birth to 2 and preoperational 2 to 7. The intuitive period, 4 to 7, is the second half of the preoperational stage, which is why the two ages overlap. "Operational" here joins the concrete and formal stages, from 7 on.
+
+N: 11
+U: 2
+L: p1-02-01
+T: Types of research
+Q: Which of these is not a type of scientific research?
+a) Exploratory: gaining a better idea of the dimensions of a problem
+b) Descriptive: answering who, what, when and how
+c) Explanatory: explaining the causes of a problem
+d) Opinion-based argument: collecting information with no clear purpose or analysis
+ANS: d
+EXP: Research is a planned search with a purpose and with analysis, so a mere collection of opinions does not count. Exploratory, descriptive and explanatory studies are the three usual types by purpose.
+
+N: 12
+U: 2
+L: p1-02-03
+T: Research question
+Q: What is the main purpose of a research question?
+a) To define the scope of the research, that is, what is studied and how far
+b) None, as research questions are not required
+c) To rest on the personal experience of the researcher
+d) To make clear who the respondents are
+ANS: a
+EXP: The question draws the border of the study and guides the choice of design, data and method. Who the respondents are is settled later, in sampling, and personal experience may suggest a question but is not its purpose.
+
+N: 13
+U: 2
+L: p1-02-06
+T: Coefficient of variation
+Q: The mean (M) and variance (V) of four data sets are given. Work out the coefficient of variation of each and arrange the sets in ascending order of it.
+A. M = 80, V = 25
+B. M = 70, V = 256
+C. M = 60, V = 196
+D. M = 90, V = 16
+a) D, B, A, C
+b) B, C, D, A
+c) D, A, B, C
+d) C, A, B, D
+ANS: c
+EXP: CV = standard deviation/mean x 100, so take the square root of the variance first. A: 5/80 = 6.25%; B: 16/70 = 22.9%; C: 14/60 = 23.3%; D: 4/90 = 4.4%. B has the largest variance, but C has the largest CV because its mean is smaller.
+
+N: 14
+U: 2
+L: p1-02-02
+T: Research design
+Q: What does a research design do?
+A. It does not discuss any plan of research.
+B. It provides a blueprint.
+C. It does not provide a blueprint.
+D. It sets limits to the research activity.
+E. It lets investigators foresee possible problems.
+a) A and C only
+b) A, B and C only
+c) B, D and E only
+d) A, C and E only
+ANS: c
+EXP: A design is the plan, or blueprint, of the whole study: it marks the limits and helps the researcher see trouble ahead. B and C contradict each other, and once B is taken as true both A and C fall.
+
+N: 15
+U: 2
+L: p1-02-01
+T: Types of research, match
+Q: Match the type of research with its meaning.
+| A. Quantitative | I. A quest for knowledge that develops hypotheses and theories |
+| B. Pure | II. Use of scientific knowledge to solve practical problems |
+| C. Applied | III. Study of the same phenomenon over a period of time |
+| D. Longitudinal | IV. Based on the measurement of quantity or amount |
+a) A-IV, B-I, C-II, D-III
+b) A-I, B-II, C-III, D-IV
+c) A-IV, B-III, C-II, D-I
+d) A-III, B-II, C-IV, D-I
+ANS: a
+EXP: Longitudinal means along a length of time (D-III), and only option a has it. Pure research seeks knowledge for its own sake, while applied research uses it on a practical problem.
+
+N: 16
+U: 4
+L: p1-04-03
+T: Non-verbal communication
+Q: Communication that uses no words or speech is called
+a) oral communication
+b) group communication
+c) interpersonal communication
+d) non-verbal communication
+ANS: d
+EXP: Gesture, posture, facial expression, distance and touch carry meaning without words. Interpersonal and group communication are named after the number of people, and both may use words or not.
+
+N: 17
+U: 4
+L: p1-04-01
+T: Oral communication
+Q: Which of these is a disadvantage of oral communication?
+a) Spoken words disappear; they do not last
+b) It is spontaneous and natural
+c) It is easy for others to understand
+d) The speaker is always physically present
+ANS: a
+EXP: Speech leaves no record unless someone writes it down or records it, so it is weak as proof or for later use. The other options would be advantages, and d is not even always true: think of the telephone.
+
+N: 18
+U: 4
+L: p1-04-05
+T: Film magazines, order
+Q: Arrange these film magazines from the earliest to the latest year of publication.
+A. Film World (weekly, Mumbai)
+B. Screen (weekly, Mumbai)
+C. Moving Picture (monthly, Mumbai)
+D. Cinemaya (monthly, Delhi)
+E. Stardust (monthly, Mumbai)
+a) A, B, C, D, E
+b) C, B, E, D, A
+c) E, D, C, B, A
+d) D, C, B, A, E
+ANS: b
+EXP: Moving Picture belongs to the years of silent film, as its name suggests, and only option b puts it first. Screen followed in 1951, Stardust in the early 1970s and Cinemaya in the late 1980s, which fits the same order.
+
+N: 19
+U: 4
+L: p1-04-05
+T: Mass media
+Q: Which of these are types of mass media?
+A. Newspaper
+B. Photography
+C. University
+D. Face-to-face communication
+E. Television
+a) A, B and E only
+b) C and D only
+c) A, B and C only
+d) C, D and E only
+ANS: a
+EXP: Newspapers, photographs and television can carry the same message to very many people at once. A university is an institution, and face-to-face talk is interpersonal; every option except a has one of these two.
+
+N: 20
+U: 4
+L: p1-04-05
+T: Indian films and directors
+Q: Match the film with its director.
+| A. Lanka Dahan | I. Satyajit Ray |
+| B. Pather Panchali | II. Dadasaheb Phalke |
+| C. Garam Hawa | III. Kamal Amrohi |
+| D. Pakeezah | IV. M. S. Sathyu |
+a) A-I, B-III, C-II, D-IV
+b) A-II, B-I, C-IV, D-III
+c) A-I, B-II, C-III, D-IV
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: Pather Panchali (1955) is Satyajit Ray's first film, and B-I alone gives option b. Lanka Dahan (1917) is a silent film by Phalke, Garam Hawa is Sathyu's film on the Partition and Pakeezah (1972) is Kamal Amrohi's.
+
+N: 21
+U: 5
+L: p1-05-01
+T: Number series, second differences
+Q: Find the missing number in the series: 1, 6, 15, 28, 45, ?
+a) 72
+b) 66
+c) 73
+d) 63
+ANS: b
+EXP: The differences are 5, 9, 13, 17, each 4 more than the last, so the next is 21 and 45 + 21 = 66. The same terms come from n(2n - 1): 6 x 11 = 66.
+
+N: 22
+U: 5
+L: p1-05-02
+T: Coding and decoding, sentences
+Q: In a code language, "4 5 6" means "pack green carpet", "7 3 6" means "spread one carpet" and "3 5 6" means "one green carpet". What are the codes for "pack" and "spread", in that order?
+a) 5 and 7
+b) 4 and 3
+c) 4 and 7
+d) 7 and 5
+ANS: c
+EXP: "Carpet" is in all three, so it is 6. The first and third share "green" = 5, which leaves "pack" = 4. The second and third share "one" = 3, which leaves "spread" = 7.
+
+N: 23
+U: 5
+L: p1-05-07
+T: Time and work
+Q: Mohan and Sohan finish a piece of work in 18 days, Sohan and Shyam in 24 days, and Mohan and Shyam in 36 days. In how many days will all three finish it together?
+a) 20 days
+b) 18 days
+c) 15 days
+d) 16 days
+ANS: d
+EXP: Add the daily work of the pairs: 1/18 + 1/24 + 1/36 = (4 + 3 + 2)/72 = 1/8. Each man is counted twice, so the three together do 1/16 a day and need 16 days. Forgetting to halve gives 8, and the answer must be below 18, since two of them alone need 18.
+
+N: 25
+U: 5
+L: p1-05-06
+T: Simple interest, ratio
+Q: A sum of Rs 4650 is lent partly at 5% and partly at 8% simple interest a year. The total interest after 3 years is Rs 900. What is the ratio of the money lent at 5% to the money lent at 8%?
+a) 16 : 15
+b) 4 : 7
+c) 7 : 8
+d) 15 : 17
+ANS: a
+EXP: The interest is Rs 300 a year. If all the money were at 5% it would be 232.50; the extra 67.50 comes from 3% on the second part, so that part is 67.50/0.03 = 2250 and the first is 2400. 2400:2250 = 16:15. Interest check: 120 + 180 = 300 a year.
+
+N: 26
+U: 6
+L: p1-06-02
+T: Square of opposition, contradictories
+Q: Which two statements can be neither true together nor false together?
+A. All ducks are birds.
+B. No ducks are birds.
+C. Some ducks are birds.
+D. Some ducks are not birds.
+a) B and D only
+b) B and C only
+c) A and B only
+d) C and D only
+ANS: b
+EXP: This describes contradictories: A with O, and E with I. B is an E statement and C an I statement. A and B (contraries) can both be false, and C and D (subcontraries) can both be true, so options c and d fail.
+
+N: 27
+U: 6
+L: p1-06-02
+T: Square of opposition
+Q: If "All birds are egg-laying animals" is true, which statements can be inferred to be false?
+A. No egg-laying animals are birds.
+B. Some birds are not egg-laying animals.
+C. No birds are egg-laying animals.
+D. Some birds are non-egg-laying animals.
+a) B and C only
+b) B and D only
+c) A and C only
+d) A, B, C and D
+ANS: d
+EXP: B is the contradictory of the given A statement and C its contrary, so both are false. D says the same as B (obversion) and A says the same as C (conversion of an E statement), so they are false too. Option a tempts those who do not see the two disguised copies.
+
+N: 28
+U: 6
+L: p1-06-06
+T: Fallacies, begging the question
+Q: Which fallacy is committed in this statement: "The word 'God' is not meaningless; therefore it has a meaning"?
+a) Hasty generalization
+b) Slippery slope
+c) Irrelevant conclusion
+d) Begging the question
+ANS: d
+EXP: "Not meaningless" and "has a meaning" are the same claim in other words, so the premise already takes the conclusion for granted. In irrelevant conclusion the premises prove some other point; here they prove nothing new at all.
+
+N: 29
+U: 6
+L: p1-06-07
+T: Connotation and denotation
+Q: Arrange these terms in decreasing order of connotation.
+A. Natural science
+B. Physics
+C. Science
+D. Nano science
+a) C, A, B, D
+b) A, C, B, D
+c) B, D, A, C
+d) D, B, A, C
+ANS: d
+EXP: Connotation is the set of qualities a term implies, and it grows as the term gets narrower. The narrowest here is nano science, then physics, natural science and science. Option a is the order of decreasing denotation (extension), which runs the other way.
+
+N: 30
+U: 6
+L: p1-06-08
+T: Pramanas, pratyaksha
+Q: In Nyaya logic, which means of knowledge (pramana) is defined by the contact of a sense organ with its object (indriyartha sannikarsa)?
+a) Pratyaksha (perception)
+b) Anumana (inference)
+c) Upamana (comparison)
+d) Shabda (verbal testimony)
+ANS: a
+EXP: The Sanskrit words give it away: indriya is sense organ and artha is object, and their contact is perception. Inference works through a mark (hetu), comparison through likeness, and testimony through the word of a reliable person.
+
+N: 31
+U: 8
+L: p1-08-03
+T: Internet services
+Q: Which of these is not an Internet service?
+a) Electronic mail
+b) Voice over IP (VoIP)
+c) HTML
+d) Chat
+ANS: c
+EXP: HTML is a language for writing web pages, not a service that people use over the network. E-mail, Internet calls and chat all carry messages between users.
+
+N: 32
+U: 8
+L: p1-08-03
+T: IP address
+Q: Which of these IP addresses is incorrect?
+a) 192.168.178.0
+b) 199.160.0.200
+c) 254.16.192.0
+d) 16.0.256.192
+ANS: d
+EXP: Each of the four parts of an IPv4 address is stored in 8 bits, so it can only be from 0 to 255. The 256 in option d is one too many. Look for any number above 255 and the question is done.
+
+N: 33
+U: 8
+L: p1-08-02
+T: Computer memory, cost
+Q: Arrange these kinds of memory in increasing order of cost per bit.
+A. Magnetic tapes
+B. ROM
+C. Magnetic disk
+D. CPU registers
+a) A, D, B, C
+b) B, C, A, D
+c) C, B, D, A
+d) A, C, B, D
+ANS: d
+EXP: In the memory hierarchy cost and speed rise together and size falls: tape, disk, ROM and RAM chips, then registers inside the CPU. Registers must come last, and tape, used for cheap backup, first.
+
+N: 35
+U: 8
+L: p1-08-04
+T: Malware, types
+Q: Match the malware with its feature.
+| A. Keylogger | I. Gathers information |
+| B. Adware | II. Does not copy itself |
+| C. Trojan | III. Earns money for its developer |
+| D. Spyware | IV. Can be hardware or software |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-II, C-I, D-IV
+c) A-II, B-III, C-IV, D-I
+d) A-I, B-II, C-IV, D-III
+ANS: a
+EXP: A keylogger can be a program or a small device on the keyboard cable (A-IV), which is true of none of the others. Adware earns from advertisements, a Trojan does not replicate as a virus or a worm does, and spyware gathers information.
+
+N: 37
+U: 9
+L: p1-09-03
+T: Sewage treatment, grit chamber
+Q: In which stage of sewage treatment is the grit chamber used?
+a) Primary
+b) Secondary
+c) Tertiary
+d) Biological
+ANS: a
+EXP: The grit chamber lets sand and gravel settle at the very start, a physical step. Secondary treatment is the biological one, so options b and d mean the same thing and cannot both be right. Some books call this first step preliminary treatment.
+
+N: 39
+U: 9
+L: p1-09-06
+T: Natural hazards, geologic
+Q: Which of these is a geologic natural hazard?
+a) Drought
+b) Earthquake
+c) Cyclone
+d) Blizzard
+ANS: b
+EXP: Geologic hazards come from the earth's crust: earthquakes, volcanoes, landslides. Droughts, cyclones and blizzards come from weather and climate.
+
+N: 41
+U: 8
+L: p1-08-05
+T: DIKSHA and SWAYAM
+Q: Which further facility is to be provided through DIKSHA, SWAYAM and SWAYAMPRABHA?
+a) Virtual library
+b) Virtual reality
+c) Virtual memory
+d) Virtual labs
+ANS: d
+EXP: NEP 2020 wants these platforms used to create virtual labs, so that all students have equal access to practical, hands-on experiments. Virtual memory is a term of computer architecture and has nothing to do with teaching.
+
+N: 42
+U: 10
+L: p1-10-02
+T: Rama Rao Committee
+Q: The Rama Rao Committee was concerned with improving the quality of
+a) undergraduate to post-doctoral research
+b) doctoral research only
+c) the science stream at postgraduate level
+d) postgraduate and doctoral research
+ANS: d
+EXP: The committee under P. Rama Rao looked at postgraduate education and research, with engineering and technology in mind. Option b is too narrow because of the word "only", and a is too wide because it starts at the undergraduate level.
+
+N: 43
+U: 10
+L: p1-10-02
+T: Development and literacy programmes, order
+Q: Arrange these development programmes in the order in which they began to work.
+A. Sakshar Bharat
+B. National Extension Service
+C. National Adult Education Programme
+D. Community Development Programme
+E. National Literacy Mission
+a) A, C, D, B, E
+b) D, B, C, E, A
+c) B, A, E, D, C
+d) C, D, A, E, B
+ANS: b
+EXP: Community Development 1952, National Extension Service 1953, National Adult Education Programme 1978, National Literacy Mission 1988, Sakshar Bharat 2009. Sakshar Bharat is the latest, and only option b puts it at the end.
+
+N: 44
+U: 10
+L: p1-10-04
+T: Higher education planning
+Q: Which are the four guiding principles in the planning of higher education?
+A. Quality
+B. Accountability
+C. Equity
+D. Assessment
+E. Access
+a) A, B, C and E only
+b) B, C, D and E only
+c) A, C, D and E only
+d) A, B, C and D only
+ANS: a
+EXP: Access, equity, quality and accountability are the usual four; NEP 2020 adds affordability and speaks of five pillars. Assessment is a tool for checking quality, not a guiding principle in itself.
+
+N: 45
+U: 10
+L: p1-10-05
+T: Goals of education
+Q: Match the goal of education with its description.
+| A. National integration | I. Includes a spirit of large-hearted tolerance |
+| B. Development of values | II. Linked with productivity and work experience |
+| C. Development of physical resources | III. Ensures inclusive education of equal quality for all |
+| D. Sustainable development | IV. Brings religions, languages, colours, castes and creeds into harmony |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: c
+EXP: Inclusive and equitable quality education is the wording of SDG 4, so D-III, found only in option c. Harmony among religions and languages is national integration, and tolerance is a value.
+
+P: (Passage summarised in our own words.) People who can afford plenty of food often overeat, and it harms them. Authorities agree that nearly everyone who can eat as much as they like eats too much for their own good. Skipping even one meal a week would save much food and improve health. The common heavy dinner, eaten shortly before bed, could be given up every day without loss of strength. Digestion takes about three to five hours, and food not used in sleep often turns into fat. The writer therefore advises a light evening meal, taken three or four hours before going to bed. This prevents overeating, saves energy and costs less. The writer does not say how many meals a person should eat in a day.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: overeating and the evening meal
+Q: Why should people who overeat stop doing so?
+a) Because it leads to gain of muscle
+b) Because it is harmful to health
+c) Because it conserves food
+d) Because it is an unethical practice
+ANS: b
+EXP: The passage speaks of harm to health and of unused food turning into fat. Saving food is a good result of eating less, not of overeating, so option c turns the point round; ethics is not mentioned.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: overeating and the evening meal
+Q: What does the writer want readers to do?
+a) Skip the heavy dinner and eat a light evening meal instead
+b) Eat nothing at night
+c) Eat once a day
+d) Eat before sunset
+ANS: a
+EXP: The advice is a lighter and earlier evening meal. Option b goes too far, since the meal is changed and not removed, and sunset is never mentioned.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: overeating and the evening meal
+Q: What is the best time for the evening meal?
+a) Two hours before sunset
+b) Soon after sunset
+c) Three or four hours before going to bed
+d) Just before sleeping
+ANS: c
+EXP: Digestion takes some three to five hours, so the meal should come three or four hours before bed. Option d is the very habit the writer wants to change.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: overeating and the evening meal
+Q: According to the passage, how many times a day is a person expected to eat?
+a) Three times
+b) Two times
+c) Once
+d) Not clearly specified
+ANS: d
+EXP: The writer speaks of the size and the time of the evening meal and never gives a number of meals. "Three times" is what we know from life, not from the text, and that is how such traps work.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: overeating and the evening meal
+Q: According to the passage, why do people overeat?
+a) They can afford it
+b) They feel like eating
+c) They have to work more
+d) They want to conserve energy
+ANS: a
+EXP: The passage ties overeating to having plenty: those who can get as much food as they like eat too much. Option b is a natural guess, but the text gives means, not mood, as the reason.

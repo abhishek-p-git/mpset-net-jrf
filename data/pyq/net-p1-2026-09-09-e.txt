@@ -1,0 +1,704 @@
+# id: net-p1-2026-09-09-e
+# title: UGC NET Paper 1, 9 September 2026, evening
+# exam: UGC NET
+# cycle: June 2026
+# short: 9 Sep 2026 E
+# paper: 1
+# held: 9 September 2026, second shift
+# sort: 2026.06
+# key: Provisional answer key, as given with the paper by Vision JRF; NTA's final key may differ
+# source: https://visionjrf.com/previous-year-papers/p1-2026-09-09-e
+# complete: no, questions 21 and 23 left out because the source shows them only as pictures
+
+P: Offices and employees of a global firm in eight countries. The last column is the percentage of employees who are postgraduates (PG).
+|! Country | Offices | Employees | Male : female | PG employees (%) |
+| A | 48 | 5136 | 5:7 | 75 |
+| B | 36 | 5760 | 11:5 | 65 |
+| C | 28 | 4620 | 10:11 | 40 |
+| D | 50 | 7150 | 3:2 | 60 |
+| E | 26 | 4108 | 7:6 | 50 |
+| F | 34 | 5576 | 20:21 | 75 |
+| G | 48 | 7440 | 8:7 | 55 |
+| H | 42 | 6720 | 9:5 | 80 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: In Country H, 3600 of the postgraduate employees are men. What percentage of the female employees of Country H are postgraduates?
+a) 64
+b) 74
+c) 76
+d) 68
+ANS: b
+EXP: Postgraduates in H: 80% of 6720 = 5376, so women postgraduates = 5376 - 3600 = 1776. Women in H: 5/14 of 6720 = 2400. 1776/2400 = 74%. Divide by the number of women, not by all employees.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: In how many countries are women more than 40% of all employees?
+a) 2
+b) 3
+c) 4
+d) 5
+ANS: d
+EXP: Women's share: A 7/12 = 58%, B 5/16 = 31%, C 11/21 = 52%, D 2/5 = 40%, E 6/13 = 46%, F 21/41 = 51%, G 7/15 = 47%, H 5/14 = 36%. A, C, E, F and G pass, so five. D is exactly 40%, and "more than" leaves it out.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Percentage difference, table
+Q: M is the number of male employees in Countries B and H together, and N is the number of female employees in Countries C and D together. By about what percent is M more than N?
+a) 45.67
+b) 51.33
+c) 61.42
+d) 56.82
+ANS: d
+EXP: M = 11/16 of 5760 + 9/14 of 6720 = 3960 + 4320 = 8280. N = 11/21 of 4620 + 2/5 of 7150 = 2420 + 2860 = 5280. (8280 - 5280)/5280 = 56.82%.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Averages, table
+Q: What is the difference between the average number of postgraduate employees in A, B and D and the average number in F, G and H?
+a) 388
+b) 488
+c) 588
+d) 688
+ANS: c
+EXP: A, B, D: 3852 + 3744 + 4290 = 11886, average 3962. F, G, H: 4182 + 4092 + 5376 = 13650, average 4550. The difference is 588. The options are 100 apart, so the sums must be exact here.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Averages, table
+Q: Which country has the highest average number of employees per office?
+a) C
+b) F
+c) H
+d) B
+ANS: a
+EXP: C: 4620/28 = 165. F: 5576/34 = 164. H: 6720/42 = 160. B: 5760/36 = 160. Only the four countries in the options need working out.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-06
+T: PARAKH
+Q: PARAKH, the standard-setting body under the Ministry of Education, guides the assessment and evaluation of students for
+a) all recognised school boards in India
+b) all undergraduate colleges
+c) all professional and vocational institutions
+d) all institutions of higher education
+ANS: a
+EXP: PARAKH was proposed by NEP 2020 and set up in NCERT in 2023 to bring the standards of the school boards closer to each other. It deals with school assessment only, so the three options on colleges and higher education fall.
+
+N: 7
+U: 1
+L: p1-01-05
+T: Herbart, steps of teaching
+Q: Arrange the Herbartian steps of teaching in order.
+A. Generalization
+B. Application
+C. Preparation
+D. Comparison
+E. Presentation
+a) A, B, C, D, E
+b) C, E, D, A, B
+c) B, C, D, E, A
+d) C, D, E, A, B
+ANS: b
+EXP: The teacher prepares the class, presents the new matter, compares it with what is known, draws the general rule and has it applied. Options b and d both start with preparation; nothing can be compared before it has been presented, so b is right.
+
+N: 8
+U: 1
+L: p1-01-02
+T: Intelligence, types of reasoning
+Q: Which of these are types of reasoning that make up intelligence?
+A. Verbal
+B. Communicative
+C. Quantitative
+D. Skill-based
+E. Abstract visual
+a) B, C and D only
+b) A, C and E only
+c) A, B and C only
+d) C, D and E only
+ANS: b
+EXP: The Stanford-Binet test (fourth edition) tests verbal, quantitative and abstract-visual reasoning, along with short-term memory. "Communicative" and "skill-based" are not kinds of reasoning in this scheme, and each of the other options has one of them.
+
+N: 9
+U: 1
+L: p1-01-01
+T: Levels of teaching, reflective
+Q: Which statements about teaching at the reflective level are correct?
+A. It is the most thoughtful level.
+B. It is unstructured and open-ended.
+C. It is extrinsic and centred on the subject.
+D. It is intrinsic and centred on the learner.
+a) A and B only
+b) B and C only
+c) C and D only
+d) A, B and D only
+ANS: d
+EXP: Reflective teaching works on problems with open answers, and the drive comes from the learner. C and D are opposites, so option c cannot be right; C describes the memory level, where the subject and outside motivation lead.
+
+N: 10
+U: 1
+L: p1-01-03
+T: Gagne, phases of learning
+Q: Match the phase of learning with the teaching event that supports it.
+| A. Acquisition | I. Promoting the transfer of learning |
+| B. Apprehending | II. Stimulating recall |
+| C. Generalization | III. Directing attention |
+| D. Feedback | IV. Eliciting performance |
+a) A-III, B-II, C-I, D-IV
+b) A-II, B-III, C-I, D-IV
+c) A-IV, B-III, C-II, D-I
+d) A-I, B-III, C-II, D-IV
+ANS: b
+EXP: This follows Gagne. To apprehend is to notice, which needs directed attention (B-III), and to generalise is to carry learning to new cases, which is transfer (C-I). Only option b has both pairs.
+
+N: 11
+U: 2
+L: p1-02-05
+T: Reliability
+Q: Which term names the consistency of a measurement, so that different researchers who use the same definition get the same results?
+a) Validity
+b) Reliability
+c) Objectivity
+d) Subjectivity
+ANS: b
+EXP: Consistency is the key word for reliability. Validity asks another question: does the tool measure what it claims to measure? Objectivity is close, but it means freedom from personal bias, not sameness of results.
+
+N: 12
+U: 2
+L: p1-02-06
+T: Variance
+Q: Work out the variance of each data set and arrange the sets in ascending order of variance.
+A. {2, 4, 6, 8, 10}
+B. {40, 40, 45, 45, 50, 35}
+C. {1, 1, 2, 2, 4, 4}
+D. {10, 15, 20, 25, 30}
+a) D, A, B, C
+b) A, D, C, B
+c) B, C, A, D
+d) C, A, B, D
+ANS: d
+EXP: Variance is the mean of the squared distances from the mean. C: about 1.6; A: 40/5 = 8; B: 137.5/6 = 22.9; D: 250/5 = 50. The spread decides, not the size of the numbers: B has the largest values but not the largest variance.
+
+N: 13
+U: 2
+L: p1-02-01
+T: Action research, cycle
+Q: Put the phases of the cyclical model of action research in the right order.
+A. Observe
+B. Plan
+C. Reflect
+D. Act
+a) B, D, A, C
+b) C, D, A, B
+c) D, C, B, A
+d) A, B, C, D
+ANS: a
+EXP: The cycle is plan, act, observe, reflect, and the reflection leads to a new plan. Only option a begins with planning, so the first step alone is enough here.
+
+N: 14
+U: 2
+L: p1-02-02
+T: Triangulation
+Q: Which of these are main aims of triangulation in qualitative research?
+A. To raise validity and credibility
+B. To reduce the bias of a single method or observer
+C. To finish the research as quickly as possible
+D. To give a fuller understanding with many dimensions
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: Triangulation uses several methods, sources or observers on one question, so that the findings support each other. It takes more time, not less; C is the false statement and is present in all the other options.
+
+N: 15
+U: 2
+L: p1-02-05
+T: Levels of measurement
+Q: Match the level of measurement with its description.
+| A. Nominal | I. Ordered and ranked, but the gaps between ranks are unequal or cannot be measured |
+| B. Ordinal | II. Categories only, with no order |
+| C. Interval | III. Equal intervals and a true zero, so that proportions can be compared |
+| D. Ratio | IV. Equal intervals with an arbitrary zero |
+a) A-III, B-I, C-IV, D-II
+b) A-I, B-III, C-II, D-IV
+c) A-IV, B-II, C-I, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: d
+EXP: Nominal only names, ordinal ranks, interval has equal steps but an agreed zero (as in degrees Celsius), and ratio has a true zero (as in weight). The word "true zero" always points to ratio, and D-III with A-II is found only in option d.
+
+N: 16
+U: 4
+L: p1-04-05
+T: Mass communication, audience
+Q: According to which expert on mass communication is the audience relatively large, heterogeneous and anonymous to the source?
+a) Wright
+b) Berlo
+c) Lasswell
+d) D. McQuail
+ANS: a
+EXP: Charles R. Wright defined mass communication by its audience (large, mixed and anonymous), its experience and its communicator. Lasswell is known for the five questions and three functions, Berlo for the SMCR model. McQuail is tempting, since his textbooks repeat such lists, but the definition is Wright's.
+
+N: 17
+U: 4
+L: p1-04-02
+T: Stephenson, play theory
+Q: In mass communication theory, who argues against those who stress the harmful effects of the mass media and holds that the media serve audiences first of all as play?
+a) Maxwell McCombs
+b) William Stephenson
+c) Donald L. Shaw
+d) George Gerbner
+ANS: b
+EXP: William Stephenson set out the play theory in The Play Theory of Mass Communication (1967). McCombs and Shaw worked out agenda setting together, and Gerbner's cultivation theory is about long-term effects of television, the very kind of worry Stephenson opposed.
+
+N: 18
+U: 4
+L: p1-04-02
+T: Westley and MacLean model
+Q: Arrange these parts of the Westley and MacLean model in order.
+A. f: feedback
+B. B: audience
+C. X: source of information
+D. C: mass communication organisation (gatekeeper)
+E. A: communicator
+a) A, B, C, D, E
+b) E, D, C, B, A
+c) D, C, B, A, E
+d) C, E, D, B, A
+ANS: d
+EXP: In this model an event in the surroundings (X) comes first, then the communicator (A), the gatekeeper (C), the audience (B) and last the feedback (f). The model is known for starting before the communicator, which points straight to the option that begins with X.
+
+N: 19
+U: 4
+L: p1-04-05
+T: Mass media
+Q: Which of these are mass media?
+A. Laptop
+B. Radio
+C. Tablet
+D. Television
+E. Cinema
+a) A and C only
+b) A, B and C only
+c) B, D and E only
+d) A, C and D only
+ANS: c
+EXP: Radio, television and cinema send one message to a large, scattered audience. A laptop and a tablet are personal devices on which media can be used; they are not media of mass communication themselves.
+
+N: 20
+U: 4
+L: p1-04-02
+T: Lasswell, elements of communication
+Q: Match the question with the element of communication.
+| A. Who | I. The message |
+| B. Says what | II. The communicator |
+| C. To whom | III. The objective |
+| D. With what purpose | IV. The audience |
+a) A-I, B-II, C-III, D-IV
+b) A-IV, B-III, C-II, D-I
+c) A-I, B-II, C-IV, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: d
+EXP: Who is the communicator, what is the message, whom is the audience and purpose is the objective. A-II alone is enough, as it is found only in option d.
+
+N: 22
+U: 5
+L: p1-05-05
+T: Percentages, true statements
+Q: Which statements are correct?
+A. 5% of 50% of 500 is 125.
+B. 89% of 798 + 365 = 1075.22
+C. 3.6% of 750 is 37.
+D. Half of 1%, written as a decimal, is 0.005.
+a) A, B and C only
+b) B, C and D only
+c) C and D only
+d) B and D only
+ANS: d
+EXP: A: 50% of 500 is 250 and 5% of that is 12.5, not 125. B: 710.22 + 365 = 1075.22, correct. C: 27, not 37. D: 1% = 0.01 and half of it is 0.005, correct. Once A and C are seen to be false, only option d is left.
+
+N: 24
+U: 5
+L: p1-05-02
+T: Coding and decoding, letter shift
+Q: In a certain code CERTAIN is written as EGTVCKP. How is SUMMER written in that code?
+a) UWOPGT
+b) VWOOGT
+c) UWOOGT
+d) TVNNFS
+ANS: c
+EXP: Every letter moves two places forward (C to E, E to G, R to T). So S-U, U-W, M-O, M-O, E-G, R-T: UWOOGT. The double M must give a double letter, which rules out option a, and d moves only one place.
+
+N: 25
+U: 5
+L: p1-05-01
+T: Number series, squares added
+Q: Which number should replace the question mark? 3, 4, 8, 17, ?, 58, 94, 143
+a) 27
+b) 23
+c) 33
+d) 43
+ANS: c
+EXP: The differences are squares: 1, 4, 9, then 16, 25, 36, 49. So the term is 17 + 16 = 33, and 33 + 25 = 58 confirms it.
+
+N: 26
+U: 6
+L: p1-06-09
+T: Nyaya, kinds of inference
+Q: "What is not different from the other elements has no smell. The earth has smell. Therefore the earth is different from the other elements." Which type of inference is this in Nyaya?
+a) Kevalanvayi
+b) Anaikantika
+c) Anvayavyatireki
+d) Kevalavyatireki
+ANS: d
+EXP: The rule is known only from absence ("what is not different has no smell"), since nothing except earth has smell and no positive example can be given. That is kevalavyatireki. Kevalanvayi rests on presence only, anvayavyatireki on both, and anaikantika is a fallacy, not a kind of inference.
+
+N: 27
+U: 6
+L: p1-06-06
+T: Fallacies, missing the point
+Q: A speaker argues: "It is important that I send a signal about what I may do, because this case is about a man's innocence or guilt." Which fallacy is involved?
+a) Missing the point
+b) The straw man
+c) False cause
+d) Hasty generalization
+ANS: a
+EXP: That a man's guilt or innocence is at stake is a reason for a fair hearing of the evidence, not for sending signals. The premise supports another conclusion than the one drawn, which is missing the point (ignoratio elenchi). No opponent's view is twisted, so it is not a straw man.
+
+N: 28
+U: 6
+L: p1-06-09
+T: Hetvabhasa, names
+Q: Match the fallacy with its name in Nyaya.
+| A. Fallacy of the unproved middle | I. Badhita |
+| B. Fallacy of the non-inferentially contradicted term | II. Sadhyasama |
+| C. Reason counter-balanced by another reason | III. Anaikantika |
+| D. Fallacy of the irregular middle | IV. Satpratipaksha |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-I, B-IV, C-II, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: d
+EXP: Pratipaksha means the opposite side, so satpratipaksha is the reason balanced by a counter-reason (C-IV). Badhita is contradicted by some other source such as perception, anaikantika is the irregular middle, and sadhyasama (also called asiddha) is the unproved one. D-III separates option d from b.
+
+N: 29
+U: 6
+L: p1-06-04
+T: Syllogistic fallacies, undistributed middle
+Q: Name the fallacy: "All dogs are mammals. All cats are mammals. Therefore, all cats are dogs."
+a) Four terms
+b) Existential fallacy
+c) Exclusive premises
+d) Undistributed middle
+ANS: d
+EXP: The middle term "mammals" is the predicate of two A propositions, so it is distributed in neither, and nothing links cats to dogs. There are only three terms, and both premises are affirmative, which rules out options a and c.
+
+N: 30
+U: 6
+L: p1-06-01
+T: Deduction and induction
+Q: Which statements are true?
+A. Valid deductive reasoning amounts to a proof.
+B. An inductive inference is at best highly probable.
+C. Inductive inference is demonstrative but is not a proof.
+D. Valid deductive reasoning amounts to a demonstration.
+a) A, B and C only
+b) A, B and D only
+c) B and C only
+d) A, C and D only
+ANS: b
+EXP: Deduction is demonstrative: if the premises are true the conclusion must be true. Induction gives only probability, so it is non-demonstrative and C is false. C stands in every option except b.
+
+N: 31
+U: 8
+L: p1-08-01
+T: Turing
+Q: Why is Alan Turing called the "Father of Computer Science"?
+a) He gave the theoretical foundations of how today's computers work
+b) He was a key designer of Colossus, the first large-scale electronic computer
+c) He coined the term "artificial intelligence"
+d) He gave the theoretical foundation of ubiquitous computing
+ANS: a
+EXP: Turing's paper of 1936 described an abstract machine that can carry out any set of instructions, the model behind modern computers. Colossus was designed by Tommy Flowers, John McCarthy coined "artificial intelligence", and ubiquitous computing is Mark Weiser's idea.
+
+N: 32
+U: 8
+L: p1-08-03
+T: Computer networks, media
+Q: Which arrangement gives the most stable network with the fastest transmission of data?
+a) A wireless access point
+b) A wireless connection through a mobile phone
+c) Coaxial cables joining the devices one after another
+d) Fibre optic cables from the devices to a switch
+ANS: d
+EXP: Fibre carries light, so it is fast and not disturbed by electrical noise, and a switch gives each device its own path (star layout). Wireless signals weaken and suffer interference, and in a chain of coaxial cable one break can stop the whole network.
+
+N: 33
+U: 8
+L: p1-08-04
+T: Windows, basic terms
+Q: Fill in the blanks about Windows in the right order. Blank 1: the tool used to manage files. Blank 2: a virtual container for files. Blank 3: the physical parts of the computer. Blank 4: the software that manages both software and hardware.
+A. OS
+B. Folder
+C. File Explorer
+D. Hardware
+a) B, C, D, A
+b) A, D, B, C
+c) D, A, C, B
+d) C, B, D, A
+ANS: d
+EXP: File Explorer is the tool, a folder is the container, hardware is the physical part and the operating system manages everything. Option a swaps the first two: a folder holds files but does not manage them.
+
+N: 34
+U: 8
+L: p1-08-01
+T: ICT acronyms
+Q: Which of these acronyms have the correct full form?
+A. MPEG: Motion Picture Electronic Group
+B. BIOS: Basic Input-Output System
+C. POP: Post Office Protocol
+D. FTP: File Tracking Protocol
+a) A and D only
+b) B, C and D only
+c) B and C only
+d) A, B and C only
+ANS: c
+EXP: MPEG is Moving Picture Experts Group and FTP is File Transfer Protocol, so A and D are false. BIOS starts the computer and POP brings mail down from the server; both are given correctly.
+
+N: 35
+U: 8
+L: p1-08-03
+T: Web browsers
+Q: Match the web browser with its developer.
+| A. Safari | I. Google |
+| B. Chrome | II. Microsoft |
+| C. Firefox | III. Apple |
+| D. Edge | IV. Mozilla |
+a) A-II, B-III, C-I, D-IV
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-II, C-III, D-I
+d) A-III, B-II, C-I, D-IV
+ANS: b
+EXP: Safari is Apple's, Chrome is Google's, Firefox is Mozilla's and Edge is Microsoft's, the successor of Internet Explorer. Options b and d both have Safari right; Chrome as Google's picks b.
+
+N: 36
+U: 9
+L: p1-09-07
+T: Environmental movements, Appiko
+Q: In which Indian state did the Appiko movement, known for the hugging of trees, begin?
+a) Himachal Pradesh
+b) Jammu and Kashmir
+c) Karnataka
+d) Odisha
+ANS: c
+EXP: Appiko began in 1983 in Uttara Kannada in Karnataka, led by Panduranga Hegde; the name means "to hug" in Kannada. It was inspired by the Chipko movement of the Himalayas, which is why a Himalayan state is offered as a trap.
+
+N: 37
+U: 9
+L: p1-09-07
+T: Environmental agreements, order
+Q: Arrange these in order of time, the oldest first.
+A. Montreal Protocol
+B. Rio Summit
+C. International Solar Alliance
+D. Environment (Protection) Act
+a) D, A, B, C
+b) A, D, B, C
+c) D, B, A, C
+d) A, D, C, B
+ANS: a
+EXP: The Environment (Protection) Act is of 1986, the Montreal Protocol of 1987, the Rio Summit of 1992 and the International Solar Alliance of 2015. The first two are only a year apart: the Act followed the Bhopal disaster of 1984 and came first.
+
+N: 38
+U: 9
+L: p1-09-01
+T: Millennium Development Goals
+Q: Millennium Development Goal 3 aimed to end the gender gap in
+A. primary education
+B. secondary education
+C. tertiary education
+D. all public sectors
+a) A and B only
+b) A, B and C only
+c) A, B, C and D
+d) C and D only
+ANS: b
+EXP: The target was to remove the gap in primary and secondary education by 2005 if possible, and at all levels of education by 2015, which brings in tertiary education. Option a stops at the first half of the target; "all public sectors" goes beyond it.
+
+N: 39
+U: 9
+L: p1-09-02
+T: Noise pollution, effects
+Q: What may too much noise lead to?
+A. Respiratory disease
+B. Loss of hearing
+C. Physical and mental fatigue
+D. Lower efficiency at work
+E. Insomnia
+a) B and D only
+b) B, C, D and E only
+c) A and C only
+d) A, B, C, D and E
+ANS: b
+EXP: Noise harms hearing, sleep, concentration and work, and it tires body and mind. Diseases of the lungs come from polluted air, not from sound, so A is out and with it options c and d. Option a is true as far as it goes but leaves out fatigue and insomnia.
+
+N: 40
+U: 9
+L: p1-09-02
+T: Noise pollution, decibel levels
+Q: Match the source of sound with its usual level.
+| A. Human breathing | I. About 140 dB |
+| B. Jet engine | II. About 10 dB |
+| C. Whisper | III. About 30 dB |
+| D. Lawn mower | IV. About 80 dB |
+a) A-II, B-I, C-III, D-IV
+b) A-I, B-II, C-IV, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-I, B-III, C-IV, D-II
+ANS: a
+EXP: From soft to loud: breathing 10, whisper 30, lawn mower 80 and jet engine 140 dB. Fix the two ends first (A-II, B-I), then ask whether a whisper can be as loud as a machine; that leaves option a.
+
+N: 41
+U: 10
+L: p1-10-06
+T: NEP 2020, teacher education
+Q: What does NEP 2020 recommend for all stand-alone teacher education institutions?
+a) To become autonomous colleges by 2030
+b) To become multidisciplinary institutions by 2030
+c) To become deemed universities by 2030
+d) To become departments of education by 2030
+ANS: b
+EXP: The policy wants teachers to be prepared in multidisciplinary institutions, so all stand-alone institutions are to be converted into such institutions by 2030. By the same year the four-year integrated B.Ed. is to be the minimum degree for school teaching.
+
+N: 42
+U: 10
+L: p1-10-01
+T: Ancient Indian education, Kadambari
+Q: According to Banabhatta's ancient work Kadambari, a good education means the knowledge of how many arts?
+a) 75
+b) 91
+c) 84
+d) 64
+ANS: d
+EXP: The tradition speaks of the 64 kalas, or arts. NEP 2020 quotes the Kadambari in the same way when it argues for a broad, multidisciplinary education, which is why the question comes back.
+
+N: 43
+U: 10
+L: p1-10-02
+T: Colonial education, founders
+Q: Match the person with the institution or system of education.
+| A. Dr. A. Bell | I. Calcutta Madrassa (Bengal) |
+| B. Charles Wilkins | II. Sanskrit College (Benares) |
+| C. Jonathan Duncan | III. Christian College (Madras) |
+| D. Anderson and Braidwood | IV. Madras System (England) |
+a) A-I, B-IV, C-II, D-III
+b) A-I, B-II, C-III, D-IV
+c) A-II, B-III, C-I, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Andrew Bell took the monitorial or "Madras" system to England (A-IV), and only option d has that pair. Jonathan Duncan founded the Sanskrit College at Benares in 1791. Check: standard histories name Warren Hastings as the founder of the Calcutta Madrasa (1781); Charles Wilkins was a Sanskrit scholar of his time, so B-I holds only by elimination.
+
+N: 44
+U: 10
+L: p1-10-06
+T: NEP 2020, National Research Foundation
+Q: Under NEP 2020, what will the National Research Foundation do?
+A. Recognise outstanding research
+B. Seed, grow and facilitate research
+C. Organise research coursework
+D. Train research supervisors
+E. Fund peer-reviewed proposals for research grants
+a) A, B and C only
+b) B, C and D only
+c) A, D and E only
+d) A, B and E only
+ANS: d
+EXP: The policy gives the NRF four tasks: to fund peer-reviewed proposals, to seed and grow research in institutions, to link researchers with government and industry, and to recognise outstanding work. Coursework and the training of supervisors are the business of universities.
+
+N: 45
+U: 10
+L: p1-10-06
+T: NEP 2020, Indian languages and arts
+Q: According to NEP 2020, children can build a positive cultural identity and self-esteem through a strong sense and knowledge of their own
+A. cultural history
+B. arts
+C. languages
+D. traditions
+a) B, C and D only
+b) A, C and D only
+c) A, B, C and D
+d) A, B and D only
+ANS: c
+EXP: The policy names cultural history, arts, languages and traditions in the same sentence. When all the items in such a list fit and none goes against the others, "all" is usually the safe choice.
+
+P: (Passage summarised in our own words.) Varieties of a language drift apart when physical or social distance separates their speakers, and grow alike with close contact and frequent talk. So can different languages used in one community. Kupwar, an Indian village of about 3,000 people, lies on the border between the Indo-European and the Dravidian families. Its three groups use different languages in daily life: the Jains use Kannada, which is Dravidian, the Muslims Urdu, and the Untouchables (the passage's word) Marathi, the regional language. The groups have lived there for centuries, and most of the men know two or more of these languages and switch between them. In Kupwar the three languages have become so alike in word order and structure that word-for-word translation is possible, although elsewhere they differ greatly.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: the languages of Kupwar
+Q: According to the passage, Kannada, Urdu and Marathi are known in the world at large as languages that
+a) are very different from each other
+b) are very similar to each other
+c) are easy to learn
+d) belong to the same language family
+ANS: a
+EXP: Outside the village the three differ greatly; only in Kupwar have they grown alike. Option b is true of Kupwar alone, and d is wrong because Kannada is Dravidian while the other two are Indo-European.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: the languages of Kupwar
+Q: In their everyday activities, the people of Kupwar regularly use
+a) all languages
+b) three languages
+c) two languages
+d) one mother tongue
+ANS: b
+EXP: The village as a whole uses Kannada, Urdu and Marathi, three languages. Option c tempts because many men know two or more, but the question is about the community, not about one speaker.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: the languages of Kupwar
+Q: Languages grow similar through
+a) reading and writing
+b) listening and speaking
+c) physical and social distance
+d) close contact and frequent communication
+ANS: d
+EXP: The passage gives a pair of opposites: distance makes varieties differ, contact and frequent talk make them alike. Option c is the cause of the opposite result.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: the languages of Kupwar
+Q: Which residents of Kupwar are bilingual or multilingual?
+a) Jains and Muslims
+b) All the males
+c) Jains, Muslims and Untouchables
+d) Women and children
+ANS: b
+EXP: The passage speaks of men as the speakers of more than one language, so b is the closest option. Note that the text says "most" men and the option says "all"; the other options are not supported at all, which is why b still wins.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: the languages of Kupwar
+Q: Because the word order and some structures of Kannada, Urdu and Marathi are similar in Kupwar, it is now possible to have
+a) different varieties
+b) word-for-word translation
+c) the writing of poetry
+d) the writing of autobiographies
+ANS: b
+EXP: When two languages put their words in the same order, each word can simply be replaced by its partner. The passage names this as the result of the growing likeness; poetry and autobiography are not mentioned.

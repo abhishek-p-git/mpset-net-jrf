@@ -1,0 +1,624 @@
+# id: net-2011-06-p2
+# title: UGC NET English, June 2011, Paper 2
+# exam: UGC NET
+# cycle: June 2011
+# short: Jun 2011 P2
+# paper: 2
+# held: June 2011 (the page gives no exact date)
+# sort: 2011.06
+# key: EnglishFolio's own answers, worked out from sources it cites; the page says UGC published no answer key for this session
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2011-paper-2/
+# complete: yes
+
+N: 1
+U: 3
+L: p2-03-03
+T: Dickens, The Old Curiosity Shop
+Q: Little Nell is a character in which novel by Dickens?
+a) *Hard Times*
+b) *Great Expectations*
+c) *Oliver Twist*
+d) *The Old Curiosity Shop*
+ANS: d
+EXP: Nell Trent lives with her grandfather in the shop of the title and flees with him from the evil dwarf Quilp. Her death in the last part of the serial (1840-41) moved readers on both sides of the Atlantic.
+
+N: 2
+U: 3
+L: p2-03-12
+T: R. K. Narayan, Malgudi
+Q: Which Indian writer in English has created an imagined place that readers can recognise?
+a) Mulk Raj Anand
+b) Raja Rao
+c) R. K. Narayan
+d) Anita Desai
+ANS: c
+EXP: Narayan set most of his novels and stories in Malgudi, a South Indian town that first appears in *Swami and Friends* (1935). Raja Rao's Kanthapura is also an invented village, but it belongs to one novel and not to a whole body of work.
+
+N: 3
+U: 9
+L: p2-09-10
+T: Fish, reader-response criticism
+Q: Who among these is NOT a formalist critic?
+a) Allen Tate
+b) Cleanth Brooks
+c) Stanley Fish
+d) William Empson
+ANS: c
+EXP: Fish is a reader-response critic who says that meaning is made by readers and their "interpretive communities". Tate and Brooks are American New Critics, and Empson's close reading of words in *Seven Types of Ambiguity* puts him near them.
+
+N: 4
+U: 2
+L: p2-02-16
+T: Sonnet, rhyme schemes
+Q: What is the rhyme scheme of the Spenserian sonnet?
+a) abab bcbc cdcd ee
+b) abab cdcd efef gg
+c) abba cddc effe gg
+d) abba abba cde cde
+ANS: a
+EXP: In Spenser's form each quatrain passes its last rhyme on to the next one (b, then c), so the three are linked like a chain before the couplet. Option b is the Shakespearean form, with fresh rhymes in every quatrain, and d is the Petrarchan.
+
+N: 5
+U: 1
+L: p2-01-03
+T: Marlowe, The Jew of Malta
+Q: Which of Marlowe's characters is consumed by greed?
+a) Barabas
+b) Tamburlaine
+c) Doctor Faustus
+d) Mephistopheles
+ANS: a
+EXP: Barabas, the rich merchant of *The Jew of Malta*, opens the play counting his gold, the "infinite riches in a little room". Each Marlowe hero has his own hunger: Tamburlaine for power, Faustus for knowledge and Barabas for wealth.
+
+N: 6
+U: 2
+L: p2-02-10
+T: Tennyson, Idylls of the King
+Q: The plan of the Arthurian stories has influenced the composition of which work by Tennyson?
+a) *In Memoriam*
+b) *Idylls of the King*
+c) "Maud"
+d) "Locksley Hall"
+ANS: b
+EXP: *Idylls of the King* is a set of twelve poems, published in stages from 1859 to 1885, on the rise and fall of King Arthur's court, mostly after Malory. *In Memoriam* also mourns an Arthur, but he is Tennyson's friend Arthur Hallam.
+
+N: 7
+U: 3
+L: p2-03-15
+T: Writers and countries
+Q: Match the writers with their countries.
+| I. Patrick White | 1. Canada |
+| II. Nadine Gordimer | 2. New Zealand |
+| III. Margaret Atwood | 3. Australia |
+| IV. Keri Hulme | 4. South Africa |
+The codes give the numbers for I, II, III, IV in that order.
+a) 2, 1, 4, 3
+b) 4, 3, 2, 1
+c) 3, 4, 1, 2
+d) 3, 2, 4, 1
+ANS: c
+EXP: White is Australian, which leaves c and d, and Gordimer is South African, which leaves only c. Keri Hulme won the Booker Prize in 1985 with *The Bone People*, a novel of New Zealand and Maori life.
+
+N: 8
+U: 2
+L: p2-02-16
+T: Sonnet, rhyme schemes
+Q: What is the rhyme scheme of a Shakespearean sonnet?
+a) ABBA, ABBA, CDCDCD
+b) ABAB, BCBC, CDCD, EE
+c) ABAB, CDCD, EFEF, GG
+d) ABBA, ABBA, CDCD, EE
+ANS: c
+EXP: Three quatrains with new rhymes each time and a closing couplet give seven rhymes in all, A to G. Option a is the Petrarchan form, and b is the linked Spenserian form, which has only five rhymes.
+
+N: 9
+U: 8
+L: p2-08-06
+T: Arnold, The Study of Poetry
+Q: Which essay claims that the future of poetry is immense, because in it our race will find an ever surer stay?
+a) Arnold's "The Study of Poetry"
+b) Shelley's "A Defence of Poetry"
+c) Sidney's "An Apology for Poetry"
+d) Eliot's "Of Poetry and Poets"
+ANS: a
+EXP: These are the opening words of Arnold's essay of 1880, where he argues that poetry will take over much of the work of religion as faith weakens. Shelley makes large claims too, but his famous one is that poets are the unacknowledged legislators of the world.
+
+N: 10
+U: 3
+L: p2-03-08
+T: Dystopian fiction
+Q: Which of these is NOT about a dystopia?
+a) George Orwell's *Nineteen Eighty-Four*
+b) Aldous Huxley's *Brave New World*
+c) William Golding's *Lord of the Flies*
+d) R. M. Ballantyne's *The Coral Island*
+ANS: d
+EXP: In Ballantyne's Victorian adventure three cheerful British boys do well on a Pacific island. Golding wrote *Lord of the Flies* (1954) as a dark answer to it, and even kept the names Ralph and Jack, which is why the two books are so often set side by side.
+
+N: 11
+U: 4
+L: p2-04-01
+T: Bible translation
+Q: Who among these is NOT associated with the translation of the Bible?
+a) Miles Coverdale
+b) William Tyndale
+c) John Wycliffe
+d) Thomas Browne
+ANS: d
+EXP: Sir Thomas Browne was a Norwich doctor who wrote *Religio Medici* and *Urn Burial*. Wycliffe is linked with the first English Bible of the 1380s, Tyndale printed his New Testament in 1526, and Coverdale produced the first complete printed English Bible in 1535.
+
+N: 12
+U: 1
+L: p2-01-13
+T: Structure of tragedy
+Q: Arrange these stages in the order in which Shakespeare's tragedies are built.
+I. Denouement
+II. Conflict
+III. Exposition
+IV. Climax
+a) III, II, IV, I
+b) III, IV, II, I
+c) II, IV, III, I
+d) II, IV, I, III
+ANS: a
+EXP: The exposition sets out people and situation, the conflict grows, the climax is the turning point, and the denouement (French for "untying") ends the play. A play has to begin with exposition and close with denouement, so the only choice is between a and b, and conflict must come before climax.
+
+N: 13
+U: 2
+L: p2-02-10
+T: Hopkins, curtal sonnet
+Q: Who coined the term "curtal sonnet"?
+a) John Milton
+b) William Blake
+c) Gerard Manley Hopkins
+d) Matthew Arnold
+ANS: c
+EXP: Hopkins used the name for his shortened sonnets, "Pied Beauty" and "Peace", which keep the proportions of the full form at a smaller size. Milton also changed the sonnet, but by letting the sense run on past the eighth line.
+
+N: 14
+U: 1
+L: p2-01-08
+T: Collier, A Short View
+Q: Who wrote the pamphlet *A Short View of the Immorality and Profaneness of the English Stage* (1698)?
+a) John Bunyan
+b) Jeremy Collier
+c) William Wycherley
+d) John Vanbrugh
+ANS: b
+EXP: Collier was a clergyman who attacked Restoration comedy for bad language, mockery of the clergy and letting vice go unpunished. Vanbrugh and Wycherley were among his targets, and Vanbrugh and Congreve wrote replies.
+
+N: 15
+U: 1
+L: p2-01-09
+T: Wilde, plays
+Q: Which of these plays is NOT by Oscar Wilde?
+a) *A Woman of No Importance*
+b) *The Importance of Being Earnest*
+c) *Saints and Sinners*
+d) *An Ideal Husband*
+ANS: c
+EXP: *Saints and Sinners* (1884) is by Henry Arthur Jones, a writer of serious problem plays. Wilde's four society comedies are *Lady Windermere's Fan*, *A Woman of No Importance*, *An Ideal Husband* and *The Importance of Being Earnest*, all staged between 1892 and 1895.
+
+N: 16
+U: 3
+L: p2-03-03
+T: Dickens, chronology
+Q: Put these novels by Dickens in order of time.
+1. *Great Expectations*
+2. *Hard Times*
+3. *Bleak House*
+4. *A Tale of Two Cities*
+a) 3, 2, 4, 1
+b) 2, 4, 3, 1
+c) 1, 2, 4, 3
+d) 4, 2, 1, 3
+ANS: a
+EXP: *Bleak House* (1852-53), *Hard Times* (1854), *A Tale of Two Cities* (1859), *Great Expectations* (1860-61). It helps to remember that the long *Bleak House* came just before the short *Hard Times*, as only option a starts with it.
+
+N: 17
+U: 1
+L: p2-01-03
+T: Kyd, The Spanish Tragedy
+Q: Whose influence shows in Thomas Kyd's *The Spanish Tragedy*?
+a) Seneca
+b) Tertullian
+c) Virgil
+d) Plautus
+ANS: a
+EXP: The ghost, the call for revenge, the long speeches and the heap of bodies all come from the Roman tragedies of Seneca. Plautus is the trap: he was the model for English comedy, as in *Ralph Roister Doister*.
+
+N: 18
+U: 2
+L: p2-02-11
+T: T. S. Eliot, The Waste Land
+Q: How many lines does the final published version of Eliot's *The Waste Land* have?
+a) 334 lines
+b) 433 lines
+c) 373 lines
+d) 423 lines
+ANS: b
+EXP: The usual line count in printed editions is 433, in five sections, after Ezra Pound had cut the much longer draft. Option a uses the same digits in another order, so learn the number carefully.
+
+N: 19
+U: 3
+L: p2-03-14
+T: Rhys, Wide Sargasso Sea
+Q: Where is Jean Rhys's *Wide Sargasso Sea* set?
+a) The Congo region
+b) The Niger Delta
+c) The Caribbean
+d) The African Savannah
+ANS: c
+EXP: The novel (1966) gives the earlier life of Bertha Mason from *Jane Eyre*, here called Antoinette, in Jamaica and another West Indian island. Only its short last part moves to the attic in England. Rhys herself was born in Dominica.
+
+N: 20
+U: 2
+L: p2-02-16
+T: Figures of speech, prolepsis
+Q: The wounded Hamlet tells Horatio, "I am dead." What is this an example of?
+a) Protasis
+b) Anacrusis
+c) Prolepsis
+d) Pun
+ANS: c
+EXP: Prolepsis speaks of a future event as if it had already happened, and Hamlet is still alive when he says this. Protasis is the opening part of a play, and anacrusis is an extra weak syllable at the start of a line of verse.
+
+N: 21
+U: 3
+L: p2-03-02
+T: Walpole, The Castle of Otranto
+Q: *The Castle of Otranto* is an example of
+a) Gothic fiction
+b) Romance
+c) Comic fiction
+d) Bildungsroman
+ANS: a
+EXP: Horace Walpole's book of 1764 started the Gothic novel, with its haunted castle, giant helmet and family curse. Its second edition was subtitled "A Gothic Story". Walpole did say he was mixing old and new romance, but "Gothic" is the exact label.
+
+N: 22
+U: 2
+L: p2-02-10
+T: Thomson (James, B.V.), The City of Dreadful Night
+Q: Who wrote *The City of Dreadful Night*, a long poem of late Victorian gloom?
+a) Matthew Arnold
+b) Robert Browning
+c) James Thomson
+d) John Davidson
+ANS: c
+EXP: The poem came out in 1874 and turns London into a city of sleepless despair. This is the Victorian James Thomson, who signed himself "B.V.", and not the eighteenth-century James Thomson who wrote *The Seasons*.
+
+N: 23
+U: 3
+L: p2-03-14
+T: Naipaul, A Bend in the River
+Q: Which novel by V. S. Naipaul is set in Africa and carries echoes of Joseph Conrad?
+a) *The Mystic Masseur*
+b) *A Bend in the River*
+c) *A House for Mr Biswas*
+d) *The Mimic Men*
+ANS: b
+EXP: *A Bend in the River* (1979) follows Salim, a trader of Indian origin in a town deep inside a newly independent African country, and the river and setting recall *Heart of Darkness*. *The Mystic Masseur* and *A House for Mr Biswas* belong to Trinidad, and *The Mimic Men* to an invented Caribbean island and London.
+
+N: 24
+U: 2
+L: p2-02-06
+T: Pope, The Rape of the Lock
+Q: What is the name of Belinda's lapdog in *The Rape of the Lock*?
+a) Luck
+b) Shock
+c) Pluck
+d) Muck
+ANS: b
+EXP: Shock wakes his mistress with his tongue in Canto I, and Ariel himself is set to guard him in Canto II. The name was common for a lapdog with long, rough hair, and giving a dog so much importance is part of the mock-heroic joke.
+
+N: 25
+U: 3
+L: p2-03-08
+T: Kingsley Amis, novels
+Q: Who wrote the novel *You Can't Do Both*?
+a) John Fowles
+b) Doris Lessing
+c) Kingsley Amis
+d) Iris Murdoch
+ANS: c
+EXP: This late novel (1994) by Kingsley Amis draws on his own youth and his quarrel with his father. He is far better known for *Lucky Jim* (1954), and the plain, joking title sounds much more like him than like the other three.
+
+N: 26
+U: 3
+L: p2-03-11
+T: Roth, Nathan Zuckerman
+Q: In whose fiction does the character Nathan Zuckerman appear?
+a) Norman Mailer
+b) Saul Bellow
+c) Philip Roth
+d) Bernard Malamud
+ANS: c
+EXP: Zuckerman is Roth's novelist hero and stand-in, seen in *The Ghost Writer* (1979) and later as the narrator of *American Pastoral*. Bellow and Malamud are the other big names of Jewish American fiction, and Bellow's best known heroes are Augie March and Herzog.
+
+N: 27
+U: 8
+L: p2-08-01
+T: Plato, Republic
+Q: Plato censured poetry because he believed that it
+a) eliminates the ego.
+b) promotes sensuality.
+c) distorts reality.
+d) cripples the imagination.
+ANS: c
+EXP: For Plato the real thing is the Idea, the object is a copy of it, and the poem is a copy of that copy, so poetry is two steps away from truth. Option b has some sense, since he also says poetry feeds the passions, but the main charge in Book 10 of the *Republic* is false imitation.
+
+N: 28
+U: 2
+L: p2-02-10
+T: Tennyson, Tithonus
+Q: Which of these poems by Tennyson is a dramatic monologue?
+a) *In Memoriam*
+b) "The Charge of the Light Brigade"
+c) "Crossing the Bar"
+d) "Tithonus"
+ANS: d
+EXP: In "Tithonus" the speaker is a figure from Greek myth, given endless life but not endless youth, who talks to the goddess of dawn. A named speaker with a silent listener makes a dramatic monologue, as in "Ulysses". In "Crossing the Bar" the "I" is the poet himself.
+
+N: 29
+U: 1
+L: p2-01-07
+T: Ford (John), 'Tis Pity She's a Whore
+Q: In which of these texts does the character Giovanni appear?
+a) John Cleland's *Fanny Hill: Memoirs of a Woman of Pleasure*
+b) John Ford's *'Tis Pity She's a Whore*
+c) John Braine's *Room at the Top*
+d) John Evelyn's *Diary*
+ANS: b
+EXP: In Ford's tragedy, printed in 1633, Giovanni loves his own sister Annabella and at the end comes in with her heart on his dagger. The Italian name suits a play set in Parma. The hero of *Room at the Top* is Joe Lampton.
+
+N: 30
+U: 2
+L: p2-02-08
+T: Wordsworth, Tintern Abbey
+Q: Which poem contains the phrase "the still, sad music of humanity"?
+a) "Ode: Intimations of Immortality from Recollections of Early Childhood"
+b) "Michael: A Pastoral Poem"
+c) "The Solitary Reaper"
+d) "Tintern Abbey"
+ANS: d
+EXP: In "Tintern Abbey" (1798) Wordsworth says that he has lost the wild joy of his youth in nature, but in its place he can now hear this music in it. "The Solitary Reaper" tempts because it is also about sad music, but that is a girl's song in a field.
+
+N: 31
+U: 3
+L: p2-03-07
+T: Joyce, Ulysses
+Q: Molly Bloom is a character in which work by James Joyce?
+a) *A Portrait of the Artist as a Young Man*
+b) *Dubliners*
+c) *Ulysses*
+d) *Exiles*
+ANS: c
+EXP: Molly is the singer wife of Leopold Bloom, and her long, almost unpunctuated inner monologue closes *Ulysses* (1922) with the word "Yes". In the plan borrowed from Homer she is Penelope.
+
+N: 32
+U: 8
+L: p2-08-07
+T: T. S. Eliot, Hamlet and His Problems
+Q: In which essay does Eliot use the term "objective correlative"?
+a) "The Metaphysical Poets"
+b) "Hamlet"
+c) "Tradition and the Individual Talent"
+d) "Dante"
+ANS: b
+EXP: In the essay on *Hamlet* (1919) Eliot says emotion in art needs a set of objects, a situation or a chain of events that will call it up, and he finds that the play lacks one. "The Metaphysical Poets" is the home of his other famous term, "dissociation of sensibility".
+
+N: 33
+U: 2
+L: p2-02-12
+T: Heaney, Nobel Prize
+Q: In which year did Seamus Heaney win the Nobel Prize in Literature?
+a) 1995
+b) 1996
+c) 1997
+d) 1998
+ANS: a
+EXP: Heaney won in 1995, and the next three winners were Wislawa Szymborska, Dario Fo and José Saramago. His Nobel lecture is called "Crediting Poetry".
+
+N: 34
+U: 2
+L: p2-02-09
+T: Shelley, An Address to the Irish People
+Q: Who wrote the pamphlet *An Address to the Irish People*, on the condition of Ireland?
+a) W. B. Yeats
+b) P. B. Shelley
+c) Jonathan Swift
+d) G. B. Shaw
+ANS: b
+EXP: Shelley, aged nineteen, printed it in Dublin in 1812 and gave out copies himself, asking for Catholic emancipation and peaceful reform. Swift is the natural guess, but his Irish pamphlets are the *Drapier's Letters* and "A Modest Proposal".
+
+N: 35
+U: 3
+L: p2-03-06
+T: English novels, chronology
+Q: Which list of novels is in the correct order of time?
+a) *Kim*, *A Passage to India*, *Sons and Lovers*, *Brave New World*
+b) *Sons and Lovers*, *A Passage to India*, *Kim*, *Brave New World*
+c) *Kim*, *Sons and Lovers*, *A Passage to India*, *Brave New World*
+d) *Brave New World*, *Kim*, *Sons and Lovers*, *A Passage to India*
+ANS: c
+EXP: *Kim* (1901), *Sons and Lovers* (1913), *A Passage to India* (1924), *Brave New World* (1932). *Kim* must come first, which leaves a and c, and then Lawrence's novel from before the First World War comes ahead of Forster's from after it.
+
+N: 36
+U: 2
+L: p2-02-06
+T: Swift, Verses on the Death of Dr. Swift
+Q: Who wrote "Verses on the Death of Dr. Swift"?
+a) Alexander Pope
+b) Samuel Johnson
+c) John Gay
+d) Jonathan Swift
+ANS: d
+EXP: Swift wrote the poem about himself in the 1730s, years before he died in 1745. He imagines how his friends will take the news, shrug and go on playing cards. The title is the trap, because it sounds like an elegy by someone else.
+
+N: 37
+U: 1
+L: p2-01-09
+T: Shaw, Widowers' Houses
+Q: Who wrote *Widowers' Houses*?
+a) Oscar Wilde
+b) T. S. Eliot
+c) John Galsworthy
+d) G. B. Shaw
+ANS: d
+EXP: This attack on slum landlords was Shaw's first play to be staged, in 1892. He later printed it among his *Plays Unpleasant* with *The Philanderer* and *Mrs Warren's Profession*. Galsworthy also wrote social problem plays, but later, from 1906.
+
+N: 38
+U: 9
+L: p2-09-05
+T: Raymond Williams, base and superstructure
+Q: Which Marxist critic looked again at the old problem of "base and superstructure" in relation to literature?
+a) Edmund Wilson
+b) Raymond Williams
+c) Lucien Goldmann
+d) Walter Benjamin
+ANS: b
+EXP: Williams's essay "Base and Superstructure in Marxist Cultural Theory" (1973) says the base is a living process and not a fixed thing, and brings in dominant, residual and emergent cultures. Goldmann's key idea is the "world vision" of a social group, in *The Hidden God*.
+
+N: 39
+U: 9
+L: p2-08-08
+T: Bakhtin, heteroglossia
+Q: What does "heteroglossia" refer to?
+a) the multiple readings of a text.
+b) the juxtaposition of multiple voices in a text.
+c) the comments on the margins of a text.
+d) the gloss or commentary relating to a text.
+ANS: b
+EXP: The word joins the Greek for "other" and "tongue". Bakhtin uses it for the many social languages, such as those of class, job and region, that meet in the novel. Options c and d play on "gloss" in the sense of a note, which is a different meaning.
+
+N: 40
+U: 3
+L: p2-03-09
+T: Drabble, novels
+Q: Margaret Drabble is the author of
+a) *The Memoirs of a Survivor*
+b) *The Witch of Exmoor*
+c) *The Service of Clouds*
+d) *Godless in Eden*
+ANS: b
+EXP: Drabble's novel (1996) is a satire on a well-off English family and a mother who shuts herself away by the sea. *The Memoirs of a Survivor* is by Doris Lessing, *The Service of Clouds* by Susan Hill and *Godless in Eden* by Fay Weldon.
+
+N: 41
+U: 2
+L: p2-02-06
+T: Dryden, Mac Flecknoe
+Q: Which literary rival does Dryden attack in *Mac Flecknoe*?
+a) Richard Flecknoe
+b) Thomas Shadwell
+c) John Wilmot
+d) Matthew Prior
+ANS: b
+EXP: Shadwell, called "Sh----" in the poem, is crowned the new king of dullness. Flecknoe is the tempting choice, but he was a minor poet already dead, and he only serves as the old king who hands over the crown.
+
+N: 42
+U: 2
+L: p2-02-06
+T: Satire, eighteenth century
+Q: For what did eighteenth-century writers often use satire?
+a) attacking human vices and follies.
+b) inciting the reading public.
+c) glorifying the culture of the upper classes.
+d) pleasing their women readers.
+ANS: a
+EXP: Pope, Swift and Johnson said that satire should correct people by making vice and folly look ridiculous. It did not glorify the upper classes, since *The Rape of the Lock* and *Gulliver's Travels* laugh at them.
+
+N: 43
+U: 2
+L: p2-02-09
+T: Byron, The Vision of Judgment
+Q: Against whom is Byron's satire "The Vision of Judgment" directed?
+a) Charles Lamb
+b) John Keats
+c) Henry Hallam
+d) Robert Southey
+ANS: d
+EXP: Southey, the Poet Laureate, had published *A Vision of Judgement* (1821), in which King George III is welcomed into heaven, and its preface attacked a "Satanic school" of poets. Byron answered in 1822 with a parody under almost the same title.
+
+N: 44
+U: 4
+L: p2-04-03
+T: Paine, The Rights of Man
+Q: In which year was Tom Paine's *The Rights of Man* published?
+a) 1790
+b) 1791
+c) 1792
+d) 1793
+ANS: b
+EXP: The first part came out in 1791 as a reply to Burke's *Reflections on the Revolution in France* (1790). The second part followed in 1792, so option c is the trap, but the book is dated by its first part.
+
+N: 45
+U: 2
+L: p2-02-04
+T: Marvell, An Horatian Ode
+Q: In which year did Andrew Marvell write "An Horatian Ode upon Cromwell's Return from Ireland"?
+a) 1647
+b) 1649
+c) 1650
+d) 1648
+ANS: c
+EXP: Cromwell came back from his Irish campaign in May 1650 and left for Scotland that July, and the poem fits between the two. The date 1649 is the year of Charles I's execution, which the poem describes with respect.
+
+N: 46
+U: 2
+L: p2-02-08
+T: Coleridge, The Ancient Mariner
+Q: What is "The Rime of the Ancient Mariner" about?
+a) a perilous adventure in the sea
+b) the accidental killing of an octopus
+c) the curse of a sea god
+d) the guilt and expiation of the Ancient Mariner
+ANS: d
+EXP: The Mariner shoots an albatross for no reason, suffers for it, begins to be freed when he blesses the water snakes, and must go on telling his tale as a penance. The voyage in option a is only the outer story. The bird was neither an octopus nor killed by accident.
+
+N: 47
+U: 2
+L: p2-02-04
+T: Herrick, To Daffodils
+Q: Who wrote the poem "To Daffodils"?
+a) Robert Herrick
+b) William Wordsworth
+c) John Keats
+d) P. B. Shelley
+ANS: a
+EXP: Herrick's poem, "Fair daffodils, we weep to see / You haste away so soon", is in *Hesperides* (1648) and uses the flowers to speak of our short life. Wordsworth's daffodil poem is "I Wandered Lonely as a Cloud", and there the flowers bring joy.
+
+N: 48
+U: 3
+L: p2-03-08
+T: Farrell, The Siege of Krishnapur
+Q: Which novel reconstructs the historical events of the Indian Mutiny?
+a) *The Jewel in the Crown*
+b) *The Siege of Krishnapur*
+c) *The Day of the Scorpion*
+d) *The Towers of Silence*
+ANS: b
+EXP: J. G. Farrell's novel, which won the Booker Prize in 1973, shows a British station under siege in 1857 and draws on accounts of Lucknow. The other three belong to Paul Scott's *Raj Quartet*, set in the last years of British rule in the 1940s.
+
+N: 49
+U: 2
+L: p2-02-10
+T: Henley, England, My England
+Q: Who wrote the poem "England, My England"?
+a) W. E. Henley
+b) A. E. Housman
+c) R. L. Stevenson
+d) Rudyard Kipling
+ANS: a
+EXP: Henley's patriotic poem asks, "What have I done for you, / England, my England?" He is better known for "Invictus". Kipling fits the mood but not the line, and D. H. Lawrence later took the phrase as the title of a short story.
+
+N: 50
+U: 2
+L: p2-02-09
+T: Shelley, The Necessity of Atheism
+Q: Shelley was expelled from Oxford for publishing
+a) *The Revolt of Islam*
+b) *The Necessity of Atheism*
+c) *The Triumph of Life*
+d) *The Masque of Anarchy*
+ANS: b
+EXP: Shelley and his friend Thomas Jefferson Hogg brought out the pamphlet in 1811, would not answer questions about it, and were both sent down. The other three are poems from later years, and *The Triumph of Life* was left unfinished when he drowned in 1822.

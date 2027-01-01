@@ -1,0 +1,157 @@
+# id: pr-p1-01-03
+# title: Practice: How learning happens and what affects teaching
+# paper: 1
+# lesson: p1-01-03
+
+N: 1
+U: 1
+T: Negative reinforcement
+Q: A teacher tells the class, "Those who hand in a neat draft today need not write the Friday test." More pupils now hand in neat drafts. The teacher has used
+a) positive reinforcement
+b) punishment
+c) extinction
+d) negative reinforcement
+ANS: d
+EXP: The wanted behaviour grows, so it is reinforcement, and it grows because something unpleasant, the test, is taken away, so it is negative. Option a is tempting because it feels like a reward, but nothing has been given.
+
+N: 2
+U: 1
+T: Thinkers and key terms
+Q: Match List I (thinker) with List II (term).
+|! List I | List II |
+| A. Kohler | I. Spiral curriculum |
+| B. Bruner | II. Advance organiser |
+| C. Ausubel | III. Insight |
+| D. Bandura | IV. Self-efficacy |
+a) A-III, B-I, C-II, D-IV
+b) A-III, B-II, C-I, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-I, C-III, D-IV
+ANS: a
+EXP: Kohler's chimpanzee showed insight, and Bandura's word for belief in one's own power is self-efficacy. That leaves the usual confusion between Bruner and Ausubel: the curriculum that returns to an idea is Bruner's, the general idea given beforehand is Ausubel's. Option b swaps those two.
+
+N: 3
+U: 1
+T: Bandura, observational learning
+Q: Arrange the processes of observational learning, as given by Bandura, in order.
+A. Motivation
+B. Retention
+C. Attention
+D. Reproduction
+a) A, C, B, D
+b) C, D, B, A
+c) C, B, D, A
+d) B, C, D, A
+ANS: c
+EXP: One must notice the model, keep it in mind, be able to copy it, and have a reason to do so. Option a puts motivation first, as in everyday talk, but in Bandura's list it comes last: it decides whether the learnt act is shown.
+
+N: 4
+U: 1
+T: Schedules of reinforcement
+Q: Under which schedule of reinforcement is a behaviour hardest to extinguish?
+a) Continuous reinforcement
+b) Variable ratio
+c) Fixed interval
+d) Fixed ratio
+ANS: b
+EXP: When the reward comes after an unpredictable number of responses, as in a lottery, the learner keeps trying because the next try may pay. Continuous reinforcement is the quickest way to teach a new act, but the act fades soon when the reward stops.
+
+N: 5
+U: 1
+T: Gagne, types of learning
+Q: Arrange these of Gagne's types of learning from the simplest to the most complex.
+A. Concept learning
+B. Chaining
+C. Problem solving
+D. Multiple discrimination
+E. Rule learning
+a) B, A, D, E, C
+b) D, B, A, E, C
+c) B, D, E, A, C
+d) B, D, A, E, C
+ANS: d
+EXP: One must tell things apart (discrimination) before grouping them (concept), and have concepts before joining them in a rule; problem solving uses rules. Option a puts the concept before the discrimination it rests on.
+
+N: 6
+U: 1
+T: Classical and operant conditioning
+Q: Which of these show classical rather than operant conditioning?
+A. A pupil's heart beats faster at the sight of the examination hall.
+B. A pupil answers more often after being praised for answers.
+C. A song heard during a happy trip makes the hearer cheerful years later.
+D. A pupil comes on time to avoid a fine.
+a) A and C only
+b) A and B only
+c) B and D only
+d) A, C and D only
+ANS: a
+EXP: In classical conditioning a signal draws out an involuntary response: the fast heartbeat and the sudden cheer. B and D are voluntary acts kept up by what follows them, so they are operant. In D the act grows because an unpleasant result is avoided.
+
+N: 7
+U: 1
+T: Kounin, classroom management
+Q: In Jacob Kounin's study of classroom management, "withitness" refers to the teacher's ability to
+a) keep up with the newest teaching technology
+b) move from one activity to the next without delay
+c) show awareness of what is happening in every part of the room
+d) share the interests and language of the pupils
+ANS: c
+EXP: A teacher with withitness seems to have eyes at the back of the head, so trouble is stopped early and with the right pupil. Option b describes smoothness and momentum, which are other terms of Kounin. Option d plays on the modern sense of being "with it".
+
+N: 8
+U: 1
+T: Advance organiser
+Q: Assertion (A): Before a lesson on the epic simile, a teacher gives a short general idea of what all comparisons do. This is an advance organiser.
+Reason (R): Ausubel held that new matter is best learnt when it can be attached to a broader idea already present in the mind.
+a) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+b) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: b
+EXP: An advance organiser is given first and is more general than the matter to come, as here. The reason states why Ausubel wanted it: the wider idea gives the new one a place to settle. The "because" link holds, so option a is wrong.
+
+N: 9
+U: 1
+T: Borich, helping behaviours
+Q: Which set contains only helping behaviours in Gary Borich's account of effective teaching?
+a) Lesson clarity, probing, structuring
+b) Structuring, questioning, probing
+c) Questioning, instructional variety, teacher affect
+d) Using student ideas, task orientation, probing
+ANS: b
+EXP: The helping behaviours are using student ideas, structuring, questioning, probing and teacher affect. Each of the other sets hides one key behaviour: lesson clarity in a, instructional variety in c and task orientation in d. Look for the one intruder in each set.
+
+N: 10
+U: 1
+T: Learning techniques
+Q: Read the two statements.
+Statement I: Distributed practice means spreading study over several sessions instead of doing it all at once.
+Statement II: Interleaved practice means finishing all problems of one kind before starting the next kind.
+a) Statement I is correct but Statement II is incorrect
+b) Statement I is incorrect but Statement II is correct
+c) Both Statement I and Statement II are correct
+d) Both Statement I and Statement II are incorrect
+ANS: a
+EXP: Distributed practice is the opposite of cramming, so Statement I is right. Statement II describes blocked practice; interleaving mixes the kinds of problem, so that the learner must also decide which method fits.
+
+N: 11
+U: 1
+T: Pygmalion effect
+Q: Teachers were told that some pupils, in fact chosen by chance, would soon make great progress, and later several of these pupils did better. The factor of effective teaching that this study brings out is
+a) the instructional facilities of the school
+b) the socio-economic background of the learner
+c) the expectations of the teacher
+d) the difficulty level of the material
+ANS: c
+EXP: This is the study of Rosenthal and Jacobson (1968), known as the Pygmalion effect: what teachers expect changes how they treat pupils, and that changes results. The pupils were chosen by chance, so background and facilities cannot explain the gain.
+
+N: 12
+U: 1
+T: Laws of learning, Thorndike
+Q: A teacher opens a lesson with a puzzle so that the class wants to know the answer before the content is presented. Which law of Thorndike does this use most directly?
+a) Law of exercise
+b) Law of effect
+c) Law of use
+d) Law of readiness
+ANS: d
+EXP: The opening prepares the class to learn, which is readiness. The law of effect is about the satisfaction that follows a response, and the law of exercise, of which the law of use is a part, is about repetition.

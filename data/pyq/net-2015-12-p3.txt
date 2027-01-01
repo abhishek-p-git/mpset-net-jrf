@@ -1,0 +1,926 @@
+# id: net-2015-12-p3
+# title: UGC NET English, December 2015, Paper 3
+# exam: UGC NET
+# cycle: December 2015
+# short: Dec 2015 P3
+# paper: 2
+# held: 27 December 2015
+# sort: 2015.12
+# key: EnglishFolio's own answers, worked out from sources it cites; the page says no public copy of CBSE's key for this session survives
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2015-paper-3/
+# complete: no, 71 of 75; questions 72-75 left out because the page text we could read stops at question 71
+
+N: 1
+U: 1
+L: p2-01-06
+T: Shakespeare, Bowdler edition
+Q: Thomas and Henrietta Bowdler's edition of Shakespeare gave us the word "bowdlerize". What does it mean?
+a) To cut out indelicate language
+b) To modernise old vocabulary
+c) To put in bawdy songs
+d) To expand the female characters
+ANS: a
+EXP: *The Family Shakespeare* (1807, enlarged 1818) left out whatever could not be read aloud in a family. Option c is the exact opposite. The word is now used for any prudish cutting of a book.
+
+N: 2
+U: 8
+L: p2-08-04
+T: Pope, An Essay on Criticism
+Q: Complete Pope's lines:
+"First follow ___ and your judgement frame
+By her just ___, which is still the same."
+a) wit, law
+b) reason, rule
+c) nature, standard
+d) sense, criterion
+ANS: c
+EXP: The couplet gives the central rule of the *Essay on Criticism* (1711): Nature, meaning the order of things that never changes, is the measure of art. "Her" in the second line needs a word that is personified as a woman, and that is Nature.
+
+N: 3
+U: 5
+L: p2-05-10
+T: West, General Service List
+Q: Who carried out the preparation of a vocabulary list for English language teaching?
+a) Otto Jespersen
+b) Noam Chomsky
+c) N. S. Prabhu
+d) Michael West
+ANS: d
+EXP: West, who had taught in Bengal, produced *A General Service List of English Words* (1953), about two thousand words chosen mainly for frequency and usefulness. Jespersen wrote grammars, Chomsky's subject is syntax, and Prabhu is known for task-based teaching in the Bangalore Project.
+
+N: 4
+U: 9
+L: p2-09-08
+T: Hardt and Negri, Empire
+Q: Hardt and Negri prefer the word "Empire" to imperialism. What is their reason?
+a) There is only one empire, so "Empire" takes a capital E
+b) There may be many empires, but only one is clearly visible and working
+c) Today's empire has no location or centre that can be identified, so it must be marked as "Empire" with a capital E
+d) The culturally dominant global empire is the only one that matters
+ANS: c
+EXP: In *Empire* (2000) they argue that the old imperialism spread out from a nation state, while today's power is a network with no centre and no fixed borders. Options a and d still imagine one dominant power with a seat, which is what they deny.
+
+N: 5
+U: 8
+L: p2-08-07
+T: T. S. Eliot, on Shelley
+Q: Which critic saw signs "of adolescence" in Shelley's lyrics?
+a) F. R. Leavis
+b) T. S. Eliot
+c) Cleanth Brooks
+d) I. A. Richards
+ANS: b
+EXP: Eliot says in *The Use of Poetry and the Use of Criticism* (1933) that Shelley's ideas seem to him ideas of adolescence. Leavis also wrote against Shelley, in *Revaluation*, but his charge is a weak grasp upon the actual.
+
+N: 6
+U: 8
+L: p2-08-08
+T: New Criticism, journals
+Q: Two of these journals came to be closely linked with New Criticism. Which two?
+a. *Partisan Review*
+b. *Southern Review*
+c. *Kenyon Review*
+d. *Hudson Review*
+a) (a) and (b)
+b) (a) and (d)
+c) (b) and (c)
+d) (c) and (d)
+ANS: c
+EXP: Cleanth Brooks and Robert Penn Warren edited the *Southern Review* from 1935, and John Crowe Ransom founded the *Kenyon Review* in 1939. *Partisan Review* belonged to the left-wing New York intellectuals, so any option with (a) is out.
+
+N: 7
+U: 4
+L: p2-04-01
+T: Prose works, Renaissance
+Q: Match the authors with their works.
+| a. Robert Burton | i. *Urn Burial* |
+| b. Richard Hooker | ii. *The Unfortunate Traveller* |
+| c. Thomas Browne | iii. *The Anatomy of Melancholy* |
+| d. Thomas Nashe | iv. *Of the Laws of Ecclesiastical Politie* |
+a) (iii) (i) (ii) (iv)
+b) (iv) (ii) (i) (iii)
+c) (iii) (iv) (i) (ii)
+d) (i) (iii) (iv) (ii)
+ANS: c
+EXP: Burton wrote the *Anatomy* (1621), Hooker the defence of the Anglican church, Browne *Urn Burial* (1658), and Nashe the picaresque tale of Jack Wilton (1594). Burton with (iii) leaves a and c, and Hooker with (iv) settles it.
+
+N: 8
+U: 1
+L: p2-01-07
+T: Webster, The White Devil
+Q: Who speaks these lines in *The White Devil*?
+"Glories, like glow-worms, afar off shine bright,
+But look'd to near, have neither heat nor light."
+a) Vittoria
+b) Lodovico
+c) Flamineo
+d) Cornelia
+ANS: c
+EXP: Flamineo, Vittoria's cynical brother and go-between, is the play's voice on the emptiness of court life. Webster liked the couplet so much that he used it again in *The Duchess of Malfi*, where Bosola says it.
+
+N: 9
+U: 2
+L: p2-02-12
+T: Larkin, MCMXIV
+Q: Which Larkin poem opens with "long uneven lines" of men waiting to enlist for the war and ends with "Never such innocence again"?
+a) "Mr. Bleaney"
+b) "MCMXIV"
+c) "Ambulances"
+d) "Sad Steps"
+ANS: b
+EXP: The title is 1914 in Roman numerals, as it would be carved on a war memorial. The poem is in *The Whitsun Weddings* (1964) and looks at the recruits with the knowledge of what was coming to them.
+
+N: 10
+U: 3
+L: p2-03-15
+T: Kafka, Metamorphosis
+Q: In Kafka's *Metamorphosis*, what is hardest for Gregor Samsa after his transformation?
+a) To look at himself in the mirror
+b) To remember what happened the day before
+c) To communicate with anyone
+d) To brush his teeth
+ANS: c
+EXP: Gregor still understands his family, but his own voice comes out as an animal noise, so they believe that he understands nothing. That loss of speech drives his isolation, and the story is usually read as a picture of alienation.
+
+N: 11
+U: 3
+L: p2-03-15
+T: Turgenev, Fathers and Sons
+Q: Which of these characters is a nihilist?
+a) Pechorin in *A Hero of Our Times*
+b) Bazarov in *Fathers and Sons*
+c) Levin in *Anna Karenina*
+d) Oblomov in *Oblomov*
+ANS: b
+EXP: Turgenev's Bazarov (1862), a medical student who accepts nothing on authority, made the word "nihilist" famous. Pechorin and Oblomov are "superfluous men", bored or idle, and Levin is Tolstoy's seeker after faith.
+
+N: 12
+U: 3
+L: p2-03-15
+T: Pushkin, Eugene Onegin
+Q: Which nineteenth-century Russian work first created the type of the Superfluous Man?
+a) *The Diary of a Superfluous Man*
+b) *A Hero of Our Own Times*
+c) *Eugene Onegin*
+d) *Dead Souls*
+ANS: c
+EXP: Onegin, in Pushkin's novel in verse, is the gifted, bored gentleman who finds no use for himself, and Lermontov's Pechorin follows him. Option a is the trap: Turgenev's story of 1850 gave the type its name, but the type was already there.
+
+N: 13
+U: 2
+L: p2-02-15
+T: Gilgamesh
+Q: What is *Gilgamesh*?
+a. A Babylonian epic poem
+b. A series of gnomic verses
+c. A classical play
+d. The story of a harsh ruler
+a) (a) and (b)
+b) (c)
+c) (a) and (d)
+d) (b)
+ANS: c
+EXP: The epic from ancient Mesopotamia opens with Gilgamesh, king of Uruk, oppressing his people until the gods make Enkidu to match him. It goes on to his friendship with Enkidu and his failed search for immortality, and it includes a story of a great flood.
+
+N: 14
+U: 5
+L: p2-05-07
+T: Dictionaries, Webster
+Q: Who compiled the *American Dictionary of the English Language*, and when was it published?
+a) Merriam Webster, 1903
+b) H. L. Mencken, 1930
+c) Noah Webster, 1828
+d) Benjamin Franklin, 1768
+ANS: c
+EXP: Noah Webster's dictionary fixed American spellings such as "color" and "center". Merriam-Webster is a company, named after the Merriam brothers who bought the rights after his death, and Mencken wrote *The American Language* (1919).
+
+N: 15
+U: 3
+L: p2-03-13
+T: Ghosh, The Hungry Tide
+Q: Which Amitav Ghosh novel is built around refugees occupying an island in the Sundarbans?
+a) *Sea of Poppies*
+b) *The Hungry Tide*
+c) *River of Smoke*
+d) *The Glass Palace*
+ANS: b
+EXP: *The Hungry Tide* (2004) brings in the Morichjhapi events of 1979, when refugees were driven off the island by force. *Sea of Poppies* and *River of Smoke* belong to the Ibis trilogy on the opium trade, and *The Glass Palace* is set largely in Burma.
+
+N: 16
+U: 2
+L: p2-02-10
+T: Browning, The Pied Piper of Hamelin
+Q: Which work did Robert Browning call "A Child's Story"?
+a) "Bells and Pomegranates"
+b) "Pauline"
+c) "Fifine at the Fair"
+d) "The Pied Piper of Hamelin"
+ANS: d
+EXP: Browning wrote it for Willie Macready, the young son of the actor William Macready, and it came out in *Dramatic Lyrics* (1842). That volume was one of the series called *Bells and Pomegranates*, which makes option a tempting, but the phrase is the subtitle of this poem.
+
+N: 17
+U: 8
+L: p2-08-08
+T: Brooks, life
+Q: Which New Critic was cultural attaché at the American Embassy in London from 1964 to 1966?
+a) John Crowe Ransom
+b) Cleanth Brooks
+c) Allen Tate
+d) Robert Penn Warren
+ANS: b
+EXP: Brooks, the author of *The Well Wrought Urn*, held the post during his years as a professor at Yale. Warren is easy to confuse with him because the two wrote *Understanding Poetry* together.
+
+N: 18
+U: 3
+L: p2-03-10
+T: Twain, The Gilded Age
+Q: Which American writer is credited with the phrase "The Gilded Age"?
+a) F. Scott Fitzgerald
+b) Mark Twain
+c) William Dean Howells
+d) Theodore Dreiser
+ANS: b
+EXP: *The Gilded Age* (1873), which Twain wrote with Charles Dudley Warner, satirises greed and corruption after the Civil War; gilding is a thin gold layer over something cheap. Fitzgerald is the trap, since his label is the "Jazz Age" of the 1920s.
+
+N: 19
+U: 4
+L: p2-04-03
+T: Gibbon, Decline and Fall
+Q: Gibbon's *Decline and Fall of the Roman Empire* came out between 1776 and 1788. What is notable about these two dates?
+a) They marked the end of the Napoleonic wars and the rise of feudalism
+b) They marked the American Revolution and the French Revolution
+c) They covered the fall of the peasantry and the rise of bureaucracy in England
+d) They suggest the period of Queen Anne's reign
+ANS: b
+EXP: 1776 is the year of the American Declaration of Independence, and 1788 is the eve of the French Revolution of 1789. So a history of a falling empire appeared while the old order was shaking. Queen Anne died in 1714 and Napoleon fell in 1815, which removes a and d.
+
+N: 20
+U: 2
+L: p2-02-11
+T: Yeats, Leda and the Swan
+Q: Complete these lines from Yeats's "Leda and the Swan":
+"Being so caught up,
+So mastered by the brute ___ of the air,
+...
+Before the ___ beak could let her drop?"
+a) beast, shiny
+b) force, animal
+c) blood, indifferent
+d) thrust, irate
+ANS: c
+EXP: The god's power is pure animal force ("brute blood"), and he cares nothing for Leda once it is over ("indifferent beak"). The closing question asks whether she took on his knowledge with his power before he dropped her.
+
+N: 21
+U: 9
+L: p2-09-02
+T: Critical terms
+Q: Match the terms with their descriptions.
+| a. Ambiguity | i. A term coined by Julia Kristeva for texts made of a "tissue of citations" |
+| b. Aporia | ii. A term used by Bakhtin for the variety of languages and voices within a novel |
+| c. Intertextuality | iii. A contradiction inside a text that cannot be resolved, associated with deconstruction |
+| d. Heteroglossia | iv. A term made famous by William Empson for a text open to more than one interpretation |
+a) (iv) (i) (ii) (iii)
+b) (ii) (iii) (iv) (i)
+c) (iv) (iii) (i) (ii)
+d) (iii) (iv) (i) (ii)
+ANS: c
+EXP: Empson's *Seven Types of Ambiguity* gives a-iv, and aporia, Greek for "no way through", is Derrida's sort of dead end, b-iii. Kristeva made the word "intertextuality" while writing on Bakhtin, and Bakhtin's own word is heteroglossia, so keep the last two apart.
+
+N: 22
+U: 3
+L: p2-03-02
+T: Mary Shelley, Frankenstein
+Q: Which nineteenth-century work has these lines from *Paradise Lost* as its epigraph?
+"Did I request thee, Maker, from my clay
+To mould me Man, did I solicit thee
+From darkness to promote me?"
+a) *Wuthering Heights*
+b) *Frankenstein*
+c) *Don Juan*
+d) *Jude the Obscure*
+ANS: b
+EXP: The speaker is Adam in Book X, complaining to God after the Fall. Mary Shelley put the lines on the title page in 1818 because her creature could say the same to Victor, and he later reads *Paradise Lost* himself.
+
+N: 23
+U: 10
+L: p2-10-02
+T: Research, digital texts
+Q: When a literary researcher chooses a digital text over its printed counterpart, what is the usual reason?
+a) To make it easier to consult an exhaustive bibliography
+b) To avoid the cost of buying books
+c) To look for specific words, phrases and lines
+d) To understand better the textual variants between the two media
+ANS: c
+EXP: The great gain of a digital text is that it can be searched, so a word or image can be traced through a whole work or author in seconds. Saving money may be a side benefit, but it is not a research reason.
+
+N: 24
+U: 2
+L: p2-02-06
+T: Butler (Samuel), Hudibras
+Q: Which statements about *Hudibras* are true?
+a. It is a novel by Matthew Prior.
+b. It is a satirical poem published in three parts.
+c. It was written by Samuel Butler.
+d. It discusses complex issues of justice, politics and religion.
+a) (c) and (d)
+b) (a) and (d)
+c) (b) and (c)
+d) (a) and (b)
+ANS: c
+EXP: Butler's mock-heroic poem (three parts, 1663 to 1678) laughs at the Puritans through the knight Hudibras and his squire Ralpho, in rough comic couplets now called hudibrastic. Statement (a) is plainly false. Statement (d) tempts, but the poem ridicules such debates and does not seriously discuss them.
+
+N: 25
+U: 8
+L: p2-08-07
+T: L. C. Knights, on Lady Macbeth
+Q: Fill in the blanks: the formalist critic ___ mocked the character-based criticism of ___ by asking "How Many Children Had Lady Macbeth?"
+a) F. R. Leavis, E. K. Chambers
+b) Cleanth Brooks, F. L. Lucas
+c) Monroe Beardsley, Kenneth Burke
+d) L. C. Knights, A. C. Bradley
+ANS: d
+EXP: Bradley's *Shakespearean Tragedy* (1904) treats characters almost as real people with lives outside the play. Knights's essay of 1933 uses an absurd question as its title to insist that a play is a dramatic poem made of words.
+
+N: 26
+U: 5
+L: p2-05-02
+T: Phonetics, diphthongs
+Q: Which pair of words does NOT have two different vowel glides?
+a) care, pure
+b) write, freight
+c) caught, court
+d) eight, ate
+ANS: d
+EXP: A vowel glide is a diphthong. "Care" /eə/ and "pure" /ʊə/ differ, and so do "write" /aɪ/ and "freight" /eɪ/, but "eight" and "ate" share the same glide /eɪ/. Check: in standard British English "caught" and "court" both have the pure vowel /ɔː/, with no glide at all, so option c fits the question as well, and the source page says so too.
+
+N: 27
+U: 7
+L: p2-07-01
+T: Arts and society
+Q: Read the assertion and the reason.
+Assertion (A): "Arts will often work obliquely, by myth or symbol."
+Reason (R): "It follows, if even only part of all this is true that the arts do have an important social function."
+Which is correct?
+a) The Reason is perfectly aligned with the Assertion
+b) The Assertion is unrelated to the Reason
+c) The Assertion hardly reflects the Reason
+d) The Reason contradicts the Assertion
+ANS: a
+EXP: R takes up A with the words "It follows", so the two are parts of one argument: the arts act on society, though in an indirect way, through myth and symbol. Linking words of this kind are the quickest clue in assertion and reason questions.
+
+N: 28
+U: 5
+L: p2-05-03
+T: Morphology, derivation
+Q: Which pair is NOT an example of a derivational morpheme at work?
+a) friend - friendship
+b) courage - courageous
+c) rely - reliable
+d) climate - climactic
+ANS: d
+EXP: "Climactic" is formed from "climax", not from "climate", whose adjective is "climatic". The other pairs add a derivational suffix (-ship, -ous, -able) to the word given, and the result is a new word of a different kind.
+
+N: 29
+U: 9
+L: p2-09-09
+T: Presentism
+Q: Which statement about presentism and its premises is INCORRECT?
+a) Hugh Grady is its main proponent
+b) Our knowledge of past works is conditioned by the ideologies of the present
+c) Presentism does not contextualise cultural production in the same way, or use the theorists, that New Historicism does
+d) Historicism itself necessarily produces an implicit allegory of the present
+ANS: c
+EXP: Presentism grew up in Shakespeare studies through Hugh Grady and Terence Hawkes. It shares much of its theory with New Historicism but says openly that we always read from our own time, so a statement that cuts the two fully apart goes too far. The source page warns that its evidence for this answer is thin.
+
+N: 30
+U: 8
+L: p2-08-04
+T: Johnson, on Lycidas
+Q: Which poem was Johnson criticising when he wrote "Where there is leisure for fiction, there is little grief"?
+a) P. B. Shelley's "Adonais"
+b) Philip Sidney's "Astrophel and Stella"
+c) Thomas Gray's "Elegy Written in a Country Churchyard"
+d) John Milton's "Lycidas"
+ANS: d
+EXP: In his "Life of Milton" Johnson says that real sorrow does not run after shepherds and nymphs, and he calls the pastoral form "easy, vulgar, and therefore disgusting". "Adonais" is ruled out by date, as it was written in 1821, and Johnson praised Gray's "Elegy".
+
+N: 31
+U: 3
+L: p2-03-15
+T: Mann, Death in Venice
+Q: In this story Aschenbach's forbidden obsession with a young boy is tied to death, disease and the breakdown of his art. Who wrote it?
+a) Goethe
+b) Mann
+c) Borges
+d) Proust
+ANS: b
+EXP: It is Thomas Mann's novella *Death in Venice* (1912): the disciplined writer Aschenbach stays on in a city with cholera because of the boy Tadzio. Critics often read it through Nietzsche's contrast of the Apollonian and the Dionysian.
+
+N: 32
+U: 3
+L: p2-03-06
+T: Conrad, Lord Jim
+Q: Which of these Joseph Conrad novels is set in the Malay world?
+a) *The Nigger of the Narcissus*
+b) *Lord Jim*
+c) *Nostromo*
+d) *Heart of Darkness*
+ANS: b
+EXP: After he deserts the *Patna*, Jim tries to win back his honour in Patusan, a remote settlement in the Malay Archipelago. *Nostromo* is set in an invented South American country, *Heart of Darkness* in the Congo, and the first novel on a ship sailing from Bombay to London.
+
+N: 33
+U: 3
+L: p2-03-14
+T: Farah, Maps
+Q: Whose story does Nuruddin Farah's *Maps* tell?
+a) Abida
+b) Abu
+c) Askar
+d) Andy
+ANS: c
+EXP: Askar is an orphan from the Ogaden, the land disputed between Somalia and Ethiopia, brought up by Misra, an Ethiopian woman. His divided loyalty stands for the question of what a nation is. *Maps* (1986) opens Farah's *Blood in the Sun* trilogy.
+
+N: 34
+U: 8
+L: p2-08-05
+T: Keats, letters
+Q: Complete Keats's axiom: "If Poetry ______ as naturally as the leaves to a tree, it ______ at all."
+a) does not come; had better not come
+b) comes not; might come not
+c) come not; had better not come
+d) come not; did not come
+ANS: c
+EXP: Keats wrote this to his publisher John Taylor in February 1818, as one of his axioms on poetry. Only options a and c have "had better not come", and c is nearer to his inverted wording. Check: the letter has "comes not as naturally", so no option gives both blanks exactly.
+
+N: 35
+U: 3
+L: p2-03-12
+T: Malgonkar, The Devil's Wind
+Q: Which Manohar Malgonkar novel deals with the rising of 1857 and the heir of Peshwa Baji Rao II?
+a) *A Distant Drum*
+b) *A Combat of Shadows*
+c) *A Bend in the Ganges*
+d) *The Devil's Wind*
+ANS: d
+EXP: *The Devil's Wind* (1972) lets Nana Saheb, the adopted heir whom the British refused a pension, tell his own story. *A Bend in the Ganges* is the tempting one, but it is about the freedom struggle and the Partition of 1947.
+
+N: 36
+U: 7
+L: p2-07-04
+T: Pinter, screenplays
+Q: Who wrote the screenplay for the film of John Fowles's *The French Lieutenant's Woman*?
+a) Harold Pinter
+b) Tom Stoppard
+c) David Mamet
+d) Caryl Phillips
+ANS: a
+EXP: For the film of 1981, directed by Karel Reisz, Pinter invented a modern love affair between the two actors who play Charles and Sarah. This double plot takes the place of the novel's self-conscious narrator and its alternative endings.
+
+N: 37
+U: 8
+L: p2-08-03
+T: Sidney, An Apology for Poetry
+Q: Sidney mocks English plays that mingle kings and clowns. What does he call such plays, and which Aristotelian unity do they break?
+a) Mongrel tragicomedy; unity of action
+b) Mixed tragedies; unity of action
+c) Multi-plot drama; unity of time
+d) Mingled yarn; unity of place
+ANS: a
+EXP: Sidney's phrase is "mongrel tragi-comedy", for plays that thrust in clowns by head and shoulders with neither decency nor discretion. Mixing two kinds of action breaks the unity of action. "Mingled yarn" is a phrase from Shakespeare's *All's Well That Ends Well*.
+
+N: 38
+U: 2
+L: p2-02-01
+T: Old English, The Dream of the Rood
+Q: What does "the Rood" mean in the title *The Dream of the Rood*?
+a) the Cross
+b) the Christian
+c) the Infidel
+d) the Cardinal
+ANS: a
+EXP: Old English *rod* means a pole or cross. In this dream vision, preserved in the Vercelli Book, the Cross itself speaks and tells how it bore Christ, who is shown as a young warrior. The word survives in "rood screen".
+
+N: 39
+U: 3
+L: p2-03-12
+T: Anantanarayanan, The Silver Pilgrimage
+Q: Which statement about M. Anantanarayanan's *The Silver Pilgrimage* (1961) is INCORRECT?
+a) It was modelled on well-known English picaresque novels
+b) It is his only work of fiction
+c) It tells the adventures of Jayasurya, a Sri Lankan prince of the sixteenth century
+d) It quotes Shakespeare, Donne, Rilke and classical Tamil poets
+ANS: a
+EXP: The book is a wandering tale of a prince sent on a pilgrimage to Kashi, and it is usually linked with the older Indian way of telling stories within a journey, not with English models. The source page warns that its evidence for this answer is thin.
+
+N: 40
+U: 8
+L: p2-08-08
+T: Frye, The Great Code
+Q: Which title does NOT belong with Frank Kermode's books?
+a) *The Sense of an Ending*
+b) *Not Entitled: A Memoir*
+c) *The Genesis of Secrecy*
+d) *The Great Code: The Bible and Literature*
+ANS: d
+EXP: *The Great Code* (1982) is by Northrop Frye, who takes the title from Blake's remark that the Bible is the "Great Code of Art". Kermode also wrote on the Bible, reading Mark's Gospel in *The Genesis of Secrecy*, and this makes the question tricky.
+
+N: 41
+U: 8
+L: p2-08-04
+T: Neoclassicism
+Q: Which statement about Neoclassicism is wrong?
+a) Castelvetro and Tasso greatly influenced Milton and Dryden
+b) Neoclassicism took its final form in the reign of Louis XIV (1638-1715)
+c) Boileau's *L'Art poétique* influenced Pope's *Essay on Criticism*
+d) Addison's *An Essay on Dramatic Poesy* dramatises the English dialogue with Neoclassicism
+ANS: d
+EXP: The essay is by Dryden (1668), who sets four speakers talking on a boat on the Thames; Addison wrote the *Spectator* papers. Check: option b also has a slip, since 1638 is the year of Louis XIV's birth and he reigned from 1643, and the source page accepts b as well.
+
+N: 42
+U: 2
+L: p2-02-14
+T: Ramanujan, Poems of Love and War
+Q: In *Poems of Love and War*, which ancient poetic tradition did A. K. Ramanujan try to bring back to life?
+a) Tamil
+b) Sanskrit
+c) Kannada
+d) Pali
+ANS: a
+EXP: The book (1985) translates classical Tamil poems of the Sangam age; "love" and "war" stand for the two classes *akam* (inner) and *puram* (outer). Kannada is tempting because *Speaking of Siva*, his other famous translation, is from Kannada vachanas.
+
+N: 43
+U: 4
+L: p2-04-07
+T: Emerson, Self-Reliance
+Q: Arrange these sentences in the order in which they come in Emerson's "Self-Reliance".
+a. "To be great is to be misunderstood."
+b. Pythagoras, Socrates, Jesus, Luther, Copernicus, Galileo and Newton were all misunderstood.
+c. "Is it so bad then to be misunderstood!"
+d. "It is a right fool's word."
+e. "Misunderstood!"
+a) a, e, d, c, b
+b) e, a, b, c, d
+c) c, d, a, b, e
+d) e, d, c, b, a
+ANS: d
+EXP: The passage starts from the exclamation, calls it a fool's word, asks if it is so bad, gives the list of great men and ends with the famous conclusion. An epigram such as (a) usually closes an argument, and only option d puts it last.
+
+N: 44
+U: 1
+L: p2-01-09
+T: Wilde, The Importance of Being Earnest
+Q: In a comic dialogue, speaker X proposes one thing after another for the evening (a theatre, the club, a music hall), and speaker Y turns down each of them until they settle on "Nothing!" Who are the speakers?
+a) Aston (X) to Mick (Y), *The Caretaker*
+b) Algernon (X) to Jack (Y), *The Importance of Being Earnest*
+c) Lucky (X) to Pozzo (Y), *Waiting for Godot*
+d) Man (X) to the Woman (Y), *The Waste Land*
+ANS: b
+EXP: In Act I Algernon asks what they shall do after dinner, and Jack finds fault with listening, talking and looking at things. Dinner, club and music hall point to idle gentlemen of the 1890s. Beckett's tramps also have nothing to do, but Lucky hardly speaks apart from one long speech.
+
+N: 45
+U: 1
+L: p2-01-06
+T: Shakespeare, The Winter's Tale
+Q: Which Greek play was a source for *The Winter's Tale*?
+a) *Iphigeneia at Aulis*
+b) *Alcestis*
+c) *Medea*
+d) *Iphigeneia at Tauris*
+ANS: b
+EXP: In Euripides's *Alcestis* a wife comes back from death, veiled and silent, to her husband, much as the statue of Hermione comes to life before Leontes. The main source of the plot is Robert Greene's prose romance *Pandosto*.
+
+N: 46
+U: 2
+L: p2-02-08
+T: Wordsworth, The Tables Turned
+Q: Which statement best sums up the speaker's position in this stanza by Wordsworth?
+"Sweet is the lore which Nature brings;
+Our meddling intellect
+Mis-shapes the beauteous forms of things:
+We murder to dissect."
+a) Nature is incomplete without a human witness
+b) Human efforts succeed only if they respect natural law
+c) Nature gives a pleasure higher than intrusive human inquiry
+d) Human flaws can be seen in the natural world as well
+ANS: c
+EXP: The stanza sets what nature gives ("sweet") against what the prying mind does ("meddling", "murder"). The poem, "The Tables Turned" (1798), tells a friend to quit his books. Option b sounds wise, but nothing in the lines speaks of law or success.
+
+N: 47
+U: 7
+L: p2-07-05
+T: Baudrillard, simulacra
+Q: Which statements about Baudrillard's simulacra are true?
+a. Postmodern societies are marked by simulacra.
+b. Simulacra are non-representations of reality.
+c. Simulacra produce a mediated world that passes for authentic.
+d. Baudrillard's interpreters, and not Baudrillard, coined "simulacra".
+a) (b), (c) and (d)
+b) (a) and (c)
+c) (c) and (d)
+d) (b) and (c)
+ANS: b
+EXP: Baudrillard says that signs no longer copy a reality but take its place, so a mediated hyperreality passes for the real, as in Disneyland. Statement (d) is false, since he uses the word himself in *Simulacra and Simulation* (1981); it is an old word that goes back to Latin. Removing (d) leaves b and d, and (a) is plainly true.
+
+N: 48
+U: 5
+L: p2-05-08
+T: Language acquisition, order of skills
+Q: What is the natural order in which language skills are acquired?
+a) Listening, Reading, Speaking, Writing
+b) Writing, Reading, Listening, Speaking
+c) Listening, Speaking, Reading, Writing
+d) Reading, Listening, Speaking, Writing
+ANS: c
+EXP: A child hears language for months before speaking, and learns to read and write only later through teaching. This order, LSRW, is the one followed by the Direct and Audio-lingual methods. Grammar Translation turns it round and starts from reading and writing.
+
+N: 49
+U: 2
+L: p2-02-15
+T: Walcott, poems
+Q: Which statement about Derek Walcott's poems is NOT true?
+a) "Goats and Monkeys" has an epigraph from *Othello*
+b) "The Sadhu of Couva" refers to Diwali, Hanuman and the Ramayana
+c) Walcott wrote a poem titled "Jean Rhys"
+d) "A Far Cry From Africa" shows divided loyalties during the Changuna Uprising
+ANS: d
+EXP: The poem does show divided loyalties, between Africa and "the English tongue I love", but its setting is the Mau Mau uprising of the Kikuyu in Kenya in the 1950s. Only the name of the uprising is wrong, which is a common way of building a false option.
+
+N: 50
+U: 1
+L: p2-01-04
+T: Shakespeare, theatre practice
+Q: In Shakespeare's time, who owned the rights to the script of a play?
+a) The playwright or playwrights
+b) The patron of the acting company
+c) The printer
+d) The acting company
+ANS: d
+EXP: A writer sold the play to the company for a fee, and after that it belonged to the company, which often held back from printing so that rivals could not use it. Shakespeare gained mainly because he was also a sharer in his company.
+
+N: 51
+U: 5
+L: p2-05-10
+T: Cohesion
+Q: Which sentence uses more than three cohesive devices?
+a) At that time a person could drive for miles without seeing a house.
+b) All of them could recite the poem yesterday.
+c) You can use a pencil, though not a pen, to write your name.
+d) As soon as Mohan entered the stadium the crowd cheered.
+ANS: x
+EXP: The source page treats this question as defective and does not score it, because no option clearly has more than three cohesive devices. For revision, Halliday and Hasan list five kinds: reference, substitution, ellipsis, conjunction and lexical cohesion. Here "them" in option b is reference and "though" in option c is conjunction.
+
+N: 52
+U: 6
+L: p2-06-01
+T: Orientalists, translations
+Q: Match the Indian texts with their translators.
+| a. *The Loves of Camarupa and Kamalata* | i. William Jones |
+| b. *Ramayana* | ii. Nathaniel Halhed |
+| c. *Upanishads* | iii. W. Franklin |
+| d. *Abhijnan Sakuntalam* | iv. T. H. Griffith |
+a) (iv) (iii) (ii) (i)
+b) (iii) (iv) (ii) (i)
+c) (ii) (iv) (iii) (i)
+d) (iv) (ii) (iii) (i)
+ANS: b
+EXP: Jones's *Sacontala* (1789) is the famous one, but it is (i) in every option and so gives no help. Griffith made the verse translation of the *Ramayana* in the 1870s, which leaves b and c. Halhed worked on the *Upanishads* from a Persian version, and that decides for b.
+
+N: 53
+U: 5
+L: p2-05-09
+T: Newbolt Report
+Q: Which statement about the Newbolt Report, *The Teaching of English in England*, is NOT true?
+a) It was commissioned in 1919
+b) It urged the teaching of the national literature
+c) It proposed the teaching of English Literature at university level
+d) It aimed to bring divided classes together after the war
+ANS: c
+EXP: The report came out in 1921 and is remembered for placing English at the centre of schooling, as a shared culture that could join the classes. English was already a university subject by then, so proposing it there was not the point. The source page warns that its evidence for this answer is thin.
+
+N: 54
+U: 1
+L: p2-01-07
+T: Revenge tragedy, The Revenger's Tragedy
+Q: Which revenge tragedy opens with its hero holding the skull of his poisoned fiancée and vowing vengeance?
+a) *The Spanish Tragedy*
+b) *The Revenger's Tragedy*
+c) *The Duchess of Malfi*
+d) *The Changeling*
+ANS: b
+EXP: Vindice carries the skull of Gloriana, whom the old Duke poisoned because she refused him, and later kills the Duke with that same skull. The play was long given to Cyril Tourneur and is now usually given to Thomas Middleton. *The Spanish Tragedy* opens with the Ghost of Andrea and Revenge.
+
+N: 55
+U: 3
+L: p2-03-04
+T: Trollope, Barchester Towers
+Q: What did Trollope attack through the figure of Mr Slope in *Barchester Towers*?
+a) Methodism
+b) Low Churchmen
+c) High Church doctrine
+d) Anglicanism
+ANS: b
+EXP: Obadiah Slope, chaplain to Bishop Proudie, is an evangelical who preaches against music and ceremony in the cathedral. The comedy of this novel of 1857 comes from his war with the High Church party of Archdeacon Grantly. Both parties are Anglican, so option d is too broad.
+
+P: (Passage summarised in our own words.) The writer describes a habit found in much literary criticism. A critic calls the symbols in a text "Lacanian symbols", or uses the same label for a character's self-doubt, and then claims to have read the text through Lacan. Other critics mention in passing Barthes's hermeneutic code, or Foucault's account of how sex is talked about. The writer does not accept any of this as theory at work. A label borrowed from a thinker does not mean that the text has been read from that thinker's point of view. The reading that results is no different from the one a traditional humanist critic would have offered.
+
+N: 56
+U: 9
+L: p2-09-02
+T: Theory and critical practice
+Q: What sort of critics is the writer of this passage objecting to?
+a) Those who try to force a parallel between recent approaches and traditional humanist criticism
+b) Those who use the names and terms of recent theories as decoration without using their methods
+c) Those who reduce the study of literature to a hunt for coded messages and symbols
+d) Those who stubbornly hold on to a traditional idea of criticism and refuse new developments
+ANS: b
+EXP: The complaint is that the vocabulary is new and the method is old. Option d is the trap, because the passage does mention traditional criticism, but the critics it attacks want to look up to date; they do not refuse theory.
+P: end
+
+N: 57
+U: 3
+L: p2-03-09
+T: Ackroyd, The Great Fire of London
+Q: Peter Ackroyd's first novel, *The Great Fire of London*, reworks which Dickens novel?
+a) *Great Expectations*
+b) *Little Dorrit*
+c) *Martin Chuzzlewit*
+d) *The Old Curiosity Shop*
+ANS: b
+EXP: In Ackroyd's novel (1982) a director is making a film of *Little Dorrit*, and another character believes that she is possessed by the spirit of Amy Dorrit. It is an early example of his interest in how London's past presses on its present.
+
+N: 58
+U: 1
+L: p2-01-09
+T: Ibsen, Hedda Gabler
+Q: Which Ibsen play deals with the dangers that await an emancipated woman in a society not ready to accept her?
+a) *A Doll's House*
+b) *An Enemy of the People*
+c) *Hedda Gabler*
+d) *Pillars of Society*
+ANS: c
+EXP: Hedda wants freedom but is afraid of scandal, and when Judge Brack gains power over her she shoots herself. *A Doll's House* is the tempting option, but it ends at the moment when Nora leaves, before we learn how the world receives her.
+
+N: 59
+U: 9
+L: p2-09-06
+T: Woolf, A Room of One's Own
+Q: A famous writer observed, "Yet it is the masculine values that prevail." Name the author and the text.
+a) Mary Wollstonecraft, *A Vindication of the Rights of Woman*
+b) Audre Lorde, *Age, Race, Class...*
+c) Virginia Woolf, *A Room of One's Own*
+d) Jean Rhys, *After Leaving Mr. Mackenzie*
+ANS: c
+EXP: Woolf says it in chapter 4 (1929): a book about war is called important, and one about the feelings of women in a drawing room is not. So even the judgement of novels is shaped by male values.
+
+N: 60
+U: 8
+L: p2-08-05
+T: Coleridge, imagination
+Q: Coleridge says that the secondary imagination "dissolves, diffuses, ___, in order to recreate". Which word fills the blank?
+a) disintegrates
+b) dissipates
+c) displaces
+d) dissociates
+ANS: b
+EXP: The phrase is in chapter 13 of *Biographia Literaria* (1817): "dissolves, diffuses, dissipates, in order to re-create". The secondary imagination is the poet's conscious power, while the primary is the basic act of perceiving. Fancy only rearranges fixed things.
+
+N: 61
+U: 6
+L: p2-06-05
+T: Indian novels in translation
+Q: From 1996 an Indian publisher brought out a series of modern Indian novels in English translation, which had reached eighty titles by 2003. Which publisher was it?
+a) Asia Publishing House
+b) Macmillan India
+c) Jaico
+d) Arnold Heinemann
+ANS: b
+EXP: Macmillan India's "Modern Indian Novels in Translation", edited by Mini Krishnan, brought regional-language fiction to readers of English. The dates help, since Asia Publishing House was active mainly in the decades just after Independence.
+
+N: 62
+U: 2
+L: p2-02-01
+T: Dunbar, Lament for the Makaris
+Q: Who is William Dunbar's *Lament for the Makaris* about?
+a) kings
+b) priests
+c) poets
+d) peasants
+ANS: c
+EXP: *Makar* is the Scots word for a poet, literally a maker, just as "poet" comes from the Greek for maker. Dunbar names dead poets, Chaucer first among them, and ends each stanza with *Timor mortis conturbat me*, "the fear of death troubles me".
+
+N: 63
+U: 3
+L: p2-03-05
+T: Hardy, Jude the Obscure
+Q: Which Thomas Hardy hero sees his own lot as like that of Job?
+a) Clym Yeobright
+b) Angel Clare
+c) Jude
+d) Troy
+ANS: c
+EXP: On his deathbed Jude Fawley repeats the words of the Book of Job, "Let the day perish wherein I was born", while the crowd cheers the boat races outside. Like Job he has lost his children, but nothing is given back to him.
+
+N: 64
+U: 2
+L: p2-02-15
+T: Brathwaite, Calypso
+Q: What does Edward Brathwaite's poem "Calypso" expect the reader to know?
+a) The business of Calypso during the Middle Passage
+b) West Indian music in syncopated African rhythm
+c) The folk ways and customs of Trinidadian merchants
+d) The operatic performance of banjos
+ANS: b
+EXP: The poem, from *Rights of Passage* (1967), moves to the off-beat rhythm of calypso, the Trinidadian song form with African roots. Brathwaite wanted a Caribbean verse that did not depend on the iambic pentameter, an idea he later called "nation language".
+
+N: 65
+U: 1
+L: p2-01-10
+T: Bond, Bingo
+Q: Which modern British play puts Shakespeare himself on the stage as a character?
+a) Edward Bond's *Bingo*
+b) Harold Pinter's *Mountain Language*
+c) Terence Rattigan's *Inspector Calls*
+d) Joe Orton's *Loot*
+ANS: a
+EXP: *Bingo* (1973) shows Shakespeare retired in Stratford, silent about the enclosure of common land that hurts the poor, and he ends by taking his own life. The paper made a slip in option c: *An Inspector Calls* is by J. B. Priestley, not Rattigan.
+
+N: 66
+U: 8
+L: p2-08-04
+T: Burke, the sublime
+Q: Edmund Burke challenged Neoclassical ideas of form and reason in a work with which title?
+a) *An Enquiry into the Philosophical Origin of Our Ideas of the Sublime and the Beautiful*
+b) *Philosophical Enquiry into the Origin of Our Ideas of the Sublime and the Beautiful*
+c) *An Enquiry into the Philosophical Origin of Our Ideas of the Beautiful and the Sublime*
+d) *Philosophical Enquiry into Our Original Ideas of the Beautiful and the Sublime*
+ANS: b
+EXP: Two points fix it: "Philosophical" describes the Enquiry, and the Sublime comes before the Beautiful. In the book (1757) Burke traces the sublime to terror, vastness and obscurity and the beautiful to what is small and smooth, and so prepares the way for the Gothic and the Romantics.
+
+N: 67
+U: 5
+L: p2-05-09
+T: Teaching methods
+Q: Match the methods with their features.
+| a. The Grammar-Translation Method | i. comprehensible input |
+| b. The Direct Method | ii. strategic use of mother tongue |
+| c. Total Physical Response | iii. shuns mother tongue |
+| d. The Natural Approach | iv. oral input |
+a) (ii) (iii) (iv) (i)
+b) (ii) (iv) (i) (iii)
+c) (iv) (ii) (i) (iii)
+d) (iii) (i) (ii) (iv)
+ANS: a
+EXP: Grammar Translation works through the first language, and the Direct Method bans it. In Asher's Total Physical Response learners act on spoken commands, and the Natural Approach of Krashen and Terrell rests on comprehensible input. Matching d with (i) is enough by itself to find the answer.
+
+N: 68
+U: 3
+L: p2-03-13
+T: Naxalite movement in fiction
+Q: Which of these Indian works does NOT have the Naxalite movement as a background?
+a) *Mother of 1084*
+b) *The Lives of Others*
+c) *The Shadow Lines*
+d) *The Lowland*
+ANS: c
+EXP: Amitav Ghosh's *The Shadow Lines* (1988) turns on the communal riots of 1964 in Dhaka and Calcutta. Mahasweta Devi's *Mother of 1084*, Neel Mukherjee's *The Lives of Others* and Jhumpa Lahiri's *The Lowland* all concern young men drawn into the Naxalite rising in Bengal.
+
+N: 69
+U: 2
+L: p2-02-06
+T: Dryden, A Song for St. Cecilia's Day
+Q: Which poem ends with these lines?
+"So when the last and dreadful hour
+This crumbling pageant shall devour,
+The trumpet shall be heard on high,
+The dead shall live, the living die,
+And music shall untune the sky."
+a) "Il Penseroso"
+b) "Song for St. Cecilia's Day"
+c) "The Good-Morrow"
+d) "Song: The Year's at the Spring"
+ANS: b
+EXP: Dryden wrote it in 1687 for the feast of the patron saint of music. Music brought the world into order at the creation, so a trumpet will undo it on the last day. His other St Cecilia ode is *Alexander's Feast* (1697).
+
+N: 70
+U: 2
+L: p2-02-07
+T: Thomson, The Castle of Indolence
+Q: This eighteenth-century poem copies Spenser's stanza and his allegory. An enchanter tempts travellers with ease and luxury and then shuts them in a dungeon, until the Knight of Arts and Industry breaks the spell. Which poem is it?
+a) *The Vanity of Human Wishes*
+b) *The Seasons*
+c) *The Castle of Indolence*
+d) *The Task*
+ANS: c
+EXP: James Thomson published it in 1748, and the word "ease" in the description points straight to "indolence". *The Seasons* is also by Thomson but is in blank verse, as is Cowper's *The Task*, while Johnson's satire is in heroic couplets.
+
+N: 71
+U: 3
+L: p2-03-07
+T: Woolf, Hogarth Press
+Q: Which statement about the Hogarth Press is FALSE?
+a) Leonard and Virginia Woolf founded it in 1917
+b) It was located in their home, Hogarth House
+c) It was devoted solely to publishing international classics in translation
+d) It published translations of Gorky, Chekhov, Tolstoy, Dostoevsky, Rilke, Svevo and others
+ANS: c
+EXP: The word "solely" gives it away. The press also published new English writing, such as Woolf's own novels and Eliot's *The Waste Land* in its first British edition as a book (1923), and the English translations of Freud.

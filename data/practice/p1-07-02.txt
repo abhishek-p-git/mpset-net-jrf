@@ -1,0 +1,213 @@
+# id: pr-p1-07-02
+# title: Practice: Tables: worked sets
+# paper: 1
+# lesson: p1-07-02
+
+P: Admissions in four colleges. Every student admitted is either a man or a woman. Data made up for practice.
+|! College | Seats | % of seats filled | % of women among those admitted |
+| A | 1200 | 85 | 40 |
+| B | 800 | 95 | 55 |
+| C | 1500 | 72 | 45 |
+| D | 1000 | 88 | 50 |
+
+N: 1
+U: 7
+T: Linked columns, highest number
+Q: Which college admitted the largest number of women?
+a) A
+b) B
+c) C
+d) D
+ANS: c
+EXP: Students admitted are 1,020, 760, 1,080 and 880. Women are 408 in A, 418 in B, 486 in C and 440 in D. B has the highest share of women, but C has more seats; multiply seats x filled x share before you compare.
+
+N: 2
+U: 7
+T: Weighted percentage
+Q: What per cent of all the seats in the four colleges taken together were filled, approximately?
+a) 83.1%
+b) 85.0%
+c) 84.2%
+d) 86.3%
+ANS: a
+EXP: 1,020 + 760 + 1,080 + 880 = 3,740 out of 4,500 seats, which is 83.1%. Option b is the plain average of the four rates; it is too high because the biggest college, C, has the lowest rate.
+
+N: 3
+U: 7
+T: Share of the vacant seats
+Q: The vacant seats of college C are about what per cent of all the vacant seats?
+a) 28.0%
+b) 38.9%
+c) 42.0%
+d) 55.3%
+ANS: d
+EXP: Vacant seats are 180, 40, 420 and 120, in all 760. 420/760 = 55.3%. Option a is the share of C's own seats that are vacant, which has the wrong base.
+
+N: 4
+U: 7
+T: Ratio with a worked-out value
+Q: What is the ratio of the men admitted in college D to the men admitted in college B?
+a) 20 : 19
+b) 220 : 171
+c) 171 : 220
+d) 220 : 209
+ANS: b
+EXP: Men in D are 50% of 880 = 440. Men in B are 45% of 760 = 342. 440 : 342 = 220 : 171. Options a and d come from the 418 women of B, and option c has the order reversed.
+
+P: 500 people were asked how they read the news. 60% of them live in towns and the rest in villages. Some cells of the table were lost. Data made up for practice.
+|! Place | Print only | Online only | Both | None | Total |
+| Town | 60 | lost | 90 | lost | lost |
+| Village | lost | 45 | lost | lost | lost |
+| Total | 140 | 180 | lost | 60 | 500 |
+
+N: 5
+U: 7
+T: Missing cells
+Q: How many village people read no news at all?
+a) 15
+b) 30
+c) 45
+d) 60
+ANS: c
+EXP: Town 300, village 200. Both in all = 500 - 140 - 180 - 60 = 120, so village both = 30. Village print only = 80. Village none = 200 - 80 - 45 - 30 = 45. Option b is the village figure for "both" and option a is the town figure for "none".
+
+N: 6
+U: 7
+T: Base of a percentage
+Q: What per cent of the town people read news online, either alone or together with print?
+a) 75%
+b) 45%
+c) 60%
+d) 30%
+ANS: a
+EXP: Town online only = 180 - 45 = 135, and both = 90, together 225. The base is the 300 town people: 225/300 = 75%. Option b divides by all 500, and option d counts only the "both" group.
+
+N: 7
+U: 7
+T: Base of a percentage
+Q: Of all those who read print, alone or together with online, about what per cent live in villages?
+a) 22.0%
+b) 55.0%
+c) 57.7%
+d) 42.3%
+ANS: d
+EXP: Print readers are 140 + 120 = 260. Village print readers are 80 + 30 = 110. 110/260 = 42.3%. Option b divides the same 110 by the 200 village people, and option c is the share of the towns.
+
+N: 8
+U: 7
+T: Statements on a table
+Q: Which statements are correct for this table?
+I. More village people than town people read print only.
+II. The share of people who read no news is 4.5 times as high in villages as in towns.
+III. People who read online only are more than 40% of all those asked.
+a) I only
+b) I and II only
+c) II and III only
+d) I, II and III
+ANS: b
+EXP: I: 80 against 60. II: 45/200 = 22.5% in villages and 15/300 = 5% in towns, which is 4.5 times. III is false, since 180/500 = 36%. Statement II is about shares; in plain numbers 45 is only 3 times 15.
+
+P: The table shows how a university divided its budget, in per cent. The total budget was Rs 250 crore in 2023, Rs 300 crore in 2024 and Rs 360 crore in 2025. Data made up for practice.
+|! Head | 2023 | 2024 | 2025 |
+| Salaries | 52 | 48 | 45 |
+| Library | 8 | 9 | 10 |
+| Laboratories | 15 | 18 | 20 |
+| Hostels | 12 | 10 | 12 |
+| Other | 13 | 15 | 13 |
+
+N: 9
+U: 7
+T: Shares and amounts
+Q: On which head did the university spend the same amount in two years?
+a) Salaries
+b) Library
+c) Other
+d) Hostels
+ANS: d
+EXP: Hostels: 12% of 250 = 30 crore in 2023 and 10% of 300 = 30 crore in 2024. "Other" has the same share (13%) in 2023 and 2025, but 32.5 crore and 46.8 crore; an equal share is not an equal amount.
+
+N: 10
+U: 7
+T: Growth of an amount
+Q: By what per cent did spending on the library rise from 2023 to 2025?
+a) 25%
+b) 44%
+c) 80%
+d) 2%
+ANS: c
+EXP: 8% of 250 = 20 crore and 10% of 360 = 36 crore. 16/20 = 80%. Option a is the growth of the share (8 to 10), option b the growth of the whole budget, and option d the change in points.
+
+N: 11
+U: 7
+T: Share and amount, assertion
+Q: Read the assertion and the reason on the same table.
+Assertion (A): The amount spent on salaries fell in each year after 2023.
+Reason (R): The share of salaries in the budget fell in each year after 2023.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: d
+EXP: The share went 52, 48, 45, so R is true. The amounts are 130, 144 and 162 crore, which rise every year because the total grew faster than the share fell.
+
+N: 12
+U: 7
+T: If the share had stayed the same
+Q: If the library had received in 2025 the same share as in 2023, by how much would its amount in 2025 have been smaller?
+a) Rs 16.0 crore
+b) Rs 7.2 crore
+c) Rs 5.0 crore
+d) Rs 2.0 crore
+ANS: b
+EXP: Use the total of 2025: 8% of 360 = 28.8 crore against the real 36 crore, a difference of 7.2. Option a compares 36 with the 20 crore of 2023, and option c takes 2% of the 2023 total.
+
+P: One day on four bus routes. Every trip that did not run empty carried at least one passenger. Data made up for practice.
+|! Route | Trips | Passengers in all | Highest number in one trip | Trips that ran empty |
+| R1 | 24 | 880 | 58 | 2 |
+| R2 | 20 | 695 | 65 | 1 |
+| R3 | 30 | 1140 | 62 | - |
+| R4 | 25 | 900 | 70 | 5 |
+
+N: 13
+U: 7
+T: Average with items left out
+Q: On route R2, what is the average number of passengers per trip if the empty trip and the fullest trip are left out?
+a) 33.2
+b) 34.8
+c) 35.0
+d) 36.6
+ANS: c
+EXP: Passengers left: 695 - 65 = 630. Trips left: 20 - 1 - 1 = 18. 630/18 = 35. Option a leaves out the fullest trip only, option b leaves out nothing, and option d leaves out the empty trip only.
+
+N: 14
+U: 7
+T: Highest average
+Q: Which route has the highest average number of passengers per trip when all its trips are counted?
+a) R3
+b) R4
+c) R1
+d) R2
+ANS: a
+EXP: R1 880/24 = 36.7, R2 695/20 = 34.75, R3 1,140/30 = 38, R4 900/25 = 36. R4 leads only when the empty trips are left out (900/20 = 45), which is the trap.
+
+N: 15
+U: 7
+T: Order of averages
+Q: Arrange the routes from the highest to the lowest average number of passengers per trip, leaving out the trips that ran empty.
+a) R3, R1, R4, R2
+b) R4, R1, R3, R2
+c) R4, R3, R1, R2
+d) R1, R4, R3, R2
+ANS: b
+EXP: R4 900/20 = 45, R1 880/22 = 40, R3 1,140/30 = 38, R2 695/19 = 36.6. Option a is the order when every trip is counted. R3 keeps its average, because it has no empty trip.
+
+N: 16
+U: 7
+T: Share of a weighted total
+Q: A passenger pays Rs 15 on R1 and R2 and Rs 20 on R3 and R4. About what per cent of the day's earnings came from route R3?
+a) 35.4%
+b) 31.5%
+c) 55.9%
+d) 63.3%
+ANS: a
+EXP: R1 and R2 earn 1,575 x 15 = Rs 23,625. R3 earns 1,140 x 20 = Rs 22,800 and R4 Rs 18,000. 22,800/64,425 = 35.4%. Option b is R3's share of the passengers, which ignores the higher fare, and option c is its share of the earnings on the two Rs 20 routes only.

@@ -1,0 +1,195 @@
+# id: pr-p1-05-01
+# title: Practice: Number series
+# paper: 1
+# lesson: p1-05-01
+
+N: 1
+U: 5
+T: Number series, gaps of gaps
+Q: Find the next term in the series 3, 5, 10, 20, 37, ?
+a) 54
+b) 74
+c) 63
+d) 61
+ANS: c
+EXP: The gaps are 2, 5, 10, 17. Their own gaps are 3, 5, 7, so the next one is 9, the next gap is 26 and 37 + 26 = 63. Option b comes from doubling, because 5, 10, 20 looks like doubling, but 20 to 37 is not. Option a repeats the last gap.
+
+N: 2
+U: 5
+T: Number series, multiply and add
+Q: Find the next term in the series 5, 4, 6, 15, 56, ?
+a) 275
+b) 280
+c) 285
+d) 224
+ANS: a
+EXP: Divide at the big end: 56 is a little under 4 x 15. The rule is x1 - 1, x2 - 2, x3 - 3, x4 - 4, so the next term is 56 x 5 - 5 = 275. Option b forgets to take away the 5, and option c adds it.
+
+N: 3
+U: 5
+T: Number series, wrong term
+Q: One term is wrong in the series 2, 6, 12, 20, 32, 42, 56. Which one?
+a) 12
+b) 20
+c) 42
+d) 32
+ANS: d
+EXP: The gaps are 4, 6, 8, 12, 10, 14. They should rise by 2 each time: 4, 6, 8, 10, 12, 14. One gap is 2 too big and the next 2 too small, so the term between them, 32, is wrong; it should be 30. The terms are 1 x 2, 2 x 3, 3 x 4 and so on.
+
+N: 4
+U: 5
+T: Number series, missing middle term
+Q: Find the missing term in the series 7, 11, 19, 31, ?, 67.
+a) 43
+b) 47
+c) 49
+d) 51
+ANS: b
+EXP: The gaps are 4, 8, 12, so the next two are 16 and 20: 31 + 16 = 47 and 47 + 20 = 67, which fits the last term. Option c is the plain middle of 31 and 67, which would need two equal gaps of 18.
+
+N: 5
+U: 5
+T: Number series, two rows in one
+Q: Find the next term in the series 5, 80, 10, 40, 20, 20, 40, ?
+a) 10
+b) 30
+c) 60
+d) 80
+ANS: a
+EXP: Read every second term. The odd places give 5, 10, 20, 40 and the even places 80, 40, 20. The missing term is in the 8th place, which is even, so 20 is halved to 10. Option d is the next term of the other row, which would come in the 9th place.
+
+N: 6
+U: 5
+T: Number series, cubes of primes
+Q: Find the next term in the series 8, 27, 125, 343, ?
+a) 512
+b) 729
+c) 1000
+d) 1331
+ANS: d
+EXP: All terms are cubes, but 64 and 216 are left out. The roots are 2, 3, 5, 7, the prime numbers, so the next root is 11 and the cube of 11 is 1331. Option a, the cube of 8, would be right only if no cube had been skipped. Option b is the cube of 9, which is odd but not a prime.
+
+N: 7
+U: 5
+T: Number series, rules matched
+Q: Match each series in List I with its rule in List II.
+|! List I | List II |
+| A. 3, 6, 11, 18, 27 | I. Each term is twice the one before, less 1 |
+| B. 2, 6, 14, 30, 62 | II. Each term is a perfect square plus 2 |
+| C. 1, 3, 7, 13, 21 | III. Each term is twice the one before, plus 2 |
+| D. 3, 5, 9, 17, 33 | IV. The gaps are 2, 4, 6, 8 |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-III, C-II, D-I
+c) A-II, B-III, C-IV, D-I
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: A is 1 + 2, 4 + 2, 9 + 2, 16 + 2, 25 + 2. B: 2 x 2 + 2 = 6, 2 x 6 + 2 = 14. C has gaps 2, 4, 6, 8. D: 2 x 3 - 1 = 5, 2 x 5 - 1 = 9. Option a swaps the two doubling rows; one multiplication tells them apart, because 2 x 2 - 1 is 3 and not 6.
+
+N: 8
+U: 5
+T: Sum of an arithmetic series
+Q: What is the sum of the series 5 + 9 + 13 + ... + 81?
+a) 817
+b) 860
+c) 903
+d) 840
+ANS: b
+EXP: Number of terms = (81 - 5)/4 + 1 = 20. The average term is (5 + 81)/2 = 43, so the sum is 20 x 43 = 860. Option a uses 19 terms, which forgets the + 1.
+
+N: 9
+U: 5
+T: Sum of cubes
+Q: The sum of the cubes of the first n natural numbers is 2025. What is n?
+a) 9
+b) 10
+c) 15
+d) 45
+ANS: a
+EXP: The sum of the cubes is the square of 1 + 2 + ... + n. The square root of 2025 is 45, and 1 + 2 + ... + 9 = 45, so n = 9. Option d stops at the root and forgets that 45 is itself a sum.
+
+N: 10
+U: 5
+T: Sums and series, statements
+Q: Which of these statements are correct?
+A. The sum of the first 20 odd numbers is 400.
+B. The sum of the first 20 even numbers is 420.
+C. The sum of the squares of the first ten natural numbers is 285.
+D. The term after 1, 3, 6, 10, 15, 21 is 28.
+a) A and B only
+b) B, C and D only
+c) A, C and D only
+d) A, B and D only
+ANS: d
+EXP: A: 20 x 20 = 400. B: 20 x 21 = 420. D: the gaps are 2, 3, 4, 5, 6, so + 7 gives 28. C is wrong: 10 x 11 x 21/6 = 385, and 285 is the sum for nine squares. Start with C: once it is false, b and c go, and only D is left to decide.
+
+N: 11
+U: 5
+T: Number series, fractions
+Q: Find the next term in the series 2/3, 5/6, 8/12, 11/24, ?
+a) 13/48
+b) 14/36
+c) 14/48
+d) 14/30
+ANS: c
+EXP: Read tops and bottoms as two rows. The tops 2, 5, 8, 11 go up by 3, so 14, and a goes. The bottoms 3, 6, 12, 24 double, so 48. Option b adds 12 to the bottom, which repeats the last gap in place of doubling.
+
+N: 12
+U: 5
+T: Number series, add the last two
+Q: Find the next term in the series 2, 6, 8, 14, 22, 36, ?
+a) 50
+b) 58
+c) 54
+d) 72
+ANS: b
+EXP: The gaps are 4, 2, 6, 8, 14, and from 2 on they are the terms themselves. So each term is the sum of the two before it: 22 + 36 = 58. Option a repeats the gap 14, and option d doubles 36.
+
+N: 13
+U: 5
+T: Number series, sum of digits
+Q: Find the next term in the series 14, 19, 29, 40, 44, 52, ?
+a) 57
+b) 59
+c) 60
+d) 62
+ANS: b
+EXP: The gaps 5, 10, 11, 4, 8 jump about, so look inside the terms. Each gap is the sum of the digits of the term: 1 + 4 = 5, 1 + 9 = 10, 2 + 9 = 11, 4 + 0 = 4, 4 + 4 = 8. Next 5 + 2 = 7 and 52 + 7 = 59. Option c repeats the last gap, 8.
+
+N: 14
+U: 5
+T: Sum of even numbers, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): The sum of the first 15 terms of 2, 4, 6, 8, ... is 240.
+Reason (R): The sum of the first n even numbers is the square of n.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: c
+EXP: The fifteenth even number is 30, so the sum is 15 x (2 + 30)/2 = 240 and A is true. R is false: the square of n is the sum of the first n odd numbers, and for even numbers it is n(n + 1). With R the sum would be 225, so R cannot explain A.
+
+N: 15
+U: 5
+T: Number series, order of the next terms
+Q: Find the next term of each series and arrange the series in ascending order of that term.
+A. 2, 5, 11, 23
+B. 1, 8, 27, 64
+C. 81, 27, 9, 3
+D. 7, 14, 28
+a) C, A, D, B
+b) C, D, A, B
+c) A, C, D, B
+d) B, D, A, C
+ANS: a
+EXP: A is doubled plus 1: 47. B is the cube of 5: 125. C is divided by 3: 1. D is doubled: 56. So 1, 47, 56, 125, which is C, A, D, B. C comes first, so c and d go. A before D leaves a. Option d is the descending order.
+
+N: 16
+U: 5
+T: Far term of a series
+Q: What is the 12th term of the series 3, 5, 9, 15, 23, ...?
+a) 113
+b) 157
+c) 159
+d) 135
+ANS: d
+EXP: The gaps are 2, 4, 6, 8, so the second gap is 2 each time. Term 12 = 3 + 11 x 2 + (11 x 10/2) x 2 = 3 + 22 + 110 = 135. A quicker view: each term is n(n - 1) + 3, and 12 x 11 + 3 = 135. Option a is the 11th term and option c the 13th.

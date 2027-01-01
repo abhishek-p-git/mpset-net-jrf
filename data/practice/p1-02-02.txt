@@ -1,0 +1,153 @@
+# id: pr-p1-02-02
+# title: Practice: Methods and designs
+# paper: 1
+# lesson: p1-02-02
+
+N: 1
+U: 2
+T: Before-and-after with control
+Q: In a before-and-after design with control, the mean score of the trained group rises from 52 to 70, and that of the control group from 50 to 58. What is the effect of the training?
+a) 8
+b) 18
+c) 10
+d) 12
+ANS: c
+EXP: Effect = (70 - 52) - (58 - 50) = 18 - 8 = 10. The gain of 18 is tempting, but 8 points would have come without training, as the control group shows. 12 is only the gap between the two final scores.
+
+N: 2
+U: 2
+T: Qualitative approaches and founders
+Q: Match the approach in List I with the name in List II.
+|! List I | List II |
+| A. Grounded theory | I. Edmund Husserl |
+| B. Phenomenology | II. Harold Garfinkel |
+| C. Ethnography | III. Glaser and Strauss |
+| D. Ethnomethodology | IV. Bronislaw Malinowski |
+a) A-III, B-I, C-IV, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-I, C-IV, D-III
+d) A-I, B-III, C-II, D-IV
+ANS: a
+EXP: Glaser and Strauss wrote The Discovery of Grounded Theory in 1967, which leaves a and b. Husserl founded phenomenology, so a is right. Ethnography and ethnomethodology sound alike: the first describes a culture, the second asks how people keep up everyday order.
+
+N: 3
+U: 2
+T: Historical method, order
+Q: Arrange these steps of historical research in order.
+A. Judging whether the statements in the document are true
+B. Gathering the sources
+C. Writing a connected account
+D. Testing whether the document is genuine
+a) D, B, A, C
+b) B, A, D, C
+c) B, C, D, A
+d) B, D, A, C
+ANS: d
+EXP: Sources must be gathered first (B). External criticism (D) comes before internal criticism (A), because there is no point in weighing the words of a forged paper. Option b reverses these two, which is the usual slip.
+
+N: 4
+U: 2
+T: External criticism
+Q: A historian studies the paper, ink and handwriting of a letter said to be from 1857. This is an example of
+a) internal criticism
+b) external criticism
+c) content analysis
+d) triangulation
+ANS: b
+EXP: External criticism asks whether the document is what it claims to be, and paper and ink help to decide that. Internal criticism would ask whether what the letter says is true. Content analysis sorts the content of texts and does not test their age.
+
+N: 5
+U: 2
+T: Solomon four-group design
+Q: What is the special gain of the Solomon four-group design?
+a) It needs fewer participants than other designs
+b) It makes random assignment unnecessary
+c) It shows whether the pre-test itself influenced the result
+d) It allows the researcher to study the past
+ANS: c
+EXP: Two groups take the pre-test and two do not, so any effect of the pre-test can be seen. The price is that it needs more participants, not fewer, which rules out a. It is a true experimental design, so random assignment stays.
+
+N: 6
+U: 2
+T: Mixed methods designs
+Q: A researcher surveys 600 teachers, finds that the youngest are the least satisfied, and then interviews ten of them to learn why. Which design is this?
+a) Exploratory sequential
+b) Convergent
+c) Time series
+d) Explanatory sequential
+ANS: d
+EXP: Numbers come first and words come second in order to explain them, so the design is explanatory sequential. In the exploratory design the interviews come first and help to build the survey. In the convergent design both are collected at the same time.
+
+N: 7
+U: 2
+T: Grounded theory
+Q: Which of these statements about grounded theory are correct?
+A. Collecting and analysing data go on side by side.
+B. A hypothesis must be fixed before the fieldwork starts.
+C. New participants are chosen for what the growing theory needs.
+D. Fieldwork stops when new data add nothing new.
+a) A, C and D only
+b) A, B and D only
+c) B and C only
+d) A, B, C and D
+ANS: a
+EXP: B describes deductive work; grounded theory lets the theory come out of the data. Strike out B and only option a remains. C is theoretical sampling and D is saturation, the two terms worth knowing here.
+
+N: 8
+U: 2
+T: Correlation and cause
+Q: Read the assertion and the reason.
+Assertion (A): A correlational study cannot by itself establish cause and effect.
+Reason (R): A third variable may be responsible for the link between the two variables measured.
+a) A is true but R is false
+b) Both A and R are true but R is not the correct explanation of A
+c) Both A and R are true and R is the correct explanation of A
+d) A is false but R is true
+ANS: c
+EXP: The third variable, such as summer heat behind both ice cream sales and drownings, is one of the main reasons why a correlation does not prove a cause. So "A because R" makes sense. Option b would need a reason that has nothing to do with the claim.
+
+N: 9
+U: 2
+T: Quasi-experimental design
+Q: A school does not allow its classes to be broken up. A researcher teaches section A with a new method and section B with the old one, and tests both before and after. What is this design?
+a) One-shot case study
+b) Non-equivalent control group design
+c) Completely randomised design
+d) Ex post facto design
+ANS: b
+EXP: There is a treatment and a comparison group, but the pupils were not assigned by chance, so the design is quasi-experimental. Option c needs random assignment. Option d is wrong because the researcher does give a treatment.
+
+N: 10
+U: 2
+T: Triangulation, kinds
+Q: Two researchers read the same set of interviews separately and then compare how they coded them. In Denzin's terms this is
+a) investigator triangulation
+b) data triangulation
+c) theory triangulation
+d) methodological triangulation
+ANS: a
+EXP: What is doubled is the person who analyses, so it is investigator triangulation. The data and the method stay the same, so b and d do not fit. Theory triangulation would read the data through different theories.
+
+N: 11
+U: 2
+T: Phenomenology, bracketing
+Q: Before interviewing widows about grief, a researcher writes down and sets aside personal beliefs about grief. What is this step called in phenomenology?
+a) Constant comparison
+b) Blinding
+c) Saturation
+d) Bracketing
+ANS: d
+EXP: Bracketing (Husserl's epoche) means suspending one's own assumptions so that the experience can be described as it is lived. Constant comparison and saturation belong to grounded theory. Blinding hides a condition from people in an experiment.
+
+N: 12
+U: 2
+T: Factorial design
+Q: Read the two statements.
+Statement I: A factorial design with two teaching methods and three class sizes has six treatment combinations.
+Statement II: A factorial design can show whether the effect of the method depends on the class size.
+a) Statement I is true but Statement II is false
+b) Both Statement I and Statement II are true
+c) Statement I is false but Statement II is true
+d) Both Statement I and Statement II are false
+ANS: b
+EXP: The levels are multiplied: 2 x 3 = 6, so I is true. Adding them to get 5 is the usual mistake. II describes an interaction, and being able to show it is the main gain of a factorial design over two separate experiments.

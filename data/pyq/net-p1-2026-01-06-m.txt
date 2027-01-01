@@ -1,0 +1,670 @@
+# id: net-p1-2026-01-06-m
+# title: UGC NET Paper 1, 6 January 2026, morning
+# exam: UGC NET
+# cycle: December 2025
+# short: 6 Jan 2026 M
+# paper: 1
+# held: 6 January 2026, first shift
+# sort: 2025.12
+# key: Answer key given with the paper by Vision JRF (its page does not say whether it is NTA's final key)
+# source: https://visionjrf.com/previous-year-papers/p1-2026-01-06-m
+# complete: no, 46 of 50; questions 14, 21, 24 and 33 left out because they are given only as pictures
+
+P: Number of shoes sold by five salesmen, A to E, on the seven days of a week.
+|! Salesman | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+| A | 90 | 80 | 56 | 96 | 40 | 40 | 48 |
+| B | 184 | 180 | 24 | 54 | 32 | 52 | 196 |
+| C | 72 | 160 | 26 | 60 | 76 | 94 | 124 |
+| D | 92 | 120 | 128 | 24 | 104 | 152 | 68 |
+| E | 36 | 96 | 138 | 116 | 160 | 30 | 20 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: The shoes sold on Thursday by A and D together are what percentage more than those sold by E on Saturday?
+a) 400
+b) 300
+c) 200
+d) 100
+ANS: b
+EXP: A and D: 96 + 24 = 120. E: 30. The extra is 90, and 90/30 = 300%. Option a is the trap: 120 is 400% of 30, but only 300% more than 30.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Totals, table
+Q: The number of shoes sold in all seven days is more than 600 for exactly how many salesmen?
+a) 2
+b) 3
+c) 4
+d) 5
+ANS: b
+EXP: Totals: A 450, B 722, C 612, D 688, E 596. Three salesmen (B, C and D) are above 600. E misses by only 4, so add that row with care.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Averages, table
+Q: What is the average of the shoes sold by B on Thursday, by E on Saturday and by D on Tuesday?
+a) 68
+b) 104
+c) 96
+d) 88
+ANS: a
+EXP: (54 + 30 + 120)/3 = 204/3 = 68.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Ratio, table
+Q: The shoes A sold on Wednesday were of two brands, Adidas and Nike, in the ratio 3 : 4. How many Nike shoes did A sell on Wednesday?
+a) 28
+b) 30
+c) 36
+d) 32
+ANS: d
+EXP: A sold 56 on Wednesday. Nike is 4 parts of 7, so 56 x 4/7 = 32. The order of names matters: Adidas is 3 parts (24) and Nike 4 parts.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: The shoes sold by C on Wednesday and Saturday together are about what percentage of those sold by B on Monday and Sunday together?
+a) 34.56
+b) 33.36
+c) 31.58
+d) 32.46
+ANS: c
+EXP: C: 26 + 94 = 120. B: 184 + 196 = 380. 120/380 = 31.58%. It is a little less than one third (33.3%), which already removes options a and b.
+
+P: end
+N: 6
+U: 1
+L: p1-01-06
+T: Grading, CGPA to percentage
+Q: A student's CGPA is 8.97 out of 10. If the multiplication factor is 10, what is the percentage?
+a) 89.7%
+b) 897%
+c) 8.97%
+d) 98.7%
+ANS: a
+EXP: 8.97 x 10 = 89.7%. A percentage cannot pass 100 here, and option d only swaps the digits.
+
+N: 7
+U: 1
+L: p1-01-02
+T: Learning ability, heredity and environment
+Q: Given below are two statements.
+Assertion (A): Heredity affects a person's ability to learn.
+Reason (R): Socio-economic and historical-cultural factors affect a person's learning abilities.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: b
+EXP: Both are true, but they name two separate influences, nature and nurture. R tells us nothing about why heredity matters, so it does not explain A.
+
+N: 8
+U: 1
+L: p1-01-04
+T: Project method, steps
+Q: Arrange the steps of the project method.
+A. Evaluation
+B. Purpose
+C. Recording
+D. Execution
+E. Planning
+a) A, B, C, E, D
+b) B, D, E, C, A
+c) A, D, B, E, C
+d) B, E, D, C, A
+ANS: d
+EXP: Kilpatrick's four steps are purposing, planning, executing and judging. Purpose first and evaluation last leave options b and d. You cannot carry out what you have not planned, so E comes before D.
+
+N: 9
+U: 1
+L: p1-01-05
+T: Teaching aids, statements
+Q: Select the correct statements.
+A. On a blackboard we can present things step by step.
+B. A bulletin board uses small magnets and is made of tin or iron.
+C. Maps and atlases are three-dimensional pictures of the world.
+D. A field trip is a structured activity outside the classroom.
+E. Flash cards are playing cards with audio messages in them.
+a) B and E only
+b) A, B, C and D only
+c) B, C and E only
+d) A and D only
+ANS: d
+EXP: The board with magnets is a magnetic board; a bulletin board takes pins. Maps are flat (the globe is the 3D aid), and flash cards carry words or pictures, not sound. That leaves A and D.
+
+N: 10
+U: 1
+L: p1-01-06
+T: Assessment tools
+Q: Match the tool of assessment with its description.
+| A. Assessment rubrics | I. A grid for marking or scoring |
+| B. Concept map | II. A visual or verbal file, submitted to show that learning is authentic |
+| C. Podcasts and vlogs | III. An online space where students store and organise their assignments |
+| D. e-Portfolio | IV. A picture of connections, with directional links |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-I, C-IV, D-II
+c) A-I, B-IV, C-II, D-III
+d) A-II, B-I, C-III, D-IV
+ANS: c
+EXP: A rubric is a scoring grid (A-I), and that pair alone gives the answer. A concept map links ideas with arrows, and a portfolio is a folder, here an online one.
+
+N: 11
+U: 2
+L: p1-02-03
+T: Hypothesis, null and alternative
+Q: In the testing of statistical hypotheses, the null and the alternative hypothesis are statements about
+a) population parameters
+b) sample parameters
+c) sample statistics
+d) sometimes population parameters and sometimes sample statistics
+ANS: a
+EXP: We use a sample to judge a claim about the whole population, so the hypothesis is written with symbols such as μ. The sample mean is already known and needs no testing. "Sample parameters" is a mixed-up term: samples have statistics, populations have parameters.
+
+N: 12
+U: 2
+L: p1-02-01
+T: Qualitative research, open approach
+Q: Given below are two statements.
+Assertion (A): Some qualitative researchers favour a very open approach with no research question, which is risky.
+Reason (R): Such an approach can lead to collecting data without a clear idea of what to observe or what to ask in interviews.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: R names the exact risk that A speaks of: without a question you may collect a heap of data that leads nowhere. Ask "why is it risky?" and R is the reply, so it explains A.
+
+N: 13
+U: 2
+L: p1-02-06
+T: Binomial distribution, variance
+Q: Four binomial distributions have n = 64 and the probabilities of success below. Arrange their variances in ascending order.
+A. p = 0.01
+B. p = 0.3
+C. p = 0.5
+D. p = 0.9
+a) A, D, B, C
+b) B, C, A, D
+c) D, A, C, B
+d) C, B, D, A
+ANS: a
+EXP: Variance = np(1 - p), and n is the same, so compare p(1 - p): A 0.0099, D 0.09, B 0.21, C 0.25. The variance is largest at p = 0.5 and shrinks towards 0 and 1, which is why 0.9 comes before 0.3.
+
+N: 15
+U: 2
+L: p1-02-03
+T: Variables, types
+Q: Match the type of variable with its example.
+| A. Discrete | I. Socio-economic status |
+| B. Continuous | II. Gender of a person |
+| C. Ordinal | III. Number of times a coin is flipped |
+| D. Nominal | IV. Height of a person |
+a) A-III, B-IV, C-I, D-II
+b) A-II, B-IV, C-I, D-III
+c) A-I, B-III, C-II, D-IV
+d) A-III, B-I, C-IV, D-II
+ANS: a
+EXP: What you count is discrete (A-III) and what you measure is continuous (B-IV). Status can be ranked from low to high, so it is ordinal; gender only names groups.
+
+N: 16
+U: 4
+L: p1-04-01
+T: Interpersonal communication
+Q: What is interpersonal communication?
+a) Communication among a large group of people
+b) Direct face-to-face communication between two persons
+c) Communication through newspapers, magazines, books, cinema, radio, television, video and the internet
+d) Talking to oneself, individual reflection, contemplation and meditation
+ANS: b
+EXP: "Inter" means between. Option a is group communication, option c mass communication, and option d is intrapersonal, where "intra" means within.
+
+N: 17
+U: 4
+L: p1-04-01
+T: Face-to-face communication
+Q: Given below are two statements.
+Assertion (A): Face-to-face communication has a much better chance of success.
+Reason (R): The pace of the communication is not regulated by the participants.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: Face to face, people see each other's reactions, can ask at once, and can slow down or repeat. So they do control the pace, and R is false.
+
+N: 18
+U: 4
+L: p1-04-05
+T: Newspapers in India, years
+Q: Arrange these newspapers by the year in which they were founded.
+A. The Hindu
+B. The Hindustan Times
+C. The Indian Express
+D. The Tribune
+E. The Times of India
+a) A, B, C, D, E
+b) E, A, D, B, C
+c) E, D, C, B, A
+d) D, B, A, C, E
+ANS: b
+EXP: The Times of India 1838, The Hindu 1878, The Tribune 1881, The Hindustan Times 1924, The Indian Express 1932. The Hindu and The Tribune are only three years apart; fix that pair and the answer follows.
+
+N: 19
+U: 4
+L: p1-04-02
+T: Communication models
+Q: Which of these are linked with models of communication?
+A. Westley and MacLean
+B. Theodore M. Newcomb
+C. George Gerbner
+D. Maxwell McCombs and Donald L. Shaw
+E. L. A. Festinger
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) D and E only
+ANS: a
+EXP: McCombs and Shaw gave the agenda-setting theory and Festinger the theory of cognitive dissonance; these are theories, not models. Newcomb's ABX model, Westley and MacLean's extension of it, and Gerbner's model are all models.
+
+N: 20
+U: 4
+L: p1-04-02
+T: Communication models, authors
+Q: Match the idea with the person or persons who gave it.
+| A. Speaker, speech and listener | I. Harold D. Lasswell |
+| B. A model of communication in the form of questions | II. Shannon and Weaver |
+| C. Mathematical model of communication | III. Osgood and Schramm |
+| D. Circular model of communication | IV. Aristotle |
+a) A-IV, B-I, C-II, D-III
+b) A-I, B-II, C-III, D-IV
+c) A-IV, B-III, C-II, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: a
+EXP: Lasswell asked "Who says what, in which channel, to whom, with what effect?" (B-I), and Aristotle wrote about the speaker in public. Options a and c share the Aristotle pair, so the Lasswell pair decides.
+
+N: 22
+U: 5
+L: p1-05-02
+T: Letter coding, shift
+Q: In a code, "SUNDAY" is written as "TVOEBZ". How is "SCHOOL" written?
+a) TDIPPM
+b) LOOHCS
+c) TIDPPN
+d) TIDPPM
+ANS: a
+EXP: Each letter moves one place forward: S to T, C to D, H to I, O to P, O to P, L to M. Option d swaps the second and third letters, so check each place and not only the first and last.
+
+N: 23
+U: 5
+L: p1-05-04
+T: Ages, average
+Q: The average age of a family of 5 members is 20 years. The youngest member is 5 years old. What was the average age of the family at the time the youngest was born?
+a) 20 years
+b) 18 years
+c) 18.75 years
+d) 19 years
+ANS: c
+EXP: The ages add up to 100 now. Five years ago they added up to 100 - 5 x 5 = 75, and the newborn counted as 0. The other four members share 75, so 75/4 = 18.75 years. Dividing by 5 would give 15, which is not offered.
+
+N: 25
+U: 5
+L: p1-05-06
+T: Successive discounts
+Q: Dealers A and B sell the same model of television at the same marked price of Rs. 10,000. Dealer A gives successive discounts of 20% and 15%, and dealer B gives successive discounts of 18% and 15%. What are the selling prices of A and B in rupees?
+a) 7200, 7000
+b) 6900, 7000
+c) 7000, 7000
+d) 6800, 6970
+ANS: d
+EXP: A: 10000 x 0.80 x 0.85 = 6800. B: 10000 x 0.82 x 0.85 = 6970. Adding 20 and 15 to get 35% is the common mistake: the second discount is taken on the reduced price.
+
+N: 26
+U: 6
+L: p1-06-09
+T: Hetvabhasa, svarupasiddha
+Q: Given below are two statements.
+Assertion (A): According to the classical Indian school of logic, the argument "sound is a quality because it is visible" is fallacious.
+Reason (R): In this argument the middle term, by its very nature, cannot be present in the minor term.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: Sound is heard and never seen, so visibility cannot belong to it. This is svarūpāsiddha, a kind of asiddha, and R gives the exact fault. The conclusion may be true in Nyāya (sound is a quality), but the reason is still bad.
+
+N: 27
+U: 6
+L: p1-06-07
+T: Connotation, order
+Q: Arrange these in decreasing order of connotation.
+A. Molecule
+B. Proton
+C. Atom
+D. Quark
+a) C, A, B, D
+b) A, C, B, D
+c) D, B, C, A
+d) B, D, C, A
+ANS: c
+EXP: Connotation runs opposite to denotation: the narrower the term, the more its connotation. The question treats the series as nested, with molecule the widest, then atom, proton and quark. So the decreasing order of connotation starts from quark. Option b is the order of denotation.
+
+N: 28
+U: 6
+L: p1-06-03
+T: Equivalent propositions
+Q: Which of these statements are logically equivalent?
+A. All integers are real numbers.
+B. All non-integers are non-real numbers.
+C. All real numbers are integers.
+D. No integers are non-real numbers.
+a) A, B and C only
+b) C and D only
+c) B and D only
+d) A and D only
+ANS: d
+EXP: The obverse of "All S is P" is "No S is non-P", so A and D say the same thing. C only swaps subject and predicate, which is not allowed for an A proposition, and B is the contrapositive of C.
+
+N: 29
+U: 6
+L: p1-06-02
+T: Square of opposition, O false
+Q: If the statement "Some erasers are not pencils" is false, which statement can be inferred to be false?
+a) All erasers are pencils.
+b) Some pencils are erasers.
+c) Some erasers are pencils.
+d) No erasers are pencils.
+ANS: d
+EXP: If O is false, its contradictory A, "All erasers are pencils", is true. When A is true its contrary E, "No erasers are pencils", must be false. Note that the question asks for what is false; option a is true.
+
+N: 30
+U: 6
+L: p1-06-02
+T: Square of opposition, contradictories
+Q: Which two statements are related so that if one is true the other must be false, and if one is false the other must be true?
+A. All pitcher-plants are carnivores.
+B. No pitcher-plants are carnivores.
+C. Some pitcher-plants are carnivores.
+D. Some pitcher-plants are not carnivores.
+a) A and D only
+b) C and D only
+c) A and B only
+d) B and D only
+ANS: a
+EXP: These are contradictories, the diagonals of the square: A with O, and E with I. A and B are contraries, which can both be false together, so the second half of the condition fails for them.
+
+N: 31
+U: 8
+L: p1-08-03
+T: Modem
+Q: Which of these is a function of a modem in computer networking?
+a) Decryption of data
+b) Modulation of signals
+c) Amplification of transmission signals
+d) Correction of transmission errors
+ANS: b
+EXP: The name says it: modulator and demodulator. It turns digital signals into analogue ones for the line and back again. Making a weak signal strong is the job of an amplifier or a repeater.
+
+N: 32
+U: 8
+L: p1-08-03
+T: E-mail, asynchronous
+Q: Given below are two statements.
+Assertion (A): E-mail is an asynchronous method of communication.
+Reason (R): The sender and the receiver of an e-mail do not need to be online at the same time.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: Asynchronous means "not at the same time", so R is the meaning of A. A video call or a live chat is synchronous.
+
+N: 34
+U: 8
+L: p1-08-04
+T: Software, statements
+Q: Which statements about software are true?
+A. Software is executed directly from secondary storage.
+B. Microsoft Excel is an example of system software.
+C. A keylogger is an example of spyware.
+D. An Excel workbook may contain several worksheets.
+a) A and B only
+b) C and D only
+c) A and C only
+d) B and D only
+ANS: b
+EXP: A program is first loaded into RAM and run from there, and Excel is application software, so A and B are false. A keylogger secretly records what you type, and a workbook is a set of sheets.
+
+N: 35
+U: 8
+L: p1-08-04
+T: File formats
+Q: Match the file extension with the kind of file.
+| A. .ZIP | I. Image file |
+| B. .JPG | II. Microsoft Access file |
+| C. .ACCDB | III. Web page file |
+| D. .HTML | IV. Compressed file |
+a) A-I, B-III, C-IV, D-II
+b) A-II, B-I, C-IV, D-III
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: ZIP files are compressed (A-IV), and only one option has that pair. ACCDB stands for Access database, and HTML is the language of web pages.
+
+N: 36
+U: 9
+L: p1-09-02
+T: Noise limits, residential
+Q: What noise limit, in dB, does the Central Pollution Control Board of India prescribe for residential areas?
+a) 80 dB
+b) 75 dB
+c) 60 dB
+d) 45 dB
+ANS: d
+EXP: The limits for residential areas are 55 dB by day and 45 dB at night. The day figure is not offered, so the night figure is the answer. 75 dB is the daytime limit for industrial areas.
+
+N: 37
+U: 9
+L: p1-09-02
+T: Pollution control devices
+Q: Which device is fitted in motor vehicles to reduce the emission of poisonous gases?
+a) Electrostatic precipitators
+b) Catalytic converters
+c) Cyclone separators
+d) Fabric filters
+ANS: b
+EXP: A catalytic converter changes carbon monoxide, unburnt hydrocarbons and nitrogen oxides into less harmful gases. The other three catch dust and ash in factories and power plants, not gases.
+
+N: 38
+U: 9
+L: p1-09-04
+T: Albedo, order
+Q: Arrange these surfaces in increasing order of albedo.
+A. Black soil
+B. Water
+C. Snow cover
+D. Dry ground
+E. Thin clouds
+a) D, A, C, B, E
+b) A, D, B, C, E
+c) B, A, D, E, C
+d) A, D, B, E, C
+ANS: c
+EXP: Albedo is the share of sunlight that a surface reflects. Water with the sun high reflects least, then black soil, dry ground and thin clouds, and snow reflects most. Snow last and water first give the answer at once.
+
+N: 39
+U: 9
+L: p1-09-05
+T: Biodiversity conservation, ex-situ
+Q: Which of these are NOT examples of ex-situ conservation?
+A. National park
+B. Zoo
+C. Wildlife sanctuary
+D. Biosphere reserve
+E. Botanical garden
+a) B and C only
+b) C, D and E only
+c) A, C and D only
+d) B, D and E only
+ANS: c
+EXP: Ex-situ means away from the natural home, as in a zoo, a botanical garden or a seed bank. National parks, sanctuaries and biosphere reserves protect species where they live, which is in-situ.
+
+N: 40
+U: 9
+L: p1-09-06
+T: Nuclear accidents
+Q: Match the nuclear accident with its place and year.
+| A. Windscale | I. USA, 1979 |
+| B. Chernobyl | II. UK, 1957 |
+| C. Three Mile Island | III. Japan, 2011 |
+| D. Fukushima Daiichi | IV. Ukraine, 1986 |
+a) A-III, B-I, C-IV, D-II
+b) A-II, B-IV, C-I, D-III
+c) A-II, B-I, C-III, D-IV
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: Fukushima is Japan (D-III) and followed the tsunami of 2011; only option b has this pair. Windscale is the older name of the Sellafield site in England.
+
+N: 41
+U: 10
+L: p1-10-01
+T: Ancient universities, Nalanda
+Q: The Chinese scholars I-Qing and Xuan Zang visited ______ in the 7th century CE. Xuan Zang himself became a student of Yogashastra there.
+a) Nalanda
+b) Takshashila
+c) Vallabhi
+d) Odantapuri
+ANS: a
+EXP: Xuan Zang studied Yogashastra at Nalanda under its head, Shilabhadra. Takshashila had declined long before the 7th century.
+
+N: 42
+U: 9
+L: p1-09-07
+T: Namami Gange
+Q: Given below are two statements.
+Assertion (A): To bring the River Ganga and its tributaries back to health, the Government of India launched a programme in 2014-15 that works across many sectors and disciplines.
+Reason (R): The name of this programme is PM-Nirmal Ganga Abhiyan.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: The programme is called Namami Gange. The name in R sounds official but is made up, so only A is correct.
+
+N: 43
+U: 10
+L: p1-10-02
+T: Commissions, order
+Q: Arrange these commissions in chronological order.
+A. Secondary Education Commission
+B. Chattopadhyaya Commission on Teachers
+C. University Education Commission
+D. National Knowledge Commission
+E. National Education Commission
+a) C, B, A, E, D
+b) A, D, C, B, E
+c) A, C, E, D, B
+d) C, A, E, B, D
+ANS: d
+EXP: Radhakrishnan (university) 1948, Mudaliar (secondary) 1952, Kothari (national) 1964, Chattopadhyaya 1983, Knowledge Commission 2005. University came before secondary, a point that is asked again and again.
+
+N: 44
+U: 10
+L: p1-10-03
+T: Central university, officers
+Q: Select the correct statements about a central university in India.
+A. The Vice Chancellor is the executive and academic head of the university.
+B. The Visitor is the visiting guest faculty of the university.
+C. The Pro Vice Chancellor is the link between the Chancellor and the Vice Chancellor.
+D. The Dean is the executive and academic head of a faculty or school made up of departments.
+E. The Chancellor of every central university is the President of India.
+a) B, C and E only
+b) A and D only
+c) A, B and C only
+d) C, D and E only
+ANS: b
+EXP: The President of India is the Visitor of central universities, not the Chancellor, so B and E are both false. The Pro Vice Chancellor assists the Vice Chancellor. That leaves A and D.
+
+N: 45
+U: 10
+L: p1-10-01
+T: Ancient education, ceremonies
+Q: Match the ceremony with its description.
+| A. Upasampada | I. Held at the end of formal education among Hindus |
+| B. Vidyarambha | II. Held at the end of formal Buddhist education |
+| C. Upanayana | III. Held at the age of 5 |
+| D. Samavartana | IV. Held at the age of 8, 10 and 12 for Brahmins, Kshatriyas and Vaishyas |
+a) A-II, B-IV, C-III, D-I
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-III, C-IV, D-I
+d) A-III, B-I, C-IV, D-II
+ANS: c
+EXP: Vidyarambha means the beginning of learning, so it belongs to the small child of five (B-III). Upanayana takes the pupil to the teacher, and samavartana is the return home after studies. Upasampada is the higher Buddhist ordination.
+
+P: (Passage summarised in our own words.) Mountaineering is thought of as the king of sports. People have lived among mountains such as the Andes and the Himalayas since prehistoric times, and for them hard mountain journeys were a part of daily life. Modern climbers look for difficult routes because they enjoy them, while the early climbers took the easiest way, since only the summit mattered to them. Interest grew after the Matterhorn was climbed in 1865 and Edward Whymper wrote about the climb, including the fall that killed some of the party on the way down. In this sport the climbers do not compete with one another; the contest is between the team and the peaks. Members of a team stay together because their safety depends on each other. Without precautions the sport is dangerous, and most deaths occur in parties that lack experience or proper equipment. Bad weather causes many accidents, so a wise climber knows when to turn back.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: mountaineering
+Q: Which statement about mountaineering is correct according to the passage?
+a) It has been considered the king of sports since prehistoric times.
+b) It became famous after Edward Whymper's account of climbing the Himalayas.
+c) Most fatal accidents happen when climbers turn back.
+d) In mountaineering the competition is between the team and the peaks themselves.
+ANS: d
+EXP: Each wrong option joins two true things falsely. Prehistoric times go with people living in mountains, not with the title; Whymper wrote about the Matterhorn, not the Himalayas; and turning back is what saves climbers.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: mountaineering
+Q: For the people who lived in the Andes and the Himalayas, mountain journeys were
+a) a kind of sport
+b) part of an expedition
+c) associated with their daily chores
+d) monotonous and boring
+ANS: c
+EXP: The passage says that such journeys were part of their daily life. Sport and expeditions belong to people who come to the mountains from outside, and boredom is never mentioned.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: mountaineering
+Q: Why do mountaineers climb as a team?
+a) They have to cover a great height.
+b) The competition within the team is very tough.
+c) They must rely on one another for safety and security.
+d) They do it only for entertainment.
+ANS: c
+EXP: The passage gives the reason directly: the safety of each depends on the others. It also says that there is no rivalry between climbers, which rules out option b.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: mountaineering
+Q: Who usually faces the greatest risk of fatal accidents while mountaineering?
+a) Young boys who act on their emotions
+b) People with a chronic disease
+c) Inexperienced and improperly equipped parties
+d) Adolescents who like to experiment
+ANS: c
+EXP: The passage links most deaths to lack of experience and equipment. The other options may sound sensible, but the passage says nothing about age or illness. Answer from the text, not from common sense.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: mountaineering
+Q: For the early climbers, unlike modern mountaineers, mountaineering meant
+a) that reaching the top was the only concern
+b) a source of fun and entertainment
+c) something without much adventure
+d) an unavoidable part of their life
+ANS: a
+EXP: Early climbers took the easiest way because only the summit counted. Option b fits modern climbers, and option d fits the people who lived in the mountains, so three groups must be kept apart.

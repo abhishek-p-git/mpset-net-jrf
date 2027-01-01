@@ -1,0 +1,154 @@
+# id: pr-p1-04-03
+# title: Practice: Non-verbal and intercultural communication, and barriers
+# paper: 1
+# lesson: p1-04-03
+
+N: 1
+U: 4
+T: Non-verbal codes, matching
+Q: Match the code in List I with the example in List II.
+|! List I | List II |
+| A. Chronemics | I. A firm handshake |
+| B. Haptics | II. Arriving forty minutes late on purpose |
+| C. Oculesics | III. Incense burning in a prayer room |
+| D. Olfactics | IV. Looking steadily at the person who speaks |
+a) A-II, B-IV, C-I, D-III
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: d
+EXP: Translate the roots: chron- is time (A-II), hapt- is touch (B-I), ocul- is the eye (C-IV), olfact- is smell (D-III). Option a has two right pairs but exchanges the handshake and the gaze.
+
+N: 2
+U: 4
+T: Hall, distance zones
+Q: A bank officer and a customer who has never met the officer talk across a desk, about two metres apart. In which of Hall's zones are they?
+a) Intimate
+b) Personal
+c) Social
+d) Public
+ANS: c
+EXP: The social zone runs from about 1.2 to 3.6 metres (4 to 12 feet) and is the zone of business between strangers. The personal zone ends at about 1.2 metres and is for friends, so two metres is already outside it.
+
+N: 3
+U: 4
+T: Verbal and non-verbal
+Q: Read the two statements.
+Statement I: A written letter is an example of verbal communication.
+Statement II: The tone in which a sentence is spoken is an example of verbal communication.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: c
+EXP: Verbal means "in words", whether spoken or written, so a letter is verbal. Tone is paralanguage: it goes with the words but is not a word. The usual error is to take "verbal" to mean "oral" and to choose d.
+
+N: 4
+U: 4
+T: Ekman and Friesen, kinds of gesture
+Q: A listener nods slightly again and again, and so tells the speaker to go on. In the scheme of Ekman and Friesen this gesture is
+a) a regulator
+b) an adaptor
+c) an emblem
+d) an illustrator
+ANS: a
+EXP: Regulators steer the flow of a conversation: who speaks, and whether to go on. A single clear nod that replaces the word "yes" would be an emblem, which is the tempting option, but here the nods accompany another person's speech and keep it going.
+
+N: 5
+U: 4
+T: High-context cultures
+Q: Which of these are features of high-context cultures in Hall's sense?
+A. Much of the meaning is left unsaid.
+B. Written contracts spell out every detail.
+C. Silence can carry a message.
+D. A good relation comes before business.
+E. Refusal is expressed by a direct "no".
+a) A, B and C only
+b) A, C and D only
+c) B, D and E only
+d) C, D and E only
+ANS: b
+EXP: In a high-context culture people rely on what they already share, so hints, silence and relations do much of the work. B and E are the marks of low-context cultures, where the words carry everything, and they strike a, c and d.
+
+N: 6
+U: 4
+T: Culture and gesture
+Q: Read the assertion and the reason.
+Assertion (A): A gesture that is friendly in one country may give offence in another.
+Reason (R): The meaning of many non-verbal signs is fixed by culture.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: The thumbs-up sign is the usual example: approval in many places, an insult in some. It can change because culture, not nature, gives it its meaning, so R explains A.
+
+N: 7
+U: 4
+T: Barriers, psychological
+Q: A student is convinced that the teacher dislikes the whole back row and therefore takes every remark as an insult. The barrier here is
+a) semantic
+b) technical
+c) physiological
+d) psychological
+ANS: d
+EXP: The fault lies in the listener's attitude, which colours every message. The words are clear, so it is not semantic, and nothing is wrong with the body, so it is not physiological, the option that is most easily confused with the right one.
+
+N: 8
+U: 4
+T: Selective processes, order
+Q: Arrange the selective processes in the order in which they work on a message.
+A. Selective retention
+B. Selective attention
+C. Selective exposure
+D. Selective perception
+a) B, C, D, A
+b) C, B, D, A
+c) C, D, B, A
+d) D, C, B, A
+ANS: b
+EXP: A message must first be met (exposure), then noticed (attention), then given a meaning (perception) and at last remembered (retention). Option a starts with attention, but nobody can attend to what has not come near.
+
+N: 9
+U: 4
+T: Semantic barrier, case
+Q: A doctor tells a villager to take a tablet "post-prandially, b.i.d." and the villager takes it at the wrong times. The barrier is
+a) cultural
+b) semantic
+c) organisational
+d) physical
+ANS: b
+EXP: The trouble lies in the words: technical terms that the receiver cannot decode. "Cultural" tempts because a doctor and a villager differ in background, but the same advice in plain words would have been understood.
+
+N: 10
+U: 4
+T: Functions of non-verbal signs
+Q: A guide says "the temple is over there" and at the same moment points to it with the whole arm. The gesture here serves to
+a) support and complete the words
+b) contradict the words
+c) replace the words
+d) decide whose turn it is to speak
+ANS: a
+EXP: The words alone ("over there") leave the place open and the arm fills it in, so sign and word work together. It would replace the words only if the guide had said nothing at all.
+
+N: 11
+U: 4
+T: Monochronic and polychronic time
+Q: An official receives three visitors at once, takes calls in between and is not troubled when a meeting runs an hour over. In Hall's terms this behaviour is
+a) low-context
+b) monochronic
+c) polychronic
+d) ethnocentric
+ANS: c
+EXP: Polychronic people do several things together and put people before the clock. Monochronic people do one thing at a time and keep to the timetable. Low context concerns how much is put into words, not time.
+
+N: 12
+U: 4
+T: Ethnocentrism
+Q: A traveller writes: "They eat with their hands here; it is surprising that they have not yet learnt the proper way." The remark shows
+a) culture shock
+b) stereotyping
+c) selective retention
+d) ethnocentrism
+ANS: d
+EXP: The traveller takes the custom of home as "the proper way" and measures others by it, which is ethnocentrism. Stereotyping would be to say that all of them are careless or dirty, giving a whole group one trait.

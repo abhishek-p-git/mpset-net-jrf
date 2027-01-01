@@ -1,0 +1,163 @@
+# id: pr-p1-09-05
+# title: Practice: Natural resources and energy
+# paper: 1
+# lesson: p1-09-05
+
+N: 1
+U: 9
+T: Wind power and wind speed
+Q: The wind at site P blows at 4 metres a second and at site Q at 8 metres a second. All else being equal, the power in the wind at Q is how many times that at P?
+a) 2 times
+b) 4 times
+c) 8 times
+d) 16 times
+ANS: c
+EXP: The power in wind grows with the cube of its speed, so twice the speed gives 2 x 2 x 2 = 8 times the power. Option a takes power as rising in step with speed, and option b uses the square.
+
+N: 2
+U: 9
+T: Hydrogen, colour names
+Q: Match the kind of hydrogen in List I with the way it is made in List II.
+|! List I | List II |
+| A. Green hydrogen | I. From natural gas, and the carbon dioxide is caught and stored |
+| B. Blue hydrogen | II. From natural gas, and the carbon dioxide goes into the air |
+| C. Grey hydrogen | III. From water, split by electricity from renewable sources |
+a) A-III, B-I, C-II
+b) A-III, B-II, C-I
+c) A-I, B-III, C-II
+d) A-II, B-I, C-III
+ANS: a
+EXP: Green means no carbon in the process at all: water and renewable power. Blue and grey both start from natural gas and differ only in whether the carbon dioxide is caught, which is where option b goes wrong.
+
+N: 3
+U: 9
+T: Ten per cent law, calculation
+Q: In a grassland the grasses hold 20,000 kJ of energy that can be eaten. Grasshoppers eat the grass, frogs eat the grasshoppers and snakes eat the frogs. By the ten per cent law, how much of this energy reaches the snakes?
+a) 2,000 kJ
+b) 200 kJ
+c) 2 kJ
+d) 20 kJ
+ANS: d
+EXP: A tenth is passed on at each step: grasshoppers 2,000, frogs 200, snakes 20 kJ. There are three steps from grass to snake, so divide by 10 three times. Option b stops at the frogs.
+
+N: 4
+U: 9
+T: Parts of a nuclear reactor
+Q: Match the part of a nuclear reactor in List I with its job in List II.
+|! List I | List II |
+| A. Moderator | I. Carries the heat out of the core |
+| B. Control rods | II. Slows the neutrons down |
+| C. Coolant | III. Is split and gives off heat |
+| D. Fuel | IV. Absorb neutrons to check the reaction |
+a) A-IV, B-II, C-I, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-II, B-IV, C-III, D-I
+ANS: b
+EXP: The moderator slows neutrons and the control rods absorb them. Option a swaps these two, which is the usual slip: a moderator helps the chain reaction go on, while the rods hold it back.
+
+N: 5
+U: 9
+T: Energy from biomass, use of air
+Q: Heating wood strongly in a closed vessel with no oxygen at all, to get charcoal, oil and gas, is called
+a) gasification
+b) anaerobic digestion
+c) pyrolysis
+d) combustion
+ANS: c
+EXP: No oxygen plus strong heat is pyrolysis. Gasification, the tempting option, lets in a limited amount of air. Anaerobic digestion also works without oxygen, but bacteria do the work at mild warmth and the product is biogas.
+
+N: 6
+U: 9
+T: India's installed capacity, November 2026
+Q: Arrange these sources in increasing order of India's installed capacity on 30 November 2026.
+A. Wind
+B. Nuclear
+C. Solar
+D. Large hydro
+a) B, D, A, C
+b) B, A, D, C
+c) D, B, A, C
+d) B, D, C, A
+ANS: a
+EXP: Nuclear had 8.78 GW, large hydro 52.31, wind 59.77 and solar 180.54. The close pair is hydro and wind: hydro was ahead for decades, but wind has passed it, so option b uses the old order.
+
+N: 7
+U: 9
+T: Capacity and generation
+Q: Assertion (A): In India solar power has a larger share in installed capacity than in the electricity actually generated.
+Reason (R): A solar plant produces nothing at night and less than its full power on cloudy days.
+a) (A) is true, but (R) is false.
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is false, but (R) is true.
+d) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+ANS: d
+EXP: Capacity is what the plant could give at full power, generation is what it gave. Because the sun does not always shine, solar gives fewer units for each GW than coal or nuclear plants, so R explains A.
+
+N: 8
+U: 9
+T: Capacity factor, calculation
+Q: A solar plant of 1 MW produces 1,752 MWh in a year of 8,760 hours. Its capacity factor, that is, its actual output as a share of the output at full power all year, is
+a) 5 per cent
+b) 20 per cent
+c) 25 per cent
+d) 50 per cent
+ANS: b
+EXP: At full power all year it would give 1 x 8,760 = 8,760 MWh. The factor is 1,752 / 8,760 = 0.20, or 20 per cent. Option a comes from dividing the wrong way round (8,760 / 1,752 = 5).
+
+N: 9
+U: 9
+T: Conservation, in-situ
+Q: Which of these are methods of in-situ conservation?
+A. A sacred grove protected by a village
+B. Breeding of vultures in a centre away from the wild
+C. A biosphere reserve
+D. Storage of seeds at very low temperature
+a) A and C only
+b) A, B and C only
+c) B and D only
+d) C and D only
+ANS: a
+EXP: A grove and a biosphere reserve protect living things where they already live. The breeding centre and the cold store take them away from home, so they are ex-situ. Option b tempts because the vultures are to be set free later, but the work is done away from their habitat.
+
+N: 10
+U: 9
+T: Dams and rivers
+Q: Match the dam in List I with its river in List II.
+|! List I | List II |
+| A. Indira Sagar | I. Son |
+| B. Bansagar | II. Mahanadi |
+| C. Hirakud | III. Chambal |
+| D. Rana Pratap Sagar | IV. Narmada |
+a) A-III, B-I, C-II, D-IV
+b) A-IV, B-II, C-I, D-III
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-IV, C-II, D-III
+ANS: c
+EXP: Indira Sagar stands on the Narmada, Bansagar on the Son, Hirakud on the Mahanadi and Rana Pratap Sagar on the Chambal, below Gandhi Sagar. Option a swaps the Narmada and the Chambal, because both rivers have a dam with "Sagar" in its name.
+
+N: 11
+U: 9
+T: Fissile and fertile material
+Q: Which of these are fertile and not fissile materials?
+A. Uranium-235
+B. Uranium-238
+C. Plutonium-239
+D. Thorium-232
+a) A and C only
+b) A and B only
+c) C and D only
+d) B and D only
+ANS: d
+EXP: U-238 turns into fissile Pu-239 and thorium-232 into fissile U-233, so both are fertile. U-235 and Pu-239 split directly, so option a gives the fissile pair. Even numbers 238 and 232 are fertile, odd numbers are fissile: a hook that works for all the cases in the syllabus.
+
+N: 12
+U: 9
+T: Biodiversity hotspot, criteria
+Q: To be called a biodiversity hotspot, a region must have at least 1,500 species of endemic vascular plants and must have
+a) lost at least 30 per cent of its original natural vegetation
+b) at least 70 per cent of its original natural vegetation left
+c) lost at least 70 per cent of its original natural vegetation
+d) at least 30 per cent of its land under national parks
+ANS: c
+EXP: A hotspot is rich in species found nowhere else and also under great threat, so the second test is a loss of 70 per cent or more. Option b turns the figure round: only 30 per cent or less is left.

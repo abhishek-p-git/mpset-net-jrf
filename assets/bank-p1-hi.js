@@ -1,0 +1,1 @@
+(window.BANKHI=window.BANKHI||{}).p1={};

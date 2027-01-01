@@ -1,0 +1,708 @@
+# id: net-p1-2026-07-05-e
+# title: UGC NET Paper 1, 5 July 2026, evening
+# exam: UGC NET
+# cycle: June 2026
+# short: 5 Jul 2026 E
+# paper: 1
+# held: 5 July 2026, second shift
+# sort: 2026.06
+# key: Provisional answer key, as given with the paper by Vision JRF; NTA's final key may differ
+# source: https://visionjrf.com/previous-year-papers/p1-2026-07-05-e
+# complete: no, questions 22, 23 and 38 left out because the source shows them only as pictures
+
+P: 3000 candidates from six states appeared in an examination and 500 passed. The table gives each state's share of those who appeared and of those who passed.
+|! Share of candidates | A | B | C | D | E | F |
+| Appeared (% of 3000) | 20 | 12 | 8 | 22 | 25 | 13 |
+| Passed (% of 500) | 28 | 16 | 20 | 15 | 14 | 7 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: About what percent of the candidates who appeared from State C passed?
+a) 40.00%
+b) 250.12%
+c) 41.67%
+d) 28.00%
+ANS: c
+EXP: Passed from C: 20% of 500 = 100. Appeared from C: 8% of 3000 = 240. 100/240 = 41.67%. Do not divide 8 by 20 (that gives the trap 40%), because the two percentages have different totals.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Totals, table
+Q: Taking States D and F together, what is the difference between the number who appeared and the number who passed?
+a) 585
+b) 355
+c) 740
+d) 940
+ANS: d
+EXP: Appeared: 22 + 13 = 35% of 3000 = 1050. Passed: 15 + 7 = 22% of 500 = 110. 1050 - 110 = 940. Adding the percentages first saves two steps.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: The candidates who passed from States C and D together are what percent of those who appeared from these two states?
+a) 5.14%
+b) 51.43%
+c) 19.44%
+d) Insufficient data
+ANS: c
+EXP: Passed: 35% of 500 = 175. Appeared: 30% of 3000 = 900. 175/900 = 19.44%. "Insufficient data" tempts when no pass rate is printed, but both totals are given above the table.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Totals, table
+Q: How many candidates in all appeared from the states whose share of those who passed is lower than their share of those who appeared?
+a) 1200
+b) 1800
+c) 320
+d) 180
+ANS: b
+EXP: The states are D (15 < 22), E (14 < 25) and F (7 < 13). Their share of those who appeared is 22 + 25 + 13 = 60% of 3000 = 1800. Option d is 36% of 500, the number who passed from these states.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Totals, table
+Q: How many candidates in all passed from the states whose share of those who passed is higher than their share of those who appeared?
+a) 140
+b) 80
+c) 100
+d) 320
+ANS: d
+EXP: The states are A, B and C: 28 + 16 + 20 = 64% of 500 = 320. The other three options are the separate figures for A, B and C, left there for those who stop at one state.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-04
+T: Teaching methods, lecture-demonstration
+Q: In which method is the spoken word supported by various aids, so that learning is both by ear and by eye?
+a) Simulated instruction
+b) Lecture-demonstration method
+c) Project method
+d) Discovery method
+ANS: b
+EXP: The lecture is for the ear and the demonstration for the eye. In the project and discovery methods the learners do the work themselves, and simulation practises a role or a situation instead of showing and telling.
+
+N: 7
+U: 1
+L: p1-01-01
+T: Nature of teaching
+Q: What is teaching?
+a) Indoctrination
+b) Disciplining of learners
+c) Completing the syllabus
+d) Helping learners to construct knowledge
+ANS: d
+EXP: The present view is constructivist: the teacher makes it easier for learners to build knowledge for themselves. Indoctrination shuts out questions, and discipline and the syllabus are at most conditions of teaching, not its meaning.
+
+N: 8
+U: 1
+L: p1-01-06
+T: Evaluation, question paper
+Q: Arrange the steps in making a question paper in order.
+A. Design of the question paper
+B. Moderation
+C. Question-wise analysis
+D. Evaluation of the learning objectives
+E. Preparation of the blueprint
+a) D, C, E, A, B
+b) E, D, C, B, A
+c) D, A, E, C, B
+d) C, E, B, D, A
+ANS: c
+EXP: Objectives come first, then the design (weight of units and types of question), then the blueprint, which puts the design in a grid. After the questions are written each is analysed, and moderation closes the work. Options a and c both start with D; analysis cannot come before there is a design.
+
+N: 9
+U: 1
+L: p1-01-03
+T: Learning by experience
+Q: Which statements are correct?
+A. Children imitate adults because of an inborn habit of experimenting.
+B. We learn only by observation.
+C. To have experiences and to reflect on them is one of the best ways to learn.
+D. Skill includes proficiency, competence and expertise.
+E. We learn only by experience.
+a) A, B and E only
+b) A and D only
+c) B and E only
+d) C and D only
+ANS: d
+EXP: B and E both say "only", and each rules the other out, so both are false. Imitation is learning by watching others, not a habit of experimenting, so A is false too. That leaves C, Kolb's idea of learning by reflecting on experience, and D.
+
+N: 10
+U: 1
+L: p1-01-04
+T: Teaching methods, match
+Q: Match the method of teaching with what is done in it.
+| A. Analytic and synthetic | I. Making a working model |
+| B. Heuristic | II. Moving from the particular to the general and back |
+| C. Project | III. Breaking a complex problem into small parts |
+| D. Inductive-deductive | IV. Learners find facts and principles for themselves |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-I, C-III, D-II
+d) A-I, B-II, C-IV, D-III
+ANS: a
+EXP: To analyse is to break into parts (A-III), and heuristic comes from the Greek for "I find", so learners discover (B-IV). A project ends in a product such as a working model. Options a and b differ only in B and C, and the meaning of "heuristic" settles it.
+
+N: 11
+U: 2
+L: p1-02-06
+T: Multivariate analysis
+Q: What is the study of the relations among three or more variables called?
+a) Informal analysis
+b) Multivariate analysis
+c) Narrative analysis
+d) Discourse analysis
+ANS: b
+EXP: One variable is univariate, two are bivariate, and three or more are multivariate analysis. Narrative and discourse analysis are qualitative methods that work on stories and on language in use.
+
+N: 12
+U: 2
+L: p1-02-07
+T: Thesis format
+Q: Arrange the parts of a dissertation in the usual order.
+A. Conclusion
+B. Introduction
+C. Research methods
+D. Literature review
+E. Discussion
+a) B, C, D, A, E
+b) B, D, C, E, A
+c) C, D, B, E, A
+d) B, D, E, C, A
+ANS: b
+EXP: Introduction, review of literature, methods, (results and) discussion, conclusion. The review comes before the methods, because it shows the gap that the methods are chosen to fill, and a discussion can only follow the work done.
+
+N: 13
+U: 2
+L: p1-02-01
+T: Inductive research, steps
+Q: Arrange the steps of inductive research in order.
+A. Making a generalization
+B. Framing the research question
+C. Collecting the data needed
+D. Examining the cases for what they have in common
+a) A, B, D, C
+b) C, D, A, B
+c) B, A, C, D
+d) B, C, D, A
+ANS: d
+EXP: Induction climbs from cases to a general statement, so the generalization must come last, and only option d has it there. In deductive research the general statement (a hypothesis) would come near the beginning.
+
+N: 14
+U: 2
+L: p1-02-02
+T: Qualitative research, limits
+Q: Which of these are limitations of qualitative research?
+A. Difficulty in generalising
+B. Difficulty in reaching in-depth meaning
+C. Difficulty in repeating the study
+D. Less room for random selection of the sample
+E. Naturalistic enquiry
+a) A, B and E only
+b) D, C and E only
+c) A, C and D only
+d) D, B and E only
+ANS: c
+EXP: Small, purposive samples and a close link with one setting make generalising, repeating and random sampling hard. In-depth meaning and the natural setting are its strengths, so any option with B or E is out.
+
+N: 15
+U: 2
+L: p1-02-05
+T: Research terms, match
+Q: Match the area of research with its main concern.
+| A. Ethics | I. Representativeness |
+| B. Content analysis | II. Consistency |
+| C. Reliability | III. Anonymity and confidentiality |
+| D. Sampling | IV. Subjects and themes |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-II, C-III, D-I
+c) A-I, B-II, C-IV, D-III
+d) A-II, B-III, C-I, D-IV
+ANS: a
+EXP: Reliability always goes with consistency (C-II), and only option a has that pair. A sample must represent its population, ethics protects the people studied, and content analysis counts or codes subjects and themes.
+
+N: 16
+U: 4
+L: p1-04-01
+T: Communication process, sender
+Q: In communication, the person or device that starts and transmits a message is the
+a) receiver
+b) noise
+c) sender
+d) medium
+ANS: c
+EXP: The sender (source) encodes and sends the message. The medium only carries it, the receiver decodes it, and noise is whatever disturbs it on the way.
+
+N: 17
+U: 4
+L: p1-04-01
+T: Communication in organisations, upward
+Q: Which communication flows from lower to higher levels and lets employees share their concerns and ideas with the management?
+a) Upward
+b) Downward
+c) Horizontal
+d) Diagonal
+ANS: a
+EXP: The direction gives the name: from staff to management is upward, as in reports, suggestions and complaints. Downward is orders and instructions, horizontal is between equals, and diagonal crosses both level and department.
+
+N: 18
+U: 4
+L: p1-04-05
+T: Media history, order
+Q: Arrange these developments in order of time.
+A. Motion picture
+B. Printing press
+C. Newspaper
+D. YouTube
+E. Telephone
+a) A, B, C, E, D
+b) B, C, A, E, D
+c) B, C, E, A, D
+d) D, C, E, A, B
+ANS: c
+EXP: Printing press about 1440, newspaper early 1600s, telephone 1876, motion picture in the 1890s, YouTube 2005. The close pair is E and A: the telephone came some twenty years before the first film shows of the Lumière brothers in 1895.
+
+N: 19
+U: 4
+L: p1-04-01
+T: Johari window
+Q: Which of these are among the four panes of the Johari window?
+A. Hidden
+B. Hot
+C. Blind
+D. Cold
+E. Unknown
+a) A, C and B only
+b) C, D and E only
+c) A, C and E only
+d) B, C and D only
+ANS: c
+EXP: The four panes are open, blind, hidden and unknown, formed by what is known or not known to oneself and to others. "Hot" and "cold" belong to talk about media (McLuhan), not to this window by Joseph Luft and Harry Ingham.
+
+N: 20
+U: 4
+L: p1-04-05
+T: Folk media
+Q: Match the folk medium with the region it comes from.
+| A. Dashavtar | I. Karnataka |
+| B. Jatra | II. Gujarat |
+| C. Bhavai | III. Konkan |
+| D. Yakshagana | IV. West Bengal |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-III, C-IV, D-I
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: Yakshagana is the dance drama of Karnataka, Jatra the travelling theatre of Bengal, Bhavai the folk theatre of Gujarat and Dashavtar that of the Konkan coast. Options a and d agree on Jatra and Bhavai; Yakshagana decides.
+
+N: 21
+U: 5
+L: p1-05-07
+T: Speed, common factor
+Q: A car covers distances of 320 km, 640 km and 720 km at the same speed, and each time the number of hours is exact (a whole number). What is the speed of the car?
+a) 240 km/h
+b) 80 km/h
+c) 160 km/h
+d) 120 km/h
+ANS: b
+EXP: The speed must divide all three distances. The highest common factor of 320, 640 and 720 is 80, giving 4, 8 and 9 hours. 160 fails on 720, and 240 and 120 fail on 320.
+
+N: 24
+U: 5
+L: p1-05-06
+T: Profit and loss
+Q: Articles P and Q are sold for 18 rupees each, with a profit of 20% on P and a loss of 20% on Q. Match the two lists.
+| A. Cost price of P | I. 4 |
+| B. Cost price of Q | II. 15 |
+| C. Total loss | III. 22.5 |
+| D. Percentage of total loss | IV. 1.5 |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-II, C-I, D-IV
+c) A-IV, B-I, C-III, D-II
+d) A-I, B-II, C-IV, D-III
+ANS: a
+EXP: P: 18/1.2 = 15. Q: 18/0.8 = 22.5. Total cost 37.5, total sale 36, loss 1.5, and 1.5/37.5 = 4%. Shortcut: with equal selling prices and the same percent x of profit and loss, there is always a loss of x squared over 100, here 400/100 = 4%.
+
+N: 25
+U: 5
+L: p1-05-01
+T: Number series, match
+Q: Match each series with its missing number.
+| A. 2, 2, 5, 13, ?, 52 | I. 33 |
+| B. 1, 9, ?, 49, 81, 121 | II. 25 |
+| C. 3, 5, 9, 17, ?, 65 | III. 34 |
+| D. 4, 6, 10, 16, 24, ? | IV. 28 |
+a) A-IV, B-I, C-III, D-II
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-II, B-III, C-I, D-IV
+ANS: c
+EXP: A: differences 0, 3, 8, 15, 24, so 13 + 15 = 28. B: squares of odd numbers, so 25. C: differences 2, 4, 8, 16, so 33. D: differences 2, 4, 6, 8, 10, so 34. Series B is the quickest, and B-II alone gives option c.
+
+N: 26
+U: 6
+L: p1-06-09
+T: Vyapti
+Q: What is the constant link between the middle term and the major term called?
+a) Paksadharmita
+b) Vyapti
+c) Nigamana
+d) Pratijna
+ANS: b
+EXP: Vyapti is the unfailing link of hetu with sadhya: wherever there is smoke there is fire. Paksadharmita is the presence of the middle term in the minor term (smoke on the hill), and pratijna and nigamana are the first and last members of the syllogism.
+
+N: 27
+U: 6
+L: p1-06-04
+T: Syllogism, rules
+Q: Put these rules for testing a syllogism for formal fallacies in their usual order.
+A. Distribute the middle term in at least one premise.
+B. Avoid two negative premises.
+C. A term distributed in the conclusion must be distributed in the premises.
+D. Avoid four terms.
+E. If either premise is negative, the conclusion must be negative.
+a) A, C, B, E, D
+b) C, A, E, B, D
+c) A, B, C, D, E
+d) D, A, C, B, E
+ANS: d
+EXP: The textbook order (Copi) goes from terms, to distribution, to quality: three terms only, middle distributed, no illicit major or minor, no two negative premises, negative premise gives negative conclusion. The number of terms is checked first, since without exactly three terms there is no syllogism to test.
+
+N: 28
+U: 6
+L: p1-06-04
+T: Syllogism, validity
+Q: Which of these propositions together form a valid syllogism?
+A. All balls are locks.
+B. All keys are locks.
+C. All keys are balls.
+D. Some keys are locks.
+E. Some locks are balls.
+a) A, C and D only
+b) C, D and E only
+c) B, E and D only
+d) C, E and A only
+ANS: a
+EXP: From "all balls are locks" and "all keys are balls" it follows that all keys are locks, and so, if keys exist, that some keys are locks (D). Check: option b also gives a valid form, AII in the third figure (all keys are balls, some keys are locks, so some locks are balls), and it needs no assumption that keys exist, so modern logic would prefer b.
+
+N: 29
+U: 6
+L: p1-06-04
+T: Syllogism, rules
+Q: Which conditions does a valid syllogism need?
+A. The middle term is present in the conclusion.
+B. The middle term is distributed in at least one premise.
+C. There must be two negative premises.
+D. The conclusion is drawn from the premises.
+E. The middle term is present only in the premises.
+a) A, D and C only
+b) B, E and A only
+c) A, B and C only
+d) B, D and E only
+ANS: d
+EXP: The middle term links the other two and then drops out, so E is right and A is wrong. Two negative premises prove nothing, so C is wrong. Every option but d has A or C in it.
+
+N: 30
+U: 6
+L: p1-06-01
+T: Reasoning, types
+Q: Match the movement of thought with the type of reasoning.
+| A. From the unknown to the known | I. Inductive |
+| B. From the known to the unknown | II. Transcendental |
+| C. From reason to experience and back to reason | III. Deductive |
+| D. From man to reality | IV. Existential |
+a) A-II, B-III, C-IV, D-I
+b) A-IV, B-I, C-III, D-II
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-IV, C-III, D-II
+ANS: c
+EXP: Induction goes from known cases to what is not yet known (B-I). Starting from man is the mark of existential thought (D-IV), and the link between reason and experience is Kant's transcendental method (C-II). That leaves deduction for A.
+
+N: 31
+U: 8
+L: p1-08-01
+T: ICT acronyms
+Q: What does GPU stand for?
+a) General Processing Unit
+b) Graphics Processing Unit
+c) Giga Processing Unit
+d) Game Processing Unit
+ANS: b
+EXP: A Graphics Processing Unit does many simple calculations side by side, first for pictures on the screen and now also for artificial intelligence. Games use it heavily, which makes option d a trap, but the G is for graphics.
+
+N: 32
+U: 8
+L: p1-08-04
+T: Cheque clearing, steps
+Q: Banks clear cheques through a central clearing centre. Arrange the steps in order.
+A. The clearing centre processes the cheque.
+B. The digital signatures are checked and the cheque is passed.
+C. The cheques are sorted by their sort codes.
+D. The bank of the account holder sends the cheque to the clearing centre.
+E. An unpaid cheque goes back to the account holder's bank.
+a) D, A, B, C, E
+b) A, D, C, B, E
+c) D, A, C, B, E
+d) A, D, B, C, E
+ANS: c
+EXP: The cheque must first reach the centre (D), where it is processed (A) and sorted by bank (C). Only then can the paying bank check the signature (B), and cheques that fail go back (E). Options a and c differ in C and B: sorting by bank comes before the check by the bank.
+
+N: 33
+U: 8
+L: p1-08-03
+T: World Wide Web standards
+Q: Which of these are standards on which the "Web" is built?
+A. HTML
+B. WWW
+C. URL
+D. NIC
+E. HTTP
+a) A, B and D only
+b) A, C and D only
+c) A, C and E only
+d) C, D and E only
+ANS: c
+EXP: Tim Berners-Lee's web rests on HTML for pages, URL for addresses and HTTP for transfer. WWW is the web itself, not one of its standards, and NIC is a network card.
+
+N: 34
+U: 8
+L: p1-08-04
+T: Language translators
+Q: Which of these are language translators?
+A. Assembler
+B. Processor
+C. Compiler
+D. Loader
+E. Interpreter
+a) A and B only
+b) B and D only
+c) A, C and E only
+d) C, D and E only
+ANS: c
+EXP: An assembler turns assembly language into machine code, a compiler translates a whole high-level program at once, and an interpreter does it line by line. A loader only puts a ready program into memory, and the processor runs it.
+
+N: 35
+U: 8
+L: p1-08-04
+T: Malware, types
+Q: Match the malware with what it does.
+| A. Worm | I. Keeps users from reaching their own data |
+| B. Spyware | II. Opens the system to access by a malicious user |
+| C. Ransomware | III. Spreads to other computers through the network |
+| D. Trojan | IV. Records information and sends it out without consent |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-III, C-II, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-III, C-I, D-II
+ANS: c
+EXP: A worm copies itself over the network, spyware watches and reports, ransomware locks the data and asks for money, and a Trojan looks harmless but opens a back door. Options a and c differ in C and D; "ransom" explains C-I.
+
+N: 36
+U: 9
+L: p1-09-07
+T: International Solar Alliance
+Q: The International Solar Alliance's Ease of Doing Solar (EODS) 2025 put 123 countries into four categories. In which category is India?
+a) Achiever
+b) Influencer
+c) Progressive
+d) Potential
+ANS: a
+EXP: The key places India among the Achievers. This fits its record: India helped to found the ISA with France in 2015, hosts its headquarters at Gurugram and crossed 100 GW of solar capacity in 2025. "Potential" would suit a country that has hardly begun.
+
+N: 37
+U: 9
+L: p1-09-07
+T: Environmental conferences, order
+Q: Arrange these events in order of time.
+A. New Delhi Conference of the International Law Association
+B. UN Millennium Declaration
+C. UN Convention on the Law of the Sea
+D. Delhi Sustainable Development Summit
+E. Johannesburg Summit on Sustainable Development
+a) B, A, C, E, D
+b) C, B, D, A, E
+c) D, A, B, C, E
+d) E, B, A, C, D
+ANS: b
+EXP: Law of the Sea 1982, Millennium Declaration 2000, first Delhi Sustainable Development Summit 2001, the International Law Association at New Delhi in April 2002 and Johannesburg in August and September 2002. Only option b begins with the event of 1982.
+
+N: 39
+U: 9
+L: p1-09-05
+T: Bioenergy programmes
+Q: Which were the major bioenergy programmes of the Department of Non-Conventional Energy Sources (DNES), Government of India?
+A. Biogas conservation
+B. Biodiversity conservation
+C. Production of fuel wood
+D. Biogas gasification
+E. Bioremediation of pollutants
+a) A, B and C only
+b) A, B and D only
+c) A, C and D only
+d) A, C and E only
+ANS: c
+EXP: Keep to what gives energy: biogas, fuel wood and gasification. Biodiversity conservation protects species and bioremediation cleans up pollution; neither makes fuel. The department, set up in 1982, became a ministry in 1992 and is now the Ministry of New and Renewable Energy.
+
+N: 40
+U: 9
+L: p1-09-01
+T: Sustainable Development Goals
+Q: Match the Sustainable Development Goal with its subject.
+| A. SDG 7 | I. Life below water |
+| B. SDG 12 | II. Responsible consumption and production |
+| C. SDG 14 | III. Affordable and clean energy |
+| D. SDG 15 | IV. Life on land |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-I, C-IV, D-III
+c) A-III, B-II, C-I, D-IV
+d) A-III, B-IV, C-II, D-I
+ANS: c
+EXP: 7 is energy, 12 consumption and production, 14 water and 15 land. Remember 13, 14, 15 as air (climate), water, land. Options c and d share A-III, and 15 as land decides.
+
+N: 41
+U: 10
+L: p1-10-04
+T: Unnat Bharat Abhiyan
+Q: Which scheme links institutions of higher education with society and the villages?
+a) Unnat Bharat Abhiyan
+b) Gram Vishwavidyalayas
+c) Ek College Ek Gaon
+d) Ek Bharat Shrestha Bharat
+ANS: a
+EXP: Under Unnat Bharat Abhiyan, started in 2014 with IIT Delhi as coordinator, institutions adopt clusters of villages and work on their problems. Ek Bharat Shrestha Bharat pairs states for cultural exchange, and option c only sounds like a scheme because of the words "college" and "village".
+
+N: 42
+U: 10
+L: p1-10-02
+T: School systems, order
+Q: Arrange these institutions by year of establishment.
+A. Jawahar Navodaya Vidyalayas
+B. Kendriya Vidyalaya Sangathan
+C. Kasturba Gandhi Balika Vidyalaya
+D. Rashtriya Indian Military College
+E. Sainik Schools Society
+a) D, A, B, E, C
+b) C, A, D, B, E
+c) D, E, B, A, C
+d) A, C, D, E, B
+ANS: c
+EXP: The Military College at Dehradun is of 1922, the Sainik Schools of 1961, the Kendriya Vidyalayas of the early 1960s just after them, Navodaya Vidyalayas of the mid 1980s (NPE 1986) and Kasturba Gandhi Balika Vidyalayas of 2004. D first and C last leave options a and c, and Navodaya is later than Kendriya.
+
+N: 43
+U: 10
+L: p1-10-05
+T: Value education, dvesha
+Q: Which defects are forms of dvesha (aversion)?
+A. Droha (malice)
+B. Krodha (anger)
+C. Trishna (the wish to have what belongs to others, by right or wrong means)
+D. Irshya (jealousy)
+E. Kama (lust)
+a) A, B and C only
+b) A, B and D only
+c) B, C and E only
+d) B, C and D only
+ANS: b
+EXP: In Nyaya the defects fall under raga (attachment), dvesha (aversion) and moha (delusion). Malice, anger and jealousy push away, so they are dvesha; craving and lust pull towards an object, so they are raga. Any option with C or E is out.
+
+N: 44
+U: 10
+L: p1-10-05
+T: Value education, kinds of values
+Q: Match the quality with the kind of value.
+| A. Secularism | I. Religious value |
+| B. Empathy | II. Social value |
+| C. Civic sense | III. Moral value |
+| D. Sin and virtue | IV. Constitutional value |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-III, C-II, D-I
+d) A-I, B-II, C-IV, D-III
+ANS: c
+EXP: "Secular" stands in the Preamble, so secularism is a constitutional value (A-IV), found only in option c. Sin and virtue are ideas of religion, civic sense concerns life in society, and empathy is moral.
+
+N: 45
+U: 10
+L: p1-10-05
+T: Value education, kleshas of Yoga
+Q: Match the affliction with its meaning.
+| A. Avidya | I. Resisting pain and what causes it |
+| B. Raga | II. Recalling a pleasure felt before |
+| C. Abhinivesa | III. Seeing something permanent in what is passing |
+| D. Dvesha | IV. Fear of death, found in the worm and the wise man alike |
+a) A-III, B-II, C-IV, D-I
+b) A-IV, B-III, C-I, D-II
+c) A-I, B-IV, C-II, D-III
+d) A-II, B-I, C-III, D-IV
+ANS: a
+EXP: These are four of the five kleshas in Patanjali's Yoga Sutras; the fifth is asmita, egoism. Avidya is ignorance, which takes the passing for the permanent, raga follows pleasure, dvesha follows pain, and abhinivesa is clinging to life.
+
+P: (Passage summarised in our own words.) Many countries freed from colonial rule still keep the habits and systems of that time. Their ministries often make edicts and laws by themselves and pass by weak parliaments. This comes from the colonial period, when the main decisions were taken abroad and parliaments were largely for show. Local power was with the executive: foreign governors general and foreign civil servants. These countries also have strong militaries and weak civilian control over them, which is left over from the control once exercised by a foreign military. Some ruling elites came to power by overthrowing the colonial regime, but they never gave up its system of control.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: postcolonial government
+Q: The system of government in some postcolonial countries can be seen as the rule of elites who
+a) decolonized the postcolonial systems
+b) destroyed colonialism
+c) gave up the system of control
+d) never gave up the system of control
+ANS: d
+EXP: The passage says that the elites removed the colonial rulers but kept the structure of control. Option b is tempting, since they did overthrow the regime, but the point is that colonialism lived on in the system; c says the exact opposite.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: postcolonial government
+Q: According to the passage, where parliaments were weak, who held local power?
+a) Foreign military generals and foreign civil servants
+b) Native governors general and foreign civil servants
+c) Foreign governors general and native civil servants
+d) Foreign governors general and foreign civil servants
+ANS: d
+EXP: Both groups named in the passage were foreign: the governors general and the civil servants. Options b and c change one of the two to "native", and a changes governors into military generals, so read each word of the pair.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: postcolonial government
+Q: Which is an example of something left over from the military control of a foreign army?
+a) Strong militaries and strong civil control
+b) Strong militaries and weak civil control
+c) Weak militaries and strong civil control
+d) Diversified militaries and strong civil control
+ANS: b
+EXP: The passage puts a strong military beside weak civilian control as the inheritance of foreign armies. The other three options all speak of strong civil control, which is just what is missing.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: postcolonial government
+Q: Where parliaments are weak, the ministers in such governments issue
+a) oral diktats
+b) fanciful arguments
+c) dictatorial whims
+d) edicts and laws
+ANS: d
+EXP: The ministries make edicts and laws on their own. Options a and c have the right mood but not the words of the passage; choose what the text says, not what it makes you feel.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: postcolonial government
+Q: According to the passage, colonial ways continue in postcolonial nations through
+a) weak parliaments
+b) weak militaries
+c) a weak press
+d) weak educational systems
+ANS: a
+EXP: Weak parliaments, passed by in the making of laws, are the sign of the colonial inheritance. The militaries are strong, not weak, and the press and education are not mentioned.

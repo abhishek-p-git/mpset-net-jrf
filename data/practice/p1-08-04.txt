@@ -1,0 +1,150 @@
+# id: pr-p1-08-04
+# title: Practice: Software, files, security and new terms
+# paper: 1
+# lesson: p1-08-04
+
+N: 1
+U: 8
+T: Excel, copying a formula
+Q: Cell D3 of a spreadsheet holds the formula =$B2*C$1. It is copied to cell F6. What does F6 hold?
+a) =$B5*E$1
+b) =$D5*E$4
+c) =$B2*E$1
+d) =$B5*C$1
+ANS: a
+EXP: From D3 to F6 is two columns to the right and three rows down. $B2 keeps its column and moves its row: $B5. C$1 keeps its row and moves its column: E$1. Option b moves the locked parts as well.
+
+N: 2
+U: 8
+T: Excel, AVERAGE
+Q: Cells A1 to A5 hold 10, the word "absent", 20, nothing, and 0. What does =AVERAGE(A1:A5) show?
+a) 6
+b) 7.5
+c) 15
+d) 10
+ANS: d
+EXP: AVERAGE uses only the cells with numbers: 10, 20 and 0, so 30/3 = 10. The word and the empty cell are left out, but the 0 counts. Option a divides by all five cells, and option c leaves the 0 out.
+
+N: 3
+U: 8
+T: Compiler and interpreter
+Q: Which program translates a high-level program line by line while it runs?
+a) Compiler
+b) Assembler
+c) Interpreter
+d) Linker
+ANS: c
+EXP: The interpreter takes one line, carries it out and goes to the next, so it stops at the first mistake. A compiler, the tempting option, translates the whole program before it runs. An assembler handles assembly language.
+
+N: 4
+U: 8
+T: Cloud service models
+Q: Match the cloud service with its use.
+| A. SaaS | I. A firm rents virtual machines and storage and installs everything itself |
+| B. PaaS | II. A teacher writes in an online word processor without installing anything |
+| C. IaaS | III. A programmer builds and runs an app on ready-made tools of the provider |
+a) A-III, B-II, C-I
+b) A-II, B-III, C-I
+c) A-II, B-I, C-III
+d) A-I, B-III, C-II
+ANS: b
+EXP: S is for software that you simply use, P for a platform to build on, I for infrastructure, that is machines and storage. The more the provider does for you, the further you are on the side of SaaS.
+
+N: 5
+U: 8
+T: Malware, kinds
+Q: A program enters one computer of a college through a weak spot in the system and then copies itself to all the others overnight, although nobody opens a file. What is it?
+a) Virus
+b) Trojan horse
+c) Adware
+d) Worm
+ANS: d
+EXP: The marks of a worm are that it copies itself and needs no help from a user. A virus also copies itself, but it hangs on to a file and waits until somebody opens it.
+
+N: 6
+U: 8
+T: Digital signature and encryption
+Q: Read the assertion and the reason.
+Assertion (A): A digital signature shows the receiver that a document was not changed on the way.
+Reason (R): A digital signature hides the content of the document from everybody except the receiver.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: The signature proves who signed and that the text is unchanged, but everybody can still read the text. Hiding the content is the work of encryption, so R is false.
+
+N: 7
+U: 8
+T: File formats
+Q: Which group holds only formats of text documents?
+a) .docx, .odt, .txt
+b) .docx, .xlsx, .pdf
+c) .txt, .csv, .svg
+d) .odt, .mdb, .pdf
+ANS: a
+EXP: .odt is the document format of LibreOffice and OpenOffice. In the other groups .xlsx and .csv are for tables, .svg for drawings and .mdb for databases; one stranger is enough to remove a group.
+
+N: 8
+U: 8
+T: Machine learning, kinds
+Q: A mail program is trained with thousands of mails that people have marked as "spam" or "not spam". After that it sorts new mails by itself. What is this kind of learning called?
+a) Unsupervised learning
+b) Supervised learning
+c) Reinforcement learning
+d) Rote learning
+ANS: b
+EXP: The examples carry the right answer, as if a teacher stood by, so the learning is supervised. Without the marks, the program could only form groups of similar mails, which would be unsupervised learning.
+
+N: 9
+U: 8
+T: New terms
+Q: Match the term with its meaning.
+| A. Blockchain | I. Pictures are added to the view of the real world |
+| B. Internet of Things | II. A shared list of records in linked blocks that is very hard to alter |
+| C. Augmented reality | III. A lifelike but false video or voice |
+| D. Deepfake | IV. Everyday objects with sensors that send data over the internet |
+a) A-IV, B-II, C-I, D-III
+b) A-II, B-IV, C-III, D-I
+c) A-II, B-IV, C-I, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: Blockchain has linked blocks and the Internet of Things has objects, so A-II and B-IV. To augment means to add, so C-I. Option b swaps augmented reality and deepfake: both change a picture, but only one of them sets out to deceive.
+
+N: 10
+U: 8
+T: Frauds that use people
+Q: A caller says that he is from your bank and asks you for the code that has just come to your phone. What is this fraud called?
+a) Smishing
+b) Spoofing
+c) Spamming
+d) Vishing
+ANS: d
+EXP: Vishing is phishing by voice. Smishing would use a text message to trick you; here the message with the code is real, and the trick is in the call. Spoofing means faking an address or a number, which may help the caller but is not the name of the whole fraud.
+
+N: 11
+U: 8
+T: Software licences, statements
+Q: Which statements are correct?
+I. A user of open source software may study and change its source code.
+II. Freeware always comes with its source code.
+III. Shareware is given for a trial before payment.
+a) I and III only
+b) I and II only
+c) II and III only
+d) I, II and III
+ANS: a
+EXP: Freeware costs nothing, but its code normally stays closed, so II is false. The open code is the mark of open source, and the trial is the mark of shareware.
+
+N: 12
+U: 8
+T: Artificial intelligence, terms
+Q: Two statements are given.
+Statement I: Machine learning is a part of artificial intelligence.
+Statement II: When a language model gives a confident but false answer, this is called a hallucination.
+a) Statement I is correct but Statement II is incorrect
+b) Both Statement I and Statement II are correct
+c) Both Statement I and Statement II are incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: b
+EXP: AI is the widest circle, machine learning lies inside it and deep learning inside that. A language model predicts likely words, so a false sentence can sound as sure as a true one; that is why its facts must be checked.

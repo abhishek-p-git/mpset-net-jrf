@@ -1,0 +1,575 @@
+# id: net-2016-07-p3
+# title: UGC NET English, July 2016, Paper 3
+# exam: UGC NET
+# cycle: July 2016
+# short: Jul 2016 P3
+# paper: 2
+# held: 10 July 2016
+# sort: 2016.07
+# key: EnglishFolio's own answers, worked out from sources it cites; the page says no public copy of CBSE's key for this session survives
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/july-2016-paper-3/
+# complete: no, 44 of 75; questions 33-61 left out because they could not be read from the page within our limit of reads, and 74-75 because the page text is cut off before them
+
+N: 1
+U: 3
+L: p2-03-03
+T: Thackeray, Vanity Fair
+Q: Which Thackeray novel ends by asking which of us is happy in this world?
+a) *The History of Henry Esmond*
+b) *Vanity Fair*
+c) *The Luck of Barry Lyndon*
+d) *Pendennis*
+ANS: b
+EXP: The last paragraph begins "Ah! Vanitas Vanitatum! Which of us is happy in this world?" and then shuts the puppets back in their box. The Latin phrase, "vanity of vanities", points straight to the title.
+
+N: 2
+U: 1
+L: p2-01-07
+T: Jonson, The Alchemist
+Q: In Jonson's *The Alchemist*, why does Lovewit leave his house, so that Face and Subtle can run their tricks there?
+a) To visit a father he has not seen for a long time
+b) To look for new ways of making money
+c) Because of an outbreak of plague
+d) To go on a pilgrimage
+ANS: c
+EXP: The verse Argument at the start says "The sickness hot, a master quit, for fear, / His house in town". Money is the aim of the tricksters he leaves behind, not of Lovewit.
+
+N: 3
+U: 1
+L: p2-01-10
+T: Kitchen sink drama
+Q: Who wrote the 1954 article "The Kitchen Sink", about a gritty and direct realism?
+a) Martin Harrison
+b) Stan Smith
+c) David Sylvester
+d) Philip Callow
+ANS: c
+EXP: Sylvester was an art critic, and his article in *Encounter* was about painters such as John Bratby. The label then passed to plays like Osborne's *Look Back in Anger* and Wesker's *Roots*.
+
+N: 4
+U: 1
+L: p2-01-02
+T: Everyman
+Q: Which of these is NOT an allegorical character in *Everyman*?
+a) Kindred
+b) Strength
+c) Christian
+d) Discretion
+ANS: c
+EXP: Christian is the hero of Bunyan's *The Pilgrim's Progress*, written nearly two centuries later. In *Everyman*, Kindred refuses to go with the hero at once, while Strength and Discretion leave him at the grave.
+
+N: 5
+U: 6
+L: p2-06-01
+T: Wilkins, Bhagavad Gita
+Q: Who first translated the *Bhagavad Gita* into English?
+a) Charles Wilkins
+b) Nathaniel Halhed
+c) William Jones
+d) Barbara Stoler Miller
+ANS: a
+EXP: Wilkins's *Bhagvat-Geeta* came out in London in 1785 with the support of Warren Hastings. Jones is the tempting choice, but his famous translations are *Sacontala* and the laws of Manu, and Halhed is known for *A Code of Gentoo Laws*.
+
+N: 6
+U: 8
+L: p2-08-05
+T: Coleridge, Biographia Literaria
+Q: In *Biographia Literaria*, Coleridge treats imagination as the faculty by which
+a) the soul perceives the many different appearances of the universe
+b) the soul perceives the spiritual unity of the universe
+c) the mind gathers images by the power of association
+d) the mind separates images by the power of discrimination
+ANS: b
+EXP: For Coleridge the imagination unifies: the secondary imagination dissolves things in order to recreate them as a whole. Option c describes fancy, which only collects ready-made images by association. The words of option b are the examiner's and not a quotation from the book.
+
+N: 7
+U: 3
+L: p2-04-03
+T: Swift, Gulliver's Travels
+Q: In *Gulliver's Travels*, why do the Houyhnhnms have so few words?
+a) They have fewer wants and passions than human beings
+b) They think language is morally corrupt
+c) Speech is hard for them because they are horses
+d) They prefer action to words
+ANS: a
+EXP: Gulliver explains that their language is not rich in words because their wants and passions are fewer than ours. They even have no word for lying and must call it "the thing which was not", but that is a result of their honest life and not a distrust of speech.
+
+N: 8
+U: 2
+L: p2-02-15
+T: A. D. Hope, The Wandering Islands
+Q: What was A. D. Hope's first published book of poems?
+a) *Native Companions*
+b) *The Wandering Islands*
+c) *A Midsummer Eve's Dream*
+d) *The Cave and the Spring*
+ANS: b
+EXP: *The Wandering Islands* appeared in 1955, when the Australian poet was already 48. The other three are books of his criticism, so the question can be solved by asking which title is a book of verse.
+
+N: 9
+U: 5
+L: p2-05-09
+T: Language teaching, assumptions
+Q: Which of these is a wrong assumption in language teaching?
+a) Learners pick up a language by using it in real situations
+b) The learner's first language plays an important part
+c) Teaching should centre on communicative activities
+d) Teaching should put writing before speech
+ANS: d
+EXP: Since the Direct Method, most approaches have treated speech as primary and writing as something that builds on it. Option d describes the older Grammar-Translation habit. The other three are accepted in communicative teaching.
+
+N: 10
+U: 3
+L: p2-03-12
+T: Narayan, The Man-Eater of Malgudi
+Q: In which R. K. Narayan novel is the myth of Bhasmasura used?
+a) *The Man-Eater of Malgudi*
+b) *The Financial Expert*
+c) *The English Teacher*
+d) *The World of Nagaraj*
+ANS: a
+EXP: Bhasmasura was a demon who destroyed himself by touching his own head. Vasu, the taxidermist who bullies Nataraj, dies in the same way, by striking his own forehead to kill a mosquito.
+
+N: 11
+U: 5
+L: p2-05-07
+T: Middle English, loan words
+Q: From which two of these languages did Middle English borrow a large number of words?
+I. Celtic
+II. Latin
+III. French
+IV. Old Norse
+a) I and II
+b) II and III
+c) II and IV
+d) III and IV
+ANS: b
+EXP: After 1066 French supplied words for law, food, rank and art, and Latin supplied words for learning and the church. Old Norse is the tempting option, but most of that borrowing came from Viking contact before the Conquest. Celtic gave very few words at any time.
+
+N: 12
+U: 4
+L: p2-04-01
+T: Bible translations
+Q: Which is the correct order in time of these English Bible translations (KJV = King James Version, RSV = Revised Standard Version, HCSB = Holman Christian Standard Bible)?
+a) KJV, Tyndale, RSV, HCSB
+b) RSV, KJV, Tyndale, HCSB
+c) Tyndale, KJV, RSV, HCSB
+d) RSV, HCSB, KJV, Tyndale
+ANS: c
+EXP: Tyndale's New Testament was printed in 1526, the King James Version in 1611, the complete Revised Standard Version in 1952 and the Holman Bible in 2004. Knowing that Tyndale came first is enough, since only option c starts with him.
+
+N: 13
+U: 3
+L: p2-03-07
+T: Joyce, Finnegans Wake
+Q: What is the last word of Joyce's *Finnegans Wake*?
+a) No
+b) The
+c) Morning!
+d) Jaysus
+ANS: b
+EXP: The book stops in the middle of a sentence at "the", and that sentence runs on into "riverrun", the first word of the book, so the whole forms a circle. The last word of *Ulysses* is "Yes".
+
+N: 14
+U: 9
+L: p2-09-06
+T: Kolodny, reading and paradigms
+Q: Read the assertion and the reason.
+Assertion (A): In so far as we are taught how to read, what we engage is not texts but paradigms.
+Reason (R): We take meaning from a text according to what we need or desire, that is, according to the critical assumptions we bring to it.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Both statements come from the argument of Annette Kolodny's feminist essay "Dancing Through the Minefield" (1980). Our training gives us assumptions, and we then find what these allow us to find, so R says why we meet paradigms and not bare texts.
+
+N: 15
+U: 9
+L: p2-09-03
+T: Foucault, discourse
+Q: In Foucault's work, what does "discourse" best mean?
+a) The power of persuasion found in all speech and writing
+b) The select language that powerful people use
+c) Conceptual frameworks that make some kinds of thought possible and limit others
+d) The ability to suggest a transcendental meaning
+ANS: c
+EXP: A discourse, such as that of medicine, decides what can be said, who may say it and what counts as true. Option b is tempting because of the link with power, but for Foucault discourse shapes everyone and does not belong to a ruling group.
+
+N: 16
+U: 3
+L: p2-03-01
+T: Behn, Oroonoko
+Q: Which two descriptions fit the narrator of *Oroonoko*?
+I. A woman
+II. Oroonoko
+III. Someone who claims to be an eyewitness
+IV. Trefry
+a) I and IV
+b) I and III
+c) II and III
+d) II and IV
+ANS: b
+EXP: The narrator is a woman writer who says she was in Surinam and saw much of the story herself. She tells us that the African part was told to her by Oroonoko, but he does not narrate. Trefry is the overseer who befriends him.
+
+N: 17
+U: 1
+L: p2-01-09
+T: Ibsen, An Enemy of the People
+Q: Which Ibsen character says that an ordinary truth lives only about seventeen or eighteen years?
+a) Nora in *A Doll's House*
+b) Dr Thomas Stockmann in *An Enemy of the People*
+c) John Rosmer in *Rosmersholm*
+d) Oswald in *Ghosts*
+ANS: b
+EXP: Stockmann says this at the public meeting in Act IV, where he attacks the "compact majority" for holding on to worn-out truths. The line is part of a speech on public opinion, which fits none of the other three.
+
+N: 18
+U: 9
+L: p2-09-01
+T: Structuralism
+Q: What does structuralism in literary studies encourage?
+a) New interpretations of single literary works
+b) The view that literature is one signifying practice among others
+c) A systematic account of literary archetypes
+d) Unstable structures in systems of signification
+ANS: b
+EXP: Structuralists such as Barthes read literature with the same tools as fashion, food or myth, as a system of signs. They ask how meaning is possible and not what one work means, which rules out option a. Option c is Frye's project, and option d sounds like deconstruction.
+
+N: 19
+U: 2
+L: p2-02-09
+T: Shelley, Julian and Maddalo
+Q: In Shelley's *Julian and Maddalo*, whom do the two characters stand for?
+a) Julian is Keats and Maddalo is Byron
+b) Julian is Shelley and Maddalo is Byron
+c) Julian is Shelley and Maddalo is William Godwin
+d) Julian is Mary Shelley and Maddalo is Godwin
+ANS: b
+EXP: The poem grew out of Shelley's rides and talks with Byron in Venice in 1818. Julian is the hopeful believer in human progress, and Count Maddalo is the proud, gifted pessimist.
+
+N: 20
+U: 8
+L: p2-08-07
+T: Richards, Practical Criticism
+Q: What is practical criticism?
+a) Close analysis of texts to bring out their political meaning
+b) A movement to make criticism more relevant
+c) Close analysis of poems without any outside information
+d) The study of ambiguity
+ANS: c
+EXP: At Cambridge I. A. Richards gave students poems without names or dates and studied their responses in *Practical Criticism* (1929). Option d points to his pupil William Empson, whose book is *Seven Types of Ambiguity*.
+
+N: 21
+U: 9
+L: p2-09-06
+T: Feminist criticism
+Q: Which of these does NOT describe feminist literary criticism?
+a) It brings back women writers ignored by the canon
+b) It examines critically how gender is constructed
+c) It argues that the traditional canon is justified
+d) It mostly rejects fixed, essential ideas of "male" and "female"
+ANS: c
+EXP: Feminist critics question the canon because it was shaped largely by men. Options a and c contradict each other, so one of them must be the answer, and recovering lost women writers is a central feminist task.
+
+N: 22
+U: 3
+L: p2-03-15
+T: Kafka, Amerika
+Q: Which work by Kafka is also known as *The Man Who Disappeared*?
+a) *The Castle*
+b) "Metamorphosis"
+c) "In the Penal Colony"
+d) *Amerika*
+ANS: d
+EXP: Kafka's own title for this unfinished novel was *Der Verschollene*. Max Brod published it as *Amerika* in 1927. It tells of young Karl Rossmann, who is sent away to the United States.
+
+N: 23
+U: 3
+L: p2-03-08
+T: Waugh, A Handful of Dust
+Q: In Waugh's *A Handful of Dust*, Mr Todd makes Tony read aloud the works of one author. Who is the author, and which Waugh short story tells the same tale?
+a) Kipling, "Revisiting the Jungle"
+b) Conrad, "Shadows of the Dark Trees"
+c) Dickens, "The Man Who Liked Dickens"
+d) Fielding, "Tom Jones's Journey into the Wild"
+ANS: c
+EXP: The short story came first, and Waugh then used it for the end of the novel (1934), where Tony Last is trapped in the jungle reading Dickens for ever. Kipling and Conrad are there to tempt because of the jungle setting.
+
+N: 24
+U: 1
+L: p2-01-08
+T: Restoration, history
+Q: Which statement best describes the change at the Restoration?
+a) From an aristocratic Catholic monarchy to parliamentary democracy
+b) From an atheistic oligarchy to a deistic rule of squires
+c) From a Puritan Commonwealth to an aristocratic Anglican monarchy
+d) From parliamentary democracy to an aristocratic Catholic tyranny
+ANS: c
+EXP: In 1660 Charles II returned, the Church of England was restored, and the theatres closed since 1642 opened again. Option d is tempting because James II was a Catholic, but he came to the throne only in 1685.
+
+N: 25
+U: 5
+L: p2-05-09
+T: Grammar-Translation Method
+Q: What does the Grammar-Translation Method stress?
+a) Fluency
+b) Accuracy
+c) Appropriateness
+d) Listening skills
+ANS: b
+EXP: The method works through rules, word lists and written translation, so correct forms matter most. Fluency and appropriateness are aims of Communicative Language Teaching, and listening comes forward in the Direct and Audio-Lingual methods.
+
+N: 26
+U: 2
+L: p2-02-01
+T: Beowulf, Old English metre
+Q: The paper quotes a line about Beowulf's departure. Why is such a line typical of Old English verse?
+I. It uses alliteration
+II. It rhymes
+III. It uses onomatopoeia
+IV. It has four strong stresses
+a) I and II
+b) II and III
+c) I and IV
+d) II and IV
+ANS: c
+EXP: An Old English line has two halves with two strong beats each, tied together by alliteration across the pause. End rhyme came in with French and Latin models, so every option with II can be crossed out.
+
+N: 27
+U: 6
+L: p2-06-05
+T: P. Lal, Writers Workshop
+Q: Who founded Writers Workshop, a press begun in the 1950s for Indian writing in English?
+a) P. Lal
+b) A. K. Mehrotra
+c) Vinay Dharwadker
+d) A. K. Ramanujan
+ANS: a
+EXP: Lal started it in Calcutta in 1958, and its hand-bound books gave many Indian poets in English their first publication. Mehrotra is also linked with small presses, but his were Ezra-Fakir Press and Clearing House, which came later.
+
+N: 28
+U: 2
+L: p2-02-09
+T: Byron, Don Juan
+Q: In the preface to which work does Byron attack Wordsworth's note on "The Thorn"?
+a) *The Prisoner of Chillon*
+b) *Don Juan*
+c) *Childe Harold's Pilgrimage*
+d) *The Vision of Judgement*
+ANS: b
+EXP: The prose preface to the first cantos of *Don Juan* makes fun of Wordsworth's long account of the speaker of "The Thorn"; it was not printed in Byron's lifetime. *The Vision of Judgement* also has a hostile preface, but its target is Southey.
+
+N: 29
+U: 8
+L: p2-08-08
+T: Russian Formalism
+Q: Which movement claimed that "the device is the only hero of literature"?
+a) Russian Formalism
+b) New Criticism
+c) Phenomenology
+d) Deconstruction
+ANS: a
+EXP: The idea comes from Roman Jakobson, and "device" (*priem*) is the key word of Shklovsky's essay "Art as Device". New Criticism also looks closely at form, but its own terms are irony, paradox and tension.
+
+N: 30
+U: 9
+L: p2-09-11
+T: Lyotard, language games
+Q: For Lyotard, what do "language games" (later "phrase regimens") stand for?
+I. The many communities of meaning
+II. The breakdown of communities of meaning
+III. Countless separate systems that produce meaning and cannot be measured against each other
+IV. A single system in which meanings are spread out
+a) I and IV
+b) I and III
+c) II and IV
+d) II and III
+ANS: b
+EXP: Lyotard borrows "language games" from Wittgenstein to say that there are many sets of rules and no master set above them. "Many" and "a single system" cannot both be right, so IV goes out, and games mean plurality of meaning, not its collapse.
+
+N: 31
+U: 3
+L: p2-03-15
+T: Munro, setting
+Q: Which part of Canada is Alice Munro most famous for writing about?
+a) Vancouver
+b) Montreal
+c) Ontario
+d) Quebec
+ANS: c
+EXP: Most of her stories are set in the small towns and farms of south-western Ontario, around Huron County where she grew up. She lived in Vancouver for some years and set a few stories there, but it is not her main ground.
+
+N: 32
+U: 1
+L: p2-01-08
+T: Gay, The Beggar's Opera
+Q: What does Peachum do for a living in *The Beggar's Opera*?
+I. He is a pimp
+II. He is a lawyer
+III. He is a fence and the master of a gang of thieves
+IV. He informs on criminals who have less power
+a) III and IV
+b) II and III
+c) I and IV
+d) II and IV
+ANS: a
+EXP: Peachum buys stolen goods from his thieves and hands them over for the reward when they stop being useful, and his name means "to inform against". In the opening song he compares himself to a lawyer, which makes II tempting, but that is satire.
+
+N: 62
+U: 2
+L: p2-02-12
+T: Larkin, Aubade
+Q: Which Philip Larkin poem is an elegy for himself, about the poet's own death?
+a) "The Old Fools"
+b) "Aubade"
+c) "Ambulances"
+d) "Faith Healing"
+ANS: b
+EXP: In "Aubade" (1977) the speaker wakes before dawn and faces the certainty of his own end. "The Old Fools" and "Ambulances" are also about age and death, but they look at other people first.
+
+N: 63
+U: 3
+L: p2-03-01
+T: Bunyan, The Pilgrim's Progress
+Q: What is the first obstacle that Christian meets in Bunyan's *The Pilgrim's Progress*?
+a) The Slough of Despond
+b) Vanity Fair
+c) The River of Death
+d) The Swamp of Despair
+ANS: a
+EXP: Christian and Pliable fall into the Slough soon after leaving the City of Destruction; Pliable turns back, and Help pulls Christian out. Option d sounds alike but is an invented name, close to Giant Despair, who appears much later at Doubting Castle.
+
+N: 64
+U: 2
+L: p2-02-11
+T: T. S. Eliot, Four Quartets
+Q: In which order were the four parts of Eliot's *Four Quartets* published?
+a) "Burnt Norton", "The Dry Salvages", "East Coker", "Little Gidding"
+b) "Burnt Norton", "Little Gidding", "The Dry Salvages", "East Coker"
+c) "Burnt Norton", "East Coker", "The Dry Salvages", "Little Gidding"
+d) "Little Gidding", "Burnt Norton", "The Dry Salvages", "East Coker"
+ANS: c
+EXP: The dates are 1936, 1940, 1941 and 1942. "Little Gidding" came last, which leaves only options a and c, and then the two middle poems must be placed: "East Coker" is the earlier.
+
+N: 65
+U: 3
+L: p2-03-03
+T: Dickens, the novels
+Q: Which statement about Dickens's novels is NOT true?
+a) They deal with the discontents of city life
+b) Their plots are strikingly tight
+c) They share a sense of fun and optimism
+d) They take in elements of popular culture
+ANS: b
+EXP: Dickens wrote in weekly or monthly parts, and his novels are known for side plots, coincidence and crowds of minor characters. This is partly a matter of judgement, because late novels such as *Great Expectations* are carefully planned, but the other three statements are safer.
+
+N: 66
+U: 5
+L: p2-05-07
+T: Dictionaries, Cawdrey
+Q: Which work, published in 1604, was the first English dictionary in English only?
+a) Nathaniel Bailey's *Universal Etymological Dictionary of the English Language*
+b) Samuel Johnson's *Dictionary of the English Language*
+c) Robert Cawdrey's *Table Alphabeticall*
+d) Thomas Blount's *Glossographia*
+ANS: c
+EXP: Cawdrey explained about 2,500 hard words in plain English. Blount followed in 1656, Bailey in 1721 and Johnson in 1755, so the date alone settles it.
+
+N: 67
+U: 4
+L: p2-04-01
+T: More, Utopia
+Q: Which two statements describe the way Thomas More's *Utopia* is told?
+I. First-person narration by Raphael Hythloday
+II. Third-person narration by a narrator called Thomas More
+III. First-person narration by a narrator called Thomas More
+IV. Third-person narration by Raphael Hythloday
+a) I and III
+b) II and IV
+c) II and III
+d) I and II
+ANS: a
+EXP: A character named More tells in the first person how he met Hythloday in Antwerp, and inside that frame Hythloday describes the island in his own voice. Both speakers say "I", so II and IV are out.
+
+N: 68
+U: 3
+L: p2-03-15
+T: Mann, The Magic Mountain
+Q: Which work by Thomas Mann has the line saying that space, like time, makes us forget?
+a) *Doctor Faustus*
+b) *Death in Venice*
+c) *The Confessions of Felix Krull*
+d) *The Magic Mountain*
+ANS: d
+EXP: The thought comes in the first chapter, as Hans Castorp's train carries him up to the sanatorium at Davos. Time and how we feel it is the great theme of this novel (1924), which is the clue.
+
+N: 69
+U: 2
+L: p2-02-12
+T: Ted Hughes, animal poems
+Q: Match each phrase with the Ted Hughes poem it comes from.
+| I. The boa-constrictor's coil "is a fossil" | A. "Thrushes" |
+| II. "My manners are tearing off heads" | B. "The Jaguar" |
+| III. "More coiled steel than living" | C. "Relic" |
+| IV. "Time in the sea eats its tail" | D. "Hawk Roosting" |
+a) I-A, II-D, III-A, IV-C
+b) I-B, II-D, III-A, IV-C
+c) I-C, II-D, III-B, IV-A
+d) I-D, II-B, III-C, IV-A
+ANS: b
+EXP: "Hawk Roosting" is spoken by the hawk itself, which fixes II-D, and "Relic" is about a jawbone found on the beach, which fixes IV-C. The snake in its zoo cage belongs to "The Jaguar". Option a uses A twice, as printed in the paper.
+
+N: 70
+U: 3
+L: p2-03-06
+T: Conrad, loneliness passage
+Q: The paper quotes a passage from Conrad about the loneliness that surrounds every human soul, and asks which novel it comes from.
+a) *Heart of Darkness*
+b) *The Nigger of the "Narcissus"*
+c) *Lord Jim*
+d) *Nostromo*
+ANS: x
+EXP: The source page does not score this question, because none of the four options is right. The passage is from *An Outcast of the Islands* (1896), Conrad's second novel, and is about Aissa.
+
+N: 71
+U: 2
+L: p2-02-06
+T: Dryden, religious poems
+Q: Which two of these are Dryden's philosophical and religious poems?
+I. *Absalom and Achitophel*
+II. *Religio Laici, or A Layman's Faith*
+III. *Annus Mirabilis*
+IV. *The Hind and the Panther*
+a) I and II
+b) III and I
+c) II and III
+d) II and IV
+ANS: d
+EXP: *Religio Laici* (1682) defends the Church of England, and *The Hind and the Panther* (1687) defends the Catholic Church after Dryden's conversion. *Absalom and Achitophel* uses a Bible story, but it is a political satire.
+
+P: (Passage summarised in our own words.) The questions are on a poem called "Stray Cats"; the source page does not name the poet. The speaker says that stray cats are not homeless creatures. They have turned down the comforts of a house, such as furniture, regular walks and neatly served food, which the poem treats as made-up stories about home. They have nine lives. In horror films they appear just before the ghost does. They watch the world from the tops of trees and hold their meetings in graveyards. The act of seeing, the poem suggests, changes both the one who looks and the one who is looked at. Only people who cannot see past outward appearance take these cats for signs of bad luck.
+
+N: 72
+U: 2
+L: p2-02-17
+T: Unseen poem, Stray Cats
+Q: The poem builds its picture of stray cats by contrast with which cats?
+a) Wild cats
+b) Ominous cats
+c) Domestic cats
+d) Mysterious cats
+ANS: c
+EXP: The strays are defined by what they have refused, the comforts of a house, so the silent other half of the contrast is the pet cat. "Ominous" and "mysterious" describe how people see the strays themselves.
+
+N: 73
+U: 2
+L: p2-02-17
+T: Unseen poem, Stray Cats
+Q: In the poem, what do the furnished rooms, morning walks, cake and cutlery stand for?
+a) Ordinary life
+b) "Domestic fictions"
+c) "A giant shadow of doubt"
+d) Creature comforts
+ANS: b
+EXP: The poem's own phrase for these things is "domestic fictions": home comfort is a story people tell themselves. Option d is what the objects are in plain terms, but the question asks what they represent in the poem's argument.

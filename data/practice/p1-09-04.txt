@@ -1,0 +1,153 @@
+# id: pr-p1-09-04
+# title: Practice: Climate change and ozone
+# paper: 1
+# lesson: p1-09-04
+
+N: 1
+U: 9
+T: Carbon dioxide equivalent, calculation
+Q: A dairy gives off 2 tonnes of methane and 0.1 tonne of nitrous oxide in a year. With a global warming potential of 28 for methane and 273 for nitrous oxide, its emissions in tonnes of CO2 equivalent are
+a) 56.0
+b) 83.3
+c) 301.0
+d) 329.0
+ANS: b
+EXP: Multiply each mass by its GWP and add: 2 x 28 = 56 and 0.1 x 273 = 27.3, together 83.3. Option a forgets the nitrous oxide, and option d takes a whole tonne of it (56 + 273). Option c only adds 28 and 273.
+
+N: 2
+U: 9
+T: Carbon and carbon dioxide
+Q: The complete burning of fuel that holds 3 tonnes of carbon gives about how much carbon dioxide? (Atomic mass: C = 12, O = 16)
+a) 3 tonnes
+b) 8 tonnes
+c) 9 tonnes
+d) 11 tonnes
+ANS: d
+EXP: One CO2 molecule weighs 12 + 2 x 16 = 44, so the mass grows by 44/12. For 3 tonnes of carbon this gives 3 x 44/12 = 11 tonnes. Option b counts only the added oxygen (11 - 3 = 8).
+
+N: 3
+U: 9
+T: Mitigation and adaptation
+Q: Which of these are measures of adaptation to climate change, and not of mitigation?
+A. Raising the height of sea walls
+B. Replacing coal power with wind power
+C. Growing varieties of rice that stand flooding
+D. Warning systems for heat waves
+E. A tax on carbon emissions
+a) A, C and D only
+b) A, B and C only
+c) B and E only
+d) C, D and E only
+ANS: a
+EXP: Sea walls, hardy seeds and warnings help people to live with changes that are already here. Wind power and a carbon tax cut the emissions themselves, so B and E are mitigation and every option with them goes.
+
+N: 4
+U: 9
+T: NAPCC missions
+Q: Which of these is not one of the eight original missions of India's National Action Plan on Climate Change (2008)?
+a) National Water Mission
+b) National Mission for Sustaining the Himalayan Ecosystem
+c) National Wind Energy Mission
+d) National Mission on Strategic Knowledge for Climate Change
+ANS: c
+EXP: Solar power has its own mission, but wind has none in the plan. Strategic Knowledge is the tempting wrong choice because its name sounds vague, yet it is the eighth mission, for research.
+
+N: 5
+U: 9
+T: CFCs, why they reach the ozone layer
+Q: Assertion (A): Chlorofluorocarbons released at the ground can reach the stratosphere.
+Reason (R): Chlorofluorocarbons are chemically very stable in the lower atmosphere.
+a) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+b) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: b
+EXP: Because nothing in the lower air breaks them down, they last for decades and are slowly carried up, where ultraviolet light splits them. The stability that made them safe to use is the very cause of the damage, so R explains A.
+
+N: 6
+U: 9
+T: Sea level and floating ice
+Q: The melting of which of these would add least to the level of the sea?
+a) The ice sheet of Greenland
+b) The glaciers of the Himalaya
+c) The sea ice that floats on the Arctic Ocean
+d) The ice sheet of Antarctica that lies on land
+ANS: c
+EXP: Floating ice already pushes aside its own weight of water, so the level hardly changes when it melts. Ice on land adds new water to the sea. The Arctic tempts many readers as the danger for the sea level because its melting is often in the news.
+
+N: 7
+U: 9
+T: India's climate targets
+Q: Match the item in List I with the figure in List II, as in India's Nationally Determined Contribution of March 2026 and its net zero aim.
+|! List I | List II |
+| A. Cut in emissions intensity of GDP by 2035 | I. 60 per cent |
+| B. Non-fossil share of power capacity by 2035 | II. 2070 |
+| C. Additional carbon sink by 2035 | III. 47 per cent |
+| D. Year of net zero | IV. 3.5 to 4 billion tonnes of CO2 |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-III, D-II
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Intensity 47 per cent, non-fossil capacity 60 per cent, sink 3.5 to 4 billion tonnes, net zero 2070. Option a swaps the two percentages. The capacity share is the larger figure, as it was in 2015 (40 against 33 to 35) and in 2022 (50 against 45).
+
+N: 8
+U: 9
+T: Gases that are not greenhouse gases
+Q: Which of these is not a greenhouse gas?
+a) Argon
+b) Nitrous oxide
+c) Sulphur hexafluoride
+d) Ozone
+ANS: a
+EXP: Argon is a single atom that does not take up the heat the earth gives off, and the same holds for plain nitrogen and oxygen. Ozone is the tempting choice because people know it for ultraviolet light, but it also traps heat.
+
+N: 9
+U: 9
+T: Ozone hole and warming
+Q: Two statements are given.
+Statement I: The ozone hole over Antarctica is deepest in the southern spring.
+Statement II: The ozone hole is the main cause of global warming, because it lets more heat reach the earth.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: The hole opens about September to November, when sunlight returns to the very cold polar air. Warming comes mainly from CO2 and other gases that hold heat back; the hole lets in more ultraviolet light, which is a different problem.
+
+N: 10
+U: 9
+T: Perform, Achieve and Trade
+Q: The Perform, Achieve and Trade scheme, in which large factories that save more energy than required can sell certificates, belongs to which mission of the NAPCC?
+a) National Mission on Sustainable Habitat
+b) National Mission for Enhanced Energy Efficiency
+c) National Solar Mission
+d) National Mission for a Green India
+ANS: b
+EXP: The scheme pays for using less energy per unit of output, which is energy efficiency. Sustainable Habitat also deals with saving energy, but in buildings, transport and city waste, and not in large factories.
+
+N: 11
+U: 9
+T: Positive feedback, ice and sunlight
+Q: When bright sea ice melts, the dark water under it takes in more sunlight, and this melts still more ice. In climate science this is called
+a) a carbon sink
+b) a negative feedback
+c) adaptation
+d) a positive feedback
+ANS: d
+EXP: The effect strengthens its own cause, and that is what "positive" means here. A negative feedback would slow the change down. Option b tempts because the result is bad for us, but the words have nothing to do with good or bad.
+
+N: 12
+U: 9
+T: IPCC, facts
+Q: Which of these statements are true of the Intergovernmental Panel on Climate Change?
+A. It was set up in 1988 by the WMO and the UNEP.
+B. It carries out its own weather experiments.
+C. It shared the Nobel Peace Prize of 2007.
+D. It is the yearly meeting at which countries sign climate treaties.
+a) A and C only
+b) A, B and C only
+c) B and D only
+d) A, C and D only
+ANS: a
+EXP: The IPCC reviews published research and writes assessment reports; it does no experiments, so B is false. The yearly meetings are the Conferences of the Parties (COP) of the climate convention, so D is false too.

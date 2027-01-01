@@ -1,0 +1,706 @@
+# id: net-p1-2023-12-08-e
+# title: UGC NET Paper 1, 8 December 2023, evening
+# exam: UGC NET
+# cycle: December 2023
+# short: 8 Dec 2023 E
+# paper: 1
+# held: 8 December 2023, second shift
+# sort: 2023.12
+# key: Answer key published with the paper by Vision JRF; Human Peritus prints the same 50 answers (coaching sites, not NTA, and neither says whether it is NTA's final key). The entries for questions 42, 43, 45 and 46 look wrong to us, see the notes there
+# source: https://visionjrf.com/previous-year-papers/p1-2023-12-08-e (question 31, an image there, from https://humanperitus.in/wp-content/uploads/2026/11/UGC-NET-Paper-1-8-Dec-2023-Evening-Question-Paper.pdf)
+# complete: yes
+
+P: Overseas tourist traffic from India in 2022. Every figure is a share of all Indian tourists who went abroad that year.
+|! Country | Share of tourists |
+| Japan | 30% |
+| USA | 40% |
+| UK | 10% |
+| Others | 20% |
+The same tourists by age:
+|! Age group | Share of tourists |
+| Below 30 years | 15% |
+| 30 to below 40 years | 15% |
+| 40 to below 50 years | 20% |
+| 50 years and above | 50% |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentages of a total, table
+Q: The tourists who went from India to the USA were 1,65,000 more than those who went to the UK. What is the difference between the number of Indian tourists aged 40 to 50 and the number aged 30 to 40?
+a) 72,500
+b) 27,500
+c) 55,000
+d) 42,000
+ANS: b
+EXP: USA minus UK = 40% - 10% = 30% of the total = 1,65,000, so 1% = 5,500. The two age groups differ by 20% - 15% = 5%, which is 5 x 5,500 = 27,500. Option c is what you get if you take 10% by mistake.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Ratio, table
+Q: What is the ratio of the Indian tourists who went to the USA to the Indian tourists who went abroad and were below 40 years of age?
+a) 2 : 1
+b) 8 : 3
+c) 3 : 8
+d) 4 : 3
+ANS: d
+EXP: Both figures are shares of the same total, so no actual number is needed. USA = 40%; below 40 years = 15% + 15% = 30%; 40 : 30 = 4 : 3. Using only one of the two younger groups gives 40 : 15 = 8 : 3, which is the trap in option b.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Percentage of a percentage, table
+Q: Switzerland received 25% of the Indian tourists who went to the "Others" group of countries, and this was 25 lakh tourists. How many Indian tourists aged 30 to 40 went abroad that year?
+a) 18.75 lakh
+b) 25 lakh
+c) 75 lakh
+d) 50 lakh
+ANS: c
+EXP: Switzerland = 25% of 20% = 5% of all tourists = 25 lakh, so 1% = 5 lakh. The 30 to 40 group is 15% = 75 lakh. Option a comes from treating 25 lakh as the whole "Others" group.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Percentages of a total, table
+Q: If 5 lakh Indian tourists went to countries other than Japan, the USA and the UK in 2022, how many Indian tourists went to the USA?
+a) 10 lakh
+b) 8 lakh
+c) 6 lakh
+d) 12 lakh
+ANS: a
+EXP: "Others" is 20% and the USA is 40%, exactly double. So the USA received 2 x 5 = 10 lakh. Comparing the two shares directly is faster than finding the total first.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Percentages of a total, table
+Q: 24,000 Indian tourists went to Japan in 2022. If A is the number who went to the UK and B is the number aged 50 years or more, what is (A, B)?
+a) (5000, 25000)
+b) (6000, 30000)
+c) (7000, 35000)
+d) (8000, 40000)
+ANS: d
+EXP: Japan is 30% = 24,000, so 10% = 8,000. The UK is 10% = 8,000 and the 50+ group is 50% = 40,000. All four options keep the ratio 1 : 5, so only the actual value of 10% decides.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-03
+T: Teacher efficacy
+Q: What do we call a teacher's belief that he or she can reach even the most difficult students and help them to learn?
+a) Teacher's knowledge
+b) Teacher's understanding
+c) Teacher's sense of efficacy
+d) Teacher's self-perception
+ANS: c
+EXP: Efficacy is the belief that one's own action can bring about a result, an idea that comes from Bandura's self-efficacy. Teachers with a strong sense of efficacy keep trying with weak students. Self-perception is any view of oneself, not this particular belief about making students learn.
+
+N: 7
+U: 1
+L: p1-01-05
+T: Flip, video tool
+Q: Read the two statements about Flip, an ICT tool.
+Statement I: Flip lets users record and share short video responses.
+Statement II: Flip is used mainly for video discussions and presentations.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: a
+EXP: Flip (earlier called Flipgrid, from Microsoft) let a teacher post a topic and students reply with short videos, so both statements describe it. Do not mix it up with the flipped classroom, which is a teaching method, not a tool.
+
+N: 8
+U: 1
+L: p1-01-04
+T: Jigsaw and group investigation
+Q: Statement I: In the jigsaw method, each member of the group specialises in one part of the learning task.
+Statement II: The main focus of the group investigation strategy is to develop inquiry skills.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: a
+EXP: In jigsaw, each student becomes the "expert" on one piece and then teaches it to the home group. In group investigation, students choose a topic, plan, investigate and report, so inquiry is its heart. Both are forms of cooperative learning.
+
+N: 9
+U: 1
+L: p1-01-03
+T: Implicit and explicit memory
+Q: Statement I: Implicit memory is the intentional or conscious recollection of information.
+Statement II: Explicit memory covers memories that people are not consciously aware of but that still affect their later performance and behaviour.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: b
+EXP: The two definitions have been exchanged, so both are wrong. Explicit memory is conscious (facts and events you can state); implicit memory works without awareness (skills such as cycling, habits, conditioned responses). When two statements define a pair of opposites, first check for a swap.
+
+N: 10
+U: 1
+L: p1-01-01
+T: Models of teaching, inquiry training
+Q: Schuman's model is an example of which type of teaching model?
+a) Personal basis model
+b) Behaviour altering model
+c) Information development model
+d) Social interaction model
+ANS: c
+EXP: This is the inquiry training model (the name is usually spelled Suchman), in which students question a puzzling event and build an explanation. Joyce and Weil place it in the information processing family, which option c names in other words. Their other families are personal, social interaction and behaviour modification.
+
+N: 11
+U: 2
+L: p1-02-01
+T: Deductivism
+Q: "The purpose of theory is to generate hypotheses that can be tested, so that explanations of laws can be assessed." Which principle does this express?
+a) Objectivism
+b) Constructionism
+c) Inductivism
+d) Deductivism
+ANS: d
+EXP: Deductivism moves from theory to hypothesis to test. Inductivism goes the other way: facts are gathered first and the theory is built from them. Objectivism and constructionism are views about social reality, not about how theory and data are linked.
+
+N: 12
+U: 2
+L: p1-02-05
+T: Measurement validity
+Q: What is the term for the degree to which a measure of a concept truly reflects that concept?
+a) Ecological fallacy
+b) Measurement validity
+c) Ecological validity
+d) External validity
+ANS: b
+EXP: Measurement (or construct) validity asks whether the tool measures what it claims to measure. External validity asks whether results hold for other people and places, and ecological validity whether they hold in natural everyday settings. The ecological fallacy is an error of judging individuals from group data.
+
+N: 13
+U: 2
+L: p1-02-06
+T: Correlation and p-value
+Q: Which two of these correlation coefficients are the most significant?
+A. r = 0.77, p = 0.25
+B. r = -0.61, p = 0.01
+C. r = 0.41, p = 0.59
+D. r = -0.37, p = 0.03
+a) A and B only
+b) A and C only
+c) B and D only
+d) C and D only
+ANS: c
+EXP: Significance is read from p, not from the size of r: the smaller the p, the more significant the result. Only B (0.01) and D (0.03) are below the usual 0.05. A has the largest r, which is the trap, but p = 0.25 means it could easily be due to chance.
+
+N: 14
+U: 2
+L: p1-02-06
+T: ANOVA
+Q: Which test statistic is used in Analysis of Variance (ANOVA)?
+a) F
+b) t
+c) Chi-square
+d) Z
+ANS: a
+EXP: ANOVA compares the variance between groups with the variance within groups, and that ratio is F (named after R. A. Fisher). The t-test compares two means only, and chi-square is for frequencies in categories.
+
+N: 15
+U: 2
+L: p1-02-08
+T: Plagiarism levels, UGC 2018
+Q: Under the UGC Regulations on plagiarism of 2018, which of these similarity figures would count as Level 3 plagiarism?
+A. 38%
+B. 45%
+C. 54%
+D. 63%
+E. 71%
+a) A and B only
+b) B, C and D only
+c) D and E only
+d) E only
+ANS: c
+EXP: The levels are: Level 0 up to 10%, Level 1 above 10% to 40%, Level 2 above 40% to 60%, Level 3 above 60%. So 63% and 71% are Level 3, 45% and 54% are Level 2, and 38% is Level 1.
+
+N: 16
+U: 4
+L: p1-04-01
+T: Interaction, textual order
+Q: The content of an interaction and its outcome together make up which order?
+a) Physical order
+b) Secret order
+c) Political order
+d) Textual order
+ANS: d
+EXP: What is said and what comes out of it can be read and interpreted like a text, so the two together are called the textual order. Physical order would be about the setting and the people present, not about the content.
+
+N: 17
+U: 4
+L: p1-04-01
+T: Adi Shankara, self-consciousness
+Q: Seen from the side of communication, what does the philosophical concept of Adi Shankara give first place to?
+a) Personal ego
+b) Materialistic desires
+c) Self-consciousness
+d) Social conflicts
+ANS: c
+EXP: In Shankara's Advaita Vedanta the true self (atman) is pure consciousness, so communication starts with knowing oneself. The ego and worldly desires belong to ignorance (avidya) and have to be overcome, which rules out the first two options.
+
+N: 18
+U: 4
+L: p1-04-01
+T: Intrapersonal communication, functions
+Q: Which of these are the two basic psychological functions of intrapersonal communication?
+A. Taking in culturally organised ways of thinking (internalisation)
+B. Promoting leader-centred speech
+C. Regulating one's own mental activity
+D. Moving towards greater social disorder
+a) A and B only
+b) A and C only
+c) B and C only
+d) C and D only
+ANS: b
+EXP: Intrapersonal communication is talk with oneself. Following Vygotsky, this inner speech takes in the ways of thinking of one's culture and helps to control one's own thinking. B needs other people, and D is not a function at all.
+
+N: 19
+U: 4
+L: p1-04-01
+T: Mass and interpersonal communication
+Q: Statement I: In mass communication, the message is rapid and public.
+Statement II: New technology has blurred the line between interpersonal and mass communication.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: a
+EXP: Mass communication sends public messages quickly to a large, mixed and unseen audience. On social media one person can chat privately and also reach millions on the same platform, so the old border is no longer clear. Both statements hold.
+
+N: 20
+U: 4
+L: p1-04-02
+T: Communication models, matching
+Q: Match the communication models in List I with the descriptions in List II.
+| A. Linear | I. Communication as interaction |
+| B. Circular | II. Communication as transaction |
+| C. Non-linear | III. Model of communication models |
+| D. Meta | IV. Communication as action |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Remember the order action, interaction, transaction: linear is one-way action, circular adds feedback (interaction), and non-linear has both sides sending and receiving at once (transaction). "Meta" means about itself, so a metamodel is a model of models. Fixing D-III alone already leaves only option d.
+
+N: 21
+U: 5
+L: p1-05-07
+T: Work and time
+Q: Ten men can finish a piece of work in 2 days. Four men start the work, but after one day 3 of them leave. In how many days will the one man who is left finish the remaining work?
+a) 12 days
+b) 14 days
+c) 15 days
+d) 16 days
+ANS: d
+EXP: Total work = 10 x 2 = 20 man-days. Four men do 4 man-days on the first day, so 16 are left. One man needs 16 days for them.
+
+N: 22
+U: 5
+L: p1-05-02
+T: Sentence codes
+Q: In a code:
+"India is a growing economic power in world" is written "ba, fa, ga, si, na, wa, ta, mo"
+"Population of India is growing" is written "ja, ka, ba, si, ga"
+"Culture of India is soft power" is written "sa, ka, si, ba, la, wa"
+What are the codes for "power" and "of"?
+a) wa, ka
+b) wa, ba
+c) ka, ba
+d) wa, si
+ANS: a
+EXP: "Power" is in the first and third sentences but not in the second. The first and third share ba, si and wa, and ba and si also occur in the second, so power = wa. "Of" is in the second and third but not in the first: of their common codes ka, ba and si, only ka is missing from the first.
+
+N: 23
+U: 5
+L: p1-05-02
+T: Letter series
+Q: Find the next term in the letter series: AMZ, BLY, CNX, DKW, EOV, ?
+a) FPU
+b) FJU
+c) FQX
+d) FRU
+ANS: b
+EXP: Take each place separately. First letters run A, B, C, D, E, F and last letters run back Z, Y, X, W, V, U. Middle letters M, L, N, K, O move by -1, +2, -3, +4, so the next is O - 5 = J, giving FJU.
+
+N: 24
+U: 5
+L: p1-05-07
+T: Boats and streams
+Q: The times a motorboat takes to cover the same distance downstream and upstream are in the ratio 3 : 5. If the stream flows at 10 km/hr, what is the speed of the boat in still water?
+a) 20 km/hr
+b) 25 km/hr
+c) 30 km/hr
+d) 40 km/hr
+ANS: d
+EXP: For equal distances, speed is the reverse of time, so downstream : upstream speed = 5 : 3. (b + 10)/(b - 10) = 5/3 gives 3b + 30 = 5b - 50, so b = 40 km/hr. Test it: 50 and 30 are in the ratio 5 : 3.
+
+N: 25
+U: 5
+L: p1-05-06
+T: Marked price and discount
+Q: A person sells an item at a 40% discount and still makes a profit of 20%. By what percentage is the marked price above the cost price?
+a) 50%
+b) 100%
+c) 150%
+d) 120%
+ANS: b
+EXP: Take cost = 100. Selling price = 120, and this is 60% of the marked price, so marked price = 120/0.6 = 200. That is 100% above cost. Adding 40 and 20 does not work because the two percentages are taken on different amounts.
+
+N: 26
+U: 6
+L: p1-06-01
+T: Unsound and uncogent arguments
+Q: Statement (I): A fallacy is a defect in an argument that consists of something other than merely false premises.
+Statement (II): If an argument is unsound or uncogent, it has one or more false premises, or it contains a fallacy, or both.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: a
+EXP: A sound argument needs valid form and true premises, and a cogent one needs strong support and true premises. So failure comes from false premises, from a fault in the reasoning (a fallacy), or from both, as Statement II says. A false premise alone is a wrong fact, not a fallacy, so Statement I is true too.
+
+N: 27
+U: 6
+L: p1-06-07
+T: Connotation and denotation, order
+Q: Which list is arranged in order of decreasing connotation?
+a) Instrument, musical instrument, string instrument, violin
+b) Violin, musical instrument, string instrument, instrument
+c) Violin, string instrument, musical instrument, instrument
+d) Instrument, string instrument, musical instrument, violin
+ANS: c
+EXP: Connotation (intension) is the set of qualities a term implies, so the most specific term has the most. Decreasing connotation therefore runs from the narrowest term, violin, to the widest, instrument. Option a is the order of increasing connotation, which is the same as decreasing denotation.
+
+N: 28
+U: 6
+L: p1-06-01
+T: Validity and truth
+Q: Statement (I): A valid deductive argument cannot have all its premises true and its conclusion false.
+Statement (II): The concept of truth cannot be applied to arguments.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: a
+EXP: Statement I is the very definition of validity. Statement II is also right: statements are true or false, while arguments are valid or invalid, sound or unsound, strong or weak. If a question calls an argument "true", it is testing this point.
+
+N: 29
+U: 6
+L: p1-06-06
+T: Fallacy of composition
+Q: "If you love hot cakes and you love ice creams, then you will surely love hot cake ice cream." Which fallacy does this commit?
+a) Fallacy of composition
+b) Slippery slope
+c) Fallacy of division
+d) Hasty generalization
+ANS: a
+EXP: The speaker moves from what is true of the parts to what must be true of the whole made from them, which is composition. Division is the reverse move, from the whole to its parts. Hasty generalization goes from a few cases to all cases, and no such class is mentioned here.
+
+N: 30
+U: 6
+L: p1-06-09
+T: Nyaya and Aristotelian syllogism
+Q: Statement (I): The Nyaya syllogism has 3 propositions and 5 terms.
+Statement (II): The Aristotelian syllogism has 3 propositions and 3 terms.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: d
+EXP: Statement I has the numbers turned round: the Nyaya syllogism has five propositions (pratijna, hetu, udaharana, upanaya, nigamana) and three terms (paksha, sadhya, hetu). Aristotle's has three propositions and three terms, so Statement II is true. Both systems share the three terms.
+
+N: 31
+U: 8
+L: p1-08-02
+T: Number systems, base 6
+Q: Convert the base 10 number 100 into base 6. Which result is correct?
+a) 442 in base 6
+b) 200 in base 6
+c) 242 in base 6
+d) 244 in base 6
+ANS: d
+EXP: Divide by 6 again and again and read the remainders upwards: 100/6 = 16 remainder 4, 16/6 = 2 remainder 4, 2/6 = 0 remainder 2, giving 244. To test it: 2 x 36 + 4 x 6 + 4 = 100. Option a is the same digits read in the wrong direction.
+
+N: 32
+U: 8
+L: p1-08-03
+T: Wikis, blogs and flash memory
+Q: Statement I: A wiki is usually in some form of chronological order, and its postings tend to be short.
+Statement II: A mobile phone mainly uses flash memory for storage.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: d
+EXP: Short posts in date order describe a blog. A wiki is a set of linked pages that many users can write and edit, arranged by topic. Phones store data in flash memory because it has no moving parts and keeps data without power, so Statement II is true.
+
+N: 33
+U: 8
+L: p1-08-04
+T: RFID and streaming
+Q: Statement I: RFID means using fingerprint scans, retina scans, face identification and similar methods to identify a person uniquely.
+Statement II: With streaming delivery, a video can be played while it is still downloading, so there is less waiting.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: d
+EXP: Fingerprint, retina and face scans are biometrics. RFID (Radio Frequency Identification) reads a small tag by radio waves, as in FASTag or library books. Statement II describes streaming correctly.
+
+N: 34
+U: 8
+L: p1-08-02
+T: ROM and ASCII
+Q: Which of these statements are true?
+A. One main advantage of ROM is that the information stored in it is not lost when the computer's power is switched off.
+B. ASCII stands for American Standard Code for Intelligent Information.
+C. Laptops are more portable than desktops because all their components are in one unit.
+a) A and B only
+b) A and C only
+c) B and C only
+d) A, B and C
+ANS: b
+EXP: ROM is non-volatile, so A is true, and C is plain fact. In ASCII the last two letters stand for Information Interchange, so B is false. Once B is out, only option b is left.
+
+N: 35
+U: 8
+L: p1-08-01
+T: Input devices, matching
+Q: Match the use in List I with the input device in List II.
+| A. Selecting options from a list | I. Keyboard |
+| B. Typing data into a database | II. OMR |
+| C. Reading a candidate's MCQ answers marked in fixed positions | III. Chip reader |
+| D. Taking in data directly from a bank card | IV. Mouse |
+a) A-II, B-III, C-I, D-IV
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-IV, B-II, C-I, D-III
+ANS: c
+EXP: OMR (Optical Mark Recognition) finds marks in fixed places, so C-II is certain. Bank cards carry a chip, so D-III. Typing needs a keyboard and picking from a list needs a mouse.
+
+N: 36
+U: 9
+L: p1-09-07
+T: Kyoto Protocol, COP-3
+Q: At which Conference of the Parties (COP) was the Kyoto Protocol adopted?
+a) COP-1
+b) COP-3
+c) COP-7
+d) COP-10
+ANS: b
+EXP: The Kyoto Protocol was adopted at COP-3 in Kyoto, Japan, in December 1997 and came into force in 2005. COP-1 was held in Berlin in 1995, which gives an easy count: 1995, 1996, 1997. COP-7 (Marrakesh, 2001) settled the detailed rules.
+
+N: 37
+U: 9
+L: p1-09-03
+T: Trophic state of water bodies
+Q: A water body is healthy and supports no significant biological activity. What is this condition called?
+a) Hypotrophic
+b) Mesotrophic
+c) Eutrophic
+d) Oligotrophic
+ANS: d
+EXP: "Oligo" means few: an oligotrophic lake has few nutrients, clear water, plenty of oxygen and little growth. Mesotrophic is the middle state and eutrophic is rich in nutrients with heavy algal growth. The order of increasing nutrients is oligotrophic, mesotrophic, eutrophic.
+
+N: 38
+U: 9
+L: p1-09-03
+T: Hazardous waste, characteristics
+Q: Which characteristics qualify a waste as hazardous?
+A. Ignitability
+B. Corrosivity
+C. Reactivity
+D. Toxicity
+E. Radioactivity
+a) A, C and D only
+b) C, D and E only
+c) A, B, C and E only
+d) A, B, C, D and E
+ANS: d
+EXP: Ignitability, corrosivity, reactivity and toxicity are the four standard tests of a hazardous waste. Only the last option contains all four, so it is the answer. Radioactive waste is dangerous as well, though many laws, India's included, deal with it under separate rules.
+
+N: 39
+U: 9
+L: p1-09-02
+T: Acid rain
+Q: Statement I: Acid rain falls within and downwind of areas with major industrial emissions of sulphur dioxide and nitrogen oxides.
+Statement II: Because air pollutants can be carried over long distances, acid rain may fall far from the industries that caused it.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: a
+EXP: Sulphur dioxide and nitrogen oxides turn into sulphuric and nitric acid in the air. Some of it falls nearby, and wind carries the rest across states and borders, as happened in Scandinavia and Canada. The statements describe the near and the far effect, so they do not contradict each other.
+
+N: 40
+U: 9
+L: p1-09-01
+T: SDG 14, life below water
+Q: Which Sustainable Development Goal is about "Life below water"?
+a) SDG 13
+b) SDG 14
+c) SDG 15
+d) SDG 12
+ANS: b
+EXP: Learn these four together: SDG 12 is responsible consumption and production, 13 climate action, 14 life below water, 15 life on land. Water comes before land. SDG 6, clean water and sanitation, is a different goal about drinking water and toilets.
+
+N: 41
+U: 10
+L: p1-10-01
+T: Ujjain, astronomy
+Q: For the study of which subject was Ujjain famous in ancient India?
+a) Veterinary science
+b) Chinese philosophy
+c) Astronomy
+d) Community work
+ANS: c
+EXP: Ujjain was the great centre of Indian astronomy; its meridian was the prime meridian of Indian astronomers, and Varahamihira and Brahmagupta are linked with it. Takshashila, by contrast, is remembered for medicine.
+
+N: 42
+U: 10
+L: p1-10-02
+T: National Knowledge Commission
+Q: For which institutions did the National Knowledge Commission recommend "needs-blind admissions"?
+a) National universities
+b) State universities
+c) Private universities
+d) Foreign universities operating in India
+ANS: b
+EXP: Needs-blind admission means choosing students without looking at whether they can pay, and then supporting the needy with scholarships. The published key marks State universities. Check: the Commission's note on higher education proposes this for the new National Universities that would admit students from all over India, which is option a.
+
+N: 43
+U: 10
+L: p1-10-02
+T: Wood's Despatch 1854
+Q: In which fields did the Education Despatch of 1854 suggest professional training?
+A. Library science
+B. Law
+C. Medicine
+D. Civil engineering
+E. Material science
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, B and E only
+ANS: d
+EXP: This is Wood's Despatch, often called the Magna Carta of English education in India. The published key marks option d. Check: histories of education name law, medicine and civil engineering, which is option b; library science and material science were not university subjects in 1854.
+
+N: 44
+U: 10
+L: p1-10-02
+T: UGC policy framework, 1978
+Q: What did a UGC policy framework of 1978 suggest?
+A. Closing down private universities
+B. Increasing the number of universities
+C. Supporting high-quality experimental research
+D. Discontinuing autonomous colleges
+E. Introducing interdisciplinary courses at undergraduate level
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) B, C and E only
+ANS: d
+EXP: Work by elimination. The UGC was promoting autonomous colleges in those years, so D is wrong, and that removes options b and c. Closing private universities was not its policy either, so A goes, and B, C and E are left.
+
+N: 45
+U: 10
+L: p1-10-06
+T: NEP 2020, faculty
+Q: Statement (I): Under NEP 2020, teaching duties will increase, student-teacher ratios will be high and faculty will generally be transferable between institutions.
+Statement (II): Under NEP 2020, faculty will be free to design their own teaching approaches for innovative teaching and research.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: c
+EXP: The published key marks Statement I true and Statement II false. Check: the chapter of NEP 2020 on motivated and capable faculty says the reverse. Teaching duties should not be excessive, student-teacher ratios not too high and faculty generally not transferable, while teachers get freedom over their approach to teaching, which is option d.
+
+P: (Passage summarised in our own words.) The writer says that climate change is no longer only a worry about rising temperatures. It has become part of world politics, at a time when economic power is moving from the developed countries to the emerging economies, so the words of global leaders should be read with some doubt. India is still at an early stage. Many homes use firewood and kerosene for light, and many people die each year because basic health care does not reach them. For such a country food, health and education must come first, not heavy spending on imported technology to cut emissions. India should do its part for the climate, but on its own terms and at its own speed.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: climate and development, main focus
+Q: What is the main focus of the passage?
+a) Climate change and its impact
+b) Climate change and geopolitics
+c) Climate change and developmental imperatives
+d) Climate change and mitigation strategies
+ANS: b
+EXP: The published key marks geopolitics, because the passage opens with world politics and the shift of economic power. Check: the passage moves on to say that food, health and education must come before costly emission cuts, and that conclusion fits option c better. For a main-focus question, look at where the passage ends up, not only where it begins.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: climate and development, detail
+Q: According to the passage, which problems do developing economies like India face?
+A. They are extremely poor.
+B. Many people in India lack basic health facilities.
+C. They are extremely rich.
+D. Millions still depend on firewood and kerosene to light their homes.
+a) A, B and D only
+b) B and D only
+c) B, C and D only
+d) A and D only
+ANS: b
+EXP: Only B and D are stated in the passage. A sounds likely, but "extremely poor" is stronger than anything the writer says, and extreme words are a common trap. C is plainly against the passage.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: climate and development, priority
+Q: What should India concentrate on first of all, according to the passage?
+a) Developing its own technologies to cut emissions
+b) Importing technologies to cut emissions
+c) Providing food, health and education to its people
+d) Spending large sums of money to cut emissions
+ANS: c
+EXP: The writer puts basic needs first: food, health and education. Options b and d are what the writer argues against, and option a is not put forward as the first duty.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: climate and development, facts
+Q: According to the passage, which statements about climate change are true?
+A. Global leaders are indifferent to climate change.
+B. Talk about climate is sometimes aimed at political and economic gain and not at climate change itself.
+C. It is connected with the shift of economic balance from developed to emerging economies.
+D. Developing economies like India can afford to spend large sums on cutting emissions.
+a) B and C only
+b) A, B and C only
+c) B, C and D only
+d) A and D only
+ANS: a
+EXP: B and C come from the opening of the passage. D is the opposite of its argument. A goes too far: the writer says leaders have other motives besides climate, not that they do not care at all.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: climate and development, inference
+Q: Statement (I): India should cut emissions, but not at the cost of development.
+Statement (II): India should ban firewood and kerosene and move to cleaner fuels.
+Choose the correct option on the basis of the passage.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: c
+EXP: Statement I sums up the writer's view that India should act on its own terms and at its own speed. Statement II may be a sensible idea, but the passage mentions firewood and kerosene only to show how many needs are still unmet. Answer from the passage, not from your own opinion.
+
+P: end

@@ -1,0 +1,171 @@
+# id: pr-p1-09-07
+# title: Practice: Laws, treaties and summits
+# paper: 1
+# lesson: p1-09-07
+
+N: 1
+U: 9
+T: Conventions on chemicals and waste
+Q: Match the convention in List I with its subject in List II.
+|! List I | List II |
+| A. Basel | I. Mercury |
+| B. Rotterdam | II. Movement of hazardous waste across borders |
+| C. Stockholm (2001) | III. Prior informed consent in the chemicals trade |
+| D. Minamata | IV. Persistent organic pollutants |
+a) A-III, B-II, C-IV, D-I
+b) A-II, B-III, C-I, D-IV
+c) A-II, B-III, C-IV, D-I
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: Basel is hazardous waste, Rotterdam prior consent, Stockholm the lasting poisons such as DDT, and Minamata mercury. Minamata is the surest pair, since the disease was caused by mercury; it removes option b, and Basel then decides.
+
+N: 2
+U: 9
+T: Indian environmental laws, order
+Q: Arrange these Indian laws from the earliest to the latest.
+A. Biological Diversity Act
+B. Air (Prevention and Control of Pollution) Act
+C. National Green Tribunal Act
+D. Wild Life (Protection) Act
+E. Environment (Protection) Act
+a) D, B, E, A, C
+b) D, E, B, A, C
+c) B, D, E, C, A
+d) D, B, A, E, C
+ANS: a
+EXP: Wildlife 1972, Air 1981, Environment 1986, Biological Diversity 2002, Green Tribunal 2010. Option b puts the Environment Act before the Air Act; the umbrella law came last of the early group, after the Bhopal disaster of 1984.
+
+N: 3
+U: 9
+T: Rio Earth Summit, outcomes
+Q: Which of these was neither adopted nor opened for signature at the Earth Summit in Rio de Janeiro in June 1992?
+a) Agenda 21
+b) The UN Framework Convention on Climate Change
+c) The Forest Principles
+d) The UN Convention to Combat Desertification
+ANS: d
+EXP: Rio asked for a treaty on desertification, but its text was adopted in Paris only in June 1994. It tempts because it is counted among the three "Rio conventions" with climate and biodiversity.
+
+N: 4
+U: 9
+T: Climate COPs and cities
+Q: Match the climate conference in List I with its city in List II.
+|! List I | List II |
+| A. COP26 | I. Dubai |
+| B. COP28 | II. Antalya |
+| C. COP30 | III. Glasgow |
+| D. COP31 | IV. Belem |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-I, C-II, D-IV
+ANS: b
+EXP: Glasgow 2021, Dubai 2023, Belem 2025 and Antalya 2026. From 2021 on, subtract 1995 from the year to get the number of the COP. Option d swaps the two latest meetings.
+
+N: 5
+U: 9
+T: Kyoto gases and CFCs
+Q: Assertion (A): Chlorofluorocarbons are strong greenhouse gases, but the Kyoto Protocol does not list them among its gases.
+Reason (R): Chlorofluorocarbons were already being phased out under the Montreal Protocol.
+a) (A) is true, but (R) is false.
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+d) (A) is false, but (R) is true.
+ANS: c
+EXP: The climate treaties deal with greenhouse gases "not controlled by the Montreal Protocol", so the earlier ozone treaty is exactly the reason for the gap. Kyoto does list HFCs, which replaced CFCs and were not under Montreal at that time.
+
+N: 6
+U: 9
+T: Constitution and environment
+Q: Match the article of the Constitution of India in List I with its content in List II.
+|! List I | List II |
+| A. Article 48A | I. Duty of every citizen to protect the natural environment |
+| B. Article 51A(g) | II. Right to life, read by the courts to include a clean environment |
+| C. Article 21 | III. Duty of the State to protect the environment, forests and wildlife |
+a) A-I, B-III, C-II
+b) A-III, B-II, C-I
+c) A-II, B-I, C-III
+d) A-III, B-I, C-II
+ANS: d
+EXP: Article 48A is a directive principle and so speaks to the State; 51A lists the duties of citizens; 21 is the fundamental right to life. Option a swaps the first two. Hook: 51A is the article of duties, and duties are for citizens.
+
+N: 7
+U: 9
+T: COP numbers, calculation
+Q: The first Conference of the Parties to the climate convention met in 1995, and one met every year after that except in 2020. Which number did the meeting of 2009 in Copenhagen have?
+a) 15
+b) 14
+c) 16
+d) 13
+ANS: a
+EXP: Up to 2019 the number is the year minus 1994, so 2009 - 1994 = 15. Option b comes from subtracting 1995, which forgets that the first year itself counts as number 1. The gap of 2020 came later and plays no part here.
+
+N: 8
+U: 9
+T: Kyoto and Paris compared
+Q: Which of these are true of the Paris Agreement but not of the Kyoto Protocol?
+A. Every country sets its own contribution.
+B. It was adopted under the climate convention of 1992.
+C. Developing countries as well as developed ones must put forward climate action.
+D. It gives each developed country a fixed cut for 2008 to 2012.
+a) A and B only
+b) A and C only
+c) B and D only
+d) A, C and D only
+ANS: b
+EXP: National contributions and duties for all countries are the two new features of Paris. B is true of both, so it does not separate them, and D describes Kyoto. The word "but not" makes B the trap.
+
+N: 9
+U: 9
+T: Protocols to the biodiversity convention
+Q: Two statements are given.
+Statement I: The Cartagena Protocol deals with the safe handling and transfer of living modified organisms.
+Statement II: The Nagoya Protocol deals with the trade in ivory and other products of endangered animals.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: Cartagena (2000) is about biosafety. Nagoya (2010) is about sharing the benefits of genetic resources fairly; the trade in ivory and other endangered species belongs to CITES of 1973. Both protocols belong to the biodiversity convention, which makes statement II sound likely.
+
+N: 10
+U: 9
+T: Environmental days and treaties
+Q: Match the day in List I with the event it recalls in List II.
+|! List I | List II |
+| A. 2 February | I. Opening of the Stockholm conference, 1972 |
+| B. 3 March | II. Montreal Protocol, 1987 |
+| C. 5 June | III. Ramsar Convention, 1971 |
+| D. 16 September | IV. CITES, 1973 |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-I, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: a
+EXP: World Wetlands Day is 2 February, World Wildlife Day 3 March, World Environment Day 5 June and World Ozone Day 16 September. Start with 5 June, the best known, which leaves a and b; wetlands and Ramsar then settle it.
+
+N: 11
+U: 9
+T: Environmental education, milestones
+Q: Arrange these from the earliest to the latest.
+A. Tbilisi conference on environmental education
+B. Founding of the UN Environment Programme
+C. Belgrade Charter
+D. Supreme Court of India asks for environmental education at all levels
+a) B, A, C, D
+b) C, B, A, D
+c) B, C, D, A
+d) B, C, A, D
+ANS: d
+EXP: UNEP 1972, Belgrade Charter 1975, Tbilisi 1977, Supreme Court 1991. Option a puts Tbilisi before Belgrade, but the experts wrote the charter first and the governments met two years later.
+
+N: 12
+U: 9
+T: Seats of environmental bodies
+Q: Which pair of body and seat is wrong?
+a) International Solar Alliance: Gurugram
+b) UN Environment Programme: Geneva
+c) Secretariat of the climate convention: Bonn
+d) Wildlife Institute of India: Dehradun
+ANS: b
+EXP: The UN Environment Programme has its seat in Nairobi, Kenya. Geneva tempts because many UN bodies sit there, such as the WHO and the WMO. The other three pairs are right.

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Memory and number systems</title><meta name="description" content="After this lesson you can put every kind of memory and every unit of size in order, and change a number from any base to any other on paper.">
+<link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#6B2A6E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Literata:ital,wght@0,400;0,700;1,400&family=Martel:wght@400;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=a49d92e2"><script src="../assets/site.js?v=a49d92e2" data-base="../" data-v="a49d92e2"></script></head><body class="lang-both "><script>SITE.early()</script>
+<header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i></i>SET + NET English</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi" lang="hi">होम</span></a><a href="../learn/index.html" class=on><span class="l-en">Learn</span><span class="l-hi" lang="hi">पाठ</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi" lang="hi">नोट्स</span></a><a href="../pyq/index.html"><span class="l-en">Past papers</span><span class="l-hi" lang="hi">पिछले प्रश्नपत्र</span></a><a href="../practice.html"><span class="l-en">By unit</span><span class="l-hi" lang="hi">इकाई-वार</span></a><a href="../mock.html"><span class="l-en">Mocks</span><span class="l-hi" lang="hi">मॉक</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi" lang="hi">रिवीज़न</span></a><a href="../flashcards.html"><span class="l-en">Flashcards</span><span class="l-hi" lang="hi">फ़्लैशकार्ड</span></a><a href="../plan.html"><span class="l-en">Plan</span><span class="l-hi" lang="hi">योजना</span></a><a href="../syllabus.html"><span class="l-en">Syllabus</span><span class="l-hi" lang="hi">पाठ्यक्रम</span></a><a href="../exams.html"><span class="l-en">The exams</span><span class="l-hi" lang="hi">परीक्षाएँ</span></a><a href="../timeline.html"><span class="l-en">Timeline</span><span class="l-hi" lang="hi">समयरेखा</span></a><a href="../trends.html"><span class="l-en">Trends</span><span class="l-hi" lang="hi">रुझान</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi" lang="hi">खोज</span></a></nav><div class="ctl"><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi" lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div><button class="theme" id="themeBtn" type="button" aria-label="Light or dark theme" title="Light or dark">◐</button></div></div></header>
+<main class="page"><div class="crumb"><a href="index.html#p1-08"><span class="l-en">All lessons</span><span class="l-hi sub" lang="hi">सभी पाठ</span></a> / <span class="l-en">Paper 1, unit 8: Information and Communication Technology</span><span class="l-hi sub" lang="hi">प्रश्नपत्र 1, इकाई 8: सूचना और संचार प्रौद्योगिकी (ICT)</span></div><h1><span>Memory and number systems</span></h1><p class="lede"><span>After this lesson you can put every kind of memory and every unit of size in order, and change a number from any base to any other on paper.</span></p><div class="lmeta"><a href="#real"><span class="l-en">34 real questions</span><span class="l-hi sub" lang="hi">34 असली प्रश्न</span></a><a href="#practice"><span class="l-en">12 practice questions</span><span class="l-hi sub" lang="hi">12 अभ्यास प्रश्न</span></a><a href="../notes/p1-u08.html"><span class="l-en">Short notes of this unit</span><span class="l-hi sub" lang="hi">इस इकाई के संक्षिप्त नोट्स</span></a></div>
+<div class="notes-wrap"><nav class="toc"><b><span class="l-en">In this lesson</span><span class="l-hi sub" lang="hi">इस पाठ में</span></b><ol class="toc-l"><li><a href="#s0">Start here</a></li><li><a href="#s1">The ladder of memory</a></li><li><a href="#s2">RAM, ROM and &quot;volatile&quot;</a></li><li><a href="#s3">Bits, bytes and the big units</a></li><li><a href="#s4">Move 1: from any base to decimal</a></li><li><a href="#s5">Move 2: from decimal to any base</a></li><li><a href="#s6">Move 3: between binary, octal and hexadecimal</a></li><li><a href="#s7">Letters as numbers: ASCII and Unicode</a></li><li><a href="#s8">How it is asked</a></li><li><a href="#s9">How to solve it</a></li><li><a href="#s10">Worked examples</a></li><li><a href="#s11">In one minute</a></li><li><a href="#real"><span class="l-en">Every real question on this topic</span><span class="l-hi sub" lang="hi">इस विषय के सभी असली प्रश्न</span></a></li><li><a href="#practice"><span class="l-en">Practice: our own questions</span><span class="l-hi sub" lang="hi">अभ्यास: हमारे बनाए प्रश्न</span></a></li></ol></nav><article class="note"><section class="pair one" id="s0"><div><h2>Start here</h2>
+<p>You are writing an essay. The two words you think of right now are in your head. The open book lies on the desk. The other books stand on a shelf, and old papers are in a trunk. Head, desk, shelf, trunk: each place is bigger than the one before, and slower to reach.</p>
+<p>A computer stores things in exactly this way. Once you see that, the question "arrange the memories by speed" is no longer a list to learn.</p>
+<p>The second half of the lesson is about numbers. A computer has only two signs, 0 and 1, and people who work with it also use bases 8 and 16. Conversions look like mathematics, but there are only three moves, and you can do all of them with small sums.</p>
+<p>Together these two halves are the surest part of the ICT unit: RAM, ROM and cache, units of size, or a base conversion have come in most of the papers on this site.</p></div></section><section class="pair one" id="s1"><div><h2>The ladder of memory</h2>
+<div class="flow"><span class="st">Registers</span><span class="ar" aria-hidden="true">›</span><span class="st">Cache</span><span class="ar" aria-hidden="true">›</span><span class="st">Main memory (RAM)</span><span class="ar" aria-hidden="true">›</span><span class="st">SSD</span><span class="ar" aria-hidden="true">›</span><span class="st">Hard disk</span><span class="ar" aria-hidden="true">›</span><span class="st">Optical disc, tape</span></div>
+<p>Going to the right, three things change together:</p>
+<ul>
+<li>speed <strong>falls</strong>,</li>
+<li>size <strong>grows</strong>,</li>
+<li>price for each unit <strong>falls</strong>.</li>
+</ul>
+<p>So "fastest" and "smallest" and "dearest" are the same end of the ladder. Registers sit inside the CPU, the cache in it or right next to it, RAM on the motherboard, the disks further away.</p>
+<p><strong>Cache</strong> (say "cash") is a small, very fast memory that keeps copies of what the CPU used just now, because it will probably want it again. The CPU looks there first. If the thing is found, that is a <em>cache hit</em>.</p>
+<p><strong>Primary or secondary?</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Primary memory</th>
+<th>Secondary storage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RAM, ROM, cache</td>
+<td>hard disk, SSD, pen drive, CD, DVD, memory card</td>
+</tr>
+<tr>
+<td>the CPU reaches it directly</td>
+<td>data must first be copied into RAM</td>
+</tr>
+<tr>
+<td>faster, costlier per unit, smaller</td>
+<td>slower, cheaper per unit, larger</td>
+</tr>
+</tbody>
+</table></div>
+<p>A program lies on the disk. When you open it, it is copied <strong>from the disk into RAM</strong>, and then the CPU runs it. NET June 2022 turned this direction round and made a false statement of it.</p></div></section><section class="pair one" id="s2"><div><h2>RAM, ROM and "volatile"</h2>
+<p><strong>Volatile</strong> means that the contents vanish when the power goes. That is why you lose an essay you did not save.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>RAM</th>
+<th>ROM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full form</td>
+<td>Random Access Memory</td>
+<td>Read Only Memory</td>
+</tr>
+<tr>
+<td>Use</td>
+<td>work in hand</td>
+<td>the small program that starts the machine</td>
+</tr>
+<tr>
+<td>Power off</td>
+<td>everything lost: <strong>volatile</strong></td>
+<td>all kept: <strong>non-volatile</strong></td>
+</tr>
+<tr>
+<td>Write to it</td>
+<td>yes, all the time</td>
+<td>not in ordinary use</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Virtual memory</strong> is a trick of the operating system: when RAM is full, a part of the disk is used as if it were RAM. It works, but slowly. That is why adding real RAM makes a computer faster.</p>
+<p>Cache and registers are volatile too. Every kind of secondary storage is non-volatile. So only the working memories forget.</p>
+<p><strong>Kinds of RAM.</strong> <em>DRAM</em> (dynamic) must be refreshed again and again, thousands of times a second; it is cheap and serves as main memory. <em>SRAM</em> (static) needs no refreshing, is faster and dearer, and is used for cache.</p>
+<p><strong>Kinds of ROM.</strong> <em>PROM</em> can be written once. <em>EPROM</em> can be wiped with ultraviolet light. <em>EEPROM</em> can be wiped electrically. <strong>Flash memory</strong>, in pen drives, phones and SSDs, is a child of EEPROM.</p>
+<p><strong>Disks.</strong> A hard disk (HDD) has spinning plates. A solid state drive (SSD) has no moving parts, so it is lighter, quiet, faster and uses less power. CD, DVD and Blu-ray are <em>optical</em>: a laser reads them. In the name, <em>ROM</em> means it can only be read, <em>R</em> that it can be written once, <em>RW</em> that it can be rewritten. By capacity: CD about 700 MB, DVD 4.7 GB, Blu-ray 25 GB a layer, and a hard disk far more.</p></div></section><section class="pair one" id="s3"><div><h2>Bits, bytes and the big units</h2>
+<p>A <strong>bit</strong> (<em>b</em>inary dig<em>it</em>) is one 0 or 1. Four bits are a <em>nibble</em>. Eight bits are a <strong>byte</strong>, and one byte holds one character of plain English text.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Unit</th>
+<th>Is</th>
+<th>Power of 2</th>
+<th>Roughly</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kilobyte (KB)</td>
+<td>1,024 bytes</td>
+<td>2^10</td>
+<td>a thousand</td>
+</tr>
+<tr>
+<td>Megabyte (MB)</td>
+<td>1,024 KB</td>
+<td>2^20</td>
+<td>a million</td>
+</tr>
+<tr>
+<td>Gigabyte (GB)</td>
+<td>1,024 MB</td>
+<td>2^30</td>
+<td>a billion</td>
+</tr>
+<tr>
+<td>Terabyte (TB)</td>
+<td>1,024 GB</td>
+<td>2^40</td>
+<td>a trillion</td>
+</tr>
+<tr>
+<td>Petabyte (PB)</td>
+<td>1,024 TB</td>
+<td>2^50</td>
+<td></td>
+</tr>
+<tr>
+<td>Exabyte (EB)</td>
+<td>1,024 PB</td>
+<td>2^60</td>
+<td></td>
+</tr>
+<tr>
+<td>Zettabyte (ZB)</td>
+<td>1,024 EB</td>
+<td>2^70</td>
+<td></td>
+</tr>
+<tr>
+<td>Yottabyte (YB)</td>
+<td>1,024 ZB</td>
+<td>2^80</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Why 1,024 and not 1,000? Because the machine counts in twos, and 2 x 2 x ... ten times is 1,024. Use 1,000 only if the question says so.</p>
+<div class="callout"><div class="ct">Hook</div><p><strong>K</strong>ing <strong>M</strong>ahendra <strong>G</strong>ave <strong>T</strong>wo <strong>P</strong>ens, <strong>E</strong>ach <strong>Z</strong>ebra <strong>Y</strong>ellow: Kilo, Mega, Giga, Tera, Peta, Exa, Zetta, Yotta.</p></div>
+<p><strong>How data are built up:</strong></p>
+<div class="flow"><span class="st">Bit</span><span class="ar" aria-hidden="true">›</span><span class="st">Byte (character)</span><span class="ar" aria-hidden="true">›</span><span class="st">Field</span><span class="ar" aria-hidden="true">›</span><span class="st">Record</span><span class="ar" aria-hidden="true">›</span><span class="st">File</span><span class="ar" aria-hidden="true">›</span><span class="st">Database</span></div>
+<p>Think of an attendance register. One letter is a byte. The column "name" is a field. The whole line of one student is a record. The sheet is a file. All registers of the college are a database.</p>
+<p><strong>Storage sums.</strong> Multiply first, change the unit at the end. Photos of 4 MB each: how many fit on 32 GB? 32 x 1,024 = 32,768 MB, divided by 4 is 8,192.</p>
+<p><strong>Sums with powers of 2.</strong> If a question is about huge sizes, write everything as a power of 2 and <em>add the powers</em>. How many bits are in 4 GB? 4 = 2^2, giga = 2^30, a byte = 2^3 bits. 2 + 30 + 3 = 35, so 2^35 bits. No long number appears.</p>
+<p><strong>How many addresses?</strong> With 1 bit you can name 2 places (0, 1). With 2 bits 4 places. With <em>n</em> bits 2^n places. So 8 bits give 256, and 10 bits give 1,024. The highest address is one less, 255, because counting starts at 0.</p>
+<p><strong>Bits or bytes?</strong> Small b is bit, big B is byte. A line of 80 Mb per second brings 80/8 = 10 MB per second.</p></div></section><section class="pair one" id="s4"><div><h2>Move 1: from any base to decimal</h2>
+<p>In our own system, 352 means 3 x 100 + 5 x 10 + 2 x 1. The places are powers of ten. In another base only the places change.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Base</th>
+<th>Name</th>
+<th>Digits</th>
+<th>Places (right to left)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>binary</td>
+<td>0, 1</td>
+<td>1, 2, 4, 8, 16, 32, 64, 128</td>
+</tr>
+<tr>
+<td>8</td>
+<td>octal</td>
+<td>0 to 7</td>
+<td>1, 8, 64, 512</td>
+</tr>
+<tr>
+<td>10</td>
+<td>decimal</td>
+<td>0 to 9</td>
+<td>1, 10, 100, 1000</td>
+</tr>
+<tr>
+<td>16</td>
+<td>hexadecimal</td>
+<td>0 to 9, A to F</td>
+<td>1, 16, 256, 4096</td>
+</tr>
+</tbody>
+</table></div>
+<p>Hexadecimal needs sixteen digits, so after 9 come letters: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.</p>
+<p><strong>Write the places above the digits and add.</strong></p>
+<ul>
+<li>Binary 11010: 16 + 8 + 2 = <strong>26</strong>.</li>
+<li>Octal 234: 2 x 64 + 3 x 8 + 4 = <strong>156</strong>.</li>
+<li>Hexadecimal 3A7: 3 x 256 + 10 x 16 + 7 = <strong>935</strong>.</li>
+</ul>
+<p>After the point the places are halves: 1/2, 1/4, 1/8, 1/16. So 11010.11 is 26 + 0.5 + 0.25 = 26.75.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Binary fraction</th>
+<th>.1</th>
+<th>.01</th>
+<th>.001</th>
+<th>.11</th>
+<th>.101</th>
+<th>.111</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Decimal</td>
+<td>0.5</td>
+<td>0.25</td>
+<td>0.125</td>
+<td>0.75</td>
+<td>0.625</td>
+<td>0.875</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair one" id="s5"><div><h2>Move 2: from decimal to any base</h2>
+<p><strong>Whole part: divide again and again by the base, keep the remainders, and read them from the bottom up.</strong></p>
+<p>156 into base 8: 156/8 = 19 remainder 4, 19/8 = 2 remainder 3, 2/8 = 0 remainder 2. From the bottom up: <strong>234</strong>.</p>
+<p>156 into base 16: 156/16 = 9 remainder 12 (which is C), 9/16 = 0 remainder 9. <strong>9C</strong>.</p>
+<p>It works for every base. NET 8 December 2023 (evening) asked for base 6, and the method was the same.</p>
+<p><strong>For binary there is a quicker way:</strong> take out the largest place that fits. 156 = 128 + 16 + 8 + 4. Put 1 under these places and 0 under the rest (128, 64, 32, 16, 8, 4, 2, 1): <strong>10011100</strong>.</p>
+<p><strong>Fraction part: multiply by the base, take off the whole part, go on, and read from the top down.</strong> 0.6875 into binary: 1.375 gives 1; 0.375 x 2 = 0.75 gives 0; 0.75 x 2 = 1.5 gives 1; 0.5 x 2 = 1.0 gives 1. So <strong>.1011</strong>.</p>
+<div class="callout"><div class="ct">Up and down</div><p>Whole part: divide, read <strong>up</strong>. Fraction: multiply, read <strong>down</strong>. Both start at the point and walk away from it.</p></div></div></section><section class="pair one" id="s6"><div><h2>Move 3: between binary, octal and hexadecimal</h2>
+<p>Here you do not calculate at all. 8 is 2^3, so <strong>one octal digit is three bits</strong>. 16 is 2^4, so <strong>one hexadecimal digit is four bits</strong>. And for base 4 it is two bits.</p>
+<p>Start at the point and cut the bits into groups. Fill an empty place at the ends with 0.</p>
+<ul>
+<li>10011100 in threes: 10, 011, 100 = 2, 3, 4. Octal <strong>234</strong>.</li>
+<li>10011100 in fours: 1001, 1100 = 9, 12. Hexadecimal <strong>9C</strong>.</li>
+<li>.1011 in threes: .101 100 = <strong>.54</strong>. In fours: .1011 = <strong>.B</strong>.</li>
+</ul>
+<p>Back again: hexadecimal 2F is 0010 1111. Octal 57 is 101 111. From octal to hexadecimal go <em>through binary</em>, never through decimal.</p>
+<p><strong>Adding in another base.</strong> Add as usual, but carry when you reach the base. Binary: 1 + 1 = 10, write 0 and carry 1. So 1011 + 0110 = 10001 (11 + 6 = 17). Hexadecimal 2F + 1A: F + A is 25, that is 16 + 9, write 9 and carry 1; then 2 + 1 + 1 = 4. Result 49.</p></div></section><section class="pair one" id="s7"><div><h2>Letters as numbers: ASCII and Unicode</h2>
+<p>A computer stores a letter as a number. Both sides must use the same list.</p>
+<ul>
+<li><strong>ASCII</strong>: American Standard Code for Information <strong>Interchange</strong>. Seven bits, so 2^7 = <strong>128</strong> characters: English letters, digits, signs. Later 8-bit extensions had 256. Capital A is 65, B is 66; small a is 97; the digit 0 is 48.</li>
+<li><strong>ISCII</strong>: the Indian Script Code for Information Interchange, an 8-bit code for Indian scripts, a standard of 1991.</li>
+<li><strong>Unicode</strong>: one list for all scripts of the world, with Devanagari, Tamil, Urdu and emoji, far more than a lakh of characters. Its first 128 are the ASCII ones. The usual way to store it is <strong>UTF-8</strong>, which takes one byte for an English letter and three for a Devanagari letter.</li>
+</ul>
+<p>NET 8 December 2023 (evening) offered "Intelligent Information" for the last two letters of ASCII. It is Information <em>Interchange</em>: a code for exchanging information.</p></div></section><section class="pair one" id="s8"><div><h2>How it is asked</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Papers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RAM volatile, ROM not</td>
+<td>July 2018, 20 June 2023 (twice), Dec 2023, June 2024, Dec 2025, 31 Dec 2025, 2 Jan 2026</td>
+</tr>
+<tr>
+<td>Cache, or the ladder of speed and cost</td>
+<td>Jan 2017, June 2020, June 2023, 4 Sept 2024, 30 June 2026</td>
+</tr>
+<tr>
+<td>Order of units, "a billion", the smallest</td>
+<td>Nov 2017, July 2018, 15 March 2023, 26 June 2025</td>
+</tr>
+<tr>
+<td>Discs by capacity</td>
+<td>28 Aug 2024</td>
+</tr>
+<tr>
+<td>Decimal and binary with a fraction</td>
+<td>Jan 2017, June 2023, June 2024</td>
+</tr>
+<tr>
+<td>Hexadecimal</td>
+<td>Jan 2017, 13 Dec 2023, June 2024</td>
+</tr>
+<tr>
+<td>Octal addition, binary difference</td>
+<td>Dec 2023; 16 June 2023</td>
+</tr>
+<tr>
+<td>Base 6</td>
+<td>8 Dec 2023</td>
+</tr>
+<tr>
+<td>Storage sum</td>
+<td>June 2019, 5 March 2023, Dec 2023</td>
+</tr>
+</tbody>
+</table></div>
+<p>Look at the first line. "RAM is volatile" is the fact that has come back most often in the whole unit, as a statement, as assertion and reason, and as a list.</p></div></section><section class="pair one" id="s9"><div><h2>How to solve it</h2>
+<p><strong>For memory</strong></p>
+<ol>
+<li>Ask: does it <em>work</em> or does it <em>keep</em>? Registers, cache and RAM work (fast, small, volatile). All the others keep.</li>
+<li>In an order question find the two ends first: registers (or cache) at the fast end, disk or tape at the slow end. Usually two options are left.</li>
+<li>See whether the question wants speed or capacity. One order is the other one backwards, and both are in the options.</li>
+</ol>
+<p><strong>For numbers</strong></p>
+<ol>
+<li><strong>Odd or even?</strong> A binary number that ends in 1 is odd. This strikes out options in two seconds.</li>
+<li><strong>Check the fraction first.</strong> It is short. .125 is .001, .625 is .101.</li>
+<li><strong>Check the digits.</strong> An octal number has no 8 or 9. In base 6 there is no 6.</li>
+<li><strong>Go through binary</strong> for octal and hexadecimal. But for a <em>sum or difference</em> of binary numbers go through decimal: it is quicker and safer.</li>
+<li><strong>Test an option backwards.</strong> Changing 244 (base 6) into decimal is quicker than dividing: 72 + 24 + 4 = 100.</li>
+</ol>
+<div class="callout"><div class="ct">Traps</div><ul>
+<li>The remainders read from the top down: the option with the same digits in reverse order.</li>
+<li>The right decimal answer in an octal question (225 in place of 341).</li>
+<li>"11" in base 16 is 17, larger than 11 in base 10. The same digits mean more in a larger base.</li>
+<li>A speed in gigabytes, a size in hertz.</li>
+<li>2^8 = 256 offered as 216, which is 6 x 6 x 6.</li>
+<li>2 KB against 2,049 bytes: 2 KB is 2,048, so it is the smaller one (15 March 2023). Go by the value, not by the unit.</li>
+</ul></div></div></section><section class="pair one" id="s10"><div><h2>Worked examples</h2>
+<div class="solve"><div class="sl">Real question: NET June 2022 · Q33</div><div class="q"><div>Two statements are given.
+Statement I: A DVD-ROM is an optical storage medium and it can be written many times.
+Statement II: Software is loaded into secondary storage from RAM and is then executed by the CPU.</div></div><ol class="op"><li><b>(a)</b> Both Statement I and Statement II are true</li><li class=ok><b>(b)</b> Both Statement I and Statement II are false</li><li><b>(c)</b> Statement I is true but Statement II is false</li><li><b>(d)</b> Statement I is false but Statement II is true</li></ol><div class="small"><b>Answer: (b)</b></div><div class="how"><b>How to get there</b><ol>
+<li>Look at the name DVD-<em>ROM</em>. ROM is read only, so "can be written many times" is false. That would be DVD-RW. Statement I false: a and c go.</li>
+<li>Statement II says that software goes <em>into</em> the disk <em>from</em> RAM and then runs. Think of opening a program: it is the other way. False.</li>
+<li>Both false, option b. In pairs like this a single turned direction ("from ... to") makes the whole statement false.</li>
+</ol></div></div>
+<div class="solve"><div class="sl">Real question: NET Dec 2025 · Q32</div><div class="q"><div>Read the assertion and the reason.
+Assertion (A): Random Access Memory (RAM) is volatile.
+Reason (R): RAM does not need a continuous power supply to keep its data.</div></div><ol class="op"><li><b>(a)</b> Both A and R are correct and R is the correct explanation of A</li><li><b>(b)</b> Both A and R are correct but R is not the correct explanation of A</li><li class=ok><b>(c)</b> A is correct but R is not correct</li><li><b>(d)</b> A is not correct but R is correct</li></ol><div class="small"><b>Answer: (c)</b></div><div class="how"><b>How to get there</b><ol>
+<li>A: RAM is volatile. True. So d goes.</li>
+<li>R: RAM does <em>not</em> need continuous power. That is what "non-volatile" would mean. It contradicts A.</li>
+<li>A and R cannot both be right when one denies the other, so a and b go without more thought. Option c.</li>
+</ol></div></div>
+<div class="solve"><div class="sl">Real question: NET Dec 2023 · Q32</div><div class="q"><div>A security system needs 180 MB to store one minute of video. How much storage is needed for 2 hours of footage? (Take 1 K = 1024.)</div></div><ol class="op"><li><b>(a)</b> 19.2 GB</li><li><b>(b)</b> 20.3 GB</li><li class=ok><b>(c)</b> 21.1 GB</li><li><b>(d)</b> 22.4 GB</li></ol><div class="small"><b>Answer: (c)</b></div><div class="how"><b>How to get there</b><ol>
+<li>2 hours are 120 minutes. 180 x 120 = 21,600 MB.</li>
+<li>MB to GB: divide by 1,024, a little more than 1,000. So the answer is a little <em>less</em> than 21.6.</li>
+<li>21.1 (c) is a little less, 20.3 is too much less, 22.4 is more. Option c. The size of 1,024 is enough, no long division needed.</li>
+</ol></div></div>
+<div class="solve"><div class="sl">Real question: NET June 2023 · Q32</div><div class="q"><div>What is the binary equivalent of the decimal number 85.125?</div></div><ol class="op"><li><b>(a)</b> 1001001.111</li><li><b>(b)</b> 1010101.101</li><li><b>(c)</b> 1100101.001</li><li class=ok><b>(d)</b> 1010101.001</li></ol><div class="small"><b>Answer: (d)</b></div><div class="how"><b>How to get there</b><ol>
+<li>Start with the fraction: 0.125 = 1/8 = .001. That removes a (.111) and b (.101).</li>
+<li>c and d are left. Whole part: 85 = 64 + 16 + 4 + 1, so 1010101.</li>
+<li>Option d. Test c for safety: 1100101 is 64 + 32 + 4 + 1 = 101, not 85.</li>
+</ol></div></div>
+<div class="solve"><div class="sl">Real question: NET June 2024 · Q34</div><div class="q"><div>Which of these conversions are true?
+A. (127.125) in base 10 = (1111111.001) in base 2
+B. (127.125) in base 10 = (1333.02) in base 4
+C. (127.125) in base 10 = (177.1) in base 8
+D. (127.125) in base 10 = (7F.2) in base 16</div></div><ol class="op"><li><b>(a)</b> A only</li><li><b>(b)</b> A and B only</li><li><b>(c)</b> A, B and C only</li><li class=ok><b>(d)</b> A, B, C and D</li></ol><div class="small"><b>Answer: (d)</b></div><div class="how"><b>How to get there</b><ol>
+<li>Write 127.125 in binary once: 127 is 128 - 1, so seven ones, 1111111. And .125 is .001. So A is true.</li>
+<li>Now only group. In threes: 1 111 111 . 001 = 177.1, so C is true. In fours: 111 1111 . 0010 = 7F.2, so D is true.</li>
+<li>Base 4 means groups of two: 1 11 11 11 . 00 10 = 1333.02, so B is true. All four, option d. Note .001 becomes .0010 before you group.</li>
+</ol></div></div>
+<div class="solve"><div class="sl">Real question: NET Dec 2023 · Q33</div><div class="q"><div>What is (144) + (175) in base 8, where both numbers are octal?</div></div><ol class="op"><li><b>(a)</b> 225 (base 8)</li><li class=ok><b>(b)</b> 341 (base 8)</li><li><b>(c)</b> 441 (base 8)</li><li><b>(d)</b> 314 (base 8)</li></ol><div class="small"><b>Answer: (b)</b></div><div class="how"><b>How to get there</b><ol>
+<li>Right column: 4 + 5 = 9. In base 8 that is one 8 and 1 over: write 1, carry 1.</li>
+<li>Middle: 4 + 7 + 1 = 12 = 8 + 4: write 4, carry 1. Left: 1 + 1 + 1 = 3. So 341, option b.</li>
+<li>Check in decimal: 144 is 100, 175 is 125, together 225, and 341 is 3 x 64 + 4 x 8 + 1 = 225. Option a is exactly this 225, for those who forget to go back to base 8.</li>
+</ol></div></div>
+<div class="solve"><div class="sl">Real question: NET 5 Mar 2023 M · Q31</div><div class="q"><div>One megabyte is equal to 2^20 bytes of computer storage. How many bits of storage are there in 2048 terabytes?</div></div><ol class="op"><li><b>(a)</b> 2^51</li><li><b>(b)</b> 2^44</li><li class=ok><b>(c)</b> 2^54</li><li><b>(d)</b> 2^57</li></ol><div class="small"><b>Answer: (c)</b></div><div class="how"><b>How to get there</b><ol>
+<li>Write each part as a power of 2. 2,048 is 2 x 1,024 = 2^11. A terabyte is 2^40 bytes, which you get from the 2^20 of the megabyte by two more steps of 2^10.</li>
+<li>Now the word <em>bits</em>. One byte is 8 = 2^3 bits.</li>
+<li>Add the powers: 11 + 40 + 3 = 54, option c. Option a, 2^51, is the answer in bytes, for those who did not see the word "bits".</li>
+</ol></div></div>
+<div class="solve"><div class="sl">Real question: NET 8 Dec 2023 E · Q31</div><div class="q"><div>Convert the base 10 number 100 into base 6. Which result is correct?</div></div><ol class="op"><li><b>(a)</b> 442 in base 6</li><li><b>(b)</b> 200 in base 6</li><li><b>(c)</b> 242 in base 6</li><li class=ok><b>(d)</b> 244 in base 6</li></ol><div class="small"><b>Answer: (d)</b></div><div class="how"><b>How to get there</b><ol>
+<li>The places of base 6 are 1, 6, 36. How many 36s are in 100? Two, which is 72. So the number begins with 2, and a goes.</li>
+<li>28 is left. How many 6s? Four, which is 24. So the middle digit is 4: b goes.</li>
+<li>4 is left for the ones: 244, option d. c (242) would be 98. Option a, 442, is the same three digits read the wrong way up.</li>
+</ol></div></div></div></section><section class="pair one" id="s11"><div><h2>In one minute</h2>
+<div class="callout"><div class="ct">Remember</div><ul>
+<li>Registers, cache, RAM, SSD, hard disk, tape: fast to slow, small to large, dear to cheap.</li>
+<li>Volatile: RAM, cache, registers. Non-volatile: ROM, SSD, hard disk, pen drive.</li>
+<li>Programs go from the disk into RAM, then run.</li>
+<li>KB, MB, GB, TB, PB, EB, ZB, YB: times 1,024 each. Giga is a billion.</li>
+<li>Bit, byte, field, record, file, database.</li>
+<li>n bits name 2^n places: 8 bits, 256.</li>
+<li>To decimal: places. From decimal: divide and read up; for the fraction multiply and read down.</li>
+<li>Octal digit = 3 bits, hexadecimal digit = 4 bits. A to F = 10 to 15.</li>
+<li>.1 = 0.5, .01 = 0.25, .001 = 0.125, .101 = 0.625.</li>
+<li>ASCII: 7 bits, 128 characters, Information Interchange, A = 65. Unicode holds all scripts.</li>
+</ul></div></div></section><section id="real" class="ql"><h2><span class="l-en">Every real question on this topic</span><span class="l-hi sub" lang="hi">इस विषय के सभी असली प्रश्न</span></h2><p><span class="l-en">34 questions from 24 papers, newest first, with the key and the reason. Read them straight through, or hide the answers and try each one.</span><span class="l-hi sub" lang="hi">24 प्रश्नपत्रों के 34 प्रश्न, सबसे नए पहले, कुंजी और कारण के साथ। इन्हें सीधे पढ़ जाइए, या उत्तर छिपाकर हर प्रश्न ख़ुद हल कीजिए।</span></p><div class="rt"><button class="btn" type="button" data-hide><span class="l-en">Hide the answers</span><span class="l-hi sub" lang="hi">उत्तर छिपाएँ</span></button><a class="btn" href="../practice.html#l:p1-08-02"><span class="l-en">Take them as a test</span><span class="l-hi sub" lang="hi">टेस्ट की तरह दें</span></a></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 30 Jun 2026 M · Q33</span><span class="l-hi sub" lang="hi">नेट 30 जून 2026 M · प्र.33</span> · Computer memory, cost</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Arrange these kinds of memory in increasing order of cost per bit.
+A. Magnetic tapes
+B. ROM
+C. Magnetic disk
+D. CPU registers</div></div><ol class="op"><li><b>(a)</b> A, D, B, C</li><li><b>(b)</b> B, C, A, D</li><li><b>(c)</b> C, B, D, A</li><li class=ok><b>(d)</b> A, C, B, D</li></ol><div class="ex"><div><b>Answer: (d)</b> In the memory hierarchy cost and speed rise together and size falls: tape, disk, ROM and RAM chips, then registers inside the CPU. Registers must come last, and tape, used for cheap backup, first.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 2 Jan 2026 M · Q34</span><span class="l-hi sub" lang="hi">नेट 2 जनवरी 2026 M · प्र.34</span> · Computer memory, volatile</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which of these are volatile?
+A. RAM
+B. ROM
+C. Cache
+D. SSD
+E. HDD</div></div><ol class="op"><li><b>(a)</b> A, C and D only</li><li><b>(b)</b> B, D and E only</li><li class=ok><b>(c)</b> A and C only</li><li><b>(d)</b> A and B only</li></ol><div class="ex"><div><b>Answer: (c)</b> Volatile memory loses its contents when the power goes: RAM and cache do. ROM, solid state drives and hard disks keep their data, which is why files are saved on them.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 31 Dec 2025 M · Q35</span><span class="l-hi sub" lang="hi">नेट 31 दिसंबर 2025 M · प्र.35</span> · Computer memory, ROM</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Given below are two statements.
+Assertion (A): ROM is a non-volatile memory.
+Reason (R): ROM keeps its contents even when the power is switched off.</div></div><ol class="op"><li class=ok><b>(a)</b> Both A and R are correct and R is the correct explanation of A</li><li><b>(b)</b> Both A and R are correct but R is not the correct explanation of A</li><li><b>(c)</b> A is correct but R is not correct</li><li><b>(d)</b> A is not correct but R is correct</li></ol><div class="ex"><div><b>Answer: (a)</b> Non-volatile means that the contents stay without power, so R is the meaning of A. RAM is the volatile one: it loses everything when the power goes.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET Dec 2025 · Q32</span><span class="l-hi sub" lang="hi">नेट दिसंबर 2025 · प्र.32</span> · Computer memory, RAM</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Read the assertion and the reason.
+Assertion (A): Random Access Memory (RAM) is volatile.
+Reason (R): RAM does not need a continuous power supply to keep its data.</div></div><ol class="op"><li><b>(a)</b> Both A and R are correct and R is the correct explanation of A</li><li><b>(b)</b> Both A and R are correct but R is not the correct explanation of A</li><li class=ok><b>(c)</b> A is correct but R is not correct</li><li><b>(d)</b> A is not correct but R is correct</li></ol><div class="ex"><div><b>Answer: (c)</b> "Volatile" means the contents are lost when power goes off, which is true of RAM. So R says the opposite of the truth; it would describe non-volatile memory such as ROM or flash.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 26 Jun 2025 E · Q33</span><span class="l-hi sub" lang="hi">नेट 26 जून 2025 E · प्र.33</span> · Units of memory</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Arrange these in increasing order of memory size.
+A. 1 PB
+B. 1 TB
+C. 1 KB
+D. 1 GB
+E. 1 MB</div></div><ol class="op"><li><b>(a)</b> C, D, E, A, B</li><li><b>(b)</b> C, E, D, A, B</li><li class=ok><b>(c)</b> C, E, D, B, A</li><li><b>(d)</b> C, D, E, B, A</li></ol><div class="ex"><div><b>Answer: (c)</b> The order is kilo, mega, giga, tera, peta, each 1024 times the one before. The difference between b and c is only the last pair: a terabyte is smaller than a petabyte.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 4 Sep 2024 E · Q33</span><span class="l-hi sub" lang="hi">नेट 4 सितंबर 2024 E · प्र.33</span> · Kinds of memory</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Choose the right order of words for the blanks.
+"____ is a small memory on the CPU itself. ____ is a form of ROM used in embedded devices such as washing machines and smartphones. ____ is used in a PC to store the BIOS. ____ is a scheme in which secondary memory is addressed as if it were part of main memory. ____ is very fast memory that holds data on the programs that are running."
+A. ROM
+B. RAM
+C. Cache memory
+D. Flash memory
+E. Virtual memory</div></div><ol class="op"><li><b>(a)</b> D, C, A, E, B</li><li class=ok><b>(b)</b> C, D, A, E, B</li><li><b>(c)</b> C, D, B, E, A</li><li><b>(d)</b> B, D, A, C, E</li></ol><div class="ex"><div><b>Answer: (b)</b> The memory on the CPU is cache (C first), which leaves b and c. The BIOS must survive when the power is off, so it is kept in ROM and not in RAM, which decides for b. Virtual memory uses part of the disk as if it were RAM.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 28 Aug 2024 M · Q33</span><span class="l-hi sub" lang="hi">नेट 28 अगस्त 2024 M · प्र.33</span> · Storage devices, capacity</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Arrange these storage devices in increasing order of capacity.
+A. DVD
+B. Hard disk
+C. CD-ROM
+D. Blu-ray disk</div></div><ol class="op"><li class=ok><b>(a)</b> C, A, D, B</li><li><b>(b)</b> A, C, D, B</li><li><b>(c)</b> B, D, C, A</li><li><b>(d)</b> C, A, B, D</li></ol><div class="ex"><div><b>Answer: (a)</b> Typical sizes: CD about 700 MB, DVD 4.7 GB, Blu-ray 25 GB a layer, hard disk hundreds of GB to several TB. The three discs also came in that order, each holding more than the last.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET June 2024 · Q34</span><span class="l-hi sub" lang="hi">नेट जून 2024 · प्र.34</span> · Number systems</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which of these conversions are true?
+A. (127.125) in base 10 = (1111111.001) in base 2
+B. (127.125) in base 10 = (1333.02) in base 4
+C. (127.125) in base 10 = (177.1) in base 8
+D. (127.125) in base 10 = (7F.2) in base 16</div></div><ol class="op"><li><b>(a)</b> A only</li><li><b>(b)</b> A and B only</li><li><b>(c)</b> A, B and C only</li><li class=ok><b>(d)</b> A, B, C and D</li></ol><div class="ex"><div><b>Answer: (d)</b> 127 is 1111111 in binary, and 0.125 = 1/8 is .001. Group the bits in twos, threes and fours to get 1333.02, 177.1 and 7F.2, so all four are true.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 13 Dec 2023 M · Q33</span><span class="l-hi sub" lang="hi">नेट 13 दिसंबर 2023 M · प्र.33</span> · Hexadecimal and binary</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Statement I: (25) in base 16 is equal to (00100101) in base 2.
+Statement II: (00011011) in base 2 is equal to (1B) in base 16.
+Choose the most appropriate option.</div></div><ol class="op"><li class=ok><b>(a)</b> Both Statement I and Statement II are correct</li><li><b>(b)</b> Both Statement I and Statement II are incorrect</li><li><b>(c)</b> Statement I is correct, but Statement II is incorrect</li><li><b>(d)</b> Statement I is incorrect, but Statement II is correct</li></ol><div class="ex"><div><b>Answer: (a)</b> One hexadecimal digit is four bits. 2 = 0010 and 5 = 0101, so 25 = 00100101. 0001 = 1 and 1011 = 11 = B, so 00011011 = 1B. Convert digit by digit, with no need to go through base 10.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 8 Dec 2023 E · Q31</span><span class="l-hi sub" lang="hi">नेट 8 दिसंबर 2023 E · प्र.31</span> · Number systems, base 6</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Convert the base 10 number 100 into base 6. Which result is correct?</div></div><ol class="op"><li><b>(a)</b> 442 in base 6</li><li><b>(b)</b> 200 in base 6</li><li><b>(c)</b> 242 in base 6</li><li class=ok><b>(d)</b> 244 in base 6</li></ol><div class="ex"><div><b>Answer: (d)</b> Divide by 6 again and again and read the remainders upwards: 100/6 = 16 remainder 4, 16/6 = 2 remainder 4, 2/6 = 0 remainder 2, giving 244. To test it: 2 x 36 + 4 x 6 + 4 = 100. Option a is the same digits read in the wrong direction.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 8 Dec 2023 E · Q34</span><span class="l-hi sub" lang="hi">नेट 8 दिसंबर 2023 E · प्र.34</span> · ROM and ASCII</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which of these statements are true?
+A. One main advantage of ROM is that the information stored in it is not lost when the computer's power is switched off.
+B. ASCII stands for American Standard Code for Intelligent Information.
+C. Laptops are more portable than desktops because all their components are in one unit.</div></div><ol class="op"><li><b>(a)</b> A and B only</li><li class=ok><b>(b)</b> A and C only</li><li><b>(c)</b> B and C only</li><li><b>(d)</b> A, B and C</li></ol><div class="ex"><div><b>Answer: (b)</b> ROM is non-volatile, so A is true, and C is plain fact. In ASCII the last two letters stand for Information Interchange, so B is false. Once B is out, only option b is left.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET Dec 2023 · Q31</span><span class="l-hi sub" lang="hi">नेट दिसंबर 2023 · प्र.31</span> · Primary and secondary storage</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Compared with secondary storage, primary storage is:</div></div><ol class="op"><li><b>(a)</b> Slower, costlier per unit and persistent</li><li><b>(b)</b> Faster, cheaper per unit and persistent</li><li class=ok><b>(c)</b> Faster, costlier per unit and not persistent</li><li><b>(d)</b> Faster, cheaper per unit and not persistent</li></ol><div class="ex"><div><b>Answer: (c)</b> RAM is much faster than a disk and costs more per gigabyte, but it loses its contents when the power goes off. Secondary storage keeps data permanently.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET Dec 2023 · Q32</span><span class="l-hi sub" lang="hi">नेट दिसंबर 2023 · प्र.32</span> · Storage units</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>A security system needs 180 MB to store one minute of video. How much storage is needed for 2 hours of footage? (Take 1 K = 1024.)</div></div><ol class="op"><li><b>(a)</b> 19.2 GB</li><li><b>(b)</b> 20.3 GB</li><li class=ok><b>(c)</b> 21.1 GB</li><li><b>(d)</b> 22.4 GB</li></ol><div class="ex"><div><b>Answer: (c)</b> 2 hours = 120 minutes, so 180 x 120 = 21,600 MB. 21,600/1024 = 21.09 GB, or about 21.1 GB.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET Dec 2023 · Q33</span><span class="l-hi sub" lang="hi">नेट दिसंबर 2023 · प्र.33</span> · Octal numbers</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>What is (144) + (175) in base 8, where both numbers are octal?</div></div><ol class="op"><li><b>(a)</b> 225 (base 8)</li><li class=ok><b>(b)</b> 341 (base 8)</li><li><b>(c)</b> 441 (base 8)</li><li><b>(d)</b> 314 (base 8)</li></ol><div class="ex"><div><b>Answer: (b)</b> Add from the right and carry in eights: 4 + 5 = 9 = 11 in octal, write 1 carry 1; 4 + 7 + 1 = 12 = 14 in octal, write 4 carry 1; 1 + 1 + 1 = 3. The sum is 341. In decimal this is 100 + 125 = 225, so option a is the trap for those who forget to change back to base 8.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 20 Jun 2023 E · Q34</span><span class="l-hi sub" lang="hi">नेट 20 जून 2023 E · प्र.34</span> · CPU, RAM and ROM</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which of these statements are true?
+A. The CPU can store data for a long time.
+B. Adding RAM improves the performance of a computer.
+C. RAM is volatile memory.
+D. ROM is the processing unit.
+E. The CPU is the brain of the computer.</div></div><ol class="op"><li class=ok><b>(a)</b> B, C and E only</li><li><b>(b)</b> A, C and D only</li><li><b>(c)</b> A, D and E only</li><li><b>(d)</b> A, B, C and D only</li></ol><div class="ex"><div><b>Answer: (a)</b> The CPU processes data and keeps only tiny amounts for a moment in registers and cache, so A is false. ROM is memory, not a processor, so D is false. That removes the other three options together.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 20 Jun 2023 E · Q35</span><span class="l-hi sub" lang="hi">नेट 20 जून 2023 E · प्र.35</span> · Volatile memory</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which is a correct definition of volatile memory?</div></div><ol class="op"><li><b>(a)</b> It does not lose its contents when the power fails</li><li><b>(b)</b> Its contents evaporate</li><li><b>(c)</b> Heat causes loss of its data</li><li class=ok><b>(d)</b> It loses its contents when the power fails</li></ol><div class="ex"><div><b>Answer: (d)</b> RAM and cache are volatile: switch off the power and the data are gone. ROM, hard disks and flash memory are non-volatile. Options b and c play on the everyday sense of "volatile" in chemistry.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 16 Jun 2023 M · Q32</span><span class="l-hi sub" lang="hi">नेट 16 जून 2023 M · प्र.32</span> · Binary arithmetic</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>L = (100011) in base 2 and N = (101000) in base 2. If L + M = N, what is M in decimal?</div></div><ol class="op"><li><b>(a)</b> 40</li><li><b>(b)</b> 35</li><li><b>(c)</b> 10</li><li class=ok><b>(d)</b> 5</li></ol><div class="ex"><div><b>Answer: (d)</b> L = 32 + 2 + 1 = 35 and N = 32 + 8 = 40, so M = 40 - 35 = 5. Options a and b are the values of N and L, placed there for those who stop too early.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET June 2023 · Q31</span><span class="l-hi sub" lang="hi">नेट जून 2023 · प्र.31</span> · Computer memory</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>A computer processor works fastest when the data it needs is in the:</div></div><ol class="op"><li class=ok><b>(a)</b> Cache memory</li><li><b>(b)</b> Hard disk</li><li><b>(c)</b> Optical disk</li><li><b>(d)</b> Main memory</li></ol><div class="ex"><div><b>Answer: (a)</b> Cache is a small, very fast memory in or next to the processor. Main memory (RAM) is the tempting option, but it is slower than cache, and disks are much slower still.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET June 2023 · Q32</span><span class="l-hi sub" lang="hi">नेट जून 2023 · प्र.32</span> · Binary numbers</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>What is the binary equivalent of the decimal number 85.125?</div></div><ol class="op"><li><b>(a)</b> 1001001.111</li><li><b>(b)</b> 1010101.101</li><li><b>(c)</b> 1100101.001</li><li class=ok><b>(d)</b> 1010101.001</li></ol><div class="ex"><div><b>Answer: (d)</b> 85 = 64 + 16 + 4 + 1 = 1010101, and 0.125 = 1/8 = .001. Option b has the right whole part, but .101 is 0.625.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 15 Mar 2023 M · Q31</span><span class="l-hi sub" lang="hi">नेट 15 मार्च 2023 M · प्र.31</span> · Units of storage</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which of these is the smallest data storage capacity?</div></div><ol class="op"><li class=ok><b>(a)</b> 2 KB</li><li><b>(b)</b> 2049 bytes</li><li><b>(c)</b> 0.5 MB</li><li><b>(d)</b> 3 GB</li></ol><div class="ex"><div><b>Answer: (a)</b> 1 KB = 1,024 bytes, so 2 KB = 2,048 bytes, one byte less than 2,049. MB and GB are far larger. The question is made to catch those who take 1 KB as 1,000 bytes or go by the unit and not the value.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET 5 Mar 2023 M · Q31</span><span class="l-hi sub" lang="hi">नेट 5 मार्च 2023 M · प्र.31</span> · Units of memory</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>One megabyte is equal to 2^20 bytes of computer storage. How many bits of storage are there in 2048 terabytes?</div></div><ol class="op"><li><b>(a)</b> 2^51</li><li><b>(b)</b> 2^44</li><li class=ok><b>(c)</b> 2^54</li><li><b>(d)</b> 2^57</li></ol><div class="ex"><div><b>Answer: (c)</b> 2048 = 2^11, 1 terabyte = 2^40 bytes and 1 byte = 2^3 bits. Add the powers: 11 + 40 + 3 = 54. Option a, 2^51, is the number of bytes, for those who forget the step to bits.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET June 2022 · Q33</span><span class="l-hi sub" lang="hi">नेट जून 2022 · प्र.33</span> · Storage and memory</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Two statements are given.
+Statement I: A DVD-ROM is an optical storage medium and it can be written many times.
+Statement II: Software is loaded into secondary storage from RAM and is then executed by the CPU.</div></div><ol class="op"><li><b>(a)</b> Both Statement I and Statement II are true</li><li class=ok><b>(b)</b> Both Statement I and Statement II are false</li><li><b>(c)</b> Statement I is true but Statement II is false</li><li><b>(d)</b> Statement I is false but Statement II is true</li></ol><div class="ex"><div><b>Answer: (b)</b> ROM means read-only memory, so a DVD-ROM cannot be rewritten; that is the job of a DVD-RW. Statement II has the direction reversed: software goes from secondary storage into RAM and then runs.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET June 2020 · Q31</span><span class="l-hi sub" lang="hi">नेट जून 2020 · प्र.31</span> · RAM</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>RAM is placed on the</div></div><ol class="op"><li><b>(a)</b> Hard Disk</li><li><b>(b)</b> Extension board</li><li class=ok><b>(c)</b> Motherboard</li><li><b>(d)</b> USB</li></ol><div class="ex"><div><b>Answer: (c)</b> RAM modules fit into slots on the motherboard, so the processor can reach them quickly. The hard disk is separate, permanent storage.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET June 2020 · Q33</span><span class="l-hi sub" lang="hi">नेट जून 2020 · प्र.33</span> · Cache memory</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Two statements are given.
+Statement I: Cache memory is faster than random access memory.
+Statement II: Random access memory is closer to the processor than cache memory.</div></div><ol class="op"><li><b>(a)</b> Both Statement I and Statement II are correct</li><li><b>(b)</b> Both Statement I and Statement II are incorrect</li><li class=ok><b>(c)</b> Statement I is correct but Statement II is incorrect</li><li><b>(d)</b> Statement I is incorrect but Statement II is correct</li></ol><div class="ex"><div><b>Answer: (c)</b> Cache sits in or right next to the processor and holds the data used most often. From fastest to slowest the order is registers, cache, RAM and secondary storage.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET Dec 2019 · Q34</span><span class="l-hi sub" lang="hi">नेट दिसंबर 2019 · प्र.34</span> · Binary numbers, byte</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which of these statements is correct?
+(a) In the binary sequence 00111, 01001, 01011, P, ... the next integer P is 01101.
+(b) A byte is a binary number of exactly 8 bits.</div></div><ol class="op"><li><b>(a)</b> (a) only</li><li><b>(b)</b> (b) only</li><li class=ok><b>(c)</b> Both (a) and (b)</li><li><b>(d)</b> Neither (a) nor (b)</li></ol><div class="ex"><div><b>Answer: (c)</b> The sequence is 7, 9, 11, so the next is 13 = 01101. A byte is 8 bits, so both statements hold.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET June 2019 · Q46</span><span class="l-hi sub" lang="hi">नेट जून 2019 · प्र.46</span> · Memory units</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>A computer has a main memory of 960 Kbytes. What is the exact number of bytes in it?</div></div><ol class="op"><li><b>(a)</b> 960 x 8</li><li><b>(b)</b> 960 x 1000</li><li class=ok><b>(c)</b> 960 x 1024</li><li><b>(d)</b> 960 x 1024 x 1024</li></ol><div class="ex"><div><b>Answer: (c)</b> One kilobyte of memory is 1024 (2 to the power 10) bytes. Option a would convert bytes to bits, and option d would be for megabytes.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET Dec 2018 · Q38</span><span class="l-hi sub" lang="hi">नेट दिसंबर 2018 · प्र.38</span> · Memory addressing</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>If 8 bits are used to specify addresses in a computer memory, what is the total number of addresses?</div></div><ol class="op"><li><b>(a)</b> 512</li><li class=ok><b>(b)</b> 256</li><li><b>(c)</b> 8</li><li><b>(d)</b> 216</li></ol><div class="ex"><div><b>Answer: (b)</b> Each bit has 2 values, so 8 bits give 2 to the power 8 = 256 addresses, numbered 0 to 255. The number 512 would need 9 bits.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET July 2018 · Q37</span><span class="l-hi sub" lang="hi">नेट जुलाई 2018 · प्र.37</span> · Storage, solid state drive</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>A new laptop weighs less, is smaller and uses less power than earlier models. Which technology is most likely to have been used to achieve this?</div></div><ol class="op"><li><b>(a)</b> Universal Serial Bus mouse</li><li><b>(b)</b> Faster Random Access Memory</li><li><b>(c)</b> Blu-ray drive</li><li class=ok><b>(d)</b> Solid State Hard Drive</li></ol><div class="ex"><div><b>Answer: (d)</b> A solid state drive has no spinning disk or motor, so it is lighter, smaller and uses less power. Faster RAM would raise speed, not cut weight.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET July 2018 · Q39</span><span class="l-hi sub" lang="hi">नेट जुलाई 2018 · प्र.39</span> · Memory units</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Put these units of storage in order from the smallest to the largest: (a) kilobyte, (b) byte, (c) megabyte, (d) terabyte, (e) gigabyte, (f) bit.</div></div><ol class="op"><li><b>(a)</b> (f), (b), (a), (c), (d), (e)</li><li><b>(b)</b> (f), (b), (a), (d), (e), (c)</li><li class=ok><b>(c)</b> (f), (b), (a), (c), (e), (d)</li><li><b>(d)</b> (f), (b), (a), (d), (c), (e)</li></ol><div class="ex"><div><b>Answer: (c)</b> Bit, byte, kilobyte, megabyte, gigabyte, terabyte. Eight bits make a byte, and each later unit is about a thousand (1024) times the one before.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET July 2018 · Q40</span><span class="l-hi sub" lang="hi">नेट जुलाई 2018 · प्र.40</span> · Computer memory, volatile</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which of these statements about computer memory is/are true?
+Statement P: Read Only Memory (ROM) is volatile memory.
+Statement Q: Random Access Memory (RAM) is volatile memory.
+Statement R: Secondary memory is volatile memory.</div></div><ol class="op"><li><b>(a)</b> P only</li><li class=ok><b>(b)</b> Q only</li><li><b>(c)</b> P and Q only</li><li><b>(d)</b> P and R only</li></ol><div class="ex"><div><b>Answer: (b)</b> Volatile memory loses its contents when the power goes off, and this is true of RAM. ROM and secondary storage such as hard disks keep their data.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET Nov 2017 · Q37</span><span class="l-hi sub" lang="hi">नेट नवंबर 2017 · प्र.37</span> · Data hierarchy</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>The data storage hierarchy consists of</div></div><ol class="op"><li><b>(a)</b> bytes, bits, fields, records, files and databases</li><li class=ok><b>(b)</b> bits, bytes, fields, records, files and databases</li><li><b>(c)</b> bits, bytes, records, fields, files and databases</li><li><b>(d)</b> bits, bytes, fields, files, records and databases</li></ol><div class="ex"><div><b>Answer: (b)</b> Bits make bytes (characters), characters make a field, fields make a record, records make a file, and files make a database. Think of one row (record) of a table with several columns (fields).</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET Nov 2017 · Q40</span><span class="l-hi sub" lang="hi">नेट नवंबर 2017 · प्र.40</span> · Memory units</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which of these represents a billion characters?</div></div><ol class="op"><li><b>(a)</b> Terabytes</li><li><b>(b)</b> Megabytes</li><li><b>(c)</b> Kilobytes</li><li class=ok><b>(d)</b> Gigabytes</li></ol><div class="ex"><div><b>Answer: (d)</b> One byte holds one character, and giga means a billion. Kilo is a thousand, mega a million and tera a trillion.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET Jan 2017 · Q37</span><span class="l-hi sub" lang="hi">नेट जनवरी 2017 · प्र.37</span> · Number systems</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which of these statements is/are true?
+S1: The decimal number 11 is larger than the hexadecimal number 11.
+S2: In the binary number 1110.101, the fractional part has the decimal value 0.625.</div></div><ol class="op"><li><b>(a)</b> S1 only</li><li class=ok><b>(b)</b> S2 only</li><li><b>(c)</b> Both S1 and S2</li><li><b>(d)</b> Neither S1 nor S2</li></ol><div class="ex"><div><b>Answer: (b)</b> Hexadecimal 11 = 16 + 1 = 17, so S1 is false. Binary .101 = 1/2 + 0 + 1/8 = 0.625, so S2 is true.</div></div></div><div class="qcard"><div class="meta"><span><span class="l-en">NET Jan 2017 · Q39</span><span class="l-hi sub" lang="hi">नेट जनवरी 2017 · प्र.39</span> · Computer memory, speed</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which list gives the types of computer memory from the highest to the lowest speed?</div></div><ol class="op"><li><b>(a)</b> Secondary storage; main memory (RAM); cache memory; CPU registers</li><li><b>(b)</b> CPU registers; cache memory; secondary storage; main memory (RAM)</li><li class=ok><b>(c)</b> CPU registers; cache memory; main memory (RAM); secondary storage</li><li><b>(d)</b> Cache memory; CPU registers; main memory (RAM); secondary storage</li></ol><div class="ex"><div><b>Answer: (c)</b> The nearer the memory is to the processor, the faster and smaller it is. Registers sit inside the CPU, cache beside it, then RAM, then disks. Option a is the order of capacity.</div></div></div></section><section id="practice" class="ql"><h2><span class="l-en">Practice: our own questions</span><span class="l-hi sub" lang="hi">अभ्यास: हमारे बनाए प्रश्न</span></h2><p><span class="l-en">12 questions written for this site, in the style of the papers. They are not past questions.</span><span class="l-hi sub" lang="hi">इस साइट के लिए प्रश्नपत्रों की शैली में लिखे 12 प्रश्न। ये पिछले वर्षों के प्रश्न नहीं हैं।</span></p><div class="rt"><button class="btn" type="button" data-hide><span class="l-en">Hide the answers</span><span class="l-hi sub" lang="hi">उत्तर छिपाएँ</span></button><a class="btn" href="../practice.html#x:p1-08-02"><span class="l-en">Take them as a test</span><span class="l-hi sub" lang="hi">टेस्ट की तरह दें</span></a></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q1</span><span class="l-hi sub" lang="hi">प्र.1</span> · Octal to decimal</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>What is the decimal value of the octal number 345?</div></div><ol class="op"><li class=ok><b>(a)</b> 229</li><li><b>(b)</b> 165</li><li><b>(c)</b> 345</li><li><b>(d)</b> 531</li></ol><div class="ex"><div><b>Answer: (a)</b> 3 x 64 + 4 x 8 + 5 = 192 + 32 + 5 = 229. Option d is the other way round: 345 in decimal written in base 8. A number in base 8 is always smaller in decimal than it looks, which removes c and d.</div></div></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q2</span><span class="l-hi sub" lang="hi">प्र.2</span> · Hexadecimal to octal</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>The hexadecimal number 3C is equal to which octal number?</div></div><ol class="op"><li><b>(a)</b> 60</li><li><b>(b)</b> 36</li><li class=ok><b>(c)</b> 74</li><li><b>(d)</b> 170</li></ol><div class="ex"><div><b>Answer: (c)</b> Go through binary: 3C = 0011 1100 = 111 100 in threes, which is 74. Option a is the value in decimal (3 x 16 + 12 = 60), the trap for those who stop half way.</div></div></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q3</span><span class="l-hi sub" lang="hi">प्र.3</span> · Binary fraction</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>What is the decimal value of the binary number 1101.011?</div></div><ol class="op"><li><b>(a)</b> 13.75</li><li><b>(b)</b> 13.3</li><li><b>(c)</b> 11.375</li><li class=ok><b>(d)</b> 13.375</li></ol><div class="ex"><div><b>Answer: (d)</b> 1101 is 8 + 4 + 1 = 13, and .011 is 0 + 1/4 + 1/8 = 0.375. Option a reads the fraction as .11, and option b reads the last three bits as the number 3.</div></div></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q4</span><span class="l-hi sub" lang="hi">प्र.4</span> · Memory, order of speed</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Arrange these from the slowest to the fastest to reach.
+A. Cache memory
+B. Hard disk
+C. Main memory (RAM)
+D. CPU registers
+E. Solid state drive</div></div><ol class="op"><li><b>(a)</b> B, E, C, D, A</li><li class=ok><b>(b)</b> B, E, C, A, D</li><li><b>(c)</b> E, B, C, A, D</li><li><b>(d)</b> D, A, C, E, B</li></ol><div class="ex"><div><b>Answer: (b)</b> The hard disk has moving parts and is the slowest, then the SSD, RAM, cache, and the registers inside the CPU. Option d is the same order from the fastest to the slowest, so read which end the question wants first.</div></div></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q5</span><span class="l-hi sub" lang="hi">प्र.5</span> · Storage sum</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>How many photos of 2 MB each fit on a card with 64 GB of free space? (Take 1 K = 1024.)</div></div><ol class="op"><li><b>(a)</b> 32,000</li><li><b>(b)</b> 65,536</li><li class=ok><b>(c)</b> 32,768</li><li><b>(d)</b> 31,250</li></ol><div class="ex"><div><b>Answer: (c)</b> 64 x 1,024 = 65,536 MB, and 65,536/2 = 32,768. Option a uses 1,000 in place of 1,024, and option b forgets to divide by 2.</div></div></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q6</span><span class="l-hi sub" lang="hi">प्र.6</span> · Address bits</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>A memory has 1,048,576 places, each with its own address. How many address bits are needed?</div></div><ol class="op"><li><b>(a)</b> 16</li><li class=ok><b>(b)</b> 20</li><li><b>(c)</b> 24</li><li><b>(d)</b> 32</li></ol><div class="ex"><div><b>Answer: (b)</b> 1,048,576 is 1,024 x 1,024 = 2^10 x 2^10 = 2^20, so 20 bits are needed. Learn 2^10 = 1,024 and add the powers; 16 bits reach only 65,536 places.</div></div></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q7</span><span class="l-hi sub" lang="hi">प्र.7</span> · SRAM and DRAM</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Read the assertion and the reason.
+Assertion (A): Cache memory is usually made of static RAM and not of dynamic RAM.
+Reason (R): Static RAM is faster, since it does not have to be refreshed again and again.</div></div><ol class="op"><li class=ok><b>(a)</b> Both A and R are correct and R is the correct explanation of A</li><li><b>(b)</b> Both A and R are correct but R is not the correct explanation of A</li><li><b>(c)</b> A is correct but R is not correct</li><li><b>(d)</b> A is not correct but R is correct</li></ol><div class="ex"><div><b>Answer: (a)</b> Cache must keep up with the processor, so speed decides, and static RAM is the faster kind. It costs more, which is why main memory, being much larger, uses dynamic RAM.</div></div></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q8</span><span class="l-hi sub" lang="hi">प्र.8</span> · Kinds of ROM</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Match the kind of memory with its property.<div class="qtw"><table class="qtb"><tr><td>A. PROM</td><td>I. Can be wiped with ultraviolet light</td></tr><tr><td>B. EPROM</td><td>II. Needs power all the time to keep its data</td></tr><tr><td>C. EEPROM</td><td>III. Can be written only once by the user</td></tr><tr><td>D. DRAM</td><td>IV. Can be wiped electrically</td></tr></table></div></div></div><ol class="op"><li><b>(a)</b> A-III, B-IV, C-I, D-II</li><li><b>(b)</b> A-I, B-III, C-IV, D-II</li><li><b>(c)</b> A-III, B-I, C-II, D-IV</li><li class=ok><b>(d)</b> A-III, B-I, C-IV, D-II</li></ol><div class="ex"><div><b>Answer: (d)</b> P is programmable (once), the first E is erasable (by ultraviolet light), the double E is electrically erasable. DRAM is volatile. Option a swaps the two erasable kinds.</div></div></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q9</span><span class="l-hi sub" lang="hi">प्र.9</span> · ASCII codes</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>In ASCII the letter A has the code 65 in decimal. What is the code of the letter F in binary?</div></div><ol class="op"><li class=ok><b>(a)</b> 1000110</li><li><b>(b)</b> 1000101</li><li><b>(c)</b> 1000111</li><li><b>(d)</b> 1100110</li></ol><div class="ex"><div><b>Answer: (a)</b> F is five letters after A, so its code is 70 = 64 + 4 + 2 = 1000110. Option b is 69, the letter E, for those who count A itself as the first step. Option d is 102, the small f.</div></div></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q10</span><span class="l-hi sub" lang="hi">प्र.10</span> · ASCII and Unicode, statements</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>Which statements are correct?
+I. Standard ASCII uses 7 bits and has 128 characters.
+II. Unicode has codes for Devanagari letters.
+III. The first 128 characters of Unicode are the same as in ASCII.</div></div><ol class="op"><li><b>(a)</b> I only</li><li><b>(b)</b> I and II only</li><li><b>(c)</b> II and III only</li><li class=ok><b>(d)</b> I, II and III</li></ol><div class="ex"><div><b>Answer: (d)</b> Seven bits give 2^7 = 128 codes. Unicode was made to cover the scripts of the world and kept the ASCII characters in their old places, so that old English files can still be read.</div></div></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q11</span><span class="l-hi sub" lang="hi">प्र.11</span> · Finding the base</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>In which base does the number 24 have the decimal value 20?</div></div><ol class="op"><li><b>(a)</b> 6</li><li class=ok><b>(b)</b> 8</li><li><b>(c)</b> 12</li><li><b>(d)</b> 16</li></ol><div class="ex"><div><b>Answer: (b)</b> 24 in base b is 2b + 4. Set 2b + 4 = 20, so b = 8. In base 16 it would be 36 and in base 6 it would be 16; trying the options works as well.</div></div></div><div class="qcard own"><div class="meta"><span><span class="l-en">Q12</span><span class="l-hi sub" lang="hi">प्र.12</span> · Binary addition</span><button class="btn show" type="button"><span class="l-en">Show the answer</span><span class="l-hi sub" lang="hi">उत्तर देखें</span></button></div><div class="q"><div>What is the sum of the binary numbers 10111 and 1101?</div></div><ol class="op"><li><b>(a)</b> 110100</li><li><b>(b)</b> 100010</li><li class=ok><b>(c)</b> 100100</li><li><b>(d)</b> 11000</li></ol><div class="ex"><div><b>Answer: (c)</b> From the right: 1 + 1 = 10, and the carry runs on: 10111 + 01101 = 100100. Check in decimal: 23 + 13 = 36 = 32 + 4. The same check removes the others at once: they are 52, 34 and 24.</div></div></div></section><label class='tick'><input type='checkbox' data-k='learn:p1-08-02'><span><span class="l-en">I have read this lesson</span><span class="l-hi sub" lang="hi">मैंने यह पाठ पढ़ लिया</span></span></label><div class="row" style="margin-top:20px"><a class='btn' href='p1-08-01.html'>← <span>Computer basics and abbreviations</span></a><a class='btn pri' href='p1-08-03.html'><span>Internet, e-mail and networks</span> →</a></div></article></div></main>
+<footer class="site-f"><p>Free study site for MP SET and UGC NET (Paper 1 and English). Not connected with MPPSC, NTA or UGC. Check every date and rule on their own sites before you act on it.</p><p><a class="d" href="../sources.html">Sources</a> · <a class="d" href="../backup.html">Back up my progress</a> · <a class="d" href="../updates.html">Updates</a></p></footer>
+</body></html>

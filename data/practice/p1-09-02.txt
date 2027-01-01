@@ -1,0 +1,161 @@
+# id: pr-p1-09-02
+# title: Practice: Air and noise pollution and health
+# paper: 1
+# lesson: p1-09-02
+
+N: 1
+U: 9
+T: Secondary pollutants
+Q: Which of these are secondary air pollutants?
+A. Peroxyacetyl nitrate (PAN)
+B. Carbon monoxide
+C. Ground-level ozone
+D. Sulphuric acid mist
+E. Soot
+a) A, B and C only
+b) B, D and E only
+c) A, C and E only
+d) A, C and D only
+ANS: d
+EXP: PAN, ground-level ozone and sulphuric acid are formed in the air from other pollutants. Carbon monoxide and soot come straight out of a fire or an engine, so they are primary, and every option with B or E goes.
+
+N: 2
+U: 9
+T: Pollutants and their effects
+Q: Match the pollutant in List I with its typical effect in List II.
+|! List I | List II |
+| A. Carbon monoxide | I. Damage to marble |
+| B. Sulphur dioxide | II. Harm to the brain and nerves of children |
+| C. Lead | III. Settles in the deepest part of the lungs |
+| D. PM2.5 | IV. Less oxygen carried by the blood |
+a) A-IV, B-I, C-II, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-II, C-I, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: Carbon monoxide binds to haemoglobin, sulphur dioxide turns to acid that eats marble, lead harms the nervous system and fine particles go deep into the lungs. Option b tempts because carbon monoxide is breathed in, but the harm is in the blood and not in the lungs.
+
+N: 3
+U: 9
+T: Air Quality Index, calculation
+Q: At a station in India the sub-indexes are PM2.5: 240, PM10: 180, NO2: 60 and ozone: 80. The Air Quality Index for the station is
+a) 140, Moderate
+b) 180, Moderate
+c) 240, Poor
+d) 560, Severe
+ANS: c
+EXP: The AQI is the highest sub-index, here 240, which falls in the band Poor (201 to 300). Option a is the average of the four (560 divided by 4) and option d is their sum; the index uses neither.
+
+N: 4
+U: 9
+T: Decibel scale
+Q: The noise at a place rises from 50 dB to 80 dB. The intensity of the sound has become
+a) 1.6 times as great
+b) 1,000 times as great
+c) 30 times as great
+d) 300 times as great
+ANS: b
+EXP: The scale is logarithmic: every 10 dB means 10 times the intensity. Three steps of 10 dB give 10 x 10 x 10 = 1,000. Option a divides 80 by 50, and option c takes the plain difference; both treat the scale as a simple ruler.
+
+N: 5
+U: 9
+T: Acid rain, pH of clean rain
+Q: Rain that falls through clean, unpolluted air has a pH of about 5.6 and not 7, mainly because
+a) it takes up salt from the sea
+b) lightning turns nitrogen into ammonia
+c) it dissolves ozone from the stratosphere
+d) it dissolves carbon dioxide from the air
+ANS: d
+EXP: Carbon dioxide and water make weak carbonic acid, which brings the pH down to about 5.6. Only rain below this value is called acid rain. Ammonia, in option b, is a base and would raise the pH.
+
+N: 6
+U: 9
+T: Temperature inversion
+Q: Assertion (A): On calm, clear winter nights pollutants collect near the ground.
+Reason (R): On such nights a layer of warmer air lies above cold air near the ground and stops it from rising.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: a
+EXP: R describes temperature inversion, the lid that keeps smoke down, so it says exactly why A happens. Compare it with a reason that only names a source, such as the burning of wood, which would be true but would not explain why the smoke stays.
+
+N: 7
+U: 9
+T: Noise limits by zone
+Q: Under the Noise Pollution Rules, 2000, arrange these limits from the lowest to the highest.
+A. Residential zone, day
+B. Silence zone, day
+C. Commercial zone, day
+D. Residential zone, night
+E. Industrial zone, night
+a) B, D, A, C, E
+b) D, B, A, E, C
+c) D, B, A, C, E
+d) D, A, B, C, E
+ANS: c
+EXP: The values are residential night 45, silence day 50, residential day 55, commercial day 65 and industrial night 70. Option a puts the silence zone first, but its day limit of 50 is higher than the night limit of a residential area.
+
+N: 8
+U: 9
+T: Photochemical smog
+Q: Which of these are true of photochemical smog?
+A. It needs strong sunlight.
+B. Sulphur dioxide from coal is its main ingredient.
+C. It contains ozone and PAN.
+D. Motor vehicles are a main source of its raw materials.
+E. It is typical of cold, foggy mornings.
+a) A, B and D only
+b) A, C and D only
+c) B and E only
+d) C, D and E only
+ANS: b
+EXP: Photochemical (Los Angeles) smog is made from nitrogen oxides and VOCs of vehicles in sunlight and holds ozone and PAN. B and E describe classical (London) smog, so any option with B or E goes.
+
+N: 9
+U: 9
+T: Pollution control devices
+Q: Match the device in List I with its use in List II.
+|! List I | List II |
+| A. Electrostatic precipitator | I. Washes sulphur dioxide out of flue gas |
+| B. Wet scrubber | II. Changes carbon monoxide in car exhaust into carbon dioxide |
+| C. Catalytic converter | III. Catches fly ash on charged plates |
+a) A-III, B-I, C-II
+b) A-I, B-III, C-II
+c) A-III, B-II, C-I
+d) A-II, B-I, C-III
+ANS: a
+EXP: "Electrostatic" points to charged plates, "scrubber" to washing and "catalytic" to a chemical change in the exhaust. Option b tempts because a wet scrubber can also catch some dust, but charged plates cannot wash out a gas, so A-I is wrong.
+
+N: 10
+U: 9
+T: AQI, list of pollutants
+Q: Which of these is not one of the eight pollutants of India's Air Quality Index?
+a) Ammonia
+b) Lead
+c) Carbon dioxide
+d) Ozone
+ANS: c
+EXP: The eight are PM10, PM2.5, NO2, SO2, CO, ozone, ammonia and lead. Carbon dioxide warms the climate but does not harm health at outdoor levels, so it is left out. It is easily confused with carbon monoxide, which is in the list.
+
+N: 11
+U: 9
+T: PM2.5, India and WHO
+Q: India's yearly limit for PM2.5 in the standards of 2009 is how many times the value advised by the World Health Organization in 2021?
+a) 3 times
+b) 4 times
+c) 6 times
+d) 8 times
+ANS: d
+EXP: India allows 40 micrograms per cubic metre for the year and the WHO advises 5, so the ratio is 8. The ratio is 4 for PM10 (60 against 15) and for the 24-hour value of PM2.5 (60 against 15), which makes option b tempting.
+
+N: 12
+U: 9
+T: Noise limit at night
+Q: At 10.30 pm a loudspeaker in a residential area is measured at 52 dB(A). Under the Noise Pollution Rules, 2000, this level is
+a) within the limit, which is 55 dB(A)
+b) 7 dB(A) above the limit
+c) 12 dB(A) above the limit
+d) 2 dB(A) above the limit
+ANS: b
+EXP: After 10 pm the night limit of 45 dB(A) applies in a residential zone, so the level is 52 - 45 = 7 above it. Option a uses the day limit, which ends at 10 pm. Option c uses the night limit of a silence zone (40) and option d its day limit (50).

@@ -1,0 +1,634 @@
+# id: net-2014-12-p2
+# title: UGC NET English, December 2014, Paper 2
+# exam: UGC NET
+# cycle: December 2014
+# short: Dec 2014 P2
+# paper: 2
+# held: 28 December 2014
+# sort: 2014.12
+# key: CBSE's official final key, as given on the source page
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2014-paper-2/
+# complete: yes
+
+N: 1
+U: 1
+L: p2-01-10
+T: Angry Young Men
+Q: Which two of these writers are counted among the "Angry Young Men" of 1950s Britain?
+I. John Osborne
+II. C. P. Snow
+III. Anthony Powell
+IV. Kingsley Amis
+a) I and II
+b) II and IV
+c) I and IV
+d) I and III
+ANS: c
+EXP: Osborne's *Look Back in Anger* (1956) and Amis's *Lucky Jim* (1954) gave the label its two best-known heroes, Jimmy Porter and Jim Dixon. Snow and Powell wrote long novel sequences about the professional and upper classes, so any option with II or III falls out.
+
+N: 2
+U: 3
+L: p2-03-01
+T: Sterne, Tristram Shandy
+Q: How many volumes does Laurence Sterne's *Tristram Shandy* have?
+a) Six
+b) Nine
+c) Ten
+d) Four
+ANS: b
+EXP: The novel came out in nine small volumes between 1759 and 1767. Keep it apart from *Clarissa*, which ran to seven or eight volumes, and *Tom Jones*, which has eighteen books.
+
+N: 3
+U: 4
+L: p2-04-02
+T: Milton, Areopagitica
+Q: Which statement about *Areopagitica* is NOT true?
+a) It was published in 1644
+b) It argues for the liberty of unlicensed printing
+c) It pleads for British privileges in free trade
+d) It is a speech addressed to the Parliament of England
+ANS: c
+EXP: Milton's tract attacks the Licensing Order of 1643, which made books pass a censor before printing. Its subject is the freedom of books, not trade. The full title calls it a speech for the liberty of unlicensed printing to the Parliament of England, which confirms b and d.
+
+N: 4
+U: 3
+L: p2-03-05
+T: Hardy, chronology
+Q: What was Thomas Hardy's last major novel?
+a) *Tess of the d'Urbervilles*
+b) *Jude the Obscure*
+c) *The Return of the Native*
+d) *The Trumpet-Major*
+ANS: b
+EXP: *Jude the Obscure* came out in book form in 1895. The hostile reviews helped turn Hardy to poetry for the rest of his life. *Tess* (1891) is the near miss.
+
+N: 5
+U: 2
+L: p2-02-06
+T: Dryden, The Hind and the Panther
+Q: Who is the target of the satire *The Hind and the Panther Transvers'd to the Story of the Country Mouse and the City Mouse*?
+a) Alexander Pope
+b) Jonathan Swift
+c) John Dryden
+d) Samuel Butler
+ANS: c
+EXP: Matthew Prior and Charles Montagu wrote it in 1687 to mock Dryden's *The Hind and the Panther*, his beast fable in defence of the Catholic Church. The title gives the answer away: "transvers'd" means turned into other verse.
+
+N: 6
+U: 8
+L: p2-08-06
+T: Critical terms and their authors
+Q: Match the pairs of terms with the writers who used them.
+| I. Apollonian and Dionysian | 1. Matthew Arnold |
+| II. Fancy and Imagination | 2. Friedrich Nietzsche |
+| III. Hellenism and Hebraism | 3. G. M. Hopkins |
+| IV. Inscape and Instress | 4. S. T. Coleridge |
+a) I-2, II-4, III-1, IV-3
+b) I-2, II-4, III-3, IV-1
+c) I-1, II-4, III-2, IV-3
+d) I-4, II-2, III-1, IV-3
+ANS: a
+EXP: The sources are Nietzsche's *The Birth of Tragedy*, Coleridge's *Biographia Literaria*, Arnold's *Culture and Anarchy* and Hopkins's notebooks and letters. Fixing Hopkins with inscape and Arnold with Hellenism leaves only option a once Nietzsche is paired with Apollo and Dionysus.
+
+N: 7
+U: 1
+L: p2-01-05
+T: Shakespeare, King Lear
+Q: In *King Lear*, who speaks in the voice of Poor Tom?
+a) Kent
+b) Edgar
+c) Edmund
+d) Gloucester
+ANS: b
+EXP: Edgar, hunted after his half-brother Edmund's plot, disguises himself as a Bedlam beggar called Poor Tom. Kent is in disguise too, but as the plain-speaking servant Caius.
+
+N: 8
+U: 2
+L: p2-02-08
+T: Wordsworth, The Prelude
+Q: In Wordsworth's *The Prelude*, with which affliction is the Boy of Winander linked?
+a) Blindness
+b) Deafness
+c) Muteness
+d) Lameness
+ANS: c
+EXP: In Book V the boy hoots to the owls across the lake and listens to the silence that follows; he dies before he is twelve. The poet then stands "mute" looking at his grave. Check: the poem gives the boy himself no affliction, so the key seems to rest on the word "mute", which describes the speaker.
+
+N: 9
+U: 2
+L: p2-02-11
+T: T. S. Eliot, The Waste Land
+Q: Which of these is NOT part of the London setting of *The Waste Land*?
+a) St Magnus Martyr
+b) King Arthur Street
+c) St Mary Woolnoth
+d) Lower Thames Street
+ANS: b
+EXP: The crowd in "The Burial of the Dead" flows down King William Street, past St Mary Woolnoth, and not down any King Arthur Street. Lower Thames Street and St Magnus Martyr both appear in "The Fire Sermon".
+
+N: 10
+U: 3
+L: p2-03-08
+T: Rhys, novels
+Q: Which of these novels was NOT written by Jean Rhys?
+a) *After Leaving Mr Mackenzie*
+b) *Good Morning, Midnight*
+c) *The Quiet American*
+d) *Wide Sargasso Sea*
+ANS: c
+EXP: *The Quiet American* (1955) is Graham Greene's novel about Vietnam. The other three are by Rhys, from 1931, 1939 and 1966.
+
+N: 11
+U: 2
+L: p2-02-06
+T: Poet Laureate
+Q: Who was the first official royal Poet Laureate in English literary history?
+a) Ben Jonson
+b) William Davenant
+c) John Dryden
+d) Thomas Shadwell
+ANS: c
+EXP: Dryden was formally appointed in 1668 and is the first holder of the title by royal warrant. Jonson had a royal pension and Davenant followed him, but neither held the official post. Shadwell replaced Dryden in 1689.
+
+N: 12
+U: 2
+L: p2-02-06
+T: Pope, Epistle to Dr Arbuthnot
+Q: Whom does Pope describe in these lines?
+"Born to no pride, inheriting no strife,
+Nor marrying discord in a noble wife,
+Stranger to civil and religious rage,
+The good man walked innoxious through his age."
+a) Pope's father
+b) Pope himself
+c) Dr Arbuthnot
+d) The Duke of Marlborough
+ANS: a
+EXP: The lines come near the end of the *Epistle to Dr Arbuthnot* (1735), where Pope praises the quiet life of his father, a linen merchant. Pope never married, so the line about a wife rules out b, and the past tense suits a man already dead.
+
+N: 13
+U: 4
+L: p2-04-05
+T: Darwin
+Q: Who is credited with the theory of natural selection?
+a) Arthur Schopenhauer
+b) Charles Darwin
+c) A. N. Whitehead
+d) Aldous Huxley
+ANS: b
+EXP: Darwin set it out in *On the Origin of Species* (1859). The trap is the surname Huxley: T. H. Huxley, grandfather of the novelist Aldous, was Darwin's public defender.
+
+N: 14
+U: 3
+L: p2-03-08
+T: Golding, Lord of the Flies
+Q: Which character in *Lord of the Flies* insists that "Life is scientific"?
+a) Simon
+b) Piggy
+c) Ralph
+d) Jack
+ANS: b
+EXP: Piggy says it to argue that there is no beast and that things have rational causes. He stands for reason throughout, and his glasses, used to make fire, stand for the same thing. Simon is the visionary who sees that the beast is inside the boys.
+
+N: 15
+U: 9
+L: p2-09-01
+T: Theorists and their works
+Q: Match the authors with their books.
+| I. Claude Lévi-Strauss | 1. *Of Grammatology* |
+| II. Jacques Derrida | 2. *The Archaeology of Knowledge* |
+| III. Northrop Frye | 3. *Structural Anthropology* |
+| IV. Michel Foucault | 4. *Anatomy of Criticism* |
+a) I-1, II-3, III-4, IV-2
+b) I-3, II-1, III-2, IV-4
+c) I-3, II-1, III-4, IV-2
+d) I-2, II-1, III-3, IV-4
+ANS: c
+EXP: Start with the surest pairs: Derrida wrote *Of Grammatology* (1967) and Frye wrote *Anatomy of Criticism* (1957). Only option c has both. *Archaeology* is Foucault's own word for his early method.
+
+N: 16
+U: 2
+L: p2-02-01
+T: Chaucer, The Canterbury Tales
+Q: How did Chaucer's Pardoner make his living?
+a) By selling stolen cattle from the neighbourhood
+b) By selling indulgences to those who had sinned
+c) By pardoning those who stole property or committed other crimes
+d) By helping the Friar in church services
+ANS: b
+EXP: A pardoner sold papal pardons, or indulgences, and this one also sells fake relics such as a pillowcase he calls Our Lady's veil. Option c confuses the Church's pardon for sin with a legal pardon for crime.
+
+N: 17
+U: 2
+L: p2-02-08
+T: Coleridge, Pantisocracy
+Q: Who was Coleridge's partner in the plan for a utopian community on the banks of the Susquehanna river?
+a) Lord Byron
+b) Robert Southey
+c) William Hazlitt
+d) William Wordsworth
+ANS: b
+EXP: Coleridge and Southey planned this community, called Pantisocracy, in 1794, and it was to be built in Pennsylvania. The plan collapsed when Southey drew back. Coleridge's close friendship with Wordsworth began only later.
+
+N: 18
+U: 3
+L: p2-03-06
+T: Wells, Tono-Bungay
+Q: Which novel by H. G. Wells deals with the condition of England as an empire?
+a) *The Island of Doctor Moreau*
+b) *The War of the Worlds*
+c) *Tono-Bungay*
+d) *The Invisible Man*
+ANS: c
+EXP: *Tono-Bungay* (1909) follows George Ponderevo and his uncle's fortune from a worthless patent medicine, and uses it as a picture of a decaying commercial England. The other three are scientific romances of the 1890s.
+
+N: 19
+U: 4
+L: p2-04-08
+T: Valmiki, Joothan
+Q: What kind of work is *Joothan* by Omprakash Valmiki?
+a) A collection of poems
+b) A play
+c) An autobiography
+d) A novel
+ANS: c
+EXP: *Joothan* (Hindi 1997, English translation by Arun Prabha Mukherjee 2003) is a landmark Dalit autobiography. The title means food left on a plate, which Valmiki's community was made to live on.
+
+N: 20
+U: 1
+L: p2-01-13
+T: Comedy, kinds
+Q: What do *Twelfth Night*, *She Stoops to Conquer*, *The Importance of Being Earnest*, *Pygmalion* and *Blithe Spirit* have in common?
+a) All are problem plays about scheming and intrigue
+b) All are tragedies about sin and redemption
+c) All are ideologically framed plays about class and gender
+d) All are romantic comedies about love and laughter
+ANS: d
+EXP: All five are comedies, and d is the only option that says so. The label "romantic" fits *Twelfth Night* better than *Pygmalion*, whose ending Shaw refused to make a love match, but elimination still leads to d.
+
+N: 21
+U: 2
+L: p2-02-04
+T: Cowley, The Given Heart
+Q: Which poet compared a lover's heart to a hand grenade?
+a) John Donne
+b) Abraham Cowley
+c) Wilfred Owen
+d) Robert Graves
+ANS: b
+EXP: In "The Given Heart" Cowley says his heart will blow up everything in the lady's breast like a "grenado" shot into a magazine. Johnson quotes the lines in his *Life of Cowley* as an example of metaphysical wit. Donne is the tempting choice because the image sounds like him.
+
+N: 22
+U: 9
+L: p2-09-11
+T: Heisenberg, uncertainty principle
+Q: Who is credited with the uncertainty principle?
+a) William James
+b) John Dewey
+c) Werner Heisenberg
+d) Charles Darwin
+ANS: c
+EXP: Heisenberg stated it in 1927: the position and momentum of a particle cannot both be known exactly at once. Critics borrow the idea when they discuss modern doubt about fixed knowledge. James and Dewey were American pragmatist philosophers.
+
+N: 23
+U: 2
+L: p2-02-10
+T: Carroll, Jabberwocky
+Q: Where does "Jabberwocky" come from?
+a) Edward Lear's poetry
+b) Lewis Carroll's work
+c) Charles Dickens's *Martin Chuzzlewit*
+d) Thomas Hardy's *The Woodlanders*
+ANS: b
+EXP: The nonsense poem appears in Carroll's *Through the Looking-Glass* (1871), where Humpty Dumpty explains its portmanteau words. Edward Lear is the other great Victorian nonsense poet, known for limericks and "The Owl and the Pussy-Cat".
+
+N: 24
+U: 1
+L: p2-01-10
+T: Beckett, Waiting for Godot
+Q: Who are Didi and Gogo?
+a) Two characters in *Endgame*
+b) Nicknames for Lucky and Pozzo respectively
+c) Nicknames for Vladimir and Estragon respectively
+d) Two characters in *Breath*
+ANS: c
+EXP: The two tramps of *Waiting for Godot* call each other Didi (Vladimir) and Gogo (Estragon). *Endgame* has Hamm, Clov, Nagg and Nell, and *Breath* has no characters on stage at all.
+
+N: 25
+U: 9
+L: p2-09-09
+T: Greenblatt, Shakespearean Negotiations
+Q: Which theorist wrote about "the circulation of social energy"?
+a) Raymond Williams
+b) Stephen Greenblatt
+c) Antonio Gramsci
+d) Hayden White
+ANS: b
+EXP: It is the title of the opening chapter of Greenblatt's *Shakespearean Negotiations* (1988), a key text of New Historicism. Williams belongs with "structures of feeling", Gramsci with "hegemony" and White with "metahistory".
+
+N: 26
+U: 2
+L: p2-02-01
+T: Chaucer, The Legend of Good Women
+Q: How many legends of good women was Chaucer able to complete in *The Legend of Good Women*?
+a) Six
+b) Seven
+c) Eight
+d) Nine
+ANS: d
+EXP: After its Prologue the poem holds nine legends, from Cleopatra to Hypermnestra, so the key counts nine. Check: the ninth, Hypermnestra, breaks off unfinished, so strictly only eight are complete and option c can also be defended.
+
+N: 27
+U: 4
+L: p2-04-04
+T: Hazlitt, The Round Table
+Q: Which two writers produced the essay collection *The Round Table* together?
+a) Charles Lamb and William Hazlitt
+b) Charles Lamb and Leigh Hunt
+c) William Hazlitt and Leigh Hunt
+d) William Hazlitt and Thomas De Quincey
+ANS: c
+EXP: The essays first ran in Leigh Hunt's weekly *The Examiner* and came out as a book in 1817, most of them by Hazlitt and some by Hunt. Lamb was a friend of both, which makes a and b tempting, but his own essays are the Elia papers.
+
+N: 28
+U: 2
+L: p2-02-12
+T: Dylan Thomas
+Q: With which group is Dylan Thomas associated?
+a) The New Apocalypse
+b) The Black Arts
+c) The Movement
+d) Deep Image Poetry
+ANS: a
+EXP: The New Apocalypse poets of the 1940s, such as Henry Treece and J. F. Hendry, liked myth and surreal imagery and looked up to Thomas. The Movement of the 1950s reacted against exactly that style.
+
+N: 29
+U: 3
+L: p2-03-15
+T: Atwood
+Q: Which of these authors writes from Canada?
+a) V. S. Naipaul
+b) Margaret Atwood
+c) Derek Walcott
+d) James Joyce
+ANS: b
+EXP: Atwood was born in Ottawa and is Canada's best-known novelist; her *Survival* (1972) is a guide to Canadian literature. Naipaul came from Trinidad, Walcott from St Lucia and Joyce from Ireland.
+
+N: 30
+U: 2
+L: p2-02-07
+T: Gray, Elegy Written in a Country Churchyard
+Q: Read these lines.
+"The boast of heraldry, the pomp of power,
+And all that beauty, all that wealth e'er gave,
+Awaits alike the inevitable hour:
+The paths of glory lead but to the grave."
+What is the subject of the verb "awaits"?
+a) Hour
+b) The things named in the first two lines
+c) "And all that beauty, all that wealth e'er gave"
+d) Grave
+ANS: a
+EXP: "Awaits" is singular, so its subject must be singular too: the inevitable hour (death) awaits boast, pomp, beauty and wealth alike. Gray has turned the sentence round. A plural subject, as in option b, would need "await".
+
+N: 31
+U: 1
+L: p2-01-08
+T: Congreve, The Mourning Bride
+Q: Which play contains the lines "Heav'n has no rage, like love to hatred turn'd, / Nor Hell a fury, like a woman scorn'd"?
+a) *The Double-Dealer*
+b) *The Way of the World*
+c) *The Mourning Bride*
+d) *Love for Love*
+ANS: c
+EXP: The lines close Act III of *The Mourning Bride* (1697), Congreve's only tragedy. The same play gives "Music has charms to soothe a savage breast". The other three are comedies, where this high tone would be out of place.
+
+N: 32
+U: 3
+L: p2-03-01
+T: Burney, Evelina
+Q: Which novel has the subtitle *A Young Lady's Entrance into the World*?
+a) *Belinda*
+b) *Cecilia*
+c) *Evelina*
+d) *Camilla*
+ANS: c
+EXP: *Evelina* (1778) is Fanny Burney's first novel, told in letters. *Cecilia* (Memoirs of an Heiress) and *Camilla* (A Picture of Youth) are also by Burney, while *Belinda* is by Maria Edgeworth.
+
+N: 33
+U: 2
+L: p2-02-10
+T: Tennyson, Idylls of the King
+Q: Where does the line "The old order changeth, yielding place to new" come from?
+a) "Morte d'Arthur"
+b) *Idylls of the King*
+c) *Paracelsus*
+d) *Asolando*
+ANS: b
+EXP: King Arthur says it to Sir Bedivere from the barge. *Paracelsus* and *Asolando* are by Browning. Check: the line first appeared in "Morte d'Arthur" (1842) and was carried into "The Passing of Arthur" in the *Idylls*, so option a is also right; the June 2014 paper gives "Morte d'Arthur" as the answer.
+
+N: 34
+U: 3
+L: p2-03-08
+T: Bradbury, The History Man
+Q: Which of these novels cannot be called fantasy fiction?
+a) *The Inheritors* (William Golding)
+b) *The Magus* (John Fowles)
+c) *The Lord of the Rings* (J. R. R. Tolkien)
+d) *The History Man* (Malcolm Bradbury)
+ANS: d
+EXP: *The History Man* (1975) is a realistic campus satire about Howard Kirk, a radical sociology lecturer. *The Inheritors* imagines the world of Neanderthals and *The Magus* surrounds its hero with staged illusions, so both are nearer to fantasy.
+
+N: 35
+U: 9
+L: p2-09-01
+T: Cassirer, Philosophy of Symbolic Forms
+Q: Who wrote the *Philosophy of Symbolic Forms*?
+a) Wilhelm von Humboldt
+b) Ernst Cassirer
+c) Immanuel Kant
+d) Giambattista Vico
+ANS: b
+EXP: Cassirer's three volumes (1923-29) treat language, myth and science as symbolic forms through which human beings shape their world. He built on Kant, which is why c tempts, and he later called man an "animal symbolicum".
+
+N: 36
+U: 2
+L: p2-02-02
+T: Spenser, The Faerie Queene
+Q: Which statement about Spenser is NOT true?
+a) He is a kind of English Homer, telling stories of heroic confrontations
+b) He created an original verse form, the Spenserian stanza
+c) He opposed England's break with the Roman Catholic Church
+d) He is a Christian poet
+ANS: c
+EXP: Spenser was a firm Protestant. In Book I of *The Faerie Queene* Una stands for the true (reformed) faith, while Duessa and Archimago stand for the falsehood he linked with Rome. So he supported the break.
+
+N: 37
+U: 2
+L: p2-02-07
+T: Blake, The Marriage of Heaven and Hell
+Q: In which work does William Blake set out the idea of the "Prolific" and the "Devourer"?
+a) *Jerusalem*
+b) *Milton*
+c) *The Marriage of Heaven and Hell*
+d) *Songs of Innocence and of Experience*
+ANS: c
+EXP: In this prose work of about 1790-93 Blake splits mankind into the Prolific, who create, and the Devouring, who consume, and says the two must stay enemies. It belongs with the book's main claim that "Without Contraries is no progression".
+
+N: 38
+U: 2
+L: p2-02-15
+T: Breton, Surrealism
+Q: With whom is Surrealism associated?
+a) Ernst Cassirer
+b) Tristan Tzara
+c) Henrik Ibsen
+d) André Breton
+ANS: d
+EXP: Breton wrote the first *Manifesto of Surrealism* in 1924. Tzara is the trap: he led Dada, the movement out of which Surrealism grew.
+
+N: 39
+U: 2
+L: p2-02-13
+T: Frost, Stopping by Woods
+Q: Who wrote the poem containing the line "And miles to go before I sleep"?
+a) Emily Dickinson
+b) Walt Whitman
+c) Ralph Waldo Emerson
+d) Robert Frost
+ANS: d
+EXP: It is the repeated closing line of Frost's "Stopping by Woods on a Snowy Evening" (1923). The repetition lets "sleep" suggest death as well as rest.
+
+N: 40
+U: 2
+L: p2-02-16
+T: Ekphrasis
+Q: What links "The Disquieting Muses" by Sylvia Plath, "The Starry Night" by Anne Sexton, "Mourning Picture" by Adrienne Rich and "Musée des Beaux Arts" by W. H. Auden?
+a) They inspired paintings
+b) They are confessional poems
+c) They are all inspired by paintings
+d) They are all inspired by Van Gogh's paintings
+ANS: c
+EXP: All four are ekphrastic poems, which means poems about works of art. Plath answers de Chirico, Sexton answers Van Gogh, Rich answers Edwin Romanzo Elmer and Auden answers Brueghel. Only one painter is Van Gogh, so d is too narrow, and a reverses the direction.
+
+N: 41
+U: 4
+L: p2-04-01
+T: Bacon, Of Great Place
+Q: Fill in the missing word from Francis Bacon: "All rising to great place is by a ______ stair."
+a) Murky
+b) Winding
+c) Crooked
+d) Sinister
+ANS: b
+EXP: The line is from Bacon's essay "Of Great Place". He means that people climb to high office by indirect turns, often by joining a faction. "Crooked" carries a similar idea but is not his word.
+
+N: 42
+U: 1
+L: p2-01-08
+T: Collier, A Short View
+Q: Who was the main target of Jeremy Collier's 1698 pamphlet against the immorality and profaneness of the English stage?
+a) William Congreve
+b) John Dryden
+c) John Vanbrugh
+d) William Wycherley
+ANS: c
+EXP: Collier gave a whole section of *A Short View* to Vanbrugh's *The Relapse*. He attacked the others too, and Congreve and Vanbrugh both published replies, which is what makes a tempting.
+
+N: 43
+U: 3
+L: p2-03-03
+T: Dickens, Martin Chuzzlewit
+Q: Which novel came out of Charles Dickens's visit to the United States?
+a) *Hard Times*
+b) *Nicholas Nickleby*
+c) *Martin Chuzzlewit*
+d) *Oliver Twist*
+ANS: c
+EXP: Dickens toured America in 1842, wrote *American Notes*, and then sent young Martin to the swampy settlement of Eden in *Martin Chuzzlewit* (1843-44). *Oliver Twist* and *Nicholas Nickleby* were finished before the trip.
+
+N: 44
+U: 2
+L: p2-02-12
+T: Harrison
+Q: Which of these is a working-class poet?
+a) John Betjeman
+b) Tony Harrison
+c) Thom Gunn
+d) Robert Graves
+ANS: b
+EXP: Harrison, the son of a Leeds baker, writes about class and accent in "Them & [uz]", *The School of Eloquence* and *v.* (1985). Betjeman, Gunn and Graves all came from middle-class homes.
+
+N: 45
+U: 8
+L: p2-08-04
+T: Vico, The New Science
+Q: With whom is the work *New Science* associated?
+a) Ernst Cassirer
+b) Wilhelm von Humboldt
+c) Giambattista Vico
+d) Immanuel Kant
+ANS: c
+EXP: Vico's *Scienza Nuova* (1725) argues that people can know history because they made it, and that nations pass through cycles of gods, heroes and men. Joyce used this cyclic scheme in *Finnegans Wake*.
+
+N: 46
+U: 2
+L: p2-02-15
+T: Petrarch, Rime Sparse
+Q: Which of these is Petrarch's sonnet sequence?
+a) *Rime Sparse*
+b) *Astrophel and Stella*
+c) *Amoretti*
+d) *Delia*
+ANS: a
+EXP: *Rime Sparse* ("scattered rhymes"), also called the *Canzoniere*, holds Petrarch's poems to Laura. The others are English sequences by Sidney, Spenser and Samuel Daniel.
+
+N: 47
+U: 2
+L: p2-02-09
+T: Keats, Endymion
+Q: In which work by Keats does the setting of Latmos appear?
+a) *Endymion*
+b) *The Eve of St Agnes*
+c) *Lamia*
+d) *Hyperion*
+ANS: a
+EXP: Endymion is the shepherd of Latmos who loves the moon goddess Cynthia. The paper calls Latmos an island, but it is a mountain in Caria, in today's Turkey. *Lamia* is set mainly in Corinth.
+
+N: 48
+U: 1
+L: p2-01-09
+T: The artist as hero
+Q: Who stressed the "Artist Hero" as a theatrical creation?
+a) W. B. Yeats
+b) Charles Baudelaire
+c) Oscar Wilde
+d) André Gide
+ANS: x
+EXP: CBSE dropped this question in its final key and gave the mark to everyone, and the source could not tie the phrase to any one of the four writers. For revision, link Wilde with the pose of the artist, Yeats with the mask and Baudelaire with the dandy.
+
+N: 49
+U: 3
+L: p2-03-14
+T: Nobel Prize in Literature
+Q: Which of these African writers won the Nobel Prize in Literature?
+a) Chinua Achebe
+b) Nadine Gordimer
+c) Ngũgĩ wa Thiong'o
+d) Bessie Head
+ANS: b
+EXP: Gordimer, from South Africa, won in 1991. Achebe and Ngũgĩ were named as likely winners for years but never received it. Other African winners include Soyinka (1986), Mahfouz (1988), Coetzee (2003) and Gurnah (2021).
+
+N: 50
+U: 2
+L: p2-02-16
+T: Enjambment
+Q: What do these lines illustrate?
+"My lute, be as thou wert when thou didst grow
+With thy green mother in some shady grove"
+a) End-stopped rhyme
+b) Alliteration
+c) Run-on line
+d) Tercet
+ANS: c
+EXP: The sense runs past the end of the first line ("didst grow / With thy green mother") without a pause, which is a run-on line or enjambment. An end-stopped line would close with a pause, and a tercet needs three lines. The lines open a sonnet by William Drummond of Hawthornden.

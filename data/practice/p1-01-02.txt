@@ -1,0 +1,157 @@
+# id: pr-p1-01-02
+# title: Practice: The learner
+# paper: 1
+# lesson: p1-01-02
+
+N: 1
+U: 1
+T: Marcia, identity statuses
+Q: Ravi has accepted the family trade since childhood and has never thought of anything else. He is quite settled about it. In James Marcia's terms his identity status is
+a) diffusion
+b) moratorium
+c) foreclosure
+d) achievement
+ANS: c
+EXP: Marcia asks two things: was there a search, and is there a commitment? Ravi has commitment without search, which is foreclosure. Achievement is tempting because he is settled, but it needs a period of exploring first.
+
+N: 2
+U: 1
+T: Maslow, hierarchy of needs
+Q: Arrange these needs in the order of Maslow's hierarchy, from the base upwards.
+A. Esteem
+B. Safety
+C. Self-actualisation
+D. Love and belonging
+E. Physiological needs
+a) E, B, D, A, C
+b) B, E, D, A, C
+c) E, D, B, A, C
+d) E, B, A, D, C
+ANS: a
+EXP: The body comes first, then safety, then belonging, then esteem, and self-actualisation at the top. Option d is the usual slip: for Maslow one must first belong to a group before the respect of that group matters.
+
+N: 3
+U: 1
+T: Andragogy
+Q: Which of these agree with Malcolm Knowles's view of adult learners?
+A. They want to know why they should learn something before they begin.
+B. They prefer learning arranged by subject to learning arranged by problem.
+C. Their own experience is a resource for learning.
+D. They are moved more by inner than by outer pressures.
+a) A, B and C only
+b) B, C and D only
+c) A, B and D only
+d) A, C and D only
+ANS: d
+EXP: Knowles says adults are problem-centred: they want to use what they learn soon, so B reverses him. Every option that holds B goes out, which leaves d at once. Subject-centred learning is what he links with the schooling of children.
+
+N: 4
+U: 1
+T: Piaget, conservation
+Q: A child sees water poured from a low wide glass into a tall thin one and says, "It is the same water, you could pour it back." At the earliest, which stage of Piaget does this show?
+a) Sensorimotor
+b) Preoperational
+c) Formal operational
+d) Concrete operational
+ANS: d
+EXP: The child conserves quantity and reasons by reversing the act, both gains of the concrete operational stage (about 7 to 11). A preoperational child is misled by the height of the water. Formal operations are needed for abstract hypotheses, not for a glass in plain view.
+
+N: 5
+U: 1
+T: Thinkers and their terms
+Q: Match List I (thinker) with List II (term).
+|! List I | List II |
+| A. Lev Vygotsky | I. Ethic of care |
+| B. David Elkind | II. More knowledgeable other |
+| C. Carol Gilligan | III. Attribution theory |
+| D. Bernard Weiner | IV. Imaginary audience |
+a) A-II, B-IV, C-III, D-I
+b) A-II, B-IV, C-I, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: b
+EXP: Vygotsky's learner is helped by someone who knows more, Elkind's adolescent feels watched by an imaginary audience, Gilligan set care beside Kohlberg's justice, and Weiner studied what people blame for success and failure. Option a has the first two right, so check a third pair before you mark.
+
+N: 6
+U: 1
+T: Erikson, stages
+Q: In Erikson's theory the crisis that comes just BEFORE that of adolescence is
+a) industry versus inferiority
+b) initiative versus guilt
+c) intimacy versus isolation
+d) autonomy versus shame and doubt
+ANS: a
+EXP: Adolescence, identity versus role confusion, is the fifth stage. The fourth, in the school years, is industry versus inferiority: the child learns to make and do things well. Intimacy versus isolation is the one that comes after.
+
+N: 7
+U: 1
+T: Kohlberg, moral reasoning
+Q: Asked why one should not copy in an examination, a student says, "My teacher and friends would think badly of me." Which stage of Kohlberg does this reason fit best?
+a) Obedience and punishment orientation
+b) Law and order orientation
+c) Good boy, nice girl orientation
+d) Social contract orientation
+ANS: c
+EXP: The reason is the good opinion of people close to one, which is stage 3, the first stage of the conventional level. Law and order, also conventional, would say "it is against the rules". Obedience orientation would name the punishment.
+
+N: 8
+U: 1
+T: Intrinsic motivation and rewards
+Q: Assertion (A): Giving marks for every small task is the surest way to build a lasting love of reading.
+Reason (R): Extrinsic rewards can set a learner to work, but the effort tends to fade when they stop.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) (A) is false, but (R) is true.
+c) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+d) (A) is true, but (R) is false.
+ANS: b
+EXP: Lasting interest needs intrinsic motivation, so the claim in (A) fails, and (R) gives the very reason why it fails. When the reason argues against the assertion, the two cannot both support option a. The phrase "the surest way" is a further warning.
+
+N: 9
+U: 1
+T: RPwD Act 2016, facts
+Q: Which statements about the Rights of Persons with Disabilities Act, 2016 are correct?
+A. It lists 21 specified disabilities.
+B. A benchmark disability means not less than 40 per cent of a specified disability.
+C. It requires a separate curriculum for each kind of disability.
+D. Government and aided higher education institutions must reserve at least 5 per cent of seats for persons with benchmark disabilities.
+a) A and C only
+b) B, C and D only
+c) A, B and D only
+d) A, B, C and D
+ANS: c
+EXP: The Act asks for inclusive education, in which teaching is adapted within a shared system, so C contradicts its spirit and its wording. Once C goes, only one option is left. The 21 disabilities and the 40 and 5 per cent figures are all in the Act.
+
+N: 10
+U: 1
+T: Integration and inclusion
+Q: A school admits a pupil who uses a wheelchair, but the class stays on the first floor and the pupil is told to manage as best as possible. This is best described as
+a) segregation
+b) integration
+c) inclusion
+d) normalisation
+ANS: b
+EXP: The pupil is placed in the ordinary school but has to fit in with it as it is: integration. Inclusion would change the school, for example by moving the class to the ground floor. Segregation would mean teaching the pupil in a different place.
+
+N: 11
+U: 1
+T: Piaget and Vygotsky compared
+Q: Read the two statements.
+Statement I: For Vygotsky, a child's talk to itself is a tool that later turns into inner speech and guides thinking.
+Statement II: For Vygotsky, learning must wait until the child's development has reached the right stage.
+a) Statement I is correct but Statement II is incorrect
+b) Both Statement I and Statement II are correct
+c) Both Statement I and Statement II are incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: a
+EXP: Vygotsky valued private speech as the step to inner speech, so Statement I is right. Statement II is closer to Piaget; Vygotsky held that good learning runs ahead of development and pulls it forward, which is the point of the zone of proximal development.
+
+N: 12
+U: 1
+T: Gardner, multiple intelligences
+Q: A counsellor is good at sensing the moods and motives of other people but finds it hard to describe their own feelings. In Howard Gardner's terms the counsellor is strong in one intelligence and weaker in another. These are respectively
+a) intrapersonal and interpersonal
+b) linguistic and intrapersonal
+c) interpersonal and linguistic
+d) interpersonal and intrapersonal
+ANS: d
+EXP: Inter means between: interpersonal intelligence reads other people. Intra means within: intrapersonal intelligence knows one's own self. Option a has the right pair in the wrong order, which is the usual trap with these two words.

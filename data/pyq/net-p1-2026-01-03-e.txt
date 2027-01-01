@@ -1,0 +1,683 @@
+# id: net-p1-2026-01-03-e
+# title: UGC NET Paper 1, 3 January 2026, evening
+# exam: UGC NET
+# cycle: December 2025
+# short: 3 Jan 2026 E
+# paper: 1
+# held: 3 January 2026, second shift
+# sort: 2025.12
+# key: Answer key given with the paper by Vision JRF (its page does not say whether it is NTA's final key)
+# source: https://visionjrf.com/previous-year-papers/p1-2026-01-03-e
+# complete: no, 48 of 50; questions 23 and 24 left out because they are given only as pictures
+
+P: Students of five colleges: the share with low income, and the ratio of males to females (M : F) in each income group.
+|! College | Students with low income (%) | M : F with low income | M : F without low income |
+| A | 35 | 5 : 6 | 6 : 7 |
+| B | 25 | 3 : 5 | 4 : 5 |
+| C | 24 | 1 : 2 | 2 : 3 |
+| D | 19 | 3 : 2 | 4 : 3 |
+| E | 15 | 5 : 3 | 3 : 2 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Ratio and percentage, table
+Q: College C has 5000 students in all. How many of its male students are without low income?
+a) 1520
+b) 3800
+c) 1620
+d) 1630
+ANS: a
+EXP: Without low income: 100 - 24 = 76%, and 76% of 5000 = 3800. Males are 2 parts out of 5, so 3800 x 2/5 = 1520. Option b is where you land if you forget the ratio.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Ratio and percentage, table
+Q: College E has 2295 male students without low income. What is the total number of students in the college?
+a) 4000
+b) 5000
+c) 4500
+d) 5500
+ANS: c
+EXP: Males are 3/5 of the group, so the group is 2295 x 5/3 = 3825. That group is 85% of the college, and 3825/0.85 = 4500.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Ratio and percentage, table
+Q: If every college has the same total number of students, which college has the fewest male students with low income?
+a) B
+b) C
+c) D
+d) E
+ANS: b
+EXP: Take 100 students in each. B: 25 x 3/8 = 9.4. C: 24 x 1/3 = 8. D: 19 x 3/5 = 11.4. E: 15 x 5/8 = 9.4. C has the fewest. E tempts because its low income share is smallest, but most of that group is male.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Ratio and percentage, table
+Q: If every college has the same total number of students, which college has the fewest female students with low income?
+a) B
+b) C
+c) D
+d) E
+ANS: a
+EXP: Take 100 students in each and multiply the low income share by the female part. B: 25 x 5/8 = 15.6. C: 24 x 2/3 = 16. D: 19 x 2/5 = 7.6. E: 15 x 3/8 = 5.6. The source marks B. Check: by this working college E (option d) has the fewest, so the marked answer looks wrong.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: If every college has the same total number of students, which college has the fewest students without low income?
+a) A
+b) B
+c) C
+d) D
+ANS: a
+EXP: The fewest without low income means the most with low income, and A has the highest share, 35%. No calculation is needed; the M : F columns are there to distract.
+
+P: end
+N: 6
+U: 1
+L: p1-01-02
+T: Intelligence, heredity and environment
+Q: Given below are two statements.
+Assertion (A): Intelligence is partly inherited.
+Reason (R): The environment also has a strong influence on intelligence.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: b
+EXP: Both are accepted facts: heredity and environment work together. But the influence of the environment does not explain why a part is inherited; the word "also" shows that R adds a second factor.
+
+N: 7
+U: 1
+L: p1-01-03
+T: Skinner, schedules of reinforcement
+Q: Match the schedule of reinforcement with its description.
+| A. Fixed ratio | I. The first response after varying lengths of time is reinforced |
+| B. Fixed interval | II. A set number of responses is needed before reinforcement |
+| C. Variable interval | III. Reinforcement comes after an unpredictable number of responses |
+| D. Variable ratio | IV. No reinforcement until a fixed time has passed |
+a) A-II, B-IV, C-I, D-III
+b) A-III, B-IV, C-II, D-I
+c) A-I, B-III, C-II, D-IV
+d) A-III, B-I, C-IV, D-II
+ANS: a
+EXP: Ratio counts responses, interval counts time; fixed is known, variable is not. So fixed ratio is a set number (II), like payment per piece, and variable ratio is an unpredictable number (III), like a slot machine.
+
+N: 8
+U: 1
+L: p1-01-02
+T: Inclusive education, laws in order
+Q: Arrange these in chronological order.
+A. RPWD Act
+B. RTE Act
+C. RCI Act
+D. PwD Act
+E. India's adoption of the SDGs
+a) A, B, C, D, E
+b) C, D, E, A, B
+c) C, D, B, E, A
+d) E, A, C, D, B
+ANS: c
+EXP: RCI Act 1992, Persons with Disabilities Act 1995, RTE Act 2009, SDGs 2015, Rights of Persons with Disabilities Act 2016. The RPWD Act replaced the 1995 PwD Act, so A must come after D and, being the latest, stands last.
+
+N: 9
+U: 8
+L: p1-08-05
+T: SWAYAM, national coordinators
+Q: Which of these is NOT a national coordinator for higher education courses on SWAYAM?
+a) IGNOU
+b) Consortium for Educational Communication
+c) NITTTR
+d) NIOS
+ANS: d
+EXP: NIOS is a SWAYAM coordinator, but for school education. The question says "higher education", and that is the catch. CEC looks after undergraduate courses, IGNOU out-of-school learners and NITTTR teacher training.
+
+N: 10
+U: 1
+L: p1-01-03
+T: Learning theories, statements
+Q: Which statement is NOT correct?
+a) Operant behaviour is emitted in the presence of discriminative stimuli.
+b) Learning is the encoding of information in long-term memory.
+c) Language plays no role in self-regulation.
+d) Respondent behaviour is elicited by unconditioned stimuli.
+ANS: c
+EXP: Vygotsky showed that children guide themselves with private speech, which later becomes inner speech, so language matters a great deal for self-regulation. Words such as "no role" are often a sign of the false statement.
+
+N: 11
+U: 2
+L: p1-02-05
+T: Interval scale
+Q: Which of these variables belong to the interval scale?
+A. Gender
+B. Date of birth
+C. Religion
+D. Time of day
+a) A and B only
+b) B only
+c) B, C and D only
+d) B and D only
+ANS: d
+EXP: Dates and clock times have equal units but no true zero: 4 o'clock is not "twice" 2 o'clock. Gender and religion only name groups, so they are nominal, and any option with A or C can go.
+
+N: 12
+U: 2
+L: p1-02-06
+T: Correlation, number of variables
+Q: Arrange these in increasing order of the minimum number of variables needed to compute them.
+A. Mean
+B. First-order correlation
+C. Correlation coefficient
+D. Second-order correlation
+a) A, B, C, D
+b) B, A, C, D
+c) A, C, B, D
+d) B, D, C, A
+ANS: c
+EXP: The mean needs 1 variable and a simple correlation 2. A first-order partial correlation controls one more variable, so it needs 3, and a second-order one controls two, so 4. "First-order" sounds like the simplest, but plain correlation is of zero order.
+
+N: 13
+U: 2
+L: p1-02-06
+T: Normal curve, areas
+Q: Match the interval of the standard normal variable with its approximate probability.
+| A. -1 ≤ Z ≤ +1 | I. 0.5 |
+| B. -1 ≤ Z ≤ +2 | II. 0.16 |
+| C. -∞ < Z ≤ 0 | III. 0.68 |
+| D. -∞ < Z ≤ -1 | IV. 0.82 |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-II, C-I, D-IV
+ANS: c
+EXP: Within one standard deviation lies 68% (A-III), and the left half is 0.5 (C-I). From -1 to +2 is 0.34 + 0.34 + 0.14 = 0.82, and below -1 is 0.5 - 0.34 = 0.16.
+
+N: 14
+U: 2
+L: p1-02-05
+T: Qualitative research, trustworthiness
+Q: In qualitative research, which criterion is the counterpart of internal validity?
+a) Credibility
+b) Transferability
+c) Dependability
+d) Confirmability
+ANS: a
+EXP: Lincoln and Guba's pairs are credibility with internal validity, transferability with external validity, dependability with reliability, and confirmability with objectivity. Credible means believable, and internal validity asks whether the finding can be believed.
+
+N: 15
+U: 2
+L: p1-02-01
+T: Quantitative research, nature
+Q: Quantitative research is a strategy that
+a) sees social reality as an external, objective reality
+b) takes an inductive approach to the relation between theory and research
+c) has rejected the practices and norms of the natural science model
+d) sees social reality as a constantly shifting product of individuals
+ANS: a
+EXP: Quantitative research is deductive, follows the natural science model and treats social facts as things that exist outside us. The other three options are features of qualitative research.
+
+N: 16
+U: 4
+L: p1-04-02
+T: Selective exposure
+Q: Given below are two statements.
+Assertion (A): People tend to ignore media messages that match their existing attitudes and interests.
+Reason (R): Selective exposure theory holds that audiences choose media that suit their tastes, ideas and information needs.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: d
+EXP: R states the theory correctly. A turns it upside down: people look for messages that agree with them and avoid those that do not. Read the assertion slowly, since only one verb makes it false.
+
+N: 17
+U: 4
+L: p1-04-02
+T: Transmission model of learning, order
+Q: Arrange these steps in ascending order of adoption, according to the transmission model of learning.
+A. Exposure
+B. Recall
+C. Processing
+D. Comprehension
+E. Learning
+a) A, B, C, D, E
+b) D, C, B, A, E
+c) C, D, B, A, E
+d) A, C, D, B, E
+ANS: d
+EXP: A message must first reach you (exposure); then you work on it (processing), understand it (comprehension), remember it (recall) and so learn. Nobody can recall before understanding, which rules out option a.
+
+N: 18
+U: 4
+L: p1-04-04
+T: Classroom bias, strategies
+Q: Match the strategy for reducing bias in the classroom with its example.
+| A. Stereotype replacement | I. Give chances in class to learn about students' first-person perspectives |
+| B. Counter-stereotypic imaging | II. Learn about a range of people from different social groups |
+| C. Individuating | III. Plan teaching in advance so that it uses non-stereotypic examples |
+| D. Perspective-taking | IV. Let students share important things about themselves in class |
+a) A-III, B-IV, C-II, D-I
+b) A-II, B-IV, C-III, D-I
+c) A-I, B-IV, C-II, D-III
+d) A-III, B-II, C-IV, D-I
+ANS: d
+EXP: Perspective-taking goes with "first-person perspectives" (D-I). Individuating means seeing each student as an individual, so they share things about themselves (C-IV). Only the last option has both pairs.
+
+N: 19
+U: 4
+L: p1-04-05
+T: McLuhan, global village
+Q: McLuhan's idea of a new form of social organisation, in which instant electronic media tie the whole world into one social, political and cultural system, is called
+a) Global village
+b) Global city
+c) Global district
+d) Global block
+ANS: a
+EXP: In a village everyone knows at once what happens to others, and electronic media do the same for the world. McLuhan also gave us "the medium is the message".
+
+N: 20
+U: 4
+L: p1-04-02
+T: Opinion leaders
+Q: People who influence the decisions of other people are called
+a) opinion followers
+b) transmitters
+c) receivers
+d) opinion leaders
+ANS: d
+EXP: In the two-step flow theory of Katz and Lazarsfeld, ideas pass from the media to opinion leaders and from them to everyone else. Opinion followers are the ones who are influenced.
+
+N: 21
+U: 5
+L: p1-05-05
+T: Percentages
+Q: 28% of a number is 75 less than 43% of the same number. What is 30% of the number?
+a) 175
+b) 145
+c) 150
+d) 120
+ANS: c
+EXP: 43% - 28% = 15%, and 15% is 75. So 30%, twice as much, is 150. You do not even need the number itself, which is 500.
+
+N: 22
+U: 5
+L: p1-05-02
+T: Letter and number series
+Q: Complete the series: I2Z, K4X, M7V, O11T, ?, S22P
+a) Q16R
+b) Q16P
+c) R15P
+d) R15T
+ANS: a
+EXP: First letters move forward by 2: I, K, M, O, Q, S. Last letters move back by 2: Z, X, V, T, R, P. Numbers add 2, 3, 4, 5, 6: 2, 4, 7, 11, 16, 22. Solve one track at a time and cut the options after each.
+
+N: 25
+U: 5
+L: p1-05-06
+T: Profit, loss and discount
+Q: Match the problem with its answer in rupees (C.P. is cost price, S.P. is selling price).
+| A. C.P. is 600 and profit 25%. Find S.P. | I. 1080 |
+| B. S.P. is 1680 and loss 20%. Find C.P. | II. 750 |
+| C. Marked price is 1500 with successive discounts of 20% and 10%. Find S.P. | III. 1200 |
+| D. The difference between C.P. and S.P. is 240 and profit is 20%. Find C.P. | IV. 2100 |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-II, C-I, D-IV
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-I, C-III, D-II
+ANS: c
+EXP: A: 600 x 1.25 = 750. B: 1680/0.8 = 2100. C: 1500 x 0.8 x 0.9 = 1080. D: 240/0.2 = 1200. The first sum alone (A-II) picks the option.
+
+N: 26
+U: 6
+L: p1-06-09
+T: Hetvabhasa, asiddha
+Q: "The sky-lotus is fragrant, because it has lotusness in it, like a natural lotus." Which fallacy (hetvābhāsa) does this commit?
+a) Asiddha
+b) Satpratipakṣa
+c) Savyabhicāra
+d) Viruddha
+ANS: a
+EXP: There is no such thing as a sky-lotus, so the subject (pakṣa) itself does not exist and the reason has nowhere to be. This is āśrayāsiddha, a kind of asiddha (the unproved reason). The sky-lotus is the stock example, so learn it with the name.
+
+N: 27
+U: 6
+L: p1-06-02
+T: Square of opposition
+Q: Match the relation between propositions with the pair that shows it.
+| A. Contradictories | I. A and E |
+| B. Contraries | II. A and I |
+| C. Subcontraries | III. E and I |
+| D. Subalternation | IV. I and O |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-I, C-IV, D-III
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: Draw the square: A and E on top, I and O below. The top side is contraries, the bottom side subcontraries, the vertical sides subalternation and the diagonals (A-O, E-I) contradictories.
+
+N: 28
+U: 6
+L: p1-06-01
+T: Validity, deductive arguments
+Q: Given below are two statements.
+Assertion (A): Validity and invalidity apply only to deductive arguments.
+Reason (R): In a deductive argument the conclusion follows from the premises with absolute necessity.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: An argument is valid when its conclusion must follow. Only deductive arguments make that claim, so only they can be valid or invalid. Inductive arguments are called strong or weak instead.
+
+N: 29
+U: 6
+L: p1-06-06
+T: Informal fallacies
+Q: Which of these statements are true?
+A. Appeal to the populace is a formal fallacy.
+B. A red herring uses a distraction to mislead and confuse.
+C. Appeal to force involves criticism of the person.
+D. Straw man uses force to win agreement.
+a) A and B only
+b) B only
+c) A, C and D only
+d) B and D only
+ANS: b
+EXP: Only B is right. Appeal to the populace is an informal fallacy, attacking the person is ad hominem, appeal to force uses threats, and a straw man twists the opponent's view into a weaker one. The setter has shuffled the definitions.
+
+N: 30
+U: 6
+L: p1-06-09
+T: Anumana, terms
+Q: Which of these statements is or are NOT true?
+A. The presence of the middle term in the minor term is called pakṣadharmatā.
+B. The knowledge of pakṣadharmatā qualified by vyāpti is called upamiti.
+C. Indian logic does not separate deduction from induction.
+D. Pakṣatā is the nature of the subject in an inference.
+a) D only
+b) A and B only
+c) A and C only
+d) B only
+ANS: d
+EXP: The knowledge in B is called parāmarśa, and it leads to anumiti. Upamiti is knowledge gained through comparison (upamāna), a different pramāṇa. The other three statements are correct, so mind the word NOT.
+
+N: 31
+U: 8
+L: p1-08-04
+T: Cyber security, hacker
+Q: What do we call a person who uses expertise to get illegal access to other people's computers, for information or to do damage?
+a) Hacker
+b) Analyst
+c) Messenger
+d) Spammer
+ANS: a
+EXP: Breaking into systems is hacking. A spammer sends unwanted messages in bulk but does not need to enter your computer. Strictly, one who does it to cause harm is called a cracker or a black hat hacker.
+
+N: 32
+U: 8
+L: p1-08-04
+T: Hardware and software
+Q: Which of these is related to computer software?
+a) Spreadsheet
+b) Mouse
+c) Stylus
+d) Pen drive
+ANS: a
+EXP: A spreadsheet such as Excel is a program. The mouse, the stylus and the pen drive can all be touched, so they are hardware.
+
+N: 33
+U: 8
+L: p1-08-03
+T: Data transmission, modes
+Q: Match the mode of data transmission with its description.
+| A. Simplex | I. Many bits at the same time over several channels |
+| B. Serial | II. Transmission in one direction only |
+| C. Full-duplex | III. One bit at a time over a single channel |
+| D. Parallel | IV. Transmission in both directions at the same time |
+a) A-II, B-I, C-IV, D-III
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-II, C-I, D-IV
+d) A-III, B-II, C-IV, D-I
+ANS: b
+EXP: Simplex is one way, like radio, and full-duplex is both ways at once, like a phone call. That leaves options a and b; serial sends bits in a single line, so B-III decides.
+
+N: 34
+U: 8
+L: p1-08-04
+T: System software
+Q: Which of these are system software?
+A. Compiler
+B. Word processor
+C. Interpreter
+D. Linker
+E. Assembler
+a) A, C, D and E only
+b) A, B and D only
+c) A, B, C and E only
+d) B, C and D only
+ANS: a
+EXP: Compilers, interpreters, linkers and assemblers turn programs into something the machine can run, so they are counted as system software. A word processor is application software, and every option with B falls.
+
+N: 35
+U: 8
+L: p1-08-01
+T: Computers, size
+Q: Arrange these computers in ascending order of size.
+A. Mini computer
+B. Notebook computer
+C. Desktop computer
+D. Tablet
+a) D, B, A, C
+b) A, B, D, C
+c) D, B, C, A
+d) B, A, D, C
+ANS: c
+EXP: Tablet, notebook (laptop), desktop, mini computer. "Mini" is the trap: it was small only beside a mainframe, and it is larger than any desktop.
+
+N: 36
+U: 9
+L: p1-09-04
+T: Greenhouse effect
+Q: Given below are two statements.
+Assertion (A): The atmosphere keeps the Earth warm mainly by reflecting incoming solar radiation.
+Reason (R): Greenhouse gases absorb the longwave radiation given off by the Earth's surface.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: d
+EXP: R is how the greenhouse effect works: the heat leaving the surface is absorbed and partly sent back. Reflecting sunlight would cool the planet, so A is wrong.
+
+N: 37
+U: 9
+L: p1-09-05
+T: Renewable energy, leading states
+Q: Arrange these states in increasing order of total installed renewable power capacity as of August 2025.
+A. Uttar Pradesh
+B. Gujarat
+C. Tamil Nadu
+D. Karnataka
+a) A, B, C, D
+b) D, C, B, A
+c) A, D, C, B
+d) C, A, D, B
+ANS: c
+EXP: Uttar Pradesh is far behind the other three, and Gujarat is well ahead with both sun and wind. Karnataka and Tamil Nadu are close to each other, but fixing A first and B last already gives the answer.
+
+N: 38
+U: 9
+L: p1-09-02
+T: Noise limits by zone
+Q: Match the zone with its daytime noise limit in dB under the Noise Pollution Rules, 2000.
+| A. Industrial | I. 50 |
+| B. Commercial | II. 65 |
+| C. Residential | III. 75 |
+| D. Silence zone | IV. 55 |
+a) A-III, B-II, C-IV, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-I, B-IV, C-II, D-III
+d) A-I, B-II, C-IV, D-III
+ANS: a
+EXP: By day the limits are 75, 65, 55 and 50 for industrial, commercial, residential and silence zones. At night they are 70, 55, 45 and 40. Loudest place, highest limit.
+
+N: 39
+U: 9
+L: p1-09-02
+T: Acid rain
+Q: Which pair of gases is commonly responsible for acid rain?
+a) N₂O and CO₂
+b) NO₂ and SO₂
+c) NH₃ and CH₄
+d) CO₂ and O₃
+ANS: b
+EXP: SO₂ and the oxides of nitrogen react with water in the air to form sulphuric and nitric acid. N₂O in option a looks like NO₂, but it is laughing gas, a greenhouse gas.
+
+N: 40
+U: 9
+L: p1-09-03
+T: Landfill, choice of site
+Q: Which of these is NOT a requirement for a proper sanitary landfill site?
+a) The area should not be geologically active.
+b) It should lie below the water table.
+c) It should not be very close to where people live.
+d) It must be reachable by road so that garbage can be delivered easily.
+ANS: b
+EXP: A landfill must stay well above the water table, or its leachate will pollute the groundwater. The other three are sensible conditions for a safe and usable site.
+
+N: 41
+U: 10
+L: p1-10-06
+T: NEP 2020, vocational education
+Q: Under NEP 2020, what percentage of learners in school and higher education were to have exposure to vocational education by 2025?
+a) 30%
+b) 35%
+c) 40%
+d) 50%
+ANS: d
+EXP: The policy says at least 50% by 2025. Do not mix this up with another 50% in the same policy: the gross enrolment ratio in higher education, which is a target for 2035.
+
+N: 42
+U: 1
+L: p1-01-02
+T: Inclusive education, role of institutions
+Q: Which of these is NOT a role of higher education institutions in promoting inclusive practices?
+a) Ensuring a barrier-free and inclusive system that helps in admission
+b) Taking steps to ensure universal accessibility in infrastructure
+c) Making compulsory provisions for teacher training based on Universal Design for Learning (UDL)
+d) Making it easier to take part in corporate life on an equal basis with others
+ANS: c
+EXP: Admission, access to buildings and equal participation in campus life are duties that an institution carries out itself. A compulsory rule for teacher training is a matter for the bodies that regulate it, which is how the marked option stands apart.
+
+N: 43
+U: 10
+L: p1-10-05
+T: Value education
+Q: Given below are two statements.
+Assertion (A): Education is the most important pillar of a civilised and dignified society.
+Reason (R): Educational institutions do not represent values and ethics.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: A is a widely shared view. R goes against the whole idea of value education, which expects schools and universities to live by values and pass them on. "Do not" turns the second statement false.
+
+N: 44
+U: 10
+L: p1-10-04
+T: Institutions, entry qualification
+Q: Arrange these institutions in increasing order of the qualification needed to enter their programmes.
+A. IITs
+B. Jan Shikshan Sansthan
+C. ITIs
+D. Polytechnics
+a) B, C, D, A
+b) C, D, A, B
+c) B, D, C, A
+d) C, B, A, D
+ANS: a
+EXP: Jan Shikshan Sansthans teach skills to people with little or no schooling. ITIs take students after class 8 or 10, polytechnics after class 10, and IITs after class 12. Fixing B first and A last leaves only C and D to compare.
+
+N: 45
+U: 10
+L: p1-10-05
+T: Panchakosha
+Q: Match the layer of the Panchakosha with its meaning.
+| A. Annamaya | I. Mind layer |
+| B. Anandamaya | II. Intellectual layer |
+| C. Manomaya | III. Inner self |
+| D. Vijnanamaya | IV. Physical layer |
+a) A-I, B-II, C-IV, D-III
+b) A-IV, B-III, C-I, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-IV, C-II, D-I
+ANS: b
+EXP: The Sanskrit words tell you: anna is food (the body), manas is mind, vijnana is intellect and ananda is bliss, the inmost layer. The fifth layer, pranamaya, is that of life energy.
+
+P: (Passage summarised in our own words.) In daily life we notice unpleasant events at once, while pleasant ones pass unnoticed because they seem normal. The writer takes this as a sign that compassion and affection belong to our nature. Love has many levels and is often mixed with desire or attachment, as in the care of parents for a child. Husband and wife, above all early in marriage when they do not yet know each other's deeper nature, usually share only a superficial affection. When the attitude of one changes, the attitude of the other changes too, which shows that the feeling was attachment and not true compassion. The closeness felt in attachment is projected by one's own mind. A partner may have a negative attitude and still appear nice because of this projection. Attachment exaggerates a small good quality until it seems perfect. When the mental attitude changes, the picture falls apart, so it was never accurate.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: attachment and compassion
+Q: Which word can replace "superficial" in the passage?
+a) Superior
+b) Suburban
+c) Surface
+d) Spurious
+ANS: c
+EXP: Superficial affection stays on the surface because the partners do not yet know each other deeply. "Spurious" means false; the affection is shallow but real enough. "Superior" only looks similar.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: attachment and compassion
+Q: According to the passage, one partner may be negative and still seem nice and pleasant to the other. This is because of the other's
+a) prejudice
+b) strong feelings
+c) gender bias
+d) mental projection
+ANS: d
+EXP: The passage says that the closeness is projected by one's own mind. "Strong feelings" is near, but the passage names the process exactly: the mind puts the pleasant picture there.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: attachment and compassion
+Q: According to the passage, in daily life it is the ______ things that are always noticed.
+a) unpleasant
+b) normal
+c) pleasant
+d) humdrum
+ANS: a
+EXP: The opening makes the contrast: unpleasant events catch our attention, and pleasant ones are taken as normal. Options b, c and d all belong to the side that goes unnoticed.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: attachment and compassion
+Q: According to the passage, attachment in a relationship gives rise to
+a) the exaggeration of any small good quality
+b) a mixture of unpleasantness and sorrow
+c) an exact match of attitudes all the time
+d) a clear understanding of the partner's deep nature
+ANS: a
+EXP: Attachment makes a small good point look perfect. Option d is the reverse of the passage: attachment hides the real person, and that is why the picture breaks when attitudes change.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: attachment and compassion
+Q: According to the passage, attachment is a feeling of closeness that is projected by
+a) the partner
+b) the individual themselves
+c) the environment
+d) the family
+ANS: b
+EXP: It comes from one's own mind, not from the other person. Option a tempts because the feeling is about the partner, but the partner is its object and not its source.

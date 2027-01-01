@@ -1,0 +1,167 @@
+# id: pr-p1-09-06
+# title: Practice: Hazards and disasters
+# paper: 1
+# lesson: p1-09-06
+
+N: 1
+U: 9
+T: Richter scale, energy
+Q: About how many times as much energy does an earthquake of magnitude 7 release as one of magnitude 5?
+a) 2
+b) 32
+c) 100
+d) 1,000
+ANS: d
+EXP: Each step means about 32 times the energy, so two steps mean 32 x 32, about 1,000. Option c is right for the amplitude of the waves (10 x 10), not for the energy. Option b stops after one step.
+
+N: 2
+U: 9
+T: Kinds of drought
+Q: Match the kind of drought in List I with its sign in List II.
+|! List I | List II |
+| A. Meteorological | I. Water in rivers, lakes and wells falls |
+| B. Agricultural | II. Rainfall is far below normal |
+| C. Hydrological | III. People lose food, work and income |
+| D. Socio-economic | IV. Soil holds too little water for crops |
+a) A-II, B-IV, C-I, D-III
+b) A-II, B-I, C-IV, D-III
+c) A-I, B-IV, C-II, D-III
+d) A-IV, B-II, C-I, D-III
+ANS: a
+EXP: Meteorology is about weather, so rain; agriculture needs moist soil; hydrology is the study of water bodies; society and economy mean food and income. Option b swaps soil and rivers, the two middle stages.
+
+N: 3
+U: 9
+T: Names of tropical storms
+Q: A strong tropical storm that strikes Japan or the Philippines from the western Pacific is called a
+a) hurricane
+b) tornado
+c) typhoon
+d) cyclone
+ANS: c
+EXP: The same kind of storm is a typhoon in the western Pacific, a hurricane in the Atlantic and the eastern Pacific, and a cyclone in the Indian Ocean. A tornado is a different thing: a narrow, short whirlwind, mostly over land.
+
+N: 4
+U: 9
+T: Sendai Framework, priorities
+Q: Which of these is not one of the four priorities of the Sendai Framework for Disaster Risk Reduction 2015-2030?
+a) Understanding disaster risk
+b) Sharing the cost of all disasters equally among the members of the UN
+c) Investing in disaster risk reduction for resilience
+d) Strengthening disaster risk governance
+ANS: b
+EXP: The four are understanding risk, governing it, investing to lower it, and better preparedness with "build back better" in recovery. The framework asks for more help to developing countries as a target, but no equal sharing of costs exists in it.
+
+N: 5
+U: 9
+T: Bodies and their heads
+Q: Match the body in List I with the person who heads it in List II.
+|! List I | List II |
+| A. National Disaster Management Authority | I. Chief Minister |
+| B. State Disaster Management Authority | II. District Collector or Magistrate |
+| C. District Disaster Management Authority | III. Prime Minister |
+a) A-III, B-II, C-I
+b) A-I, B-III, C-II
+c) A-II, B-I, C-III
+d) A-III, B-I, C-II
+ANS: d
+EXP: Under the Disaster Management Act, 2005 the head of the government chairs the authority at national and state level, and the head of the district administration at district level. Option a swaps the state and the district.
+
+N: 6
+U: 9
+T: Structural and non-structural measures
+Q: Which of these are non-structural measures of disaster mitigation?
+A. Insurance for houses and crops
+B. Embankments along a river
+C. Maps that forbid building on flood land
+D. Cyclone shelters
+E. Mock drills in schools
+a) A, B and D only
+b) A, C and E only
+c) B, C and D only
+d) B, D and E only
+ANS: b
+EXP: Non-structural measures are rules, money plans and knowledge. Embankments and shelters are things that are built, so B and D are structural, and only option b leaves both out.
+
+N: 7
+U: 9
+T: Hazard and vulnerability
+Q: Assertion (A): Two earthquakes of the same magnitude and depth can cause very different numbers of deaths.
+Reason (R): The harm done by a hazard depends also on how many people are exposed and how weak their buildings are.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: a
+EXP: With the hazard held equal, the difference must come from exposure and vulnerability, and this is what R says. Put "because" between the sentences: the link holds.
+
+N: 8
+U: 9
+T: World plans on disasters, order
+Q: Arrange these from the earliest to the latest.
+A. Hyogo Framework for Action
+B. Yokohama Strategy
+C. Sendai Framework
+D. India's Disaster Management Act
+E. Indian Ocean tsunami
+a) B, A, E, D, C
+b) E, B, A, D, C
+c) B, E, A, D, C
+d) A, B, E, C, D
+ANS: c
+EXP: Yokohama 1994, the tsunami on 26 December 2004, Hyogo in January 2005, India's Act in December 2005 and Sendai in March 2015. The Hyogo meeting opened a few weeks after the tsunami, so option a, which puts Hyogo first, is wrong.
+
+N: 9
+U: 9
+T: Nuclear and chemical accidents, order
+Q: Arrange these accidents in the order in which they happened.
+A. Chernobyl
+B. Fukushima
+C. Bhopal
+D. Three Mile Island
+a) C, D, A, B
+b) D, C, A, B
+c) D, A, C, B
+d) C, A, D, B
+ANS: b
+EXP: Three Mile Island in the USA was in 1979, Bhopal in December 1984, Chernobyl in April 1986 and Fukushima in March 2011. Option c puts Chernobyl before Bhopal; the two are only sixteen months apart.
+
+N: 10
+U: 9
+T: Tsunami waves
+Q: Two statements are given.
+Statement I: In the deep ocean a tsunami wave is low and very fast.
+Statement II: Near the shore the wave slows down and becomes higher.
+a) Statement I is true but Statement II is false
+b) Statement I is false but Statement II is true
+c) Both Statement I and Statement II are false
+d) Both Statement I and Statement II are true
+ANS: d
+EXP: In deep water the wave may be less than a metre high and run at several hundred km an hour, so ships hardly feel it. In shallow water the front slows, the back catches up and the water piles up. Option b is for those who picture a wall of water on the open sea.
+
+N: 11
+U: 9
+T: Focus, epicentre, scales
+Q: Which statement is correct?
+a) The epicentre is the point inside the earth where the earthquake begins.
+b) The Mercalli scale gives one single number for the whole earthquake.
+c) The epicentre is the point on the surface straight above the focus.
+d) The Richter scale measures the damage seen at a place.
+ANS: c
+EXP: The earthquake begins at the focus inside the earth, and the epicentre lies above it on the surface ("epi" means upon). The Mercalli scale measures damage and differs from place to place, while the Richter scale gives one number for the event, so b and d have the two scales the wrong way round.
+
+N: 12
+U: 9
+T: Phases of disaster management
+Q: Match the action in List I with the phase of disaster management in List II.
+|! List I | List II |
+| A. Storing food and holding mock drills before the rains | I. Recovery |
+| B. Planting mangroves along the coast over many years | II. Response |
+| C. Pulling people out of fallen houses | III. Mitigation |
+| D. Building new homes and schools | IV. Preparedness |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-III, C-II, D-I
+c) A-IV, B-III, C-I, D-II
+d) A-IV, B-II, C-III, D-I
+ANS: b
+EXP: Drills and stores prepare people to act, mangroves weaken the next storm surge for good, rescue is response and rebuilding is recovery. Option a swaps the first two. Test: mitigation lowers the harm itself, preparedness makes us ready to act.

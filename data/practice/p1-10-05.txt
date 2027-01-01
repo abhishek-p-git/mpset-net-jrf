@@ -1,0 +1,154 @@
+# id: pr-p1-10-05
+# title: Practice: Value and environmental education, and the Constitution
+# paper: 1
+# lesson: p1-10-05
+
+N: 1
+U: 10
+T: Amendments on education
+Q: Match the constitutional amendment in List I with its effect in List II.
+| A. 42nd Amendment | I. Article 15(5), admission of backward classes to private institutions too |
+| B. 86th Amendment | II. Article 15(6), economically weaker sections |
+| C. 93rd Amendment | III. Education placed in the Concurrent List |
+| D. 103rd Amendment | IV. Article 21A, right to education |
+a) A-III, B-I, C-IV, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-III, C-I, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: b
+EXP: The 42nd is the wide amendment of 1976 that moved education to the Concurrent List, and the 86th of 2002 gave the right to education. Those two pairs leave b and d. The 93rd came in 2005 and the economically weaker sections only in 2019 with the 103rd, so b.
+
+N: 2
+U: 10
+T: Article 28
+Q: Under Article 28 of the Constitution, religious instruction may not be given in an educational institution that is
+a) recognised by the State
+b) run by a religious minority
+c) partly aided by the State
+d) wholly maintained out of State funds
+ANS: d
+EXP: The full ban is only for institutions that live wholly on State funds. In recognised or aided institutions religious instruction is possible, but no one can be made to attend it without consent. The word "wholly" decides the question.
+
+N: 3
+U: 10
+T: Union List, entry 66
+Q: The power of Parliament to lay down standards for universities, on which the UGC rests, comes from
+a) entry 66 of the Union List
+b) entry 25 of the Concurrent List
+c) entry 32 of the State List
+d) Article 351
+ANS: a
+EXP: Entry 66 of the Union List speaks of coordination and determination of standards in institutions for higher education. Entry 25 of the Concurrent List covers education in general and is the tempting choice, but standards are kept with the Union. Article 351 is about the spread of Hindi.
+
+N: 4
+U: 10
+T: Article 45 after 2002
+Q: An assertion and a reason are given.
+Assertion (A): Article 45 now speaks of early childhood care and education for children up to the age of six.
+Reason (R): The 86th Amendment made schooling from 6 to 14 a fundamental right in Article 21A, so the directive was rewritten for the years before it.
+a) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+b) (A) is correct but (R) is not correct
+c) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+d) (A) is not correct but (R) is correct
+ANS: c
+EXP: Before 2002 Article 45 asked for free education up to 14. Once the ages 6 to 14 were covered by a right, the directive was changed to the years below six. R gives the cause of A, so option a is not enough.
+
+N: 5
+U: 10
+T: Panchakosha, order
+Q: In the idea of the Panchakosha, which sheath lies between the body (annamaya) and the mind (manomaya)?
+a) Vijnanamaya
+b) Pranamaya
+c) Anandamaya
+d) Asmita
+ANS: b
+EXP: From the outside in, the sheaths are food, breath, mind, intellect and bliss, so the life breath (prana) joins body and mind. Vijnanamaya, the intellect, lies deeper than the mind. Asmita is not a sheath but one of the five afflictions in Yoga.
+
+N: 6
+U: 10
+T: UGC documents
+Q: Match the UGC document in List I with its subject in List II.
+| A. Mulya Pravah | I. Induction of new students |
+| B. Jeevan Kaushal | II. Human values and professional ethics |
+| C. Deeksharambh | III. Life skills |
+a) A-I, B-III, C-II
+b) A-III, B-II, C-I
+c) A-II, B-I, C-III
+d) A-II, B-III, C-I
+ANS: d
+EXP: Read the Hindi words. Mulya is value, jeevan kaushal is life skill, and deeksharambh is the beginning of initiation, so it is the induction programme. Option b is the tempting mix of values with life skills.
+
+N: 7
+U: 10
+T: Environmental education, order
+Q: Arrange these events in the right order.
+A. The Supreme Court of India directs that the environment be taught at all levels.
+B. Tbilisi conference on environmental education
+C. Stockholm conference on the human environment
+D. The UGC issues a framework for environment education under NEP 2020.
+E. Belgrade Charter
+a) C, E, B, A, D
+b) E, C, B, A, D
+c) C, B, E, A, D
+d) C, E, A, B, D
+ANS: a
+EXP: Stockholm 1972, Belgrade 1975, Tbilisi 1977, Supreme Court 1991, UGC framework 2023. Belgrade wrote the charter and Tbilisi, two years later, worked out the objectives, so option c has the two reversed.
+
+N: 8
+U: 10
+T: Education for the environment
+Q: A college asks students to study a polluted lake and then to lead a campaign to restore it. The campaign is best described as education
+a) about the environment
+b) in the environment
+c) for the environment
+d) against the environment
+ANS: c
+EXP: Facts about the lake are education *about* the environment, and the visit is education *in* it. Action with values behind it is education *for* the environment. The word "campaign" points to participation, the last step of the Tbilisi objectives.
+
+N: 9
+U: 10
+T: Delors Report
+Q: Which set gives the four pillars of learning in the Delors Report to UNESCO (1996)?
+a) To know, to do, to earn, to lead
+b) To read, to write, to count, to reason
+c) To know, to do, to compete, to be
+d) To know, to do, to live together, to be
+ANS: d
+EXP: The report *Learning: The Treasure Within* names knowing, doing, living together and being. Option c differs by one word: "compete" is close to the opposite of "live together", which is the pillar nearest to value education.
+
+N: 10
+U: 10
+T: RTE Act, private schools
+Q: Under the Right to Education Act, 2009, private unaided schools are generally asked to admit children from weaker sections and disadvantaged groups to at least what share of their entry class?
+a) 10 per cent
+b) 25 per cent
+c) 33 per cent
+d) 50 per cent
+ANS: b
+EXP: The Act asks for 25 per cent of the strength of the entry class, and the government pays the school back at a fixed rate. Minority institutions are outside this rule after a judgment of the Supreme Court in 2014. The figure of 10 per cent is the quota for economically weaker sections under the 103rd Amendment.
+
+N: 11
+U: 10
+T: Education articles, matching
+Q: Match the article in List I with its content in List II.
+| A. Article 46 | I. Duty of parents to give a child of 6 to 14 the chance of education |
+| B. Article 51A(k) | II. Primary teaching in the mother tongue for linguistic minorities |
+| C. Article 350A | III. Educational interests of SC, ST and weaker sections |
+| D. Article 29 | IV. Right of any section of citizens to conserve its language and culture |
+a) A-III, B-I, C-II, D-IV
+b) A-III, B-II, C-I, D-IV
+c) A-I, B-III, C-IV, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: a
+EXP: All numbers that begin with 51A are duties, so B-I, which leaves a and d. Article 46 is the directive for SC, ST and weaker sections, and that gives a. Articles in the 340s and 350s are on language, which confirms C-II.
+
+N: 12
+U: 10
+T: Value clarification
+Q: In the method of value clarification, the teacher mainly
+a) gives a list of values to be learnt by heart
+b) rewards pupils who follow the rules of the school
+c) helps learners to examine, choose and act on their own values
+d) tells stories from one religious tradition
+ANS: c
+EXP: The method rests on free choice: the learner weighs the options, chooses, holds to the choice and acts on it. Options a and d hand over ready-made values, and b trains behaviour by reward, which is conditioning and not clarification.

@@ -1,0 +1,159 @@
+# id: pr-p1-10-03
+# title: Practice: UGC, NAAC and the other bodies
+# paper: 1
+# lesson: p1-10-03
+
+N: 1
+U: 10
+T: UGC Act, sections
+Q: Match the section of the UGC Act in List I with its subject in List II.
+| A. Section 2(f) | I. Inter-University Centres |
+| B. Section 3 | II. Fitness to receive central grants |
+| C. Section 12B | III. Recognition of a university or college |
+| D. Section 12(ccc) | IV. Deemed to be universities |
+a) A-II, B-IV, C-III, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-I, C-II, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: b
+EXP: Section 3 is the one for deemed universities, which leaves a and b. Section 2(f) gives recognition and 12B opens the way to grants, and option a has these two the wrong way round. An institution can be recognised under 2(f) and still not be fit for grants under 12B.
+
+N: 2
+U: 10
+T: NBA and NAAC
+Q: Two statements are given.
+Statement I: The National Board of Accreditation accredits programmes, such as a degree course in engineering.
+Statement II: NAAC accredits only programmes in the humanities and social sciences.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is false but Statement II is true
+d) Statement I is true but Statement II is false
+ANS: d
+EXP: The NBA looks at single programmes in technical education. NAAC looks at a whole institution with all its subjects, so Statement II is wrong twice, in "programmes" and in "humanities". The unit of accreditation is the difference to remember.
+
+N: 3
+U: 10
+T: NIRF parameters
+Q: In the overall list of the National Institutional Ranking Framework, which two heads carry the same and the highest weight?
+a) Teaching, Learning and Resources; Research and Professional Practice
+b) Research and Professional Practice; Graduation Outcomes
+c) Outreach and Inclusivity; Perception
+d) Teaching, Learning and Resources; Perception
+ANS: a
+EXP: Teaching and research have 30 each out of 100. Outreach and Perception are also equal, which makes c tempting, but they have the lowest weight, 10 each. Graduation Outcomes has 20.
+
+N: 4
+U: 10
+T: Research councils, order
+Q: Arrange these councils in the order of the year in which they were set up.
+A. Indian Council of Historical Research
+B. Council of Scientific and Industrial Research
+C. Indian Council of Agricultural Research
+D. Indian Council of Social Science Research
+a) B, C, D, A
+b) C, B, A, D
+c) C, B, D, A
+d) B, C, A, D
+ANS: c
+EXP: ICAR 1929, CSIR 1942, ICSSR 1969, ICHR 1972. Agriculture came first under British rule, so options that begin with B go. Between the last two, social science came three years before history.
+
+N: 5
+U: 10
+T: VBSA Bill, councils
+Q: Match the council proposed in the Viksit Bharat Shiksha Adhishthan Bill, 2025 with its Hindi name.
+| A. Regulatory Council | I. Manak Parishad |
+| B. Accreditation Council | II. Viniyaman Parishad |
+| C. Standards Council | III. Gunvatta Parishad |
+a) A-I, B-III, C-II
+b) A-II, B-I, C-III
+c) A-III, B-II, C-I
+d) A-II, B-III, C-I
+ANS: d
+EXP: Viniyaman means regulation, gunvatta means quality and manak means standard, so the words themselves give the match. Option b is tempting because quality and standard sound close, but accreditation is the check on quality.
+
+N: 6
+U: 10
+T: VBSA Bill and NEP 2020
+Q: An assertion and a reason are given.
+Assertion (A): The Viksit Bharat Shiksha Adhishthan Bill, 2025 differs in structure from the single commission proposed in NEP 2020.
+Reason (R): NEP 2020 proposed four verticals, one of them for grants, while the Bill has three councils and none for funding.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: The policy asked for regulation, accreditation, grants and standards. The Bill keeps regulation, accreditation and standards and leaves funding with the Ministry. That missing fourth part is exactly the difference in structure, so R explains A.
+
+N: 7
+U: 10
+T: Inter-University Centres and places
+Q: Which pair of Inter-University Centre and place is wrong?
+a) IUCAA: Pune
+b) IUAC: New Delhi
+c) INFLIBNET: Hyderabad
+d) UGC-DAE Consortium for Scientific Research: Indore
+ANS: c
+EXP: INFLIBNET is at Gandhinagar in Gujarat. IUCAA at Pune works on astronomy, IUAC in New Delhi runs the accelerator, and the consortium with the Department of Atomic Energy has its head office at Indore.
+
+N: 8
+U: 10
+T: University bodies
+Q: Match the body of a university in List I with its main work in List II.
+| A. Academic Council | I. Syllabus of a single subject |
+| B. Board of Studies | II. Broad policy, as a large general body |
+| C. Court or Senate | III. Executive management |
+| D. Syndicate | IV. Courses and standards of the whole university |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-I, C-III, D-II
+d) A-III, B-I, C-II, D-IV
+ANS: b
+EXP: The Board of Studies works for one subject and the Academic Council for all of them, so option a has them reversed. The Syndicate is another name for the Executive Council, and that separates b from c.
+
+N: 9
+U: 10
+T: AICTE and NCTE
+Q: Which statements are correct?
+A. AICTE began in 1945 and received its own Act in 1987.
+B. NCTE looks after teacher education.
+C. AICTE accredits every university in India.
+D. Up to 1 January 2027 both bodies were still in existence.
+a) A, B and C only
+b) B, C and D only
+c) A, C and D only
+d) A, B and D only
+ANS: d
+EXP: AICTE deals with technical education, and accreditation of whole institutions is the work of NAAC, so C is false and the other three options go with it. The Bill of 2025 would replace both councils, but on that date it was still with a joint committee.
+
+N: 10
+U: 10
+T: CEC
+Q: The Consortium for Educational Communication, an Inter-University Centre of the UGC, works mainly to
+a) conduct the National Eligibility Test
+b) keep a national store of doctoral theses
+c) produce and share educational programmes through electronic media
+d) fund research in the social sciences
+ANS: c
+EXP: The CEC makes educational films and online courses, mostly for undergraduates, through media centres at universities. Theses are kept on Shodhganga by INFLIBNET, which is the sister body that tempts here. The NTA conducts NET, and the ICSSR funds social science research.
+
+N: 11
+U: 10
+T: NAAC criteria
+Q: Which of these is NOT one of the seven criteria used by NAAC?
+a) Perception of the institution among employers
+b) Governance, Leadership and Management
+c) Student Support and Progression
+d) Institutional Values and Best Practices
+ANS: a
+EXP: Perception is a head of the NIRF ranking and not a criterion of NAAC. A ranking can use opinion to compare institutions, while accreditation checks each one against set standards. The other three are NAAC's criteria five, six and seven.
+
+N: 12
+U: 10
+T: Central universities, Visitor
+Q: Who is the Visitor of a central university, and what does the office allow?
+a) The Union education minister, who chairs the Academic Council
+b) The President of India, who may order an inspection of the university
+c) The Vice President of India, who signs all degrees
+d) The Chairman of the UGC, who approves the budget
+ANS: b
+EXP: The President of India is the Visitor under the Acts of the central universities and can have a university's work inspected. The Vice President is the chancellor of a few universities, such as Delhi, which makes c tempting, but a chancellor is not the Visitor.

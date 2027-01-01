@@ -1,0 +1,155 @@
+# id: pr-p1-06-07
+# title: Practice: Definition, meaning and uses of language
+# paper: 1
+# lesson: p1-06-07
+
+N: 1
+U: 6
+T: Increasing denotation
+Q: Arrange these terms in order of increasing denotation.
+A. Flowering plant
+B. Rose
+C. Living thing
+D. Plant
+Choose the correct option.
+a) C, D, A, B
+b) B, D, A, C
+c) B, A, D, C
+d) A, B, D, C
+ANS: c
+EXP: Every rose is a flowering plant, every flowering plant is a plant, and every plant is a living thing. Increasing denotation goes from the narrowest class to the widest, so B, A, D, C. Option a is the same chain read the other way, which is increasing connotation.
+
+N: 2
+U: 6
+T: Kinds of definition
+Q: Match List I (Definition) with List II (Kind).
+|! List I | List II |
+| A. "For this loan, small farmer means one who holds up to two hectares." | I. Lexical |
+| B. "I shall use the word plib for a book left half read." | II. Persuasive |
+| C. "A hostel is a building where students live, as people commonly use the word." | III. Precising |
+| D. "Examinations are the yearly punishment of the young." | IV. Stipulative |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-I, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: a
+EXP: A new word given a meaning by its maker is stipulative (B-IV), which removes b and c. A vague phrase sharpened for a scheme is precising (A-III), while D wants to stir feeling against examinations. A and B are the tempting swap, but "small farmer" was in use already.
+
+N: 3
+U: 6
+T: Faults in a definition
+Q: "A teacher is a person who works in a school." What is the fault in this definition?
+a) It is circular.
+b) It is both too wide and too narrow.
+c) It is too narrow only.
+d) It is figurative.
+ANS: b
+EXP: It lets in the clerk and the gardener of a school, so it is too wide. It keeps out those who teach in colleges or at home, so it is too narrow as well. Option c sees only one half. The word "teacher" is not used in its own definition, so it is not circular.
+
+N: 4
+U: 6
+T: Performative use
+Q: The chairperson says, "I declare the meeting closed," and the meeting is closed. This use of language is called
+a) informative
+b) expressive
+c) ceremonial
+d) performative
+ANS: d
+EXP: The words do not report that the meeting is closed; saying them closes it. That is a performative, in J. L. Austin's term. It looks like a statement, which makes option a tempting, but one cannot answer it with "that is false".
+
+N: 5
+U: 6
+T: Function against grammar
+Q: A mother, looking at the clock, says to her child, "Do you know that it is ten already?" What is the main function of her sentence?
+a) Directive
+b) Informative
+c) Ceremonial
+d) Performative
+ANS: a
+EXP: The grammar is that of a question and the words carry a fact, but in this setting the purpose is to send the child to bed or to work. Function is judged by purpose, not by form, so it is directive. Informative is tempting because the time is mentioned.
+
+N: 6
+U: 6
+T: Limits of the inverse rule
+Q: "Human being" and "human being with a body" have different connotations. What can be said of their denotations?
+a) The second has a smaller denotation.
+b) The second has a larger denotation.
+c) They have the same denotation.
+d) The second has no denotation.
+ANS: c
+EXP: The added quality belongs to every human being already, so nobody is left out and the class stays the same. Denotation shrinks only when the new quality shuts some members out. Option a applies the inverse rule without this check.
+
+N: 7
+U: 6
+T: Stipulative and lexical definitions
+Q: Two statements are given.
+Statement I: A lexical definition can be false.
+Statement II: A stipulative definition can be false.
+a) Both Statement I and Statement II are true
+b) Statement I is true but Statement II is false
+c) Statement I is false but Statement II is true
+d) Both Statement I and Statement II are false
+ANS: b
+EXP: A lexical definition reports how a word is used, and a report may be mistaken. A stipulative definition is a decision to use a term in a certain way, so it may be clumsy or useless but not false.
+
+N: 8
+U: 6
+T: Genus and difference
+Q: In the definition "A widower is a man whose wife has died and who has not married again", what is the genus?
+a) Widower
+b) Man
+c) Whose wife has died
+d) Not married again
+ANS: b
+EXP: The genus is the wider class in which the term is placed, and here that is "man". Options c and d together make the difference, the mark that sets widowers apart from other men. Option a is the definiendum, the word to be defined.
+
+N: 9
+U: 6
+T: Connotation and denotation
+Q: An assertion and a reason are given.
+Assertion (A): The term "square circle" has no denotation.
+Reason (R): A term without denotation has no connotation either.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: c
+EXP: Nothing can be both square and circular, so the term applies to no object and A is right. But we know this only because we understand the qualities it names, so it has connotation. "Unicorn" is another term with connotation and no denotation.
+
+N: 10
+U: 6
+T: Operational definition
+Q: A researcher writes, "In this study, *regular reader* means a pupil who borrowed at least four books in a month." What is this kind of definition called, since it defines by a test that can be carried out?
+a) Ostensive
+b) Persuasive
+c) Synonymous
+d) Operational
+ANS: d
+EXP: The meaning is tied to something that can be checked and counted, the number of books borrowed. Ostensive definition would point at a regular reader, and a synonymous one would give another word. It makes a vague phrase exact as well, but among these options only "operational" names the use of a test.
+
+N: 11
+U: 6
+T: Connotation and denotation, statements
+Q: Which of these statements are correct?
+A. The denotation of a term is also called its extension.
+B. As the connotation of a term grows, its denotation never grows.
+C. Two terms with the same denotation must have the same connotation.
+D. The definiens is the word that is to be defined.
+Choose the correct option.
+a) A and B only
+b) A and C only
+c) B, C and D only
+d) A, B and D only
+ANS: a
+EXP: Adding a quality can shrink the class or leave it as it was, but never enlarge it, so B is right. C fails on "triangle with equal sides" and "triangle with equal angles", which cover the same figures by different qualities. D describes the definiendum; the definiens does the defining.
+
+N: 12
+U: 6
+T: Verbal dispute
+Q: Two friends disagree on whether a tomato is a fruit. One uses the botanist's sense of the word and the other the cook's. They agree on every fact about tomatoes. Their dispute is
+a) a genuine dispute about facts
+b) a case of begging the question
+c) a merely verbal dispute
+d) a dispute caused by amphiboly
+ANS: c
+EXP: They share all the facts and differ only in the sense they give to "fruit", so the quarrel ends when the two senses are told apart. Amphiboly is a double meaning from sentence structure, and here it is one word that has two senses. No argument is being made in a circle.

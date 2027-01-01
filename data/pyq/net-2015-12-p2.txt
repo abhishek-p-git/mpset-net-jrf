@@ -1,0 +1,635 @@
+# id: net-2015-12-p2
+# title: UGC NET English, December 2015, Paper 2
+# exam: UGC NET
+# cycle: December 2015
+# short: Dec 2015 P2
+# paper: 2
+# held: 27 December 2015
+# sort: 2015.12
+# key: EnglishFolio's own answers, worked out from sources it cites; the page says no public copy of CBSE's key for this session survives
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2015-paper-2/
+# complete: yes
+
+N: 1
+U: 4
+L: p2-04-02
+T: Locke, tabula rasa
+Q: Who put forward the theory that the mind is a *tabula rasa* (a blank slate) at birth and gets all its ideas from experience?
+a) John Locke
+b) John Wesley
+c) Isaac Watts
+d) Denis Diderot
+ANS: a
+EXP: Locke argues this in *An Essay Concerning Human Understanding* (1690), where the mind begins as "white paper" and experience writes on it. It is the founding text of British empiricism. Wesley and Watts are remembered for hymns and religious writing, and Diderot for the French *Encyclopédie*.
+
+N: 2
+U: 4
+L: p2-04-05
+T: Pater, The Renaissance
+Q: Who wrote *Studies in the History of the Renaissance*?
+a) Walter Pater
+b) Oscar Wilde
+c) Thomas Carlyle
+d) John Ruskin
+ANS: a
+EXP: Pater published it in 1873, and its Conclusion, with the call to "burn always with this hard, gem-like flame", became the creed of the Aesthetic Movement. Ruskin is the tempting option, but his books on art are *Modern Painters* and *The Stones of Venice*, and he preferred the Gothic to the Renaissance.
+
+N: 3
+U: 3
+L: p2-03-02
+T: Austen, Emma
+Q: In one of Jane Austen's novels, whom does Harriet Smith marry in the end?
+a) Knightley
+b) Darcy
+c) Collins
+d) Mr. Martin
+ANS: d
+EXP: In *Emma*, Harriet marries the farmer Robert Martin, whose first proposal Emma had talked her into refusing. Knightley marries Emma herself. Darcy and Collins belong to *Pride and Prejudice*.
+
+N: 4
+U: 2
+L: p2-02-16
+T: Yeats, Sailing to Byzantium
+Q: When a poet calls an old man "A tattered coat upon a stick", which figure of speech is this?
+a) Metonymy
+b) Sarcasm
+c) Simile
+d) Metaphor
+ANS: d
+EXP: The old man is said to be a coat on a stick, with no "like" or "as", so this is a metaphor and not a simile. The line is from Yeats's "Sailing to Byzantium", where an aged man is such a scarecrow unless his soul can sing.
+
+N: 5
+U: 2
+L: p2-02-16
+T: Pastoral elegy
+Q: Which of these is NOT a pastoral elegy?
+a) *Lycidas*
+b) *In Memoriam*
+c) *Thyrsis*
+d) *Adonais*
+ANS: b
+EXP: Tennyson's *In Memoriam* mourns Arthur Hallam in a long series of personal lyrics, without shepherds, flocks or a procession of mourners. Milton (for Edward King), Shelley (for Keats) and Arnold (for Clough) all use that pastoral machinery.
+
+N: 6
+U: 1
+L: p2-01-10
+T: Beckett, Waiting for Godot
+Q: The characters in Beckett's *Waiting for Godot* often speak in broken, repetitive and cliché-filled language. What is the main purpose of this?
+a) To show that the human condition is at bottom illogical and purposeless
+b) To recreate the workings of the subconscious
+c) To mock the inflated dignity and wisdom of modern self-styled intellectuals
+d) To support the comic action of farcical plots
+ANS: a
+EXP: In the Theatre of the Absurd the form carries the idea: talk that goes nowhere shows a life without fixed meaning. Option c fits only Lucky's "thinking" speech, and option d mistakes the clowning for the aim of the play.
+
+N: 7
+U: 2
+L: p2-02-02
+T: Courtier poets
+Q: Which of these sixteenth-century poets was NOT a courtier?
+a) George Puttenham
+b) Philip Sidney
+c) Walter Raleigh
+d) Thomas Wyatt
+ANS: a
+EXP: Work by elimination: Wyatt served Henry VIII, and Sidney and Raleigh were famous figures at Elizabeth's court. Puttenham is known as the likely author of *The Arte of English Poesie* (1589), a handbook that tells courtly poets how to write. The source notes that its evidence does not say outright that he was no courtier.
+
+N: 8
+U: 3
+L: p2-03-15
+T: White, Australian novels
+Q: In two novels of the 1950s Patrick White gave the age of pioneers and explorers in Australia an epic, ironic and psychological depth. Which two are they?
+a. *A Fringe of Leaves*
+b. *The Tree of Man*
+c. *Voss*
+d. *The Aunt's Story*
+a) (a) and (b)
+b) (b) and (c)
+c) (c) and (a)
+d) (c) and (d)
+ANS: b
+EXP: *The Tree of Man* (1955) follows a pioneer family clearing the bush, and *Voss* (1957) a German explorer who dies crossing the desert. The dates settle it: *The Aunt's Story* came out in 1948 and *A Fringe of Leaves* in 1976.
+
+N: 9
+U: 8
+L: p2-08-08
+T: Bakhtin, carnivalesque
+Q: In which work did Bakhtin put forward his much-quoted idea of the "carnivalesque"?
+a) "Discourse in the Novel"
+b) *Dialogic Imagination*
+c) *Rabelais and His World*
+d) "Forms of Time and of the Chronotope in the Novel"
+ANS: c
+EXP: *Rabelais and His World* studies folk festivity, laughter and the grotesque body, which turn official rank upside down for a while. "Discourse in the Novel" gives heteroglossia and the chronotope essay gives time-space; both are collected in *The Dialogic Imagination*.
+
+N: 10
+U: 3
+L: p2-03-09
+T: Contemporary British novels
+Q: Match the authors with their texts.
+| a. Sebastian Faulks | i. *Amsterdam* |
+| b. Peter Ackroyd | ii. *Changing Places* |
+| c. Ian McEwan | iii. *Hawksmoor* |
+| d. David Lodge | iv. *Birdsong* |
+a) (i) (ii) (iii) (iv)
+b) (ii) (iii) (i) (iv)
+c) (iv) (iii) (i) (ii)
+d) (iii) (iv) (ii) (i)
+ANS: c
+EXP: Faulks wrote the First World War novel *Birdsong*, Ackroyd the London mystery *Hawksmoor*, McEwan the Booker winner *Amsterdam*, and Lodge the campus novel *Changing Places*. Fixing Faulks with *Birdsong* alone is enough, since only option c begins with (iv).
+
+N: 11
+U: 8
+L: p2-08-08
+T: Tate, tension
+Q: In New Criticism the key term "tension" is linked with which critic?
+a) Cleanth Brooks
+b) John Crowe Ransom
+c) Austin Warren
+d) Allen Tate
+ANS: d
+EXP: In "Tension in Poetry" (1938) Tate takes the word from ex-tension (literal meaning) and in-tension (suggested meaning) and says a good poem holds both together. Brooks is the tempting option, but his words are paradox, irony and the heresy of paraphrase; Ransom's are structure and texture.
+
+N: 12
+U: 3
+L: p2-03-01
+T: Richardson, Pamela
+Q: Samuel Richardson got the idea for *Pamela, or Virtue Rewarded* while he was putting together what kind of book?
+a) An account of the plague in London
+b) An instruction manual for manners
+c) A book of devotion
+d) A book of model letters
+ANS: d
+EXP: Two booksellers asked Richardson for a volume of sample letters for ordinary people, and letters about a servant girl resisting her master grew into the novel (1740). This is why *Pamela* is told in letters. The plague account in option a points to Defoe.
+
+N: 13
+U: 2
+L: p2-02-11
+T: Sassoon, war protest
+Q: In 1917 this war poet wrote a statement in "wilful defiance of the military authority", which was read in the House of Commons. He was then sent to Craiglockhart War Hospital, mainly so that he would not face a court-martial. Who was he?
+a) Rupert Brooke
+b) Siegfried Sassoon
+c) Wilfred Owen
+d) Isaac Rosenberg
+ANS: b
+EXP: The text is Sassoon's "A Soldier's Declaration", and Robert Graves helped to have him treated for shell shock instead of put on trial. Owen is the trap: he was at Craiglockhart too and met Sassoon there, but he wrote no such protest.
+
+N: 14
+U: 1
+L: p2-01-05
+T: Shakespeare, Julius Caesar
+Q: If you cannot follow an argument and say "It's Greek to me", whom are you quoting?
+a) John Milton
+b) Samuel Johnson
+c) William Shakespeare
+d) John Donne
+ANS: c
+EXP: In *Julius Caesar*, Act 1 scene 2, Casca reports that Cicero spoke in Greek and adds "it was Greek to me". The joke is that in the play it is literally true.
+
+N: 15
+U: 2
+L: p2-02-08
+T: Scott, Minstrelsy
+Q: Which of these did Walter Scott compile rather than compose?
+a) *The Lay of the Last Minstrel*
+b) *Marmion*
+c) *Ivanhoe*
+d) *The Minstrelsy of the Scottish Border*
+ANS: d
+EXP: *The Minstrelsy of the Scottish Border* (1802-03) is Scott's collection of Border ballads. The word "compile" is the clue, since the other three are his own work: two long narrative poems and a historical novel.
+
+N: 16
+U: 1
+L: p2-01-12
+T: Soyinka, works
+Q: Which of these was NOT written by Wole Soyinka?
+a) *Home and Exile*
+b) *Kongi's Harvest*
+c) *The Interpreters*
+d) *The Swamp Dwellers*
+ANS: a
+EXP: *Home and Exile* (2000) is a book of essays by Chinua Achebe. *Kongi's Harvest* and *The Swamp Dwellers* are plays by Soyinka, and *The Interpreters* is his first novel.
+
+N: 17
+U: 8
+L: p2-08-03
+T: Sidney, Defence of Poesy
+Q: In *A Defence of Poesy* Sidney says that a "great foil" is needed "to perceive the beauty of virtue". Which kind of poetry supplies this foil?
+a) Pastorals
+b) Parody
+c) Comedy
+d) Tragedy
+ANS: c
+EXP: Sidney says comedy imitates the common errors of life in the most ridiculous way, so that seeing what is base makes virtue stand out, as a dark foil sets off a jewel. Tragedy has a different task in his book: it opens the greatest wounds and makes kings fear to be tyrants.
+
+N: 18
+U: 8
+L: p2-08-04
+T: Dryden, Preface to Fables
+Q: Which major English poet did John Dryden call "a rough diamond", who "must first be polished"?
+a) Geoffrey Chaucer
+b) John Gower
+c) George Herbert
+d) Robert Herrick
+ANS: a
+EXP: Dryden says this of Chaucer in the Preface to *Fables Ancient and Modern* (1700) while defending his choice to modernise him. The same preface calls Chaucer the father of English poetry and says of his variety "here is God's plenty".
+
+N: 19
+U: 7
+L: p2-07-01
+T: Raymond Williams, knowable communities
+Q: Benedict Anderson's "imagined political community" was foreshadowed by a critic who said "Most novels are in some sense knowable communities." Name the critic and the book.
+a) Van Wyck Brooks, *The Writer in America*
+b) Raymond Williams, *The Country and the City*
+c) Joseph Wood Krutch, *The Modern Temper*
+d) T. S. Eliot, *Notes Towards a Definition of Culture*
+ANS: b
+EXP: "Knowable communities" is a chapter in Williams's *The Country and the City* (1973), where he asks whose lives a novelist such as George Eliot allows us to know. Anderson's *Imagined Communities* followed in 1983 and applied a related idea to the nation.
+
+N: 20
+U: 2
+L: p2-02-16
+T: Daniel, Delia
+Q: Which device marks these lines?
+"Fair is my love, and cruel as she's fair;
+Her brow-shades frown, although her eyes are sunny."
+a) Circumlocution
+b) Antithesis
+c) Anticlimax
+d) Bathos
+ANS: b
+EXP: Opposites are set side by side in balanced form: fair against cruel, frown against sunny. That is antithesis. The lines are from Samuel Daniel's sonnet sequence *Delia*. Bathos and anticlimax would need a fall from the grand to the trivial.
+
+N: 21
+U: 8
+L: p2-08-02
+T: Horace, Ars Poetica
+Q: In the "Epistle to Dr. Arbuthnot" Pope mentions "This saving counsel, 'keep your piece nine years.'" Whose advice is this?
+a) Longinus's *On the Sublime*
+b) Horace's *Ars Poetica*
+c) Quintilian's *Institutio Oratoria*
+d) Aristotle's *Poetics*
+ANS: b
+EXP: In the *Ars Poetica* Horace tells young writers to hold a work back until the ninth year, because a word once sent out cannot return. Pope throws the line at the bad poets who pester him for quick praise.
+
+N: 22
+U: 1
+L: p2-01-07
+T: Inigo Jones, masque
+Q: This English architect and stage designer worked on masques for the Jacobean court from 1605, influenced the spectacular theatre that came after the closing of the theatres, and was the first to use revolving screens on the English stage to show a change of scene. Who was he?
+a) Henry Irving
+b) Inigo Jones
+c) Henry Arthur Jones
+d) William Inge
+ANS: b
+EXP: Inigo Jones designed court masques with Ben Jonson, starting with *The Masque of Blackness* (1605), and brought Italian perspective scenery to England. Henry Arthur Jones is the look-alike: he was a dramatist of the late nineteenth century.
+
+N: 23
+U: 2
+L: p2-02-16
+T: Poetic licence
+Q: What do we call a departure from the rules of pronunciation or diction for the sake of rhyme or metre, or an unjustified departure from fact?
+a) Poetic license
+b) Poetic justice
+c) Poetic deviance
+d) Poetic diction
+ANS: a
+EXP: Poetic licence is the freedom to bend language or fact for effect. Poetic justice, a term from Thomas Rymer, means that virtue is rewarded and vice punished, and poetic diction means the special choice of words thought proper to poetry.
+
+N: 24
+U: 7
+L: p2-07-01
+T: Snow, two cultures
+Q: Who suggested that the humanities and the sciences were "two cultures"?
+a) Aldous Huxley in his Oxford lectures on poetry
+b) W. H. Auden in his Oxford lectures on poetry
+c) F. R. Leavis in *The Great Tradition*
+d) C. P. Snow in his Rede lecture
+ANS: d
+EXP: Snow, a scientist and a novelist, gave the Rede Lecture at Cambridge in 1959. Leavis is the tempting name because he attacked Snow's argument fiercely in a lecture of 1962, but he did not propose it.
+
+N: 25
+U: 2
+L: p2-02-01
+T: Chaucer, the Monk
+Q: Why does Chaucer satirise the Monk?
+a) He cares too much about courtesy and etiquette
+b) He cheats poor peasants by selling them false relics
+c) He courts the rich but spends no time with the poor
+d) He spends too much time hunting and too little on religious duty
+ANS: d
+EXP: The Monk of the General Prologue keeps greyhounds and fine horses and does not care for the rule that hunters are not holy men. The other options describe fellow pilgrims: the Prioress (manners), the Pardoner (false relics) and the Friar (rich friends).
+
+N: 26
+U: 3
+L: p2-03-11
+T: Baldwin, Go Tell It on the Mountain
+Q: Which work of 1953 uses a three-part structure to frame a fourteen-year-old's spiritual and moral awakening during a Saturday night church service in Harlem?
+a) Zora Neale Hurston's *Their Eyes Were Watching God*
+b) James Baldwin's *Go Tell It on the Mountain*
+c) Toni Morrison's *Song of Solomon*
+d) Richard Wright's *Native Son*
+ANS: b
+EXP: Baldwin's first novel takes place around John Grimes's fourteenth birthday, and its middle part goes back into the prayers and pasts of his elders. The date helps: Hurston's novel is from 1937, Wright's from 1940 and Morrison's from 1977.
+
+N: 27
+U: 4
+L: p2-04-05
+T: Chartism
+Q: The Chartists set out their demands in the People's Charter. Which of these was NOT one of them?
+a. Universal manhood suffrage
+b. Equal electoral districts
+c. A comprehensive insurance scheme for labour
+d. Vote by secret ballot
+e. Payment of MPs
+f. No property qualifications for MPs
+g. Annual parliaments
+a) (e)
+b) (g)
+c) (c)
+d) (d)
+ANS: c
+EXP: The Charter of 1838 had six points and all six were about voting and Parliament, so an insurance scheme is out of place. Carlyle's *Chartism* and novels such as Kingsley's *Alton Locke* and Gaskell's *Mary Barton* respond to the movement.
+
+N: 28
+U: 2
+L: p2-02-16
+T: Wordsworth, Tintern Abbey
+Q: Which rhetorical term best fits these lines from "Tintern Abbey", as the paper printed them?
+"These beauteous forms,
+Through a long absence, have been to me
+As is a landscape to a blind man's eye..."
+a) Apostrophe
+b) Litotes
+c) Hyperbole
+d) Catachresis
+ANS: b
+EXP: Litotes affirms something by denying its opposite. Wordsworth says the scene has "not" been to him what a landscape is to a blind man, meaning that it has been vividly present in memory. Check: the paper dropped the word "not", and litotes is right only for the line as Wordsworth wrote it, "have not been to me".
+
+N: 29
+U: 3
+L: p2-03-02
+T: Mary Shelley, Frankenstein
+Q: In Mary Shelley's *Frankenstein*, for whose death is the creature NOT responsible?
+a) Clerval
+b) Justine
+c) Elizabeth
+d) Alphonse Frankenstein
+ANS: d
+EXP: The creature strangles Clerval and Elizabeth, and he plants the evidence that gets Justine hanged for William's murder. Victor's father Alphonse dies of grief after Elizabeth is killed, so no act of the creature is aimed at him.
+
+N: 30
+U: 2
+L: p2-02-11
+T: T. S. Eliot, The Waste Land
+Q: Which Shakespeare play is NOT referred to directly in T. S. Eliot's *The Waste Land*?
+a) *Hamlet*
+b) *King Lear*
+c) *Coriolanus*
+d) *The Tempest*
+ANS: b
+EXP: The pub scene closes with Ophelia's "good night, sweet ladies" (*Hamlet*), the last section names a "broken Coriolanus", and "Those are pearls that were his eyes" comes from Ariel's song in *The Tempest*. *King Lear* has no such direct quotation in the poem.
+
+N: 31
+U: 2
+L: p2-02-04
+T: Jonson, Sons of Ben
+Q: Which group is known as the "Sons of Ben"?
+a) Noel Coward, E. G. Craig, William Macready, Matheson Lang
+b) John Dryden, the Earl of Rochester, Samuel Butler
+c) William Cartwright, Richard Corbett, Thomas Randolph
+d) William Holman Hunt, John E. Millais, D. G. Rossetti, William Morris
+ANS: c
+EXP: These were younger writers who gathered round Ben Jonson and followed his clear classical manner; Herrick, Carew and Suckling are usually counted among them too. Option d is the Pre-Raphaelite circle, and the writers in option b belong to the Restoration.
+
+N: 32
+U: 1
+L: p2-01-03
+T: Marlowe, Edward II
+Q: Critics have pointed out a homosexual sensibility in which of Marlowe's plays?
+a) *Edward II*
+b) *The Jew of Malta*
+c) *Doctor Faustus*
+d) *Dido, Queen of Carthage*
+ANS: a
+EXP: The action of *Edward II* turns on the king's passion for his favourite Gaveston, which sets the barons and Queen Isabella against him. *Dido* does open with Jupiter and Ganymede, but its central story is Dido's love for Aeneas.
+
+N: 33
+U: 1
+L: p2-01-10
+T: Pinter, silence
+Q: Which playwright stressed the importance of silence by saying "When true silence falls we are still left with echo but are nearer nakedness"?
+a) Samuel Beckett
+b) Harold Pinter
+c) Luigi Pirandello
+d) Joe Orton
+ANS: b
+EXP: Pinter said this in a talk printed as "Writing for the Theatre", where he treats speech as a way to cover what is really felt. Beckett is the tempting option because of his silences, but this remark is part of the thinking behind the "Pinter pause".
+
+N: 34
+U: 2
+L: p2-02-16
+T: Metre, syllabic verse
+Q: Complete the definition: what shapes syllabic verse is neither ___ nor ___, but the number of syllables in a line.
+a) number, numbers
+b) sounds, silences
+c) stress, quantity
+d) gists, piths
+ANS: c
+EXP: Metres are named by what they count: accentual verse counts stresses, and classical Greek and Latin verse measures quantity, the length of syllables. Syllabic verse counts syllables only, as in haiku or many poems by Marianne Moore.
+
+N: 35
+U: 2
+L: p2-02-10
+T: Browning, Andrea del Sarto
+Q: In Browning's "Andrea del Sarto", to which painter does Andrea compare himself, and what does he find missing in his own work?
+a) Fra Lippo Lippi; humour
+b) Raphael; soul
+c) Leonardo da Vinci; verisimilitude
+d) Botticelli; liveliness
+ANS: b
+EXP: Andrea, the "faultless painter", sees that an arm in a Raphael is drawn wrongly and could correct it, yet knows that the soul in the picture is beyond him. Fra Lippo Lippi has his own Browning monologue, which makes option a tempting.
+
+N: 36
+U: 2
+L: p2-02-08
+T: Southey, The Curse of Kehama
+Q: In which work does Robert Southey present Indian superstitions in detail as idolatry, to be put down by a civilising Protestant colonialism?
+a) "Thalaba"
+b) "The Curse of Kehama"
+c) "Pitying the wolves"
+d) "Country Horrors!"
+ANS: b
+EXP: *The Curse of Kehama* (1810) is Southey's epic built on Hindu mythology, about a tyrant who wins power over the gods. *Thalaba the Destroyer* (1801) is the trap: it is also an oriental epic, but it has an Islamic, Arabian setting.
+
+N: 37
+U: 3
+L: p2-03-10
+T: Gilman, The Yellow Wallpaper
+Q: A celebrated novella ends with its narrator creeping round a room and over a man who has fainted. Which work is it?
+a) *Yellow Woman* (Leslie Silko)
+b) *The Yellow Wallpaper* (Charlotte P. Gilman)
+c) *Johnny Panic and the Bible of Dreams* (Sylvia Plath)
+d) *Where Are You Going, Where Have You Been?* (Joyce Carol Oates)
+ANS: b
+EXP: The narrator, kept idle by her doctor husband's rest cure, comes to believe that she is the woman behind the wallpaper; John faints and she creeps over him. Silko's "Yellow Woman" is there only for the shared colour in the title.
+
+N: 38
+U: 4
+L: p2-04-07
+T: Jacobs, Incidents in the Life of a Slave Girl
+Q: Harriet Beecher Stowe wanted to use the life story of an African American writer in a work of her own. Under what title was that life later published?
+a) *Uncle Tom's Cabin*
+b) *Incidents in the Life of a Slave Girl*
+c) *Cry, the Beloved Country*
+d) *Narrative of the Life of Frederick Douglass*
+ANS: b
+EXP: Harriet Jacobs did not want her story absorbed into Stowe's book, wrote it herself and published it in 1861 under the name Linda Brent. Douglass's *Narrative* came out in 1845, before Stowe was famous, so it cannot be the life "later" published.
+
+N: 39
+U: 3
+L: p2-03-01
+T: Johnson, Rasselas
+Q: Samuel Johnson's "Dissertation upon Poetry" is part of which work?
+a) The last section of his preface to Shakespeare
+b) A chapter of his novel *Rasselas*
+c) The epilogue of his *Lives of the Poets*
+d) One of his *Rambler* essays
+ANS: b
+EXP: In chapter 10 of *Rasselas* (1759) the sage Imlac explains the business of the poet, who must "examine, not the individual, but the species" and does not "number the streaks of the tulip". The ideas match the Preface to Shakespeare, which is why option a tempts.
+
+N: 40
+U: 9
+L: p2-09-01
+T: Hawkes, New Accents series
+Q: What was the first title (1977) in Methuen's "New Accents" series?
+a) *Deconstruction: Theory and Practice*
+b) *Formalism and Marxism*
+c) *Structuralism and Semiotics*
+d) *Making a Difference: Feminist Literary Criticism*
+ANS: c
+EXP: *Structuralism and Semiotics* is by Terence Hawkes, who was the general editor of the series. The others followed: *Formalism and Marxism* by Tony Bennett, *Deconstruction* by Christopher Norris, and *Making a Difference*, edited by Gayle Greene and Coppélia Kahn.
+
+N: 41
+U: 8
+L: p2-08-05
+T: Coleridge, Biographia Literaria
+Q: The Preface to *Lyrical Ballads* claims that humble and rustic life was generally chosen as its subject. Which Wordsworth poems of the 1800 collection did Coleridge name as going against this claim?
+a) "Ode on the Intimations of Immortality", "Prelude"
+b) "The Tasks", "Seasons"
+c) "Michael", "Ruth", "The Brothers"
+d) "Elegy Written in a Country Churchyard", "Ode on the Popular Superstitions of the Highlands"
+ANS: c
+EXP: In chapter 17 of *Biographia Literaria* Coleridge says that the people in these poems are not really taken from low or rustic life in the usual sense. The options fall to dates and authors: the Immortality Ode and *Prelude* were not in the 1800 volumes, and b and d are by Cowper, Thomson, Gray and Collins.
+
+N: 42
+U: 3
+L: p2-03-17
+T: Forster, Aspects of the Novel
+Q: Which Modernist novelist, the author of a short book on the novel, remarked "Oh dear, yes, the novel tells a story"?
+a) Virginia Woolf
+b) James Joyce
+c) E. M. Forster
+d) D. H. Lawrence
+ANS: c
+EXP: It is from *Aspects of the Novel* (1927), Forster's Clark Lectures, which also give us flat and round characters and the difference between story and plot. Woolf and Lawrence wrote essays on fiction, not this book.
+
+N: 43
+U: 2
+L: p2-02-05
+T: Milton, Paradise Lost
+Q: Which angel in Book V of *Paradise Lost* protests against Satan's teaching and goes back to God?
+a) Michael
+b) Abdiel
+c) Uriel
+d) Gabriel
+ANS: b
+EXP: Abdiel alone among Satan's followers stands up to him and leaves, "faithful only he" among the faithless. Keep the others apart: Uriel is the angel of the sun whom Satan deceives, Gabriel guards Eden, and Michael shows Adam the future.
+
+N: 44
+U: 2
+L: p2-02-09
+T: Romantic schools
+Q: Which of these is NOT a school linked with the English Romantic period?
+a) The Cockney School
+b) The Fireside School
+c) The Lake School
+d) The Satanic School
+ANS: b
+EXP: The Fireside Poets were American: Longfellow, Bryant, Whittier, Holmes and Lowell. The other three began as insulting labels in England: "Cockney" for Leigh Hunt and Keats, "Lake" for Wordsworth, Coleridge and Southey, and "Satanic" for Byron and Shelley, which was Southey's phrase.
+
+N: 45
+U: 7
+L: p2-07-02
+T: Stuart Hall, new ethnicities
+Q: Who put forward the idea of "new ethnicities" in post-war Britain?
+a) Donald Hall
+b) Stuart Hall
+c) Paul Gilroy
+d) Hanif Kureishi
+ANS: b
+EXP: In his essay "New Ethnicities" (1988) Stuart Hall argues that a single "black" identity must give way to a recognition of many differences among black people. Gilroy is close in field, but his key terms are the Black Atlantic and double consciousness.
+
+N: 46
+U: 3
+L: p2-03-07
+T: Woolf, To the Lighthouse
+Q: At the start of Woolf's *To the Lighthouse* Mrs Ramsay says "Yes, of course, if it's fine tomorrow." Who is among those listening?
+a) Her father
+b) Her nephew
+c) Her son
+d) Her driver
+ANS: c
+EXP: She is speaking to James, her six-year-old son, who longs for the trip and hates his father for saying that the weather will not be fine. James reaches the lighthouse only years later, in the third part.
+
+N: 47
+U: 1
+L: p2-01-05
+T: Shakespeare, tragedies
+Q: Match the phrases with the characters they belong to.
+| a. "motiveless malignity" | i. Macbeth |
+| b. "Reason in madness" | ii. Hamlet |
+| c. "Supp'd full of horrors" | iii. Lear |
+| d. "To be, or not to be" | iv. Iago |
+a) (i) (iii) (ii) (iv)
+b) (iv) (ii) (iii) (i)
+c) (iv) (iii) (i) (ii)
+d) (iii) (i) (ii) (iv)
+ANS: c
+EXP: "Motiveless malignity" is Coleridge's phrase for Iago, and "Reason in madness" is Edgar's comment on Lear. Macbeth says he has supped full with horrors just before news of his wife's death, and the last is Hamlet's soliloquy.
+
+N: 48
+U: 3
+L: p2-03-01
+T: Sterne, Tristram Shandy
+Q: How does the narrator of *Tristram Shandy* present his life and opinions?
+a) In a linear way
+b) In a digressive way
+c) In chronological order
+d) In a rounded way
+ANS: b
+EXP: Tristram wanders off the point so often that his own birth comes only in the third volume, and he calls digressions the sunshine of reading. Linear and chronological are exactly what Sterne makes fun of.
+
+N: 49
+U: 2
+L: p2-02-05
+T: Milton, sonnets
+Q: How does Milton's sonnet "When I consider how my light is spent" end?
+a) "Before me stares a wolfish eye, Behind me creeps a groan or sigh"
+b) "They also serve who only stand and wait"
+c) "And, which is more, you'll be a Man, my son!"
+d) "And bless him for the sake of him that's gone"
+ANS: b
+EXP: The blind poet worries that his talent lies useless, and Patience answers that waiting on God is service too. Option c is the last line of Kipling's "If", and it gives itself away by its modern voice.
+
+N: 50
+U: 3
+L: p2-03-06
+T: Forster, A Passage to India
+Q: An extract from *A Passage to India* (not printed here) gives Adela's vision of the cave while someone is questioning her. Who is the questioner?
+a) Mrs Moore
+b) Mr McBryde
+c) Fielding
+d) Ronny Heaslop
+ANS: b
+EXP: McBryde, the Superintendent of Police, leads the case against Aziz at the trial. As he takes Adela through the events, she sees the Marabar again, cannot place Aziz in the cave, and withdraws the charge. Mrs Moore has already left India and has died at sea by then.

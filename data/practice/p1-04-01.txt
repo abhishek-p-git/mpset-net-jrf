@@ -1,0 +1,160 @@
+# id: pr-p1-04-01
+# title: Practice: Communication: meaning, process and types
+# paper: 1
+# lesson: p1-04-01
+
+N: 1
+U: 4
+T: Grapevine, patterns
+Q: Match the grapevine pattern in List I with its description in List II.
+|! List I | List II |
+| A. Single strand | I. One person passes the news to everybody |
+| B. Gossip | II. News passes from one chosen few to another chosen few |
+| C. Probability | III. Each person passes it to one other, in a line |
+| D. Cluster | IV. News passes to others at random |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: Fix the two easy ones: a strand is a line (A-III) and probability means chance (C-IV). Only option c has both. Option b is tempting because A-III and D-II are right, but it gives chance to gossip, in which one person tells all.
+
+N: 2
+U: 4
+T: Formal communication, direction
+Q: The head of the accounts section of a university writes directly to a junior assistant in the library section about a bill. In which direction does this communication flow?
+a) Diagonal
+b) Downward
+c) Horizontal
+d) Upward
+ANS: a
+EXP: The message crosses from one section to another and from a higher to a lower level, so it is diagonal. Downward is the tempting answer, but it is used within one line of authority, from a superior to that person's own staff.
+
+N: 3
+U: 4
+T: Jakobson, functions of language
+Q: Match the utterance in List I with the function of language in List II.
+|! List I | List II |
+| A. "What does this word mean?" | I. Phatic |
+| B. "Please open your books." | II. Poetic |
+| C. "Hello, are you still there?" | III. Conative |
+| D. A slogan with rhyme and rhythm | IV. Metalingual |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-II, D-I
+c) A-I, B-III, C-IV, D-II
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: A question about a word is language about language (metalingual), a request works on the receiver (conative), and "are you still there?" only tests the contact (phatic). Options b and d share the first two pairs, so C decides.
+
+N: 4
+U: 4
+T: Grice, maxims
+Q: A teacher asks, "Have you finished the assignment?" and the student answers, "The canteen has a new menu." Taken at face value, the answer breaks the maxim of
+a) quality
+b) relation
+c) quantity
+d) manner
+ANS: b
+EXP: The maxim of relation says "be relevant", and the answer has nothing to do with the question. It may be perfectly true, so quality is not broken, and it is quite clear, so manner is not broken either.
+
+N: 5
+U: 4
+T: Seven Cs, two lists
+Q: Which of these belongs to the seven Cs of business writing but not to the seven Cs of Cutlip and Center?
+a) Credibility
+b) Clarity
+c) Courtesy
+d) Capability of the audience
+ANS: c
+EXP: Courtesy is a quality of polite business writing. Credibility and capability of the audience are in Cutlip and Center's list only, and clarity is the one item that stands in both lists, which makes it the trap.
+
+N: 6
+U: 4
+T: Communication is irreversible
+Q: Read the assertion and the reason.
+Assertion (A): An apology for a harsh remark cannot remove the remark itself from the exchange.
+Reason (R): Communication is an irreversible process.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: What has been received cannot be taken back; later messages can only be added to it. R states the general rule and A is a case of it, so "A because R" makes sense.
+
+N: 7
+U: 4
+T: Noise, semantic
+Q: Read the two statements.
+Statement I: A noisy ceiling fan in a lecture hall is an example of semantic noise.
+Statement II: A technical term that the listener has never met is an example of semantic noise.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: d
+EXP: Semantic noise comes from the words themselves, so an unknown term is a good example. The fan is physical noise. The word "noisy" in Statement I is the bait: in communication, noise does not have to be a sound.
+
+N: 8
+U: 4
+T: Communication process, applied order
+Q: Put these moments of one exchange in the order of the communication process.
+A. The farmer calls back to say that he will sow on Monday.
+B. An agriculture officer decides that farmers should be told to sow early.
+C. The farmer hears the recorded call on his phone.
+D. The officer puts the advice into simple Hindi.
+E. The farmer works out that "early" means this week.
+a) D, B, C, E, A
+b) B, D, C, E, A
+c) B, C, D, E, A
+d) B, D, E, C, A
+ANS: b
+EXP: Idea (B), encoding (D), reception (C), decoding (E), feedback (A). Option d puts decoding before reception, which is impossible: the farmer cannot work out a message that he has not heard.
+
+N: 9
+U: 4
+T: Upward communication
+Q: Which of these are examples of upward communication in a college?
+A. A clerk's report to the registrar
+B. A suggestion box for the staff
+C. A circular from the principal
+D. A lecturer's request for leave
+E. A notice of working hours put up by the office
+a) A, B and D only
+b) A, C and E only
+c) B, C and D only
+d) A, B, D and E only
+ANS: a
+EXP: Upward means from a lower to a higher level: reports, suggestions and requests. Circulars and notices come down, so every option with C or E is out.
+
+N: 10
+U: 4
+T: Denotation and connotation
+Q: In one country a white dress makes people think of a wedding, in another it makes them think of mourning. This difference belongs to the
+a) denotation of "white"
+b) phatic use of colour
+c) channel of communication
+d) connotation of "white"
+ANS: d
+EXP: The colour named is the same in both places, so the denotation does not change. What changes is the feeling and association that a culture adds, which is connotation.
+
+N: 11
+U: 4
+T: Watzlawick, one cannot not communicate
+Q: During a discussion a student says nothing, looks out of the window and keeps the book closed. Which statement about communication does this show best?
+a) Communication needs words.
+b) One cannot help communicating.
+c) Communication can be reversed.
+d) Communication begins with feedback.
+ANS: b
+EXP: The silence and the posture tell the teacher something although no word is spoken. This is the point of Watzlawick's sentence "one cannot not communicate"; option a is exactly what the example disproves.
+
+N: 12
+U: 4
+T: Hymes, SPEAKING
+Q: In Dell Hymes's SPEAKING model, the letter E stands for
+a) Encoding
+b) Emotion
+c) Ends
+d) Events
+ANS: c
+EXP: The letters stand for setting, participants, ends, act sequence, key, instrumentalities, norms and genre. Ends are the purposes and results of the talk. "Events" tempts because Hymes does speak of speech events, but they are what the whole model describes, not one letter of it.

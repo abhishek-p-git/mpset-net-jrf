@@ -1,0 +1,851 @@
+# id: net-2014-06-p3
+# title: UGC NET English, June 2014, Paper 3
+# exam: UGC NET
+# cycle: June 2014
+# short: Jun 2014 P3
+# paper: 2
+# held: 29 June 2014
+# sort: 2014.06
+# key: UGC's final key, revised after objections, as given on the source page
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2014-paper-3/
+# complete: no, 63 of 75, questions 51, 52 and 66 to 75 left out because their text could not be read at the source
+
+N: 1
+U: 2
+L: p2-02-02
+T: Wyatt and Surrey
+Q: Sir Thomas Wyatt adapted Petrarch into English. To which literature does Surrey's verse tend to look back, beyond Petrarch?
+a) French verse
+b) Italian verse
+c) Spanish verse
+d) Latin verse
+ANS: x
+EXP: UGC's first key gave d, but the final key dropped the question and gave the mark to everyone. What to remember: Surrey translated Books II and IV of Virgil's *Aeneid* and in doing so brought blank verse into English. Wyatt brought in the sonnet.
+
+N: 2
+U: 1
+L: p2-01-02
+T: Morality plays
+Q: Which statements about the morality plays are correct?
+1. They are dramatised allegories of a man's life.
+2. They show his temptation, his sin, his search for salvation and his meeting with Death.
+3. The hero stands for Mankind, but the other characters are not personifications of virtues, vices and death.
+4. The Vice often plays the hero and looks forward to the Elizabethan villain-hero.
+a) Only 1 and 2 are correct
+b) Only 1 and 3 are correct
+c) Only 1 and 4 are correct
+d) Only 2 and 3 are correct
+ANS: a
+EXP: *Everyman* shows the pattern: its hero meets Death and is left by Fellowship and Goods, who are personified ideas, so 3 is false. Statement 4 is half true, which makes it the trap: the Vice does look forward to villains such as Iago, but he is the tempter and not the hero.
+
+N: 3
+U: 2
+L: p2-02-02
+T: Spenser, The Faerie Queene
+Q: Which option correctly matches the figures in *The Faerie Queene* with the virtue or vice they stand for?
+a) Una: Truth; Guyon: Temperance; Duessa: Deceit; Orgoglio: Pride
+b) Una: Pride; Guyon: Deceit; Duessa: Temperance; Orgoglio: Truth
+c) Una: Deceit; Guyon: Pride; Duessa: Temperance; Orgoglio: Truth
+d) Una: Temperance; Guyon: Truth; Duessa: Pride; Orgoglio: Deceit
+ANS: a
+EXP: The names help. *Una* means "one", since truth is single, and *Duessa* suggests "two", or double-dealing. *Orgoglio* is Italian for pride, and Guyon is the knight of Temperance in Book II.
+
+N: 4
+U: 2
+L: p2-02-06
+T: Pope, Epistle to Dr Arbuthnot
+Q: Which poem contains the lines "Fop at the toilet, flatt'rer at the board, / Now trips a lady, and now struts a lord"?
+a) *Mac Flecknoe*
+b) *The Rape of the Lock*
+c) *Epistle to Dr Arbuthnot*
+d) *Absalom and Achitophel*
+ANS: c
+EXP: The lines belong to the portrait of Sporus, Pope's attack on Lord Hervey, whom he calls an "amphibious thing". The word "toilet" (dressing table) pulls readers towards *The Rape of the Lock*, but that poem has no such satire on a courtier.
+
+N: 5
+U: 1
+L: p2-01-07
+T: Elizabethan and Jacobean plays, chronology
+Q: Which option gives these plays in the right order of time?
+a) *Every Man in His Humour*, *The Shoemaker's Holiday*, *Antonio's Revenge*, *The Changeling*
+b) *The Shoemaker's Holiday*, *Every Man in His Humour*, *The Changeling*, *Antonio's Revenge*
+c) *The Changeling*, *Antonio's Revenge*, *Every Man in His Humour*, *The Shoemaker's Holiday*
+d) *Antonio's Revenge*, *Every Man in His Humour*, *The Changeling*, *The Shoemaker's Holiday*
+ANS: a
+EXP: The plays are by Jonson (1598), Dekker (1599), Marston (about 1600) and Middleton with Rowley (1622). *The Changeling* is later than the rest by twenty years, so it must stand last, and only option a has it there.
+
+N: 6
+U: 1
+L: p2-01-05
+T: Shakespeare, Othello
+Q: Coleridge spoke of Iago's "motiveless malignity". Which of these motives does Iago in fact have?
+I. He is disappointed over a military promotion.
+II. He suspects Othello of sleeping with his wife.
+III. He has been in love with Desdemona.
+IV. He wants to become Othello.
+a) I and II are correct
+b) I and III are correct
+c) I and IV are correct
+d) II and IV are correct
+ANS: a
+EXP: Iago complains in Act I that Cassio has been made lieutenant over him, and he says twice that he suspects Othello with Emilia. In Act II he also says of Desdemona "I do love her too", though he adds that this is mostly to feed his revenge, so III is a weaker claim.
+
+N: 7
+U: 1
+L: p2-01-03
+T: Marlowe, Doctor Faustus
+Q: In the Prologue to *Doctor Faustus*, which of these does the Chorus give as the theme of the play?
+I. "cursed necromancy"
+II. "audacious deeds"
+III. "dalliance of love"
+IV. "self-conceit"
+a) I and II are correct
+b) II and III are correct
+c) I and IV are correct
+d) III and IV are correct
+ANS: c
+EXP: The Chorus first says what the play is *not* about: war, the "dalliance of love" and "proud audacious deeds". It then tells of a scholar swollen with "self-conceit" who turns to "cursed necromancy". All four phrases are in the speech, so you need to notice the "not".
+
+N: 8
+U: 1
+L: p2-01-07
+T: Chapman, Bussy D'Ambois
+Q: Which Jacobean playwright took Marlowe's proud hero as his model, set a play at the French court, and was described by Dryden as giving "a dwarfish thought, dressed up in gigantic words"?
+a) John Fletcher
+b) John Webster
+c) George Chapman
+d) John Marston
+ANS: c
+EXP: The play is *Bussy D'Ambois*, and Dryden's remark is in the dedication of *The Spanish Friar*. Chapman is also the translator of Homer praised in Keats's sonnet. Webster set his great tragedies in Italy, not France.
+
+N: 9
+U: 2
+L: p2-02-05
+T: Milton, Paradise Lost
+Q: In *Paradise Lost*, Book IX, what overcame Adam, so that he ate the fruit "against his better knowledge"?
+a) "female charm"
+b) "exceeding love"
+c) "faithful love"
+d) "taste so divine"
+ANS: a
+EXP: Milton says that Adam was "not deceived, / But fondly overcome with female charm". Eve was tricked by the serpent, while Adam knew what he was doing. "Exceeding love" is Eve's own praise of him, and that makes b tempting.
+
+N: 10
+U: 2
+L: p2-02-04
+T: Donne, The Good-Morrow
+Q: In which poem by Donne is the lover's face reflected in the eyes of the beloved?
+a) "The Good-Morrow"
+b) "The Canonization"
+c) "The Apparition"
+d) "A Valediction: Forbidding Mourning"
+ANS: a
+EXP: The last stanza begins "My face in thine eye, thine in mine appears", and the two faces become two hemispheres of one world. "The Canonization" also speaks of eyes as mirrors, but there the whole world is reflected in them.
+
+N: 11
+U: 1
+L: p2-01-08
+T: Restoration dramatists and their plays
+Q: Match the dramatists with their plays.
+| i. Thomas Otway | 1. *The Provok'd Husband* |
+| ii. William Wycherley | 2. *The Recruiting Officer* |
+| iii. Colley Cibber | 3. *The Country Wife* |
+| iv. George Farquhar | 4. *The Orphan, or the Unhappy Marriage* |
+a) i-4, ii-3, iii-1, iv-2
+b) i-3, ii-2, iii-1, iv-2
+c) i-4, ii-2, iii-3, iv-1
+d) i-3, ii-1, iii-2, iv-4
+ANS: a
+EXP: Wycherley with *The Country Wife* (1675) is the best-known pair, and only option a has it. Otway's *The Orphan* (1680) is a domestic tragedy. Cibber finished *The Provok'd Husband* from a play that Vanbrugh left incomplete.
+
+N: 12
+U: 2
+L: p2-02-09
+T: Keats, Ode to a Nightingale
+Q: "Thou wast not born for death, immortal Bird!" In what sense does Keats call the bird immortal?
+I. Man as an individual is unfairly compared with the bird as a species.
+II. "Bird" here stands for the song of the nightingale.
+III. As a species, man is just as immortal.
+IV. The bird is immortal because its song has given pleasure through the ages.
+a) Only I and III are correct
+b) Only IV is incorrect
+c) Only II and IV are correct
+d) Only I and IV are incorrect
+ANS: c
+EXP: The next lines say that "the voice I hear this passing night" was heard in ancient days by emperor and clown, and by Ruth. So it is the song, and not one living bird, that lasts. I and III are objections raised by critics, not what the poem says.
+
+N: 13
+U: 2
+L: p2-02-08
+T: Coleridge, The Ancient Mariner
+Q: How many parts does Coleridge's *The Rime of the Ancient Mariner* have?
+a) 8 parts
+b) 9 parts
+c) 7 parts
+d) 6 parts
+ANS: c
+EXP: The ballad has seven parts. The albatross is shot at the end of Part I, the Mariner blesses the water snakes at the end of Part IV, and he reaches home in Part VI. The marginal notes in prose were added in 1817.
+
+N: 14
+U: 3
+L: p2-03-02
+T: Scott, women characters
+Q: Walter Scott is known for his wild, witch-like women. Which is the odd one out?
+a) Madge Wildfire
+b) Meg Murdockson
+c) Euphemia Deans
+d) Meg Merrilies
+ANS: c
+EXP: Effie (Euphemia) Deans in *The Heart of Midlothian* is an ordinary young woman accused of killing her baby. Madge Wildfire and her mother Meg Murdockson are in the same novel, and Meg Merrilies is the gypsy of *Guy Mannering*.
+
+N: 15
+U: 4
+L: p2-04-03
+T: Newton, in Addison and Pope
+Q: Addison called him "the miracle of the present age" and Pope wrote an epitaph for him. Who was he?
+a) John Locke
+b) Isaac Newton
+c) Ashley Cooper
+d) Christopher Wren
+ANS: b
+EXP: Pope's couplet is the one to know: "Nature and Nature's laws lay hid in night: / God said, Let Newton be! and all was light." Locke was also admired by Addison, which makes him the likely wrong guess.
+
+N: 16
+U: 1
+L: p2-01-08
+T: Goldsmith, She Stoops to Conquer
+Q: This play was first acted in 1773. Its author asked a friend whether it had made him laugh and, hearing "Exceedingly", said that this was all he wanted. The plot uses a mishap from his schooldays, when he was sent to a squire's house in place of an inn. Which play is it?
+a) Sheridan's *The Rivals*
+b) Sheridan's *The School for Scandal*
+c) Goldsmith's *She Stoops to Conquer*
+d) Goldsmith's *The Good-Natured Man*
+ANS: c
+EXP: The subtitle is *The Mistakes of a Night*: young Marlow takes Mr Hardcastle's house for an inn. The date helps too, since *The Good-Natured Man* is from 1768, *The Rivals* from 1775 and *The School for Scandal* from 1777.
+
+N: 17
+U: 8
+L: p2-08-04
+T: Johnson, Preface to Shakespeare
+Q: What does Johnson think about Shakespeare and the three unities?
+I. Shakespeare should have followed the unities.
+II. He kept the unity of action well enough.
+III. His plays suffered because he ignored the unities.
+IV. The unities of time and place come from false assumptions.
+a) I and II are correct
+b) II and IV are correct
+c) III and IV are correct
+d) I and III are correct
+ANS: b
+EXP: In the *Preface* (1765) Johnson says that Shakespeare's plots have a beginning, a middle and an end, which is the unity of action. He then rejects time and place, because spectators always know that they are in a theatre. I and III state the French classical view that he is answering.
+
+N: 18
+U: 4
+L: p2-04-03
+T: Steele, The Tatler
+Q: *The Tatler* came out three times a week. On which days?
+a) Tuesdays, Thursdays and Saturdays
+b) Sundays, Tuesdays and Thursdays
+c) Mondays, Wednesdays and Fridays
+d) Wednesdays, Thursdays and Fridays
+ANS: a
+EXP: Steele chose the days when the post left London for the country. *The Tatler* ran from April 1709 to January 1711 under the name of Isaac Bickerstaff. *The Spectator*, which followed in March 1711, came out every day except Sunday.
+
+N: 19
+U: 4
+L: p2-04-04
+T: Hazlitt, The Indian Jugglers
+Q: Which work contains the passage that begins "No man is truly great, who is great only in his lifetime"?
+a) "Of Studies" by Francis Bacon
+b) "The Indian Jugglers" by William Hazlitt
+c) *Preface to Shakespeare* by Samuel Johnson
+d) *An Essay of Dramatic Poesy* by John Dryden
+ANS: b
+EXP: In this essay from *Table-Talk* (1821-22) Hazlitt watches a juggler and asks how mechanical skill differs from true greatness, whose test is "the page of history". Johnson also says that time is the test of a writer, so c is the trap.
+
+N: 20
+U: 2
+L: p2-02-07
+T: Blake, The Human Abstract
+Q: In Blake's "The Human Abstract", which image stands for the broken world of Experience?
+a) Caterpillar
+b) Fly
+c) Raven
+d) Fruit of Deceit
+ANS: d
+EXP: Cruelty plants a tree that feeds on fear, grows a shade of Mystery and at last "bears the fruit of Deceit, / Ruddy and sweet to eat". The fruit recalls Eden. The caterpillar, the fly and the raven are also in the poem, but they only feed on the tree or nest in it.
+
+N: 21
+U: 3
+L: p2-03-08
+T: Greene, fiction and public life
+Q: Consider the assertion and the reason.
+Assertion (A): Graham Greene says that in Charlotte Brontë's day public interest was more separate from private life, while today it "obtrudes through the cracks" of our stories.
+Reason (R): The 1930s were so full of economic and political crises that writers could not stay untouched by them.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: Greene is explaining why his novels of the thirties cannot keep politics out, and R gives the cause: the slump, the rise of Hitler and the fear of war. Since R answers "why does public life break in?", it explains A, and b is ruled out.
+
+N: 22
+U: 4
+L: p2-04-06
+T: Prose of the 1930s
+Q: Match the titles with their authors.
+| i. *Psychology and Art Today* | 1. John Strachey |
+| ii. *Revolution in Writing* | 2. W. H. Auden |
+| iii. *The Coming Struggle for Power* | 3. C. Day Lewis |
+| iv. *Arrow in the Blue* | 4. Arthur Koestler |
+a) i-3, ii-1, iii-2, iv-4
+b) i-4, ii-2, iii-3, iv-1
+c) i-2, ii-3, iii-1, iv-4
+d) i-1, ii-2, iii-4, iv-3
+ANS: c
+EXP: John Strachey, the Marxist writer, is the author of *The Coming Struggle for Power* (1932), and that pair is only in c. *Arrow in the Blue* (1952) is the first volume of Koestler's autobiography. Do not confuse him with Lytton Strachey.
+
+N: 23
+U: 3
+L: p2-03-05
+T: Meredith, The Ordeal of Richard Feverel
+Q: George Meredith's first novel was kept out of Mudie's Circulating Library because it was thought immoral. Which novel was it?
+a) *The Egoist*
+b) *Evan Harrington*
+c) *Diana of the Crossways*
+d) *The Ordeal of Richard Feverel*
+ANS: x
+EXP: UGC's first key gave d, but the final key dropped the question and gave the mark to everyone. *The Ordeal of Richard Feverel* (1859) is the novel that Mudie's library would not stock. Meredith had already published two longer tales in prose, such as *The Shaving of Shagpat*, so "first novel" can be argued over.
+
+N: 24
+U: 2
+L: p2-02-10
+T: Tennyson, opening lines
+Q: Match Tennyson's poems with their opening lines.
+| i. "Tithonus" | 1. "'Courage!' he said, and pointed toward the land" |
+| ii. "The Lotos-Eaters" | 2. "The woods decay, the woods decay and fall" |
+| iii. "Ulysses" | 3. "On either side the river lie" |
+| iv. "The Lady of Shalott" | 4. "It little profits that an idle king" |
+a) i-2, ii-1, iii-4, iv-3
+b) i-3, ii-2, iii-1, iv-4
+c) i-4, ii-3, iii-2, iv-1
+d) i-2, ii-4, iii-3, iv-1
+ANS: a
+EXP: The "idle king" is Ulysses, home in Ithaca and bored, and only a has that pair. In line 1 of the list "he" is also Ulysses, speaking to his tired sailors before they reach the land of the lotos, and that is the trap.
+
+N: 25
+U: 2
+L: p2-02-10
+T: Barrett Browning, Sonnets from the Portuguese
+Q: Why did Elizabeth Barrett Browning call her love sonnets *Sonnets from the Portuguese*?
+a) She wrote all of them in Portugal
+b) They were translated from Portuguese
+c) She presented them as if they were translations from Portuguese
+d) They are spoken by a Portuguese person
+ANS: c
+EXP: The 44 sonnets are about her love for Robert Browning, and the title hides how personal they are. "My little Portuguese" was also his pet name for her, from her poem "Catarina to Camoens". They were printed in 1850.
+
+N: 26
+U: 2
+L: p2-02-11
+T: Yeats, Sailing to Byzantium
+Q: What is Yeats's "Sailing to Byzantium" about?
+a) Irish culture
+b) The art and culture of Byzantium in general
+c) Irish revolutionaries
+d) Bringing back to life the art and culture that existed in Byzantium
+ANS: d
+EXP: The old speaker leaves "no country for old men" and wants to be made into a golden bird, a lasting work of art like those of Byzantium. So the poem is a wish to renew what that city stood for, and not a description of it, which rules out b.
+
+N: 27
+U: 2
+L: p2-02-10
+T: D. G. Rossetti, The Blessed Damozel
+Q: Fill in the numbers in Rossetti's "The Blessed Damozel": "She had ______ lilies in her hand, / And the stars in her hair were ______."
+a) 7 and 3
+b) 3 and 7
+c) 6 and 4
+d) 4 and 6
+ANS: b
+EXP: The line reads "three lilies" and the stars "were seven". Both are holy numbers, three for the Trinity and seven for the Virgin's joys or sorrows, and "seven" rhymes with "Heaven" at the start of the stanza. That rhyme tells you which number comes last.
+
+N: 28
+U: 3
+L: p2-03-04
+T: Victorian novels, chronology
+Q: Which option gives these novels in the right order of time?
+a) *Adam Bede*, *Wuthering Heights*, *North and South*, *Villette*
+b) *Wuthering Heights*, *Villette*, *North and South*, *Adam Bede*
+c) *Villette*, *North and South*, *Wuthering Heights*, *Adam Bede*
+d) *North and South*, *Wuthering Heights*, *Adam Bede*, *Villette*
+ANS: b
+EXP: The dates are 1847, 1853, 1854-55 and 1859. Use the ends: *Wuthering Heights* came out in the same year as *Jane Eyre*, and *Adam Bede* in the same year as Darwin's *Origin of Species*. Only b starts and finishes with them.
+
+N: 29
+U: 3
+L: p2-03-06
+T: Conrad, Nostromo
+Q: Which novel by Joseph Conrad is set in Costaguana and has Decoud and the Goulds among its characters?
+a) *Victory*
+b) *Under Western Eyes*
+c) *Nostromo*
+d) *The Nigger of the 'Narcissus'*
+ANS: c
+EXP: *Nostromo* (1904) is about a silver mine run by Charles Gould in an invented South American republic. *Under Western Eyes* deals with Russian revolutionaries, and *Victory* is set in the Malay Archipelago.
+
+N: 30
+U: 1
+L: p2-01-09
+T: Modern plays and their authors
+Q: Match the plays with their authors.
+| i. *Heartbreak House* | 1. John Galsworthy |
+| ii. *Loyalties* | 2. Bertolt Brecht |
+| iii. *In the Jungle of Cities* | 3. T. S. Eliot |
+| iv. *The Family Reunion* | 4. George Bernard Shaw |
+a) i-3, ii-4, iii-2, iv-1
+b) i-1, ii-2, iii-3, iv-4
+c) i-2, ii-1, iii-4, iv-3
+d) i-4, ii-1, iii-2, iv-3
+ANS: d
+EXP: Shaw's *Heartbreak House* (1919) pairs with 4 only in d. *The Family Reunion* (1939) is Eliot's verse play that uses the Furies of Aeschylus, and *Loyalties* (1922) is Galsworthy's play about a Jewish man in English high society.
+
+N: 31
+U: 3
+L: p2-03-07
+T: Fry, Post-Impressionist exhibition
+Q: Which painters were shown in the exhibition that Roger Fry organised in November 1910?
+a) Duncan Grant, Vanessa Bell, Clive Bell
+b) Cézanne, Van Gogh, Gauguin
+c) Matisse, Picasso, Braque
+d) Cézanne, Van Gogh, Matisse
+ANS: b
+EXP: The show was "Manet and the Post-Impressionists" in London, and it was built round Cézanne, Van Gogh and Gauguin. Works by Matisse were there too, so d is not false, but b names the main three. Woolf's remark that human character changed "on or about December 1910" is often linked with this show.
+
+N: 32
+U: 1
+L: p2-01-01
+T: Euripides, Hippolytus
+Q: Why did Phaedra, the wife of Theseus, hang herself?
+a) Theseus hated her
+b) Her stepson Hippolytus rejected her love
+c) Hippolytus wanted to marry her
+d) She was lonely and depressed
+ANS: b
+EXP: In Euripides' *Hippolytus* Phaedra is made to love her stepson by Aphrodite; when he turns away in disgust she dies and leaves a letter accusing him. Seneca and Racine (*Phèdre*) retell the story. Option c reverses it, since Hippolytus avoids all women.
+
+N: 33
+U: 2
+L: p2-02-12
+T: Heaney
+Q: In whose poetry does rural Ulster appear prominently?
+a) Tony Harrison
+b) Ted Hughes
+c) Seamus Heaney
+d) Louis MacNeice
+ANS: c
+EXP: Heaney grew up on a farm in County Derry and wrote about its bogs, wells and potato fields. MacNeice was also born in Ulster, in Belfast, but his poems are mostly about the city and modern life. Harrison is from Leeds and Hughes from Yorkshire.
+
+N: 34
+U: 3
+L: p2-03-15
+T: French novelists and their works
+Q: Match the French novelists with their works.
+| i. Alexandre Dumas | 1. *Remembrance of Things Past* |
+| ii. Honoré de Balzac | 2. *Madame Bovary* |
+| iii. Gustave Flaubert | 3. *The Human Comedy* |
+| iv. Marcel Proust | 4. *The Count of Monte Cristo* |
+a) i-4, ii-3, iii-2, iv-1
+b) i-1, ii-2, iii-3, iv-4
+c) i-2, ii-1, iii-4, iv-3
+d) i-3, ii-4, iii-1, iv-2
+ANS: a
+EXP: Flaubert with *Madame Bovary* (1857) is the surest pair, and only a has it. *The Human Comedy* is the common title of Balzac's long series of linked novels, and *Remembrance of Things Past* is the older English title of Proust's *In Search of Lost Time*.
+
+N: 35
+U: 3
+L: p2-03-15
+T: Tolstoy, Anna Karenina
+Q: Which statements fit Anna Karenina best?
+1. She has a passionate spirit and is determined to live on her own terms.
+2. She accepts the exile that is forced on her.
+3. She is a victim of the Russian patriarchal system.
+4. She is deeply devoted to her family and children.
+a) 1 and 2
+b) 2 and 3
+c) 1 and 3
+d) 1, 3 and 4
+ANS: d
+EXP: Anna breaks with society for Vronsky, is cut off from her son and never accepts being shut out, so 2 is false and a and b go. The key counts her love for her son Seryozha as statement 4. Check: she leaves her family and feels little for her baby daughter, so many readers would choose c.
+
+N: 36
+U: 3
+L: p2-03-15
+T: European novelists and their works
+Q: Match the authors with their novels.
+| i. Vladimir Nabokov | 1. *Germinal* |
+| ii. Italo Calvino | 2. *Foucault's Pendulum* |
+| iii. Umberto Eco | 3. *If on a Winter's Night a Traveller* |
+| iv. Émile Zola | 4. *Lolita* |
+a) i-3, ii-1, iii-4, iv-2
+b) i-4, ii-3, iii-2, iv-1
+c) i-1, ii-2, iii-3, iv-4
+d) i-2, ii-4, iii-1, iv-3
+ANS: b
+EXP: *Lolita* (1955) is Nabokov's, and that pair is only in b. *Germinal* (1885), about a miners' strike, is Zola's. *Foucault's Pendulum* is Eco's novel and refers to the physicist Léon Foucault, not to Michel.
+
+N: 37
+U: 1
+L: p2-01-01
+T: Aristophanes, Clouds
+Q: Which play by Aristophanes attacks the "modern" education and morals taught by the Sophists?
+a) *Clouds*
+b) *Wasps*
+c) *Acharnians*
+d) *Knights*
+ANS: a
+EXP: In *Clouds* a debtor sends his son to the "Thinkery", where Socrates, unfairly shown as a Sophist, teaches how to make the worse argument win. *Wasps* is about jury service, *Acharnians* about peace and *Knights* about the politician Cleon.
+
+N: 38
+U: 3
+L: p2-03-07
+T: Woolf, To the Lighthouse
+Q: In which novel by Virginia Woolf is one of the characters a painter at work?
+a) *The Voyage Out*
+b) *The Waves*
+c) *Jacob's Room*
+d) *To the Lighthouse*
+ANS: d
+EXP: Lily Briscoe begins her picture of Mrs Ramsay in the first part and finishes it ten years later in the last sentences of the book: "I have had my vision." Her work on the canvas mirrors Woolf's work on the novel.
+
+N: 39
+U: 4
+L: p2-04-01
+T: Fifteenth-century prose
+Q: What did the religious controversies of fifteenth-century England help to promote?
+a) English prose
+b) The British Empire
+c) Naval power
+d) The missionary movement
+ANS: a
+EXP: The quarrel between the Church and the Lollards, who followed Wyclif, was carried on in English so that ordinary people could read it. Reginald Pecock even answered the Lollards in English prose. Empire, navy and missions all belong to later centuries.
+
+N: 40
+U: 3
+L: p2-03-09
+T: McEwan
+Q: Fill in the blank: in his fiction Ian McEwan often suggests the ______ of love.
+a) fragility
+b) madness
+c) completeness
+d) security
+ANS: a
+EXP: In McEwan one sudden event often breaks a loving bond, as in *The Child in Time*, *Enduring Love*, *Atonement* and *On Chesil Beach*. "Madness" is the tempting option because *Enduring Love* has an obsessed stalker, but that fits one book and not the whole work.
+
+N: 41
+U: 1
+L: p2-01-10
+T: Post-war British plays
+Q: Match the playwrights with their plays.
+| i. Arnold Wesker | 1. *Jumpers* |
+| ii. Harold Pinter | 2. *What the Butler Saw* |
+| iii. Joe Orton | 3. *The Room* |
+| iv. Tom Stoppard | 4. *Roots* |
+a) i-3, ii-2, iii-4, iv-1
+b) i-1, ii-2, iii-4, iv-3
+c) i-4, ii-3, iii-2, iv-1
+d) i-4, ii-3, iii-1, iv-2
+ANS: c
+EXP: *Roots* (1959) is the middle play of Wesker's trilogy and *The Room* (1957) is Pinter's first play, which leaves c and d. *What the Butler Saw* is Orton's last farce, and *Jumpers* (1972) is Stoppard's comedy about a philosopher and acrobats, so c is right.
+
+N: 42
+U: 5
+L: p2-05-07
+T: East Midland dialect
+Q: From what did Modern English develop?
+a) The South Midland dialect
+b) The East Midland dialect
+c) The French language
+d) The Northumbrian dialect
+ANS: b
+EXP: The East Midlands were rich and well peopled, took in Cambridge and sent many settlers to London, so the London English of Chaucer and Caxton grew close to this dialect. French gave English many words but not its base. Northumbrian was important much earlier, in the age of Bede.
+
+N: 43
+U: 5
+L: p2-05-07
+T: French loan words
+Q: Where do most English words for cooking come from?
+a) Exotic cooking
+b) French cooking
+c) Native sources
+d) Arabic cooking
+ANS: b
+EXP: After the Norman Conquest the upper class spoke French, so we have *boil*, *fry*, *roast*, *sauce*, *beef* and *pork*. The living animals kept their English names, *cow* and *pig*, because English speakers looked after them.
+
+N: 44
+U: 5
+L: p2-05-10
+T: Blended learning
+Q: What is "blended learning"?
+a) Learning in which the learner's mother tongue and the target language are mixed
+b) Learning that takes place through the mother tongue
+c) Learning that combines a variety of modes of instruction
+d) Language learning guided by humanistic approaches
+ANS: c
+EXP: The usual blend is classroom teaching with online or computer-based work. Option a is the trap: mixing two languages is code-switching or translanguaging, and it has nothing to do with this term.
+
+N: 45
+U: 5
+L: p2-05-08
+T: The good language learner
+Q: Taking risks is one of the marks of a good ______.
+a) language learner
+b) language teacher
+c) teacher of grammar rules
+d) printer of books and authors
+ANS: a
+EXP: Studies of the good language learner, such as Joan Rubin's in 1975, found that successful learners guess willingly and are not afraid of making mistakes. This also fits Krashen's affective filter: less fear lets in more language.
+
+N: 46
+U: 5
+L: p2-05-09
+T: Suggestopedia
+Q: What is the teaching method of Dr Georgi Lozanov, based on "joy and easiness", called?
+a) Suggestopedia
+b) Total Physical Response
+c) The Direct Method
+d) The audio-lingual method
+ANS: a
+EXP: Lozanov, a Bulgarian psychotherapist, used soft chairs, music and a relaxed mood to remove the learner's mental barriers. Total Physical Response is James Asher's method of learning through commands and movement.
+
+N: 47
+U: 1
+L: p2-01-10
+T: Camus, The Myth of Sisyphus
+Q: What does Camus convey in "The Myth of Sisyphus"?
+1. The concept of Naturalism
+2. The absurdity of human existence
+3. The futility of all human endeavour
+4. The concept of Existentialism
+a) 1, 2 and 3
+b) 2, 3 and 4
+c) 1, 2 and 4
+d) 1, 3 and 4
+ANS: b
+EXP: Sisyphus pushes his rock up the hill for ever, a picture of a life without final purpose, yet Camus ends by saying that we must imagine him happy. Naturalism is a movement of Zola's time, and removing it leaves only b. Camus himself refused the label "existentialist", though he is usually studied with that group.
+
+N: 48
+U: 3
+L: p2-03-06
+T: James, The Portrait of a Lady
+Q: In *The Portrait of a Lady*, why does Gilbert Osmond marry Isabel Archer?
+1. He wanted her property.
+2. He loved her.
+3. He disliked her moral ideas but hoped to win her over.
+4. He saw that her moral ideas were deep-rooted.
+a) 1 and 2 only
+b) 1, 2 and 3 only
+c) 3 and 4 only
+d) 1 only
+ANS: x
+EXP: UGC dropped this question. The plain facts of the novel are that Madame Merle brings the two together because Isabel has inherited a fortune, and that Osmond soon finds she has "too many ideas". How far he also cared for her is open to argument, so no option is safe.
+
+N: 49
+U: 3
+L: p2-03-13
+T: Ananthamurthy, Samskara
+Q: Which two statements about U. R. Ananthamurthy's *Samskara* are correct?
+1. The novel is written in English.
+2. It is concerned with the progressive ideas of its time.
+3. It is set in Malgudi.
+4. It satirises the representatives of a decaying Brahmin society.
+5. It is a regional novel.
+6. Praneshacharya does not atone for his sin.
+a) 4 and 5
+b) 1 and 4
+c) 5 and 6
+d) 3 and 2
+ANS: a
+EXP: The novel (1965) is in Kannada, which removes b, and A. K. Ramanujan translated it into English. It is set in a Brahmin village in Karnataka where nobody will cremate the rebel Naranappa. Malgudi is R. K. Narayan's town, so d goes too.
+
+N: 50
+U: 1
+L: p2-01-11
+T: Miller, Death of a Salesman
+Q: In *Death of a Salesman*, to which mythical figures does Willy compare his sons Biff and Happy?
+a) Venus and Adonis
+b) Adonis and Hercules
+c) Jupiter and Hercules
+d) Venus and Hercules
+ANS: b
+EXP: Willy tells the boys that they are built like "Adonises" and later remembers Biff on the football field as a young god like Hercules. It shows his belief that good looks and being liked bring success. Venus is a goddess, so a and d do not suit two sons.
+
+P: (Passage summarised in our own words.) The poem is Adrienne Rich's "A Valediction Forbidding Mourning". It has the same title as Donne's poem, in which a man who must travel tells his lover calmly that their souls will stay joined. Here a woman is the one who leaves. In short, broken statements she sets her own strong wants against the other person's cold silence. She says that grammar itself turned on her and that she wrote under pressure. She speaks of wounds that heal slowly, of repetition that feels like death, and of language as a mere dialect of metaphor. When she talks of a trip she means going away for good. She ends by wanting to do a very common thing in her own way.
+
+N: 53
+U: 2
+L: p2-02-13
+T: Rich, A Valediction Forbidding Mourning
+Q: What does Rich suggest by saying that "the grammar turned and attacked" her?
+a) Language has been used to hurt her
+b) Her lover has beaten her
+c) The person she is leaving is not the source of the pain; something else is
+d) The pain that she herself has caused through language
+ANS: a/d
+EXP: Grammar stands for language as a whole, whose rules were made by others and now work against her. The final key also accepts d, because the grammar that turns on her may be her own writing. Option b is too literal: the attack comes from words, not from a hand.
+
+N: 54
+U: 2
+L: p2-02-13
+T: Rich, A Valediction Forbidding Mourning
+Q: How does Rich's poem compare with Donne's poem of the same title?
+a) Rich is recreating Donne's poem
+b) Rich is praising Donne's poem
+c) Rich's poem is a fierce attack on Donne's poem
+d) Rich is defining Donne's idea of love
+ANS: a
+EXP: She takes his title and his situation, a parting, and writes them again from a woman's side, which is what Rich elsewhere calls "re-vision". The poem never names or mocks Donne, so "fierce attack" in c goes too far.
+
+N: 55
+U: 2
+L: p2-02-13
+T: Rich, A Valediction Forbidding Mourning
+Q: Which statement about the theme of the poem is FALSE?
+a) It is about how hard it is really to say goodbye
+b) It is about lacking the strength to leave although one may want to
+c) It is about the pain suffered in a relationship
+d) It is a classical love poem like Donne's, in which the speaker dominates the person addressed
+ANS: d
+EXP: The broken sentences and the failing language are far from Donne's smooth argument, and the speaker controls nobody. Read the instruction with care, since the question wants the false statement. Option b may look wrong too, but d contradicts the whole poem.
+
+P: end
+
+N: 56
+U: 1
+L: p2-01-12
+T: Karnad, Hayavadana
+Q: Why does Girish Karnad base his play *Hayavadana* on Thomas Mann's *The Transposed Heads*?
+a) It is a mock-heroic transcription of the original Sanskrit tales
+b) It is concerned with materialism
+c) It deals with domestic strife
+d) It deals with ancient times
+ANS: a
+EXP: The story of the two exchanged heads comes from the *Kathasaritsagara*, where it is a simple riddle: the head decides who the husband is. Mann's novella retells it with irony and asks whether head or body makes the person, and that question is what Karnad wanted.
+
+N: 57
+U: 2
+L: p2-02-14
+T: Ramanujan, collections
+Q: Which option puts the four sections of A. K. Ramanujan's collected poems in the order of their dates?
+a) *The Striders*, *Relations*, *Second Sight*, *The Black Hen*
+b) *Relations*, *The Striders*, *The Black Hen*, *Second Sight*
+c) *Second Sight*, *Relations*, *The Black Hen*, *The Striders*
+d) *The Black Hen*, *Second Sight*, *The Striders*, *Relations*
+ANS: a
+EXP: The dates are 1966, 1971, 1986 and 1995. *The Striders* was his first book, and *The Black Hen* was added to *The Collected Poems* after his death in 1993, so it has to come last. Only a fits both ends.
+
+N: 58
+U: 3
+L: p2-03-15
+T: Atwood, The Edible Woman
+Q: Which novel by Margaret Atwood shows the "cannibalistic" nature of human relationships?
+a) *Surfacing*
+b) *Lady Oracle*
+c) *Life Before Man*
+d) *The Edible Woman*
+ANS: d
+EXP: In this first novel (1969) Marian feels that her fiancé is consuming her and finds that she cannot eat. At the end she bakes a cake in the shape of a woman and offers it to him in place of herself. The title carries the clue.
+
+N: 59
+U: 3
+L: p2-03-13
+T: Ghosh, characters
+Q: Match the characters with the novels of Amitav Ghosh.
+| i. Fokir | 1. *The Glass Palace* |
+| ii. Tridib | 2. *The Hungry Tide* |
+| iii. Rajkumar | 3. *The Calcutta Chromosome* |
+| iv. Murugan | 4. *The Shadow Lines* |
+a) i-2, ii-4, iii-1, iv-3
+b) i-2, ii-4, iii-3, iv-1
+c) i-1, ii-3, iii-1, iv-4
+d) i-3, ii-2, iii-4, iv-1
+ANS: a
+EXP: Fokir is the fisherman of the Sundarbans and Tridib the storytelling uncle killed in the Dhaka riot, which leaves a and b. Murugan is obsessed with Ronald Ross and malaria in *The Calcutta Chromosome*, and Rajkumar makes his fortune in Burmese teak, so a is right.
+
+N: 60
+U: 1
+L: p2-01-12
+T: Sircar
+Q: Which of these plays is NOT by Badal Sircar?
+a) *Bhoma*
+b) *Evam Indrajit*
+c) *That Other History*
+d) *Agra Bazar*
+ANS: d
+EXP: *Agra Bazar* (1954) is by Habib Tanvir and is built round the poems of Nazir Akbarabadi. Sircar is the Bengali founder of the Third Theatre, which plays without a stage in open spaces; *Evam Indrajit* is his best-known play.
+
+N: 61
+U: 3
+L: p2-03-13
+T: Deshpande, That Long Silence
+Q: Who is the central character of Shashi Deshpande's *That Long Silence*?
+a) Mohan
+b) Jaya
+c) Rati
+d) Kamat
+ANS: b
+EXP: Jaya, a housewife and failed writer, looks back on seventeen years of marriage while she hides in a Bombay flat with her husband Mohan, who is accused of corruption. Kamat is the neighbour who once encouraged her writing. The novel (1988) won the Sahitya Akademi Award.
+
+N: 62
+U: 1
+L: p2-01-12
+T: Walcott, Dream on Monkey Mountain
+Q: In Derek Walcott's *Dream on Monkey Mountain*, how does Makak come to see freedom for his people?
+a) Through money
+b) Through violence
+c) Through black power
+d) Through a decolonisation of the mind
+ANS: d
+EXP: Makak, a poor charcoal burner, dreams that he is an African king, and in the dream he beheads the white goddess who gave him the vision. He wakes free of both the white ideal and the African fantasy. That is a change in the mind, so the violence and black power inside the dream are only a stage.
+
+N: 63
+U: 9
+L: p2-09-02
+T: Barthes, The Death of the Author
+Q: Consider the assertion and the reason.
+Assertion (A): "To give a text an author is to impose a limit on that text, to furnish it with a final signified, to close the writing."
+Reason (R): A text is made of many meanings drawn from many sources, and this multiplicity comes together in the reader.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: b
+EXP: Both statements come from Barthes's "The Death of the Author", so c and d are out. The final key treats them as two separate points, one on the author and one on the reader. Check: UGC's first key gave a, and that reading is also strong, since a text is limited by an author exactly because its meanings are many.
+
+N: 64
+U: 9
+L: p2-09-08
+T: Spivak, the subaltern
+Q: Consider the assertion and the reason.
+Assertion (A): Spivak sees colonialism as marked by what Foucault called "epistemic violence", the forcing of one set of beliefs over another.
+Reason (R): Spivak suggests that taking part in politics, for example by gaining citizenship and becoming a voter, will help move the subaltern on "the long road to hegemony".
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: b
+EXP: Both are ideas of Spivak's, but they deal with different things: A is about the damage done to knowledge under colonial rule, and R about what may help the subaltern now. R does not tell us why there was epistemic violence, so it cannot explain A.
+
+N: 65
+U: 3
+L: p2-03-14
+T: African writers and their works
+Q: Match the authors with their works.
+| i. Buchi Emecheta | 1. *Burger's Daughter* |
+| ii. Ama Ata Aidoo | 2. *The Joys of Motherhood* |
+| iii. Nadine Gordimer | 3. *Devil on the Cross* |
+| iv. Ngũgĩ wa Thiong'o | 4. *Our Sister Killjoy* |
+a) i-1, ii-2, iii-3, iv-4
+b) i-2, ii-4, iii-1, iv-3
+c) i-3, ii-1, iii-4, iv-2
+d) i-4, ii-3, iii-2, iv-1
+ANS: b
+EXP: Ngũgĩ's *Devil on the Cross* was written first in Gĩkũyũ, on prison toilet paper, and only b gives him that title. *Burger's Daughter* (1979) is Gordimer's novel of white opposition to apartheid, and Emecheta's title is bitterly ironic.

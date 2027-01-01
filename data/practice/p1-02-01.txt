@@ -1,0 +1,162 @@
+# id: pr-p1-02-01
+# title: Practice: What research is, its types and paradigms
+# paper: 1
+# lesson: p1-02-01
+
+N: 1
+U: 2
+T: Action and applied research
+Q: A hostel warden tries a new complaint register for a month, notes how quickly repairs are done, and then changes the register. Which feature marks this as action research and not as applied research?
+a) Numbers are recorded during the study
+b) The person who studies the problem also acts on it in the same setting
+c) The warden follows no plan
+d) The aim is a rule that will hold for all hostels
+ANS: b
+EXP: In action research the practitioner is the researcher and the result is used on the spot. Numbers can appear in any type of research, so a does not separate the two. Option d describes applied research, which looks for an answer of general use.
+
+N: 2
+U: 2
+T: Paradigms and their aims
+Q: Match the paradigm in List I with its aim in List II.
+|! List I | List II |
+| A. Positivism | I. To understand the meanings people give to their actions |
+| B. Interpretivism | II. To use whatever method answers the question |
+| C. Critical theory | III. To explain and predict through general laws |
+| D. Pragmatism | IV. To expose unequal power and help to change it |
+a) A-III, B-I, C-II, D-IV
+b) A-I, B-III, C-IV, D-II
+c) A-IV, B-I, C-III, D-II
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Fix critical theory with power and change (C-IV) first: a and c fail on it. Then positivism goes with laws and prediction (A-III), which removes b. Option a tempts because its first two pairs are right, but it swaps critical theory and pragmatism.
+
+N: 3
+U: 2
+T: Deductive approach, order
+Q: Arrange these stages in the order of the deductive approach.
+A. Collecting data that can test the statement
+B. Starting from an existing theory
+C. Keeping, changing or rejecting the statement
+D. Drawing a testable statement from the theory
+a) B, D, A, C
+b) A, D, C, B
+c) D, B, A, C
+d) B, A, D, C
+ANS: a
+EXP: Deduction descends from theory (B) to hypothesis (D) to data (A) to a decision (C). Option b climbs up from data to theory, which is induction. Option d collects data before there is a hypothesis to test.
+
+N: 4
+U: 2
+T: Post-positivism
+Q: Which of these statements fit post-positivism?
+A. There is a reality outside us, but we know it only imperfectly.
+B. A theory is kept only as long as attempts to refute it fail.
+C. The values of the researcher can have no influence at all on what is observed.
+D. Checking a finding with more than one measure is advisable, because every measure has errors.
+a) A and C only
+b) B, C and D only
+c) A, B and D only
+d) A, B, C and D
+ANS: c
+EXP: Post-positivists accept that observers are never perfectly neutral, so C, with its "no influence at all", is wrong, and every option with C goes. A is their view of reality, B is Popper's falsification, and D follows from the belief that all measurement is fallible.
+
+N: 5
+U: 2
+T: Action research, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): The findings of an action research project are usually not generalised to other institutions.
+Reason (R): Action research is carried out in one setting to meet a need felt in that setting.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: a
+EXP: Put "because" between them: the findings are not generalised because the study was made for one place. The sentence makes sense, so R explains A. Option b would be right only if R were a true but unrelated fact.
+
+N: 6
+U: 2
+T: Ontology
+Q: "Does a caste system exist outside the people who live by it, or do they make it afresh every day by what they say and do?" This question belongs to
+a) epistemology
+b) methodology
+c) ontology
+d) axiology
+ANS: c
+EXP: The question asks what kind of thing social reality is, which is ontology. Epistemology would ask how we can know about the caste system, and methodology how to study it. Axiology is the study of values.
+
+N: 7
+U: 2
+T: Concerns of qualitative research
+Q: Which of these are main concerns of qualitative research?
+A. Seeing events through the eyes of the people studied
+B. Showing how events unfold as a process
+C. Fixing every measure before the fieldwork begins
+D. Describing the context in detail
+a) A and C only
+b) A, B and D only
+c) B, C and D only
+d) A, B, C and D
+ANS: b
+EXP: The inside view, process and context are the marks of qualitative work. C describes quantitative work, where the instruments are settled first; qualitative designs grow in the field. Once C is struck out, only option b remains.
+
+N: 8
+U: 2
+T: Fundamental and applied research
+Q: Read the two statements.
+Statement I: Knowledge from fundamental research may turn out to be useful in practice years later.
+Statement II: Applied research cannot add anything to theory.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is false but Statement II is true
+d) Statement I is true but Statement II is false
+ANS: d
+EXP: The types differ in purpose, not in every possible result. Fundamental work often finds a use later, so I is true. II fails on "cannot": trying a theory in many situations can show where it needs to be changed.
+
+N: 9
+U: 2
+T: Longitudinal studies
+Q: A team interviews the same 400 households in 2015, 2018 and 2021 about what they spend on schooling. What kind of study is this?
+a) Cross-sectional study
+b) Trend study
+c) Cohort study
+d) Panel study
+ANS: d
+EXP: Returning to the very same units makes a panel study. A trend study asks a fresh sample of the population each time, and a cohort study follows a group with a common starting point. Trend is the tempting option, because the three dates suggest a trend.
+
+N: 10
+U: 2
+T: Thinkers and ideas
+Q: Match the thinker in List I with the idea in List II.
+|! List I | List II |
+| A. Karl Popper | I. Verstehen |
+| B. Max Weber | II. Falsification |
+| C. Thomas Kuhn | III. Theories of the middle range |
+| D. Robert Merton | IV. Paradigm |
+a) A-II, B-I, C-III, D-IV
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-III, C-II, D-I
+d) A-I, B-II, C-IV, D-III
+ANS: b
+EXP: Verstehen, "understanding", is Weber's German term, and falsification is Popper's test of science: options a and b are left. Kuhn made "paradigm" famous in 1962, so a, which gives it to Merton, goes.
+
+N: 11
+U: 2
+T: Conceptual and empirical research
+Q: A scholar compares three theories of justice and offers a clearer definition of the term, without collecting any field data. This is best described as
+a) conceptual research
+b) empirical research
+c) ex post facto research
+d) evaluative research
+ANS: a
+EXP: Work on ideas and definitions is conceptual research. Empirical research needs observation or experience, which is missing here. "Evaluative" tempts because theories are being weighed, but evaluative research judges the effect of a programme.
+
+N: 12
+U: 2
+T: Middle-range theory
+Q: Robert Merton's "theories of the middle range" lie between
+a) natural science and social science
+b) qualitative data and quantitative data
+c) minor working hypotheses and all-inclusive grand theories
+d) positivism and interpretivism
+ANS: c
+EXP: Merton wanted theories that are wider than the small hypotheses of daily research and narrower than a theory of society as a whole, so that they can be tested. The "middle" is a level of abstraction. It is not a compromise between two paradigms, which is why d is wrong.

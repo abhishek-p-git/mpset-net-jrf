@@ -1,0 +1,156 @@
+# id: pr-p1-08-03
+# title: Practice: Internet, e-mail and networks
+# paper: 1
+# lesson: p1-08-03
+
+N: 1
+U: 8
+T: Intranet and extranet
+Q: A publishing house lets its own staff and some outside authors, each with a password, use a part of its private web pages. What is this shared part called?
+a) Intranet
+b) Internet
+c) Extranet
+d) Ethernet
+ANS: c
+EXP: An extranet opens a part of a private network to chosen outsiders. If only the staff could enter, it would be an intranet, which is the tempting option. Ethernet is a way of wiring a LAN.
+
+N: 2
+U: 8
+T: Mesh topology, links
+Q: Eight computers are to be joined in a full mesh. How many direct links are needed?
+a) 28
+b) 56
+c) 64
+d) 8
+ANS: a
+EXP: Each of the 8 needs 7 links, and every link is counted from both ends: 8 x 7/2 = 28. Option b forgets to divide by 2, and option d is the number for a star or a ring.
+
+N: 3
+U: 8
+T: DNS
+Q: You type the name of a website into a browser. Which system finds the numerical address that belongs to this name?
+a) FTP
+b) DHCP
+c) SMTP
+d) DNS
+ANS: d
+EXP: The Domain Name System works like a telephone book and turns names into IP addresses. DHCP also deals with IP addresses, but it gives one to your own device when it joins a network.
+
+N: 4
+U: 8
+T: Protocols and their use
+Q: Match the protocol with its use.
+| A. IMAP | I. Sending mail from one server to another |
+| B. SMTP | II. Moving files between two computers |
+| C. FTP | III. Reading the same mailbox from several devices |
+| D. HTTPS | IV. Web pages with encryption |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-II, C-I, D-IV
+d) A-II, B-I, C-III, D-IV
+ANS: b
+EXP: SMTP sends, and IMAP leaves the mail on the server so that every device shows the same box. Option a swaps these two. D-IV stands in all four options, so it does not help you to choose.
+
+N: 5
+U: 8
+T: IPv6 address, length
+Q: An IPv6 address has 128 bits and is written in hexadecimal. How many hexadecimal digits does it have when it is written in full?
+a) 8
+b) 16
+c) 32
+d) 128
+ANS: c
+EXP: One hexadecimal digit stands for 4 bits, and 128/4 = 32. They are written in 8 groups of 4, which is why option a tempts. Option d counts the bits themselves.
+
+N: 6
+U: 8
+T: Parts of a URL
+Q: In the address https://www.example.ac.in/library/rules.html, which part is the domain name?
+a) https
+b) www.example.ac.in
+c) library/rules.html
+d) rules.html
+ANS: b
+EXP: The protocol stands before the two slashes, then comes the domain name, and everything after the next slash is the path to one file. The ending .ac.in shows an Indian academic body.
+
+N: 7
+U: 8
+T: E-mail, reply to all
+Q: Asha sends a mail To: Bina, Cc: Charu, Bcc: Divya. Bina presses "Reply all". Who receives Bina's reply?
+a) Asha only
+b) Asha, Charu and Divya
+c) Charu and Divya
+d) Asha and Charu
+ANS: d
+EXP: "Reply all" goes to the sender and to all names that Bina can see, and she sees only the To and Cc lines. Divya was in Bcc and is hidden from her, which is why option b is wrong.
+
+N: 8
+U: 8
+T: Internet and World Wide Web
+Q: Read the assertion and the reason.
+Assertion (A): E-mail could be used before the World Wide Web existed.
+Reason (R): The World Wide Web is only one of the services that run on the internet.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: Network e-mail began in 1971 and the web was proposed in 1989. This was possible because the two are separate services on the same network, so R explains A.
+
+N: 9
+U: 8
+T: Internet, dates in order
+Q: Arrange these events in the order of time.
+A. TCP/IP is adopted for the network
+B. The World Wide Web is proposed at CERN
+C. ARPANET begins
+D. The internet is opened to the public in India
+a) C, B, A, D
+b) A, C, B, D
+c) C, A, B, D
+d) C, A, D, B
+ANS: c
+EXP: ARPANET 1969, TCP/IP 1983, the web 1989, public internet in India 1995. The common rules (TCP/IP) had to be there before a web could run on the whole network, which removes option a.
+
+N: 10
+U: 8
+T: Hub, switch and router
+Q: Which statements are correct?
+I. A hub sends incoming data to every computer that is joined to it.
+II. A switch uses MAC addresses to send data to the right computer.
+III. A router is needed to join two computers that lie in the same LAN.
+a) I and II only
+b) II and III only
+c) I and III only
+d) I, II and III
+ANS: a
+EXP: Inside one LAN a hub or a switch is enough; a router joins different networks, so III is false. The switch is the better of the two, because it does not disturb the other computers.
+
+N: 11
+U: 8
+T: Transmission media
+Q: Match the medium with where you meet it.
+| A. Infrared | I. Pulses of light in a glass thread |
+| B. Coaxial cable | II. Towers that must see each other, and satellites |
+| C. Microwave | III. Remote control of a television set |
+| D. Optical fibre | IV. Cable television |
+a) A-II, B-IV, C-III, D-I
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: Fibre is glass and carries light, and the remote control uses infrared over a few metres. Microwaves travel in straight lines, so the towers must be in sight of each other. Only option d has all of these.
+
+N: 12
+U: 8
+T: Cookies
+Q: Which statements about cookies are correct?
+I. A cookie is a small program that can damage the files of a computer.
+II. A cookie helps a website to recognise a returning visitor.
+III. A session cookie is removed when the browser is closed.
+a) I and II only
+b) II and III only
+c) I and III only
+d) I, II and III
+ANS: b
+EXP: A cookie is a small text file and not a program, so it cannot run or damage anything; the worry about cookies is privacy. Session cookies last for one visit, others stay until a set date.

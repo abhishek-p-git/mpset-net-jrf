@@ -310,6 +310,164 @@
      ]
     }
    ]
+  },
+  {
+   "year": 2016,
+   "cycles": [
+    {
+     "exam": "UGC NET",
+     "cycle": "August 2016, Srinagar",
+     "note": "The July 2016 exam held again for candidates of the Srinagar centre.",
+     "links": []
+    },
+    {
+     "exam": "UGC NET",
+     "cycle": "July 2016",
+     "note": "Held on 10 July 2016 with three papers: Paper 1, Paper 2 (50 questions) and Paper 3 (75 questions).",
+     "links": [
+      [
+       "UGC's booklets of this sitting",
+       "https://www.ugcnetonline.in/question_papers_July%202016.php"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2015,
+   "cycles": [
+    {
+     "exam": "UGC NET",
+     "cycle": "December 2015",
+     "note": "Three papers, as in every sitting from June 2012 to November 2017.",
+     "links": [
+      [
+       "UGC's booklets of this sitting",
+       "https://www.ugcnetonline.in/question_papers_dec2015.php"
+      ]
+     ]
+    },
+    {
+     "exam": "UGC NET",
+     "cycle": "June 2015",
+     "note": "Three papers, run by CBSE for UGC.",
+     "links": [
+      [
+       "UGC's booklets of this sitting",
+       "https://www.ugcnetonline.in/question_papers_june2015.php"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2014,
+   "cycles": [
+    {
+     "exam": "UGC NET",
+     "cycle": "December 2014",
+     "note": "Three papers, the first NET run by CBSE for UGC.",
+     "links": [
+      [
+       "UGC's booklets of this sitting",
+       "https://www.ugcnetonline.in/question_papers_dec2014.php"
+      ]
+     ]
+    },
+    {
+     "exam": "UGC NET",
+     "cycle": "June 2014",
+     "note": "Three papers.",
+     "links": [
+      [
+       "UGC's booklets of this sitting",
+       "https://www.ugcnetonline.in/question_papers_june2014.php"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2013,
+   "cycles": [
+    {
+     "exam": "UGC NET",
+     "cycle": "December 2013",
+     "note": "Three papers.",
+     "links": [
+      [
+       "UGC's booklets of this sitting",
+       "https://www.ugcnetonline.in/question_papers_december2013.php"
+      ]
+     ]
+    },
+    {
+     "exam": "UGC NET",
+     "cycle": "September 2013",
+     "note": "Held on 8 September 2013 for subjects and centres whose June 2013 papers were run again.",
+     "links": [
+      [
+       "UGC's booklets of this sitting",
+       "https://www.ugcnetonline.in/question_papers_june2013_reconducted_08092013.php"
+      ]
+     ]
+    },
+    {
+     "exam": "UGC NET",
+     "cycle": "June 2013",
+     "note": "Held on 30 June 2013, three papers.",
+     "links": [
+      [
+       "UGC's booklets of this sitting",
+       "https://www.ugcnetonline.in/question_papers_june2013.php"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2012,
+   "cycles": [
+    {
+     "exam": "UGC NET",
+     "cycle": "December 2012",
+     "note": "Held on 30 December 2012, three papers.",
+     "links": [
+      [
+       "UGC's booklets of this sitting",
+       "https://www.ugcnetonline.in/question_papers_december2012.php"
+      ]
+     ]
+    },
+    {
+     "exam": "UGC NET",
+     "cycle": "June 2012",
+     "note": "The first NET with Paper 3 as an objective paper.",
+     "links": [
+      [
+       "UGC's booklets of this sitting",
+       "https://www.ugcnetonline.in/question_papers_june2012.php"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2011,
+   "cycles": [
+    {
+     "exam": "UGC NET",
+     "cycle": "December 2011",
+     "note": "Paper 2 only: until December 2011 Paper 3 was a written paper.",
+     "links": []
+    },
+    {
+     "exam": "UGC NET",
+     "cycle": "June 2011",
+     "note": "Paper 2 only: until December 2011 Paper 3 was a written paper.",
+     "links": []
+    }
+   ]
   }
  ],
  "foot": "<section class='sec'><h2>More sittings of Paper 1</h2><p>NTA sets a new Paper 1 for every shift, so there are more than 160 real ones since December 2018. This site carries at least one from each cycle, the English shift where we could. For the rest, <a href='https://englishfolio.com/ugc-net/paper-1/previous-year-papers'>EnglishFolio's list</a> and <a href='https://visionjrf.com/previous-year-papers/paper-1-pyqs'>VisionJRF's list</a> have the papers shift by shift.</p></section>"

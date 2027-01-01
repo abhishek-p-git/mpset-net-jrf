@@ -1,0 +1,163 @@
+# id: pr-p1-01-05
+# title: Practice: Teaching aids and the support system
+# paper: 1
+# lesson: p1-01-05
+
+N: 1
+U: 1
+T: Dale's Cone of Experience
+Q: Arrange these experiences as in Dale's Cone, from the most concrete to the most abstract.
+A. Verbal symbols
+B. Demonstration
+C. Direct purposeful experience
+D. Visual symbols
+E. Film
+a) C, E, B, D, A
+b) C, B, E, D, A
+c) C, B, D, E, A
+d) B, C, E, A, D
+ANS: b
+EXP: The base is direct experience and the tip is words. Between them, a demonstration happens in front of you, a film shows a picture of the thing, and a chart or map is only a sign for it. Option c puts visual symbols before film, but a symbol is further from the thing than a moving picture of it.
+
+N: 2
+U: 1
+T: Projected aids
+Q: A teacher wants to throw an enlarged picture of an old coin and of a page in a printed book, as they are, on the wall. Which traditional device does this directly?
+a) Slide projector
+b) Overhead projector
+c) Flannel board
+d) Epidiascope
+ANS: d
+EXP: Coins and book pages are opaque, and only the epidiascope, working as an episcope, projects opaque objects by reflected light. The slide and overhead projectors need something transparent, such as a slide or a clear sheet, through which light can pass.
+
+N: 3
+U: 1
+T: Micro-teaching cycle
+Q: Arrange the steps of the micro-teaching cycle in order.
+A. Re-teach
+B. Feedback
+C. Plan
+D. Re-plan
+E. Teach
+a) C, E, B, D, A
+b) C, E, D, B, A
+c) E, C, B, A, D
+d) C, D, E, B, A
+ANS: a
+EXP: The trainee plans, teaches, gets feedback, plans again in the light of it and teaches again. Option b puts the new plan before the feedback, which would leave nothing to base the change on.
+
+N: 4
+U: 1
+T: SAMR model
+Q: Match List I (step of SAMR) with List II (use of technology in writing about a poem).
+|! List I | List II |
+| A. Substitution | I. Classmates in a shared file comment while the draft grows |
+| B. Augmentation | II. Students and readers abroad build a talking online edition together |
+| C. Modification | III. The draft is typed instead of written by hand |
+| D. Redefinition | IV. The draft is typed with a built-in dictionary and spell check |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-I, C-IV, D-II
+ANS: c
+EXP: Substitution changes only the tool, augmentation adds a help, modification redesigns the task, and redefinition makes a task that could not be done before. The close pair is C and D: comments could be written on paper too, while an online edition built with partners abroad is new in kind.
+
+N: 5
+U: 1
+T: LMS and other software
+Q: Which set contains only learning management systems?
+a) Moodle, Drupal, Sakai
+b) Moodle, Sakai, Blackboard
+c) Joomla, Moodle, Mentimeter
+d) Blackboard, Kahoot, Moodle
+ANS: b
+EXP: Moodle, Sakai and Blackboard all enrol learners, hold material and record marks. Drupal and Joomla build websites in general, Mentimeter runs polls and Kahoot quiz games. In each wrong set, find the one member that could not run a whole course.
+
+N: 6
+U: 1
+T: 5E lesson plan
+Q: In the 5E plan, what do learners do directly before the teacher explains the concept?
+a) They elaborate it in a new setting
+b) They are evaluated on it
+c) They explore it through an activity of their own
+d) They revise the previous lesson in writing
+ANS: c
+EXP: The order is engage, explore, explain, elaborate, evaluate, so exploration comes just before explanation. This is the mark of a constructivist plan: first experience, then the name for it. Elaboration and evaluation come after the explanation.
+
+N: 7
+U: 1
+T: TPACK
+Q: A teacher knows *The Tempest* well and handles every feature of a video editor, but sets a film task that confuses the class and teaches nothing about the play. In terms of TPACK, which knowledge is weakest?
+a) Content knowledge
+b) Technological knowledge
+c) Both content and technological knowledge
+d) Pedagogical knowledge
+ANS: d
+EXP: TPACK joins technological, pedagogical and content knowledge. The stem grants the play (content) and the editor (technology); what fails is the design of the learning task, which is pedagogy. Options a to c name what the stem says the teacher has.
+
+N: 8
+U: 1
+T: Dale's Cone, percentages
+Q: Read the two statements.
+Statement I: Dale's Cone arranges learning experiences from concrete to abstract.
+Statement II: Dale worked out that people remember 10 per cent of what they read and 90 per cent of what they do.
+a) Statement I is correct but Statement II is incorrect
+b) Both Statement I and Statement II are correct
+c) Statement I is incorrect but Statement II is correct
+d) Both Statement I and Statement II are incorrect
+ANS: a
+EXP: The Cone is a way of sorting experiences by how concrete they are. The percentages were added by others long afterwards and have no study behind them. They are printed on so many posters that option b is the common mistake.
+
+N: 9
+U: 1
+T: Lesson planning, objectives first
+Q: Assertion (A): The teaching aid for a lesson should be chosen after the objective has been fixed.
+Reason (R): An aid is a means, and its worth depends on the end it is to serve.
+a) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+b) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: b
+EXP: One cannot judge a means without knowing the end, so the objective comes first. The reason gives exactly this ground, and the "because" test works, which rules out option a.
+
+N: 10
+U: 1
+T: Micro-teaching, features
+Q: Which statements about micro-teaching are correct?
+A. It reduces the length of the lesson and the size of the class.
+B. It practises all teaching skills together in every session.
+C. It gives feedback soon after the teaching.
+D. It was given its name by Dwight Allen at Stanford University.
+a) A, B and C only
+b) B and D only
+c) A, C and D only
+d) A, B, C and D
+ANS: c
+EXP: Micro-teaching works because it takes one skill at a time; practising all together is the opposite idea, so B is false and every option with B goes. The joining of skills comes later, as a separate stage of integration.
+
+N: 11
+U: 1
+T: Software approach
+Q: In educational technology, the "software approach" refers chiefly to
+a) the use of computers instead of other machines
+b) the supply and upkeep of projectors and recorders
+c) the sale of licensed programs to schools
+d) the use of principles of learning to design teaching material
+ANS: d
+EXP: The term is older than classroom computers. Software here means the content and its design, based on the psychology of learning, as in programmed instruction. Option b is the hardware approach, and option a takes the word in its everyday computer sense.
+
+N: 12
+U: 1
+T: Choosing digital tools
+Q: Match List I (need) with List II (tool).
+|! List I | List II |
+| A. A word cloud from a live audience | I. Moodle |
+| B. Marks, assignments and forum of a whole course in one place | II. Google Forms |
+| C. A questionnaire that stores replies in a sheet | III. Mentimeter |
+| D. A quiz played as a game against the clock | IV. Kahoot |
+a) A-III, B-I, C-II, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-III, B-II, C-I, D-IV
+d) A-II, B-I, C-III, D-IV
+ANS: a
+EXP: Name what each need ends up with: a word cloud (Mentimeter), a whole course (Moodle), a table of replies (Google Forms), a game (Kahoot). Mentimeter and Kahoot both work live, which is the bait in option b, but the word cloud is Mentimeter's known output.

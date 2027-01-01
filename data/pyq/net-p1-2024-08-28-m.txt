@@ -1,0 +1,699 @@
+# id: net-p1-2024-08-28-m
+# title: UGC NET Paper 1, 28 August 2024, morning
+# exam: UGC NET
+# cycle: June 2024
+# short: 28 Aug 2024 M
+# paper: 1
+# held: 28 August 2024, first shift
+# sort: 2024.06
+# key: Answer key published by Vision JRF (a coaching site, not NTA); the page does not say whether it follows NTA's final key
+# source: https://visionjrf.com/previous-year-papers/p1-2024-08-28-m (the data table of questions 1-5 from https://prepp.in/paper/ugc-net-paper-1-previous-paper-28-aug-2024-shift-1-684f9744decb4c16e14088ef)
+# complete: no, 48 of 50; questions 23 and 40 left out because they are given only as pictures we could not read
+
+P: Opinion polls on the popularity of four IT companies, A to D, were held in alternate months of one year. Every person who took part voted for one of the four. Votes are in lakh.
+|! Month | A | B | C | D |
+| January | 1.5 | 2.5 | 3.0 | 4.0 |
+| March | 1.0 | 3.0 | 2.0 | 4.0 |
+| May | 1.0 | 1.0 | 2.5 | 3.5 |
+| July | 1.5 | 1.0 | 2.5 | 4.5 |
+| September | 2.0 | 2.0 | 3.5 | 4.5 |
+| November | 3.0 | 2.0 | 1.5 | 4.0 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: The votes of A and C together in January, May and September are less than the votes of B and D together in March, July and November by about ____%.
+a) 27
+b) 37
+c) 44
+d) 18
+ANS: a
+EXP: A + C: 4.5 + 3.5 + 5.5 = 13.5. B + D: 7.0 + 5.5 + 6.0 = 18.5. The shortfall is 5/18.5 x 100 = 27%. Dividing by 13.5 gives 37, the trap in option b; the base is the amount that comes after "than".
+
+N: 2
+U: 7
+L: p1-07-02
+T: Percentage change, table
+Q: What is the ratio of the percentage fall in B's votes from January to May to the percentage fall in C's votes from January to November?
+a) 6:7
+b) 7:6
+c) 6:5
+d) 4:3
+ANS: c
+EXP: B falls from 2.5 to 1.0, that is 1.5/2.5 = 60%. C falls from 3.0 to 1.5, that is 50%. 60:50 = 6:5. Both lose the same 1.5 lakh, but the percentages differ because the starting values differ.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Percentages of totals, table
+Q: Over all six months together, by what percentage must A's votes increase to equal the total votes of D?
+a) 150
+b) 145
+c) 133
+d) 88
+ANS: b
+EXP: A's total = 1.5 + 1 + 1 + 1.5 + 2 + 3 = 10; D's total = 4 + 4 + 3.5 + 4.5 + 4.5 + 4 = 24.5. Increase needed = 14.5/10 x 100 = 145%. A total of exactly 10 makes the percentage easy to read off.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Ratio change, table
+Q: In July the votes of D and C are in the ratio 9:5. If D's votes stay the same, by what percentage must C's votes increase to make the ratio 5:9?
+a) 80
+b) 124
+c) 144
+d) 224
+ANS: d
+EXP: D stays 4.5, so C must become 4.5 x 9/5 = 8.1. C is now 2.5, so the increase = 5.6/2.5 x 100 = 224%. In short: (9/5) x (9/5) = 3.24 times the old value, and 3.24 - 1 = 2.24.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: In September, how many more votes do A and B together need in order to have 7% more votes than D?
+a) 91300
+b) 81500
+c) 14400
+d) 71200
+ANS: b
+EXP: 7% more than D = 4.5 x 1.07 = 4.815 lakh. A + B = 4.0 lakh, so they need 0.815 lakh = 81,500 votes. Remember that 1 lakh is 1,00,000 when you change the unit at the end.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-03
+T: Transfer of learning
+Q: Which example shows zero transfer of learning best?
+a) Using the knowledge of one programming language to learn a similar one
+b) Applying techniques learnt in basketball to improve skills in soccer
+c) Using skills acquired in carpentry to excel in painting
+d) Applying a method of solving mathematical problems to problems in physics
+ANS: c
+EXP: Zero transfer means that the earlier learning neither helps nor hinders the new one, and carpentry and painting share very little. In the other three there is a common element (syntax, teamwork and footwork, mathematics), so the transfer is positive.
+
+N: 7
+U: 1
+L: p1-01-04
+T: SWAYAM Prabha channels
+Q: Which SWAYAM Prabha channels are under the Consortium for Educational Communication (CEC), New Delhi?
+A. Channel 11
+B. Channel 1
+C. Channel 15
+D. Channel 3
+E. Channel 6
+a) A, B, C and E only
+b) C, D and E only
+c) A and C only
+d) B, D and E only
+ANS: d
+EXP: In the numbering used at the time, channels 1 to 10 carried CEC and UGC programmes and the group from 11 onwards began with IGNOU. So 1, 3 and 6 are right, and d is the only option without 11 or 15.
+
+N: 8
+U: 1
+L: p1-01-05
+T: Digital teaching tools
+Q: Match the apps in List I with their uses in List II.
+| List I (App) | List II (Use) |
+| A. Labster | I. Real-time polling |
+| B. Google Earth | II. Virtual laboratories and simulations |
+| C. Kahoot | III. Virtual field trips and geographic exploration |
+| D. Poll Everywhere | IV. Online quizzes and assessments |
+a) A-IV, B-III, C-II, D-I
+b) A-I, B-II, C-III, D-IV
+c) A-II, B-III, C-IV, D-I
+d) A-III, B-I, C-II, D-IV
+ANS: c
+EXP: The names help: Labster is for labs (A-II), Google Earth for field trips (B-III) and Poll Everywhere for polls (D-I). Options a and c agree on B and D, so the lab decides between them.
+
+N: 9
+U: 1
+L: p1-01-04
+T: SWAYAM, benefits
+Q: Which benefits of SWAYAM should a teacher point out?
+A. Free access to quality educational resources
+B. The chance of live interaction with the instructors
+C. Assignments reviewed by peers
+D. Learning at one's own pace
+a) B, C and D only
+b) A and D only
+c) D only
+d) A and B only
+ANS: b
+EXP: SWAYAM courses are free to study and are based on recorded videos and reading material, so learners go at their own pace. Questions are taken up in a discussion forum, not in live classes as a rule, and only the certificate examination has a fee.
+
+N: 10
+U: 1
+L: p1-01-03
+T: Memory, amnesia
+Q: The reduced ability to remember information acquired after the onset of amnesia is known as
+a) Working memory
+b) Retrograde amnesia
+c) Phonological loop
+d) Anterograde amnesia
+ANS: d
+EXP: Antero means forward: new memories after the injury cannot be formed or kept. Retro means backward: memories from before the injury are lost. The word "after" in the question decides it.
+
+N: 11
+U: 2
+L: p1-02-05
+T: Observation, reactivity
+Q: The tendency of people to behave differently from normal because they know that they are being observed is called
+a) Subject reactivity
+b) Observer bias
+c) Observer drift
+d) Debriefing
+ANS: a
+EXP: The change is in the subject who is watched, so it is subject reactivity; the Hawthorne effect is the famous case. Observer bias and observer drift are faults of the person who watches, and debriefing is explaining the study to subjects at the end.
+
+N: 12
+U: 7
+L: p1-07-03
+T: Graphs, pie chart
+Q: Which graphical method is useful for showing proportions?
+a) Line charts
+b) Histograms
+c) Pie charts
+d) Scatter plots
+ANS: c
+EXP: A pie chart shows each part as a share of one whole. Line charts show a trend over time, histograms the distribution of a continuous variable, and scatter plots the relation between two variables.
+
+N: 13
+U: 2
+L: p1-02-01
+T: Quantitative research
+Q: What are the main preoccupations of quantitative researchers?
+A. Measurement
+B. Causality
+C. Description
+D. Generalisation
+a) A, B and C only
+b) B, C and D only
+c) A, B and D only
+d) A, C and D only
+ANS: c
+EXP: Alan Bryman lists four: measurement, causality, generalisation and replication. Rich description of a setting is a preoccupation of qualitative research, so C is the item to drop.
+
+N: 14
+U: 2
+L: p1-02-06
+T: Percentiles, quartiles and deciles
+Q: Arrange these statistical measures in increasing order.
+A. Sixth decile
+B. Median
+C. Third quartile
+D. 67th percentile
+a) A, D, B, C
+b) B, C, A, D
+c) B, A, D, C
+d) A, C, D, B
+ANS: c
+EXP: Turn all of them into percentiles: median = 50th, sixth decile = 60th, 67th, third quartile = 75th. So B, A, D, C. This works for any set of data.
+
+N: 15
+U: 2
+L: p1-02-06
+T: Regression, R squared
+Q: Match the values of the residual sum of squares (RSS) and the total sum of squares (TSS) in List I with R squared of the regression model in List II.
+| List I | List II (R squared) |
+| A. RSS = 5, TSS = 20 | I. 0.62 |
+| B. RSS = 5, TSS = 25 | II. 0.75 |
+| C. RSS = 10, TSS = 25 | III. 0.8 |
+| D. RSS = 12, TSS = 32 | IV. 0.6 |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: b
+EXP: R squared = 1 - RSS/TSS: A = 1 - 0.25 = 0.75, B = 1 - 0.2 = 0.8, C = 1 - 0.4 = 0.6, D = 1 - 0.375 = 0.625, given as 0.62. A-II alone settles the option.
+
+N: 16
+U: 4
+L: p1-04-03
+T: Emoticons
+Q: What takes the place of gestures in communication over the internet?
+a) Emoticons
+b) Infographics
+c) Photographs
+d) Anonymous attachments
+ANS: a
+EXP: Plain text loses the face and the tone of voice, and emoticons put some of that back: a smile, a wink, a frown. Infographics and photographs carry information, but they do not do the work of a gesture beside the words.
+
+N: 17
+U: 4
+L: p1-04-05
+T: Citizen journalism
+Q: What is the production and distribution of news by ordinary people called?
+a) Popular journalism
+b) Common journalism
+c) Citizen journalism
+d) New journalism
+ANS: c
+EXP: In citizen journalism people who are not professionals report events, mostly with phones and social media. "New journalism" is a trap: it is the literary style of reporting of the 1960s linked with Tom Wolfe and others.
+
+N: 18
+U: 4
+L: p1-04-05
+T: Internet communication
+Q: Which are important characteristics of internet communication?
+A. Absence of sub-media
+B. Multi-data networking
+C. High-fidelity realism
+D. Sophisticated reciprocity
+E. Non-interactive
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, D and E only
+ANS: b
+EXP: The internet is interactive, so E is false, and it contains many sub-media (mail, web, chat, video), so A is false. Only option b has neither. "Sophisticated reciprocity" is just a heavy way of saying two-way exchange.
+
+N: 19
+U: 4
+L: p1-04-05
+T: Media audiences
+Q: Which statements about media audiences are right?
+A. Inaccurate coverage may mislead active audiences
+B. Audiences use media content in the expectation of a reward
+C. Infotainment can be a dysfunction
+D. Audiences are uniform for all media
+E. The new media do not offer a variety of content to the audience
+a) A, C and D only
+b) A, B and C only
+c) C, D and E only
+d) A, D and E only
+ANS: b
+EXP: D and E are false: audiences differ from medium to medium, and new media offer more variety than ever. Only option b is free of both. B is the idea behind the uses and gratifications approach.
+
+N: 20
+U: 4
+L: p1-04-05
+T: Media, characteristics
+Q: Match the media in List I with the characteristics in List II.
+| List I (Medium) | List II (Characteristic) |
+| A. Video-on-demand | I. Absence of being live |
+| B. Datacasting on the internet | II. "There and then" production |
+| C. Cinema | III. Nowness |
+| D. Television | IV. Invocational |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Television's mark is that it is live, its "nowness" (D-III), and only option d has that pair. Cinema shows what was filmed there and then, and video-on-demand is invocational because the viewer calls it up when wanted.
+
+N: 21
+U: 5
+L: p1-05-01
+T: Number series, cubes
+Q: Find the next term in the series 2, 10, 30, 68, 130, ?
+a) 200
+b) 222
+c) 100
+d) 175
+ANS: b
+EXP: The terms are n cubed plus n: 1 + 1, 8 + 2, 27 + 3, 64 + 4, 125 + 5, so the next is 216 + 6 = 222. By differences: 8, 20, 38, 62 with second differences 12, 18, 24, so add 30 to get 92, and 130 + 92 = 222.
+
+N: 22
+U: 5
+L: p1-05-06
+T: Simple interest
+Q: A man deposited money in a bank for 3 years at simple interest. At a rate 2% higher he would have earned Rs 360 more. How much did he deposit?
+a) Rs 6200
+b) Rs 7000
+c) Rs 6500
+d) Rs 6000
+ANS: d
+EXP: 2% more for 3 years is 6% of the principal, so 6% = 360 and the principal = 360 x 100/6 = 6000. The actual rate is not needed.
+
+N: 24
+U: 5
+L: p1-05-04
+T: Simplification, cubes
+Q: Find the value of [(0.22 x 0.22 x 0.22) + (0.022 x 0.022 x 0.022)] / [(0.66 x 0.66 x 0.66) + (0.066 x 0.066 x 0.066)].
+a) 2/27
+b) 1/25
+c) 1/27
+d) 1/23
+ANS: c
+EXP: 0.66 = 3 x 0.22 and 0.066 = 3 x 0.022, so the denominator is 27 times the numerator and the value is 1/27. Look for the common factor before you multiply anything out.
+
+N: 25
+U: 5
+L: p1-05-02
+T: Coding and decoding
+Q: If CONSTABLE is coded as 91 and STABLE as 59, how is PORTABLE coded?
+a) 89
+b) 109
+c) 111
+d) 110
+ANS: a
+EXP: The code is the sum of the positions of the letters: STABLE = 19 + 20 + 1 + 2 + 12 + 5 = 59. TABLE is 59 - 19 = 40, and P + O + R = 16 + 15 + 18 = 49, so PORTABLE = 89.
+
+N: 26
+U: 6
+L: p1-06-06
+T: Affirming the consequent
+Q: "If Anup is a member of the Animal Rights Society, then he opposes horse racing. Anup opposes horse racing. Therefore he is a member of the society." Which fallacy is committed?
+a) Hasty generalisation
+b) Inappropriate authority
+c) Affirming the consequent
+d) Denying the antecedent
+ANS: c
+EXP: The form is: if P then Q; Q; therefore P. People can oppose horse racing without joining any society, so Q does not prove P. Denying the antecedent would be: if P then Q; not P; therefore not Q.
+
+N: 27
+U: 6
+L: p1-06-02
+T: Square of opposition, inference
+Q: If "No squares are circles" is true, which statements can be immediately inferred to be false?
+A. Some circles are not squares
+B. All squares are circles
+C. Some squares are circles
+D. Some squares are not circles
+a) A and B only
+b) B and C only
+c) A and C only
+d) A, B and D only
+ANS: b
+EXP: A true E makes its contradictory I (C) false and its contrary A-type statement (B) false. Its subaltern, "some squares are not circles" (D), is true, and A is true as well, because "no circles are squares" follows by conversion.
+
+N: 28
+U: 6
+L: p1-06-02
+T: Square of opposition, contradictories
+Q: Which two propositions can neither both be true nor both be false?
+A. All squares are rectangles
+B. Some squares are rectangles
+C. No squares are rectangles
+D. Some squares are not rectangles
+a) A and D only
+b) B and D only
+c) C and D only
+d) A and C only
+ANS: a
+EXP: That describes contradictories: A with O, and E with I. "All are" and "some are not" make such a pair. Option d gives contraries, which cannot both be true but can both be false.
+
+N: 29
+U: 6
+L: p1-06-03
+T: Logical equivalence
+Q: Which propositions are logically equivalent?
+A. No plants are animals
+B. No animals are plants
+C. All plants are non-animals
+D. All non-animals are plants
+a) A and D only
+b) B and C only
+c) A, B and C only
+d) A and C only
+ANS: c
+EXP: B is the converse of A and C is its obverse, so all three say the same thing. D turns C round, and a universal affirmative cannot be turned round simply: a stone is a non-animal and not a plant. Options b and d are true as far as they go, but they are incomplete.
+
+N: 30
+U: 6
+L: p1-06-08
+T: Shabda pramana, Nyaya
+Q: In Nyaya, verbal testimony (shabda pramana) includes
+A. only injunctive sentences
+B. the words of a scripture
+C. the words of any teacher
+D. the words of a trustworthy person
+a) A and C only
+b) B and D only
+c) A and B only
+d) A, B, C and D
+ANS: b
+EXP: Nyaya defines shabda as the statement of an apta, a reliable person, and accepts both Vedic and worldly testimony. Not every teacher is reliable, so C goes too far. The stress on injunctions belongs to Mimamsa, not to Nyaya.
+
+N: 31
+U: 8
+L: p1-08-04
+T: Malware
+Q: Which program, when downloaded and installed, looks harmless but is really malicious?
+a) Trojan horse
+b) Time bomb
+c) Worm
+d) Logic bomb
+ANS: a
+EXP: Like the wooden horse of the story, a Trojan comes in because the user lets it in. A worm spreads by itself over a network, a logic bomb waits for a condition and a time bomb waits for a date.
+
+N: 32
+U: 8
+L: p1-08-01
+T: ICT acronyms
+Q: Which acronym is wrongly matched with its expansion?
+a) SIM: Subscriber Identity Module
+b) SMTP: Simple Mail Transfer Plan
+c) SQL: Structured Query Language
+d) URL: Uniform Resource Locator
+ANS: b
+EXP: The P in SMTP stands for protocol, as it does in HTTP, FTP and TCP/IP. SMTP is the set of rules for sending e-mail; POP3 and IMAP are used to receive it.
+
+N: 33
+U: 8
+L: p1-08-02
+T: Storage devices, capacity
+Q: Arrange these storage devices in increasing order of capacity.
+A. DVD
+B. Hard disk
+C. CD-ROM
+D. Blu-ray disk
+a) C, A, D, B
+b) A, C, D, B
+c) B, D, C, A
+d) C, A, B, D
+ANS: a
+EXP: Typical sizes: CD about 700 MB, DVD 4.7 GB, Blu-ray 25 GB a layer, hard disk hundreds of GB to several TB. The three discs also came in that order, each holding more than the last.
+
+N: 34
+U: 8
+L: p1-08-03
+T: Web conferencing
+Q: Which statements are true of web conferencing?
+A. It uses the internet to make the conference possible
+B. Many computers are used, all connected over the internet
+C. Delegates cannot leave once they have joined
+D. It takes place in real time
+a) A and B only
+b) A, B and C only
+c) C and D only
+d) A, B and D
+ANS: d
+EXP: Anyone can leave an online meeting at any time, so C is false, and that removes b and c. Since it is held in real time (synchronous), D must be included, which makes option a incomplete.
+
+N: 35
+U: 8
+L: p1-08-01
+T: ICT terms
+Q: Match the ICT terms in List I with the meanings in List II.
+| List I (Term) | List II (Meaning) |
+| A. Software | I. A program that opens and displays web pages |
+| B. Web browser | II. A mechanism that isolates a network and lets only certain traffic through |
+| C. PDA | III. Programs that enable the hardware to do different tasks |
+| D. Firewall | IV. A small mobile computing device |
+a) A-I, B-III, C-IV, D-II
+b) A-II, B-I, C-IV, D-III
+c) A-III, B-I, C-IV, D-II
+d) A-I, B-III, C-II, D-IV
+ANS: c
+EXP: A browser displays web pages (B-I) and a firewall filters traffic (D-II); only option c has both. PDA stands for personal digital assistant, the hand-held device used before smartphones.
+
+N: 36
+U: 9
+L: p1-09-03
+T: Water pollutants, lead
+Q: The excess presence of which substance in drinking water can raise human blood pressure?
+a) Sulphate
+b) Zinc
+c) Lead
+d) Copper
+ANS: c
+EXP: Lead is a cumulative poison; in adults it is linked with high blood pressure and kidney damage, and in children with harm to the brain. Excess sulphate is known for its laxative effect, and copper and zinc mainly upset the stomach.
+
+N: 37
+U: 9
+L: p1-09-02
+T: Coal combustion, emissions
+Q: Which of these are released in significant amounts when coal is burnt?
+A. Sulphur dioxide
+B. NOx
+C. Fly ash
+D. Ammonia
+a) A, B and C only
+b) A, B and D only
+c) C, D and E only
+d) A, B and E only
+ANS: a
+EXP: The sulphur in coal gives SO2, the heat joins nitrogen and oxygen into NOx, and the mineral matter is left as fly ash. Ammonia comes mainly from fertilisers and livestock. Options c and d name an item E that is not in the list at all.
+
+N: 38
+U: 9
+L: p1-09-03
+T: Water treatment, stages
+Q: Match the stages of water treatment in List I with the processes in List II.
+| List I (Stage) | List II (Process) |
+| A. Primary | I. Removal of wastes with activated charcoal and the like |
+| B. Secondary | II. Ozonisation and ultraviolet disinfection |
+| C. Tertiary | III. Removal of large pieces such as sticks, stones, rags and plastic |
+| D. Advanced | IV. Removal after flocculation and coagulation |
+a) A-III, B-IV, C-II, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-III, C-I, D-IV
+d) A-II, B-III, C-IV, D-I
+ANS: b
+EXP: Large pieces go first (A-III), which leaves a and b. This scheme then puts adsorption on charcoal in the tertiary stage and disinfection by ozone or UV at the very end. Disinfection comes last so that germs are killed in water that is already clear.
+
+N: 39
+U: 9
+L: p1-09-05
+T: Geothermal energy, hazards
+Q: Which are environmental hazards of geothermal power plants?
+A. Noise pollution
+B. Production of SO2 and NOx
+C. Production of H2S (a toxic gas)
+D. Production of CO2
+a) A only
+b) B and D only
+c) C only
+d) A, B, C and D
+ANS: d
+EXP: Drilling and escaping steam are noisy, and the steam brings up gases from inside the earth, such as hydrogen sulphide with its smell of rotten eggs and carbon dioxide. The amounts are far below those of a coal plant, but the question asks about presence, not about quantity.
+
+N: 41
+U: 1
+L: p1-01-04
+T: SWAYAM, credits
+Q: A SWAYAM course is classified by the number of ____ of engagement and the number of video hours.
+a) semesters
+b) months
+c) weeks
+d) years
+ANS: c
+EXP: SWAYAM courses are described in weeks, for example a 4-week, 8-week or 12-week course, and the credits go up with the length. A semester is the unit of a college programme, not of a MOOC.
+
+N: 42
+U: 10
+L: p1-10-01
+T: Nalanda, libraries
+Q: The ancient buildings Ratnasagara, Ratnadadhi and Ratnaranjaka were part of which ancient Indian university?
+a) Takshashila
+b) Odantapuri
+c) Nalanda
+d) Sridhanya Katak
+ANS: c
+EXP: They were the three library buildings of Nalanda, and the whole library area was called Dharmaganja. Ratna means jewel: the names speak of the books as an ocean and a delight of jewels.
+
+N: 43
+U: 10
+L: p1-10-05
+T: Value education
+Q: Value-based education should include universal human values such as
+A. Isolation
+B. Non-violence
+C. Peace
+D. Righteous conduct
+E. Punishment for crime
+a) A, B only
+b) B, C and D only
+c) C, D and E only
+d) A, C and E only
+ANS: b
+EXP: The usual list of five universal values is truth, righteous conduct, peace, love and non-violence. Isolation is not a value, and punishment is the work of the law, so every option with A or E is out.
+
+N: 44
+U: 10
+L: p1-10-04
+T: Colleges, years
+Q: Arrange these colleges in the order of their establishment.
+A. Daly College
+B. St. Stephen's College
+C. Bengal National College
+D. Bengal Technical Institute
+E. St. Xavier's College (Calcutta)
+a) C, E, D, B, A
+b) D, A, B, E, C
+c) E, B, A, D, C
+d) B, A, E, C, D
+ANS: c
+EXP: St. Xavier's, Calcutta, 1860; St. Stephen's, Delhi, 1881; Daly College, Indore, 1882. The Bengal Technical Institute and the Bengal National College both came out of the Swadeshi movement in 1906, the Institute a few weeks earlier. Only option c begins with the oldest, E.
+
+N: 45
+U: 10
+L: p1-10-02
+T: Commissions, recommendations
+Q: Match the commissions in List I with the recommendations in List II.
+| List I (Commission) | List II (Recommendation) |
+| A. Knowledge Commission | I. Grants for collegiate education |
+| B. Council of Education (before Independence) | II. Improvement of teaching at the university level |
+| C. Hunter Commission | III. Setting up 50 National Universities |
+| D. Kothari Commission | IV. Setting up a university in Bengal |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: Fifty National Universities was the proposal of the National Knowledge Commission (A-III), and only option c has it. The Council of Education in Bengal proposed a university at Calcutta in 1845, twelve years before the first three universities opened in 1857.
+
+P: (Passage summarised in our own words.) The early 15th century opened a new age for Oriya poets and a glorious time for Orissa. Kapilendra Dev (1434-67) took the kingdom from the Gangas, a southern dynasty. He spread his rule to the river Krishna in the south and Gulbarga in the west, and brought people of many languages under one administration. His victories gave the Oriyas confidence, and they turned to developing their language and literature; the great poet Sarala Das belongs to this time. The king put an Oriya poem into his Sanskrit work *Parashurama Vyayoga*, made Oriya the state language in place of Sanskrit and Tamil, and issued many royal orders in it. His deep devotion to Jagannatha also helped to create a creative atmosphere.
+
+N: 46
+U: 3
+L: p1-03-02
+T: Passage: Kapilendra Dev and Oriya
+Q: Which monarch is credited with opening a new horizon for Oriya poets at the start of the 15th century?
+a) Kapilendra Dev
+b) Sarala Das
+c) Tulsidas
+d) Kalidasa
+ANS: a
+EXP: The question asks for a monarch, and only Kapilendra Dev is a king. Sarala Das is named in the passage too, but as the poet of that age.
+
+N: 47
+U: 3
+L: p1-03-02
+T: Passage: Kapilendra Dev and Oriya
+Q: What was an important cultural effect of Kapilendra Dev's victories and his unification of different peoples?
+a) The decline of the Oriya language
+b) The rise of the Sanskrit language
+c) The encouragement of literary writing in Oriya
+d) A ban on all regional languages
+ANS: c
+EXP: Confidence from the victories turned the Oriyas to their own language and literature. Option b reverses the facts, because Oriya took the place of Sanskrit as the state language.
+
+N: 48
+U: 3
+L: p1-03-02
+T: Passage: Kapilendra Dev and Oriya
+Q: Up to which river in the south did Kapilendra Dev's campaigns extend the dominion of Orissa?
+a) Godavari
+b) Krishna
+c) Kaveri
+d) Tungabhadra
+ANS: b
+EXP: The passage gives the Krishna as the southern limit and Gulbarga as the western one. All four are rivers of the south, so general knowledge will not decide it; go back to the line.
+
+N: 49
+U: 3
+L: p1-03-02
+T: Passage: Kapilendra Dev and Oriya
+Q: How did Kapilendra Dev show his support for the Oriya language in *Parashurama Vyayoga*?
+a) By writing the whole work in Oriya
+b) By including an Oriya poem
+c) By translating it into many languages
+d) By prohibiting Sanskrit and Tamil
+ANS: b
+EXP: The work itself is in Sanskrit, with one Oriya poem placed in it, so option a says too much. Replacing Sanskrit and Tamil as the state language was a separate act, and replacing is not the same as prohibiting.
+
+N: 50
+U: 3
+L: p1-03-02
+T: Passage: Kapilendra Dev and Oriya
+Q: Devotion to which deity added to the creative atmosphere in Orissa?
+a) Shiva
+b) Vishnu
+c) Jagannath
+d) Lakshmi
+ANS: c
+EXP: The passage names Jagannatha. Jagannath is worshipped as a form of Vishnu, so option b may look right, but a comprehension question wants the name that the text gives.

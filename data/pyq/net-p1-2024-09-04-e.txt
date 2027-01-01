@@ -1,0 +1,691 @@
+# id: net-p1-2024-09-04-e
+# title: UGC NET Paper 1, 4 September 2024, evening
+# exam: UGC NET
+# cycle: June 2024
+# short: 4 Sep 2024 E
+# paper: 1
+# held: 4 September 2024, second shift
+# sort: 2024.06
+# key: Answer key published by Vision JRF (a coaching site, not NTA); the page does not say whether it follows NTA's final key
+# source: https://visionjrf.com/previous-year-papers/p1-2024-09-04-e (the two data tables of questions 1-5 from https://prepp.in/paper/ugc-net-paper-1-previous-paper-04-sep-2024-shift-2-68506692fe90b5827566267c)
+# complete: no, 49 of 50; question 34 left out because it is given only as a picture we could not read
+
+P: Table I. Total sale of ice cream by year, in crore rupees.
+|! Year | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| Sale | 7500 | 8200 | 8500 | 8000 | 8500 | 9500 |
+Table II. Share of each company in the sale of ice cream in 2020.
+|! Company | Amul | Wadilal | Baskin Robbins | Warna | Kwality | Others |
+| Share | 28% | 13% | 10% | 6% | 35% | 8% |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentages, two tables
+Q: What is the difference between the sales of Amul and Warna in 2020, in crore rupees?
+a) 1804
+b) 2380
+c) 1870
+d) 1760
+ANS: c
+EXP: The difference of the shares is 28 - 6 = 22%, and 22% of 8500 = 1870. Subtracting the shares first saves one multiplication. Option b, 2380, is the sale of Amul alone.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Average annual increase, table
+Q: What is the average annual rate of increase in the sale of ice cream in 2023 as compared with 2018?
+a) 5.33%
+b) 26.67%
+c) 6.67%
+d) 10%
+ANS: a
+EXP: Total increase = 2000/7500 x 100 = 26.67%; over the 5 years from 2018 to 2023 that is 26.67/5 = 5.33% a year. Option b forgets to divide, and dividing by 4 gives the 6.67 of option c. Count the gaps between the years, not the years.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Percentages, two tables
+Q: If the market shares of the companies in 2021 are the same as in 2020, what is the change in the turnover of Amul from 2020 to 2021?
+a) Rs 175 crore increase
+b) Rs 140 crore decrease
+c) Rs 175 crore decrease
+d) Rs 140 crore increase
+ANS: b
+EXP: The total falls from 8500 to 8000, a fall of 500, and 28% of 500 = 140 crore. The total went down, so the answer must be a decrease. 175 is 35% of 500, the figure for Kwality.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Market share, two tables
+Q: Wadilal's sale rises by 38% from 2020 to 2023, and the shares of the other companies fall accordingly. What is Wadilal's market share in 2023?
+a) 17.5%
+b) 18%
+c) 16.94%
+d) 16.05%
+ANS: d
+EXP: Wadilal in 2020 = 13% of 8500 = 1105; after a 38% rise = 1524.9; share in 2023 = 1524.9/9500 x 100 = 16.05%. Multiplying the share itself, 13 x 1.38 = 17.94, gives the near-miss in option b, because the total sale has grown as well.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Percentage change, two tables
+Q: The market shares in 2023 are the same as in 2020. In 2024 the sale of ice cream increases by 10%, but Amul's share falls to 23%. What is the percentage change in Amul's turnover from 2023 to 2024?
+a) 9.64% increase
+b) 9.64% decrease
+c) 17.86% increase
+d) 17.86% decrease
+ANS: b
+EXP: Turnover = total x share, so new/old = 1.10 x 23/28 = 0.9036, a fall of 9.64%. The total of 9500 cancels out. Option d, 17.86%, is the fall in the share alone (5/28), without the 10% growth of the market.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-03
+T: Self-regulated learning, steps
+Q: Arrange the steps of the cycle of self-regulated learning in logical order.
+A. Setting goals
+B. Regulating learning
+C. Enacting tactics and strategies
+D. Analysing the task
+E. Devising plans
+a) E, D, B, A, C
+b) B, C, E, D, A
+c) D, A, E, C, B
+d) A, E, C, B, D
+ANS: c
+EXP: A learner first sees what the task asks for, then sets a goal, plans, carries out the plan, and finally checks and adjusts. You cannot set a goal for a task that you have not understood, so D comes before A, and only options b and c allow that.
+
+N: 7
+U: 1
+L: p1-01-03
+T: Memory, interference
+Q: Interference in which content learnt earlier hinders the recall of newly learnt material is called
+a) Retroactive inhibition
+b) Proactive inhibition
+c) Attention inhibition
+d) Response inhibition
+ANS: b
+EXP: Proactive means acting forward: the old blocks the new. Retroactive means acting backward: the new blocks the old. Dialling your old phone number when you want the new one is proactive inhibition.
+
+N: 8
+U: 1
+L: p1-01-01
+T: Recall and recognition
+Q: Anna can think of what to buy at the grocery store without any prompts. Which ability is she using?
+a) Recognise
+b) Recite
+c) Recall
+d) Memorise
+ANS: c
+EXP: To recall is to bring something back from memory without a cue. To recognise is to pick it out when it is in front of you, as on a shelf or in a multiple-choice question. "Without any prompts" is the deciding phrase.
+
+N: 9
+U: 1
+L: p1-01-04
+T: SWAYAM Prabha channels
+Q: Who provides the content for SWAYAM Prabha Channel 11, on social sciences and humanities?
+a) CEC, New Delhi
+b) IGNOU, New Delhi
+c) IIT, Delhi
+d) IIT, Madras
+ANS: b
+EXP: In the numbering used at the time, channels 1 to 10 carried CEC and UGC content and the next group, starting with 11, was IGNOU's. The subject does not help here, since CEC also covers the humanities.
+
+N: 10
+U: 1
+L: p1-01-05
+T: Digital teaching tools
+Q: Which tools are suitable for making interactive quizzes that give immediate feedback?
+A. Google Forms
+B. Adobe Illustrator
+C. Kahoot
+D. Audacity
+E. Camtasia
+a) B, C and E only
+b) A, C, D and E only
+c) A and C only
+d) B, D and E only
+ANS: c
+EXP: Google Forms has a quiz mode that marks answers at once, and Kahoot is a game-like quiz. Illustrator is for drawing, Audacity for editing sound and Camtasia mainly for recording the screen and editing video.
+
+N: 11
+U: 2
+L: p1-02-01
+T: Interpretivism
+Q: Which option stands for the epistemological orientation of qualitative research?
+a) Deductivism
+b) Positivism
+c) Objectivism
+d) Interpretivism
+ANS: d
+EXP: Interpretivism holds that the social world has to be understood through the meanings people give to it. Positivism is the epistemology of quantitative research, and objectivism is an ontological position about what reality is.
+
+N: 12
+U: 2
+L: p1-02-03
+T: Internal validity, mortality
+Q: Participants leave a study that runs for a long time. Which threat to internal validity is this?
+a) Testing
+b) Instrumentation
+c) Mortality
+d) Maturation
+ANS: c
+EXP: Loss of participants is called mortality or attrition; those who stay may differ from those who leave. Maturation tempts because the study is long, but it means natural changes inside the participants, such as growing older or tired.
+
+N: 13
+U: 2
+L: p1-02-07
+T: APA style, journal article
+Q: In APA style, in which order do the elements of a reference to a journal article come?
+A. Volume number
+B. Year of publication
+C. DOI
+D. Title of the article
+E. Name of the journal
+a) C, D, B, A, E
+b) B, D, E, A, C
+c) D, E, A, B, C
+d) D, E, C, A, B
+ANS: b
+EXP: APA is an author-date style, so the year comes straight after the author: Author (Year). Title. *Journal*, *volume*(issue), pages. DOI. Only option b starts with the year.
+
+N: 14
+U: 2
+L: p1-02-03
+T: Variables, continuous and discrete
+Q: Which of these are continuous variables?
+A. The number of tails in 100 tosses of a coin
+B. The weight of the students in a school
+C. Marks in an objective-type examination
+D. The height of the plants in a field
+a) A and B only
+b) C and D only
+c) A and C only
+d) B and D only
+ANS: d
+EXP: A continuous variable can take any value in a range, so it is measured: weight, height. A discrete variable is counted and jumps in steps: tails, and marks in an objective paper.
+
+N: 15
+U: 2
+L: p1-02-06
+T: Non-parametric tests
+Q: Which of these are non-parametric tests?
+A. F-test
+B. U-test
+C. H-test
+D. t-test
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: b
+EXP: The Mann-Whitney U-test and the Kruskal-Wallis H-test work on ranks and assume no normal distribution. They are the partners of the t-test (two groups) and the F-test or ANOVA (three or more groups), which are parametric.
+
+N: 16
+U: 4
+L: p1-04-05
+T: McLuhan, hot and cool media
+Q: A cartoon is of which type of definition?
+a) High definition
+b) Low definition
+c) Neutral definition
+d) Negative definition
+ANS: b
+EXP: This is Marshall McLuhan's idea. A cartoon gives little visual detail, so the viewer has to fill in the rest: low definition, a cool medium. A photograph is packed with detail and is high definition, a hot medium.
+
+N: 17
+U: 8
+L: p1-08-03
+T: Downtime
+Q: The period in which a communication network does not work is called
+a) Time fit
+b) Uptime
+c) Downtime
+d) Loadtime
+ANS: c
+EXP: A system that is not working is "down", so the period is downtime, and uptime is its opposite. Load time is how long a page or a program takes to open.
+
+N: 18
+U: 4
+L: p1-04-05
+T: McLuhan, concepts
+Q: Which concepts are related to mass communication?
+A. Global village
+B. Medium is the message
+C. The extension of man
+D. Pop culture prophet
+a) A, D only
+b) A, B and C only
+c) B, C and D only
+d) A and B
+ANS: b
+EXP: All three are Marshall McLuhan's: the world as a global village, the medium as the message, and media as extensions of man, from the subtitle of *Understanding Media* (1964). D is a label that others gave to McLuhan, a description of a person and not a concept. Option d is incomplete.
+
+N: 19
+U: 4
+L: p1-04-05
+T: Drama, four forms
+Q: In the western view, drama as a mode of communication has four forms. Which are they?
+A. Tragedy
+B. Comedy
+C. Serious drama
+D. Melodrama
+E. Character drama
+a) A, B, C, D only
+b) B, C, E only
+c) A, C, D, E only
+d) A, B, D, E only
+ANS: a
+EXP: The question says four, so option b with three cannot be right. Tragedy and comedy come from the Greeks, and serious drama and melodrama are forms of the 18th and 19th centuries. Character is an element found in every play, not a form of its own.
+
+N: 20
+U: 4
+L: p1-04-05
+T: Media history, order
+Q: Which is the correct chronological order?
+A. Launch of Twitter
+B. Launch of Facebook
+C. Appearance of social network sites
+D. Launch of Sputnik
+E. The *War of the Worlds* broadcast
+a) A, C, B, E, D
+b) E, D, C, B, A
+c) B, E, D, A, C
+d) C, B, A, D, E
+ANS: b
+EXP: Orson Welles's radio broadcast was in 1938, Sputnik in 1957, the first social network sites in the late 1990s, Facebook in 2004 and Twitter in 2006. The radio play is the oldest, and only option b starts with it.
+
+N: 21
+U: 5
+L: p1-05-06
+T: Successive discounts
+Q: Three successive discounts of 15%, 20% and 40% on a marked price are equal to a single discount of
+a) 75%
+b) 40.8%
+c) 59.2%
+d) 67.5%
+ANS: c
+EXP: 0.85 x 0.80 x 0.60 = 0.408, so the buyer pays 40.8% and the discount is 59.2%. Option b is what is paid, not what is taken off, and option a simply adds the three.
+
+N: 22
+U: 5
+L: p1-05-07
+T: Work and time
+Q: 15 men working 8 hours a day finish a piece of work in 18 days. How many men are needed to finish the same work in 6 days, working 12 hours a day?
+a) 24 men
+b) 26 men
+c) 28 men
+d) 30 men
+ANS: d
+EXP: Total work = 15 x 8 x 18 = 2160 man-hours; men needed = 2160/(6 x 12) = 30. As a check: a third of the days needs 3 times the men (45), and 12 hours in place of 8 brings that down to 45 x 8/12 = 30.
+
+N: 23
+U: 5
+L: p1-05-01
+T: Alphanumeric series
+Q: Find the next term in the series 2Z5, 7Y7, 14X9, 23W11, 34V13, ?
+a) 27U24
+b) 45U15
+c) 47U15
+d) 47U14
+ANS: c
+EXP: First numbers 2, 7, 14, 23, 34 rise by 5, 7, 9, 11, so add 13 to get 47. The letters go back one at a time to U, and the last numbers rise by 2 to 15. Option b adds 11 again, and d has the wrong last number.
+
+N: 24
+U: 5
+L: p1-05-02
+T: Coding and decoding
+Q: If TREND is coded as QUBQA, how is STRAY coded?
+a) PVPDV
+b) PWPDW
+c) PWODV
+d) QWPEW
+ANS: c
+EXP: The shifts alternate: T - 3 = Q, R + 3 = U, E - 3 = B, N + 3 = Q, D - 3 = A. So S - 3 = P, T + 3 = W, R - 3 = O, A + 3 = D, Y - 3 = V, giving PWODV. The third letter O is enough to choose option c.
+
+N: 25
+U: 5
+L: p1-05-07
+T: Average speed
+Q: A person travels from X to Y at 30 km/hr and returns at a speed 50% higher. What is the average speed for the whole journey?
+a) 37.5 km/hr
+b) 37 km/hr
+c) 36 km/hr
+d) 38 km/hr
+ANS: c
+EXP: The return speed is 45 km/hr. For equal distances, average speed = 2ab/(a + b) = 2 x 30 x 45/75 = 36. The plain average, 37.5, is the trap: more time is spent at the slower speed, so the true average is always lower than that.
+
+N: 26
+U: 6
+L: p1-06-06
+T: Begging the question
+Q: Which fallacy is committed here? "People who lack arrogance are intelligent, because intelligent people do not have arrogance."
+a) Equivocation
+b) Fallacy of division
+c) Begging the question
+d) Fallacy of composition
+ANS: c
+EXP: The reason links the same two ideas as the conclusion and only changes their places, so the argument goes round in a circle and proves nothing new. Composition and division are about parts and wholes, and no word changes its meaning here.
+
+N: 27
+U: 6
+L: p1-06-02
+T: Square of opposition, contraries
+Q: Which proposition is the contrary of "All cows are herbivores"?
+a) All herbivores are cows.
+b) Some cows are herbivores.
+c) Some cows are not herbivores.
+d) No cows are herbivores.
+ANS: d
+EXP: Contraries are the two universals, A and E: both cannot be true, but both can be false. Option c is the contradictory, which is the usual confusion, and option b is the subaltern.
+
+N: 28
+U: 6
+L: p1-06-03
+T: Logical equivalence
+Q: Which statements are logically equivalent?
+A. All cows are herbivores.
+B. All herbivores are cows.
+C. Some herbivores are cows.
+D. No cows are non-herbivores.
+a) A and B only
+b) B and D only
+c) B and C only
+d) A and D only
+ANS: d
+EXP: D is the obverse of A: change the quality and replace the predicate by its complement. B turns A round, which is not allowed for a universal affirmative. C follows from A by conversion by limitation, but it says less, so it is not equivalent.
+
+N: 29
+U: 6
+L: p1-06-02
+T: Square of opposition, subcontraries
+Q: Which propositions cannot both be false, though both can be true?
+A. All cows are herbivores.
+B. No cows are herbivores.
+C. Some cows are herbivores.
+D. Some cows are not herbivores.
+a) A and D only
+b) C and D only
+c) B and C only
+d) A and C only
+ANS: b
+EXP: These are subcontraries, the two particulars I and O. If "some are" is false, then none are, and so "some are not" must be true. Options a and c are contradictories, where exactly one is true.
+
+N: 30
+U: 6
+L: p1-06-08
+T: Upamana
+Q: In classical Indian philosophy, the source of knowledge that rests on knowing an object as similar to one already known is called
+a) Shabda
+b) Pratyaksha
+c) Anumana
+d) Upamana
+ANS: d
+EXP: Upamana is comparison: told that a gavaya (wild ox) looks like a cow, one recognises it in the forest. Shabda is testimony, pratyaksha is perception and anumana is inference from a sign.
+
+N: 31
+U: 8
+L: p1-08-01
+T: Computer generations
+Q: Which electronic technology is the key technology of fourth-generation computers?
+a) Transistor
+b) Integrated circuit (IC)
+c) Vacuum tube
+d) Microprocessor
+ANS: d
+EXP: The order is vacuum tube (first), transistor (second), integrated circuit (third), microprocessor (fourth). The fourth generation began around 1971 with the Intel 4004, a whole CPU on one chip.
+
+N: 32
+U: 8
+L: p1-08-04
+T: CAPTCHA
+Q: Many websites ask you to complete an "I'm not a robot" test. Which data issue is this an example of?
+a) Accuracy
+b) Matching
+c) Quality
+d) Security
+ANS: d
+EXP: Such a test (CAPTCHA) keeps automated programs from making false accounts, sending spam or guessing passwords, so it is a security measure. It does nothing to check whether the data you enter are accurate.
+
+N: 33
+U: 8
+L: p1-08-02
+T: Kinds of memory
+Q: Choose the right order of words for the blanks.
+"____ is a small memory on the CPU itself. ____ is a form of ROM used in embedded devices such as washing machines and smartphones. ____ is used in a PC to store the BIOS. ____ is a scheme in which secondary memory is addressed as if it were part of main memory. ____ is very fast memory that holds data on the programs that are running."
+A. ROM
+B. RAM
+C. Cache memory
+D. Flash memory
+E. Virtual memory
+a) D, C, A, E, B
+b) C, D, A, E, B
+c) C, D, B, E, A
+d) B, D, A, C, E
+ANS: b
+EXP: The memory on the CPU is cache (C first), which leaves b and c. The BIOS must survive when the power is off, so it is kept in ROM and not in RAM, which decides for b. Virtual memory uses part of the disk as if it were RAM.
+
+N: 35
+U: 8
+L: p1-08-01
+T: Computer hardware, BIOS and CMOS
+Q: Match List I with List II.
+| List I | List II |
+| A. Motherboard | I. Stores the date, time and system configuration for the BIOS |
+| B. BIOS | II. Lets the processor and the other hardware work and communicate |
+| C. CMOS | III. Transfers the contents of a web page to a browser for viewing |
+| D. HTTP | IV. Initialises and tests the hardware and loads an operating system at start-up |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: HTTP carries web pages (D-III), which leaves a and c. The two differ on BIOS and CMOS: the BIOS is the program that starts the machine, and CMOS is the small battery-backed memory that keeps the date, time and settings.
+
+N: 36
+U: 9
+L: p1-09-07
+T: Kyoto Protocol
+Q: Under the Kyoto Protocol, what reduction below 1990 levels was set for greenhouse gases in the first commitment period, 2008-12?
+a) 1.0%
+b) 5.2%
+c) 10.4%
+d) 20.0%
+ANS: b
+EXP: The industrialised countries together were to cut their emissions by about 5.2% on average below 1990 levels. The protocol was adopted in 1997 and came into force in 2005. For the second period, 2013-20, the figure was at least 18%.
+
+N: 37
+U: 9
+L: p1-09-05
+T: Biogas
+Q: Which of these are biogases?
+A. Marsh gas
+B. Swamp gas
+C. Producer gas
+D. Compost gas
+E. Flue gas
+a) A, B and D only
+b) B, C and E only
+c) A, C and E only
+d) C, D and E only
+ANS: a
+EXP: Biogas, mostly methane, forms when organic matter decays without air, as in a marsh, a swamp or a compost heap. Producer gas is made by passing air over hot coal or coke, and flue gas is the exhaust of burning fuel, so C and E go out.
+
+N: 38
+U: 9
+L: p1-09-02
+T: Particulate matter, modes
+Q: Which of these is considered the finest particulate matter?
+a) Fine mode particles
+b) Nucleation mode particles
+c) Aitken mode particles
+d) Accumulation mode particles
+ANS: b
+EXP: Nucleation is the birth of particles from gases, so these are the smallest, only a few nanometres across. They grow into the Aitken mode and then into the accumulation mode. "Fine" sounds right, but it is the broad class that holds all three.
+
+N: 39
+U: 9
+L: p1-09-04
+T: Climate forcing, natural
+Q: Which of these is an example of natural climate forcing?
+a) Greenhouse gases
+b) Volcanic eruptions
+c) Changes in land use
+d) Tropospheric aerosols
+ANS: b
+EXP: Volcanoes throw sulphur dioxide into the stratosphere, where it turns into fine droplets that reflect sunlight and cool the earth for a year or two. Changes in the sun's output are the other usual example. The remaining options are counted as human (anthropogenic) forcing.
+
+N: 40
+U: 9
+L: p1-09-03
+T: Pyrolysis
+Q: Which statements about pyrolysis are true?
+A. It causes less air pollution than complete incineration.
+B. It is done in the presence of oxygen.
+C. In place of oxidation, a complex series of decomposition and other chemical reactions takes place.
+D. It often produces useful materials.
+E. It is a high-temperature thermal process and an alternative to incineration.
+a) A, B, C and D only
+b) A, C, D and E only
+c) B, C, D and E only
+d) A, B and E only
+ANS: b
+EXP: Pyrolysis is heating without oxygen, or with very little of it, so B is false, and b is the only option without B. Waste breaks down into char, oil and gas, which can be used. C and B contradict each other, which is a clue in itself.
+
+N: 41
+U: 10
+L: p1-10-04
+T: Foreign universities in India
+Q: Which foreign university was the first to set up a campus at GIFT City, Gujarat?
+a) London University, Britain
+b) Queen's University, Ireland
+c) Deakin University, Australia
+d) Moscow University, Russia
+ANS: c
+EXP: Deakin University was the first to get approval, in 2023, and opened its campus there in 2024. The University of Wollongong, also from Australia, followed. GIFT City has its own regulator (the IFSCA), so UGC's rules of 2023 for foreign universities do not apply to it.
+
+N: 42
+U: 10
+L: p1-10-06
+T: NEP 2020, multidisciplinary universities
+Q: The National Education Policy 2020 recommended moving towards
+a) suburban universities
+b) single-discipline universities
+c) multi-disciplinary universities
+d) specialised universities
+ANS: c
+EXP: The policy wants all institutions to become multidisciplinary by 2040 and wants stand-alone, single-stream institutions to be phased out. Options b and d name the very thing that it wants to move away from.
+
+N: 43
+U: 10
+L: p1-10-04
+T: Foreign collaborations of universities
+Q: Which public sector universities have the highest number of collaborations with foreign universities?
+A. Indian Institute of Technology, Kanpur
+B. Indian Institute of Science, Bengaluru
+C. Pondicherry University
+D. North-Eastern Hill University, Shillong
+E. Gujarat Vidyapeeth
+a) A, B, C only
+b) B, C, D only
+c) C, D, E only
+d) A, D, E only
+ANS: a
+EXP: IIT Kanpur and IISc are research institutions with partners all over the world, so both should be in the answer, and only option a has the two together. This is a fact of its time; reason it out from the size of research and do not try to learn the numbers.
+
+N: 44
+U: 10
+L: p1-10-04
+T: Stand-alone professional universities
+Q: Which come under stand-alone professional universities?
+A. Universities of Journalism
+B. Law Universities
+C. Health Science Universities
+D. Technical Universities
+E. Homeopathy Universities
+a) A, B, C only
+b) A, B, D only
+c) C, D, E only
+d) B, C, D only
+ANS: d
+EXP: NEP 2020, in its chapter on professional education, names stand-alone agricultural, legal, health science and technical universities and wants them to become multidisciplinary. Journalism and homeopathy are not in that list, and d is the only option without A and E.
+
+N: 45
+U: 10
+L: p1-10-02
+T: Commissions, heads
+Q: Match the commissions and committees in List I with their heads in List II.
+| List I | List II |
+| A. University Education Commission (1948-49) | I. D. S. Kothari |
+| B. Sanskrit Commission | II. K. L. Shrimali |
+| C. Education Commission (1964-66) | III. S. Radhakrishnan |
+| D. Committee on Higher Education for Rural Areas (1954) | IV. Suniti Kumar Chatterji |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: The first commission after Independence is known by the name of its chairman, Radhakrishnan, and that of 1964-66 by the name of Kothari. A-III is found only in option c. The Shrimali committee's report led to the rural institutes.
+
+P: (Passage summarised in our own words.) Rabindranath Tagore founded Santiniketan to build a culture that is Bengali and Indian in its roots and still has meaning for the modern world. He set up the Ashram-Sammilani, elected students with teachers in charge, to look after the daily running of the school. Students' unions usually exist to guard their members' rights; this body did more. It held a court for serious offences and met twice a month, on the new-moon and full-moon nights. Among the villagers of Silaidaha Tagore saw that self-help, self-rule and self-respect could free rural people, and that society should rule, not the state imported from Europe. The rural work at Sriniketan, begun in 1922, aimed at equal respect, equal participation and equal distribution of wealth.
+
+N: 46
+U: 3
+L: p1-03-02
+T: Passage: Santiniketan
+Q: What is the main aim of Santiniketan?
+a) To spread the culture of Kolkata
+b) To ignore Western influences completely
+c) To stress a culture that is Bengali and Indian and still significant to the modern world
+d) To concentrate only on traditional folk culture
+ANS: c
+EXP: The opening line joins two things, Indian roots and meaning for the modern world, and only option c has both. Words such as "completely" in b and "only" in d are warning signs of an option that goes too far.
+
+N: 47
+U: 3
+L: p1-03-02
+T: Passage: Santiniketan
+Q: What was the aim of the Ashram-Sammilani?
+a) To work as a typical students' union
+b) To talk about the rights of students
+c) To look after the running of the school, with elected students and teachers in charge
+d) To manage the finances of the institution
+ANS: c
+EXP: The passage mentions the usual students' union only to show the difference, so a and b are traps taken from that comparison. Finance is never mentioned.
+
+N: 48
+U: 3
+L: p1-03-02
+T: Passage: Santiniketan
+Q: How often did the Ashram-Sammilani meet?
+a) Once a year
+b) Twice a month
+c) Weekly
+d) Monthly
+ANS: b
+EXP: It met on the nights of the new moon and of the full moon, and each comes about once a month, which makes two meetings. Someone who notices only one of the two would mark "monthly".
+
+N: 49
+U: 3
+L: p1-03-02
+T: Passage: Santiniketan
+Q: What did Rabindranath Tagore realise while staying at Silaidaha?
+a) Only education can uplift society.
+b) Society should rule, not the state imported from Europe.
+c) Industrialisation is the main key to prosperity.
+d) The traditional model of governance is the best approach.
+ANS: b
+EXP: This is stated directly in the lines on Silaidaha. Option a sounds like something an educator would say, but the passage speaks there of self-help, self-rule and self-respect, not of education alone.
+
+N: 50
+U: 3
+L: p1-03-02
+T: Passage: Santiniketan
+Q: Which principles did Tagore apply in the rural development programme of Sriniketan?
+a) Centralised governance
+b) Industrial growth
+c) Equal respect, participation and distribution of wealth
+d) Personal growth above the welfare of the community
+ANS: c
+EXP: The last line of the passage gives the three equal things: respect, participation and distribution. Options a and d are the opposite of a co-operative spirit, so they can be dropped at once.

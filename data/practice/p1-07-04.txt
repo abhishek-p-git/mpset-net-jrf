@@ -1,0 +1,207 @@
+# id: pr-p1-07-04
+# title: Practice: Data: sources, kinds and governance
+# paper: 1
+# lesson: p1-07-04
+
+N: 1
+U: 7
+T: Scales of measurement
+Q: Match the variable with its scale of measurement.
+| A. Order in which runners finish a race | I. Nominal |
+| B. Numbers on the players' jerseys | II. Ordinal |
+| C. Time taken by each runner, in seconds | III. Interval |
+| D. Temperature of the track in Celsius | IV. Ratio |
+a) A-II, B-I, C-III, D-IV
+b) A-I, B-II, C-IV, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: Jersey numbers are only names, and the finishing order has no equal steps. Time has a true zero (ratio), while 0 degrees Celsius does not mean "no temperature" (interval). Option a swaps the last two, which is the usual slip.
+
+N: 2
+U: 7
+T: Primary and secondary data
+Q: The Census office counts the households of a district. A scholar later uses the printed census tables for a thesis. What are the data for the office and for the scholar, respectively?
+a) Primary and secondary
+b) Secondary and primary
+c) Primary for both
+d) Secondary for both
+ANS: a
+EXP: The office collected the data first hand, so they are primary for it. The scholar takes over what others collected, so they are secondary. The kind depends on the user, not on the numbers.
+
+N: 3
+U: 7
+T: Discrete and continuous data
+Q: Which of these are continuous variables?
+A. Number of books issued in a day
+B. Weight of a parcel
+C. Number of villages in a tahsil
+D. Time taken to solve a paper
+a) A and B only
+b) A and C only
+c) C and D only
+d) B and D only
+ANS: d
+EXP: Weight and time are measured and can take any value in between. Books and villages are counted in whole steps, so they are discrete, however large the count may be.
+
+N: 4
+U: 7
+T: Steps from data to meaning
+Q: Arrange these steps in the order in which raw data are usually handled.
+A. Tabulation
+B. Interpretation
+C. Editing
+D. Classification
+a) D, C, A, B
+b) C, D, A, B
+c) C, A, D, B
+d) D, A, C, B
+ANS: b
+EXP: Mistakes are removed first (editing), like is put with like (classification), then the classes are set out in rows and columns (tabulation). Interpretation comes last. A table cannot be made before the classes are fixed, which removes option c.
+
+N: 5
+U: 7
+T: Exclusive and inclusive classes
+Q: Marks are grouped in the exclusive classes 0-10, 10-20, 20-30 and 30-40. In which class does a mark of exactly 20 fall?
+a) 10-20
+b) 20-30
+c) In both classes
+d) In neither class
+ANS: b
+EXP: In exclusive classes the upper limit is left out, so 20 belongs to 20-30. In inclusive classes (10-19, 20-29) the question does not arise, because no limit appears twice.
+
+N: 6
+U: 7
+T: Ratio scale, true zero
+Q: Read the assertion and the reason.
+Assertion (A): It is wrong to say that a day of 30 degrees Celsius is twice as hot as a day of 15 degrees Celsius.
+Reason (R): The Celsius scale has no true zero.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: "Twice as much" needs a zero that means "nothing at all". Zero degrees Celsius is only the freezing point of water, so Celsius is an interval scale. Differences may be compared, ratios may not.
+
+N: 7
+U: 7
+T: Data portals of India
+Q: Which organisation runs the National Data and Analytics Platform (NDAP), opened to the public in 2022?
+a) Registrar General of India
+b) National Informatics Centre
+c) Reserve Bank of India
+d) NITI Aayog
+ANS: d
+EXP: NDAP is a platform of NITI Aayog that puts data sets of many ministries into one format. The National Informatics Centre is the tempting option, because it hosts many government sites, among them the open data portal data.gov.in.
+
+N: 8
+U: 7
+T: DPDP Act, terms
+Q: A university collects the phone numbers of its applicants and uses them to send results. In the words of the Digital Personal Data Protection Act, 2023, the applicant and the university are
+a) Data Fiduciary and Data Principal
+b) Data Processor and Data Fiduciary
+c) Data Principal and Data Fiduciary
+d) Data Principal and Data Processor
+ANS: c
+EXP: The person whom the data are about is the Data Principal. The one who decides the purpose and the means is the Data Fiduciary. A Data Processor would be a company that only handles the numbers for the university, which is why option d is tempting but wrong.
+
+N: 9
+U: 7
+T: DPDP Act and Rules, statements
+Q: Which statements about the Digital Personal Data Protection Act, 2023 are correct?
+I. It applies to personal data in digital form.
+II. For the data of a person under 18, the consent of a parent or lawful guardian is needed.
+III. All its duties came into force on the day it was passed.
+a) I and II only
+b) I and III only
+c) II and III only
+d) I, II and III
+ANS: a
+EXP: The Act is limited to digital personal data and treats everyone under 18 as a child. It was passed in August 2023, but its Rules came only in November 2025, and the main duties of Data Fiduciaries are set for May 2027, so III is false.
+
+N: 10
+U: 7
+T: Privacy as a fundamental right
+Q: In which case did the Supreme Court of India hold that privacy is a fundamental right, and under which Article mainly?
+a) Kesavananda Bharati, Article 368
+b) Shreya Singhal, Article 19
+c) Maneka Gandhi, Article 14
+d) Justice K. S. Puttaswamy, Article 21
+ANS: d
+EXP: The nine-judge bench of 2017 in the Puttaswamy case placed privacy within life and personal liberty, Article 21. Shreya Singhal (2015) tempts because it is also about the internet, but it struck down section 66A of the IT Act on free speech.
+
+N: 11
+U: 7
+T: Maps of data
+Q: Match the map with its description.
+| A. Choropleth map | I. The area of each region is changed to show a value |
+| B. Isopleth map | II. Each region is shaded according to its value |
+| C. Dot map | III. Lines join places of equal value |
+| D. Cartogram | IV. One sign stands for a fixed number of cases |
+a) A-II, B-III, C-I, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-II, C-IV, D-I
+d) A-I, B-III, C-IV, D-II
+ANS: b
+EXP: "Iso" means equal, so isopleth goes with lines of equal value. A cartogram changes the size of the areas, a choropleth changes only their shade. These two are the pair that option d mixes up.
+
+N: 12
+U: 7
+T: Qualitative data in digits
+Q: A file holds these columns: PIN code, monthly income, blood group, height. For how many of them does an average make sense?
+a) 1
+b) 3
+c) 2
+d) 4
+ANS: c
+EXP: Income and height are quantities. A PIN code is written in digits but is only the name of a postal area, so its average means nothing. Counting it in gives 3, the trap in option b.
+
+N: 13
+U: 7
+T: Time series and cross-section
+Q: The literacy rate of every district of Madhya Pradesh in the single year 2011 is an example of
+a) cross-section data
+b) time series data
+c) panel data
+d) metadata
+ANS: a
+EXP: Many units at one point of time make a cross-section. A time series would follow one district through many years, and panel data would follow all districts through many years. Metadata would tell who collected the figures and how.
+
+N: 14
+U: 7
+T: Open data
+Q: Two statements are given.
+Statement I: A scanned picture of a table on a government website is the best example of open data, because everybody can see it.
+Statement II: Open data should be in a form that a machine can read and that anyone may reuse.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: d
+EXP: Being visible is not enough. Open data must be reusable, and a picture of numbers cannot be sorted or added by a program. That is why India's sharing policy of 2012 asks for machine-readable data.
+
+N: 15
+U: 7
+T: Order of laws and policies
+Q: Arrange in the order of time.
+A. National Data Sharing and Accessibility Policy
+B. Digital Personal Data Protection Act
+C. Right to Information Act
+D. Supreme Court judgment on privacy in the Puttaswamy case
+a) A, C, D, B
+b) C, A, D, B
+c) C, D, A, B
+d) C, A, B, D
+ANS: b
+EXP: RTI came in 2005, the data sharing policy in 2012, the judgment in 2017 and the Act in 2023. The judgment came before the Act, because the Act answers the right that the court had declared; this removes option d.
+
+N: 16
+U: 7
+T: Suitable average for a scale
+Q: Students rate a lecture as poor, fair, good or excellent. Which measures of the middle are suitable for these data?
+a) Mean only
+b) Mean and median only
+c) Median and mode only
+d) Mean, median and mode
+ANS: c
+EXP: The ratings are ordinal: they have an order but no equal steps, so the median and the mode may be used. A mean would assume that the step from poor to fair is as large as the one from good to excellent.

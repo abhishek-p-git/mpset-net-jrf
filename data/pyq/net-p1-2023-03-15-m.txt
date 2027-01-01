@@ -1,0 +1,684 @@
+# id: net-p1-2023-03-15-m
+# title: UGC NET Paper 1, 15 March 2023, morning
+# exam: UGC NET
+# cycle: December 2022
+# short: 15 Mar 2023 M
+# paper: 1
+# held: 15 March 2023, first shift
+# sort: 2022.12
+# key: Answer key published with the paper by Vision JRF; Human Peritus prints the same 50 answers (coaching sites, not NTA, and neither says whether it is NTA's final key)
+# source: https://visionjrf.com/previous-year-papers/p1-2023-03-15-m
+# complete: yes
+
+P: Number of mobile phones sold by five sellers, A to E, on the seven days of a week.
+|! Seller | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
+| A | 80 | 90 | 96 | 56 | 100 | 48 | 40 |
+| B | 180 | 184 | 54 | 24 | 32 | 196 | 52 |
+| C | 160 | 72 | 60 | 26 | 56 | 124 | 94 |
+| D | 120 | 92 | 24 | 128 | 104 | 68 | 152 |
+| E | 96 | 36 | 116 | 138 | 140 | 20 | 30 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Totals, table
+Q: What is the difference between the number of phones sold by A and C together on Monday and the number sold by D and E together on Wednesday?
+a) 120
+b) 100
+c) 160
+d) 40
+ANS: b
+EXP: A + C on Monday = 80 + 160 = 240. D + E on Wednesday = 24 + 116 = 140. Difference = 100. Keep a finger on the right column: reading Tuesday for Wednesday is the usual slip.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Percentage more than, table
+Q: The phones sold by B on Tuesday and Saturday together are what percent more than the phones sold by C on Thursday and Sunday together?
+a) 162.33%
+b) 262.67%
+c) 216.67%
+d) 102.67%
+ANS: c
+EXP: B = 184 + 196 = 380. C = 26 + 94 = 120. (380 - 120)/120 = 260/120 = 216.67%. 380/120 itself is 316.67%; "more than" means you must take away the 100%.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: The phones sold by A and D together on Wednesday are what percent of the phones sold by E on Sunday?
+a) 400%
+b) 200%
+c) 100%
+d) 50%
+ANS: a
+EXP: A + D = 96 + 24 = 120, and E on Sunday = 30. 120/30 = 4 times = 400%. Here the question says "percent of" and not "percent more than", so nothing is taken away.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Averages, table
+Q: What is the average of the phones sold by B on Wednesday, by E on Sunday and by D on Monday?
+a) 48
+b) 72
+c) 60
+d) 68
+ANS: d
+EXP: 54 + 30 + 120 = 204, and 204/3 = 68. The three numbers come from different rows and days, so write them down before adding.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Ratio, table
+Q: The phones sold by A on Thursday are Windows phones and Android phones in the ratio 3 : 4. How many Windows phones did A sell on Thursday?
+a) 28
+b) 48
+c) 32
+d) 24
+ANS: d
+EXP: A sold 56 phones on Thursday. 3 + 4 = 7 parts, one part = 8, so Windows phones = 3 x 8 = 24. The Android phones are 32, which is given as option c to catch a quick reader.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-03
+T: Classroom discipline
+Q: How should a teacher deal with students in order to keep good discipline in the classroom?
+a) Very strictly
+b) By letting them do what they want
+c) By complaining to the principal
+d) Politely and firmly
+ANS: d
+EXP: Firmness makes the rules clear, and politeness keeps the students' respect. Too much strictness brings fear, full freedom brings disorder, and going to the principal for every matter weakens the teacher's own standing.
+
+N: 7
+U: 1
+L: p1-01-03
+T: Learning curve, plateau
+Q: Statement I: A plateau is a period of no improvement in the learning curve.
+Statement II: In a plateau, the rate of learning first increases and then decreases.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: c
+EXP: A plateau is the flat part of the curve, where practice goes on but the score stays the same, because of tiredness, loss of interest or a poor method. If the rate rose and fell, the curve would not be flat, so Statement II is wrong.
+
+N: 8
+U: 1
+L: p1-01-04
+T: Synchronous and asynchronous communication
+Q: Statement I: In synchronous communication, the interaction of teacher and student does not take place at the same moment.
+Statement II: In asynchronous communication, the interaction takes place at the same moment.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: b
+EXP: The definitions have been exchanged. "Syn" means together and "chronos" means time: a live class or a phone call is synchronous, while e-mail, forums and recorded lectures are asynchronous.
+
+N: 9
+U: 1
+L: p1-01-03
+T: Thorndike, laws of learning
+Q: Which of these are primary laws of learning?
+A. Law of exercise
+B. Law of partial activity
+C. Law of readiness
+D. Law of associative shifting
+E. Law of effect
+a) A, B and D only
+b) A, C and E only
+c) B, D and E only
+d) A, B, C and D only
+ANS: b
+EXP: Thorndike's three primary laws are readiness, exercise and effect. Partial activity and associative shifting are among his five secondary (subordinate) laws, with multiple response, set or attitude, and response by analogy.
+
+N: 10
+U: 1
+L: p1-01-05
+T: Podcasts and blogs
+Q: Statement I: Podcasts are digital audio or video files with meaningful content.
+Statement II: Blogs are personal websites with content like that of a journal or diary.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: a
+EXP: A podcast is a series of files that people download or stream; most are audio, but video podcasts exist as well. A blog (from "web log") shows dated entries, usually with the newest first, like a diary. Both are useful teaching aids.
+
+N: 11
+U: 2
+L: p1-02-05
+T: Scales of measurement, nominal
+Q: Coding the participants in a study as male and female, a qualitative variable, is an example of which scale?
+a) Thurstone scale
+b) Likert scale
+c) Differential scale
+d) Nominal scale
+ANS: d
+EXP: Nominal numbers are only labels: 1 = male and 2 = female does not mean that one is more than the other. Thurstone, Likert and semantic differential scales all measure attitudes, which have a more and a less.
+
+N: 12
+U: 2
+L: p1-02-05
+T: Classifying observations
+Q: What is needed when social scientists sort their observations into a system of categories?
+a) Conviction
+b) Accuracy
+c) Limited conditions
+d) Hypotheses
+ANS: b
+EXP: Sorting observations into categories is a kind of measurement, and it is of use only if each case goes into the right place every time. So accuracy is what counts. Conviction is a personal feeling, and a hypothesis is not needed for sorting.
+
+N: 13
+U: 2
+L: p1-02-05
+T: Structured interview
+Q: What is a fixed list of questions that are asked of all participants in the same order called?
+a) Summative interview
+b) Structured interview
+c) Formative interview
+d) Fixed question interview
+ANS: b
+EXP: In a structured interview, the same questions come in the same words and the same order, so the answers can be compared. "Fixed question interview" only describes it and is not the technical name. Summative and formative are words from evaluation.
+
+N: 14
+U: 2
+L: p1-02-02
+T: Experimental manipulation
+Q: Which of these are kinds of experimental manipulation?
+A. Environmental
+B. Stimulus
+C. Instructional
+D. Planning
+E. Decision
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, D and E only
+ANS: a
+EXP: An experimenter can change the surroundings (environmental), what is shown to people (stimulus) or what they are told (instructional). Planning and deciding are things the researcher does before the experiment, not ways of changing the independent variable.
+
+N: 15
+U: 2
+L: p1-02-03
+T: Operational definition
+Q: Statement I: To turn a conceptual variable into one that can be studied, its abstract meaning has to be redefined in empirical terms.
+Statement II: Clear procedures and instruments of observation should be specified so that other researchers do not duplicate them.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: c
+EXP: Statement I describes operationalisation: "anxiety", for example, becomes a score on a certain test. Procedures are made clear for the opposite reason to the one given in Statement II: so that others can repeat (replicate) the study and check it.
+
+N: 16
+U: 4
+L: p1-04-05
+T: Digital technology and media culture
+Q: For the rise of which media culture is digital technology responsible?
+a) Mass media culture
+b) Interactive media culture
+c) Impersonal media culture
+d) Personal media culture
+ANS: b
+EXP: Digital media let the audience reply, comment, share and create, so the flow goes both ways. Mass media culture came earlier with print, radio and television, which speak to people but do not listen to them.
+
+N: 17
+U: 4
+L: p1-04-02
+T: Harold Innis, space bias
+Q: To which medium is the "space bias" of communication related?
+a) Oral medium
+b) Traditional medium
+c) Broadcast medium
+d) Print medium
+ANS: d
+EXP: Harold Innis said that light media such as paper travel far and help to control large areas, so they are space-biased. Heavy or lasting media such as stone and clay, and the oral tradition, are time-biased: they keep a culture alive over the ages.
+
+N: 18
+U: 4
+L: p1-04-01
+T: Good writing
+Q: What should be looked after and followed carefully while writing?
+A. A long introduction
+B. An abrupt end
+C. Relevant content
+D. Correct syntax
+E. Diction and punctuation
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, C and E only
+ANS: c
+EXP: Good writing keeps to the point, has correct sentences, and uses the right words and punctuation. A long introduction tires the reader and a sudden end leaves the matter unfinished, so A and B are faults to avoid.
+
+N: 19
+U: 4
+L: p1-04-05
+T: McLuhan, hot and cool media
+Q: Statement I: The difference between hot and cool media is measured by the volume of information they carry.
+Statement II: Virtual reality did not exist when this distinction was made.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: a
+EXP: Marshall McLuhan made the distinction in *Understanding Media* (1964). A hot medium (radio, film, print) is full of data and leaves little for the audience to fill in; a cool one (telephone, cartoon) gives little and asks for more participation. Virtual reality as we know it came later.
+
+N: 20
+U: 4
+L: p1-04-05
+T: McLuhan, content of a medium
+Q: Statement I: It is said that the content of one medium is itself another medium.
+Statement II: Just as the written word is the content of print, speech can be called the content of writing.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: a
+EXP: This is again McLuhan, from the chapter "The Medium Is the Message" in *Understanding Media*: the content of any medium is always another medium. Statement II gives his own chain: speech inside writing, writing inside print.
+
+N: 21
+U: 5
+L: p1-05-03
+T: Direction sense, turned signpost
+Q: A pole at a crossroads shows the four directions. It was damaged so that its North pointer now points East, and the other pointers have moved in the same way. A man who wants to go West follows the West pointer of the pole. In which direction is he really moving?
+a) West
+b) South
+c) East
+d) North
+ANS: d
+EXP: The pole has turned by 90 degrees clockwise (North to East). Turn West clockwise by 90 degrees and you get North. In the same way, the East pointer now shows South and the South pointer shows West.
+
+N: 22
+U: 5
+L: p1-05-05
+T: Prime numbers, average
+Q: How many prime numbers lie between 20 and 60, and what is their average?
+a) 7; 41.5
+b) 9; 40.33
+c) 8; 39.5
+d) 10; 42.33
+ANS: b
+EXP: The primes are 23, 29, 31, 37, 41, 43, 47, 53 and 59, nine in all. Their sum is 363, and 363/9 = 40.33. The count alone is enough to choose. Be careful with 51 = 3 x 17 and 57 = 3 x 19, which look like primes.
+
+N: 23
+U: 5
+L: p1-05-05
+T: Average and ratio of ages
+Q: The average age of the seven members of a family is 35 years. One member is 35 years old, and the ages of the other six are in the ratio 1 : 2 : 3 : 4 : 5 : 6. What is the age of the eldest member?
+a) 60 years
+b) 65 years
+c) 61 years
+d) 58 years
+ANS: a
+EXP: Total age = 7 x 35 = 245. Leaving out the one aged 35, the other six add up to 210. The parts add up to 21, so one part = 10 and the eldest = 6 x 10 = 60. The eldest must be a multiple of 6, so only option a can fit.
+
+N: 24
+U: 5
+L: p1-05-02
+T: Letter shift code
+Q: If A is coded as C, B as D, C as E and so on, what is the code for CONFIDENTIAL?
+a) EQPHKFGKVNC
+b) EQRIKFHQWLEN
+c) DQQHLFGPWLDN
+d) EQPHKFGPVKCN
+ANS: d
+EXP: Each letter moves two places forward: C-E, O-Q, N-P, F-H, I-K, D-F, E-G, N-P, T-V, I-K, A-C, L-N, giving EQPHKFGPVKCN. Option a has only 11 letters and the word has 12. You need to code only as many letters as it takes to remove the other options.
+
+N: 25
+U: 5
+L: p1-05-01
+T: Number series, second differences
+Q: Which number should replace the question mark? 1, 7, 17, 31, ?, 71
+a) 47
+b) 49
+c) 41
+d) 60
+ANS: b
+EXP: The differences 6, 10, 14 grow by 4, so the next are 18 and 22: 31 + 18 = 49 and 49 + 22 = 71, which fits the last term. With a gap in the middle, always test the answer against the term that follows.
+
+N: 26
+U: 6
+L: p1-06-06
+T: Begging the question
+Q: "Mr. Kubra is a murderer because he wrongfully killed someone." Which fallacy does this commit?
+a) Begging the question
+b) Ad hominem
+c) Hasty generalisation
+d) Equivocation
+ANS: a
+EXP: "Wrongfully killed someone" is only another way of saying "murderer", so the reason repeats the conclusion instead of proving it. This is begging the question (petitio principii), or arguing in a circle. It is not ad hominem, because no argument of Mr. Kubra is being rejected.
+
+N: 27
+U: 6
+L: p1-06-03
+T: Obversion
+Q: Which statement is logically equivalent to "Some plants are carnivorous organisms"?
+a) No carnivorous organisms are plants
+b) Some plants are non-carnivorous organisms
+c) No plants are non-carnivorous organisms
+d) Some plants are not non-carnivorous organisms
+ANS: b
+EXP: The published key marks option b. Check: the obverse of "Some S are P" is "Some S are not non-P", so the equivalent statement is option d. Option b speaks about other plants: from "some plants are carnivorous" we cannot learn whether any plants are non-carnivorous.
+
+N: 28
+U: 6
+L: p1-06-04
+T: Undistributed middle
+Q: "Supporters of the ABC Political Party oppose gun control, and Republicans also oppose it, so some Republicans must support the ABC Party." Which fallacy is this?
+a) Affirming the consequent
+b) Denying the antecedent
+c) Ad hominem
+d) Undistributed middle
+ANS: d
+EXP: The middle term, "those who oppose gun control", is the predicate of two affirmative premises, so neither premise speaks of all of them. Two groups may share one opinion and still have no member in common. Options a and b are faults of "if ... then" arguments, and there is no "if" here.
+
+N: 29
+U: 6
+L: p1-06-02
+T: Square of opposition, contraries
+Q: Which statements are contrary to each other?
+A. All human beings are mortal.
+B. No human beings are mortal.
+C. Some human beings are mortal.
+D. Some human beings are not mortal.
+a) A and D only
+b) B and C only
+c) A and B only
+d) A and C only
+ANS: c
+EXP: "All" and "No" are contraries: they cannot both be true, but both can be false. A and D, and B and C, are the two pairs of contradictories, where one is true and the other false. A and C are a universal and its subaltern.
+
+N: 30
+U: 6
+L: p1-06-08
+T: Shabda pramana
+Q: In classical Indian logic, which source of knowledge is the statement of a trustworthy person (aptavakya) whose meaning has been understood?
+a) Shabda
+b) Anumana
+c) Upamana
+d) Anupalabdhi
+ANS: a
+EXP: Shabda means word, that is, verbal testimony. An "apta" is someone who knows the truth and tells it. Anumana is inference, upamana is comparison, and anupalabdhi is knowing that a thing is absent because it is not perceived.
+
+N: 31
+U: 8
+L: p1-08-02
+T: Units of storage
+Q: Which of these is the smallest data storage capacity?
+a) 2 KB
+b) 2049 bytes
+c) 0.5 MB
+d) 3 GB
+ANS: a
+EXP: 1 KB = 1,024 bytes, so 2 KB = 2,048 bytes, one byte less than 2,049. MB and GB are far larger. The question is made to catch those who take 1 KB as 1,000 bytes or go by the unit and not the value.
+
+N: 32
+U: 8
+L: p1-08-03
+T: VoIP
+Q: Which communication system would best make possible a meeting between people in different places?
+a) VoIP
+b) E-mail
+c) Voicemail
+d) Text messaging
+ANS: a
+EXP: A meeting needs everyone to talk at the same time. VoIP (Voice over Internet Protocol) carries live speech over the internet, as in Zoom or Google Meet. E-mail, voicemail and texts leave a message to be read or heard later.
+
+N: 33
+U: 8
+L: p1-08-03
+T: Wi-Fi and podcasts
+Q: Statement I: Wireless (Wi-Fi) networks are less secure than wired systems.
+Statement II: Podcasts are a series of digital media files that come out at regular intervals and are downloaded to the user's computer; the files are stored and maintained centrally.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: a
+EXP: Radio signals go beyond the walls of a room, so an outsider can pick them up, while a cable has to be reached physically. A podcast is published in episodes from a central server, and listeners subscribe and download. Both statements are true.
+
+N: 34
+U: 8
+L: p1-08-01
+T: Input devices for visual impairment
+Q: Which computer input devices best support students with visual impairment?
+A. Microphone
+B. Foot mouse
+C. Braille keyboard
+D. Joystick
+E. Speaker
+a) A and B only
+b) B and D only
+c) C, D and E only
+d) A and C only
+ANS: d
+EXP: A microphone lets a student give commands by voice, and a Braille keyboard can be read by touch. A speaker helps blind users too, but it is an output device. The foot mouse and the joystick are for people who cannot use their hands well, and they need sight of the pointer.
+
+N: 35
+U: 8
+L: p1-08-03
+T: Web 2.0 tools, matching
+Q: Match the web tools in List I with their descriptions in List II.
+| A. Blogs | I. Software that lets users create and edit web pages through a browser, where anyone can create or edit |
+| B. Social networking sites | II. Marking a web page or photo with a descriptive word that anyone can see |
+| C. Tagging | III. Online interaction in which users add friends, post messages and update profiles |
+| D. Wikis | IV. Personal internet journals in which a writer posts on a topic and anyone can comment |
+a) A-III, B-II, C-I, D-IV
+b) A-II, B-I, C-III, D-IV
+c) A-I, B-II, C-III, D-IV
+d) A-IV, B-III, C-II, D-I
+ANS: d
+EXP: A blog is a journal (IV) and a wiki is a page open to editing by all (I). The first three options all give D-IV, which is wrong, so matching wikis alone settles the question.
+
+N: 36
+U: 9
+L: p1-09-01
+T: SDG 13, climate action
+Q: Which Sustainable Development Goal is about climate action?
+a) SDG 11
+b) SDG 12
+c) SDG 13
+d) SDG 14
+ANS: c
+EXP: SDG 11 is sustainable cities and communities, 12 responsible consumption and production, 13 climate action, 14 life below water. Clean energy (SDG 7) is close in subject but is a goal of its own.
+
+N: 37
+U: 9
+L: p1-09-07
+T: International Solar Alliance
+Q: Statement I: The International Solar Alliance (ISA) is an alliance of countries most of which lie between the Tropic of Cancer and the pole.
+Statement II: The ISA is presently headed by India.
+Choose the correct option.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct, but Statement II is incorrect
+d) Statement I is incorrect, but Statement II is correct
+ANS: d
+EXP: The Alliance was planned for the sunshine countries, which lie fully or partly between the Tropic of Cancer and the Tropic of Capricorn. Countries near the pole get little sun, which shows at once that Statement I is wrong. India holds the presidency, and the headquarters are in Gurugram.
+
+N: 38
+U: 9
+L: p1-09-04
+T: Halons
+Q: Halons are ozone-depleting substances. In what were they mainly and widely used?
+a) Refrigerators
+b) Air conditioners
+c) Aerosol spray propellants
+d) Fire extinguishers
+ANS: d
+EXP: Halons contain bromine and put out fires without leaving any mess, so they were used in aircraft, ships and computer rooms. Refrigerators, air conditioners and sprays used CFCs. Atom for atom, bromine destroys more ozone than chlorine does.
+
+N: 39
+U: 9
+L: p1-09-07
+T: Kyoto Protocol
+Q: What was the Kyoto Protocol (1997) about?
+a) Protection of the ozone layer
+b) Reduction in greenhouse gas emissions
+c) Conservation of biodiversity
+d) Limiting the rise of global temperature to 2 °C above pre-industrial times
+ANS: b
+EXP: Kyoto bound the developed countries to cut their greenhouse gas emissions. The other options belong to other agreements: ozone to the Montreal Protocol (1987), biodiversity to the CBD (1992) and the 2 °C limit to the Paris Agreement (2015).
+
+N: 40
+U: 9
+L: p1-09-03
+T: Water-related diseases
+Q: How is schistosomiasis, a disease linked with water, caused?
+a) By drinking contaminated water
+b) By contact with contaminated water
+c) By lack of enough water for cleanliness
+d) By vectors that breed in contaminated water
+ANS: b
+EXP: The larvae of the worm come out of freshwater snails and enter through the skin of people who wade or bathe. Such diseases are called water-based or water-contact diseases. Cholera comes from drinking, trachoma and scabies from lack of washing, and malaria from vectors.
+
+N: 41
+U: 10
+L: p1-10-06
+T: NEP 2020, Indian languages
+Q: Statement I: NEP 2020 says that the teaching and learning of Indian languages should be made a part of school and higher education at every level.
+Statement II: UNESCO has declared 220 Indian languages "endangered".
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: c
+EXP: The policy text gives two figures: India has lost over 220 languages in the last 50 years, and UNESCO has declared 197 Indian languages endangered. Statement II has put the first number in place of the second. Statement I is the policy's own recommendation.
+
+N: 42
+U: 10
+L: p1-10-02
+T: National Knowledge Commission
+Q: Which commission recommended the setting up of national universities in India?
+a) Kothari Commission
+b) Radhakrishnan Commission
+c) Knowledge Commission
+d) Yash Pal Committee
+ANS: c
+EXP: The National Knowledge Commission, chaired by Sam Pitroda from 2005, asked for 50 National Universities of the highest standard. The Yash Pal Committee (2009) is known for proposing a single higher education commission in place of the UGC and other bodies.
+
+N: 43
+U: 10
+L: p1-10-03
+T: Abbreviations of education bodies
+Q: Which abbreviation is matched with a wrong full form?
+a) NCERT: National Council of Educational Research and Training
+b) NCTE: National Council for Teacher Education
+c) ICAR: Indian Council for Applied Research
+d) AICTE: All India Council of Technical Education
+ANS: c
+EXP: ICAR is the Indian Council of Agricultural Research. AICTE is properly All India Council "for" Technical Education, so option d has a small slip as well, but the clear error is in option c, where the subject itself is changed.
+
+N: 44
+U: 10
+L: p1-10-03
+T: NAAC core values and RUSA
+Q: Statement I: Fostering local competencies among students and teachers is one of the core values promoted by NAAC.
+Statement II: Improving the overall quality of State institutions is an objective of RUSA.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: d
+EXP: NAAC's value is fostering "global" competencies; the other four are contributing to national development, inculcating a value system, promoting the use of technology and the quest for excellence. RUSA (2013) gives central money to State universities and colleges to raise their quality, so Statement II is true.
+
+N: 45
+U: 10
+L: p1-10-02
+T: Ramamurti Committee
+Q: Which were major suggestions of the Ramamurti Committee?
+A. Ending the recognition of the UGC
+B. Abolishing agricultural universities
+C. Decentralising higher education
+D. Universities concentrating on postgraduate teaching and research
+E. In-service training for university and college teachers
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A, D and E only
+ANS: c
+EXP: The Acharya Ramamurti Committee was set up in 1990 to review the policy of 1986, and its spirit was decentralisation and better teachers. It did not ask to end the UGC or the agricultural universities. A and B are so extreme that they can be struck out first, and only option c is then left.
+
+P: (Passage summarised in our own words.) Yearly consumer price inflation came down to 5.88% in November from 6.77% in October, and so went below the Reserve Bank's upper limit of 6% for the first time since December 2021. But industrial production in October was 4% lower than a year before: manufacturing fell by 5.6%, consumer durables by 15.3%, non-durables by 13.4% and capital goods by 2.3%. The writer says that the demand held back during Covid-19 has now been used up, that new investment is not in sight, and that exports too have turned down with the world economy. Food inflation fell from 7.01% to 4.67%, mainly because of vegetables (minus 8.08%) and fruit (2.62%). This is seasonal: in winter fresh produce is plentiful and cheap.
+
+N: 46
+U: 3
+L: p1-03-01
+T: Passage: inflation and growth, detail
+Q: By how much did the index of industrial production fall in October?
+a) 5.88%
+b) 6.77%
+c) 4%
+d) 5.6%
+ANS: c
+EXP: The passage gives 4% for industrial production as a whole. 5.6% is for manufacturing alone, and 5.88% and 6.77% are inflation figures. Every option is a number from the passage, so check what each one stands for.
+
+N: 47
+U: 3
+L: p1-03-01
+T: Passage: inflation and growth, assertion and reason
+Q: Assertion A: Consumption rose sharply after the Covid-19 restrictions were lifted.
+Reason R: Demand for goods had piled up because of the frequent Covid-19 restrictions and lockdowns.
+Choose the correct option.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: a
+EXP: The passage speaks of demand held back during Covid-19 that was later used up. People who could not buy during the lockdowns bought when they were over, so R is the reason for A.
+
+N: 48
+U: 3
+L: p1-03-01
+T: Passage: inflation and growth, comparison
+Q: Which of these showed the largest percentage fall in October?
+a) Manufacturing
+b) Consumer durables
+c) Non-durables
+d) Capital goods
+ANS: b
+EXP: Consumer durables fell by 15.3%, non-durables by 13.4%, manufacturing by 5.6% and capital goods by 2.3%. The first two are close, so read the exact figures before marking.
+
+N: 49
+U: 3
+L: p1-03-01
+T: Passage: inflation and growth, prices
+Q: Statement I: All food items were cheaper this November than last November.
+Statement II: Vegetables were cheaper this November than last November.
+Choose the correct option.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: d
+EXP: Yearly inflation compares a month with the same month of the year before. Vegetables had minus 8.08%, so they were cheaper. Food as a whole had 4.67% and fruit 2.62%, both above zero, so they cost more than a year earlier. Lower inflation does not mean lower prices unless the figure is negative.
+
+N: 50
+U: 3
+L: p1-03-01
+T: Passage: inflation and growth, winter food prices
+Q: Assertion A: Food inflation is generally low in winter.
+Reason R: The demand for food items is lower in winter than in other seasons.
+Choose the correct option.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: c
+EXP: A is stated in the passage. The reason given there is supply: winter brings plenty of fresh vegetables and fruit. Nothing is said about people wanting less food, so R is not correct.
+
+P: end

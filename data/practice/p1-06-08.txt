@@ -1,0 +1,156 @@
+# id: pr-p1-06-08
+# title: Practice: Pramanas and the schools of Indian philosophy
+# paper: 1
+# lesson: p1-06-08
+
+N: 1
+U: 6
+T: Number of pramanas
+Q: Arrange these schools in increasing order of the number of pramanas they accept.
+A. Nyaya
+B. Vaisheshika
+C. Bhatta Mimamsa
+D. Samkhya
+E. Charvaka
+Choose the correct option.
+a) E, D, B, A, C
+b) E, B, D, A, C
+c) B, E, D, C, A
+d) E, B, A, D, C
+ANS: b
+EXP: Charvaka 1, Vaisheshika 2, Samkhya 3, Nyaya 4, Bhatta 6. Option a puts Samkhya before Vaisheshika, which is wrong because Samkhya adds testimony to perception and inference. Option d swaps Samkhya and Nyaya: Nyaya has one more, comparison.
+
+N: 2
+U: 6
+T: Upamana in Nyaya and Mimamsa
+Q: A man who knows cows, and has been told that a gavaya is like a cow, meets a gavaya in the forest. According to Nyaya, what does upamana give him?
+a) The knowledge that the cow at home is like this animal
+b) The knowledge that this animal is present before him
+c) The knowledge that all gavayas have horns
+d) The knowledge that this animal is what the word "gavaya" names
+ANS: d
+EXP: In Nyaya comparison gives the relation between a name and the thing named. Option a is the Mimamsa and Advaita account, where the likeness in the absent cow is what is known. The presence of the animal is known by perception, not by comparison.
+
+N: 3
+U: 6
+T: Conditions of a sentence
+Q: "He is watering the garden with fire." Which condition of a meaningful sentence does this break?
+a) Yogyata
+b) Akanksha
+c) Sannidhi
+d) Tatparya
+ANS: a
+EXP: Yogyata is the fitness of meanings for one another, and fire cannot water anything. The words do expect one another grammatically, so akanksha is present, and they are spoken together, so sannidhi is present. Akanksha is the tempting option, but it is missing only in a loose heap of words.
+
+N: 4
+U: 6
+T: Extraordinary perception
+Q: Seeing a block of ice across the room, a person says, "I see cold ice." In Nyaya the seeing of its coldness is explained as
+a) samanyalakshana perception
+b) yogaja perception
+c) jnanalakshana perception
+d) anumana
+ANS: c
+EXP: The eye cannot feel cold; earlier knowledge of the coldness of ice joins the present sight, as with "fragrant sandalwood". Samanyalakshana is the perception of a whole class through its universal, such as all smoke through smokeness. Yogaja belongs to yogis only.
+
+N: 5
+U: 6
+T: Kinds of absence
+Q: Match List I (Kind of absence) with List II (Statement).
+|! List I | List II |
+| A. Pragabhava | I. A book is not a lamp |
+| B. Pradhvamsabhava | II. The bread is not yet baked |
+| C. Atyantabhava | III. The letter was burnt and is no more |
+| D. Anyonyabhava | IV. There is never colour in the air |
+a) A-III, B-II, C-IV, D-I
+b) A-II, B-III, C-IV, D-I
+c) A-II, B-III, C-I, D-IV
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: "Not yet" marks prior absence and "is no more" marks absence after destruction, so A-II and B-III. "Never" is absolute absence. That one thing is not another is mutual absence (D-I), the pair that option c turns round.
+
+N: 6
+U: 6
+T: Fitness in anupalabdhi
+Q: An assertion and a reason are given.
+Assertion (A): Not seeing a pot in a dark room does not give knowledge that the pot is absent.
+Reason (R): Non-apprehension is a means of knowledge only where the thing would have been apprehended if it were present.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: The non-apprehension must be of a thing fit to be perceived (yogya) in those conditions. In the dark a pot would not be seen even if it were there, so its not being seen proves nothing. R states the general rule from which A follows.
+
+N: 7
+U: 6
+T: Testimony as inference
+Q: Which of these schools does not accept testimony (shabda) as a separate pramana but treats it as a form of inference?
+a) Nyaya
+b) Samkhya
+c) Bhatta Mimamsa
+d) Vaisheshika
+ANS: d
+EXP: Vaisheshika has only perception and inference, and it brings testimony under inference. Nyaya is the tempting option because the two schools are close allies, but Nyaya counts testimony as its fourth pramana. Samkhya and the Bhattas accept it as well.
+
+N: 8
+U: 6
+T: Astika and nastika
+Q: In the traditional division, a school of Indian philosophy is called nastika when it
+a) denies that God exists
+b) denies that there is another world after death
+c) does not accept the authority of the Veda
+d) accepts inference as a means of knowledge
+ANS: c
+EXP: The test is the Veda. Option a is the everyday meaning of the word, but the old Samkhya and the Mimamsa have no creator God and are still counted as astika. Jaina and Buddhist thought accept rebirth and are nastika, so b fails too.
+
+N: 9
+U: 6
+T: Dharmakirti's three kinds of reason
+Q: "This is a tree, because it is a mango tree." In Dharmakirti's scheme, on what kind of reason does this inference rest?
+a) Karya (effect)
+b) Svabhava (identity)
+c) Anupalabdhi (non-apprehension)
+d) Upamana (comparison)
+ANS: b
+EXP: Being a mango tree and being a tree are not two events but one thing seen in two ways, so the reason works by identity. Fire proved from smoke would be a reason by effect. Comparison is not among the means that the Buddhists accept.
+
+N: 10
+U: 6
+T: Validity of knowledge
+Q: Which school holds that the validity of knowledge is known from within (svatah), but its invalidity from outside (paratah)?
+a) Mimamsa
+b) Nyaya
+c) Samkhya
+d) Buddhist
+ANS: a
+EXP: For the Mimamsa we trust a cognition as it comes, and only something further, such as a later correction, shows it to be false. Nyaya takes both from outside, and Samkhya takes both from within. The Buddhist view, as usually reported, is the exact reverse of the Mimamsa view.
+
+N: 11
+U: 6
+T: Meaning of a word
+Q: Match List I (School) with List II (What a word stands for).
+|! List I | List II |
+| A. Nyaya | I. The exclusion of what is other (apoha) |
+| B. Mimamsa | II. The individual, the form and the class together |
+| C. Samkhya | III. The class |
+| D. Buddhist logic | IV. The individual |
+a) A-III, B-II, C-IV, D-I
+b) A-II, B-IV, C-III, D-I
+c) A-II, B-III, C-I, D-IV
+d) A-II, B-III, C-IV, D-I
+ANS: d
+EXP: Apoha is a Buddhist doctrine, so D-I, which removes c. Nyaya joins all three, which removes a. Mimamsa takes the class and Samkhya the individual; option b swaps these two.
+
+N: 12
+U: 6
+T: Two stages of perception
+Q: Two statements are given.
+Statement I: Nyaya accepts both nirvikalpaka and savikalpaka as perception.
+Statement II: Dignaga accepts only savikalpaka as perception.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: For Dignaga perception is free of mental construction, so only the bare, indeterminate stage counts; a judgement with name and class is already thought. Statement II has it the wrong way round. Nyaya takes the two as an earlier and a later stage of one perception.

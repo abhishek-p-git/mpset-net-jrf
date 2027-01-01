@@ -1,0 +1,710 @@
+# id: net-p1-2025-06-26-e
+# title: UGC NET Paper 1, 26 June 2025, evening
+# exam: UGC NET
+# cycle: June 2025
+# short: 26 Jun 2025 E
+# paper: 1
+# held: 26 June 2025, second shift
+# sort: 2025.06
+# key: Answer key published by Vision JRF (a coaching site, not NTA); the page does not say whether it follows NTA's final key
+# source: https://visionjrf.com/previous-year-papers/p1-2025-06-26-e
+# complete: no, 49 of 50; question 25 left out because it is given only as a picture we could not read
+
+P: Electric vehicles (EVs) of two colours, red and white, sold over five months. Both columns are cumulative. Red and white EVs sold in all five months together = 2400.
+|! Month | Red EVs sold so far | Red and white EVs sold so far, as % of 2400 |
+| May | 360 | 25% |
+| Till June | 456 | 41% |
+| Till July | 816 | 61% |
+| Till August | 1032 | 79% |
+| Till September | 1232 | 100% |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Cumulative table
+Q: How many red EVs were sold in August?
+a) 180
+b) 200
+c) 160
+d) 216
+ANS: d
+EXP: In a cumulative table a single month is the difference of two rows: 1032 - 816 = 216. The 200 in option b is the September figure (1232 - 1032).
+
+N: 2
+U: 7
+L: p1-07-02
+T: Cumulative table
+Q: What is the difference between the white EVs sold in June and the red EVs sold in August?
+a) 120
+b) 90
+c) 104
+d) 72
+ANS: d
+EXP: June total = (41 - 25)% of 2400 = 384; red in June = 456 - 360 = 96; white = 288. Red in August = 216, so 288 - 216 = 72. Do the subtraction of the percentages first, then multiply by 24.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Cumulative table, average
+Q: What is the average number of white EVs sold in May, June and July?
+a) 270
+b) 224
+c) 216
+d) 308
+ANS: c
+EXP: Use the "till July" row at once: all EVs = 61% of 2400 = 1464, red = 816, white = 648, and 648/3 = 216. Working month by month (240, 288, 120) gives the same sum but takes longer.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Percentage increase, table
+Q: The number of white EVs sold in May is ____% more than the number of red EVs sold in September.
+a) 10
+b) 5
+c) 20
+d) 15
+ANS: c
+EXP: White in May = 600 - 360 = 240; red in September = 1232 - 1032 = 200; 40/200 x 100 = 20%. The base is the September figure, because it follows the word "than".
+
+N: 5
+U: 7
+L: p1-07-02
+T: Ratio, table
+Q: What is the ratio of all the EVs sold in May to the average of the red and the white EVs sold in August?
+a) 11:7
+b) 9:4
+c) 17:12
+d) 25:9
+ANS: d
+EXP: May = 25% of 2400 = 600. August total = 18% of 2400 = 432, so the average of the two colours = 216. 600:216 = 25:9. Leaving the August total at 432 would give 25:18, which is not offered.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-01
+T: Behavioural objectives
+Q: Which of these is an advantage of using behavioural objectives for teaching and learning in higher education?
+a) They are teacher-centred.
+b) They make learning focused and achievable.
+c) They focus too narrowly on minute details.
+d) They limit the chance of spontaneous, unplanned outcomes.
+ANS: b
+EXP: A behavioural objective states what the learner will be able to do, so both the teaching and the test have a clear target. The other three statements are the usual criticisms of such objectives, and the question asks for an advantage.
+
+N: 7
+U: 1
+L: p1-01-02
+T: Motivation, strategies
+Q: Which of these strategies supports motivation?
+a) Making connections across the curriculum
+b) Crediting success to intellect and not to effort
+c) Giving work that is too difficult
+d) Stressing finishing the work and not learning from it
+ANS: a
+EXP: Links between subjects make the work meaningful, and that feeds interest. The other three weaken motivation: praise for intellect makes failure look permanent, work that is too hard discourages, and stress on finishing takes the eye off learning.
+
+N: 8
+U: 2
+L: p1-02-02
+T: Action research, steps
+Q: Arrange the steps of classroom action research in order.
+A. Plan
+B. Reflect
+C. Action
+D. Observe
+E. Follow up
+a) B, A, C, E, D
+b) C, B, E, D, A
+c) A, C, D, B, E
+d) D, E, A, C, B
+ANS: c
+EXP: The cycle is plan, act, observe, reflect, and then a follow-up that starts the next round. You cannot reflect before you have observed, so D must come before B; only c and d allow that, and only c begins with the plan.
+
+N: 9
+U: 1
+L: p1-01-02
+T: Adolescent learners
+Q: Which of these are characteristics of adolescent learners?
+A. Increased emotional sensitivity
+B. A high level of self-discipline
+C. A strong need for social belonging
+D. Cognitive development that allows abstract thinking
+E. Emotional validity
+a) A and D only
+b) B and C only
+c) D, C and E only
+d) A, C, D and E only
+ANS: d
+EXP: Adolescents feel strongly, want to belong to a group and, in Piaget's formal operational stage, can think in the abstract. Self-discipline is still growing at this age, so B is the false one; d is the option that keeps everything else.
+
+N: 10
+U: 1
+L: p1-01-01
+T: Domains of learning
+Q: Match List I with List II.
+| List I | List II |
+| A. Classroom management | I. Objectives about attitudes and feelings |
+| B. Collaboration | II. Objectives about memory and reasoning |
+| C. Affective domain | III. Techniques to keep up a healthy learning environment |
+| D. Cognitive domain | IV. A philosophy of how to relate to others |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-II, D-I
+c) A-I, B-II, C-III, D-IV
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: The affective domain is about feeling (C-I) and the cognitive domain about thinking (D-II). Those two pairs occur together only in option a, so the looser pairs for A and B need no thought.
+
+N: 11
+U: 2
+L: p1-02-01
+T: Pure research
+Q: What is pure research?
+a) Research that looks for ways to use scientific knowledge to solve practical problems
+b) Research that does not develop or test hypotheses and theories
+c) Research that is not used to support or reject existing theories of social phenomena
+d) Also called basic research, it seeks knowledge about a phenomenon without concern for practical use
+ANS: d
+EXP: Pure, basic and fundamental research are three names for the same thing: the search for knowledge for its own sake. Option a describes applied research, and b and c deny the very work with theory that basic research does.
+
+N: 12
+U: 2
+L: p1-02-02
+T: Case study
+Q: What is the case study method?
+a) It studies a phenomenon, event, situation or development in a very simple and shallow way.
+b) It studies a phenomenon, event, situation or development through thorough, detailed and intensive analysis.
+c) It depends on the analysis of responses collected through data.
+d) It looks for ways to solve practical problems with common sense.
+ANS: b
+EXP: A case study goes deep into one unit, such as a person, a school or an event, often using several sources. Its strength is depth and its weakness is that the findings are hard to generalise. Option c is closer to a survey.
+
+N: 13
+U: 2
+L: p1-02-06
+T: Coefficient of variation
+Q: The mean (M) and the coefficient of variation (CV, in %) of four data sets are given. Work out the standard deviations and arrange the sets in ascending order of them.
+A. M = 60, CV = 70/3
+B. M = 70, CV = 6.25
+C. M = 70, CV = 160/7
+D. M = 90, CV = 40/9
+a) D, A, B, C
+b) A, C, D, B
+c) D, B, A, C
+d) B, D, C, A
+ANS: c
+EXP: SD = M x CV/100: A = 60 x 70/300 = 14, B = 70 x 6.25/100 = 4.375, C = 70 x 160/700 = 16, D = 90 x 40/900 = 4. Ascending: 4, 4.375, 14, 16, that is D, B, A, C.
+
+N: 14
+U: 2
+L: p1-02-08
+T: Research misconduct
+Q: Which of these are research misconduct?
+A. Fabrication of data
+B. Plagiarism
+C. Falsification of data
+D. Differences of opinion
+E. Validation of data
+a) A, B, C and E only
+b) C, D and E only
+c) D and E only
+d) A, B and C only
+ANS: d
+EXP: Misconduct is usually summed up as FFP: fabrication (making data up), falsification (changing data) and plagiarism (taking others' work as one's own). An honest difference of opinion is part of science, and validating data is good practice.
+
+N: 15
+U: 2
+L: p1-02-06
+T: Binomial distribution
+Q: List I gives n (number of trials) and p (probability of success) of four binomial distributions. Match each with its mean and standard deviation in List II.
+| List I | List II (mean and SD) |
+| A. n = 5, p = 0.4 | I. 2.8 and 1.296 |
+| B. n = 6, p = 0.6 | II. 2.0 and 1.095 |
+| C. n = 8, p = 0.5 | III. 4.0 and 1.414 |
+| D. n = 7, p = 0.4 | IV. 3.6 and 1.200 |
+a) A-II, B-III, C-IV, D-I
+b) A-I, B-IV, C-III, D-II
+c) A-III, B-II, C-I, D-IV
+d) A-II, B-IV, C-III, D-I
+ANS: d
+EXP: Mean = np: A = 2.0 (II), B = 3.6 (IV), C = 4.0 (III), D = 2.8 (I). The means alone settle it, so there is no need to find SD = square root of np(1 - p). Check with B: square root of 1.44 = 1.2.
+
+N: 16
+U: 4
+L: p1-04-05
+T: Indian cinema, first film
+Q: In which year was *Raja Harishchandra*, India's first feature film, directed by Dadasaheb Phalke, made?
+a) 1913
+b) 1914
+c) 1915
+d) 1931
+ANS: a
+EXP: *Raja Harishchandra*, a silent film, was released in 1913, and Phalke is called the father of Indian cinema for it. 1931 is the year of the first talkie, *Alam Ara*, and is there to mislead.
+
+N: 17
+U: 4
+L: p1-04-05
+T: Indian cinema, first talkie
+Q: In which year was *Alam Ara*, the first Indian talkie, directed by Ardeshir Irani, made?
+a) 1929
+b) 1930
+c) 1931
+d) 1913
+ANS: c
+EXP: *Alam Ara* was released in Bombay in March 1931. Keep the two firsts together: silent feature 1913, sound film 1931. The digits 1 and 3 simply change places.
+
+N: 18
+U: 4
+L: p1-04-05
+T: World cinema, order
+Q: Arrange these films from the earliest to the latest release.
+A. Psycho
+B. Bicycle Thieves
+C. City Lights
+D. Citizen Kane
+E. Rashomon
+a) A, B, C, D, E
+b) B, C, A, D, E
+c) C, D, B, E, A
+d) B, D, A, C, E
+ANS: c
+EXP: *City Lights* (1931), *Citizen Kane* (1941), *Bicycle Thieves* (1948), *Rashomon* (1950), *Psycho* (1960). Chaplin's film is the oldest, and only option c starts with it.
+
+N: 19
+U: 4
+L: p1-04-03
+T: Barriers to communication
+Q: Which of these are barriers to communication?
+A. Loud music
+B. Ill health
+C. A telephone in poor working order
+D. Good health
+E. Traffic noise
+a) A, B, C and D only
+b) A, B, C and E only
+c) B and D only
+d) A, D and E only
+ANS: b
+EXP: Loud music and traffic are physical noise, a bad telephone is a technical fault and ill health is a physiological barrier. Good health helps communication, so every option with D goes out and only b is left.
+
+N: 20
+U: 4
+L: p1-04-01
+T: Communication, terms
+Q: Match List I with List II.
+| List I | List II |
+| A. Communication event | I. Radio and TV |
+| B. Communication media | II. Smartphone and email |
+| C. Communication technology | III. Journalists and advertisers |
+| D. Communication professional | IV. Conference and meeting |
+a) A-IV, B-I, C-II, D-III
+b) A-III, B-II, C-I, D-IV
+c) A-II, B-III, C-IV, D-I
+d) A-I, B-IV, C-III, D-II
+ANS: a
+EXP: Journalists and advertisers are the only people in List II, so D-III, and that pair is found only in option a. Conferences are events, radio and TV are media, and the smartphone and email are technology.
+
+N: 21
+U: 5
+L: p1-05-01
+T: Number series, wrong term
+Q: Find the wrong number in the series 1, 2, 5, 14, 41, 125.
+a) 125
+b) 5
+c) 2
+d) 41
+ANS: a
+EXP: Each term is 3 times the last one minus 1: 1, 2, 5, 14, 41, 122. So 125 should be 122. The differences 1, 3, 9, 27, 81 (powers of 3) show the same thing.
+
+N: 22
+U: 5
+L: p1-05-02
+T: Coding and decoding
+Q: In a certain code PERFECT is written as 73. How is COMPACT written?
+a) 69
+b) 71
+c) 75
+d) 77
+ANS: b
+EXP: The code is the sum of the letters' positions: 16 + 5 + 18 + 6 + 5 + 3 + 20 = 73. COMPACT = 3 + 15 + 13 + 16 + 1 + 3 + 20 = 71. Both words end in C and T, so you can compare only the other five letters.
+
+N: 23
+U: 5
+L: p1-05-05
+T: Percentages and averages
+Q: Match the questions in List I with the answers in List II.
+| List I | List II |
+| A. What percent of a day is 3 hours? | I. 9 |
+| B. What is the average of the first nine prime numbers? | II. 12 |
+| C. What is the average of the first five multiples of 3? | III. 12.5 |
+| D. The sum of the ages of A and B is 12 years more than the sum of the ages of B and C. By how many years is C younger than A? | IV. 11.111 |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-I, C-III, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: c
+EXP: A: 3/24 = 12.5%. B: 2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 + 23 = 100, and 100/9 = 11.11. C: the middle multiple is 9. D: (A + B) - (B + C) = A - C = 12. For evenly spaced numbers the average is simply the middle one.
+
+N: 24
+U: 5
+L: p1-05-06
+T: Successive profit
+Q: The price of a jewel rises by 65% in all as it passes through three sellers. The first and the second earn profits of 20% and 25%. What percentage of profit does the third seller earn?
+a) 10
+b) 15
+c) 20
+d) 30
+ANS: a
+EXP: 1.20 x 1.25 x k = 1.65, so 1.5k = 1.65 and k = 1.10, a profit of 10%. Subtracting 65 - 20 - 25 = 20 is the trap in option c; successive percentages multiply, they do not add.
+
+N: 26
+U: 6
+L: p1-06-02
+T: Square of opposition, subcontraries
+Q: Which two statements are subcontraries?
+A. All sparrows are birds.
+B. No sparrows are birds.
+C. Some sparrows are birds.
+D. Some sparrows are not birds.
+a) C and D only
+b) B and D only
+c) A and B only
+d) B and C only
+ANS: a
+EXP: Subcontraries are the two particular statements, I and O, which can be true together but not false together. A and B are contraries, B and C are contradictories, and B and D are a universal with its own particular (subalternation).
+
+N: 27
+U: 6
+L: p1-06-02
+T: Square of opposition, inference
+Q: If "Some animals are not birds" is false, which statements can be inferred to be true?
+A. All animals are birds.
+B. No birds are animals.
+C. No animals are birds.
+D. Some animals are birds.
+a) A and B only
+b) B and D only
+c) A and D only
+d) B and C only
+ANS: c
+EXP: If the O statement is false, its contradictory, the A statement, is true: all animals are birds. In the traditional square a true A makes its I true too, so some animals are birds. Work only from the form here, not from what you know of animals.
+
+N: 28
+U: 6
+L: p1-06-06
+T: Begging the question
+Q: "Textbooks that contain profane words are immoral, because children should not be exposed to rude and ugly language." Which fallacy does this argument commit?
+a) Argument in a circle
+b) Hasty generalisation
+c) Strawman
+d) Fallacy of division
+ANS: a
+EXP: The reason given only says again, in other words, that such language is wrong for children, so the conclusion is already in the premise. That is arguing in a circle, or begging the question. No sample is generalised and no opponent's view is twisted.
+
+N: 29
+U: 6
+L: p1-06-07
+T: Extension, order
+Q: Arrange these terms in order of decreasing extension.
+A. Cheese
+B. Food products
+C. Dairy products
+D. Cottage cheese
+a) A, D, C, B
+b) C, B, A, D
+c) B, C, A, D
+d) D, A, C, B
+ANS: c
+EXP: Extension is the number of things a term covers, so go from the widest class to the narrowest: food products, dairy products, cheese, cottage cheese. Option d is the same chain in increasing order; read the question word twice.
+
+N: 30
+U: 6
+L: p1-06-08
+T: Arthapatti
+Q: "A university student is never seen reading or writing in the daytime, yet always submits assignments on time, so the student must be studying at night." Which pramana is this, according to Mimamsa?
+a) Anumana
+b) Arthapatti
+c) Anupalabdhi
+d) Alaukika pratyaksha
+ANS: b
+EXP: Two facts seem to clash, and a third is supposed to remove the clash: that is arthapatti, or postulation, like the fat Devadatta who does not eat by day. Mimamsa counts it as a separate pramana, while Nyaya would place it under anumana, which is why option a tempts.
+
+N: 31
+U: 8
+L: p1-08-03
+T: ICT acronyms, HTTP
+Q: HTTP stands for
+a) Hyper Text Transmission Protocol
+b) Hyper Text Transfer Protocol
+c) Hyper Text Testing Protocol
+d) Hyper Text Transit Protocol
+ANS: b
+EXP: The second T is for transfer, as it is in FTP (File Transfer Protocol) and SMTP (Simple Mail Transfer Protocol). HTTP carries web pages between server and browser, and HTTPS is its encrypted form.
+
+N: 32
+U: 8
+L: p1-08-03
+T: IEEE standards
+Q: The IEEE name of Wi-Fi is
+a) 802.3
+b) 802.11
+c) 802.15
+d) 802.2
+ANS: b
+EXP: IEEE 802.11 is the family of wireless LAN standards sold as Wi-Fi. 802.3 is Ethernet (wired) and 802.15 covers wireless personal networks; Bluetooth came under 802.15.1.
+
+N: 33
+U: 8
+L: p1-08-02
+T: Units of memory
+Q: Arrange these in increasing order of memory size.
+A. 1 PB
+B. 1 TB
+C. 1 KB
+D. 1 GB
+E. 1 MB
+a) C, D, E, A, B
+b) C, E, D, A, B
+c) C, E, D, B, A
+d) C, D, E, B, A
+ANS: c
+EXP: The order is kilo, mega, giga, tera, peta, each 1024 times the one before. The difference between b and c is only the last pair: a terabyte is smaller than a petabyte.
+
+N: 34
+U: 8
+L: p1-08-01
+T: Computer basics
+Q: Which of these statements are correct?
+A. One KB has 1024 bytes.
+B. Cache memory is a secondary storage.
+C. The operating system is not application software.
+D. A hub is a network device.
+E. The ALU is a control unit.
+a) A, D and E only
+b) A, B and C only
+c) A, C and D only
+d) C, D and E only
+ANS: c
+EXP: Cache is very fast memory in or close to the CPU, not secondary storage, and the ALU and the control unit are two separate parts of the CPU. With B and E false, only option c survives. The operating system is system software.
+
+N: 35
+U: 8
+L: p1-08-03
+T: Networking devices
+Q: Match the devices in List I with List II.
+| List I | List II |
+| A. Modem | I. Regenerates signals |
+| B. Router | II. Physical address |
+| C. NIC | III. IP address |
+| D. Repeater | IV. Converts between analog and digital signals |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-II, C-I, D-IV
+c) A-IV, B-II, C-III, D-I
+d) A-I, B-II, C-IV, D-III
+ANS: a
+EXP: A modem modulates and demodulates, a repeater regenerates weak signals, a router sends packets by IP address, and a network interface card carries the physical (MAC) address. Options a and c differ only in B and C: the router works with IP, the card with MAC.
+
+N: 36
+U: 9
+L: p1-09-07
+T: Environmental days
+Q: The International Day for Biological Diversity is observed on
+a) 2 February
+b) 22 April
+c) 22 May
+d) 16 September
+ANS: c
+EXP: 22 May marks the adoption of the agreed text of the Convention on Biological Diversity in 1992. The other dates are World Wetlands Day (2 February), Earth Day (22 April) and Ozone Day (16 September).
+
+N: 37
+U: 9
+L: p1-09-03
+T: Water treatment processes
+Q: Which of these is a chemical process in the treatment of water?
+a) Sedimentation
+b) Coagulation
+c) Filtration
+d) Grit chamber
+ANS: b
+EXP: In coagulation a chemical such as alum is added to neutralise the charge on fine particles so that they come together. Sedimentation, filtration and grit removal need no chemical: they work by gravity or straining.
+
+N: 38
+U: 9
+L: p1-09-04
+T: Carbon sinks
+Q: Which of these are sinks of atmospheric CO2?
+A. Wetlands
+B. Oceans
+C. Soil
+D. Elephants
+a) A and B only
+b) C and D only
+c) A, B and C only
+d) A, B, C and D
+ANS: d
+EXP: A sink takes in more carbon than it gives out; oceans, soils and wetlands are the standard examples. The key adds elephants, probably because forest elephants thin out small plants and spread seeds, which helps large trees store more carbon. Check: standard textbooks name only the first three, which would make option c the answer.
+
+N: 39
+U: 9
+L: p1-09-06
+T: Earthquakes, Richter scale
+Q: How much more energy is released by an earthquake of magnitude 4 on the Richter scale than by one of magnitude 3?
+a) Twice
+b) 10%
+c) 10 times
+d) 50%
+ANS: c
+EXP: The Richter scale is logarithmic, so one step up means ten times the amplitude of the ground wave, and 10 is the only figure of that kind among the options. Check: standard sources say the energy itself rises about 32 times for each step; the factor 10 belongs to the amplitude.
+
+N: 40
+U: 9
+L: p1-09-05
+T: Solar photovoltaic systems
+Q: Arrange these parts of a photovoltaic system from smaller to larger.
+A. Module
+B. Array
+C. Solar cell
+D. Array field
+a) C, A, D, B
+b) C, A, B, D
+c) B, D, A, C
+d) D, B, A, C
+ANS: b
+EXP: Cells are joined to make a module (panel), modules make an array, and several arrays make an array field. Option d is the same chain from larger to smaller.
+
+N: 41
+U: 10
+L: p1-10-06
+T: NEP 2020, value education
+Q: NEP 2020 stressed the integration of value education in order to promote
+a) life skills among students
+b) religious education among students
+c) the holistic development of students
+d) skill development among students
+ANS: c
+EXP: The policy's recurring word is "holistic": it wants all the capacities of the learner developed, intellectual, social, ethical and emotional. Life skills and vocational skills are parts of that whole, and religious instruction is not an aim of the policy.
+
+N: 42
+U: 1
+L: p1-01-04
+T: MOOC
+Q: What is the full form of MOOC?
+a) Massive Open Optional Course
+b) Massive Open Online Course
+c) Multimedia Open Online Course
+d) Multimedia Open Optional Course
+ANS: b
+EXP: Massive means no limit on numbers, open means anyone may join, and online says how it is taught. SWAYAM is India's national MOOC platform.
+
+N: 43
+U: 10
+L: p1-10-03
+T: Governance of institutions, steps
+Q: Arrange the steps for setting up effective governance in a higher education institution.
+A. Frame policies that ensure transparency and accountability.
+B. Involve faculty, staff and students in decision-making.
+C. Set up a governing body with clear roles and responsibilities.
+D. Monitor and evaluate how the policies and strategies are carried out.
+E. Review and update the policies in the light of feedback and changing needs.
+a) A, B, D, E, C
+b) C, A, B, D, E
+c) B, C, A, E, D
+d) D, E, C, A, B
+ANS: b
+EXP: First there must be a body to govern, then policies, then people taking part, then monitoring, and last of all review. Review needs the results of monitoring, so D comes before E, and C has to come first. (The source misprints the last letter of this option as F.)
+
+N: 44
+U: 10
+L: p1-10-01
+T: Vedic education, aims
+Q: In the Vedic period, when education was idealistic, on which of these did the acharyas lay stress?
+A. Creating an aptitude for national development
+B. Worship of God
+C. Fulfilment of desires and needs
+D. Religiousness
+E. Formation of character
+a) A, D and C only
+b) B, D and E only
+c) A, B, C, D and E
+d) A, B, D and E only
+ANS: d
+EXP: Vedic education aimed at piety, character, duty and service to society, and it taught control of desires, not their fulfilment. So C is the false item. That leaves b and d, and the key also counts A, the duty to the community.
+
+N: 45
+U: 10
+L: p1-10-03
+T: Higher education bodies, years
+Q: Match the bodies in List I with their years of establishment in List II.
+| List I (Body) | List II (Year) |
+| A. AICTE | I. 1972 |
+| B. ICHR | II. 1945 |
+| C. NITI Aayog | III. 1977 |
+| D. ICPR | IV. 2015 |
+a) A-I, B-III, C-II, D-IV
+b) A-II, B-I, C-IV, D-III
+c) A-II, B-I, C-III, D-IV
+d) A-I, B-II, C-III, D-IV
+ANS: b
+EXP: NITI Aayog replaced the Planning Commission in 2015, so C-IV, and that pair is only in option b. The rest: AICTE 1945, ICHR (history) 1972, ICPR (philosophy) 1977.
+
+P: (Passage summarised in our own words.) In self-directed learning a person takes charge, with or without help from others, of finding out what they need to learn, setting goals, locating resources, choosing and using strategies, and judging the results. Gaining new knowledge with ease and skill matters all through life. The author gives three reasons for it. People who take the initiative learn more, and learn better, than those who sit and wait to be taught. It fits our natural growth, since growing up means taking more and more responsibility for one's own life. And recent changes in education place a heavy duty on learners to take the initiative. The author concludes that self-directed learning is essential to meet the challenges of today's instructive environment.
+
+N: 46
+U: 3
+L: p1-03-02
+T: Passage: self-directed learning
+Q: According to the passage, self-directed learning means that an individual
+a) can take the initiative independently
+b) remains passive and waits for directions
+c) always depends on others
+d) feels helpless when there is no support
+ANS: a
+EXP: The definition turns on the learner taking charge, and the first reason repeats the word initiative. The help of others is allowed but not needed, so "always depends" in c is wrong, and b describes the kind of learner that the author contrasts with this one.
+
+N: 47
+U: 3
+L: p1-03-02
+T: Passage: self-directed learning
+Q: According to the passage, self-directed learning is useful because
+a) it is an innovative way of learning
+b) it is full of challenges
+c) it enables people to learn more things and learn better
+d) it is cost-effective
+ANS: c
+EXP: This is the first of the author's three reasons. "Challenges" does occur in the passage, but the challenges belong to the environment and not to the method, and cost is never mentioned.
+
+N: 48
+U: 3
+L: p1-03-02
+T: Passage: self-directed learning
+Q: Which term describes self-directed learning best?
+a) Outbound learning
+b) Instructive learning
+c) Active learning
+d) Repulsive learning
+ANS: c
+EXP: The learner sets the goals, finds the resources and judges the results, so the learning is active. "Instructive" is the author's word for the environment, which is why option b tempts.
+
+N: 49
+U: 3
+L: p1-03-02
+T: Passage: self-directed learning
+Q: According to the author, the modern environment is
+a) restrictive
+b) not very conducive
+c) instructive
+d) impracticable
+ANS: c
+EXP: The last line of the passage speaks of meeting the challenges of today's instructive environment. This is a question of finding the exact word, so go back to the line and do not answer from a general impression.
+
+N: 50
+U: 3
+L: p1-03-02
+T: Passage: self-directed learning
+Q: The synonym of "diagnosing" is
+a) looking for
+b) identifying
+c) inspecting
+d) observing
+ANS: b
+EXP: To diagnose is to find out and name what the matter is, as a doctor does, and here it is the learner's needs that are found and named. Looking, inspecting and observing are steps on the way; only identifying includes the result.

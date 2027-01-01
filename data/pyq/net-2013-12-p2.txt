@@ -1,0 +1,663 @@
+# id: net-2013-12-p2
+# title: UGC NET English, December 2013, Paper 2
+# exam: UGC NET
+# cycle: December 2013
+# short: Dec 2013 P2
+# paper: 2
+# held: 29 December 2013
+# sort: 2013.12
+# key: UGC's final answer key after grievances, as given on the source page and checked against the key on ugcnetonline.in
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2013-paper-2/
+# complete: yes
+
+N: 1
+U: 2
+L: p2-02-09
+T: Keats, Ode to a Nightingale
+Q: In the last stanza of Keats's ode, which word works like a bell and calls the poet back from the ideal world to his own self?
+a) Bird
+b) Immortal
+c) Forlorn
+d) Fancy
+ANS: c
+EXP: The stanza opens "Forlorn! the very word is like a bell / To toll me back from thee to my sole self!" The word has just closed the stanza before it ("faery lands forlorn"). "Fancy" comes a little later, as the deceiving elf that cannot cheat so well.
+
+N: 2
+U: 2
+L: p2-02-04
+T: Herbert, pattern poems
+Q: "The Altar" and "Easter Wings" are good examples of a poet using a special device. Name the poet and the device.
+a) John Donne, alliteration
+b) Robert Herrick, trimeter
+c) G. M. Hopkins, sprung rhythm
+d) George Herbert, typographic space
+ANS: d
+EXP: Both poems are from Herbert's *The Temple* (1633). They are pattern poems: the lines are laid out on the page so that one looks like an altar and the other like a pair of wings. Hopkins does use sprung rhythm, but he did not write these poems.
+
+N: 3
+U: 2
+L: p2-02-10
+T: Arnold, The Scholar Gipsy
+Q: A poet tells a figure who has left ordinary life behind that he has "not felt the lapse of hours". Who is being addressed?
+a) The Scholar Gipsy
+b) Telemachus
+c) The Nightingale
+d) The Poet's Sister, Dorothy
+ANS: a
+EXP: The words are from Arnold's "The Scholar-Gipsy" (1853). The Oxford student who joined the gipsies stays ageless because he has one aim, while modern people are worn out by divided lives. The nightingale tempts because Keats also calls his bird immortal, but the line about hours is Arnold's.
+
+N: 4
+U: 3
+L: p2-03-08
+T: Huxley, Point Counter Point
+Q: On which writer did Aldous Huxley model the character Mark Rampion in *Point Counter Point*?
+a) D. H. Lawrence
+b) E. M. Forster
+c) Wyndham Lewis
+d) Arnold Bennett
+ANS: a
+EXP: Rampion preaches a full life of body and mind together, which was Lawrence's own message, and Huxley was Lawrence's friend. The novel (1928) is a *roman à clef*, a story with real people behind its characters: Philip Quarles is partly Huxley himself.
+
+N: 5
+U: 2
+L: p2-02-01
+T: Chaucer, The Wife of Bath
+Q: In the Prologue, Chaucer shows the Wife of Bath as
+I. crude and vulgar
+II. outspoken and boastfully licentious
+III. a witness to masculine oppression
+IV. bubbling with vitality
+Which are correct?
+a) I, II and III are correct
+b) I, II and IV are correct
+c) I, III and IV are correct
+d) II, III and IV are correct
+ANS: b
+EXP: The portrait gives us a loud, energetic woman with five husbands behind her who enjoys talking about love, so I, II and IV fit. The key treats III as a modern reading, not something the portrait itself says. Check: III can be defended from her own Prologue, where her fifth husband Jankyn reads to her from a book of wicked wives and hits her.
+
+N: 6
+U: 3
+L: p2-03-15
+T: White, The Solid Mandala
+Q: Which novel is about the twin brothers Waldo, a man of reason and intellect, and Arthur, an innocent half-wit?
+a) *The Tree of Man*
+b) *Voss*
+c) *The Solid Mandala*
+d) *The Vivisector*
+ANS: c
+EXP: The Brown twins are the centre of Patrick White's *The Solid Mandala* (1966); the mandalas are Arthur's treasured glass marbles. All four options are novels by White, so you need the plots: *Voss* is about an explorer and *The Vivisector* about a painter.
+
+N: 7
+U: 2
+L: p2-02-06
+T: Scriblerus Club
+Q: Who was NOT a member of the Scriblerus Club?
+a) Thomas Parnell
+b) Alexander Pope
+c) Joseph Addison
+d) John Gay
+ANS: c
+EXP: The club, formed about 1714 to make fun of false learning, had Swift, Pope, Gay, Arbuthnot and Parnell as its main members. Addison was a Whig with his own circle at Button's Coffee House, and Pope attacked him later as Atticus.
+
+N: 8
+U: 3
+L: p2-03-07
+T: Joyce, epiphany
+Q: A theological term was brought into literary criticism by a modern writer. Which pair gives the term and the writer?
+a) Entelechy, St Augustine
+b) Ambiguity, William Empson
+c) Adequation, Fr Walter Ong
+d) Epiphany, James Joyce
+ANS: d
+EXP: Epiphany is the Christian feast of the showing of Christ to the Magi. In *Stephen Hero* Joyce used it for a sudden moment in which the truth of a thing shines out. Empson did make ambiguity famous, but that word has no theological origin.
+
+N: 9
+U: 2
+L: p2-02-05
+T: Milton, Paradise Lost Book I
+Q: Which word fills the blank in these lines from *Paradise Lost*, Book I?
+"_____ the Almighty Power
+Hurled headlong flaming from th' ethereal sky"
+a) Him
+b) He
+c) Satan
+d) The Fiend
+ANS: a
+EXP: "Him" is the object of "hurled", and Milton puts it first for force, as Latin can do. "He" is wrong because the subject of the sentence is "the Almighty Power". This object-first order is a typical mark of Milton's Latinate style.
+
+N: 10
+U: 9
+L: p2-09-06
+T: Gilbert and Gubar, The Madwoman in the Attic
+Q: Which of these works does NOT have a madwoman as a character?
+a) *The Yellow Wallpaper*
+b) *The Madwoman in the Attic*
+c) *Jane Eyre*
+d) *Wide Sargasso Sea*
+ANS: b
+EXP: Here the title is the trap. *The Madwoman in the Attic* (1979) is a critical study by Sandra Gilbert and Susan Gubar on nineteenth-century women writers, so it has no characters. Its title comes from Bertha Mason, who appears in *Jane Eyre* and, as Antoinette, in *Wide Sargasso Sea*.
+
+N: 11
+U: 2
+L: p2-02-08
+T: Romantic quest poems
+Q: Which of these poems is NOT a quest narrative?
+a) Shelley's *Alastor*
+b) Byron's *Manfred*
+c) Coleridge's *Christabel*
+d) Keats's *Endymion*
+ANS: c
+EXP: *Christabel* is an unfinished Gothic tale set around a castle, in which the heroine brings home the mysterious Geraldine. The others send a hero searching: Alastor's poet for his dream maiden, Endymion for the moon goddess, and Manfred for forgetfulness.
+
+N: 12
+U: 3
+L: p2-03-11
+T: Ellison, Invisible Man
+Q: In which novel are young African American students made to scramble for gold coins on an electrified rug?
+a) Richard Wright: *Native Son*
+b) James Baldwin: *Another Country*
+c) Ralph Ellison: *Invisible Man*
+d) Toni Morrison: *The Bluest Eye*
+ANS: c
+EXP: This is the "Battle Royal" in the first chapter of *Invisible Man* (1952). The narrator must fight blindfolded and grab at the coins before he may give his speech to the white townsmen. The coins turn out to be worthless brass.
+
+N: 13
+U: 2
+L: p2-02-10
+T: Hopkins, The Windhover
+Q: How does G. M. Hopkins dedicate "The Windhover"?
+a) "To Christ, our Lord"
+b) "To Christ our lord"
+c) To no one
+d) "To Christ, the Lord"
+ANS: a/b
+EXP: The line under the title reads "To Christ our Lord". Options a and b differ only in a comma and a capital letter, and UGC's final key accepts both. The dedication matters because the falcon's flight becomes an image of Christ, "my chevalier".
+
+N: 14
+U: 2
+L: p2-02-12
+T: Animal poems
+Q: Match the poets with their poems.
+| i. Ted Hughes | 1. "The Otter" |
+| ii. Seamus Heaney | 2. "Snake" |
+| iii. W. H. Auden | 3. "Ghost Crabs" |
+| iv. D. H. Lawrence | 4. "Prevent the Dog from Barking with a Juicy Bone" |
+a) i-1, ii-2, iii-4, iv-3
+b) i-2, ii-3, iii-1, iv-4
+c) i-3, ii-1, iii-4, iv-2
+d) i-3, ii-2, iii-1, iv-4
+ANS: c
+EXP: Start with the surest pair: "Snake" is Lawrence's, and only option c has iv-2. The fourth item is a line from Auden's "Funeral Blues", not a title. "The Otter" tempts you towards Hughes, who wrote "An Otter", but this one is Heaney's, from *Field Work*.
+
+N: 15
+U: 2
+L: p2-02-06
+T: Dryden, Absalom and Achitophel
+Q: Whose stinginess became a proverb?
+"His cooks, with long disuse, their trade forgot;
+Cool was his kitchen, though his brains were hot."
+a) Corah
+b) Shimei
+c) Zimri
+d) Achitophel
+ANS: b
+EXP: Shimei in Dryden's *Absalom and Achitophel* (1681) stands for Slingsby Bethel, a Whig sheriff of London known for spending nothing on hospitality. Remember the others too: Corah is Titus Oates, Zimri is Buckingham and Achitophel is Shaftesbury.
+
+N: 16
+U: 8
+L: p2-08-06
+T: Henry James, The Art of Fiction
+Q: A critic says that in fiction the idea and the form are like the needle and the thread: no tailor advises using one without the other. Where does this come from?
+a) Sir Philip Sidney, *An Apology for Poetry*
+b) Samuel Taylor Coleridge, *Biographia Literaria*
+c) Henry James, "The Art of Fiction"
+d) I. A. Richards, *Principles of Literary Criticism*
+ANS: c
+EXP: James wrote "The Art of Fiction" (1884) in reply to a lecture by Walter Besant. He argues that story and treatment cannot be separated. Coleridge also speaks of organic form, but he writes about poetry, and the passage is about the novel.
+
+N: 17
+U: 5
+L: p2-05-07
+T: Dates in the history of English
+Q: In which set are all five events matched with the right dates?
+a) Norman Conquest 1066; Caxton's printing 1575; King James Bible 1611; Johnson's Dictionary 1755; Commonwealth and Protectorate 1649-1660
+b) Norman Conquest 1066; Caxton's printing 1475; King James Bible 1611; Johnson's Dictionary 1755; Commonwealth and Protectorate 1649-1660
+c) Norman Conquest 1016; Caxton's printing 1475; King James Bible 1564; Johnson's Dictionary 1780; Commonwealth and Protectorate 1649-1660
+d) Norman Conquest 1013; Caxton's printing 1575; King James Bible 1627; Johnson's Dictionary 1746; Commonwealth and Protectorate 1624-1660
+ANS: b
+EXP: Use two sure dates: 1066 removes c and d, and Caxton belongs to the fifteenth century, which removes a. Strictly, Caxton set up his press at Westminster in 1476, so 1475 is only near the mark.
+
+N: 18
+U: 3
+L: p2-03-07
+T: Joyce, Ulysses
+Q: In James Joyce's *Ulysses*, Leopold Bloom is
+a) a veteran of the Great War
+b) a Dublin bar owner
+c) a Jewish advertising agent
+d) an Irish nationalist
+ANS: c
+EXP: Bloom sells advertising space for a Dublin newspaper, and his father was a Jewish immigrant from Hungary. The nationalist is the Citizen, who quarrels with Bloom in the Cyclops episode. Option a fails on dates, since the novel is set on 16 June 1904.
+
+N: 19
+U: 9
+L: p2-09-05
+T: Mandel, late capitalism
+Q: Who first made the term "late capitalism" popular?
+a) Terry Eagleton
+b) Ernst Mandel
+c) Raymond Williams
+d) Stanley Fish
+ANS: b
+EXP: Ernst Mandel, a Marxist economist, wrote *Late Capitalism* (1972, in English 1975). Fredric Jameson built on him in *Postmodernism, or, The Cultural Logic of Late Capitalism*. Jameson is not in the list, so look for the man he borrowed from.
+
+N: 20
+U: 3
+L: p2-03-11
+T: African American novels, order
+Q: Put these novels in the order of publication.
+a) *Native Son*, *Invisible Man*, *Their Eyes Were Watching God*, *Another Country*
+b) *Their Eyes Were Watching God*, *Native Son*, *Invisible Man*, *Another Country*
+c) *Invisible Man*, *Native Son*, *Another Country*, *Their Eyes Were Watching God*
+d) *Their Eyes Were Watching God*, *Another Country*, *Native Son*, *Invisible Man*
+ANS: b
+EXP: Hurston's *Their Eyes Were Watching God* is from 1937, Wright's *Native Son* from 1940, Ellison's *Invisible Man* from 1952 and Baldwin's *Another Country* from 1962. Putting Hurston first and Baldwin last leaves only one option.
+
+N: 21
+U: 2
+L: p2-02-16
+T: Metaphor
+Q: A sentence explains that metaphor is often used as an umbrella term for other figures of speech, such as metonymy, which can be technically distinguished from it in its narrower usage. Which phrase in the sentence is itself metaphorical?
+a) narrower usage
+b) technically distinguished
+c) figures of speech
+d) umbrella term
+ANS: c/d
+EXP: "Umbrella term" is the clear case: a word covers others as an umbrella covers people. UGC's final key also accepts "figures of speech", since a "figure" is a shape and so a faded metaphor for a way of speaking.
+
+N: 22
+U: 2
+L: p2-02-11
+T: T. S. Eliot, The Waste Land
+Q: Spenser's refrain "Sweet Thames, run softly, till I end my song" comes back with an ironic tone in the work of a later poet. In which poem?
+a) Marianne Moore, "Spenser's Ireland"
+b) Sylvia Plath, "Morning Song"
+c) W. H. Auden, "In Praise of Limestone"
+d) T. S. Eliot, *The Waste Land*
+ANS: d
+EXP: Eliot uses the line from Spenser's "Prothalamion" (1596) in "The Fire Sermon", where the Thames of the wedding song is set against the modern river and its litter. Moore's title names Spenser, which is the trap, but her poem is about Ireland.
+
+N: 23
+U: 1
+L: p2-01-10
+T: Pinter, The Caretaker
+Q: In Pinter's *The Caretaker* the tramp goes about under an assumed name. What is that name?
+a) Bernard Jenkins
+b) Roly Jenkins
+c) Jack Jenkins
+d) Peter Jenkins
+ANS: a
+EXP: The tramp says his real name is Mac Davies and that he has been using the name Bernard Jenkins. He keeps saying he must go to Sidcup to get the papers that prove who he is, so unsure identity is a theme of the play (1960).
+
+N: 24
+U: 1
+L: p2-01-02
+T: Early English plays and classical models
+Q: Some early English plays followed Greek or Latin models. Which one in this list is the odd one out?
+a) *Gorboduc*
+b) *Tamburlaine*
+c) *Ralph Roister Doister*
+d) *Gammer Gurton's Needle*
+ANS: b
+EXP: Marlowe's *Tamburlaine* (about 1587) broke away from the classical rules with its wide-ranging action and blank verse. *Gorboduc* follows Seneca, *Ralph Roister Doister* follows Plautus and Terence, and *Gammer Gurton's Needle* puts village life into the five acts of Latin comedy.
+
+N: 25
+U: 1
+L: p2-01-08
+T: Congreve, The Way of the World
+Q: Where does Act I, Scene 1 of Congreve's *The Way of the World* take place?
+a) A chocolate-house
+b) A pub
+c) A carrefour
+d) The drawing room of Sir Willfull's mansion
+ANS: a
+EXP: The play (1700) opens with Mirabell and Fainall rising from cards in a chocolate-house, the fashionable meeting place for gentlemen. Act II moves to St James's Park and the last three acts to Lady Wishfort's house.
+
+N: 26
+U: 2
+L: p2-02-16
+T: Malapropism and spoonerism
+Q: Saying "a well-boiled icicle" for "a well-oiled bicycle" is a spoonerism. What is saying "congenital food" for "continental food"?
+a) Malapropism
+b) Pleonasm
+c) Neologism
+d) Archaism
+ANS: a
+EXP: A malapropism uses a wrong word that sounds like the right one; it is named after Mrs Malaprop in Sheridan's *The Rivals* (1775). A spoonerism swaps the first sounds of two words. Pleonasm is using more words than needed, and a neologism is a new word.
+
+N: 27
+U: 4
+L: p2-04-06
+T: The year 1900
+Q: In which year did all these things happen?
+1. Arthur Evans's digs in Crete uncovered a culture older than Attic Greece or Ancient Rome.
+2. Sir Arthur Quiller-Couch published *The Oxford Book of English Verse*.
+3. Pablo Picasso stepped off the Barcelona train at the Gare d'Orsay, Paris.
+4. Max Planck announced the Quantum Theory.
+5. Hugo de Vries identified what would later be called genes.
+6. Sigmund Freud published *The Interpretation of Dreams*.
+7. Coca-Cola arrived in Britain.
+a) 1899
+b) 1900
+c) 1901
+d) 1903
+ANS: b
+EXP: One sure date is enough: Planck's quantum theory and Quiller-Couch's anthology both belong to 1900. The trap is 1899, because Freud's book really came out in November 1899, but the publisher printed 1900 on the title page.
+
+N: 28
+U: 3
+L: p2-03-06
+T: Kipling, The Man Who Would Be King
+Q: Which work opens with the epigraph "Brother to a Prince and fellow to a beggar if he be found worthy"?
+a) T. S. Eliot, "The Hollow Men"
+b) Rudyard Kipling, "The Man Who Would Be King"
+c) George Eliot, *Silas Marner*
+d) E. M. Forster, *Howards End*
+ANS: b
+EXP: The line echoes the brotherhood of the Freemasons, which matters in Kipling's story (1888) of two adventurers who set out to rule Kafiristan. Forster's epigraph is "Only connect", and "The Hollow Men" begins with a line from *Heart of Darkness*.
+
+N: 29
+U: 2
+L: p2-02-16
+T: Chiasmus
+Q: At the end of Robert Graves's "In Broken Images", the speaker and his opponent are set against each other in two clauses that use the same two nouns, "confusion" and "understanding", in reverse order. What is this figure called?
+a) Chiasmus
+b) Catachresis
+c) Inversion
+d) Zeugma
+ANS: a
+EXP: Chiasmus repeats words or structures in crossed order, A-B then B-A. Inversion only changes the normal word order inside one clause. In zeugma one verb governs two unlike objects, as in Pope's "stain her honour, or her new brocade".
+
+N: 30
+U: 2
+L: p2-02-16
+T: Pathetic fallacy
+Q: The phrase "leaves dancing" is an example of
+a) pathetic fallacy
+b) hyperbole
+c) pun
+d) conceit
+ANS: a
+EXP: Ruskin coined "pathetic fallacy" in *Modern Painters*, volume III (1856), for giving human feelings or actions to nature. One of his own examples is Coleridge's red leaf that dances in *Christabel*. A conceit is a far-fetched comparison worked out at length.
+
+N: 31
+U: 3
+L: p2-03-11
+T: Fitzgerald, The Great Gatsby
+Q: In the last chapters of F. Scott Fitzgerald's *The Great Gatsby*, Nick speaks of "careless people". Whom does he mean?
+a) Tom and Daisy
+b) The Wilsons
+c) Gatsby and his friends
+d) The people of East Egg
+ANS: a
+EXP: Nick says that Tom and Daisy smash things up and then go back to their money, leaving others to clean up. Myrtle, Gatsby and George Wilson all die through them. Option d is too wide, since Nick names the couple.
+
+N: 32
+U: 8
+L: p2-08-05
+T: Wordsworth, Preface to Lyrical Ballads
+Q: Complete Wordsworth's statement: he chose incidents and situations from common life, and tried to relate or describe them "throughout, as far as was possible, _____".
+a) in a selection of language really used by men
+b) in a relation to language really used by men
+c) in a selection of language really used by common man
+d) in deference to language actually used by men
+ANS: a
+EXP: The word to remember is "selection": the poet takes real speech but purifies it. Coleridge attacked this claim in *Biographia Literaria*, chapter 17. Option c changes "men" to "common man", which Wordsworth did not write.
+
+N: 33
+U: 3
+L: p2-03-07
+T: Modern novels, endings
+Q: Match the novels with their endings.
+| I. *Lord Jim* | 1. Lily Briscoe finishes her picture and says she has had her vision |
+| II. *To the Lighthouse* | 2. "Old father, old artificer, stand me now and ever in good stead" |
+| III. *A Passage to India* | 3. Stein waves sadly at his butterflies and says he is preparing to leave |
+| IV. *A Portrait of the Artist as a Young Man* | 4. The sky says "No, not there" |
+a) I-2, II-4, III-3, IV-1
+b) I-3, II-2, III-4, IV-1
+c) I-3, II-1, III-4, IV-2
+d) I-2, II-3, III-1, IV-4
+ANS: c
+EXP: Names give it away. Lily Briscoe paints in *To the Lighthouse*, so II-1, and that alone leaves option c. The "artificer" is Daedalus, the source of Stephen Dedalus's surname, and Stein is the butterfly collector in Conrad's novel.
+
+N: 34
+U: 2
+L: p2-02-16
+T: Hopkins, sprung rhythm
+Q: Which description or descriptions of sprung rhythm are INCORRECT?
+1. It is a rhythm that makes ideas "spring" in our minds.
+2. Its feet are of equal length.
+3. A foot may have one to four syllables.
+4. Its metre comes from Anglo-Saxon poetry, which is based on accent and linked by alliteration.
+a) 4 only
+b) 1 and 4
+c) 3 only
+d) 1 only
+ANS: d
+EXP: "Sprung" refers to stresses that can stand side by side, not to ideas springing up, so 1 is a joke definition. Hopkins counted stresses, not syllables: each foot has one stress and up to three slack syllables, and all feet are felt to take equal time.
+
+N: 35
+U: 9
+L: p2-09-04
+T: Lacan, the unconscious
+Q: Who suggests that the unconscious comes into being only in language?
+a) Sigmund Freud
+b) Jacques Lacan
+c) Stuart Hall
+d) Paul de Man
+ANS: b
+EXP: Lacan's best-known sentence is that the unconscious is structured like a language. He reread Freud through Saussure, treating condensation as metaphor and displacement as metonymy. Freud discovered the field, but he saw the unconscious as a store of wishes, not as a product of language.
+
+N: 36
+U: 4
+L: p2-04-01
+T: Elizabethan Settlement
+Q: Which statements about the Elizabethan Settlement are correct?
+I. It secured the supremacy of the Church of England.
+II. It allowed Christians to acknowledge the authority of the Pope.
+III. It allowed extreme Protestants to be part of the Anglican church.
+IV. It created a group known as the Roundheads.
+a) I and III
+b) I and II
+c) II and III
+d) III and IV
+ANS: a
+EXP: The Acts of Supremacy and Uniformity (1559) made the queen head of a broad national church, so obedience to the Pope was ruled out. The Roundheads were the supporters of Parliament in the Civil War of the 1640s, about eighty years later.
+
+N: 37
+U: 2
+L: p2-02-10
+T: Tennyson
+Q: Which of these poems by Tennyson does NOT deal with old age and death?
+a) "The Beggar Maid"
+b) "The Lotus-Eaters"
+c) "Ulysses"
+d) "Tithonus"
+ANS: a
+EXP: "The Beggar Maid" is a short poem about King Cophetua, who falls in love with a poor girl at first sight. Ulysses is an old king near his end, Tithonus has endless age without youth, and the Lotos-eaters long for rest and "dark death".
+
+N: 38
+U: 2
+L: p2-02-08
+T: Wordsworth, London, 1802
+Q: "Thy soul was like a Star, and dwelt apart." Who wrote this, and to whom?
+a) Auden to Yeats
+b) Shelley to Blake
+c) Wordsworth to Milton
+d) Jonson to Shakespeare
+ANS: c
+EXP: The line is from Wordsworth's sonnet "London, 1802", which begins "Milton! thou shouldst be living at this hour". Jonson also calls Shakespeare a star, the "Star of poets", in his First Folio poem, so option d is the trap.
+
+N: 39
+U: 8
+L: p2-08-04
+T: Johnson, Lives of the Poets
+Q: Samuel Johnson's introductions to the English poets were collected under which title?
+a) *Lives of English Poets: Critical and Biographical Essays*
+b) *Prefaces, Biographical and Critical, to the Works of the English Poets*
+c) *Notes, Biographical and Critical, on the Works of English Poets*
+d) *Lives of English Poets: Biographical and Critical Notes*
+ANS: b
+EXP: The work began as prefaces to a booksellers' edition of the poets, which is why the first title (1779-81) says "Prefaces". It was soon known as *The Lives of the Poets*, and that familiar name makes a and d look right.
+
+N: 40
+U: 8
+L: p2-08-08
+T: Frye, generic plots
+Q: Which of these is NOT one of Northrop Frye's four generic plots?
+a) The comic
+b) The tragic
+c) The lyric
+d) The ironic
+ANS: c
+EXP: In *Anatomy of Criticism* (1957) the four *mythoi* are comedy (spring), romance (summer), tragedy (autumn) and irony or satire (winter). The lyric is a kind of poem, not a kind of plot.
+
+N: 41
+U: 2
+L: p2-02-11
+T: T. S. Eliot, The Waste Land
+Q: Arrange the sections of *The Waste Land* in the order in which they appear.
+1. The Fire Sermon
+2. Death by Water
+3. A Game of Chess
+4. What the Thunder Said
+5. The Burial of the Dead
+a) 3, 2, 1, 5, 4
+b) 5, 1, 2, 3, 4
+c) 5, 2, 3, 1, 4
+d) 5, 3, 1, 2, 4
+ANS: d
+EXP: The order is Burial, Chess, Fire, Water, Thunder. To remember it: we bury, we play, we burn, we drown, and then it thunders. "Death by Water" is the very short fourth part.
+
+N: 42
+U: 2
+L: p2-02-06
+T: Pope, The Rape of the Lock
+Q: In which work is Sir Plume a character?
+a) Dryden, *Absalom and Achitophel*
+b) Congreve, *The Way of the World*
+c) Pope, *The Rape of the Lock*
+d) Farquhar, *The Beaux' Stratagem*
+ANS: c
+EXP: Sir Plume is the foolish gentleman "of amber snuff-box justly vain" whom Thalestris sends to demand the lock back from the Baron. He was based on Sir George Browne. The name sounds like a stage fop, which is why the two comedies tempt.
+
+N: 43
+U: 1
+L: p2-01-05
+T: Shakespeare, Macbeth
+Q: Lady Macbeth says "unsex me here" (*Macbeth*, I.v). On whom does she call to do this?
+a) God
+b) The spirits of hell
+c) The angels in heaven
+d) No one in particular
+ANS: b
+EXP: She begins "Come, you spirits / That tend on mortal thoughts, unsex me here" and goes on to call for night in "the dunnest smoke of hell". She wants to lose womanly pity so that she can help in the murder.
+
+N: 44
+U: 2
+L: p2-02-04
+T: Marvell, To His Coy Mistress
+Q: "Thou by the Indian Ganges' side
+Shouldst rubies find; I by the tide
+Of Humber would complain."
+Who wrote these lines, and in which poem?
+a) Wendy Cope, "Lonely Hearts"
+b) William Blake, "Holy Thursday"
+c) Chitra Banerjee Divakaruni, "Tiger Mask Ritual"
+d) Andrew Marvell, "To His Coy Mistress"
+ANS: d
+EXP: The Humber is the clue: Marvell grew up in Hull, which stands on it. The lines come in the first part, where the speaker imagines endless time and space for courtship. The Ganges is there only to tempt you to the Indian name in option c.
+
+N: 45
+U: 2
+L: p2-02-09
+T: Shelley, To a Skylark
+Q: "Teach me half the gladness
+That thy brain must know,
+Such harmonious madness
+From my lips would flow"
+Who wrote these lines, and to whom or what are they addressed?
+a) Keats, "The Nightingale"
+b) Shelley, "The Skylark"
+c) Wordsworth, "The Wye Valley"
+d) Browning, "The Grammarian"
+ANS: b
+EXP: This is the last stanza of Shelley's "To a Skylark" (1820), and it ends "The world should listen then, as I am listening now". Keats's bird brings sad thoughts of death, while Shelley's is pure gladness.
+
+N: 46
+U: 3
+L: p2-03-03
+T: Victorian novels and their symbols
+Q: Match each novel with the feature that runs through it as a symbol.
+| I. *Dombey and Son* | 1. Fog |
+| II. *The Return of the Native* | 2. Train |
+| III. *Bleak House* | 3. Heath |
+| IV. *Tess* | 4. Mist |
+a) I-2, II-3, III-1, IV-4
+b) I-4, II-2, III-3, IV-1
+c) I-2, II-3, III-4, IV-1
+d) I-1, II-3, III-4, IV-1
+ANS: a
+EXP: *Bleak House* opens with the famous fog round the Court of Chancery, so III-1, which fits only option a. The railway kills Carker in *Dombey and Son*, and Egdon Heath is almost a character in Hardy's *The Return of the Native*.
+
+N: 47
+U: 3
+L: p2-03-09
+T: Winterson, Written on the Body
+Q: In which postmodernist novel is the gender of the main character never revealed?
+a) *The French Lieutenant's Woman*
+b) *English Music*
+c) *Written on the Body*
+d) *Enduring Love*
+ANS: c
+EXP: Jeanette Winterson's *Written on the Body* (1992) has a nameless narrator who loves a married woman, Louise, and never tells us whether the narrator is a man or a woman. The others are by John Fowles, Peter Ackroyd and Ian McEwan.
+
+N: 48
+U: 3
+L: p2-03-08
+T: Greene, endings
+Q: Which novel by Graham Greene does NOT end with the suicide, in some form, of its main character?
+a) *The Heart of the Matter*
+b) *England Made Me*
+c) *Brighton Rock*
+d) *The Power and the Glory*
+ANS: b
+EXP: In *England Made Me* Anthony Farrant is murdered by being pushed into the water. Scobie in *The Heart of the Matter* takes an overdose, and Pinkie in *Brighton Rock* goes over a cliff. Check: option d also fits, because the whisky priest is executed; the key counts his return to certain capture as a kind of suicide.
+
+N: 49
+U: 1
+L: p2-01-06
+T: Tate, King Lear adapted
+Q: Who wrote the version of *King Lear* with a happy ending?
+a) James Quin
+b) Nahum Tate
+c) Peg Woffington
+d) Charles Macklin
+ANS: b
+EXP: In Tate's version (1681) Lear gets his throne back and Cordelia marries Edgar; the Fool is cut out. It held the stage for about 150 years, and Dr Johnson preferred its ending. The other three names are eighteenth-century actors.
+
+N: 50
+U: 3
+L: p2-03-02
+T: Austen, Pride and Prejudice
+Q: The opening sentence of *Pride and Prejudice* says that a rich single man must be in want of a "life" (so printed in the paper). From whose point of view is the statement made?
+I. The surrounding families
+II. Mrs Bennet
+III. Mr Bennet
+IV. The women of Austen's age and society
+a) I, II and III
+b) I, II and IV
+c) II, III and IV
+d) I, III and IV
+ANS: x
+EXP: UGC dropped this question in its final key and gave marks to everyone; the paper had misprinted Austen's "wife" as "life". An earlier key had b. The sentence speaks with the voice of the neighbourhood and of Mrs Bennet, while Mr Bennet only laughs at such ideas.

@@ -1,0 +1,846 @@
+# id: net-2012-12-p3
+# title: UGC NET English, December 2012, Paper 3
+# exam: UGC NET
+# cycle: December 2012
+# short: Dec 2012 P3
+# paper: 2
+# held: 30 December 2012
+# sort: 2012.12
+# key: UGC's official final answer key for December 2012, as given on the source page
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2012-paper-3/
+# complete: no, 65 of 75: questions 66-75 left out because the source page could not be read past question 65
+
+N: 1
+U: 4
+L: p2-04-08
+T: Naipaul, The Middle Passage
+Q: Which book by V. S. Naipaul has the subtitle "The Caribbean Revisited"?
+a) *In a Free State*
+b) *A Bend in the River*
+c) *The Middle Passage*
+d) *An Area of Darkness*
+ANS: c
+EXP: *The Middle Passage* (1962) was Naipaul's first travel book, about his return to Trinidad and its neighbours. The title is the name of the slave route across the Atlantic, which points to the Caribbean. *An Area of Darkness* is his travel book on India, and a and b are novels.
+
+N: 2
+U: 5
+L: p2-05-09
+T: Fluency and accuracy
+Q: "Fluency" in a language is the same as
+a) being able to put oneself across comfortably in speech or writing
+b) being able to command language and not be commanded by it
+c) glibness
+d) accuracy
+ANS: a
+EXP: Fluency means using language with ease and without strain so that the message gets through. Accuracy means using correct forms, and teachers set the two against each other, since a fluent speaker may make mistakes. Glibness is smooth talk without sincerity.
+
+N: 3
+U: 8
+L: p2-08-06
+T: Ruskin, pathetic fallacy
+Q: Which statement about the pathetic fallacy is not true?
+a) It is used of descriptions that are imaginary and fanciful
+b) It gives human traits to nature that is not human
+c) Its first use was disapproving, since nature cannot share human emotion
+d) Alexander Pope first used the term in his *Pastorals* (1709)
+ANS: d
+EXP: John Ruskin coined the term in the third volume of *Modern Painters* (1856) and meant it as a fault, which makes option c true. Pope does let trees and winds feel in his *Pastorals*, so he is an example of the habit and not the source of the name.
+
+N: 4
+U: 2
+L: p2-02-05
+T: Milton, works and forms
+Q: Match the works of Milton with their kinds.
+| i. "L'Allegro" and "Il Penseroso" | 1. Pastoral elegy |
+| ii. "Lycidas" | 2. Masque |
+| iii. *Comus* | 3. Sonnet |
+| iv. "On His Blindness" | 4. Prose tract |
+| v. *Areopagitica* | 5. Companion poems in octosyllabic couplets |
+a) i-1, ii-2, iii-3, iv-4, v-5
+b) i-5, ii-1, iii-2, iv-3, v-4
+c) i-1, ii-3, iii-2, iv-4, v-5
+d) i-5, ii-1, iii-2, iv-4, v-3
+ANS: b
+EXP: *Areopagitica* is prose, so v-4, and only option b has it. "Lycidas" mourns Edward King in the pastoral manner, and *Comus* was performed at Ludlow Castle in 1634.
+
+N: 5
+U: 2
+L: p2-02-07
+T: Literary groups, chronology
+Q: Which is the correct order in time of these groups: the Pre-Raphaelite Brotherhood, the University Wits, the Rhymers' Club, the Transitional Poets and the Scottish Chaucerians?
+a) Scottish Chaucerians, University Wits, Transitional Poets, Pre-Raphaelites, Rhymers' Club
+b) Rhymers' Club, University Wits, Scottish Chaucerians, Transitional Poets, Pre-Raphaelites
+c) Pre-Raphaelites, Rhymers' Club, Transitional Poets, Scottish Chaucerians, University Wits
+d) University Wits, Scottish Chaucerians, Pre-Raphaelites, Transitional Poets, Rhymers' Club
+ANS: a
+EXP: The pegs are the fifteenth century for Henryson and Dunbar, the 1580s for Lyly and Marlowe, the later eighteenth century for Gray and Collins, 1848 for the Brotherhood and the 1890s for Yeats and his friends in the Rhymers' Club. Only option a starts with the Scottish Chaucerians.
+
+N: 6
+U: 8
+L: p2-08-09
+T: Kshemendra, auchitya
+Q: In Indian poetics *auchitya* refers to
+I. decorum
+II. propriety
+III. proportion
+IV. accuracy
+a) I and IV
+b) I and III
+c) II only
+d) II and IV
+ANS: c
+EXP: Kshemendra's *Auchitya Vichara Charcha* (eleventh century) makes *auchitya*, propriety or fitness, the life of poetry with rasa. "Decorum" is the nearest idea in Western criticism and may tempt you, but the accepted English word is propriety, and no option joins I with II.
+
+N: 7
+U: 3
+L: p2-03-15
+T: Kafka, The Trial
+Q: In the last paragraphs of Kafka's *The Trial*, where do two men take Joseph K. to be put to death?
+a) A public park
+b) A church
+c) A quarry
+d) An abandoned factory
+ANS: c
+EXP: On the eve of his thirty-first birthday two men in frock coats lead K. to a small empty quarry and kill him with a knife. The church is the trap: the cathedral is where the priest tells him the parable "Before the Law" in the chapter before.
+
+N: 8
+U: 3
+L: p2-03-15
+T: World literature, characters
+Q: Match the characters with the works.
+| i. Telemachus | 1. *Notes from Underground* |
+| ii. Anya | 2. *Old Goriot* |
+| iii. Zverkov | 3. *The Cherry Orchard* |
+| iv. Rastignac | 4. *The Odyssey* |
+a) i-4, ii-1, iii-2, iv-3
+b) i-3, ii-1, iii-4, iv-2
+c) i-2, ii-4, iii-1, iv-3
+d) i-4, ii-3, iii-1, iv-2
+ANS: d
+EXP: Telemachus is the son of Odysseus, so i-4, which leaves a and d. Rastignac is the ambitious student of Balzac's *Old Goriot*, and that decides for d. Anya is Madame Ranevskaya's daughter in Chekhov's play.
+
+N: 9
+U: 2
+L: p2-02-15
+T: Rilke
+Q: A German-language poet was born in Prague, met Tolstoy in his youth and died of leukaemia. His last two works have the words "sonnets" and "elegies" in their titles. Who is he?
+a) Hermann Hesse
+b) Heinrich Heine
+c) Joseph von Eichendorff
+d) Rainer Maria Rilke
+ANS: d
+EXP: The two works are the *Duino Elegies* and the *Sonnets to Orpheus*, both finished in 1922 and printed in 1923. Heine and Eichendorff are Romantics who died before Tolstoy was famous, and Hesse is known above all as a novelist.
+
+N: 10
+U: 1
+L: p2-01-01
+T: Aristophanes, The Clouds
+Q: Which play is notorious for its caricature of Socrates?
+a) *The Birds*
+b) *The Wasps*
+c) *The Clouds*
+d) *The Frogs*
+ANS: c
+EXP: Aristophanes shows Socrates hanging in a basket and running a "Thinkery" that teaches bad arguments, and Plato's *Apology* complains of the harm this did. *The Frogs* makes fun of Aeschylus and Euripides, and *The Wasps* of the law courts.
+
+N: 11
+U: 3
+L: p2-03-15
+T: Dostoevsky, Crime and Punishment
+Q: Why does Raskolnikov murder the old woman?
+I. To get her money and achieve his ambition
+II. To reach a political goal as an extreme nihilist
+III. To prove that he is superior to other young men
+IV. All of the above
+a) I and II
+b) I and III
+c) II and III
+d) I, II and III
+ANS: b
+EXP: He is poor and wants her money for his career, and he also wants to test his theory that extraordinary men like Napoleon stand above the law. He belongs to no party and has no political aim, so strike out every option that holds II.
+
+N: 12
+U: 9
+L: p2-09-03
+T: Foucault, The Order of Things
+Q: Which Latin American writer and work does Foucault mention in the preface to *The Order of Things*?
+a) Gabriel García Márquez, "The Solitude of Latin America"
+b) Jorge Luis Borges, the "Chinese Encyclopaedia"
+c) Juan Rulfo, *Pedro Páramo*
+d) Alejo Carpentier, "On the Marvelous in America"
+ANS: b
+EXP: Foucault says that his book was born of laughter at Borges's imaginary Chinese encyclopaedia, which sorts animals into absurd classes such as "belonging to the Emperor". It makes him ask what order allows us to think at all. The Márquez title is his Nobel lecture of 1982, years after Foucault's book of 1966.
+
+N: 13
+U: 3
+L: p2-03-12
+T: Partition novels
+Q: Violence on women's bodies is a major theme in all but one of these novels. Which is the odd one out?
+a) *The Pakistani Bride*
+b) *What the Body Remembers*
+c) *Train to Pakistan*
+d) *The Ice-Candy-Man*
+ANS: c
+EXP: Khushwant Singh's *Train to Pakistan* (1956) is about a whole village, Mano Majra, and how hatred reaches it. The other three are by women and keep women's suffering at the centre: a and d are by Bapsi Sidhwa, and b is by Shauna Singh Baldwin.
+
+N: 14
+U: 3
+L: p2-03-13
+T: Indian fiction and poetry in translation
+Q: Match the writers and translators with the English titles.
+| i. K. B. Vaid | 1. *Says Tuka* |
+| ii. O. V. Vijayan | 2. *The Diary of a Maidservant* |
+| iii. Dilip Chitre | 3. *Samskara* |
+| iv. A. K. Ramanujan | 4. *The Saga of Dharmapuri* |
+a) i-4, ii-1, iii-2, iv-3
+b) i-3, ii-2, iii-1, iv-4
+c) i-2, ii-4, iii-1, iv-3
+d) i-1, ii-2, iii-3, iv-4
+ANS: c
+EXP: Ramanujan translated U. R. Ananthamurthy's Kannada novel *Samskara*, and Dilip Chitre put the Marathi poems of Tukaram into English as *Says Tuka*. These two pairs leave only option c. Vijayan turned his own Malayalam novel into *The Saga of Dharmapuri*.
+
+N: 15
+U: 2
+L: p2-02-14
+T: Ezekiel, A Morning Walk
+Q: Nissim Ezekiel's "A Morning Walk" speaks of a "barbaric city sick with slums". Which city is it?
+a) Calcutta
+b) Banaras
+c) Bombay
+d) Agra
+ANS: c
+EXP: Ezekiel was born in Bombay and lived there almost all his life, and its slums, noise and crowds run through his poems, as in "Island". Calcutta is tempting because of its own image in poetry, but that is not Ezekiel's city.
+
+N: 16
+U: 8
+L: p2-08-07
+T: Richards, Practical Criticism
+Q: Which are the four aspects of meaning in I. A. Richards's *Practical Criticism*?
+a) Sense, feeling, tone, intention
+b) Sound, feeling, nuance, intention
+c) Sense, voice, emotion, intention
+d) Sense, image, tone, intention
+ANS: a
+EXP: Sense is what is said, feeling is the speaker's attitude to the subject, tone is the attitude to the listener, and intention is the aim. Each wrong option slips in one or two near words such as "image" or "voice", so learn the four exactly.
+
+N: 17
+U: 2
+L: p2-02-08
+T: Coleridge, Christabel
+Q: Geraldine enters the castle in Coleridge's *Christabel*. Which of these is not an ill omen that follows?
+a) The angry moan of the ailing mastiff bitch
+b) The owlet's scritch
+c) The moaning wind
+d) "A tongue of light, a fit of flame"
+ANS: c
+EXP: The question "Is it the wind that moaneth bleak?" comes earlier, out in the wood, before Christabel has met Geraldine. Inside the gate the old dog moans in her sleep and the dying brands flare up as Geraldine passes, and both are warnings that Christabel misses.
+
+N: 18
+U: 5
+L: p2-05-03
+T: Back-formation
+Q: How was the word "resurrect" formed?
+a) It is an abbreviation
+b) It is a spurious verb
+c) It is a back-formation
+d) It is a disguised compound
+ANS: c
+EXP: The noun "resurrection" came first, and the verb was made later by cutting off the ending, as "edit" was made from "editor". In a back-formation the word class usually changes, while clipping, as in "lab", only shortens the word.
+
+N: 19
+U: 3
+L: p2-03-17
+T: Kinds of novel
+Q: Match the novels with their kinds.
+| i. *Annie John* | 1. Picaresque |
+| ii. *Tom Jones* | 2. Bildungsroman |
+| iii. *The Sorrows of Young Werther* | 3. Gothic |
+| iv. *Vathek* | 4. Epistolary |
+a) i-1, ii-2, iii-3, iv-4
+b) i-2, ii-1, iii-4, iv-3
+c) i-4, ii-3, iii-2, iv-1
+d) i-3, ii-4, iii-1, iv-2
+ANS: b
+EXP: Goethe's *Werther* is told in letters, so iii-4, which is only in option b. *Annie John* is Jamaica Kincaid's story of a girl growing up in Antigua, *Tom Jones* follows its hero along the road, and *Vathek* is William Beckford's Oriental tale of terror.
+
+N: 20
+U: 2
+L: p2-02-12
+T: Hughes, The Thought-Fox
+Q: Which statements about Ted Hughes's "The Thought-Fox" are correct?
+I. It is about thought as a fox.
+II. It is about the fox as thought.
+III. It is about the process of writing poetry.
+IV. It is about a thought that enters the poet's brain like a fox out of darkness.
+a) I and II
+b) I and III
+c) I and IV
+d) I, III and IV
+ANS: d
+EXP: The poet sits at midnight before a blank page, the fox steps nearer, and at the end it enters the head and the page is printed. So the real subject is a poem coming into being. Statement II turns the image round and makes the poem about an animal, which it is not.
+
+N: 21
+U: 8
+L: p2-08-01
+T: Aristotle, Poetics
+Q: "An imitation of an action that is complete, and whole, and of a certain magnitude." What does this define?
+a) Tragedy
+b) Epic
+c) Poetry
+d) Farce
+ANS: a
+EXP: These words come in the *Poetics* just after Aristotle's full definition of tragedy, where he explains that a whole has a beginning, a middle and an end. The epic imitates a serious action as well, but he says that it has no fixed limit of length.
+
+N: 22
+U: 8
+L: p2-08-06
+T: Arnold, touchstone method
+Q: What are Matthew Arnold's "touchstones"?
+a) Purple passages of lyric poetry
+b) Passages from ancient poets
+c) Lines and expressions of the great masters
+d) Passages of epic strength and vigour
+ANS: c
+EXP: In "The Study of Poetry" (1880) Arnold asks us to keep in mind "lines and expressions of the great masters" and to test other poetry by them. His examples come from Homer, Dante, Shakespeare and Milton, so option b is too narrow.
+
+N: 23
+U: 5
+L: p2-05-06
+T: Pidgin and creole
+Q: What do we call a very simplified contact language that is used by people who share no language and that has no native speakers?
+a) Creole
+b) Pidgin
+c) Dialect
+d) Lingua franca
+ANS: b
+EXP: When children grow up with a pidgin as their mother tongue it becomes a creole, so "no native speakers" is the key phrase. A lingua franca is any common language between groups and need not be simplified: English serves as one in India.
+
+N: 24
+U: 5
+L: p2-05-02
+T: Prosodic features
+Q: What can the prosodic features of a language tell us?
+a) The speaker's native language and its cognate languages
+b) The speaker's age, emotional state, social class, education, origin and so on
+c) The speaker's self-confidence
+d) The speaker's command of the resources of the language
+ANS: b
+EXP: Prosody covers stress, pitch, rhythm, loudness and intonation, which lie over the sounds and carry hints about the person and the mood. Option c names only one such hint, so the wider answer is better.
+
+N: 25
+U: 3
+L: p2-03-09
+T: Byatt, Possession
+Q: Which bestseller of 1990 by a British writer is subtitled "A Romance" and mixes letters, diaries and poems with third-person narrative, across the present and the Victorian age?
+a) *The Virgin in the Garden*
+b) *Possession*
+c) *The Girl in the Polka Dot Dress*
+d) *The Sea Lady*
+ANS: b
+EXP: A. S. Byatt wrote the Victorian poems herself and gave them to her invented poets Ash and LaMotte. *Possession* won the Booker Prize in 1990. Option a is also by Byatt, but it dates from 1978 and is set in the 1950s.
+
+N: 26
+U: 5
+L: p2-05-07
+T: Bible translations, English phrases
+Q: Who made popular the phrases "peace makers", "help-meet", "the fat of the land", "a labour of love", "the eleventh hour" and "the shadow of death"?
+a) British Greek scholars such as Roger Ascham
+b) Fifteenth-century British prelates
+c) Puritan tractarians
+d) Sixteenth-century translators of the Bible
+ANS: d
+EXP: All the phrases are from Scripture: "the eleventh hour", for example, is from the parable of the workers in the vineyard. William Tyndale and Miles Coverdale are the chief translators of that century, and the Authorised Version of 1611 kept much of their wording.
+
+N: 27
+U: 9
+L: p2-09-08
+T: Rushdie, Commonwealth literature
+Q: Which writer declared that "Commonwealth Literature" does not exist?
+a) Amitav Ghosh
+b) Salman Rushdie
+c) V. S. Naipaul
+d) Nirad C. Chaudhuri
+ANS: b
+EXP: The title of his essay, "'Commonwealth Literature' Does Not Exist", says it directly, and you will find it in *Imaginary Homelands*. He calls the label a ghetto that keeps such writers apart from English literature. Ghosh is tempting because he withdrew *The Glass Palace* from the Commonwealth Writers' Prize in 2001.
+
+N: 28
+U: 2
+L: p2-02-01
+T: English history, chronology
+Q: Which order in time is correct?
+a) The Norman Conquest, the death of Geoffrey Chaucer, William Tyndale's New Testament, the birth of William Shakespeare
+b) Chaucer's death, Tyndale's New Testament, Shakespeare's birth, the Norman Conquest
+c) The Norman Conquest, Tyndale's New Testament, Chaucer's death, Shakespeare's birth
+d) Tyndale's New Testament, the Norman Conquest, Chaucer's death, Shakespeare's birth
+ANS: a
+EXP: The dates are 1066, 1400, 1526 and 1564. The Conquest must come first, which leaves a and c, and Chaucer died long before the Reformation that gave us Tyndale's Bible.
+
+N: 29
+U: 4
+L: p2-04-03
+T: Burke and Wollstonecraft, chronology
+Q: Which order in time is correct?
+a) Wollstonecraft's *A Vindication of the Rights of Woman*, *Lyrical Ballads*, the second edition of *Lyrical Ballads* with its Preface, Burke's *Reflections*
+b) Burke's *Reflections*, Wollstonecraft's *Vindication*, *Lyrical Ballads*, the second edition with its Preface
+c) The second edition with its Preface, *Lyrical Ballads*, Burke's *Reflections*, Wollstonecraft's *Vindication*
+d) *Lyrical Ballads*, the second edition with its Preface, Burke's *Reflections*, Wollstonecraft's *Vindication*
+ANS: b
+EXP: The dates are 1790, 1792, 1798 and 1800. Burke wrote right after the French Revolution began, and Wollstonecraft first answered him with *A Vindication of the Rights of Men* in 1790, before her book on women. Only option b starts with Burke.
+
+N: 30
+U: 2
+L: p2-02-09
+T: Keats, Ode on a Grecian Urn
+Q: Who or what is the "Sylvan historian" in Keats's poem?
+a) Fanny Brawne
+b) The Nightingale
+c) The Grecian Urn
+d) The Bride of Quietness
+ANS: c
+EXP: The urn tells its "flowery tale" through woodland scenes carved on its side, so it is a historian of the woods. "Bride of quietness" is another name that Keats gives to the same urn in the first line, and that is why d is a trap and not a separate figure.
+
+N: 31
+U: 4
+L: p2-04-03
+T: Steele, The Tatler
+Q: Which periodical began in 1709, with its founder writing as Isaac Bickerstaff, to expose the false arts of life and to recommend simplicity?
+a) *The Tatler*
+b) *The Spectator*
+c) *The Critical Review*
+d) *The Rambler*
+ANS: a
+EXP: Richard Steele started *The Tatler* in April 1709 and borrowed the name Bickerstaff from Swift's joke against the astrologer Partridge. *The Spectator* followed in 1711, and Johnson's *Rambler* only in 1750.
+
+N: 32
+U: 10
+L: p2-10-03
+T: Bibliography, journal article
+Q: In what order do the details of a research article appear in a bibliography?
+a) Page numbers, title of the essay, title of the journal, volume and issue, year
+b) Title of the essay, page numbers, title of the journal, volume and issue, year
+c) Title of the journal, title of the essay, page numbers, volume and issue, year
+d) Title of the essay, title of the journal, volume and issue, year, page numbers
+ANS: d
+EXP: The entry goes from the small item to its container and then to the place inside it: author, "Essay", *Journal*, volume, issue, year, pages. MLA still keeps this order. Page numbers always come at the end, and only option d puts them there.
+
+N: 33
+U: 3
+L: p2-03-08
+T: Dystopian fiction
+Q: Which of these works is not a dystopia?
+a) Aldous Huxley, *Brave New World*
+b) George Orwell, *1984*
+c) Yevgeny Zamyatin, *We*
+d) Evelyn Waugh, *Brideshead Revisited*
+ANS: d
+EXP: Waugh's novel (1945) looks back with longing at a Catholic aristocratic family between the wars. The other three picture future states that crush the individual, and Zamyatin's *We*, written around 1920, came before both Huxley and Orwell.
+
+N: 34
+U: 4
+L: p2-04-02
+T: Milton, Areopagitica
+Q: Which work says that whoever destroys a good book kills reason itself, and calls a good book "the precious life-blood of a master spirit"?
+a) Milton's *Areopagitica*
+b) Sidney's *Apologie for Poetry*
+c) Dryden's "Preface to the Fables"
+d) Marvell's *The Rehearsal Transpros'd*
+ANS: a
+EXP: Milton wrote *Areopagitica* in 1644 against the order that books must be licensed before printing, so he speaks of books as living things that can be killed. Sidney defends poetry against moral attack, not books against censors.
+
+N: 35
+U: 8
+L: p2-08-07
+T: Woolf, Mr Bennett and Mrs Brown
+Q: Who is Mrs Brown in Virginia Woolf's essay "Mr. Bennett and Mrs. Brown"?
+a) The name Woolf gives to a woman she happens to meet on a train
+b) A servant in Mr Bennett's house
+c) A character in a story by Bennett
+d) Mr Bennett's neighbour, who is also a writer
+ANS: a
+EXP: Woolf imagines how Wells, Galsworthy and Bennett would each describe the old lady in the corner of the carriage and miss her while they count her buttons and her rent. Mrs Brown stands for human nature, which the novel must catch. The essay also holds the remark that human character changed "on or about December 1910".
+
+N: 36
+U: 3
+L: p2-03-06
+T: Forster, A Passage to India
+Q: Which is the odd one out among the recurring images in E. M. Forster's *A Passage to India*?
+a) Wasp
+b) Stone
+c) Thunder
+d) Echo
+ANS: c
+EXP: The wasp links Mrs Moore and Professor Godbole, stones and the caves return in all three parts, and the echo of the Marabar haunts both Mrs Moore and Adela. The storm at the end is a scene and not a running image. Thunder carries its weight in another work, the last part of *The Waste Land*.
+
+N: 37
+U: 2
+L: p2-02-06
+T: Dryden, Absalom and Achitophel
+Q: "Now stop your noses, readers, all and some, / For here's a tun of midnight work to come, / Og from a treason-tavern rolling home." Who is Og in *Absalom and Achitophel*?
+a) Elkanah Settle
+b) Lord Hervey
+c) Thomas Shadwell
+d) Joseph Addison
+ANS: c
+EXP: Dryden had already mocked the fat Shadwell in *Mac Flecknoe*, and the huge biblical king Og is the same joke. The lines are in the second part (1682), most of which Nahum Tate wrote. Elkanah Settle is Doeg in the same passage, and Hervey and Addison are targets of Pope.
+
+N: 38
+U: 8
+L: p2-08-07
+T: Lawrence, Why the Novel Matters
+Q: What does D. H. Lawrence call "the one bright book of life"?
+a) The novel
+b) The dramatic monologue
+c) The Bible
+d) The short lyric
+ANS: a
+EXP: In "Why the Novel Matters" Lawrence says that only the novel can show the whole living man, while philosophers, scientists and saints each see a part. He even calls the Bible a great novel, and that can make option c look right.
+
+N: 39
+U: 3
+L: p2-03-06
+T: Modern novels, settings
+Q: Match the novels with their settings.
+| i. *Where Angels Fear to Tread* | 1. Malay |
+| ii. *A Portrait of the Artist as a Young Man* | 2. Russia |
+| iii. *The Plumed Serpent* | 3. Italy |
+| iv. *An Outcast of the Islands* | 4. Mexico |
+| v. *Under Western Eyes* | 5. Dublin |
+a) i-3, ii-5, iii-4, iv-1, v-2
+b) i-4, ii-3, iii-5, iv-2, v-1
+c) i-5, ii-4, iii-3, iv-2, v-1
+d) i-2, ii-1, iii-3, iv-4, v-5
+ANS: a
+EXP: Joyce and Dublin is the certain pair, and ii-5 stands only in option a. Forster's first novel takes its English people to Monteriano in Italy, Lawrence's is set in Mexico, and the two by Conrad go to the Malay islands and to Russia and Geneva.
+
+N: 40
+U: 2
+L: p2-02-01
+T: Chaucer, General Prologue
+Q: Assertion (A): Chaucer's Prioress is so charitable and tender that she would weep to see a mouse caught in a trap.
+Reason (R): Her gold brooch bears the motto *Amor vincit omnia*.
+a) Both are true and (R) explains (A)
+b) Both are true but (R) does not explain (A)
+c) (A) is true but (R) is false
+d) (A) is false but (R) is true
+ANS: b
+EXP: Both details are in the portrait, but the brooch is not the cause of her pity. "Love conquers all" can mean holy love or worldly love, and Chaucer leaves the smile to us. He also notes that she feeds her small dogs on roast meat and fine bread while her tears go to mice.
+
+N: 41
+U: 5
+L: p2-05-01
+T: Saussure, langue and parole
+Q: Which statements about *langue* and *parole* are correct?
+1. Langue is the abstract language system, the grammar of a language.
+2. Parole is the language that users actually produce, following langue.
+3. Langue is the language that users actually produce, following parole.
+4. Parole is the abstract language system.
+a) 1 and 3
+b) 1 and 2
+c) 2 and 3
+d) 2 and 4
+ANS: b
+EXP: Link *parole* with speaking, the single act of speech, and *langue* with the shared system behind it. Statements 3 and 4 just swap the two terms. Chomsky's competence and performance make a similar pair, but his competence is in the mind of one speaker and not in society.
+
+N: 42
+U: 3
+L: p2-03-09
+T: Monica Ali, Brick Lane
+Q: Which character in Monica Ali's *Brick Lane* has "a face like a frog"?
+a) Nazneen
+b) Chanu
+c) Hasina
+d) Karim
+ANS: b
+EXP: Chanu is the older husband chosen for Nazneen, and the phrase gives the first impression of him from his photograph. Hasina, her sister, is known for her beauty, and Karim is the good-looking young man with whom Nazneen has an affair, so the phrase suits neither.
+
+N: 43
+U: 1
+L: p2-01-05
+T: Shakespeare, Romeo and Juliet
+Q: "The grey-eyed morn smiles on the frowning night, / Chequering the eastern clouds with streaks of light." What do these lines describe?
+a) The setting sun
+b) The return home of a drunkard
+c) The dawning of a new day
+d) The rising sun
+ANS: c
+EXP: Friar Laurence says this in *Romeo and Juliet* as he gathers herbs at daybreak. The subject is the morning, with night still frowning, and the sun has not come up yet: a few lines later he says "ere the sun advance his burning eye", which rules out d. The drunkard is only part of the next image, darkness that reels away.
+
+N: 44
+U: 1
+L: p2-01-05
+T: Shakespeare, Hamlet
+Q: "What a piece of work is a man! How noble in reason, how infinite in faculty!" What does Hamlet marvel at here?
+a) His own self
+b) His father
+c) Man
+d) Woman
+ANS: c
+EXP: The speech to Rosencrantz and Guildenstern in Act II praises mankind in the full Renaissance manner and then drops to "this quintessence of dust". He praises his father in other places, as "Hyperion to a satyr". When he adds "Man delights not me; no, nor woman neither", he makes the subject plain.
+
+N: 45
+U: 9
+L: p2-09-08
+T: Said, Orientalism
+Q: Which of these define Orientalism, according to Edward Said?
+I. What an Orientalist does
+II. A style of thought based on a distinction between the Orient and the Occident
+III. A discourse for dealing with the Orient
+IV. A fact of nature and not something that humans make
+a) II and III are correct, I and IV are wrong
+b) I and III are correct, II and IV are wrong
+c) I, II and III are correct, IV is wrong
+d) IV is correct, I, II and III are wrong
+ANS: c
+EXP: The introduction to *Orientalism* (1978) gives three linked senses: the academic field, the style of thought, and the institution or discourse for ruling the Orient. Said says plainly that the Orient is not an inert fact of nature, and so IV is the reverse of his view.
+
+N: 46
+U: 1
+L: p2-01-07
+T: Closing of the theatres
+Q: In which period did the Puritans, under Cromwell and his Commonwealth, keep the English theatres shut?
+a) 1640 to 1660
+b) 1649 to 1660
+c) 1649 to 1659
+d) 1640 to 1659
+ANS: b
+EXP: The Commonwealth began with the execution of Charles I in 1649 and ended with the Restoration in 1660, and the key uses these dates. Check: Parliament closed the theatres in September 1642, before Cromwell ruled, so standard sources give 1642 to 1660, which no option has.
+
+N: 47
+U: 3
+L: p2-03-11
+T: Walker, The Color Purple
+Q: A passage in Alice Walker's *The Color Purple* says that Shug Avery acts "more manly" than most men. What light does it throw on her?
+a) She is a manly woman
+b) She is upright and honest in asserting her lesbian identity
+c) She is bent on self-assertion
+d) Both b and c
+ANS: d
+EXP: The passage goes on to praise Shug as upright, honest and ready to speak her mind, so "manly" means brave and free and not masculine, and a is out. Her love for Celie in the novel supports b. Check: the source page also accepts c, because the quoted lines speak only of her self-assertion and b depends on the rest of the book.
+
+N: 48
+U: 5
+L: p2-05-04
+T: Content and function words
+Q: Which statements about content words and function words are correct?
+1. A content word is not a function word.
+2. A content word has less meaning than a function word.
+3. A content word has no function.
+4. A content word carries lexical meaning, whereas a function word mainly serves grammar.
+a) 1 and 4
+b) 1 and 2
+c) 3 and 4
+d) 2 and 4
+ANS: a
+EXP: Content words are nouns, main verbs, adjectives and most adverbs, and the class is open to new members. Function words are articles, prepositions, pronouns, conjunctions and auxiliaries, a closed class. Statement 3 goes too far, since every word has some function in a sentence.
+
+N: 49
+U: 5
+L: p2-05-07
+T: Webster, American English
+Q: Why is 1828 a landmark year in American language and literature?
+a) Mark Twain's *The Adventures of Huckleberry Finn* was published
+b) *The Southern Literary Messenger* gained a wide circulation
+c) Washington Irving was judged the nation's greatest writer
+d) Noah Webster published *An American Dictionary of the English Language*
+ANS: d
+EXP: Webster's dictionary made American spellings such as "color" and "center" standard and entered many American words. *Huckleberry Finn* came much later, in 1884-85, and the *Southern Literary Messenger*, which Poe edited, began only in 1834.
+
+N: 50
+U: 3
+L: p2-03-02
+T: Mary Shelley, Frankenstein
+Q: What alternative title did Mary Shelley give to *Frankenstein*?
+a) *A Gothic Tale*
+b) *A Gothic Romance*
+c) *The Modern Prometheus*
+d) *A Modern Parable*
+ANS: c
+EXP: The full title of 1818 is *Frankenstein; or, The Modern Prometheus*, after the Titan who made man and stole fire from the gods. The book is Gothic in kind, which makes a and b look likely, but "Gothic" is not in its title.
+
+N: 51
+U: 3
+L: p2-03-14
+T: Lamming, In the Castle of My Skin
+Q: Which statement about George Lamming's *In the Castle of My Skin* (1953) is not true?
+a) On one level it is a coming-of-age story.
+b) It is an elegiac account of a village growing into awareness in the late colonial period.
+c) Its themes parody *The Tempest*.
+d) It was Lamming's first novel.
+ANS: c
+EXP: The book follows the boy G. and his village in Barbados through the 1930s and 1940s. Lamming does use *The Tempest* elsewhere, in the essays of *The Pleasures of Exile* and the novel *Water with Berries*, and that is why option c may sound right.
+
+N: 52
+U: 2
+L: p2-02-13
+T: Dickinson, dashes
+Q: We are likely to misread a poem by Emily Dickinson if we take her famous dashes to be
+a) quite specific and unambiguous
+b) ambiguous and indeterminate
+c) suggestive of movement both forward and backward in sense
+d) suggestive of links, but equivocally
+ANS: a
+EXP: The dash leaves the relation between two phrases open, so to give it one fixed meaning is to lose part of the poem. Options b, c and d all say in different ways that the dashes are open, and the one that disagrees with the rest is the answer.
+
+N: 53
+U: 3
+L: p2-03-14
+T: Salih, Season of Migration to the North
+Q: Readers of Tayeb Salih's *Season of Migration to the North* will notice parallels with which works?
+I. *Death in Venice*
+II. *Othello*
+III. "Bartleby the Scrivener"
+IV. *Heart of Darkness*
+a) I and II are correct.
+b) Only IV is correct.
+c) II and III are correct.
+d) II and IV are correct.
+ANS: d
+EXP: Mustafa Sa'eed travels from the Sudan to London, which turns Conrad's voyage up the river round, and he plays on European ideas of the Moor while he destroys the women who love him. He even names Othello himself. Option b is half right, so check whether *Othello* fits before you accept "only".
+
+N: 54
+U: 7
+L: p2-07-06
+T: Anderson, Imagined Communities
+Q: Which statement is not true of Benedict Anderson's *Imagined Communities*?
+a) It is a prosaic answer to the myth of El Dorado.
+b) It has the subtitle *Reflections on the Origin and Spread of Nationalism*.
+c) Anderson argues that nations are not natural entities but are made through narrative.
+d) It sees modern nationalism as the result of capitalism and print technology coming together, with print fixing the "vernacular" languages.
+ANS: a
+EXP: The book (1983) explains how newspapers and novels let strangers imagine that they belong to one community, which Anderson calls the effect of print capitalism. El Dorado is the legend of a city of gold in South America and has no part in the argument.
+
+N: 55
+U: 3
+L: p2-03-04
+T: George Eliot, Middlemarch
+Q: In which novel do lines from Feste's song in *Twelfth Night* appear?
+a) *Middlemarch*
+b) *Vanity Fair*
+c) *Our Mutual Friend*
+d) *Far from the Madding Crowd*
+ANS: a
+EXP: George Eliot weaves quotations from older poets into her story and puts a verse or prose motto at the head of every chapter of *Middlemarch* (1871-72). That habit is the best guide here if you do not remember the place itself. Feste's songs are "O mistress mine", "Come away, death" and "When that I was and a little tiny boy".
+
+N: 56
+U: 2
+L: p2-02-06
+T: Mock-heroic poem
+Q: What is a mock-heroic poem?
+a) It mocks heroic pretensions in poets and critics.
+b) It mocks heroism, a virtue that all epics exaggerate.
+c) It uses a heroic style to deride airs and affectations.
+d) It uses a mocking style to deride heroes and hero-worship.
+ANS: c
+EXP: The grand manner of epic is applied to a small matter, as when Pope gives a stolen lock of hair its battles and its gods. The laugh is at the small matter and not at the epic, and that is the error in options b and d.
+
+N: 57
+U: 3
+L: p2-03-01
+T: Sterne, Tristram Shandy
+Q: Which statement is not true of Laurence Sterne's *Tristram Shandy*?
+a) It has a linear plot.
+b) It opens and ends with the theme of birth.
+c) It contains a trip to France.
+d) It contains a marbled page.
+ANS: a
+EXP: Sterne's novel (1759-67) moves by digressions, and the hero is not even born until the third volume. He draws the crooked line of his own plot on the page. The trip to France fills Volume VII, and the marbled page in Volume III, like the black page in Volume I, is a joke on printing.
+
+N: 58
+U: 1
+L: p2-01-13
+T: Aside
+Q: To whom is an aside addressed in drama?
+a) By an actor to the audience, in words that other characters on stage are not meant to hear
+b) To other actors on stage, in words that the audience is not meant to hear
+c) By the playwright to the audience
+d) By the protagonist to the antagonist
+ANS: a
+EXP: An aside is short and is spoken while others are on stage, as when Hamlet mutters "A little more than kin, and less than kind". A soliloquy is longer, and the speaker is alone or believes so.
+
+N: 59
+U: 3
+L: p2-03-17
+T: Last lines of novels
+Q: Match the novels with their closing words.
+| i. *The Mayor of Casterbridge* | 1. "...he walked towards the faintly humming, glowing town, quickly." |
+| ii. *Sons and Lovers* | 2. "In their death they were not divided." |
+| iii. *The Great Gatsby* | 3. "...happiness was but the occasional episode in a general drama of pain." |
+| iv. *The Mill on the Floss* | 4. "So we beat on, boats against the current, borne back ceaselessly into the past." |
+a) i-1, ii-2, iii-3, iv-4
+b) i-2, ii-1, iii-3, iv-4
+c) i-4, ii-3, iii-2, iv-1
+d) i-3, ii-1, iii-4, iv-2
+ANS: d
+EXP: The boats of *The Great Gatsby* are the best-known ending, and iii-4 is found only in option d. Maggie and Tom Tulliver drown in each other's arms, Hardy's line sums up what Elizabeth-Jane has learned, and Paul Morel turns from the dark to the town.
+
+N: 60
+U: 9
+L: p2-09-02
+T: Derrida, Of Grammatology
+Q: Who made the statement "There is nothing outside the text"?
+a) Viktor Shklovsky
+b) Jacques Derrida
+c) Roland Barthes
+d) Ferdinand de Saussure
+ANS: b
+EXP: It translates "il n'y a pas de hors-texte" in *Of Grammatology* (1967) and means that we never reach a reality free of context and signs. It does not say that only books exist. Barthes is tempting because of "From Work to Text" and "The Death of the Author".
+
+N: 61
+U: 3
+L: p2-03-05
+T: Hardy, women characters
+Q: Which is the odd one out among the women abandoned by their lovers in Hardy's novels?
+a) Fanny Robin
+b) Tess Durbeyfield
+c) Marty South
+d) Bathsheba Everdene
+ANS: d
+EXP: Bathsheba is pursued by three men and ends as the wife of Gabriel Oak, so the key sets her apart from Fanny, whom Troy deserts, and Tess, whom Angel leaves. Check: c, Marty South, has a strong claim too, because Giles Winterborne never was her lover and so could not abandon her, while Troy does walk out on Bathsheba.
+
+N: 62
+U: 4
+L: p2-04-03
+T: Johnson, definition of the essay
+Q: Which form is described as "a loose sally of the mind; an irregular indigested piece"?
+a) Essay
+b) Autobiography
+c) Epistolary fiction
+d) Diary
+ANS: a
+EXP: This is Samuel Johnson's definition in his *Dictionary* of 1755. It fits the French *essai*, an attempt, the name that Montaigne chose. "A piece" shows that it is a short single composition, and that does not suit a diary or an autobiography.
+
+N: 63
+U: 8
+L: p2-08-08
+T: New Criticism
+Q: Which critic is not a New Critic?
+a) Allen Tate
+b) Robert Penn Warren
+c) Cleanth Brooks
+d) Claude Lévi-Strauss
+ANS: d
+EXP: Lévi-Strauss was a French anthropologist and a founder of structuralism, known for his study of myth. Tate, Warren and Brooks came out of the group around John Crowe Ransom at Vanderbilt, and Brooks and Warren wrote *Understanding Poetry* together.
+
+N: 64
+U: 3
+L: p2-03-13
+T: Ghosh, women characters
+Q: Which of these women does not belong to the novels of Amitav Ghosh?
+a) Ila
+b) Urvashi
+c) Sonali
+d) Piyali
+ANS: b
+EXP: Ila is the cousin in *The Shadow Lines*, Sonali Das is in *The Calcutta Chromosome*, and Piyali Roy is the scientist who studies river dolphins in *The Hungry Tide*. Urvashi is the heavenly dancer of Indian myth and the heroine of a play by Kalidasa.
+
+N: 65
+U: 9
+L: p2-09-08
+T: Subaltern Studies
+Q: Which of these men is the odd one out among the members of the Subaltern group?
+a) Ranajit Guha
+b) Partha Chatterjee
+c) Dipesh Chakrabarty
+d) Sumit Sarkar
+ANS: d
+EXP: Guha founded and edited the series *Subaltern Studies* from 1982, and Chatterjee and Chakrabarty stayed with it. Sarkar wrote for the early volumes but then broke away and criticised its turn from the history of workers and peasants to culture, and that makes him the odd man out.

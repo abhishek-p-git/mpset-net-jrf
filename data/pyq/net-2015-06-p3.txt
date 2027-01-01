@@ -1,0 +1,543 @@
+# id: net-2015-06-p3
+# title: UGC NET English, June 2015, Paper 3
+# exam: UGC NET
+# cycle: June 2015
+# short: Jun 2015 P3
+# paper: 2
+# held: 28 June 2015
+# sort: 2015.06
+# key: CBSE's official final key (revised after grievance redressal), as given on the source page
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2015-paper-3/
+# complete: no, 42 of 75; questions 31-49 left out because their full options were not read, and 62-75 because the page text we could read stops at question 61
+
+N: 1
+U: 1
+L: p2-01-09
+T: Pirandello, Six Characters in Search of an Author
+Q: At the start of Luigi Pirandello's *Six Characters in Search of an Author* a producer is trying to stage a play. What is its title?
+a) "Rites of Performance"
+b) "Rules of the Game"
+c) "Tonight We Stage a Play"
+d) "Modes of Acting"
+ANS: b
+EXP: *The Rules of the Game* is one of Pirandello's own plays, so he is joking about himself when the company grumbles over rehearsing it. Option c tempts because he also wrote *Tonight We Improvise*, another play about the theatre.
+
+N: 2
+U: 2
+L: p2-02-01
+T: Chaucer, The Prioress
+Q: Which Canterbury pilgrim wears a brooch with the Latin words for "Love conquers all"?
+a) The Prioress
+b) The Monk
+c) The Wife of Bath
+d) The Squire
+ANS: a
+EXP: Her gold brooch reads *Amor vincit omnia*, which could mean God's love or the worldly kind, and Chaucer leaves us to wonder. The Wife of Bath is tempting because of her five husbands, but what we remember of her are her red stockings and wide hat.
+
+N: 3
+U: 2
+L: p2-02-12
+T: Larkin, Oxford Book of Twentieth-Century English Verse
+Q: In his Introduction to *The Oxford Book of Twentieth-Century English Verse* (1973) Philip Larkin stresses a native English tradition. Whom does he see as the major poet of the modern period?
+a) William Butler Yeats
+b) T. S. Eliot
+c) Thomas Hardy
+d) D. H. Lawrence
+ANS: c
+EXP: Larkin had given up his early imitation of Yeats for Hardy's plain speech and ordinary subjects, and his choice pushes aside the international modernism of Eliot and Pound. The clue is the word "native": Yeats was Irish and Eliot American by birth.
+
+N: 4
+U: 8
+L: p2-08-03
+T: Sidney, An Apology for Poetry
+Q: Poetry was accused of being "the mother of lies" and "the nurse of abuse". What is Philip Sidney's main argument in reply to this?
+a) The poet is no conjuror or illusionist and represents a world
+b) The poet cannot lie because he does not claim to tell us the truth
+c) The poet cannot speak the truth because he does not represent the real world
+d) The poet is a philosopher for whom, in an imaginary world, truth is a lie and a lie is truth
+ANS: b
+EXP: Sidney's words are that the poet "nothing affirms, and therefore never lieth". A lie is a false claim, and the poet makes no claim of fact, unlike the historian. The charges had been made by puritan critics such as Stephen Gosson in *The School of Abuse*.
+
+N: 5
+U: 3
+L: p2-03-03
+T: Dickens, Oliver Twist
+Q: Chapter III of *Oliver Twist* begins with Oliver being punished for "the impious and profane offence of asking for more". More of what?
+a) More time to play
+b) More food to eat
+c) More books to read
+d) More money to spend
+ANS: b
+EXP: The starving workhouse boys draw lots, and Oliver has to ask the master for more gruel. The mock-religious words "impious" and "profane" are Dickens's irony against the Poor Law of 1834 and the officials who ran it.
+
+N: 6
+U: 2
+L: p2-02-02
+T: Spenser, Epithalamion
+Q: Complete the statement: Spenser's *Epithalamion* has ___, corresponding to the ___.
+a) twelve stanzas; months of the year
+b) three hundred and sixty-five lines; days of the year
+c) fourteen stanzas; two week-long bridal ceremonies
+d) eleven stanzas; eleventh month, November
+ANS: b
+EXP: Spenser builds time into the form of his wedding poem (1595): the 365 long lines stand for the days of the year and the 24 stanzas for the hours of the day. Since the poem has 24 stanzas, every option with another number of stanzas is out.
+
+N: 7
+U: 1
+L: p2-01-08
+T: Chronology, English periods
+Q: Which is the right order in time?
+a) Victorian, Jacobean, Tudor, Restoration
+b) Edwardian, Tudor, Jacobean, Victorian
+c) Tudor, Jacobean, Restoration, Edwardian
+d) Jacobean, Tudor, Restoration, Edwardian
+ANS: c
+EXP: The Tudors ruled from 1485 to 1603, James I from 1603 to 1625, the Restoration came in 1660 and Edward VII reigned from 1901 to 1910. Option d only swaps the first two, so it is enough to remember that James followed Elizabeth, the last Tudor.
+
+N: 8
+U: 2
+L: p2-02-11
+T: Yeats, Easter 1916
+Q: In "Easter 1916" Yeats writes:
+"That woman's days were spent
+In ignorant good-will,
+Her nights in argument
+Until her voice grew shrill."
+Who is the woman?
+a) Maud Gonne
+b) Lady Augusta Gregory
+c) Kathleen Pilcher
+d) Constance Gore-Booth Markievicz
+ANS: d
+EXP: Countess Markievicz fought in the Rising and was condemned to death, but the sentence was changed to prison. Maud Gonne is the trap: Yeats loved her, but in this poem she is present only through her husband John MacBride, the "drunken, vainglorious lout".
+
+N: 9
+U: 5
+L: p2-05-09
+T: Communicative Language Teaching
+Q: Which of these was replaced by Communicative Language Teaching?
+a) Motivational Approach
+b) Situational Language Teaching
+c) Natural Language Processing
+d) Structural Approach
+ANS: b
+EXP: In Britain the usual method until the late 1960s was Situational Language Teaching, which drilled structures in set situations, and CLT grew out of dissatisfaction with it. The Structural Approach is very close to it, and the source page thinks option d can be defended too. Natural Language Processing belongs to computing.
+
+N: 10
+U: 4
+L: p2-04-01
+T: Bacon, Of Travel
+Q: Whom does Francis Bacon advise to "sequester himself from the company of his countrymen" and to stay where he can meet good company of the country?
+a) The Beaux
+b) The Peddler
+c) The Traveller
+d) The Stationer
+ANS: c
+EXP: The advice is from the essay "Of Travel", which treats travel as part of education for the young. Bacon also tells the traveller to keep a diary and not to stay long in one town, and the words "his countrymen" show that he is abroad.
+
+N: 11
+U: 4
+L: p2-04-01
+T: Hooker, Ecclesiastical Polity
+Q: In *Of the Lawes of Ecclesiasticall Politie* Richard Hooker calls the Anglican tradition a "threefold cord not quickly broken". Which of these was NOT one of the three strands he named?
+a) tradition
+b) scripture
+c) community
+d) reason
+ANS: c
+EXP: Scripture, reason and tradition are the three supports of the Anglican position. Hooker set them against the Puritans, who relied on scripture alone, and against Rome. The image of the cord comes from Ecclesiastes.
+
+N: 12
+U: 2
+L: p2-02-10
+T: Victorian poets, long poems
+Q: Match the works with their descriptions.
+| a. Christina Rossetti: *Goblin Market* | i. A father unknowingly destroys his son |
+| b. Matthew Arnold: *Sohrab and Rustum* | ii. A gently satiric account of an Oxford student on vacation |
+| c. Robert Browning: *The Ring and the Book* | iii. Pleasure-seeking Laura and the conventionally moral Lizzie, who resists temptation |
+| d. Arthur Hugh Clough: *The Bothie of Tober-na-Vuolich* | iv. A 17th-century murder told through several dramatic monologues |
+a) (iii) (iv) (i) (ii)
+b) (ii) (iv) (iii) (i)
+c) (iii) (i) (iv) (ii)
+d) (iv) (ii) (iii) (i)
+ANS: c
+EXP: Laura and Lizzie fix a-iii, which leaves a and c. Arnold's poem, from Persian legend, has Rustum kill his unknown son in single combat, so b-i gives the answer. Browning found his Roman murder case in an old book he bought in Florence.
+
+N: 13
+U: 2
+L: p2-02-07
+T: Blake, Holy Thursday
+Q: The end of Blake's "Holy Thursday" in *Songs of Innocence*, "lest you drive an angel from your door", alludes to which passage of the Bible?
+a) Psalms 34.7
+b) Ecclesiastes 5.6
+c) Acts 12.15
+d) Hebrews 13.2
+ANS: d
+EXP: Hebrews 13.2 tells us not to forget to entertain strangers, "for thereby some have entertained angels unawares". The other verses also mention angels, but only this one joins an angel with a stranger at the door. The companion poem in *Experience* is much angrier.
+
+N: 14
+U: 5
+L: p2-05-09
+T: Direct Method
+Q: What does the Direct Method of language teaching involve?
+a. use of the target language only
+b. repetition of exercises
+c. linguistic correctness
+d. problem-solving exercises
+a) (c) and (d) only
+b) (a), (b) and (d)
+c) (a), (b) and (c)
+d) (a), (b), (c) and (d)
+ANS: x
+EXP: CBSE dropped this question from its final key, so there is no official answer. What to remember: the Direct Method uses only the target language, teaches speech first, explains words by objects and actions, and lets learners work out grammar for themselves. Problem-solving tasks belong to later communicative and task-based teaching.
+
+N: 15
+U: 2
+L: p2-02-15
+T: Walcott, The Schooner Flight
+Q: In which work does the narrator say, "either I'm nobody, or I'm the nation"?
+a) George Lamming's *In the Castle of My Skin*
+b) Derek Walcott's "The Schooner Flight"
+c) Jamaica Kincaid's "Girl"
+d) Kamau Brathwaite's "Nation Language"
+ANS: b
+EXP: The speaker is the sailor Shabine, who has Dutch, African and English blood; the mixture that seems to make him nobody makes him the Caribbean itself. Option d tempts because of the word "nation", but "nation language" is Brathwaite's term for Caribbean English.
+
+N: 16
+U: 1
+L: p2-01-05
+T: Shakespeare, King Lear
+Q: In what way is the Fool in *King Lear* like Cordelia?
+a) He is killed by Goneril's troops
+b) Lear refers to him as his child
+c) Regan and Cornwall dislike him
+d) He is punished for not telling the truth
+ANS: b
+EXP: Lear speaks to the Fool with a father's tenderness, calling him "my boy", and at the end he says "my poor fool is hanged", which seems to mean Cordelia and joins the two. Option d turns things round, because both of them are in trouble for telling the truth.
+
+N: 17
+U: 3
+L: p2-03-12
+T: Arun Joshi, The Foreigner
+Q: Sindi Oberoi, the narrator of Arun Joshi's *The Foreigner*, says that his foreignness lay within him. Which countries does he go through?
+a) Kenya, Uganda, England, America, India
+b) Kenya, Uganda, New Zealand, England, India
+c) Kenya, England, Canada, India
+d) Kenya, America, England, Australia, India
+ANS: a
+EXP: Sindi is born in Kenya to parents of mixed origin, studies in London and then in Boston, where he knows June and Babu, and ends up in Delhi. America is essential to the story, which removes b and c, and there is no Australian part, which removes d.
+
+N: 18
+U: 9
+L: p2-09-08
+T: Morrison, Playing in the Dark
+Q: Read the assertion and the reason.
+Assertion (A): The world does not become raceless by assertion; to enforce racelessness in literary discourse is itself a racial act.
+Reason (R): Pouring acid on a black hand may destroy the prints, but not the hand; the one who pours is marked too.
+Which is correct?
+a) (A) makes complete sense in the light of (R)
+b) (A) makes complete sense whatever (R) says
+c) Neither (A) nor (R) makes complete sense
+d) (R) challenges the view put forward in (A)
+ANS: a
+EXP: R is an image of A: wiping race out of criticism does not remove it, and the act leaves its mark on the person who does it. The idea is from Toni Morrison's *Playing in the Dark* (1992), on the unspoken Black presence in white American writing.
+
+N: 19
+U: 2
+L: p2-02-10
+T: Tennyson, life
+Q: Which poet laureate said, "I do not think that since Shakespeare there has been such a master of the English language as I"?
+a) Stephen Spender
+b) John Dryden
+c) Alfred Lord Tennyson
+d) Ted Hughes
+ANS: c
+EXP: The remark is attributed to Tennyson, who is said to have added that he had nothing to say. He was laureate from 1850 to 1892 and was admired above all for the music of his verse. Spender was never poet laureate, so he can be struck off at once.
+
+N: 20
+U: 4
+L: p2-04-02
+T: Taylor (Jeremy), prose
+Q: Which contemporary of John Milton wrote *The Worthy Communicant*, in a prose that "can be read easily, when Milton's must be studied"?
+a) Jeremy Taylor
+b) John Bunyan
+c) Andrew Marvell
+d) George Herbert
+ANS: a
+EXP: Taylor was a royalist bishop known for the beauty of his sermons and for *Holy Living* and *Holy Dying*. A "communicant" is one who takes Holy Communion, which points to a churchman and not to the dissenter Bunyan. Herbert died in 1633, long before the book appeared in 1660.
+
+N: 21
+U: 8
+L: p2-08-04
+T: Dryden, Of Dramatic Poesie
+Q: How many separate speakers does Dryden use in *Of Dramatic Poesie: An Essay* (1668) to present the opposing views?
+a) three
+b) two
+c) four
+d) six
+ANS: c
+EXP: Crites speaks for the ancients, Eugenius for the moderns, Lisideius for the French and Neander, who is Dryden himself, for the English and for rhyme. They talk in a boat on the Thames during a sea battle with the Dutch.
+
+N: 22
+U: 1
+L: p2-01-09
+T: Strindberg, A Dream Play
+Q: August Strindberg called one of his most influential plays "My most beloved drama, the child of my greatest suffering." Which play is it?
+a) *A Dream Play*
+b) *Miss Julie*
+c) *The Bridal Crown*
+d) *The Dance of Death*
+ANS: a
+EXP: He wrote it in 1901 after the breakdown known as his Inferno crisis and during his troubled marriage to Harriet Bosse. Time, place and character melt as in a dream, and this opened the way to Expressionism. *Miss Julie* is the famous name, but it belongs to his earlier naturalist phase.
+
+N: 23
+U: 8
+L: p2-08-07
+T: Woolf, Modern Fiction
+Q: In which essay does Virginia Woolf say that if a writer were free there would be "no plot, no comedy, no tragedy", and perhaps "not a single button sewn on" in the accepted way?
+a) "How it Strikes a Contemporary"
+b) "Modern Fiction"
+c) "The Russian Point of View"
+d) "Mr. Bennett and Mr. Brown"
+ANS: b
+EXP: The same essay has the famous comparison of life to "a luminous halo" and calls Wells, Bennett and Galsworthy materialists. "Mr. Bennett and Mr. Brown" attacks the same men, but it is the one with Mrs Brown in the railway carriage and the change in human character in 1910.
+
+N: 24
+U: 8
+L: p2-08-05
+T: Keats, letters
+Q: In his letter to Benjamin Bailey of 22 November 1817, Keats writes "What the imagination seizes as Beauty must be truth". Which of these sentences comes after it?
+a) "Now I am sensible all this is a mere sophistication, however it may neighbour to any truths..."
+b) "The Imagination may be compared to Adam's dream - he woke and found it true."
+c) "This however I am persuaded of, that nothing beside Imagination can give us sweet sensations..."
+d) "My pains at last some respite shall afford, while I behold the battles Imagination maintains."
+ANS: b
+EXP: Adam dreams of Eve in *Paradise Lost*, Book VIII, and wakes to find her real, so the image proves the point that imagination can reach truth. The link between the two sentences is the word "truth", and no other option carries the argument on.
+
+N: 25
+U: 1
+L: p2-01-03
+T: Marlowe, Tamburlaine
+Q: Which pair best describes Marlowe's Tamburlaine?
+a. ambition
+b. apathy
+c. cruelty
+d. sympathy
+a) (a) and (b)
+b) (a) and (d)
+c) (a) and (c)
+d) (b) and (c)
+ANS: c
+EXP: His ambition reaches for "the sweet fruition of an earthly crown", and his cruelty shows when he uses the captive Bajazeth as a footstool and has the virgins of Damascus killed. Apathy is the opposite of his nature, which removes a and d.
+
+N: 26
+U: 3
+L: p2-03-05
+T: Wilde, The Picture of Dorian Gray
+Q: Who wrote, "The nineteenth century dislike of Realism is the rage of Caliban seeing his own face in the glass"?
+a) Arthur Symons
+b) Benjamin Disraeli
+c) W. B. Yeats
+d) Oscar Wilde
+ANS: d
+EXP: It is one of the aphorisms in the Preface to *The Picture of Dorian Gray*. The next one turns it round: the dislike of Romanticism is the rage of Caliban at not seeing his own face in the glass. The neat paradox is Wilde's signature.
+
+N: 27
+U: 3
+L: p2-03-15
+T: Mann, novels
+Q: Which statements about Thomas Mann's fiction are true?
+a. *Buddenbrooks* is a family saga set in the early decades of the twentieth century.
+b. Aschenbach, in *Death in Venice*, is taken up with classical ideals of male beauty.
+c. In his second winter at the sanatorium Hans Castorp, in *The Magic Mountain*, gets lost in a blizzard.
+d. Adrian Leverkühn, the modern Faustus of *Doctor Faustus*, is a musician.
+a) Only (a) and (c) are correct
+b) Only (b) and (d) are correct
+c) (b), (c) and (d) are correct
+d) (a), (b) and (d) are correct
+ANS: c
+EXP: Statement (a) is wrong about the setting: *Buddenbrooks* was published in 1901 and follows a Lübeck merchant family through the nineteenth century, from 1835 to the 1870s. That removes a and d, and Castorp's vision in the snow is the best-known chapter of *The Magic Mountain*, so c is complete.
+
+N: 28
+U: 6
+L: p2-06-01
+T: Rammohun Roy, letter of 1823
+Q: To whom did Raja Ram Mohan Roy write in 1823 to ask for English education in India?
+a) Lord Amherst
+b) Lord Bentinck
+c) Lord Cunningham
+d) Lord Hastings
+ANS: a
+EXP: Roy protested to Lord Amherst, the Governor-General, against the plan for a new Sanskrit college in Calcutta, and asked for mathematics, natural philosophy, chemistry and other useful sciences instead. Bentinck is the trap: he came later and acted on Macaulay's Minute of 1835.
+
+N: 29
+U: 3
+L: p2-03-01
+T: Bunyan, The Pilgrim's Progress
+Q: In *The Pilgrim's Progress* Christian gets dangerous advice from people who seem friendly. Which of these does NOT belong among them?
+a) Mr. Worldly Wiseman
+b) Evangelist
+c) Ignorance
+d) Talkative
+ANS: b
+EXP: Evangelist is the true guide who points Christian to the Wicket Gate and puts him right when he strays. Worldly Wiseman sends him to Mr Legality for an easy cure, and Talkative and Ignorance have a religion of words or of self-trust.
+
+N: 30
+U: 8
+L: p2-08-01
+T: Aristotle, catharsis
+Q: Complete the statement: Aristotle argued that poetry gives a/an ______ outlet for the release of intense emotions.
+a) safe
+b) dangerous
+c) uncertain
+d) unreliable
+ANS: a
+EXP: This is the usual reading of catharsis in the *Poetics*: pity and fear are roused and relieved within the limits of art. It answers Plato, who thought that poetry was dangerous because it "waters" the passions, so option b states the teacher's view and not the pupil's.
+
+N: 50
+U: 4
+L: p2-04-05
+T: Carlyle, Sartor Resartus
+Q: What is the best description of Thomas Carlyle's *Sartor Resartus* (1833)?
+a) A mixture of journal, fashion book and tips for advertisers
+b) A lyrical novel in the manner of Marcel Proust
+c) A mixture of novel, autobiography and essay
+d) A satire on the clothing fashions and follies of medieval Europe
+ANS: c
+EXP: The title means "the tailor re-tailored". An English editor presents the life and the "philosophy of clothes" of a German professor, Teufelsdröckh, whose crisis from the Everlasting No to the Everlasting Yea reflects Carlyle's own. Options a and d take the clothes literally, but they stand for outward forms and institutions.
+
+N: 51
+U: 4
+L: p2-04-08
+T: Ramanujan, essays
+Q: An Indian English poet said that his discipline and education gave him his "outer" form and his Indian origin gave him his "inner" form. Which famous essay of his reflects this claim?
+a) "Is There a Native Way of Thinking?"
+b) "Can the Subaltern Speak?"
+c) "Where Do We Go from Here: Some Speculations"
+d) "Is There an Indian Way of Thinking?"
+ANS: d
+EXP: A. K. Ramanujan, poet, translator and folklorist at Chicago, argues in this essay that Indian thought tends to be sensitive to context, while Western thought prefers context-free rules. Option a changes only one word, so learn the exact title. Option b is by Gayatri Spivak.
+
+N: 52
+U: 3
+L: p2-03-11
+T: Hurston, Their Eyes Were Watching God
+Q: In the courtroom scene of *Their Eyes Were Watching God* Janie is called on to speak. Whose voice do we hear in the narrative?
+a) Tea Cake's voice
+b) Janie's first-person voice
+c) Pheoby's voice
+d) The omniscient third-person voice
+ANS: d
+EXP: Hurston does not give Janie's testimony in her own words; the narrator reports it. Critics have argued over this, since the novel is about a woman finding her voice. Tea Cake cannot be the speaker, because he is dead and Janie is on trial for shooting him.
+
+N: 53
+U: 2
+L: p2-02-07
+T: Blake, prophecy
+Q: Who wrote "A prophet is a Seer, not an Arbitrary Dictator"?
+a) Salman Rushdie
+b) Kahlil Gibran
+c) William Blake
+d) Oscar Wilde
+ANS: c
+EXP: Blake wrote it in the margin of Bishop Watson's *An Apology for the Bible*. For him a prophet does not foretell fixed events but sees truth and warns what will follow if people go on as they are. Gibran, the author of *The Prophet*, is there to mislead.
+
+N: 54
+U: 5
+L: p2-05-07
+T: History of English, loss of inflections
+Q: Why did word order in Modern English become relatively fixed?
+a) Because it developed its inflectional system
+b) Because it lost its highly developed inflectional system
+c) Because it lost its derivational system of word formation
+d) Because it developed its derivational system of word formation
+ANS: b
+EXP: In Old English the endings showed who did what, so words could move about. When the endings wore away in Middle English, position had to do that work, and subject-verb-object became the rule. Derivation makes new words and has no bearing on order.
+
+N: 55
+U: 9
+L: p2-09-04
+T: Kristeva, intertextuality
+Q: From which ideas does Julia Kristeva's "intertextuality" derive?
+a. Noam Chomsky's deep structure
+b. Mikhail Bakhtin's dialogism
+c. Jacques Derrida's différance
+d. Ferdinand de Saussure's sign
+a) (a) and (b)
+b) (b) and (c)
+c) (c) and (d)
+d) (a) and (d)
+ANS: x
+EXP: CBSE dropped this question from its revised key. The accepted account is that Kristeva brought together Bakhtin's dialogism and Saussure's theory of the sign in the late 1960s, which would be (b) and (d), and no option offers that pair.
+
+N: 56
+U: 2
+L: p2-02-12
+T: Dylan Thomas, Fern Hill
+Q: What is Dylan Thomas's poem "Fern Hill" named after?
+a) A countryside in Austria that he visited now and then
+b) A childhood haunt of the poet's family in Devonshire
+c) The Welsh farmhouse where the poet spent summer holidays as a boy
+d) The Welsh Anglican church to which his mother took the young poet
+ANS: c
+EXP: Fernhill was the farm of his aunt Ann Jones in Carmarthenshire; she is also mourned in his poem "After the Funeral". "Fern Hill" remembers childhood as an Eden that time was already taking away.
+
+N: 57
+U: 8
+L: p2-08-07
+T: T. S. Eliot, dissociation of sensibility
+Q: In "The Metaphysical Poets" T. S. Eliot writes that a dissociation of sensibility set in during the seventeenth century and was made worse by the two most powerful poets of the century. Who were they?
+a) Ben Jonson and Abraham Cowley
+b) George Herbert and Henry Vaughan
+c) John Donne and Andrew Marvell
+d) John Milton and John Dryden
+ANS: d
+EXP: Eliot (1921) says that after the Metaphysicals thought and feeling came apart: language became more refined and feeling more crude. Donne, Herbert and Marvell are his examples of poets who still felt their thought "as immediately as the odour of a rose", so b and c cannot be right.
+
+N: 58
+U: 9
+L: p2-09-06
+T: Feminism, material feminism
+Q: The label "material feminism" refers to thinkers who study inequality in terms of what?
+a) gender differences
+b) class differences
+c) both gender and class differences
+d) female consumerism
+ANS: c
+EXP: Material feminism joins the Marxist concern with class and labour to the feminist concern with patriarchy, for example in the unpaid work that women do at home. Each of the first two options gives only half of it, and "material" here has nothing to do with shopping.
+
+N: 59
+U: 3
+L: p2-03-09
+T: Carter, feminism and magic realism
+Q: Whose best work shows the double influence of feminism and magic realism?
+a) Pat Barker
+b) Muriel Spark
+c) Angela Carter
+d) J. K. Rowling
+ANS: c
+EXP: *Nights at the Circus* (1984) has Fevvers, a winged woman who may or may not be real, and *The Bloody Chamber* (1979) retells fairy tales from the woman's side. Pat Barker is a feminist novelist too, but her method is realist.
+
+N: 60
+U: 2
+L: p2-02-12
+T: British experimental poets
+Q: Which group of British poets draws on newer trends in literary theory, such as poststructuralism, and writes poems that reflect on themselves and their own language?
+a) Seamus Heaney, Michael Longley, Derek Mahon
+b) Medbh McGuckian, Denise Riley, Wendy Cope
+c) Christopher Middleton, Roy Fisher, J. H. Prynne
+d) Donald Davie, Charles Tomlinson, Thom Gunn
+ANS: c
+EXP: Prynne, the central figure of the Cambridge school, writes difficult verse that keeps pointing to its own language, and Middleton and Fisher also belong to the experimental side of British poetry. Option a is the Northern Irish group, and Davie and Gunn in option d were linked with the Movement.
+
+N: 61
+U: 5
+L: p2-05-07
+T: Old English, grammar
+Q: Old English nouns had four cases. Which other classes of words had them too?
+a) Pronouns and verbs only
+b) Pronouns and adjectives only
+c) Definite article and verbs only
+d) Pronouns, adjectives and definite article
+ANS: d
+EXP: Adjectives and the definite article had to agree with the noun in case, gender and number, and pronouns had their own case forms, some of which survive in "he, him, his". Verbs change for person and tense, not for case, and that removes a and c.

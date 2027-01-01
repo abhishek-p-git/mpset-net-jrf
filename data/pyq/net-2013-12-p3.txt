@@ -1,0 +1,1001 @@
+# id: net-2013-12-p3
+# title: UGC NET English, December 2013, Paper 3
+# exam: UGC NET
+# cycle: December 2013
+# short: Dec 2013 P3
+# paper: 2
+# held: 29 December 2013
+# sort: 2013.12
+# key: UGC's final answer key after grievances, read on ugcnetonline.in; questions 1-65 were read on the source page, 66-75 on netugc.com
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2013-paper-3/
+# complete: yes
+
+N: 1
+U: 3
+L: p2-03-12
+T: Raja Rao, Kanthapura
+Q: Which novel uses the Harikatha, a traditional form of religious storytelling, to spread political awareness?
+a) *Waiting for the Mahatma*
+b) *The Serpent and the Rope*
+c) *A Bend in the Ganges*
+d) *Kanthapura*
+ANS: d
+EXP: In Raja Rao's *Kanthapura* (1938) the Harikatha-man Jayaramachar mixes the stories of the gods with the story of Gandhi, and is arrested for it. Option a is the other Gandhi novel in the list, by R. K. Narayan, but it does not use this form.
+
+N: 2
+U: 3
+L: p2-03-07
+T: Woolf, Orlando
+Q: Which text is, among other things, a fictional survey of English literature from Elizabethan times to 1928?
+a) E. M. Forster, *The Eternal Moment*
+b) Virginia Woolf, *Orlando*
+c) Robert Graves, *Goodbye to All That*
+d) David Jones, *In Parenthesis*
+ANS: b
+EXP: Orlando lives for over three centuries, changes from man to woman, meets writers such as Pope and ends on 11 October 1928, the day the book came out. Graves and Jones both write about the First World War.
+
+N: 3
+U: 4
+L: p2-04-05
+T: Victorian prose, writers and works
+Q: Match the writers with their works.
+| i. John Ruskin | 1. *London Labour and the London Poor* |
+| ii. Henry Mayhew | 2. *The Golden Bough* |
+| iii. Sir Charles Lyell | 3. *Unto This Last* |
+| iv. Sir James George Frazer | 4. *The Principles of Geology* |
+a) i-3, ii-2, iii-1, iv-4
+b) i-2, ii-1, iii-3, iv-4
+c) i-2, ii-3, iii-4, iv-1
+d) i-3, ii-1, iii-4, iv-2
+ANS: d
+EXP: Frazer wrote *The Golden Bough*, the study of myth that Eliot used in *The Waste Land*, and only option d has iv-2. Lyell the geologist confirms it. *Unto This Last* is Ruskin's attack on the economics of his day, which later moved Gandhi.
+
+N: 4
+U: 2
+L: p2-02-09
+T: Romantic poems, openings
+Q: Which poem does NOT begin with a first-person pronoun?
+a) Shelley's "Adonais"
+b) Byron's "Don Juan"
+c) Keats's "Lamia"
+d) Coleridge's "The Aeolian Harp"
+ANS: c
+EXP: "Lamia" starts like a fairy tale: "Upon a time, before the faery broods". The others begin "I weep for Adonais", "I want a hero" and "My pensive Sara". Recalling first lines is the only way in, so learn the openings of the major Romantic poems.
+
+N: 5
+U: 4
+L: p2-04-01
+T: Burton, The Anatomy of Melancholy
+Q: In *The Anatomy of Melancholy*, which two principal kinds of melancholy does Robert Burton propose?
+I. Love
+II. Death
+III. Spiritual
+IV. Religious
+a) I and II
+b) I and III
+c) I and IV
+d) II and IV
+ANS: c
+EXP: The third part of Burton's book (1621) deals with love-melancholy and religious melancholy. "Spiritual" is close in meaning and is there to mislead; Burton's own word is "religious".
+
+N: 6
+U: 10
+L: p2-10-05
+T: Critical Quarterly
+Q: Which journal was founded by C. B. Cox, was edited by Colin MacCabe at the time of this paper, and covers criticism along with film, culture and politics?
+a) *Wasafiri*
+b) *Screen*
+c) *Critical Quarterly*
+d) *Review of English Studies*
+ANS: c
+EXP: C. B. Cox started *Critical Quarterly* with A. E. Dyson at the end of the 1950s. *Screen* tempts because MacCabe wrote for that film journal, and *Wasafiri* is the magazine of international and migrant writing founded by Susheila Nasta.
+
+N: 7
+U: 2
+L: p2-02-04
+T: Marvell, A Dialogue between the Soul and Body
+Q: In Marvell's "A Dialogue between the Soul and Body", who has the last word?
+a) Body
+b) God
+c) Soul
+d) Satan
+ANS: a
+EXP: The Body speaks last and gets four extra lines, asking what but a soul could "build me up for sin so fit". It surprises readers because in Marvell's other dialogue, between the Resolved Soul and Created Pleasure, the Soul wins.
+
+N: 8
+U: 2
+L: p2-02-07
+T: Blake, A Poison Tree
+Q: In William Blake's "A Poison Tree", the speaker's anger grows and becomes
+a) a cherry
+b) an apple
+c) an orange
+d) a rose
+ANS: b
+EXP: The wrath is watered with fears and sunned with smiles "Till it bore an apple bright", and the foe who steals it dies. The apple recalls the forbidden fruit of Eden. The rose belongs to another of the *Songs of Experience*, "The Sick Rose".
+
+N: 9
+U: 9
+L: p2-09-02
+T: Deconstruction, reading signs
+Q: Assertion (A): For deconstructive critics, how people read and interpret signs, whether in literary texts or in bank statements, determines how they know and how they live.
+Reason (R): People use signs to function in the world and are always likely to do so.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: Deconstruction treats all of life as made of signs, not only books. Apply the "because" test: reading signs shapes how we live because we cannot live without signs. The sentence works, so R explains A.
+
+N: 10
+U: 3
+L: p2-03-09
+T: McEwan, Saturday
+Q: Ian McEwan's *Saturday* describes one day in the life of
+a) a divorce lawyer
+b) an ageing pianist
+c) a London neurosurgeon
+d) a famous poet
+ANS: c
+EXP: Henry Perowne is the surgeon, and the day is 15 February 2003, when London marched against the war in Iraq. The one-day plan recalls *Mrs Dalloway*. The poets in the book are his daughter and his father-in-law.
+
+N: 11
+U: 2
+L: p2-02-16
+T: Free verse and open form
+Q: "Open Forum" (so printed in the paper), applied to poetry, means the same as _____, that is, poetry not written in traditional fixed patterns.
+a) Blank verse
+b) Concrete poetry
+c) L=A=N=G=U=A=G=E poetry
+d) Free verse
+ANS: x
+EXP: UGC dropped this question and gave marks to all, as the paper printed "open forum" for "open form". The answer meant was d, free verse, which has no regular metre or rhyme. Blank verse is the usual trap: it has no rhyme, but it does have a metre, iambic pentameter.
+
+N: 12
+U: 4
+L: p2-04-06
+T: Strachey, Eminent Victorians
+Q: An author says in the preface that the book tries, through biography, to present some Victorian visions to the modern eye. Its four subjects are Cardinal Manning, Florence Nightingale, Dr Arnold and General Gordon. Who is the author?
+a) Matthew Arnold
+b) Robert Browning
+c) Lytton Strachey
+d) Oscar Wilde
+ANS: c
+EXP: The book is *Eminent Victorians* (1918), which made biography short, witty and disrespectful. Words like "modern eye" show that the writer looks back at the Victorians from outside. Dr Arnold was Matthew Arnold's father, which makes option a tempting.
+
+N: 13
+U: 1
+L: p2-01-08
+T: Collier, A Short View
+Q: In *A Short View of the Immorality and Profaneness of the English Stage* (1698), Jeremy Collier especially attacked _____ and _____.
+a) Congreve and Vanbrugh
+b) Farquhar and Vanbrugh
+c) Wycherley and Farquhar
+d) Congreve and Etherege
+ANS: a
+EXP: Collier went for the leading writers of the day, above all Vanbrugh's *The Relapse* and the plays of Congreve, and both men wrote replies. Farquhar was only starting in 1698, and Etherege was already dead.
+
+N: 14
+U: 8
+L: p2-08-07
+T: Richards, Practical Criticism
+Q: What is the subtitle of I. A. Richards's *Practical Criticism* (1929)?
+a) Studies in Poetry
+b) A Study in Literary Judgement
+c) Essays and Studies
+d) A Theoretical Guide
+ANS: b
+EXP: The title page reads *Practical Criticism: A Study of Literary Judgment*. Richards gave his Cambridge students poems without names or dates and studied how they judged them, so "judgement" is the word to look for.
+
+N: 15
+U: 3
+L: p2-03-02
+T: Gothic novels, order
+Q: Which list is in the right order of publication?
+a) *The Castle of Otranto*, *Melmoth the Wanderer*, *The Monk*, *The Mysteries of Udolpho*
+b) *The Castle of Otranto*, *The Mysteries of Udolpho*, *The Monk*, *Melmoth the Wanderer*
+c) *The Mysteries of Udolpho*, *The Castle of Otranto*, *The Monk*, *Melmoth the Wanderer*
+d) *Melmoth the Wanderer*, *The Castle of Otranto*, *The Mysteries of Udolpho*, *The Monk*
+ANS: b
+EXP: Walpole's *Otranto* (1764) is the first Gothic novel and Maturin's *Melmoth* (1820) a late one, so first and last decide the answer. Between them come Radcliffe's *Udolpho* (1794) and Lewis's *The Monk* (1796), which was written partly under its influence.
+
+N: 16
+U: 1
+L: p2-01-12
+T: Dattani, Final Solutions
+Q: Which play fits all these statements?
+I. Alyque Padamsee invited its author to write it.
+II. Its theme is communalism.
+III. It was banned from the Deccan Herald Theatre Festival because it dealt with a sensitive issue.
+IV. Playpen produced it in Bangalore in July 1993.
+a) *Dance Like a Man*
+b) *Where There's a Will*
+c) *Final Solutions*
+d) *The Wisest Fool on Earth*
+ANS: c
+EXP: The theme is the quickest clue. Mahesh Dattani's *Final Solutions* shows two Muslim boys sheltered by a Hindu family during a riot. His *Dance Like a Man* is about a couple of Bharatanatyam dancers and *Where There's a Will* about a father's money.
+
+N: 17
+U: 2
+L: p2-02-11
+T: Graves, The Poet and his Public
+Q: In "The Poet and his Public" Robert Graves makes fun of three generations of poets, all called "John Smith", who imitate Swinburne, then Brooke, then Eliot. Consider these statements.
+1. Graves criticises blind praise and imitation of successful poets.
+2. Graves criticises blind conformity to the standards set by Swinburne, Brooke and Eliot.
+3. Swinburne, Brooke and Eliot represent the Decadence, the Georgians and Modernism respectively.
+4. The poets meant are Algernon Charles Swinburne, Stopford Brooke and T. S. Eliot.
+a) Only 1 and 2 are correct
+b) Only 4 is incorrect
+c) Only 3 and 4 are correct
+d) Only 3 is incorrect
+ANS: b
+EXP: The Brooke meant is Rupert Brooke, the Georgian poet of "The Soldier". Stopford Brooke was a Victorian clergyman and critic. Statement 3 itself gives the hint, since it calls Brooke a Georgian.
+
+N: 18
+U: 6
+L: p2-06-05
+T: Vernacular, the word
+Q: Why do many Indians not call their *bhashas* "vernaculars", as the British did?
+I. We consider English equally vernacular.
+II. *Verna* literally means a slave born in the house.
+III. Not all Indian languages belong to the Indo-European family.
+IV. The natives of India were never slaves.
+a) IV
+b) II and IV
+c) III
+d) I and III
+ANS: b
+EXP: The Latin *verna* was a home-born slave, and *vernaculus* meant belonging to the household. So the objection is to the insult hidden in the word, which II and IV express together. Statement III is true as a fact but has nothing to do with the word.
+
+N: 19
+U: 4
+L: p2-04-01
+T: More, Utopia
+Q: Thomas More's *Utopia* shows the strong influence of
+I. the Arthurian legends
+II. Plato's *Republic*
+III. Amerigo Vespucci's account of his travels
+IV. the teachings of John Wycliffe
+a) I and III
+b) II and III
+c) II and IV
+d) I and IV
+ANS: b
+EXP: Plato gave More the idea of planning a perfect state, and the traveller Raphael Hythloday is said to have sailed with Vespucci. Wycliffe cannot fit, since More was a firm Catholic who wrote against heretics.
+
+N: 20
+U: 5
+L: p2-05-08
+T: Language transfer
+Q: What does "language transfer" mean?
+a) Knowledge gained in one area of learning that is carried over to others
+b) Carrying over the rules of syntax, phonology or meaning of the mother tongue into the second language
+c) Carrying over the rules of the second language into the mother tongue
+d) Vocabulary and sentence patterns picked up without plan from any language
+ANS: b
+EXP: Transfer normally runs from the first language to the second. When it helps it is positive transfer; when it causes errors it is negative transfer, or interference. Option a is transfer of learning in general, a wider idea from psychology.
+
+N: 21
+U: 3
+L: p2-03-15
+T: Carey, True History of the Kelly Gang
+Q: Which statement is NOT true of Peter Carey's *True History of the Kelly Gang*?
+a) It is an epistolary novel.
+b) It has characters such as Edward Kelly, his mother and his wife.
+c) It is also about the bush and the frontier.
+d) It is dedicated to Edward Kelly's father.
+ANS: d
+EXP: Ned Kelly writes his story for his daughter, whom he has never seen, and not for his father. Because the whole book is set out as parcels of his writing, it counts as epistolary. It won Carey his second Booker Prize, in 2001.
+
+N: 22
+U: 2
+L: p2-02-11
+T: Yeats, Among School Children
+Q: Which poem opens with these lines?
+"I walk through the long schoolroom questioning;
+A kind old nun in a white hood replies"
+a) "Among the Schoolchildren"
+b) "Among School Children"
+c) "A Man Young and Old"
+d) "The Man Young, and Old"
+ANS: b
+EXP: Yeats wrote the poem after visiting a school in Waterford as a senator; it is in *The Tower* (1928) and ends with the dancer and the dance. The question tests the exact title, with no "the" and with "School Children" as two words.
+
+N: 23
+U: 9
+L: p2-09-03
+T: Foucault, The History of Sexuality
+Q: Which statement does NOT give Foucault's view in *The History of Sexuality*?
+a) Modern sexuality is produced in and through discourse.
+b) The growth of modern discourses on sexuality is more striking than their suppression.
+c) Writing the history of sexuality means coming ever closer to direct knowledge of an unchanging sexual essence.
+d) Modern sexuality is tied to particular historical contexts and structures called "knowledge".
+ANS: c
+EXP: Foucault denies that there is any fixed essence waiting to be found; for him sexuality is made by history and discourse. Option b is his attack on the "repressive hypothesis", so it is his view. The words "unchanging essence" are the warning sign.
+
+N: 24
+U: 1
+L: p2-01-09
+T: Ibsen, A Doll's House
+Q: A famous play ends with a tense exchange between a husband and a wife, after which the wife goes out through the hall. Which play is it, and who are the two?
+a) *Othello*: Othello, Desdemona
+b) *Sure Thing*: Bill, Betty
+c) *A Doll's House*: Helmer, Nora
+d) *Death of a Salesman*: Willy, Linda
+ANS: c
+EXP: Nora tells Helmer that only "the most wonderful thing" could bring them together again, and leaves; the sound of the door closing ends the play (1879). In *Death of a Salesman* it is the husband who goes out at the end, and Desdemona dies on stage.
+
+N: 25
+U: 5
+L: p2-05-07
+T: History of English, borrowing
+Q: Which of these statements about English are INCORRECT?
+1. English borrowed words such as *sky*, *give*, *law* and *leg* from Norse.
+2. English borrowed the pronouns *they*, *their* and *them* from Norse.
+3. Modern English has more inflections than Old English.
+4. After the Norman Conquest, French became the language of the court, the nobility and literature.
+5. After the Norman Conquest, French almost replaced English as the language of the people.
+6. French gave English words such as *study*, *logic*, *grammar* and *noun*.
+a) 1, 2, 3
+b) 3, 5
+c) 4, 5, 6
+d) 2, 4
+ANS: b
+EXP: Old English had many case endings and Modern English has lost nearly all of them, so 3 is the wrong way round. Common people went on speaking English after 1066, so 5 is false. Since 3 must be in the answer, only a and b are left, and 1 and 2 are both true.
+
+N: 26
+U: 5
+L: p2-05-04
+T: Usage
+Q: Which term means the way a language is actually spoken or written, especially where it differs from the grammar that is prescribed?
+a) Utterance
+b) Use
+c) Usage
+d) Deviation
+ANS: c
+EXP: "Usage" is the customary practice of speakers, as in the title of Fowler's *Modern English Usage*. An utterance is one particular piece of speech. Be careful with Widdowson, who gives "use" and "usage" a different, technical sense in language teaching.
+
+N: 27
+U: 4
+L: p2-03-14
+T: Kincaid, A Small Place
+Q: Which description fits Jamaica Kincaid's *A Small Place*?
+a) It is about learning Farsi and meeting young people in modern Iran
+b) It is an essay on the politics of tourism and other forms of neo-colonial interference from outside
+c) It is a set of tiny narratives about gender relations, including stories of the Sumerian goddess Inanna
+d) It is a novella about marriage ceremonies and motherhood in Antigua
+ANS: b
+EXP: *A Small Place* (1988) is a long, angry essay that speaks to "you", the tourist who lands in Antigua and sees only the beaches. Option d has the right island but the wrong form: the book is not fiction.
+
+N: 28
+U: 2
+L: p2-02-14
+T: Indian poets and their books
+Q: Which option matches all four poets with the right books?
+a) Nissim Ezekiel, *Hymns in Darkness*; Kamala Das, *The Sirens*; R. Parthasarathy, *Rough Passage*; A. K. Ramanujan, *The Striders*
+b) Nissim Ezekiel, *The Striders*; Kamala Das, *Rough Passage*; R. Parthasarathy, *Hymns in Darkness*; A. K. Ramanujan, *The Sirens*
+c) Nissim Ezekiel, *The Sirens*; Kamala Das, *Hymns in Darkness*; R. Parthasarathy, *The Striders*; A. K. Ramanujan, *Rough Passage*
+d) Nissim Ezekiel, *Rough Passage*; Kamala Das, *The Striders*; R. Parthasarathy, *The Striders*; A. K. Ramanujan, *Hymns in Darkness*
+ANS: a
+EXP: One sure pair is enough: *The Striders* (1966) is Ramanujan's first book, and only option a gives it to him. *Rough Passage* (1977) is Parthasarathy's long poem in the parts Exile, Trial and Homecoming.
+
+N: 29
+U: 2
+L: p2-02-08
+T: Wordsworth, Resolution and Independence
+Q: Which poem by Wordsworth did Hardy call his best cure for despair?
+a) "Michael"
+b) "Tintern Abbey Revisited"
+c) "The Idiot Boy"
+d) "The Leechgatherer"
+ANS: d
+EXP: "The Leech-Gatherer" is the popular name of "Resolution and Independence" (written 1802). The poet, sunk in gloom, meets a very old man who goes on gathering leeches and never complains, and he takes strength from him. The story itself shows why it cures despair.
+
+N: 30
+U: 3
+L: p2-03-06
+T: Henry James, The Ambassadors
+Q: Which character never appears in Henry James's *The Ambassadors* but is known to us through the others?
+a) Maria Gostrey
+b) Madame de Vionnet
+c) Mrs Newsome
+d) Mrs Sarah Pocock
+ANS: c
+EXP: Mrs Newsome stays at home in Woollett, Massachusetts, and sends Strether to Paris to bring back her son Chad. We know her only through letters and talk. Sarah Pocock, her daughter, does come to Paris as the second "ambassador".
+
+N: 31
+U: 3
+L: p2-03-02
+T: Scott, Waverley Novels
+Q: Why are Walter Scott's novels called the "Waverley Novels"?
+a) All of them are set in Waverley
+b) Waverley Castle plays an important part in them
+c) Waverley, the hero of the first novel, is the model for the later heroes
+d) Scott began to write novels in his 43rd year, with *Waverley*
+ANS: d
+EXP: *Waverley* (1814) came out without Scott's name, and the later books were signed "by the Author of Waverley", so the first title became the name of the series. Waverley is the surname of the young hero, Edward, not a place.
+
+N: 32
+U: 2
+L: p2-02-02
+T: Sidney, the Renaissance man
+Q: Which statements suit the idea of the "Renaissance Man"?
+I. A fop and scoundrel who has great power in courts and noble families
+II. An almost mythical figure who is knight, courtier, musician, poet, scholar and statesman
+III. A man who goes his own lonely way and keeps clear of politics and scandal
+IV. Someone like Sir Philip Sidney
+a) I
+b) IV
+c) I and III
+d) II and IV
+ANS: d
+EXP: The ideal comes from Castiglione's *The Courtier*: a man good at everything who serves his prince. Sidney, who was poet, soldier, courtier and diplomat, is the standard English example. Option b is true but incomplete, so always check whether a fuller option exists.
+
+N: 33
+U: 3
+L: p2-03-15
+T: Gorky
+Q: What was Maxim Gorky's real name?
+a) Goliardic Kreshkov
+b) Ronsardo Felixikov
+c) Malthias Serpieri
+d) Aleksei Peshkov
+ANS: d
+EXP: Aleksei Maksimovich Peshkov chose the pen name Gorky, which means "bitter" in Russian. He wrote the novel *Mother* and the play *The Lower Depths*. The other names are made up, and only d has a real Russian first name.
+
+N: 34
+U: 1
+L: p2-01-01
+T: Sophocles, Oedipus the King
+Q: After the oracle, Oedipus could have avoided killing his father if he had
+I. never decided to stay away from the parents he knew in Corinth
+II. shown unusual self-control
+III. remembered the prophecy and been more careful, seeing that Polybus might not be his father
+IV. never struck an older man in anger
+a) I, II and III
+b) I, II and IV
+c) I, III and IV
+d) II, III and IV
+ANS: d
+EXP: The key looks at the meeting at the crossroads: self-control, caution and holding back his hand would each have saved Laius. Check: statement I is also true, because Oedipus met Laius only since he would not go back to Corinth, and no option gives all four.
+
+N: 35
+U: 3
+L: p2-03-14
+T: Gordimer, The House Gun
+Q: Which of these is Nadine Gordimer's post-apartheid novel?
+a) *The Conservationist*
+b) *The House Gun* (printed as *The House of Gun*)
+c) *The Lying Days*
+d) *Burger's Daughter*
+ANS: b
+EXP: *The House Gun* came out in 1998, four years after the first free election, and deals with parents whose son has killed a man. *The Lying Days* (1953), *The Conservationist* (1974) and *Burger's Daughter* (1979) all belong to the apartheid years.
+
+N: 36
+U: 1
+L: p2-01-07
+T: Webster, The Duchess of Malfi
+Q: For an Elizabethan audience, the marriage of Webster's Duchess of Malfi to Antonio meant three offences. Which of these is NOT one of them?
+a) She was a widow marrying again
+b) She married on her own, without a Church ceremony
+c) She married below her rank, against the idea of "degree"
+d) She married against the wishes of her brothers, who acted as her guardians
+ANS: d
+EXP: Remarriage, a private contract and marrying a steward each broke a rule of religion or social order. A grown widow was legally free of her family, so her brothers' anger is a private matter, though it drives the plot, and that is why d tempts.
+
+N: 37
+U: 4
+L: p2-04-04
+T: Hazlitt, The Indian Jugglers
+Q: Who wrote the essay "The Indian Jugglers"?
+a) Charles Lamb
+b) William Hazlitt
+c) Thomas de Quincey
+d) Thomas Love Peacock
+ANS: b
+EXP: The essay is in Hazlitt's *Table-Talk* (1821-22). He compares the perfect skill of the jugglers with his own imperfect writing, and adds a tribute to John Cavanagh, the fives player. Sport and physical skill are typical Hazlitt subjects, as in "The Fight".
+
+N: 38
+U: 2
+L: p2-02-10
+T: Meredith, Modern Love
+Q: How is George Meredith's *Modern Love* (1862) best described?
+a) A ballad
+b) A lyric travelogue
+c) A verse romance
+d) A sonnet sequence
+ANS: d
+EXP: It has fifty poems that follow the break-up of a marriage, as Meredith's own had broken up. Each "sonnet" has sixteen lines instead of fourteen, which is a favourite exam fact. The love-sequence tradition of Petrarch is turned upside down.
+
+N: 39
+U: 1
+L: p2-01-09
+T: Ibsen, Ghosts
+Q: Which play, written in 1881 while its author was in Italy, deals with a son whose brain is softening from a disease inherited from his father?
+a) *An Enemy of the People*
+b) *Ghosts*
+c) *Rhinoceros*
+d) *Six Characters in Search of an Author*
+ANS: b
+EXP: Oswald Alving has inherited syphilis from his respected but immoral father, and the past returns like a ghost. Ibsen's *An Enemy of the People* followed in 1882 and is about polluted baths. Ionesco and Pirandello belong to the twentieth century.
+
+N: 40
+U: 5
+L: p2-05-01
+T: Sapir-Whorf hypothesis
+Q: A writer on language says that grammatical categories are still poorly understood. What does it mean to speak a language that makes you place events in time, say how you know a thing, or mention the shape of objects? Put like this, the writer says, the question gives a narrow reading of the idea that different languages represent different worlds. Which statement interprets the passage best?
+a) It shows that grammatical categories are generally unreliable
+b) It admits that the Sapir-Whorf hypothesis cannot be wholly rejected
+c) It upholds the general reliability of grammatical categories
+d) It suggests that the Sapir-Whorf hypothesis is largely discredited today
+ANS: b
+EXP: "Different languages, different worlds" is the Sapir-Whorf idea that language shapes thought. The writer limits it but keeps it open as a serious question. Option d goes too far, and a and c are about whether categories are reliable, which the passage does not discuss.
+
+N: 41
+U: 3
+L: p2-03-15
+T: Tolstoy, War and Peace
+Q: Where in *War and Peace* are determinism and free will discussed at length?
+a) In its prologue
+b) In the exchange between Pierre and Natasha
+c) In the exchange between Nikolai Rostov and Princess Bezukhova
+d) In its epilogue
+ANS: d
+EXP: The second part of the epilogue leaves the story and becomes an essay on history, power and freedom. Tolstoy argues that great men do not make history as they think they do. The novel has no prologue; it opens in the middle of a party.
+
+N: 42
+U: 1
+L: p2-01-12
+T: Karnad, Nagamandala
+Q: Which statement is NOT true of Girish Karnad's *Nagamandala*?
+a) It does not have multiple narratives
+b) It is open-ended
+c) It combines conventional and subversive modes
+d) Story appears as a person in the play
+ANS: a
+EXP: The play has several layers: a playwright in a temple, the talking flames, Story herself, and then the tale of Rani and the cobra. So a is false. Watch the double negative in such questions: the statement that says "does not" is the false one.
+
+N: 43
+U: 4
+L: p2-04-03
+T: Literary periodicals, order
+Q: Arrange these journals in the order in which they first appeared: *The London Magazine*, *The Quarterly Review*, *Blackwood's Magazine*, *The Saturday Review*, *The Tatler*.
+a) *London Magazine*, *Quarterly Review*, *Blackwood's*, *Saturday Review*, *Tatler*
+b) *Tatler*, *Saturday Review*, *Blackwood's*, *Quarterly Review*, *London Magazine*
+c) *Quarterly Review*, *Blackwood's*, *Tatler*, *Saturday Review*, *London Magazine*
+d) *Tatler*, *London Magazine*, *Quarterly Review*, *Blackwood's*, *Saturday Review*
+ANS: x
+EXP: UGC dropped this question, though its first key had d. The dates are *Tatler* 1709, *Quarterly* 1809, *Blackwood's* 1817 and *Saturday Review* 1855. The trouble is *The London Magazine*: the old one began in 1732, which makes d right, but the one that printed Lamb and De Quincey began in 1820.
+
+N: 44
+U: 1
+L: p2-01-10
+T: Churchill, Serious Money
+Q: Which two statements describe Caryl Churchill's *Serious Money* (1987) correctly?
+1. It proposes a monastery for the education of British gentlewomen.
+2. It deals with children who are sick of "enforced idleness".
+3. It is subtitled "City Comedy".
+4. The British economy is symbolised by a takeover bid from an international cartel.
+5. It is about the adventures of an Anglo-Indian orphan.
+6. Money is the only measure of success for the players in the share market.
+a) 1 and 6
+b) 2 and 5
+c) 4 and 6
+d) 5 and 6
+ANS: c
+EXP: The play shows London's financial world after the deregulation of the 1980s, with a corporate takeover at its centre. Statement 3 is also close to the truth, since the play is called "A City Comedy", but no option offers it, so 4 and 6 is the pair.
+
+N: 45
+U: 3
+L: p2-03-08
+T: Orwell, life
+Q: Which set gives the FALSE statements about George Orwell?
+1. Eric Arthur Blair became the novelist George Orwell.
+2. Orwell knew Hindustani and liked Indian food.
+3. The young Eric Blair lived in the Burmese trading town of Katha.
+4. Katha was the model for Kyauktada in *Burmese Days*.
+5. Orwell was born on 25 June 1903 in Motihari, Bihar.
+6. The Orwell Commemorative Committee in Motihari wants his birthplace restored as a heritage site.
+7. Orwell never returned to his birthplace.
+8. We know of Orwell's links with Katha and Motihari mainly through Ian Jack.
+a) 2, 4, 8
+b) 7 and 8
+c) 3, 6, 8
+d) All the statements are true
+ANS: d
+EXP: The stem asks for false statements, but the last option lets you say there are none. Blair was born in Motihari, left India as a small child, and served in the Burma police, with Katha as his last post; Kyauktada is drawn from it. Always read all four options before hunting for an error.
+
+N: 46
+U: 8
+L: p2-08-04
+T: Woolf, the common reader
+Q: Virginia Woolf took the idea of the "common reader" from a work by Dr Johnson. Which one?
+a) *Lives of the Most Eminent English Poets*, the essay on Milton
+b) *Lives of the Most Eminent English Poets*, the essay on Gray
+c) The Preface to Shakespeare
+d) *The Patriot*
+ANS: b
+EXP: Johnson is hard on most of Gray's poems, but of the "Elegy" he says "I rejoice to concur with the common reader". Woolf quotes this at the start of *The Common Reader* (1925). The Preface to Shakespeare has the similar idea of lasting public esteem, but not this phrase.
+
+N: 47
+U: 3
+L: p2-03-14
+T: Coetzee, Booker Prize
+Q: For which two books did J. M. Coetzee win the Booker Prize?
+a) *Life and Times of Michael K* and *Disgrace*
+b) *Dusklands* and *Disgrace*
+c) *Foe* and *Elizabeth Costello*
+d) *Age of Iron* and *Disgrace*
+ANS: a
+EXP: He won in 1983 and 1999 and was the first writer to win it twice; the Nobel Prize followed in 2003. *Disgrace* is in three options, so the real question is the first book, *Life and Times of Michael K*.
+
+N: 48
+U: 5
+L: p2-05-07
+T: Norman England, languages
+Q: Which three languages were used in England for about two centuries after the Norman Conquest?
+a) English, French, German
+b) English, Latin, German
+c) English, French, Latin
+d) English, French, Greek
+ANS: c
+EXP: Each had its own place: French at court and in law, Latin in the Church and in learning, and English among ordinary people. This is why English often has three words for one idea, such as *ask*, *question* and *interrogate*.
+
+N: 49
+U: 1
+L: p2-01-11
+T: Albee, Who's Afraid of Virginia Woolf?
+Q: Assertion (A): In Edward Albee's *Who's Afraid of Virginia Woolf?*, the son of George and Martha is a myth.
+Reason (R): He is made up by the couple out of their sense of sterility and emptiness.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: The couple cannot have children, so they have invented a son, and George "kills" him in the last act. "He is a myth because they made him up to fill a gap" makes sense, so R explains A.
+
+N: 50
+U: 5
+L: p2-05-03
+T: Free and bound morphemes
+Q: In "rapidly", "ly" is an adverbial suffix. "Rapid" is a _____ and "ly" is a _____.
+a) word, wordling
+b) morpheme, morpheme-bit
+c) free morpheme, bound morpheme
+d) full morpheme, half-morpheme
+ANS: c
+EXP: A free morpheme such as *rapid* can stand alone as a word; a bound one such as *-ly* must be attached to another. Here *-ly* is derivational, because it turns an adjective into an adverb. The other pairs are not real terms.
+
+P: (Passage summarised in our own words.) "It's Your Own Fault", a poem by D. J. Enright. One voice speaks to a listener who has been hurt by words. At first the speaker is sure that words can do no harm: they are only toys, and the old saying tells us that sticks and stones break bones but words do not. In the middle of this the speaker adds, inside brackets, that rhyme is a game worth playing now and then. Then it seems that the words have turned wild. They scratch and bite the listener, and there is blood everywhere. The speaker acts surprised and asks what has happened. It comes out that the listener has been feeding the words on meaning. In that case, says the speaker, the result is no wonder.
+
+N: 51
+U: 2
+L: p2-02-17
+T: Unseen poem, punctuation
+Q: How is the poet's remark on "rhyme" presented?
+a) It is put in parenthesis
+b) It is put in parentheses
+c) It is framed rhetorically
+d) It is put in apposition
+ANS: a
+EXP: A remark that interrupts a sentence and could be left out is said to be "in parenthesis", and here brackets mark it off. Apposition is different: it places one noun beside another that names the same thing. Check: option b is just as true of the page, since round brackets are also called parentheses.
+
+N: 52
+U: 2
+L: p2-02-17
+T: Unseen poem, dramatic monologue
+Q: In what form is the poem written?
+a) A romantic lyric
+b) A verse epistle
+c) A dramatic monologue
+d) A dialogue
+ANS: c
+EXP: One person speaks, and we guess the silent listener's replies from what the speaker says, as in Browning's "My Last Duchess". It feels like a dialogue, but the second voice is never heard, so d is the trap. Nothing suggests a letter.
+
+N: 53
+U: 2
+L: p2-02-17
+T: Unseen poem, meaning of the title
+Q: What "fault" does the speaker mean?
+a) Playing with words
+b) Using only words
+c) Taking words too seriously
+d) Reading meanings into words
+ANS: d
+EXP: The words became dangerous only after the listener fed them on meaning, so that is the "fault". Option c is close, but the poem's own image is of giving meaning to words, not of being too solemn. Playing is what the speaker recommends, so a is out.
+
+N: 54
+U: 2
+L: p2-02-17
+T: Unseen poem, tone
+Q: Which tone suits a reading of the poem best?
+a) Evasive
+b) Plaintive
+c) Ironic
+d) Sarcastic
+ANS: c
+EXP: The speaker pretends to be surprised and to blame the listener, while the poem really shows how powerful words are. Saying one thing and meaning another is irony. Sarcasm is harsher and aims to wound a person, which the playful voice here does not.
+
+N: 55
+U: 2
+L: p2-02-17
+T: Unseen poem, last line
+Q: What does the line "No wonder then" mean?
+a) No wonder that the words here begin to mean
+b) No wonder that you now find the words menacing
+c) No wonder that the words find you menacing
+d) No wonder that the words still mean and are tame
+ANS: b
+EXP: "Then" points back to the listener's admission about meaning, and the thing explained is the attack by the words. Option c turns the relation round, and d says the words are tame, which is the opposite of what has happened.
+
+P: end
+
+N: 56
+U: 3
+L: p2-03-01
+T: Sterne, Tristram Shandy
+Q: "Nothing odd will do long. _____ did not last long." Which eighteenth-century novel did Dr Johnson mean?
+a) *Tom Jones*
+b) *The Female Quixote*
+c) *Tristram Shandy*
+d) *Clarissa*
+ANS: c
+EXP: "Odd" is the clue, since Sterne's novel has a blank page, a black page and a hero who is not born for several volumes. Boswell records the remark from 1776. Johnson admired Richardson's *Clarissa* and helped Charlotte Lennox, the author of *The Female Quixote*.
+
+N: 57
+U: 2
+L: p2-02-08
+T: Wordsworth, sonnets
+Q: Which of these is William Wordsworth's sonnet about the sonnet?
+a) "London, 1802"
+b) "The world is too much with us..."
+c) "Friend! I know not which way..."
+d) "Nuns fret not at their convent's narrow room..."
+ANS: d
+EXP: The poem compares the sonnet's "scanty plot of ground" with a nun's small room: limits can be a comfort. Wordsworth has another sonnet on the sonnet, "Scorn not the Sonnet", but it is not in the list.
+
+N: 58
+U: 3
+L: p2-03-08
+T: Stevie Smith, Novel on Yellow Paper
+Q: Which woman writer wrote *Novel on Yellow Paper*?
+a) Elizabeth Smither
+b) Stevie Smith
+c) Zulu Sofola
+d) Gita Mehta
+ANS: b
+EXP: Stevie Smith, better known for the poem "Not Waving but Drowning", published this novel in 1936. It is the free, chatty talk of Pompey, a secretary who types on her office's yellow paper. Smither, a New Zealand poet, is there for the similar surname.
+
+N: 59
+U: 5
+L: p2-05-08
+T: Mother tongue, terms
+Q: Which term is NOT used for the mother tongue?
+a) First language
+b) Prime language
+c) Native language
+d) Primary language
+ANS: b
+EXP: Linguists say first language (L1), native language or primary language. "Prime language" is not a term in the field; it is made to look like "primary". In such questions pick the option you have never met in a textbook.
+
+N: 60
+U: 7
+L: p2-07-03
+T: Critical concepts and theorists
+Q: Which group matches all the critical concepts with the right theorists?
+a) Carnivalesque (Jean Baudrillard); Habitus (Pierre Bourdieu); Flâneur (Walter Benjamin); Chora (Gayatri C. Spivak); Simulacrum (Antonio Gramsci); The Subaltern (Mikhail Bakhtin); Metahistory (Walter Benjamin); Aura (Julia Kristeva); Polyphony (Mikhail Bakhtin); Hegemony (Antonio Gramsci)
+b) Habitus (Pierre Bourdieu); Flâneur (Walter Benjamin); Chora (Julia Kristeva); Simulacrum (Jean Baudrillard); The Subaltern (Gayatri C. Spivak); Metahistory (Hayden White); Polyphony (Mikhail Bakhtin); Hegemony (Antonio Gramsci)
+c) Habitus (Julia Kristeva); Flâneur (Walter Benjamin); Chora (Pierre Bourdieu); Simulacrum (Hayden White); The Subaltern (Gayatri C. Spivak); Metahistory (Jean Baudrillard); Polyphony (Mikhail Bakhtin); Hegemony (Antonio Gramsci)
+d) Habitus (Pierre Bourdieu); Flâneur (Antonio Gramsci); Chora (Julia Kristeva); Simulacrum (Jean Baudrillard); The Subaltern (Gayatri C. Spivak); Metahistory (Hayden White); Polyphony (Mikhail Bakhtin); Hegemony (Walter Benjamin)
+ANS: b
+EXP: Do not read every pair; test two. Habitus is Bourdieu, which removes c, and hegemony is Gramsci, which removes d. Option a fails at once because the carnivalesque is Bakhtin's, and what is left is a list worth learning by heart.
+
+N: 61
+U: 10
+L: p2-10-02
+T: Stationers' Company
+Q: What was the task of the Stationers' Company, incorporated in London in 1557?
+a) To oversee the affairs of the Royal Registry
+b) To oversee the rights of authors and printers, or printer-publishers
+c) To oversee the use of stationery by authors and printers, or printer-publishers
+d) To oversee the quality of the stationery used by the Royal Registry
+ANS: b
+EXP: "Stationer" then meant a bookseller or publisher, not a seller of paper, which is the trap in c and d. Members entered their titles in the Stationers' Register, now a main source for dating Elizabethan plays. In practice it protected printers more than authors.
+
+N: 62
+U: 2
+L: p2-02-11
+T: Pound, The Cantos
+Q: Which work was described by its author as "a poem including history"?
+a) Robert Lowell, *Life Studies*
+b) William Carlos Williams, *Paterson*
+c) Elizabeth Bishop, *Questions of Travel*
+d) Ezra Pound, *The Cantos*
+ANS: d
+EXP: Pound defined an epic as "a poem including history", and *The Cantos* is his attempt at one, full of documents from China, Renaissance Italy and early America. *Paterson* is also a long poem with documents in it, but it is built round one town.
+
+N: 63
+U: 2
+L: p2-02-07
+T: Groups of English writers, order
+Q: Arrange these groups of English writers in order of time: the Metaphysical poets, the High Modernists, the Transitional poets, the Georgians, the Aesthetes, the University Wits.
+a) Metaphysical poets, High Modernists, Transitional poets, Georgians, Aesthetes, University Wits
+b) University Wits, Metaphysical poets, Transitional poets, Aesthetes, Georgians, High Modernists
+c) High Modernists, Georgians, Aesthetes, Transitional poets, Metaphysical poets, University Wits
+d) University Wits, Metaphysical poets, Aesthetes, Transitional poets, Georgians, High Modernists
+ANS: x
+EXP: UGC dropped this question and gave marks to all; its first key had b. That order is the usual one: the Wits in the 1580s, the Metaphysicals in the early 1600s, the Transitional poets such as Gray and Collins in the mid-1700s, the Aesthetes in the late 1800s, the Georgians from 1912 and the High Modernists around 1922.
+
+N: 64
+U: 4
+L: p2-04-01
+T: English Bibles
+Q: Which was the earliest English Bible to be printed with verse divisions?
+a) Tyndale's translation
+b) The Geneva Bible
+c) The Douay-Rheims Version
+d) The King James Version
+ANS: b
+EXP: The Geneva Bible of 1560, made by Protestants in exile, was the first complete English Bible with numbered verses, and it was the Bible Shakespeare's generation read at home. Tyndale (1526) is earlier but had only chapters. The Douay-Rheims and King James versions are later.
+
+N: 65
+U: 3
+L: p2-03-06
+T: Forster, A Passage to India
+Q: Which description of Chandrapore is NOT found in the opening of Forster's *A Passage to India*?
+a) The streets are mean, the temples ineffective.
+b) It is a city of gardens.
+c) It is a tropical pleasaunce washed by a noble river.
+d) The new civil station is not sensibly planned and not modern.
+ANS: d
+EXP: Forster says the opposite: the civil station "is sensibly planned", with its red-brick club and roads at right angles. From up there the town looks like a city of gardens, while down below it is mean and dirty. The opening already separates the English from the Indians.
+
+N: 66
+U: 9
+L: p2-09-01
+T: Kermode, The Sense of an Ending
+Q: Which book argues that serious fiction, unlike escapist fiction, gives us a "sense of an end"?
+a) *Sincerity and Authenticity*
+b) *The Sense of an Ending: Studies in the Theory of Fiction*
+c) *Beyond the Apocalypse*
+d) *The Rhetoric of Fiction*
+ANS: b
+EXP: Frank Kermode's book (1967) links plots with ideas of the end of the world: an ending gives meaning to the time between "tick" and "tock". Option a is by Lionel Trilling and d by Wayne Booth. Julian Barnes later borrowed Kermode's title for a novel.
+
+N: 67
+U: 2
+L: p2-02-12
+T: Larkin, The Whitsun Weddings
+Q: Which statements are true of Philip Larkin's "The Whitsun Weddings"?
+I. It describes a long train journey.
+II. It sets up a collective "we" voice.
+III. It follows the spoiling of a sunny landscape on an advertising poster.
+IV. It gives an account of a drug pusher.
+a) I and III
+b) I and II
+c) I and IV
+d) II and III
+ANS: b
+EXP: The speaker travels south to London by train on a Saturday and watches newly married couples get in, and his "I" becomes "we" as the journey goes on. Statement III describes another Larkin poem, "Sunny Prestatyn", from the same book (1964).
+
+N: 68
+U: 2
+L: p2-02-04
+T: Poems, last lines
+Q: Match these last lines with the titles of the poems.
+| I. "Where ignorant armies clash by night." | 1. "Death, be not proud..." |
+| II. "Thus, though we cannot make our sun / Stand still, yet we will make him run." | 2. "The Great Lover" |
+| III. "One short sleep past, we wake eternally, / And death shall be no more; Death, thou shalt die." | 3. "Dover Beach" |
+| IV. The speaker's one last gift: later lovers shall praise the things he loved and say "He loved." | 4. "To His Coy Mistress" |
+a) I-3, II-4, III-1, IV-2
+b) I-4, II-3, III-2, IV-1
+c) I-2, II-1, III-4, IV-1
+d) I-1, II-2, III-3, IV-4
+ANS: a
+EXP: "Death, thou shalt die" plainly closes Donne's sonnet, and III-1 is only in option a. "Dover Beach" is Arnold's, "To His Coy Mistress" is Marvell's, and "The Great Lover" is by Rupert Brooke.
+
+N: 69
+U: 10
+L: p2-10-02
+T: Oxford Companions
+Q: Which Oxford Companion had NOT yet appeared in the series?
+a) *The Oxford Companion to Twentieth-Century Literature in English*
+b) *The Oxford Companion to Canadian Literature*
+c) *The Oxford Companion to American Literature*
+d) *The Oxford Companion to Indian Literature in English*
+ANS: d
+EXP: The American volume goes back to James D. Hart (1941), the Canadian one to 1983 and the twentieth-century one, edited by Jenny Stringer, to 1996. For Indian writing in English, students turn instead to the histories by K. R. Srinivasa Iyengar, M. K. Naik and A. K. Mehrotra.
+
+N: 70
+U: 10
+L: p2-10-03
+T: Titles and possessives in scholarly writing
+Q: Which is the right way to write a title and an author's name in scholarly printing?
+a) Charles Dicken's *Tale of Two Cities*
+b) Charles Dickens' *Tale of Two Cities*
+c) Charles Dickens' *A Tale of Two Cities*
+d) Charles Dicken's *A Tale of Two Cities*
+ANS: c
+EXP: The surname is Dickens, so the apostrophe must come after the s, which removes a and d. The title must be given whole, with its "A", which removes b. Today MLA style adds another s: Dickens's *A Tale of Two Cities*.
+
+P: (Passage summarised in our own words.) From an essay by Audre Lorde. She says that every society holds, at the edge of awareness, a "mythical norm". In America this is the white, thin, young, heterosexual, Christian man with money, and power goes with that image. People who stand outside it often pick out the one way in which they are different and treat it as the source of all oppression. They forget "other distortions around difference", some of which they practise themselves. In the women's movement, white women mostly look at their oppression as women and ignore race, sexual choice, class and age. The word "sisterhood" pretends that all women share the same experience, and they do not. Lorde prints words such as "america" and "christian" without capital letters.
+
+N: 71
+U: 4
+L: p2-04-09
+T: Lorde, the mythical norm
+Q: A "mythical norm" is common in societies
+1. where racial myths are widespread and keep up "we" and "they" groups
+2. where the superiority of one's own culture is no longer stated openly
+3. where "difference" becomes the main concern in describing people who are unlike a supposed majority
+4. that believe they may defend their way of life against outsiders, who are not inferior but only belong to other cultures
+a) 1 and 4 are correct
+b) 2 and 3 are correct
+c) Only 4 is correct
+d) Only 3 is correct
+ANS: b
+EXP: The norm sits at the edge of awareness, so nobody states it openly (2), and everyone outside it is seen only as "different" (3). Statement 1 limits the matter to race, while Lorde lists age, class, body and money too. Statement 4 brings in an idea that is not in the passage.
+
+N: 72
+U: 4
+L: p2-04-09
+T: Lorde, style
+Q: How does the author mark her difference and her radical style typographically, that is, in the way the words are printed?
+1. By her use of parataxis
+2. By putting "mythical norm" and "sisterhood" in italics
+3. By using small letters for both proper and common nouns
+4. By using phrases such as "Those of us who stand outside..."
+a) 1 and 4 are correct
+b) 2 is correct
+c) 3 is correct
+d) 2 and 3 are correct
+ANS: x
+EXP: UGC dropped this question and gave marks to all. "Typographically" means by print, so 1 and 4, which are matters of sentence style and wording, cannot be right. That leaves the italics (2) and the small letters (3), and the options do not separate them clearly.
+
+N: 73
+U: 4
+L: p2-04-09
+T: Lorde, levels of powerlessness
+Q: How does the passage show that there are levels and grades of powerlessness in societies with a "mythical norm"?
+1. By its general tone
+2. By suggesting that the mythical norm makes power unequal
+3. By its reference to "other distortions around difference"
+4. By its reference to white women who see only the oppression of white women
+a) 4 is correct
+b) 1 and 2 are correct
+c) 3 is correct
+d) 2 is correct
+ANS: c
+EXP: "Other distortions" says that there is more than one kind of exclusion, and that the excluded also exclude, which gives levels. Statement 2 is true of the passage but shows only one division, between those inside the norm and those outside. Statement 4 is one example, not the general point.
+
+N: 74
+U: 4
+L: p2-04-09
+T: Lorde, sisterhood
+Q: Why does the author dismiss the word "sisterhood"?
+1. Because it is in italics
+2. Because it does not exist in principle
+3. Because it assumes that all "sisters" are alike
+4. Because it assumes that all "sisters" are unique
+a) 3 is correct
+b) 1 is correct
+c) 4 is correct
+d) 2 is correct
+ANS: a
+EXP: Lorde says the word pretends to a sameness of experience that women do not share across race, class, age and sexuality. She is not against solidarity as such, so 2 goes too far, and 4 says the opposite of what she means. Note that the numbers and the letters do not run together here.
+
+N: 75
+U: 4
+L: p2-04-09
+T: Lorde, distortions around difference
+Q: Does the author free all women from blame for the "distortions around difference"?
+1. Yes.
+2. No.
+3. Not sure.
+4. Yes, in a qualified manner.
+a) 1 is correct
+b) 2 is correct
+c) 3 is correct
+d) 4 is correct
+ANS: b
+EXP: She says that some of these distortions are practised by the very people who suffer from others, and she names white women who overlook race and class. That is a clear "no". Nothing in the passage is unsure or half-excusing, so 3 and 4 fall.

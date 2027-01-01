@@ -1,0 +1,156 @@
+# id: pr-p1-06-04
+# title: Practice: The syllogism: figure, mood and rules
+# paper: 1
+# lesson: p1-06-04
+
+N: 1
+U: 6
+T: Mood and figure
+Q: What are the mood and figure of this syllogism?
+No reptiles are warm-blooded animals.
+Some pets are warm-blooded animals.
+Therefore, some pets are not reptiles.
+a) AOO, second figure
+b) EIO, first figure
+c) EIO, second figure
+d) EIO, third figure
+ANS: c
+EXP: The propositions are E, I and O. The middle term, warm-blooded animals, is the predicate of both premises, which is the second figure. In the first figure it would be the subject of the major premise, so option b is the tempting slip.
+
+N: 2
+U: 6
+T: Undistributed middle
+Q: Which fallacy is committed here? "All engineers in the firm are graduates. Some of the clerks are graduates. Therefore, some of the clerks are engineers in the firm."
+a) Undistributed middle
+b) Illicit major
+c) Exclusive premises
+d) Existential fallacy
+ANS: a
+EXP: "Graduates" is the predicate of an A and of an I proposition, so it is never distributed: the clerks may be a different set of graduates. The conclusion is I and distributes nothing, so no illicit process is possible. No premise is negative, and one premise is particular, so c and d do not apply.
+
+N: 3
+U: 6
+T: Illicit major
+Q: Which fallacy is committed here? "All roses are flowers. No lilies are roses. Therefore, no lilies are flowers."
+a) Undistributed middle
+b) Illicit minor
+c) Exclusive premises
+d) Illicit major
+ANS: d
+EXP: The conclusion is E, so it covers all flowers, but the premise "All roses are flowers" does not. Flowers is the predicate of the conclusion, that is, the major term. The minor term, lilies, is distributed in both places, so b is wrong, and only one premise is negative.
+
+N: 4
+U: 6
+T: Drawing a conclusion
+Q: Which conclusion follows from these premises? "Some rivers in the district are not polluted. All rivers in the district are protected waters."
+a) Some rivers in the district are polluted.
+b) Some protected waters are not polluted.
+c) No protected waters are polluted.
+d) All protected waters are rivers in the district.
+ANS: b
+EXP: The rivers that are not polluted are also protected waters, so some protected waters are not polluted (OAO, third figure). Option a is the trap, since "some are not" never proves "some are". Option d turns an A proposition round, which is not allowed.
+
+N: 5
+U: 6
+T: Valid moods
+Q: Which mood gives a valid syllogism in all four figures?
+a) AAA
+b) AII
+c) EAE
+d) EIO
+ANS: d
+EXP: E distributes both its terms and I distributes none, so the place of the middle term does not matter in EIO. AAA is valid only in the first figure. AII works in the first and third, and EAE in the first and second.
+
+N: 6
+U: 6
+T: Figures and conclusions
+Q: In which figure can a universal affirmative (A) conclusion be proved?
+a) In the second figure only
+b) In the first and third figures only
+c) In the first figure only
+d) In all four figures
+ANS: c
+EXP: An A conclusion needs two affirmative universal premises with the minor term distributed and the middle term distributed, and only AAA in the first figure meets this. The second figure gives only negative conclusions and the third only particular ones, so a and b fail.
+
+N: 7
+U: 6
+T: Place of the middle term
+Q: Match List I (Arrangement of terms, major premise first) with List II (Figure).
+|! List I | List II |
+| A. M-P, M-S | I. First |
+| B. P-M, M-S | II. Second |
+| C. M-P, S-M | III. Third |
+| D. P-M, S-M | IV. Fourth |
+a) A-III, B-IV, C-I, D-II
+b) A-II, B-IV, C-I, D-III
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-III, C-I, D-II
+ANS: a
+EXP: M on the left twice is the third figure and M on the right twice is the second, which fixes A-III and D-II. C is the pattern of "All Greeks are men, all Athenians are Greeks", the first figure. Option b swaps the second and third, the pair most often confused.
+
+N: 8
+U: 6
+T: Rules of the syllogism
+Q: Which of these statements about a valid categorical syllogism are correct?
+A. If one premise is negative, the conclusion is negative.
+B. If one premise is particular, the conclusion is particular.
+C. The major term is the one that appears in both premises.
+D. If both premises are particular, nothing follows.
+Choose the correct option.
+a) A and B only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: A, B and D are the corollaries: the conclusion follows the weaker side, and two particulars prove nothing. C describes the middle term, not the major term. Option a is true as far as it goes but leaves out D.
+
+N: 9
+U: 6
+T: Second figure
+Q: An assertion and a reason are given.
+Assertion (A): In the second figure no affirmative conclusion can be proved.
+Reason (R): In the second figure the middle term is the predicate of both premises, and only a negative proposition distributes its predicate.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: The middle term must be distributed once. In the second figure it is always a predicate, so one premise must be negative, and a negative premise forces a negative conclusion. R therefore gives the reason for A.
+
+N: 10
+U: 6
+T: Enthymeme
+Q: "Raghu must be a graduate, for only graduates are appointed to this post." Which unstated premise completes the argument?
+a) All graduates are appointed to this post.
+b) Raghu wishes to be appointed to this post.
+c) Raghu has been appointed to this post.
+d) No graduate has refused this post.
+ANS: c
+EXP: "Only graduates are appointed" means "All who are appointed are graduates". To reach Raghu we need the minor premise that Raghu is among the appointed. Option a turns "only" round the wrong way and would not prove the conclusion.
+
+N: 11
+U: 6
+T: Four terms
+Q: Which fallacy is committed here? "All banks lend money. The edge of this river is a bank. Therefore, the edge of this river lends money."
+a) Illicit minor
+b) Four terms
+c) Undistributed middle
+d) Existential fallacy
+ANS: b
+EXP: "Bank" means a money house in one premise and a river side in the other, so there are four terms and no real middle. Option c tempts because the link fails, but the word is distributed in "All banks"; it fails because its sense changes.
+
+N: 12
+U: 6
+T: Sorites
+Q: These four premises together prove "All lecturers of the college are literate persons". Arrange them so that the predicate of each premise is the subject of the next.
+A. All graduates are literate persons.
+B. All lecturers of the college are postgraduates.
+C. All degree holders listed here are graduates.
+D. All postgraduates are degree holders listed here.
+Choose the correct option.
+a) A, C, D, B
+b) B, C, D, A
+c) D, B, C, A
+d) B, D, C, A
+ANS: d
+EXP: Start with the subject of the conclusion, lecturers, and follow the predicates: lecturers, postgraduates, degree holders, graduates, literate persons. That is B, D, C, A. Option a is the same chain read backwards, so there the predicate of the first line, literate persons, is not the subject of the second.

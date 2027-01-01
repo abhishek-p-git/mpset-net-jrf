@@ -1,0 +1,161 @@
+# id: pr-p1-10-01
+# title: Practice: Ancient and medieval centres of learning
+# paper: 1
+# lesson: p1-10-01
+
+N: 1
+U: 10
+T: Samavartana
+Q: Which ceremony of the Vedic system is closest in purpose to a modern convocation?
+a) Upakarma
+b) Utsarjana
+c) Samavartana
+d) Upanayana
+ANS: c
+EXP: Samavartana marked the pupil's return home when studies were complete. Utsarjana is the tempting slip, because it also marks an end, but only the end of one year's session. Upanayana and upakarma are beginnings.
+
+N: 2
+U: 10
+T: Steps of Vedic learning
+Q: Arrange the three steps of learning in the Vedic tradition in the right order.
+A. Nididhyasana
+B. Shravana
+C. Manana
+a) B, C, A
+b) B, A, C
+c) C, B, A
+d) A, C, B
+ANS: a
+EXP: The pupil first hears (shravana), then reflects (manana), then meditates deeply (nididhyasana). Anything that does not begin with hearing can be struck out at once, since the teaching was oral. Option b puts meditation before reflection, which reverses the logic.
+
+N: 3
+U: 10
+T: Centres and dynasties
+Q: Match the centre of learning in List I with the dynasty or king in List II.
+| A. Vallabhi | I. Kumaragupta I |
+| B. Vikramshila | II. Maitraka kings |
+| C. Nalanda | III. Pallavas |
+| D. Ghatika of Kanchi | IV. Dharmapala |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-IV, C-I, D-II
+c) A-IV, B-II, C-III, D-I
+d) A-II, B-IV, C-I, D-III
+ANS: d
+EXP: Vallabhi was the Maitraka capital in Gujarat, and Kanchi the Pallava capital in the south. That leaves a and d, and Vikramshila belongs to the Pala king Dharmapala, which settles d. Option a swaps the founders of Nalanda and Vikramshila.
+
+N: 4
+U: 10
+T: Buddhist entry rites
+Q: Two statements are given on Buddhist education.
+Statement I: Upasampada was the first admission of a child to the monastery, at about eight years.
+Statement II: Entry to the monastery did not depend on caste.
+a) Both Statement I and Statement II are true
+b) Statement I is false but Statement II is true
+c) Statement I is true but Statement II is false
+d) Both Statement I and Statement II are false
+ANS: b
+EXP: The first admission, at about eight, was pabbajja. Upasampada was the full ordination at twenty, so Statement I has the two rites reversed. Entry was open to all castes, so Statement II is true.
+
+N: 5
+U: 10
+T: Order of foundation
+Q: Arrange these centres in the order in which they arose.
+A. Vikramshila
+B. Takshashila
+C. Banaras Hindu University
+D. Nalanda
+E. Calcutta Madrasa
+a) D, B, A, E, C
+b) B, A, D, E, C
+c) B, D, A, E, C
+d) B, D, A, C, E
+ANS: c
+EXP: Takshashila is known from about the sixth century BCE, Nalanda from the fifth century CE and Vikramshila from around 800. Calcutta Madrasa (1781) is older than Banaras Hindu University (1916). Option d reverses these last two.
+
+N: 6
+U: 10
+T: Dars-i-Nizami
+Q: The Dars-i-Nizami, which shaped teaching in many parts of India from the eighteenth century, was
+a) a course of study for madrasas
+b) a land grant for the support of tols
+c) a royal order that closed village schools
+d) a method of medicine taught at Takshashila
+ANS: a
+EXP: It was the syllabus linked with Mulla Nizamuddin of Lucknow, and madrasas followed it long after him. *Dars* means lesson, which is the clue. Tols were colleges of Sanskrit, so b joins two different traditions.
+
+N: 7
+U: 10
+T: Takshashila as a centre
+Q: An assertion and a reason are given.
+Assertion (A): Takshashila is usually not described as a university with one planned campus.
+Reason (R): At Takshashila individual teachers took their own pupils and taught them independently.
+a) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+b) (A) is correct but (R) is not correct
+c) (A) is not correct but (R) is correct
+d) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+ANS: d
+EXP: Takshashila was a town of famous teachers, each with a separate group of pupils. Because teaching was spread like this, there was no single planned institution such as Nalanda. Ask "why?" after the assertion, and the reason answers it, so a is not enough.
+
+N: 8
+U: 10
+T: Maktab and madrasa
+Q: Which statements about education in medieval India are correct?
+A. The maktab gave elementary education.
+B. The madrasa gave higher education.
+C. The tol was a school for the study of Persian.
+D. Persian was the language of court and administration.
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: The tol was a college of Sanskrit learning, mainly in Bengal and Bihar, so C is false. That one error removes a, c and d together. The maktab was the elementary school, the madrasa the higher one, and Persian the language of office.
+
+N: 9
+U: 10
+T: Chinese pilgrims at Nalanda
+Q: Which of these is correct about the Chinese scholar Yijing (I-tsing)?
+a) He founded the monastery at Odantapuri.
+b) He came to India in the reign of Chandragupta Maurya.
+c) He studied at Nalanda in the seventh century, after Xuanzang.
+d) He carried Tantric Buddhism from Vikramshila to Tibet.
+ANS: c
+EXP: Yijing stayed at Nalanda in the later part of the seventh century, some decades after Xuanzang. The scholar who went from Vikramshila to Tibet was Atisha, in the eleventh century. Odantapuri was founded by Gopala.
+
+N: 10
+U: 10
+T: Adam's reports
+Q: The three reports on village education in Bengal and Bihar, sent in between 1835 and 1838, were the work of
+a) William Hunter
+b) Thomas Raleigh
+c) Philip Hartog
+d) William Adam
+ANS: d
+EXP: William Adam surveyed the indigenous schools of Bengal and Bihar and spoke of about one lakh village schools. William Hunter is tempting because of the first name, but his commission sat in 1882. Raleigh belongs to 1902 and Hartog to 1929.
+
+N: 11
+U: 10
+T: Centres and their fields
+Q: Nadia (Navadvipa) and Mithila are remembered in the history of Indian education mainly as centres of
+a) Tantric Buddhism
+b) Nyaya, the study of logic
+c) Ayurvedic medicine
+d) Hinayana Buddhism
+ANS: b
+EXP: Both were homes of Sanskrit learning with a special fame in Nyaya. Tantric Buddhism points to Vikramshila and Hinayana Buddhism to Vallabhi, so a and d describe other centres. Medicine is linked by tradition with Takshashila.
+
+N: 12
+U: 10
+T: Centres and present countries
+Q: Which of these centres of learning lie outside the present borders of India?
+A. Somapura
+B. Odantapuri
+C. Takshashila
+D. Pushpagiri
+E. Jagaddala
+a) A, C and E only
+b) A, B and C only
+c) C, D and E only
+d) B, C and E only
+ANS: a
+EXP: Takshashila is in Pakistan, and the Pala monasteries of Somapura and Jagaddala are in Bangladesh. Odantapuri is at Bihar Sharif in Bihar and Pushpagiri is in Odisha, so every option with B or D goes.

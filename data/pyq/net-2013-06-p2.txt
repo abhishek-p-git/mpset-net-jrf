@@ -1,0 +1,643 @@
+# id: net-2013-06-p2
+# title: UGC NET English, June 2013, Paper 2
+# exam: UGC NET
+# cycle: June 2013
+# short: Jun 2013 P2
+# paper: 2
+# held: 30 June 2013
+# sort: 2013.06
+# key: UGC's official final answer key for 30 June 2013, as given on the source page (Q12 deleted; two answers accepted for Q31 and Q33)
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2013-paper-2/
+# complete: yes
+
+N: 1
+U: 1
+L: p2-01-10
+T: Pinter, The Birthday Party
+Q: What birthday present is Stanley given in Pinter's *The Birthday Party*?
+a) A toy
+b) A piano
+c) A drum
+d) A violin
+ANS: c
+EXP: Meg, the landlady, gives Stanley a toy drum because there is no piano in the house, and he beats it more and more wildly at the end of Act I. The piano is the trap: Stanley says he was once a pianist, but nobody gives him one. Since option a is also loosely true of a boy's drum, choose the more exact word.
+
+N: 2
+U: 3
+L: p2-03-06
+T: Conrad, Lord Jim
+Q: How does Conrad's *Lord Jim* end?
+a) Doramin shoots Jim through the chest.
+b) Jim kills himself with a last unflinching glance.
+c) Jim answers "the call of exalted egoism" and betrays Jewel.
+d) Jim surrenders himself to Doramin.
+ANS: a
+EXP: Jim takes the blame for the death of Dain Waris and walks unarmed to Doramin, the dead man's father, who shoots him through the chest. Option d is only the step before the end. The "unflinching glance" belongs to the same scene, but Jim does not kill himself by his own hand.
+
+N: 3
+U: 4
+L: p2-04-06
+T: Orwell, Why I Write
+Q: Which author admitted that where he lacked a political purpose he wrote lifeless books?
+a) Graham Greene
+b) George Orwell
+c) Charles Morgan
+d) Evelyn Waugh
+ANS: b
+EXP: The remark closes Orwell's essay "Why I Write" (1946), where he lists four motives for writing and puts political purpose among them. Greene and Waugh were Catholic novelists of the same generation, but the open link between politics and good prose is Orwell's signature.
+
+N: 4
+U: 8
+L: p2-08-08
+T: Trilling, modern literature
+Q: Which critic described modernism as concerned with the "disenchantment of our culture with culture itself"?
+a) Stephen Spender
+b) Malcolm Bradbury
+c) Lionel Trilling
+d) Joseph Frank
+ANS: c
+EXP: Trilling says this in "On the Modern Element in Modern Literature", later collected in *Beyond Culture*. The pun on "culture" is typical of him as a critic of society and the self. Joseph Frank is remembered for "spatial form", and Bradbury for co-editing the survey *Modernism*.
+
+N: 5
+U: 2
+L: p2-02-08
+T: Coleridge, Frost at Midnight
+Q: "Only that film, which fluttered on the grate, / Still flutters there, the sole unquiet thing." Which poem has these lines?
+a) "Tintern Abbey Revisited"
+b) "Michael"
+c) "Frost at Midnight"
+d) "This Lime-Tree Bower, My Prison"
+ANS: c
+EXP: Coleridge sits awake by a low fire beside his sleeping baby, and the film of soot on the grate is the only thing that moves. The fire places the poem indoors on a winter night. "This Lime-Tree Bower" is also a conversation poem by Coleridge, but it is set in a garden.
+
+N: 6
+U: 2
+L: p2-02-16
+T: Ottava rima
+Q: Which of these modern poems is written in ottava rima?
+a) "Among School Children"
+b) "In Praise of Limestone"
+c) "The Wild Swans at Coole"
+d) "The Shield of Achilles"
+ANS: a
+EXP: Ottava rima is an eight-line stanza rhyming abababcc, and Yeats uses it in "Among School Children", as he does in "Sailing to Byzantium". "The Wild Swans at Coole" is also by Yeats but has six-line stanzas. The other two are by Auden.
+
+N: 7
+U: 1
+L: p2-01-08
+T: Dryden, All for Love
+Q: Dryden's heroic tragedy *All for Love* takes its story from which play by Shakespeare?
+a) *Troilus and Cressida*
+b) *The Merchant of Venice*
+c) *Antony and Cleopatra*
+d) *Measure for Measure*
+ANS: c
+EXP: *All for Love, or The World Well Lost* (1677) retells the last day of Antony and Cleopatra in blank verse and keeps the unities of time and place. Dryden did rework *Troilus and Cressida* too, in 1679, but under its own title.
+
+N: 8
+U: 3
+L: p2-03-14
+T: Achebe, novels, chronology
+Q: Arrange these novels in the order in which they appeared.
+I. *No Longer at Ease*
+II. *Things Fall Apart*
+III. *A Man of the People*
+IV. *Arrow of God*
+a) III, IV, II, I
+b) IV, III, I, II
+c) II, I, IV, III
+d) I, II, III, IV
+ANS: c
+EXP: The dates are *Things Fall Apart* 1958, *No Longer at Ease* 1960, *Arrow of God* 1964 and *A Man of the People* 1966. Achebe's first novel must come first, and only option c starts with II.
+
+N: 9
+U: 4
+L: p2-04-02
+T: Pepys, Diary
+Q: During which years did Samuel Pepys keep his diary?
+a) 1660 to 1669
+b) 1649 to 1660
+c) 1662 to 1689
+d) 1660 to 1689
+ANS: a
+EXP: Pepys began on 1 January 1660, the year of the Restoration, and stopped in May 1669 because he feared for his eyesight. So the diary covers the Plague of 1665 and the Great Fire of 1666, but not the Revolution of 1688, which rules out c and d.
+
+N: 10
+U: 8
+L: p2-08-03
+T: Sidney, An Apology for Poetry
+Q: In the *Defence of Poetry*, what power does Sidney give to poetry?
+a) A magical power by which poetry plays tricks on the reader
+b) A divine power by which poetry carries a message from God to the reader
+c) A moral power by which poetry leads the reader to judge virtuous models
+d) A realistic power that cannot be made to look like mere illusion and trickery
+ANS: c
+EXP: For Sidney poetry teaches and delights, and it moves people to virtuous action by showing them ideal examples such as Cyrus or Aeneas. Option b is tempting because he mentions the Roman *vates*, or prophet, but he treats sacred poetry as a separate kind and defends the "right poets" on moral grounds.
+
+N: 11
+U: 2
+L: p2-02-06
+T: Pope, An Epistle to Dr Arbuthnot
+Q: Pope's *An Epistle to Dr. Arbuthnot* holds portraits of which contemporaries?
+a) Addison and Lord Hervey
+b) Dryden and Rochester
+c) Swift and Steele
+d) Smollett and Defoe
+ANS: a
+EXP: Addison is drawn as Atticus, who damns with faint praise, and Lord Hervey as Sporus, the "painted child of dirt". Dryden and Rochester were dead long before the poem came out in 1735, so they were not contemporaries in this sense.
+
+N: 12
+U: 3
+L: p2-03-11
+T: African American novelists
+Q: Match the authors with their works.
+| I. Alice Walker | 1. *Invisible Man* |
+| II. Ralph Ellison | 2. *The Color Purple* |
+| III. Richard Wright | 3. *Their Eyes Were Watching God* |
+| IV. Zora Neale Hurston | 4. *Native Son* |
+a) I-2, II-1, III-3, IV-4
+b) I-3, II-4, III-2, IV-1
+c) I-4, II-3, III-1, IV-2
+d) I-1, II-2, III-4, IV-3
+ANS: x
+EXP: UGC dropped this question and gave everyone the marks, because no option holds the right set. The correct pairs are Walker 2, Ellison 1, Wright 4 and Hurston 3. Learn them from here: *Their Eyes Were Watching God* (1937), *Native Son* (1940), *Invisible Man* (1952), *The Color Purple* (1982).
+
+N: 13
+U: 1
+L: p2-01-04
+T: Shakespeare, cross-dressing
+Q: Which of these plays by Shakespeare does not use cross-dressing as a device?
+a) *As You Like It*
+b) *Julius Caesar*
+c) *Cymbeline*
+d) *Two Gentlemen of Verona*
+ANS: b
+EXP: Rosalind becomes Ganymede in *As You Like It*, Imogen becomes Fidele in *Cymbeline*, and Julia dresses as the page Sebastian in *Two Gentlemen of Verona*. The device belongs to comedy and romance, so the Roman tragedy is the one to pick.
+
+N: 14
+U: 9
+L: p2-09-08
+T: Postcolonial theory, key works
+Q: Which of these works cannot be placed under postcolonial theory?
+a) *Nation and Narration*
+b) *Orientalism*
+c) *Discipline and Punish*
+d) *White Mythologies*
+ANS: c
+EXP: *Discipline and Punish* (1975) is Foucault's history of the prison and of modern discipline. The others are postcolonial: *Nation and Narration* was edited by Homi Bhabha, *Orientalism* is by Said and *White Mythologies* by Robert Young. Said borrows Foucault's idea of discourse, which is why the title can mislead.
+
+N: 15
+U: 4
+L: p2-04-02
+T: Locke, Essay Concerning Human Understanding
+Q: Locke's *Essay Concerning Human Understanding* is a classic statement of which philosophy?
+a) Aesthetic
+b) Empiricist
+c) Nationalist
+d) Realist
+ANS: b
+EXP: Locke argues that the mind has no innate ideas and is like white paper on which experience writes, which is the base of empiricism. In his account all ideas come from sensation or reflection. The rival school is rationalism, linked with Descartes.
+
+N: 16
+U: 9
+L: p2-09-03
+T: Foucault, power
+Q: Who said that power circulates in all directions, to and from all social levels, at all times?
+a) Edward Said
+b) Michel Foucault
+c) Jacques Derrida
+d) Roland Barthes
+ANS: b
+EXP: Foucault sees power as a net of relations that runs through the whole of society, not as something a king or class simply owns. Said applies this idea to the East in *Orientalism*, so look for the general statement about power itself to choose Foucault.
+
+N: 17
+U: 3
+L: p2-03-15
+T: Australian Aboriginal writers
+Q: Which of these is not an Australian Aboriginal writer?
+a) Kath Walker
+b) Peter Carey
+c) Robert Bropho
+d) Jack Davis
+ANS: b
+EXP: Carey, the author of *Oscar and Lucinda*, is a white Australian novelist who won the Booker Prize twice. Kath Walker, later known as Oodgeroo Noonuccal, was a poet, Jack Davis a playwright and poet, and Robert Bropho an activist and writer.
+
+N: 18
+U: 2
+L: p2-02-02
+T: Surrey, Tottel's Miscellany
+Q: The poems of Sir Thomas Wyatt and the Earl of Surrey came out together in *Tottel's Miscellany* in the Renaissance. What was the Earl of Surrey's name?
+a) Thomas Lodge
+b) Thomas Nashe
+c) Thomas Sackville
+d) Henry Howard
+ANS: d
+EXP: Henry Howard, Earl of Surrey, gave English its blank verse and the Shakespearean rhyme scheme for the sonnet. The printer Richard Tottel brought out the book in 1557, after both poets were dead. Sackville is the co-author of *Gorboduc*.
+
+N: 19
+U: 3
+L: p2-03-15
+T: Canadian novelists
+Q: Match the Canadian writers with their works.
+| I. Margaret Laurence | 1. *Surfacing* |
+| II. Margaret Atwood | 2. *The Stone Angel* |
+| III. Sinclair Ross | 3. *Medicine River* |
+| IV. Thomas King | 4. *As for Me and My House* |
+a) I-1, II-4, III-3, IV-2
+b) I-3, II-2, III-1, IV-4
+c) I-4, II-3, III-2, IV-1
+d) I-2, II-1, III-4, IV-3
+ANS: d
+EXP: Start with Atwood and *Surfacing* (1972), the best-known pair: II-1 appears only in option d. Laurence's *The Stone Angel* is the story of Hagar Shipley, Ross's novel is set on the prairie in the Depression, and King writes of First Nations life.
+
+N: 20
+U: 1
+L: p2-01-08
+T: Restoration comedy
+Q: The dramatic structure of Restoration comedy brings together features of which theatres?
+I. The Elizabethan theatre
+II. The neoclassical theatre of Italy and France
+III. The Irish theatre
+IV. The Greek theatre
+a) I and IV are correct.
+b) III and IV are correct.
+c) II and III are correct.
+d) I and II are correct.
+ANS: d
+EXP: Restoration writers kept the double plots and humours characters of the older English stage and added the wit and tighter design of French comedy, above all Molière, for a court that had learned French taste in exile. A separate Irish theatre became a force only around 1900, so every option with III goes.
+
+N: 21
+U: 2
+L: p2-02-13
+T: Whitman, Song of Myself
+Q: Which American poet wrote "I sound my barbaric yawp over the roofs of the world"?
+a) Robert Lowell
+b) Walt Whitman
+c) Wallace Stevens
+d) Langston Hughes
+ANS: b
+EXP: The line is from the last section, 52, of "Song of Myself" in *Leaves of Grass*. The long free line, the loud "I" and the whole world as the stage are Whitman's marks. Hughes answered him in "I, Too".
+
+N: 22
+U: 2
+L: p2-02-16
+T: Trope
+Q: What is the etymological meaning of the word "trope"?
+a) Gesture
+b) Turning
+c) Mirror
+d) Desire
+ANS: b
+EXP: It comes from the Greek *tropos*, a turn, because a trope turns a word away from its usual sense, as metaphor and irony do. A scheme, in contrast, changes the order or pattern of words and not their meaning.
+
+N: 23
+U: 8
+L: p2-08-05
+T: Coleridge, Biographia Literaria
+Q: Which English poet defined imagination as "a repetition in the finite mind of the eternal act of creation in the infinite I AM"?
+a) Blake
+b) Wordsworth
+c) Coleridge
+d) Shelley
+ANS: c
+EXP: This is the primary imagination in chapter 13 of *Biographia Literaria* (1817). The secondary imagination is its echo, which "dissolves, diffuses, dissipates, in order to recreate", while fancy only plays with fixities and definites. Blake also links imagination with God, but not in these philosophical terms.
+
+N: 24
+U: 3
+L: p2-03-03
+T: Dickens, The Old Curiosity Shop
+Q: Little Nell is a character in which novel by Dickens?
+a) *David Copperfield*
+b) *The Old Curiosity Shop*
+c) *Bleak House*
+d) *Great Expectations*
+ANS: b
+EXP: Nell Trent wanders the country with her gambling grandfather, chased by the dwarf Quilp, and her death made readers on both sides of the Atlantic weep. For contrast, *Bleak House* has Esther Summerson and *Great Expectations* has Estella.
+
+N: 25
+U: 8
+L: p2-08-08
+T: Critical schools and critics
+Q: Match the schools or concepts of criticism with the critics.
+| I. Formalism | 1. John Crowe Ransom |
+| II. New Critics | 2. The Jungians |
+| III. Psychological theory of the value of literature | 3. Viktor Shklovsky |
+| IV. Literary art as archetypal image | 4. I. A. Richards |
+a) I-3, II-1, III-4, IV-2
+b) I-2, II-4, III-1, IV-3
+c) I-4, II-1, III-2, IV-3
+d) I-3, II-2, III-1, IV-4
+ANS: a
+EXP: Archetypes come from Jung, so IV-2, and that alone leaves option a. Shklovsky gave Russian Formalism the idea of defamiliarisation, Ransom's book *The New Criticism* named the movement, and Richards argued in *Principles of Literary Criticism* that poetry has value because it balances our impulses.
+
+N: 26
+U: 4
+L: p2-04-03
+T: Swift, The Battle of the Books
+Q: Between which two groups did a "Battle of the Books" break out in the late seventeenth century?
+a) Cavaliers and Roundheads
+b) Abolitionists and enthusiasts for slavery
+c) Champions of ancient learning and of modern learning
+d) The Welsh and the Scots
+ANS: c
+EXP: Sir William Temple defended the ancients and William Wotton answered for the moderns. Swift, who was Temple's secretary, made the quarrel a mock-heroic fight between books in St James's Library, published in 1704 with *A Tale of a Tub*.
+
+N: 27
+U: 2
+L: p2-02-16
+T: Yeats, Two Songs from a Play
+Q: "Everything that man esteems / Endures a moment or a day. / Love's pleasure drives his love away..." The last line here is an example of
+a) allusion
+b) pleonasm
+c) paradox
+d) zeugma
+ANS: c
+EXP: It seems to contradict itself that the pleasure of love should drive love away, yet it is true to experience, and that is a paradox. Pleonasm is the use of needless extra words, and zeugma makes one verb govern two unlike objects. The lines are by Yeats.
+
+N: 28
+U: 3
+L: p2-03-08
+T: Post-war British novelists
+Q: Match the authors with their works.
+| I. Kingsley Amis | 1. *Saturday Night and Sunday Morning* |
+| II. Alan Sillitoe | 2. *The Golden Notebook* |
+| III. Doris Lessing | 3. *The Left Bank* |
+| IV. Jean Rhys | 4. *Lucky Jim* |
+a) I-3, II-4, III-1, IV-2
+b) I-4, II-1, III-2, IV-3
+c) I-2, II-3, III-1, IV-4
+d) I-1, II-2, III-3, IV-4
+ANS: b
+EXP: Amis and *Lucky Jim* (1954) is the sure pair, and I-4 stands only in option b. Sillitoe's book is a novel of Nottingham factory life, *The Golden Notebook* dates from 1962, and *The Left Bank* (1927) is the early story collection by Rhys.
+
+N: 29
+U: 3
+L: p2-03-05
+T: Hardy, The Mayor of Casterbridge
+Q: In which novel by Hardy does Abel Whittle appear?
+a) *Far from the Madding Crowd*
+b) *The Return of the Native*
+c) *A Pair of Blue Eyes*
+d) *The Mayor of Casterbridge*
+ANS: d
+EXP: Whittle is the workman whom Henchard shames for coming late to work, which starts the quarrel with Farfrae. He is also the one who follows the ruined Henchard and cares for him at the end, because Henchard had once been good to his mother.
+
+N: 30
+U: 2
+L: p2-02-07
+T: Blake, Milton
+Q: Who used the phrase "dark Satanic Mills", now taken as an image of the force at the centre of the Industrial Revolution?
+a) William Wordsworth
+b) William Blake
+c) Thomas Carlyle
+d) John Ruskin
+ANS: b
+EXP: It comes from the lyric "And did those feet in ancient time" in the preface to Blake's *Milton*, now sung as "Jerusalem". Carlyle and Ruskin attacked the machine age too, but in prose and later in the century.
+
+N: 31
+U: 2
+L: p2-02-08
+T: Coleridge, Kubla Khan
+Q: "Five miles meandering with a mazy motion / Through wood and dale the sacred river ran". Where does the river run to directly?
+a) A lifeless ocean
+b) The caverns measureless
+c) A fountain
+d) The waves
+ANS: a/b
+EXP: The next lines say that the river "reached the caverns measureless to man, / And sank in tumult to a lifeless ocean". The caverns come first and the ocean last, so UGC's revised key accepted both a and b. The fountain is where the river rises, not where it goes.
+
+N: 32
+U: 2
+L: p2-02-12
+T: Heaney, An Open Letter
+Q: Which twentieth-century Nobel Prize winner refused the label "British", though he wrote in English and not in his regional language?
+a) Douglas Dunn
+b) Seamus Heaney
+c) Geoffrey Hill
+d) Philip Larkin
+ANS: b
+EXP: When a Penguin anthology of British poetry included him, Heaney answered in verse in "An Open Letter" (1983) that his passport was green, that is, Irish. He won the Nobel Prize in 1995, and none of the other three did, so the prize alone gives the answer.
+
+N: 33
+U: 4
+L: p2-04-01
+T: Browne, Religio Medici
+Q: Which statement best describes Sir Thomas Browne's *Religio Medici*?
+a) It is a story of conversion or providential experiences.
+b) It emphasizes Browne's love of mystery and wonder.
+c) It is full of angst, melancholy and dread of death.
+d) It reports the facts of Browne's life.
+ANS: a/b
+EXP: UGC's revised key accepts both a and b. Browne, a doctor, sets out his faith calmly and says he loves to lose himself in a mystery, so b fits the book best. Option d is out because he says little about the events of his life, and the mood is curious and tolerant, not full of dread. Check: most accounts support only b, since the book is not a conversion story.
+
+N: 34
+U: 2
+L: p2-02-11
+T: T. S. Eliot, The Waste Land
+Q: Which character from T. S. Eliot's *The Waste Land* is wrongly named here?
+a) The typist
+b) Madame Sosostris
+c) The Merchant from Eugenides
+d) The young man carbuncular
+ANS: c
+EXP: Eliot's man is "Mr. Eugenides, the Smyrna merchant": Eugenides is his name and Smyrna his city. The typist and the young man carbuncular meet in "The Fire Sermon", and Madame Sosostris reads the cards in "The Burial of the Dead".
+
+N: 35
+U: 2
+L: p2-02-10
+T: Fin de siècle
+Q: Which phrase best describes the general feeling in the literature of the last decade of the Victorian age?
+a) Studied melancholy and aestheticism
+b) The triumph of science and morbidity
+c) Sincere earnestness and Protestant zeal
+d) Raucous celebration combined with paranoid interpretation
+ANS: a
+EXP: The 1890s were the decade of Wilde, Dowson, Lionel Johnson, Beardsley and *The Yellow Book*, with a pose of weariness and a cult of beauty. Earnestness and Protestant zeal describe the earlier Victorians against whom these writers reacted.
+
+N: 36
+U: 2
+L: p2-02-09
+T: Shelley, Alastor
+Q: Which poem by Shelley has the alternative title "The Spirit of Solitude"?
+a) "Mont Blanc"
+b) "Hymn to Intellectual Beauty"
+c) *Adonais*
+d) *Alastor*
+ANS: d
+EXP: *Alastor; or, The Spirit of Solitude* (1816) tells of a young poet who turns from real love to hunt a dream and dies alone. *Adonais* is the elegy for Keats, and the other two poems were written in the summer of 1816.
+
+N: 37
+U: 2
+L: p2-02-01
+T: Chaucer, The Canterbury Tales
+Q: Which story in *The Canterbury Tales* uses the tradition of the beast fable?
+a) The Knight's Tale
+b) The Monk's Tale
+c) The Nun's Priest's Tale
+d) The Miller's Tale
+ANS: c
+EXP: The Nun's Priest tells of the cock Chauntecleer, the hen Pertelote and the fox, in a mock-heroic style. By kind, the Knight's Tale is a romance, the Monk's a string of tragedies and the Miller's a fabliau.
+
+N: 38
+U: 3
+L: p2-03-07
+T: Lawrence, Sons and Lovers
+Q: What does Paul Morel do at the end of *Sons and Lovers*?
+a) He sets off in quest of life away from his mother
+b) He considers the option of suicide
+c) He joins his elder brother William in London
+d) He embraces a nihilism like Schopenhauer's
+ANS: a
+EXP: After Mrs Morel's death Paul feels drawn towards the darkness, but he will not give in, and he walks quickly towards the glowing town. William cannot be the answer because he died early in the novel.
+
+N: 39
+U: 2
+L: p2-02-16
+T: Enumeration
+Q: "I love her eyes, her hair, her nose, her cheeks, her lips." Which rhetorical device is this?
+a) Enumeration
+b) Antanagoge
+c) Parataxis
+d) Hypotaxis
+ANS: a
+EXP: Enumeration names the parts of a whole one by one, and here the whole is her beauty. Parataxis and hypotaxis are about joining clauses without or with subordination, and there is only one clause here. Antanagoge sets a good point beside a bad one to soften it.
+
+N: 40
+U: 1
+L: p2-01-07
+T: Jacobean plays and characters
+Q: Match the plays with the characters.
+| I. *Women Beware Women* | 1. Malevole |
+| II. *The Malcontent* | 2. Beatrice |
+| III. *The City Madam* | 3. Bianca |
+| IV. *The Changeling* | 4. Doll Tearsheet |
+a) I-3, II-1, III-4, IV-2
+b) I-2, II-1, III-2, IV-4
+c) I-1, II-2, III-3, IV-4
+d) I-4, II-3, III-2, IV-1
+ANS: a
+EXP: Bianca is in Middleton's *Women Beware Women*, Malevole is the disguised duke of Marston's *The Malcontent*, and Beatrice-Joanna is in *The Changeling* by Middleton and Rowley. These three pairs give option a. Check: Doll Tearsheet belongs to Shakespeare's *Henry IV, Part 2*, not to Massinger's *The City Madam*, so the question itself has a wrong pair.
+
+N: 41
+U: 4
+L: p2-04-01
+T: Bacon, Essays
+Q: In Bacon's hands the essay is
+a) an intimate, personal confession
+b) witty and boldly imagistic
+c) the aphoristic expression of accumulated public wisdom
+d) homely and vulgar
+ANS: c
+EXP: Bacon writes short, weighty sentences of advice for public life, such as "Reading maketh a full man". The intimate and personal essay in option a is the kind that Montaigne began and Lamb later made his own.
+
+N: 42
+U: 3
+L: p2-03-08
+T: Waugh, Sword of Honour
+Q: What is Evelyn Waugh's trilogy *Sword of Honour* about?
+a) The English at war
+b) The English aristocracy
+c) The Irish question
+d) Scottish nationalism
+ANS: a
+EXP: *Men at Arms*, *Officers and Gentlemen* and *Unconditional Surrender* follow the Catholic gentleman Guy Crouchback through the Second World War as his ideals fail. The aristocracy is closer to *Brideshead Revisited*.
+
+N: 43
+U: 3
+L: p2-03-03
+T: Disraeli, Sybil
+Q: Who coined the phrase "The Two Nations" for the gap between rich and poor in Britain?
+a) Charles Dickens
+b) Thomas Carlyle
+c) Benjamin Disraeli
+d) Friedrich Engels
+ANS: c
+EXP: Disraeli's novel *Sybil* (1845) has the subtitle *The Two Nations*, meaning the rich and the poor. Carlyle's famous phrase for the same problem is the "Condition of England" question, and Engels wrote *The Condition of the Working Class in England*.
+
+N: 44
+U: 2
+L: p2-02-05
+T: Milton, Paradise Lost
+Q: Milton introduces Satan and the fallen angels in Book I of *Paradise Lost*. Which two of these chief devils appear again in Book II?
+I. Moloch
+II. Chemos
+III. Belial
+IV. Thammuz
+a) I and IV
+b) I and III
+c) I and II
+d) II and III
+ANS: b
+EXP: In the council of Book II Moloch speaks for open war and Belial for peace and ease, before Mammon and Beelzebub take their turns. Chemos and Thammuz are only names in the roll call of false gods in Book I.
+
+N: 45
+U: 2
+L: p2-02-01
+T: Chaucer, General Prologue
+Q: Chaucer describes the Friar as a "noble pillar" of his order. What is he using?
+a) Irony
+b) Simile
+c) Understatement
+d) Personification
+ANS: a
+EXP: The Friar begs money, courts women and avoids the poor, so the praise means its opposite. "Pillar" is a metaphor, not a simile, because there is no "like" or "as". Praise that the facts undo is the chief method of the *General Prologue*.
+
+N: 46
+U: 1
+L: p2-01-10
+T: Osborne, Look Back in Anger
+Q: John Osborne's *Look Back in Anger* is an example of
+a) drawing-room comedy
+b) kitchen-sink drama
+c) absurd drama
+d) melodrama
+ANS: b
+EXP: The play opened at the Royal Court in 1956 and put a shabby Midlands attic flat and an ironing board on the stage, in place of the elegant drawing rooms of Coward and Rattigan. Jimmy Porter became the model of the Angry Young Man.
+
+N: 47
+U: 3
+L: p2-03-04
+T: Charlotte Brontë, Jane Eyre
+Q: Which character in *Jane Eyre* uses religion to justify cruelty?
+a) Blanche Ingram
+b) Mr. Brocklehurst
+c) St John Rivers
+d) Eliza Reed
+ANS: b
+EXP: Brocklehurst starves and shames the girls of Lowood school in the name of Christian humility, while his own family dresses in silk. St John Rivers is the tempting option: he is cold and uses duty to press Jane to marry him, but he is sincere and lives by the same hard rule.
+
+N: 48
+U: 2
+L: p2-02-08
+T: Coleridge, on slavery
+Q: Which Romantic poet defined a slave as "a person perverted into a thing"?
+a) Blake
+b) Coleridge
+c) Keats
+d) Shelley
+ANS: b
+EXP: The careful split between a person and a thing is Coleridge's philosophical way of speaking, shaped by Kant. He had also lectured against the slave trade in Bristol in 1795. Blake opposes slavery too, but through poems and images such as "The Little Black Boy".
+
+N: 49
+U: 2
+L: p2-02-04
+T: Suckling, Cavalier poets
+Q: To which group does John Suckling belong?
+a) Metaphysical poets
+b) Cavalier poets
+c) Neoclassical poets
+d) Religious poets
+ANS: b
+EXP: Suckling, Lovelace, Carew and Herrick are the chief Cavaliers, who supported Charles I and wrote light, graceful lyrics under the influence of Ben Jonson. Suckling's best-known song is "Why so pale and wan, fond lover?".
+
+N: 50
+U: 4
+L: p2-04-01
+T: More, Utopia
+Q: What is the name of the traveller who tells the story of Utopia in Sir Thomas More's book?
+a) Michael
+b) Raphael
+c) Henry
+d) Thomas
+ANS: b
+EXP: He is Raphael Hythloday, a sailor-philosopher whose surname means a teller of nonsense in Greek. Thomas is the tempting choice because More puts himself in the book as the listener "Morus", who doubts some of what he hears.

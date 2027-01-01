@@ -1,0 +1,706 @@
+# id: net-p1-2025-06-29-m
+# title: UGC NET Paper 1, 29 June 2025, morning
+# exam: UGC NET
+# cycle: June 2025
+# short: 29 Jun 2025 M
+# paper: 1
+# held: 29 June 2025, first shift
+# sort: 2025.06
+# key: Answer key published by Vision JRF (a coaching site, not NTA); the page does not say whether it follows NTA's final key
+# source: https://visionjrf.com/previous-year-papers/p1-2025-06-29-m
+# complete: no, 48 of 50; questions 23 and 24 left out because they are given only as pictures we could not read
+
+P: How a college divided its spending on a cultural event.
+|! Head | Share of the expenses |
+| Tent items | 20% |
+| Sound system | 15% |
+| Invitation | 10% |
+| Lighting | 20% |
+| Food | 25% |
+| Poster making | 10% |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: If the college paid Rs 41,200 for tent items, how much did it pay for food?
+a) Rs 32,960
+b) Rs 51,500
+c) Rs 41,200
+d) Rs 10,300
+ANS: b
+EXP: 20% = 41,200, so 5% = 10,300 and 25% = 51,500. Going through 5% is quicker than finding the total (2,06,000) first. Option d is that 5%, the extra amount and not the answer.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: If Rs 24,690 was paid for lighting, how much was paid in all for tent items and poster making?
+a) Rs 24,690
+b) Rs 12,345
+c) Rs 37,035
+d) Rs 49,380
+ANS: c
+EXP: Lighting is 20%; tent and posters are 20 + 10 = 30%, which is one and a half times as much: 24,690 x 1.5 = 37,035. The tent alone equals the lighting, so the answer must be more than 24,690.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: If the total spending was Rs 43,000, what is the difference between the head with the highest payment and the two heads with the lowest payments taken together?
+a) Rs 2,150
+b) Rs 4,650
+c) Rs 4,300
+d) Rs 8,600
+ANS: a
+EXP: Highest = food 25%; lowest two together = 10 + 10 = 20%; the difference is 5% of 43,000 = 2,150. Option d (20%) is the sum of the two lowest heads, not the difference.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: If tent items and lighting together cost Rs 24,690, what did food and the sound system cost together?
+a) Rs 12,345
+b) Rs 24,690
+c) Rs 37,035
+d) Rs 49,380
+ANS: b
+EXP: Tent + lighting = 20 + 20 = 40%, and food + sound = 25 + 15 = 40%. The shares are equal, so the amounts are equal and nothing needs to be calculated.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Percentages, table
+Q: If the event cost Rs 67,880 in all, what is the difference between the spending on food and on poster making?
+a) Rs 16,970
+b) Rs 6,788
+c) Rs 23,758
+d) Rs 10,182
+ANS: d
+EXP: The difference is 25 - 10 = 15% of 67,880 = 6,788 + 3,394 = 10,182. Options a and b are the two separate amounts (25% and 10%), put there for those who stop half way.
+
+P: end
+
+N: 6
+U: 2
+L: p1-02-08
+T: Research ethics, confidentiality
+Q: In which of these acts does a researcher NOT keep to research ethics?
+a) Changing interval-scale data into ordinal-scale data in order to use a non-parametric test
+b) Not disseminating the findings of the research
+c) Sharing the confidential information of the subjects with others
+d) Collecting data from secondary sources
+ANS: c
+EXP: Subjects give information on a promise of confidentiality, so passing it on breaks the basic duty towards them. Changing a scale and using secondary data are ordinary technical choices. Not publishing is a poor habit, but the clear ethical breach is c.
+
+N: 7
+U: 2
+L: p1-02-05
+T: Scales of measurement
+Q: Arrange these measurements from the lower to the higher level of the measurement scale.
+A. The height of students measured in centimetres
+B. Marks given to students after their English answer books are assessed
+C. Students told of their relative positions in a singing competition
+D. The number of students of different subjects counted in a college
+a) A, B, C, D
+b) D, C, B, A
+c) C, B, A, D
+d) A, D, C, B
+ANS: b
+EXP: Counting by subject is nominal, positions are ordinal, marks are treated as interval and height is ratio, since it has a true zero. Remember the order as NOIR: nominal, ordinal, interval, ratio.
+
+N: 8
+U: 2
+L: p1-02-03
+T: Hypothesis, sources
+Q: Which of these are sources for formulating a hypothesis?
+A. The sampling method used for the research
+B. Reports of earlier research
+C. Beliefs that prevail in the area of the chosen problem
+D. The researcher's earlier experience in the area of the problem
+E. The type of population
+a) B, C and D only
+b) B, C and E only
+c) A, C and E only
+d) C, D and E only
+ANS: a
+EXP: Hypotheses grow out of earlier studies, prevailing beliefs, theory and personal experience. The sampling method and the population are decided after the hypothesis, so they cannot be its sources, and only option a is free of both.
+
+N: 9
+U: 2
+L: p1-02-04
+T: Non-probability sampling
+Q: Which of these are non-probability methods of sampling?
+A. Systematic sampling
+B. Purposive sampling
+C. Quota sampling
+D. Stratified random sampling
+E. Snowball sampling
+a) B, C and E only
+b) A, B and E only
+c) A, B and C only
+d) A, B, C and E only
+ANS: a
+EXP: In purposive, quota and snowball sampling the chance of any unit being chosen is not known. Systematic sampling starts from a random point and then takes every kth unit, so it is counted as probability sampling; that removes b, c and d.
+
+N: 10
+U: 2
+L: p1-02-01
+T: Types of research
+Q: Match the research problems in List I with the types of research in List II.
+| List I (Problem) | List II (Type of research) |
+| A. Developing the theory of relativity | I. Action research |
+| B. Comparing the effect of two teaching methods on achievement in a science subject | II. Qualitative research |
+| C. Studying why employees lack commitment to their duties | III. Fundamental (basic) research |
+| D. Studying the educational thought in a social reformer's speech | IV. Applied research |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-I, C-III, D-II
+c) A-I, B-IV, C-II, D-III
+d) A-III, B-II, C-IV, D-I
+ANS: a
+EXP: A theory is fundamental research (A-III) and the study of thought in a speech is qualitative (D-II); only option a has both. Comparing teaching methods is applied, and a local problem of commitment at work is solved by action research.
+
+N: 11
+U: 10
+L: p1-10-05
+T: Constitution, Article 30
+Q: Which article of the Indian Constitution deals with the right of minorities to establish and administer educational institutions?
+a) Art. 28
+b) Art. 29
+c) Art. 30
+d) Art. 31A
+ANS: c
+EXP: Article 30(1) gives this right to all minorities, religious or linguistic. Article 29 protects the language, script and culture of any section of citizens, and Article 28 is about religious instruction in institutions; 29 and 30 are the pair to keep apart.
+
+N: 12
+U: 10
+L: p1-10-01
+T: Takshashila
+Q: Takshashila University is said to have been named after Taksha, the son of
+a) Buddhagupta Raja
+b) Kanda, the younger son of the Gandharvas
+c) Tathagata Gupta Raja
+d) Bharata, the younger brother of Rama of the *Ramayana*
+ANS: d
+EXP: By tradition Bharata founded the city and gave it to his son Taksha; the other son, Pushkala, got Pushkalavati. Buddhagupta and Tathagatagupta are Gupta kings linked with Nalanda, not with Takshashila.
+
+N: 13
+U: 10
+L: p1-10-04
+T: Universities, years
+Q: Arrange these institutions in the order of their establishment.
+A. Banaras Hindu University
+B. Jawaharlal Nehru University
+C. Indian Institute of Science, Bangalore
+D. University of Delhi
+a) B, C, D, A
+b) C, A, D, B
+c) C, B, A, D
+d) D, A, B, C
+ANS: b
+EXP: IISc 1909, BHU 1916, Delhi 1922, JNU 1969. JNU is the only one founded after Independence, so B must come last, and only option b ends with it.
+
+N: 14
+U: 10
+L: p1-10-01
+T: Post-Vedic education
+Q: Which statements about post-Vedic education are correct?
+A. It was meant not only for education but for life.
+B. Self-study was emphasised.
+C. The Upanishads are known as "Para-Vidya".
+D. A student who had studied three Vedas was called "Vaidya".
+E. The Upanishads are considered superior to all kinds of material knowledge.
+a) A, B, C, D only
+b) A, C, D, E only
+c) B, C, D, E only
+d) A, B, C, E only
+ANS: d
+EXP: Para vidya is the higher knowledge of the self, which the Upanishads teach, and it ranks above worldly (apara) knowledge; svadhyaya, self-study, was a daily duty. D is wrong: one who knew three Vedas was a Trivedi, and a vaidya is a physician.
+
+N: 15
+U: 10
+L: p1-10-05
+T: Eighth Schedule, languages
+Q: Match the languages in List I with the years of their inclusion in the Eighth Schedule in List II.
+| List I (Language) | List II (Year) |
+| A. Bodo | I. 1950 |
+| B. Punjabi | II. 1967 |
+| C. Sindhi | III. 1992 |
+| D. Nepali | IV. 2003 |
+a) A-III, B-II, C-IV, D-I
+b) A-II, B-III, C-IV, D-I
+c) A-IV, B-I, C-II, D-III
+d) A-IV, B-III, C-I, D-II
+ANS: c
+EXP: Punjabi was among the original 14 languages of 1950. Sindhi was added in 1967 (21st Amendment), Nepali with Konkani and Manipuri in 1992 (71st), and Bodo with Dogri, Maithili and Santhali by the 92nd Amendment of 2003.
+
+N: 16
+U: 4
+L: p1-04-03
+T: Barriers to communication
+Q: Which of these is NOT a barrier to communication?
+a) Organizational
+b) Personal
+c) Cultural
+d) Linguistic
+ANS: b
+EXP: The setter takes organisational, cultural and linguistic as the named types of barrier and leaves "personal" out. Organisational barriers come from rules and hierarchy, cultural ones from different customs, linguistic ones from words. Check: many textbooks also list personal barriers, such as attitudes and lack of trust, so the question is a weak one.
+
+N: 17
+U: 4
+L: p1-04-05
+T: Social networking sites
+Q: Which of these is NOT a social networking site?
+a) YouTube
+b) Facebook
+c) Twitter
+d) Khan Academy
+ANS: d
+EXP: Khan Academy is a non-profit site of free lessons and exercises; people go there to study, not to build a network. YouTube also hosts lessons, but its channels, comments and sharing make it a social media site.
+
+N: 18
+U: 4
+L: p1-04-05
+T: Music players, order
+Q: Arrange these music media in the order of their evolution, from past to present.
+A. Audio cassette
+B. CD
+C. Radio
+D. Gramophone
+E. DVD
+a) C, A, B, E, D
+b) D, C, A, B, E
+c) A, B, E, D, C
+d) D, E, B, C, A
+ANS: b
+EXP: The gramophone dates from the 1880s, radio broadcasting from about 1920, the compact cassette from the 1960s, the CD from 1982 and the DVD from the mid-1990s. The DVD cannot come before the CD, which rules out option d.
+
+N: 19
+U: 4
+L: p1-04-01
+T: Effective communication
+Q: Which strategies lead to effective communication?
+A. Making the message clearer
+B. Choosing a suitable channel (technology)
+C. Using a proper environment that helps communication
+D. Creating anxiety and fear to help communication
+E. Giving an overload of information
+a) A, C, D only
+b) A, B, C only
+c) B, C, D only
+d) C, D, E only
+ANS: b
+EXP: Clarity, a suitable channel and a good setting reduce noise. Fear and overload are themselves barriers, the first psychological and the second a matter of quantity, so any option with D or E is out.
+
+N: 20
+U: 4
+L: p1-04-05
+T: Print media, types
+Q: Match the publications in List I with the types of media in List II.
+| List I (Publication) | List II (Type) |
+| A. Filmfare | I. Newspaper |
+| B. Dainik Jagran | II. Book |
+| C. The God of Small Things | III. Magazine |
+| D. Chacha Chaudhary | IV. Comics |
+a) A-I, B-II, C-III, D-IV
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-II, C-IV, D-I
+d) A-IV, B-I, C-II, D-III
+ANS: b
+EXP: *Filmfare* is a film magazine, *Dainik Jagran* a Hindi daily, *The God of Small Things* Arundhati Roy's novel of 1997 and *Chacha Chaudhary* a comic by Pran. The novel (C-II) and the comic (D-IV) together leave only option b.
+
+N: 21
+U: 5
+L: p1-05-02
+T: Letter series
+Q: Find the next term in the series BYD, EVJ, HSP, KPV, ?
+a) NMB
+b) NMX
+c) MNB
+d) MBN
+ANS: a
+EXP: First letters go +3: B, E, H, K, N. Second letters go -3: Y, V, S, P, M. Third letters go +6: D, J, P, V, and then past Z to B. So NMB; option b is for those who do not carry the count round from Z to A.
+
+N: 22
+U: 5
+L: p1-05-04
+T: Mixtures, alligation
+Q: Two identical containers P and Q hold milk and water in the ratios 1:1 and 3:1. In what ratio should mixtures be taken from P and Q so that milk and water come to be in the ratio 5:4?
+a) 5:2
+b) 7:2
+c) 2:7
+d) 2:5
+ANS: b
+EXP: Milk share: P = 1/2, Q = 3/4, wanted = 5/9. P:Q = (3/4 - 5/9):(5/9 - 1/2) = 7/36:2/36 = 7:2. The wanted share 5/9 is close to P's 1/2, so more must come from P, which rules out c and d at a glance.
+
+N: 25
+U: 5
+L: p1-05-05
+T: Percentages
+Q: Match the statements in List I with the answers in List II.
+| List I | List II |
+| A. 1 minute 12 seconds is what percent of half an hour? | I. 19 |
+| B. 30% of 30 apples are bad. How many apples are good? | II. 4 |
+| C. A population grows from 25 million to 30 million. What is the percentage increase? | III. 21 |
+| D. What is 1.14 as a percentage of 6.0? | IV. 20 |
+a) A-II, B-III, C-I, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: A: 72/1800 = 4%. B: 70% of 30 = 21. C: 5/25 = 20%. D: 1.14/6 = 19%. Options a and b differ only in C and D, so do C first, since 5 out of 25 is the easiest of the four.
+
+N: 26
+U: 6
+L: p1-06-01
+T: Analogy
+Q: Which of these is an analogous statement?
+a) God is great
+b) Man is like God
+c) Gandhiji is the father of the nation
+d) Man is mortal
+ANS: b
+EXP: An analogy states a likeness between two things, and "like" is its signal word. Options a and d simply give a quality to the subject. Option c is a metaphorical title, but it compares nothing openly.
+
+N: 27
+U: 6
+L: p1-06-03
+T: Conversion
+Q: Which statement is the converse of "Some R are F"?
+a) Some F are not R
+b) Some R are not F
+c) No F is R
+d) Some F are R
+ANS: d
+EXP: To convert, change the places of subject and predicate and keep the quality. An I statement converts simply, so "Some R are F" becomes "Some F are R" with the same truth value. Option b keeps the order and changes the quality, so it is not a conversion at all.
+
+N: 28
+U: 6
+L: p1-06-04
+T: Syllogism, steps
+Q: Arrange the steps in building a categorical syllogism.
+A. Identify the minor premise
+B. Identify the major premise
+C. Determine the conclusion
+D. Check the mood and figure
+a) A, B, D, C
+b) B, A, D, C
+c) D, A, B, C
+d) A, C, D, B
+ANS: b
+EXP: In standard form the major premise is written first and the minor premise second. Mood and figure can be checked once the premises are placed, and the conclusion then follows. Option a has the two premises the wrong way round.
+
+N: 29
+U: 6
+L: p1-06-01
+T: Strong and weak arguments
+Q: Should India go in for e-governance in all possible sectors? Which arguments are strong?
+A. Yes, it brings accuracy and efficiency.
+B. No, it costs a lot of money that should not be wasted.
+C. Yes, developing countries are computerising every field, so India cannot lag behind.
+D. No, it would be unjust to the large human resources now in use.
+a) A only
+b) A and B only
+c) A and C only
+d) D only
+ANS: a
+EXP: A strong argument gives a direct and important reason; accuracy and efficiency are exactly that. B assumes that the money is wasted, C only says "others do it", and D speaks of injustice without showing any.
+
+N: 30
+U: 6
+L: p1-06-09
+T: Anumana, kinds
+Q: Match the types of reasoning in List I with the Sanskrit terms in List II.
+| List I (Reasoning) | List II (Term) |
+| A. Based on resemblance to past observations | I. Sheshavat |
+| B. Reasoning by elimination | II. Purvavat |
+| C. Supported by objects of the senses | III. Pratijna |
+| D. Keeps the discussion within limits and on the point in debate | IV. Samanyatodrishta |
+a) A-I, B-IV, C-II, D-III
+b) A-II, B-III, C-IV, D-I
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-IV, C-II, D-I
+ANS: c
+EXP: Shesha means the remainder, so sheshavat is reasoning by elimination: B-I, which appears only in option c. Pratijna is the statement to be proved, so it fixes the point in debate (D-III). You need not decide between the looser descriptions A and C.
+
+N: 31
+U: 1
+L: p1-01-03
+T: Scaffolding
+Q: Teaching in which the teacher puts questions to students while they attempt a task is known as
+a) Co-operative teaching
+b) Peer tutoring
+c) Scaffolding
+d) Directed teaching
+ANS: c
+EXP: Scaffolding is temporary support, such as prompts and questions, given while the learner works and removed as skill grows. It was named by Wood, Bruner and Ross and is tied to Vygotsky's zone of proximal development. In peer tutoring the help comes from another student.
+
+N: 32
+U: 1
+L: p1-01-01
+T: Levels of teaching
+Q: Which is the right instructional technology for the understanding level of teaching?
+a) Branching
+b) Linear
+c) Programmed instruction
+d) Self instruction
+ANS: a
+EXP: In a branching programme (Crowder) a wrong answer leads to an explanation of the mistake, so it builds understanding. A linear programme (Skinner) moves in small fixed steps with right answers reinforced, which suits the memory level. Option c is the family that both belong to.
+
+N: 33
+U: 1
+L: p1-01-01
+T: Glaser, teaching model
+Q: Arrange the components of the teaching process from first to last.
+A. Performance assessment
+B. Instructional goal
+C. Entering behaviour
+D. Instructional procedure
+a) A, C, D, B
+b) C, A, D, B
+c) B, C, D, A
+d) B, C, A, D
+ANS: c
+EXP: This is Glaser's basic teaching model: fix the goal, find out what learners already know, teach, then assess. Assessment of performance has to follow the teaching, so D comes before A and option d is out.
+
+N: 34
+U: 1
+L: p1-01-03
+T: Philosophies of education, the teacher
+Q: Which combinations are right?
+A. The teacher's personality is very important: Idealism
+B. The teacher's personality is of limited importance: Pragmatism
+C. The teacher's personality is very important: Pragmatism
+D. The teacher's personality is not of limited importance: Naturalism
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and C only
+ANS: a
+EXP: Idealism places the teacher at the centre as a model of ideals. Pragmatism makes the teacher a guide who arranges experience for the learner, so B is right and C, its opposite, is wrong. In naturalism the teacher stays in the background, so D is wrong too.
+
+N: 35
+U: 1
+L: p1-01-04
+T: MOOC, four quadrants
+Q: Match the concepts in List I with their associations in List II.
+| List I (Concept) | List II (Association) |
+| A. An example of multisensory learning | I. MOOC |
+| B. Four quadrants of learning | II. PSPP |
+| C. Academic Bank of Credits | III. YouTube |
+| D. A software package for statistical analysis | IV. NEP 2020 |
+a) A-III, B-IV, C-II, D-I
+b) A-II, B-I, C-IV, D-III
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: PSPP is free software like SPSS, so D-II, which only option c has. The four quadrants of a SWAYAM course are the video tutorial, e-content, self-assessment and the discussion forum, and the Academic Bank of Credits comes from NEP 2020.
+
+N: 36
+U: 8
+L: p1-08-03
+T: URL
+Q: A standard form of address that refers to a resource on the internet is the
+a) HTTP
+b) ISP
+c) FTP
+d) URL
+ANS: d
+EXP: A URL (Uniform Resource Locator) gives the protocol, the domain and the path of a page. HTTP and FTP are protocols, which form only the first part of a URL, and an ISP is the company that gives you the connection.
+
+N: 37
+U: 8
+L: p1-08-03
+T: ICT acronyms, VPN
+Q: VPN stands for
+a) Vast Public Networks
+b) Virtual Public Networks
+c) Vast Private Networks
+d) Virtual Private Networks
+ANS: d
+EXP: A VPN makes an encrypted tunnel through the public internet, so the user is joined to a private network virtually, without a separate cable. The network it gives is private; "public" describes only the internet that it runs over.
+
+N: 38
+U: 8
+L: p1-08-01
+T: ICT acronyms
+Q: Which of these statements are WRONG?
+A. JPEG stands for Joint Photographic Exchange General.
+B. FTP stands for File Transfer Protocol.
+C. GUI stands for General User Interface.
+D. FAT stands for File Allocation Table.
+a) A and B only
+b) A and C only
+c) B and C only
+d) C and D only
+ANS: b
+EXP: JPEG is the Joint Photographic Experts Group and GUI is Graphical User Interface. B and D are right as they stand, so they cannot be in the answer to a question that asks for the wrong ones.
+
+N: 39
+U: 8
+L: p1-08-01
+T: Computer basics, units
+Q: Which of these statements are WRONG?
+A. "Bit" is a unit of storage.
+B. "Micron" is a unit of weight.
+C. "F1-3" is a function key on a computer keyboard.
+D. Pixel is related to the resolution of a camera.
+a) A and B only
+b) B and C only
+c) C and D only
+d) B and D only
+ANS: b
+EXP: A micron is a unit of length, one millionth of a metre, so B is wrong. A bit is the smallest unit of data and pixels do measure resolution, so A and D are right, which leaves C. The keys are marked F1, F2, F3 up to F12; no key carries the name "F1-3".
+
+N: 40
+U: 8
+L: p1-08-04
+T: Software, types
+Q: Match the items in List I with the categories in List II.
+| List I (Item) | List II (Category) |
+| A. Yahoo | I. Web browser |
+| B. Firefox | II. AI-based paraphrasing tool |
+| C. Solitaire | III. Search engine |
+| D. Quillbot | IV. Game |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: Firefox is a browser and Solitaire a card game; B-I and C-IV occur together only in option b. Yahoo is known here for its search engine, and QuillBot rewrites sentences with the help of AI.
+
+N: 41
+U: 9
+L: p1-09-03
+T: Eutrophication
+Q: What is eutrophication?
+a) A low pH of water caused by toxic material
+b) Increased plant growth in water, followed by a loss of oxygen
+c) A temperature above the normal range caused by organic pollution
+d) A rise in the toxicity of water caused by chemicals
+ANS: b
+EXP: Nitrates and phosphates from fertilisers and sewage feed algae; when the algae die, bacteria use up the dissolved oxygen to decompose them and fish suffocate. The word comes from the Greek for "well nourished", so think of too much food, not of poison.
+
+N: 42
+U: 9
+L: p1-09-02
+T: Atmosphere, layers
+Q: Which of these is the outermost layer of the atmosphere?
+a) Stratosphere
+b) Mesosphere
+c) Troposphere
+d) Thermosphere
+ANS: d
+EXP: Going up: troposphere, stratosphere, mesosphere, thermosphere, and then the exosphere. The exosphere is not among the options, so the thermosphere is the outermost of the four given.
+
+N: 43
+U: 9
+L: p1-09-01
+T: Millennium Development Goals
+Q: Arrange these Millennium Development Goals in increasing order of goal number.
+A. Reduce child mortality
+B. Ensure environmental sustainability
+C. Promote gender equality and empower women
+D. Improve maternal health
+E. Achieve universal primary education
+a) E, B, D, A, C
+b) E, C, A, D, B
+c) A, B, C, D, E
+d) B, C, D, E, A
+ANS: b
+EXP: The numbers are education 2, gender 3, child mortality 4, maternal health 5 and environment 7 (1 is poverty and hunger, 6 is HIV/AIDS and malaria, 8 is global partnership). A memory line: eat, learn, be equal, save the child, save the mother.
+
+N: 44
+U: 9
+L: p1-09-01
+T: Environmental ethics
+Q: The major philosophical approaches to environmental ethics are
+A. Anthropocentrism
+B. Egocentrism
+C. Biocentrism
+D. Ecocentrism
+a) A, B and D only
+b) A, B, C and D
+c) A, C and D only
+d) A, B and C only
+ANS: c
+EXP: The standard three ask who matters: human beings (anthropocentrism), all living things (biocentrism) or whole ecosystems (ecocentrism). Egocentrism is concern for oneself; it looks like ecocentrism on the page, and that is the trap.
+
+N: 45
+U: 9
+L: p1-09-07
+T: Environment, people
+Q: Match the persons in List I with the fields or contributions in List II.
+| List I (Person) | List II (Field or contribution) |
+| A. Salim Ali | I. Agricultural science |
+| B. Charles Darwin | II. Ornithology |
+| C. M. S. Swaminathan | III. Chipko movement |
+| D. Sunderlal Bahuguna | IV. Origin of Species |
+a) A-II, B-IV, C-I, D-III
+b) A-II, B-I, C-III, D-IV
+c) A-II, B-III, C-IV, D-I
+d) A-IV, B-II, C-I, D-III
+ANS: a
+EXP: Salim Ali is the birdman of India, Darwin wrote *On the Origin of Species* (1859), Swaminathan led the Green Revolution in India and Bahuguna was a leader of Chipko. Darwin's book (B-IV) is enough, since only option a has it.
+
+P: (Passage summarised in our own words.) The writer criticises India's civil servants. In their memoirs retired officers often praise themselves and blame politicians and corrupt colleagues for every failure. This self-satisfaction grows during service, because the rules reward those who protect themselves and not those who serve the public. The cure must be quick and drastic: the over-protection of officers should end. At present it is almost impossible to remove erring officers; they can only be transferred. Disciplinary rules are so complicated that they often escape punishment, and they draw full salary while the case goes on, which amounts to a paid holiday. Those who take an interest in work face action, while those who do nothing are left alone. Keeping the job should therefore depend on performing in it.
+
+N: 46
+U: 3
+L: p1-03-02
+T: Passage: civil service reform
+Q: The existing system of administration seems to encourage civil servants
+a) to become self-styled heroes and dictate to others
+b) to project their performance, which is really superficial
+c) to become self-centred and stay concerned with their personal gains
+d) to fight back against corrupt politicians
+ANS: c
+EXP: The passage says that the rules reward self-protection over public service, and that is being self-centred. Option b comes from the part about memoirs, but that is what officers do after retirement, not what the system encourages.
+
+N: 47
+U: 3
+L: p1-03-02
+T: Passage: civil service reform
+Q: According to the passage, what must the government stop in order to correct the attitude of civil servants?
+a) Over-protection
+b) The use of public transport for personal purposes
+c) The grant of various kinds of extra leave
+d) Medical facilities
+ANS: a
+EXP: The writer's first remedy is to end the over-protection of officers. Option c plays on "paid holiday", but in the passage that phrase means full salary during an inquiry, not leave.
+
+N: 48
+U: 3
+L: p1-03-02
+T: Passage: civil service reform
+Q: To adopt a result-oriented approach, the government must link job performance with
+a) job satisfaction
+b) out-of-the-way promotion
+c) job retention
+d) job appraisal
+ANS: c
+EXP: The closing proposal is that keeping the job should depend on performing in it. Appraisal sounds sensible, but the passage never mentions it; its complaint is that non-performers cannot be removed.
+
+N: 49
+U: 3
+L: p1-03-02
+T: Passage: civil service reform
+Q: The expression "deliver the goods" means
+a) to show good performance
+b) to accept illegal favours
+c) to help someone drop articles at the right place
+d) to please one's superiors
+ANS: a
+EXP: As an idiom, to deliver the goods is to do what was promised or expected, that is, to perform well. Option c takes the words literally, which is the usual trap in questions on idioms.
+
+N: 50
+U: 3
+L: p1-03-02
+T: Passage: civil service reform
+Q: The author's phrase "a paid holiday" supports the argument that
+a) the erring officer gets full emoluments in spite of disciplinary proceedings
+b) extra emoluments are given to honour the effective officer
+c) officers are given money to celebrate their vacations
+d) money is given in advance
+ANS: a
+EXP: The phrase is ironic: the officer under inquiry does no work and still draws full pay. Options c and d read "paid holiday" literally and miss the criticism.

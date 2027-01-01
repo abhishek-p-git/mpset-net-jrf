@@ -1,0 +1,157 @@
+# id: pr-p1-02-05
+# title: Practice: Collecting data: tools, scales, reliability
+# paper: 1
+# lesson: p1-02-05
+
+N: 1
+U: 2
+T: Likert scale, scoring
+Q: An attitude scale has 15 items, each answered on a five-point Likert scale scored from 1 to 5. What are the lowest and the highest possible total scores?
+a) 0 and 75
+b) 5 and 75
+c) 1 and 5
+d) 15 and 75
+ANS: d
+EXP: The marks of all the items are added. Every item gives at least 1, so the lowest total is 15 x 1 = 15, and the highest is 15 x 5 = 75. Option a would need a score of 0 for an item, which this scale does not allow.
+
+N: 2
+U: 2
+T: Nominal scale
+Q: Which of these is measured on a nominal scale?
+a) Position in a race
+b) PIN code of a post office
+c) Temperature in degrees Celsius
+d) Monthly income
+ANS: b
+EXP: A PIN code is a label. A higher code is not "more" of anything, and an average of PIN codes has no meaning. Position in a race has an order, so it is ordinal; Celsius is interval and income is ratio.
+
+N: 3
+U: 2
+T: Attitude scales
+Q: Match the scale in List I with its feature in List II.
+|! List I | List II |
+| A. Thurstone scale | I. Accepting a strong statement implies accepting the milder ones |
+| B. Guttman scale | II. Judges give each statement a scale value beforehand |
+| C. Semantic differential | III. Asks how close a contact with a group one would accept |
+| D. Bogardus scale | IV. A concept is rated between pairs of opposite adjectives |
+a) A-II, B-I, C-IV, D-III
+b) A-I, B-II, C-IV, D-III
+c) A-II, B-III, C-IV, D-I
+d) A-II, B-I, C-III, D-IV
+ANS: a
+EXP: The panel of judges belongs to Thurstone alone (A-II), which removes b. Opposite adjectives mean semantic differential (C-IV), which removes d. Guttman's scale is cumulative (B-I), so a is right; Bogardus measures social distance.
+
+N: 4
+U: 2
+T: Interval and ratio scales
+Q: It is wrong to say that 40 degrees Celsius is twice as hot as 20 degrees Celsius because
+a) the gaps between degrees are not equal
+b) temperature cannot be put in order
+c) the Celsius scale has no true zero
+d) temperature is a discrete variable
+ANS: c
+EXP: "Twice as much" makes sense only when zero means none at all, as with weight or money. Zero degrees Celsius is the freezing point of water, not the absence of heat. The gaps are equal, so a is false; equal gaps without a true zero make an interval scale.
+
+N: 5
+U: 2
+T: Faulty questions
+Q: "Are you satisfied with the fees and the teaching of your college?" What is the main fault of this question?
+a) It is leading
+b) It is double-barrelled
+c) It is open-ended
+d) It asks for secondary data
+ANS: b
+EXP: It asks two things at once, so somebody who likes the teaching but not the fees cannot answer. A leading question would push towards one answer, such as "Don't you think that the fees are too high?" It can be answered with yes or no, so it is not open-ended.
+
+N: 6
+U: 2
+T: Kinds of reliability
+Q: Match the kind of reliability in List I with the procedure in List II.
+|! List I | List II |
+| A. Test-retest | I. Scores on odd items are compared with scores on even items |
+| B. Split-half | II. Two examiners mark the same answer scripts |
+| C. Parallel forms | III. The same test is given to the same people after a gap |
+| D. Inter-rater | IV. Two equivalent versions of a test are given |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-I, C-III, D-II
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Retest means the same test again (A-III), which removes b and c. Halves are made from odd and even items (B-I), which removes a. Parallel forms are two versions, and raters are examiners.
+
+N: 7
+U: 2
+T: Predictive validity
+Q: A university compares the marks of its entrance test with the marks that the same students get at the end of the first year. Which kind of validity is being checked?
+a) Predictive validity
+b) Content validity
+c) Concurrent validity
+d) Face validity
+ANS: a
+EXP: The test is judged by how well it foretells a later result. Concurrent validity would compare it with another measure taken at about the same time, which makes c the near miss. Content validity asks whether the test covers the syllabus.
+
+N: 8
+U: 2
+T: Reliability and validity
+Q: Read the two statements.
+Statement I: A test can be reliable without being valid.
+Statement II: A test can be valid without being reliable.
+a) Both Statement I and Statement II are true
+b) Statement I is false but Statement II is true
+c) Statement I is true but Statement II is false
+d) Both Statement I and Statement II are false
+ANS: c
+EXP: A weighing machine that always shows 5 kg too much is consistent but wrong, so I is true. If scores jump about without reason, they cannot be measuring the right thing, so II is false. Reliability is necessary for validity but not sufficient.
+
+N: 9
+U: 2
+T: Split-half reliability, sum
+Q: The two halves of a test correlate at 0.80. By the Spearman-Brown formula, the reliability of the whole test is about
+a) 0.64
+b) 0.40
+c) 0.80
+d) 0.89
+ANS: d
+EXP: 2 x 0.80 / (1 + 0.80) = 1.60 / 1.80 = 0.89. The whole test is twice as long as each half, so its reliability must be higher than 0.80. That alone rules out a, b and c.
+
+N: 10
+U: 2
+T: Making a questionnaire, order
+Q: Arrange these steps in making a questionnaire.
+A. Writing the questions
+B. Trying them out on a small group
+C. Deciding what information is needed
+D. Printing the final form
+E. Changing or dropping weak questions
+a) C, A, E, B, D
+b) C, A, B, E, D
+c) A, C, B, E, D
+d) C, B, A, E, D
+ANS: b
+EXP: First decide what you must know (C), then write (A), try out (B), improve (E) and print (D). Option a improves before the try-out, but it is the try-out that shows which questions are weak.
+
+N: 11
+U: 2
+T: Schedule
+Q: In a survey of farm workers who cannot read, trained investigators ask the questions and write down the answers on a printed form. The form is best called
+a) a schedule
+b) a questionnaire
+c) a sociogram
+d) a checklist for observation
+ANS: a
+EXP: A form that the investigator fills in is a schedule; a questionnaire is filled in by the respondent. The printed questions may be the same, so ask who holds the pen. A sociogram is a drawing of choices inside a group.
+
+N: 12
+U: 2
+T: Secondary data, checks
+Q: Before using secondary data, which of these should a researcher check?
+A. Whether the data are reliable
+B. Whether they suit the purpose of the present study
+C. Whether they are adequate in scope
+D. Whether the present researcher collected them in person
+a) A and B only
+b) A, C and D only
+c) A, B and C only
+d) A, B, C and D
+ANS: c
+EXP: Reliability, suitability and adequacy are the three checks. D cannot be one of them, because data that you collected in person are primary. So b and d go, and a is incomplete without adequacy.

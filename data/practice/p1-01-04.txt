@@ -1,0 +1,156 @@
+# id: pr-p1-01-04
+# title: Practice: Methods of teaching, offline and online
+# paper: 1
+# lesson: p1-01-04
+
+N: 1
+U: 1
+T: Flipped classroom
+Q: Which plan for a class on the sonnet is a flipped classroom?
+a) The teacher shows a video on the sonnet in class and sets questions as homework.
+b) Students watch a video on the sonnet at home and scan sonnets in groups in class.
+c) The teacher lectures on the sonnet through a live video call.
+d) Students attend class on three days and study from printed notes on two.
+ANS: b
+EXP: In a flipped class the first explanation moves home and the practice moves into the room, where the teacher can help. Option a uses a video too, but keeps the usual order of lesson in class and work at home. The video does not make the flip, the order does.
+
+N: 2
+U: 1
+T: Group methods
+Q: Match List I (form) with List II (what happens).
+|! List I | List II |
+| A. Symposium | I. A few experts talk with one another before an audience |
+| B. Panel | II. One student meets a teacher for personal guidance and remedy |
+| C. Workshop | III. Speakers give separate talks on different sides of one theme |
+| D. Tutorial | IV. Participants produce material or practise a skill |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-III, D-II
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Workshop goes with work (IV) and tutorial with a tutor's personal help (II); both are easy and leave a and d. The close pair is symposium and panel: separate talks belong to the symposium, conversation among experts to the panel. Option a swaps them.
+
+N: 3
+U: 1
+T: Learner-centred methods
+Q: Which of these would a strict observer class as learner-centred?
+A. Two professors explain one chapter in turn to a class of 200.
+B. Groups collect folk tales from their villages and edit a small book.
+C. A teacher reads notes aloud with the help of a smart board.
+D. Pupils prepare one part of a topic each and teach it to their home group.
+a) B and D only
+b) A and B only
+c) C and D only
+d) A, B and D only
+ANS: a
+EXP: In B (a project) and D (a jigsaw) the pupils themselves find, make and explain. A is team teaching and C is a lecture with equipment; in both the teachers could go on without the class doing anything. New tools or more teachers do not shift the centre.
+
+N: 4
+U: 1
+T: Flipped class, order of work
+Q: A teacher plans a flipped lesson on reported speech. Arrange the activities in the order that suits this plan.
+A. In class, pairs turn a short dialogue into reported speech while the teacher goes round and helps
+B. Each pupil watches a ten-minute video on the rules at home
+C. The teacher spends the last minutes on errors seen in most pairs
+D. Class opens with a two-minute quiz on the video
+a) A, B, D, C
+b) D, B, A, C
+c) B, D, A, C
+d) B, A, C, D
+ANS: c
+EXP: The first contact with the rules is at home (B). The short quiz shows who has understood it (D), then comes practice with help (A), and the common errors are taken up last, when they have been seen (C). Option a begins with the practice, as if the rules had already been learnt.
+
+N: 5
+U: 1
+T: SWAYAM, four quadrants
+Q: Which of these is NOT one of the four quadrants of a SWAYAM course?
+a) E-tutorial
+b) E-content
+c) Discussion forum
+d) Peer-taught laboratory session
+ANS: d
+EXP: The quadrants are e-tutorial (video), e-content (reading matter), a discussion forum for doubts, and self-assessment. SWAYAM courses are online, so a laboratory session with peers has no place among them. Option c is sometimes forgotten, but it is the quadrant that lets learners ask.
+
+N: 6
+U: 1
+T: Programmed instruction
+Q: Assertion (A): In linear programmed instruction all learners go through the same frames in the same order.
+Reason (R): In linear programmed instruction a wrong answer sends the learner to a side path that explains the error.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: c
+EXP: Skinner's linear style has one path for everybody and small steps, so that errors are few. Side paths belong to Norman Crowder's branching style, so (R) describes the wrong kind. Linear suggests a line, branching a tree.
+
+N: 7
+U: 1
+T: Synchronous and asynchronous learning
+Q: Which set contains only asynchronous forms of online learning?
+a) Recorded lecture, discussion forum, e-mail feedback
+b) Recorded lecture, live webinar, discussion forum
+c) Video conference, live chat, live poll
+d) E-mail feedback, live poll, recorded lecture
+ANS: a
+EXP: Asynchronous means that teacher and learner need not be present at the same time. Anything marked live, and a video conference, is synchronous, so b, c and d each hold at least one intruder. Only set a can be used at any hour.
+
+N: 8
+U: 1
+T: SWAYAM and SWAYAM Prabha
+Q: Read the two statements.
+Statement I: SWAYAM Prabha brings educational programmes to homes through DTH television channels.
+Statement II: Under the UGC regulations of 2021, up to 40 per cent of the courses of a programme in a semester may be taken through SWAYAM.
+a) Statement I is correct but Statement II is incorrect
+b) Both Statement I and Statement II are correct
+c) Statement I is incorrect but Statement II is correct
+d) Both Statement I and Statement II are incorrect
+ANS: b
+EXP: SWAYAM Prabha is the television service and SWAYAM the web platform, so Statement I is right. The regulations of 2021 raised the earlier limit of 20 per cent, set in 2016, to 40. Anyone who remembers only the older figure will mark option a.
+
+N: 9
+U: 1
+T: Cooperative learning
+Q: In a cooperative group each member gets a mark for an individual test, and the whole group also gains if every member improves. Which two conditions of cooperative learning does this arrangement build in?
+a) Brainstorming and buzz discussion
+b) Free choice of group and free choice of topic
+c) Individual accountability and positive interdependence
+d) Competition among members and ranking
+ANS: c
+EXP: The individual test makes each person answerable, which is individual accountability, and the shared gain ties the success of each to that of the others, which is positive interdependence. Option d is the opposite: ranking inside the group would set members against each other.
+
+N: 10
+U: 1
+T: Innovations in order
+Q: Arrange these from the earliest to the latest.
+A. Jigsaw classroom
+B. SWAYAM
+C. Project method
+D. Linear programmed instruction
+a) C, D, A, B
+b) D, C, A, B
+c) C, A, D, B
+d) D, A, C, B
+ANS: a
+EXP: Kilpatrick's project method is from 1918, Skinner's programmed instruction from 1954, Aronson's jigsaw from 1971 and SWAYAM from 2017. All options end with B, so the work lies in the first two places: the project method is the oldest, which removes b and d.
+
+N: 11
+U: 1
+T: Choosing a method
+Q: The objective of a lesson is: "The student will operate a microscope correctly without help." Which method suits this objective best?
+a) Lecture with slides
+b) Symposium
+c) Brainstorming
+d) Demonstration followed by guided practice
+ANS: d
+EXP: The objective names a skill of the hand, so the learner must see it done and then do it with correction. A lecture, even with good slides, gives knowledge about the microscope but not the skill. Let the verb of the objective, here "operate", choose the method.
+
+N: 12
+U: 1
+T: cMOOC and xMOOC
+Q: Which statement about MOOCs is correct?
+a) The first course to be called a MOOC ran on Coursera in 2012.
+b) A cMOOC puts the weight on links among learners, an xMOOC on video lectures and tests.
+c) A MOOC admits only students who are enrolled in the university that offers it.
+d) An xMOOC is a course taught partly in a classroom.
+ANS: b
+EXP: The letter c stands for connectivist: knowledge grows through the network of learners, as in the course of Siemens and Downes for which the term was used in 2008. That date also rules out option a. Open means open to all, so c fails, and both kinds are fully online, so d fails.

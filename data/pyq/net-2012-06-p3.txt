@@ -1,0 +1,736 @@
+# id: net-2012-06-p3
+# title: UGC NET English, June 2012, Paper 3
+# exam: UGC NET
+# cycle: June 2012
+# short: Jun 2012 P3
+# paper: 2
+# held: June 2012 (the page gives no exact date)
+# sort: 2012.06
+# key: UGC's official final answer key for June 2012, as given on the source page
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/june-2012-paper-3/
+# complete: no, 54 of 75; questions 55-75 left out because the end of the long source page could not be read
+
+N: 1
+U: 1
+L: p2-01-07
+T: Jonson, Volpone
+Q: Which animals belong to the animal imagery of Ben Jonson's *Volpone*?
+(a) the fox and the vulture
+(b) the fly and the cockroach
+(c) the fly, the crow and the raven
+(d) the fox, the vulture and the goat
+a) (a) and (b) are correct
+b) Only (d) is correct
+c) (b) and (d) are correct
+d) (a) and (c) are correct
+ANS: d
+EXP: The Italian names tell you: Volpone is the fox, Mosca the fly, Voltore the vulture, Corbaccio the raven and Corvino the crow. There is no cockroach and no goat, so (b) and (d) fall and only option d is left.
+
+N: 2
+U: 4
+L: p2-04-08
+T: Rushdie, Imaginary Homelands
+Q: What is Salman Rushdie's "Imaginary Homelands"?
+a) a discussion of imperialist assumptions
+b) an essay that puts forward an anti-essentialist view of place
+c) an existential lament on triumphant colonialism
+d) an orientalist description of his favourite homelands
+ANS: b
+EXP: Rushdie says that writers who live away from home can only build "Indias of the mind" from broken memories, so a homeland is made and not given once for all. That is an anti-essentialist idea of place. The title essay dates from 1982 and the book from 1991.
+
+N: 3
+U: 5
+L: p2-05-06
+T: Ogden and Richards, Basic English
+Q: Which of these statements about BASIC English are incorrect?
+(a) BASIC was an experiment started by C. K. Ogden and I. A. Richards and carried on from 1926 to about 1940.
+(b) In full, BASIC reads "Broadly Ascertained Scientific International Course".
+(c) BASIC English tried to cut the number of essential words to 850.
+(d) BASIC failed because its documents were too complicated, though it kept to normal constructions.
+a) (a) and (b)
+b) (b) and (d)
+c) (a) and (c)
+d) (c) and (d)
+ANS: b
+EXP: BASIC stands for British American Scientific International Commercial, so (b) is wrong. The 850 words in (c) are the best known fact about it and must be right, which removes options c and d. Statement (d) contradicts the whole aim of the scheme, which was simplicity.
+
+N: 4
+U: 10
+L: p2-10-04
+T: Parts of a book
+Q: In what order do these items appear in a published book?
+a) Index, Copyright Page, Bibliography, Footnotes
+b) Copyright Page, Bibliography, Index, Footnotes
+c) Copyright Page, Footnotes, Bibliography, Index
+d) Bibliography, Copyright Page, Index, Footnotes
+ANS: c
+EXP: The copyright page is in the front matter, footnotes stand on the pages of the text, and the bibliography and index are back matter, with the index last. Look for the option that starts with the copyright page and ends with the index, and there is only one.
+
+N: 5
+U: 2
+L: p2-02-07
+T: Groups of poets
+Q: Match each group of poets with its name.
+| I. James Thomson, Oliver Goldsmith, William Cowper, George Crabbe | (a) Metaphysical poets |
+| II. George Herbert, Henry Vaughan, Andrew Marvell, Abraham Cowley, John Donne | (b) Transitional poets |
+| III. Rupert Brooke, Wilfred Owen, Siegfried Sassoon, Edmund Blunden, Robert Graves | (c) War poets |
+| IV. W. H. Davies, Walter de la Mare, John Drinkwater, Rupert Brooke | (d) Georgians |
+The codes give the letters for I, II, III, IV in that order.
+a) (d), (a), (c), (b)
+b) (d), (b), (d), (a)
+c) (b), (a), (c), (d)
+d) (a), (c), (d), (b)
+ANS: c
+EXP: Group I stands between Pope and the Romantics, which is why its members are called transitional. Rupert Brooke is in two groups because he was both a Georgian and a war poet, so judge those lists by their other names: Owen and Sassoon for war, Davies and de la Mare for the Georgians.
+
+N: 6
+U: 3
+L: p2-03-11
+T: Titles taken from Shakespeare
+Q: These titles come from phrases in Shakespeare. Match them with their authors.
+| I. *Pale Fire* | (a) Thomas Hardy |
+| II. *The Sound and the Fury* | (b) Somerset Maugham |
+| III. *Rosencrantz and Guildenstern Are Dead* | (c) William Faulkner |
+| IV. *Under the Greenwood Tree* | (d) Tom Stoppard |
+| V. *Cakes and Ale* | (e) Vladimir Nabokov |
+The codes give the letters for I to V in that order.
+a) (e), (d), (c), (a), (b)
+b) (d), (e), (b), (c), (a)
+c) (e), (c), (d), (a), (b)
+d) (c), (d), (b), (e), (a)
+ANS: c
+EXP: Faulkner's title (II-c) is enough, since only option c has it in second place. The plays behind the titles are *Timon of Athens*, *Macbeth*, *Hamlet*, *As You Like It* and *Twelfth Night*, in the order of the list.
+
+N: 7
+U: 1
+L: p2-01-13
+T: Stage directions
+Q: Which statement about stage directions is NOT true?
+a) They tell readers how to stage, perform or imagine the play.
+b) They show the place, the time of the action, the set design, and sometimes the actions or tone of voice.
+c) They are often in italics in the text of a play so that they are spoken aloud.
+d) They may stand at the start of a play, before a scene, or beside a line of dialogue.
+ANS: c
+EXP: The italics do the opposite: they mark words that are not to be spoken. This is a statement that starts true (they are often in italics) and goes wrong in its second half, so read each option to the end.
+
+N: 8
+U: 9
+L: p2-09-12
+T: World literature, Goethe and Herder
+Q: With which thinkers is the rise of the concept of "world literature" associated?
+(a) Friedrich Schiller
+(b) Johann Wolfgang von Goethe
+(c) Johann Gottfried Herder
+(d) Immanuel Kant
+a) (a) and (b)
+b) (c) and (d)
+c) (b) and (c)
+d) (a) and (d)
+ANS: c
+EXP: Goethe made the word *Weltliteratur* famous in 1827, and Herder had prepared the way by collecting folk songs of many peoples and valuing each culture on its own terms. Schiller was Goethe's close friend, which makes option a tempting, but the idea is not linked with him.
+
+N: 9
+U: 3
+L: p2-03-15
+T: Grass, Danzig Trilogy
+Q: Günter Grass's *The Tin Drum* is part of the Danzig Trilogy. Which are the other two novels?
+a) *The Flounder* and *Dog Years*
+b) *The Rat* and *Cat and Mouse*
+c) *Cat and Mouse* and *Dog Years*
+d) *Crabwalk* and *The Rat*
+ANS: c
+EXP: *The Tin Drum* (1959), *Cat and Mouse* (1961) and *Dog Years* (1963) followed each other closely and share the city of Danzig, now Gdansk, where Grass was born. *The Flounder*, *The Rat* and *Crabwalk* are later books.
+
+N: 10
+U: 3
+L: p2-03-02
+T: Austen, Pride and Prejudice
+Q: In a novel by Jane Austen a hostess proudly tells a guest that the family can well afford a cook and that her daughters have nothing to do in the kitchen. Who is she?
+a) Mrs Morland
+b) Lady Catherine de Bourgh
+c) Mrs Bennet
+d) Mrs Dashwood
+ANS: c
+EXP: In *Pride and Prejudice* Mr Collins asks at dinner which of his cousins cooked the meal, and Mrs Bennet is offended. The joke needs a mother of several daughters who cares a great deal about appearances. Lady Catherine has only one daughter and would never need to say it.
+
+N: 11
+U: 2
+L: p2-02-09
+T: Keats, Ode to a Nightingale
+Q: Keats longs for a beaker full of "the blushful Hippocrene". What is Hippocrene?
+a) the fountain of the horse
+b) a spring sacred to the Muses
+c) Mount Helicon, produced by a blow of Pegasus
+d) both (a) and (b)
+ANS: d
+EXP: The Greek name means "horse's fountain", because the winged horse Pegasus struck it out with his hoof, and it was sacred to the Muses. Option c goes wrong because Helicon is the mountain where the spring rises and not the spring itself. In "Ode to a Nightingale" Keats blends it with red wine.
+
+N: 12
+U: 2
+L: p2-02-08
+T: Wordsworth, The Prelude
+Q: Which of these statements on Wordsworth's *The Prelude* are NOT true?
+(a) It was published after his death.
+(b) It records Wordsworth's growth as a poet.
+(c) It runs to 14 books and celebrates sublime natural scenery.
+(d) "Michael", "The Old Cumberland Beggar", "She dwelt among the untrodden ways" and "Nutting" are highlights of this volume.
+a) (a) to (d) are true
+b) (a) is not true
+c) (d) is not true
+d) Only (c) is true
+ANS: c
+EXP: The four poems in (d) are separate pieces that came out in the 1800 edition of *Lyrical Ballads*. The rest is right: the poem was printed in 1850, a few months after Wordsworth died, in 14 books, with the subtitle *Growth of a Poet's Mind*.
+
+N: 13
+U: 3
+L: p2-03-06
+T: Conrad, Heart of Darkness
+Q: Read the assertion and the reason, then choose the right answer.
+Assertion (A): At the end of *Heart of Darkness* Marlow lies to the Intended and says that Kurtz's last word was her name.
+Reason (R): Marlow tells this lie because he is secretly in love with the Intended.
+a) Both (A) and (R) are true, and (R) explains (A)
+b) Both (A) and (R) are true, but (R) does not explain (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: b
+EXP: The assertion is plainly true: Kurtz's real last words were "The horror! The horror!" Marlow says he could not tell her, as it would have been "too dark altogether", so his motive is pity. Check: nothing in the text shows a secret love, so the reason is false and option c is the better answer, which the page also accepts.
+
+N: 14
+U: 5
+L: p2-05-09
+T: Listening, ear-training
+Q: In English language teaching, ear-training is easily achieved by
+(a) composition
+(b) dictation
+(c) cloze tests
+(d) listening exercises
+(e) précis writing
+a) (c) and (e)
+b) (a), (c) and (e)
+c) (b), (c) and (d)
+d) (b) and (d)
+ANS: d
+EXP: Only dictation and listening exercises use the ear. Composition and précis are writing tasks, and a cloze test, where learners fill gaps in a text, is usually done by reading. That last point is what separates option d from option c.
+
+N: 15
+U: 1
+L: p2-01-05
+T: Shakespeare, Roman plays
+Q: What are Shakespeare's *Julius Caesar*, *Antony and Cleopatra* and *Coriolanus* based on?
+a) Holinshed's *Chronicles*
+b) folk-tales and legends
+c) older Roman plays
+d) Plutarch's *Lives*
+ANS: d
+EXP: Shakespeare read Plutarch's *Lives* in Sir Thomas North's English version of 1579 and in places follows its wording closely, as in the speech on Cleopatra's barge. Holinshed is his source for the English histories, *Macbeth* and *King Lear*.
+
+N: 16
+U: 4
+L: p2-04-01
+T: Great Chain of Being
+Q: The Renaissance held that creation is ordered in a hierarchy, with human beings between the animals and the angels. What is this view called?
+a) Humanism
+b) The Enlightenment
+c) The Great Chain of Being
+d) Calvinism
+ANS: c
+EXP: The chain runs from God through angels, humans, animals and plants down to stones, and each thing has its fixed link. A. O. Lovejoy wrote the classic study of the idea in 1936. Humanism also cares about the place of man, but it is a programme of learning and not a map of creation.
+
+N: 17
+U: 3
+L: p2-03-07
+T: Woolf, To the Lighthouse
+Q: Which of these does the lighthouse in Virginia Woolf's *To the Lighthouse* NOT symbolise?
+a) permanence at the heart of change
+b) change in the unchanging world
+c) celebration of life in the heart of death
+d) celebration of order in the heart of chaos
+ANS: b
+EXP: The lighthouse stays steady while the family, the house and the war years pass, so it stands for what lasts in a changing world. Option b turns this round. The other three share one pattern, something firm inside something troubled, and that shows which is the odd one.
+
+N: 18
+U: 4
+L: p2-04-06
+T: Orwell, Rudyard Kipling
+Q: (Passage summarised in our own words.) A critic asks whether a private soldier would feel that *Barrack-Room Ballads* spoke for him. He argues that Kipling, for all his faults, cared more about the common soldier than most liberals do. Who is writing?
+a) This is E. M. Forster's "India, Again".
+b) This is Malcolm Muggeridge on E. M. Forster's India.
+c) This is T. S. Eliot on Rudyard Kipling.
+d) This is George Orwell on Rudyard Kipling.
+ANS: d
+EXP: The passage is from Orwell's essay "Rudyard Kipling" (1942). Testing a writer by how he treats ordinary people, with a blow at comfortable liberals, is typical of Orwell. He was reviewing T. S. Eliot's selection of Kipling's verse, so option c is the near miss.
+
+N: 19
+U: 2
+L: p2-02-04
+T: Marvell, To His Coy Mistress
+Q: What does the word "coy" mean in the title of Marvell's "To His Coy Mistress"?
+a) shy
+b) timid
+c) voluptuous
+d) sensuous
+ANS: a
+EXP: In the seventeenth century a coy woman was modest and held back from love, and the whole poem argues against this "coyness". "Timid" is close, but it means lacking courage, which is not the point here. Options c and d are almost the opposite of the meaning.
+
+N: 20
+U: 5
+L: p2-05-03
+T: Back-formation
+Q: Which words in this list are back-formations: sulk, bulk, stoke, poke, swindle, bundle?
+a) Sulk, bulk, stoke, poke
+b) Stoke, poke, swindle, bundle
+c) Sulk, stoke, bundle
+d) Bulk, poke, bundle
+ANS: d
+EXP: A back-formation is made by cutting off what looks like an ending, as "edit" was made from "editor". To test a word, ask if the longer form came first. Check: dictionaries give sulk (from sulky), stoke (from stoker) and swindle (from swindler) as the back-formations, a set that no option offers, so the official answer cannot be right.
+
+N: 21
+U: 9
+L: p2-09-09
+T: New Historicism
+Q: (Passage summarised in our own words.) One approach blurs the line between literary, non-literary and cultural texts, and shows that all of them circulate together and shape one another. Which approach is this?
+a) Marxism
+b) Structuralism
+c) Formalism
+d) New Historicism
+ANS: d
+EXP: "Circulate" is the key word, for Stephen Greenblatt writes of the circulation of social energy. New Historicists read a play beside a sermon or a travel report and treat neither as mere background. Formalism does the reverse and keeps the literary text apart from everything else.
+
+N: 22
+U: 2
+L: p2-02-12
+T: Larkin, Church Going
+Q: In a well-known poem by Philip Larkin the speaker has no idea what "this accoutred frowsty ______" is worth, yet he likes to stand there in silence. Which word fills the blank?
+a) bar
+b) barn
+c) attic
+d) alcove
+ANS: b
+EXP: The poem is "Church Going", where a visitor who does not believe still feels drawn to an empty church. He calls it a barn because it is large, old and stuffy ("frowsty"), and "accoutred" refers to its religious fittings. The joke lies in so plain a word for a holy place.
+
+N: 23
+U: 3
+L: p2-03-12
+T: Partition fiction
+Q: Which of these is NOT a Partition novel?
+a) *Azadi*
+b) *Tamas*
+c) *Clear Light of Day*
+d) *That Long Silence*
+ANS: d
+EXP: Shashi Deshpande's *That Long Silence* (1988) is about Jaya, a Bombay wife and writer who looks back on her marriage. Chaman Nahal's *Azadi* and Bhisham Sahni's *Tamas* deal with 1947 directly, and Anita Desai's *Clear Light of Day* has the Delhi of that summer in its background.
+
+N: 24
+U: 3
+L: p2-03-14
+T: Naipaul, A House for Mr Biswas
+Q: Which character does NOT belong to *A House for Mr Biswas*?
+a) Raghu
+b) Ralph Singh
+c) Dehuti
+d) Tara
+ANS: b
+EXP: Ralph Singh is the exiled politician who narrates Naipaul's *The Mimic Men* (1967). Raghu is Mr Biswas's father, Dehuti his sister and Tara his well-off aunt.
+
+N: 25
+U: 3
+L: p2-03-02
+T: Vampire in English literature
+Q: Who was the first to use the vampire in English literature?
+a) Matthew Gregory Lewis
+b) John Polidori
+c) John Stagg
+d) Bram Stoker
+ANS: c
+EXP: John Stagg's ballad "The Vampyre" came out in 1810, nine years before Polidori's prose tale of the same name and long before Stoker's *Dracula* (1897). Polidori is the trap, since his is the first vampire story in English prose. Check: Southey's *Thalaba the Destroyer* (1801) is usually named as an earlier case, but he is not among the options.
+
+N: 26
+U: 5
+L: p2-05-04
+T: Chomsky, Universal Grammar
+Q: Why is "universal grammar" so called?
+a) It is a set of basic grammatical principles that people everywhere follow and easily recognise.
+b) It is a set of basic grammatical principles assumed to be fundamental to all natural languages.
+c) It is a set of advanced grammatical principles assumed to be fundamental to all natural languages.
+d) It is a set of universally respected practices that have come to be known as "grammar".
+ANS: b
+EXP: In Chomsky's theory these principles are part of the human mind from birth, so every natural language is built on them. Option a fails because speakers use the principles without knowing them, and c fails on the word "advanced".
+
+N: 27
+U: 3
+L: p2-03-04
+T: Victorian novels, subtitles
+Q: Which of these novels is given with the wrong subtitle?
+a) *Middlemarch*, A Study of Provincial Life
+b) *Tess of the d'Urbervilles*, A Pure Woman
+c) *The Mayor of Casterbridge*, A Man of Character
+d) *Felix Holt*, the Socialist
+ANS: d
+EXP: George Eliot's title is *Felix Holt, the Radical* (1866), and the story is set around the Reform Act of 1832. The Hardy subtitle in option c is shortened from "The Life and Death of a Man of Character", but it is not wrong.
+
+N: 28
+U: 3
+L: p2-03-15
+T: Australian novels and authors
+Q: Match the writers with their books.
+| (i) David Malouf | (a) *The Solid Mandala* |
+| (ii) Patrick White | (b) *Wild Cat Falling* |
+| (iii) Peter Carey | (c) *Remembering Babylon* |
+| (iv) Colin Johnson | (d) *True History of the Kelly Gang* |
+The codes give the letters for (i), (ii), (iii), (iv) in that order.
+a) (a), (c), (b), (d)
+b) (c), (a), (d), (b)
+c) (b), (c), (a), (d)
+d) (c), (d), (b), (a)
+ANS: c
+EXP: The real pairs are Malouf and *Remembering Babylon* (1993), White and *The Solid Mandala* (1966), Carey and *True History of the Kelly Gang* (2000), Johnson and *Wild Cat Falling* (1965). Check: these pairs make option b, so the official answer c is wrong, and the page accepts b as well.
+
+N: 29
+U: 3
+L: p2-03-15
+T: Tolstoy, Anna Karenina
+Q: Tolstoy's *Anna Karenina* opens with trouble in the Oblonskys' house because the husband has had an affair. With whom?
+a) a kitchen-maid
+b) an English governess
+c) a French governess
+d) a socialite
+ANS: c
+EXP: Stiva Oblonsky has been unfaithful with the children's former French governess, and his wife Dolly has found out. His sister Anna comes to Moscow to make peace between them, which is how her own story starts. There is an English governess in the house as well, so b is the trap.
+
+N: 30
+U: 4
+L: p2-04-03
+T: Addison, The Spectator
+Q: Which periodical said it aimed "to enliven morality with wit, and to temper wit with morality", and wanted to bring philosophy out of closets into clubs, tea-tables and coffee-houses?
+a) *The Tatler*
+b) *The Spectator*
+c) *The Gentleman's Magazine*
+d) *The London Magazine*
+ANS: b
+EXP: Addison states this aim in *Spectator* number 10 (March 1711), where he compares himself with Socrates, who brought philosophy down from heaven. *The Tatler* was Steele's earlier paper of 1709, and the two magazines came later.
+
+N: 31
+U: 2
+L: p2-02-07
+T: Burns, Tam o' Shanter
+Q: Read the assertion and the reason, then choose the right answer.
+Assertion (A): "Tam o' Shanter" by John Clare is about an ordinary human being's experience and was quite popular in its time.
+Reason (R): Clare, who suffered bouts of madness, could really feel for the misery of the common man.
+a) Both (A) and (R) are true, and (R) explains (A).
+b) Both (A) and (R) are true, but (R) does not explain (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: b
+EXP: The key treats both statements as true, and Clare's illness does not explain why a comic tale was popular. The reason is fair to Clare, who spent his last decades in asylums. Check: "Tam o' Shanter" (1791) is by Robert Burns, so the assertion is false and the page also supports option d.
+
+N: 32
+U: 8
+L: p2-08-04
+T: Pope, An Essay on Criticism
+Q: Consider these statements about Pope's *An Essay on Criticism*.
+(a) It sets out to define "wit" and "nature" as they apply to the literature of his age.
+(b) It claims no originality in the thought behind it.
+(c) It is a prose essay that gives us the quotation "A little learning is a dangerous thing!"
+(d) It appeared in 1701.
+a) (c) and (d) are incorrect.
+b) (a) and (b) are incorrect.
+c) (a) to (d) are correct.
+d) Only (a) and (d) are correct.
+ANS: d
+EXP: Pope's stated aim is to say "What oft was thought, but ne'er so well expressed", so (b) is a fair statement, and so is (a). Check: the work is a poem in heroic couplets and came out in 1711, so (c) and (d) are both false and option a is the right answer, which the page also accepts.
+
+N: 33
+U: 5
+L: p2-05-06
+T: Register
+Q: What is register?
+a) The way a language registers in the minds of its users.
+b) The way users of a language register its nuances.
+c) A variety of language used in social situations, or one designed for the subject it deals with.
+d) A variety of language used in non-professional or informal situations by professionals.
+ANS: c
+EXP: Register is variety according to use: the language of law, of medicine, of a chat with friends. Dialect is variety according to the user, by region or class. Option d covers only one narrow case, and a and b play on the everyday verb "to register".
+
+N: 34
+U: 1
+L: p2-01-08
+T: Collier, A Short View
+Q: What did Jeremy Collier's *A Short View of the Immorality and Profaneness of the English Stage* (1698) attack?
+a) The mixing of tragic and comic themes in Shakespeare's plays.
+b) The bawdiness of "low" characters in Shakespeare's plays.
+c) The coarseness and ugliness of Restoration theatre.
+d) Irreligious themes and irreverent attitudes in seventeenth-century plays.
+ANS: c
+EXP: Collier's targets were living playwrights such as Congreve, Vanbrugh and Dryden, and not Shakespeare, so a and b go. Check: his title also charges the stage with "profaneness", so option d fits too, as the page notes.
+
+N: 35
+U: 8
+L: p2-08-04
+T: Dryden, Of Dramatic Poesy
+Q: What is one of the most important themes debated in Dryden's *An Essay of Dramatic Poesy*?
+a) European and non-European perceptions of reality.
+b) English and non-English perceptions of reality.
+c) The relative merits of French and English theatre.
+d) The relative merits of French and English poetry.
+ANS: c
+EXP: Four friends talk in a boat on the Thames: Lisideius defends the French plays with their strict unities, and Neander, who speaks for Dryden, prefers the life and variety of the English. Option d is close, but the word "dramatic" in the title shows that the subject is the stage.
+
+N: 36
+U: 3
+L: p2-03-13
+T: Indian English novels and authors
+Q: Which author and book are correctly matched?
+a) Amitav Ghosh: *All About H. Hatterr*
+b) Anita Desai: *The Inheritance of Loss*
+c) Shashi Deshpande: *A Bend in the Ganges*
+d) Salman Rushdie: *The Enchantress of Florence*
+ANS: d
+EXP: Rushdie's novel (2008) links Akbar's court with Renaissance Florence. *All About H. Hatterr* is by G. V. Desani and *A Bend in the Ganges* by Manohar Malgonkar. *The Inheritance of Loss* is by Kiran Desai, Anita Desai's daughter, and that is the pair to look at twice.
+
+N: 37
+U: 9
+L: p2-09-01
+T: Theorists and concepts
+Q: Match each pair of terms with its theorist.
+| 1. Langue / Parole | a. Noam Chomsky |
+| 2. Competence / Performance | b. C. S. Peirce |
+| 3. Iconic / Indexical | c. Ferdinand de Saussure |
+| 4. Readerly / Writerly | d. Roland Barthes |
+The codes give the letters for 1, 2, 3, 4 in that order.
+a) (c), (b), (a), (d)
+b) (c), (a), (b), (d)
+c) (a), (c), (d), (b)
+d) (b), (c), (a), (d)
+ANS: b
+EXP: Saussure's langue and parole leave options a and b, and Chomsky's competence and performance decide for b. Peirce divided signs into icon (likeness), index (real link, like smoke and fire) and symbol (convention). Barthes's pair comes from *S/Z*.
+
+N: 38
+U: 3
+L: p2-03-15
+T: Canadian novels and authors
+Q: Match each Canadian writer with the right book.
+| 1. Joy Kogawa | a. *Body Rites* |
+| 2. M. G. Vassanji | b. *Obasan* |
+| 3. Sky Lee | c. *The Gunny Sack* |
+| 4. Arnold Itwaru | d. *Disappearing Moon Cafe* |
+The codes give the letters for 1, 2, 3, 4 in that order.
+a) (d), (a), (b), (c)
+b) (a), (d), (c), (b)
+c) (b), (c), (d), (a)
+d) (a), (b), (c), (d)
+ANS: c
+EXP: Kogawa's *Obasan* (1981), on Japanese Canadians interned in the Second World War, is the best known of the four, and only option c begins with it. Vassanji's novel is about Indians in East Africa and Sky Lee's about a Chinese family in Vancouver.
+
+N: 39
+U: 7
+L: p2-07-05
+T: Baudrillard, simulacra
+Q: Why does Jean Baudrillard take Disneyland as his example?
+a) Disneyland is the most noticeable cultural sign in the postmodern world.
+b) Disneyland captures the "essences" and "non-essences" of reality better than other places.
+c) Disneyland is an artefact that so openly announces its own fictiveness that it implies some balancing reality elsewhere.
+d) Disneyland is both "appearance" and "reality" in the postmodern visual game.
+ANS: c
+EXP: Baudrillard's point in "The Precession of Simulacra" is that Disneyland is shown as make-believe so that we go on thinking the America outside it is real, when that too is simulation. Option d uses his vocabulary but drops this argument.
+
+N: 40
+U: 2
+L: p2-02-10
+T: Rossetti (Dante Gabriel), life
+Q: Which statement about Dante Gabriel Rossetti is NOT true?
+a) He was a Londoner, the son of an Italian refugee who taught Italian at King's College.
+b) He formed the Pre-Raphaelite Brotherhood with Holman Hunt, Ford Madox Brown and Millais.
+c) He married Christina Georgina, who was a poet in her own right.
+d) His "Blessed Damozel" shows his gifts as both poet and painter.
+ANS: c
+EXP: Christina Rossetti, the author of "Goblin Market", was his sister. His wife was Elizabeth Siddal, the model for many of his pictures. Check: option b is not strictly true either, because Ford Madox Brown was close to the Brotherhood of 1848 but never a member, and the page accepts b as well.
+
+N: 41
+U: 1
+L: p2-01-08
+T: Goethe, Faust
+Q: Where does Part I, scene 1 of Goethe's *Faust* open?
+a) Heaven
+b) Hell
+c) A forest
+d) Faust's study
+ANS: d
+EXP: The scene is called "Night": Faust sits in his narrow Gothic room and complains that all his learning has taught him nothing. Heaven is the trap, because the "Prologue in Heaven" comes before scene 1 and does not count as part of it.
+
+N: 42
+U: 2
+L: p2-02-12
+T: Hughes (Ted), Thrushes
+Q: In "Thrushes" Ted Hughes asks if "their single-mind-sized skulls", or a trained body, gives them such deadly purpose. Who are "they", and what quality is meant?
+I. Human beings and their intelligence.
+II. The thrushes and how they concentrate on their aim.
+III. How efficient the thrushes are in getting their prey.
+IV. All the above.
+a) Only III is correct.
+b) Only IV is correct.
+c) I and II are correct.
+d) II and III are correct.
+ANS: d
+EXP: Hughes watches the birds on a lawn stab at their food without a pause or a doubt, so both focus and efficiency are meant. Human beings come in later as the contrast, because they hesitate and are distracted. That removes I, and IV with it.
+
+N: 43
+U: 2
+L: p2-02-11
+T: T. S. Eliot, The Waste Land
+Q: Find the odd one out: Belladonna, Mr Eugenides, the typist, Marie, Madame Sosostris, the ruin-bibber, Tiresias, the young man carbuncular.
+a) Belladonna
+b) Madame Sosostris
+c) Tiresias
+d) The ruin-bibber
+ANS: d
+EXP: All the others are figures in Eliot's *The Waste Land*. The "ruin-bibber", a person greedy for old buildings, is from Philip Larkin's "Church Going". Belladonna may look strange in the list, but she is the Lady of the Rocks on one of Madame Sosostris's cards.
+
+N: 44
+U: 3
+L: p2-03-04
+T: Collins (Wilkie), The Moonstone
+Q: What does Wilkie Collins's *The Moonstone* (1868) tell the story of?
+a) A detective's exploits in Victorian England.
+b) A doctor's adventures in a Middle-Eastern suburb.
+c) A fabulous yellow diamond stolen from an Indian shrine.
+d) Illegal mining of diamonds in eastern U.P. during British rule.
+ANS: c
+EXP: The diamond is taken by an English officer at the siege of Seringapatam, left to Rachel Verinder, and then vanishes from her room. Option a is half right, as Sergeant Cuff is an early detective, but the story is about the stone and is told by several narrators.
+
+N: 45
+U: 2
+L: p2-02-13
+T: American poets, famous lines
+Q: Match the lines with the poets and choose the correct group.
+| I. "Because I could not stop for Death" | (a) Walt Whitman |
+| II. "O Captain! My Captain!" | (b) William Carlos Williams |
+| III. "Two roads diverged in a wood" | (c) Emily Dickinson |
+| IV. "So much depends upon" | (d) Robert Frost |
+The codes give the letters for I, II, III, IV in that order.
+a) (a), (b), (c), (d)
+b) (c), (a), (d), (b)
+c) (a), (c), (b), (d)
+d) (c), (a), (b), (d)
+ANS: b
+EXP: Dickinson and Whitman come first and second in both b and d, so the last two lines decide. Frost wrote of the two roads in "The Road Not Taken", and Williams of the red wheelbarrow. The same match was set in Paper 2 of this session with the letters changed.
+
+N: 46
+U: 2
+L: p2-02-06
+T: Dryden, Absalom and Achitophel
+Q: In *Absalom and Achitophel*, Part II, Dryden writes of Og: "Now stop your noses, readers, all and some", and then "Goodly and great he sails behind his link." What does "link" mean here?
+a) a connection in the court
+b) a hired servant who carries a lighted torch
+c) a social tie
+d) a rich patron
+ANS: b
+EXP: Og is Thomas Shadwell, rolling home drunk from a tavern at night. Before there were street lights people paid a link-boy to walk ahead with a torch, which was called a link. Options a and c use the modern sense of the word, which makes no sense in this scene.
+
+N: 47
+U: 2
+L: p2-02-14
+T: Ezekiel, Very Indian Poems
+Q: Which of these is NOT one of Nissim Ezekiel's typical "Indian English" poems?
+a) "How the English Lessons Ended"
+b) "The Railway Clerk"
+c) "Goodbye Party for Miss Pushpa T.S."
+d) "The Patriot"
+ANS: a
+EXP: In "The Railway Clerk", "Goodbye Party" and "The Patriot" the speaker himself talks in Indian English, with forms like "I am standing for peace". "How the English Lessons Ended" only has English as its subject and is told in the poet's ordinary voice. The title is the trap.
+
+N: 48
+U: 3
+L: p2-03-04
+T: Pen names
+Q: Match the writers with their other names.
+| I. George Eliot | 1. Ellis Bell |
+| II. Saki | 2. Mary Anne Evans |
+| III. Emily Brontë | 3. Samuel Langhorne Clemens |
+| IV. Mark Twain | 4. H. H. Munro |
+The codes give the numbers for I, II, III, IV in that order.
+a) 2, 3, 1, 4
+b) 2, 4, 1, 3
+c) 1, 3, 4, 2
+d) 3, 2, 1, 4
+ANS: b
+EXP: Eliot was Mary Ann Evans, which leaves a and b, and Saki was Hector Hugh Munro, which gives b. Three of the names in the first list are pen names, but for Emily Brontë it is the other way round: Ellis Bell was her pen name, beside Currer for Charlotte and Acton for Anne.
+
+N: 49
+U: 2
+L: p2-02-15
+T: Dante, Inferno
+Q: What does the monster Geryon stand for in Canto 17 of Dante's *Inferno*?
+a) fraud
+b) usury
+c) sloth
+d) gluttony
+ANS: a
+EXP: Geryon has the face of an honest man and a tail with a scorpion's sting, which is a picture of fraud. He carries Dante and Virgil down to the eighth circle, where the fraudulent are punished. Usury tempts because the usurers sit close by in the same canto.
+
+N: 50
+U: 8
+L: p2-08-07
+T: Richards, practical criticism
+Q: What astonished I. A. Richards in the work described in *Practical Criticism* (1929)?
+a) the poor quality of his students' "stock responses"
+b) the very sharp remarks made by his students
+c) the lack of poems worth attention in the classroom
+d) the success of his experiment
+ANS: a
+EXP: Richards gave Cambridge students poems without names or dates and asked for comments, which he called protocols. Many misread the plain sense or fell back on ready-made feelings, his "stock responses". The book lists ten such difficulties in reading poetry.
+
+N: 51
+U: 1
+L: p2-01-10
+T: Beckett, Waiting for Godot
+Q: A play in which "no one comes, no one goes", and a man struggles to get his boot off. It was first performed in French in 1953. Which play is it?
+a) *Look Back in Anger*
+b) *Waiting for Godot*
+c) *The Zoo Story*
+d) *The Birthday Party*
+ANS: b
+EXP: Estragon is pulling at his boot when the curtain goes up, and the play opened in Paris in January 1953 as *En attendant Godot*. The French first night is enough by itself, since Osborne, Albee and Pinter wrote the other three in English.
+
+N: 52
+U: 2
+L: p2-02-01
+T: Chaucer, The Parson's Tale
+Q: Which of these *Canterbury Tales* is in prose?
+a) The Pardoner's Tale
+b) The Parson's Tale
+c) The Monk's Tale
+d) The Knight's Tale
+ANS: b
+EXP: The Parson refuses to rhyme and gives a long treatise on penance and the seven deadly sins, which closes the collection. The only other prose tale is *Melibee*, told by Chaucer's own pilgrim. The Monk's Tale is in eight-line stanzas, and the Knight's and Pardoner's are in couplets.
+
+N: 53
+U: 8
+L: p2-08-05
+T: Coleridge, imagination and fancy
+Q: Coleridge separates imagination from fancy. Which statements go with which?
+(a) "it dissolves, diffuses, dissipates, in order to recreate"
+(b) has aggregative and associative power
+(c) plays with fixities and definites
+(d) has shaping and modifying power
+a) (a) and (b) for fancy; (c) and (d) for imagination
+b) (a) and (c) for fancy; (b) and (d) for imagination
+c) (b) and (c) for fancy; (a) and (d) for imagination
+d) (c) and (d) for fancy; (a) and (b) for imagination
+ANS: c
+EXP: Fancy only collects ready-made things and puts them side by side, so aggregating and playing with fixed counters belong to it. Imagination melts its materials and shapes something new, which covers (a) and (d). The famous definitions are in chapter 13 of *Biographia Literaria* (1817).
+
+N: 54
+U: 9
+L: p2-09-04
+T: Kristeva, intertextuality
+Q: From which ideas does Julia Kristeva's "intertextuality" derive?
+(a) Saussure's signs
+(b) Chomsky's deep structure
+(c) Bakhtin's dialogism
+(d) Derrida's *différance*
+a) (a) and (d)
+b) (a) and (c)
+c) (c) and (d)
+d) (a) and (b)
+ANS: b
+EXP: Kristeva coined the word in the 1960s in an essay that brought Bakhtin to French readers. She joins his idea that every word answers other words to Saussure's account of the sign, so that every text becomes a mosaic of other texts. Derrida was a colleague in the same Paris circle, but the term does not come from him.

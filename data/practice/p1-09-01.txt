@@ -1,0 +1,159 @@
+# id: pr-p1-09-01
+# title: Practice: Development: MDGs and SDGs
+# paper: 1
+# lesson: p1-09-01
+
+N: 1
+U: 9
+T: Brundtland Commission
+Q: The report *Our Common Future* (1987) was the work of
+a) the Club of Rome
+b) the Intergovernmental Panel on Climate Change
+c) the World Commission on Environment and Development
+d) the United Nations Development Programme
+ANS: c
+EXP: The World Commission on Environment and Development, chaired by Gro Harlem Brundtland, wrote it. The Club of Rome is the tempting option, but its report was The Limits to Growth of 1972. The IPCC was set up only in 1988, after the report.
+
+N: 2
+U: 9
+T: Sustainable development, documents in order
+Q: Arrange these documents from the earliest to the latest.
+A. Transforming Our World
+B. Our Common Future
+C. The Limits to Growth
+D. Millennium Declaration
+E. Agenda 21
+a) C, B, E, D, A
+b) B, C, E, D, A
+c) C, E, B, D, A
+d) C, B, D, E, A
+ANS: a
+EXP: The Limits to Growth 1972, Our Common Future 1987, Agenda 21 in 1992, the Millennium Declaration in 2000, and Transforming Our World in 2015. Fix the two ends first (1972 and 2015), then remember that the Brundtland report prepared the ground for Rio 1992, so B comes before E.
+
+N: 3
+U: 9
+T: SDG numbers
+Q: Match List I (SDG number) with List II (Goal).
+|! List I | List II |
+| A. SDG 9 | I. Responsible consumption and production |
+| B. SDG 10 | II. Peace, justice and strong institutions |
+| C. SDG 12 | III. Industry, innovation and infrastructure |
+| D. SDG 16 | IV. Reduced inequalities |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-I, B-IV, C-III, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: SDG 9 is industry, 10 is reduced inequalities, 12 is responsible consumption and 16 is peace. Peace and partnership close the list (16 and 17), so D-II is the surest pair and removes option b; A-III then settles it against a and c.
+
+N: 4
+U: 9
+T: MDGs, targets
+Q: Match the Millennium Development Goal in List I with its target for 2015 in List II.
+|! List I | List II |
+| A. Hunger | I. Cut by three-quarters |
+| B. Child mortality | II. Halt and begin to reverse |
+| C. Maternal mortality | III. Cut by half |
+| D. HIV/AIDS | IV. Cut by two-thirds |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-III, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: a
+EXP: Hunger was to be halved, child deaths cut by two-thirds, mothers' deaths by three-quarters, and HIV/AIDS halted and reversed. Option b is the usual slip: it swaps the child (goal 4, two-thirds) and the mother (goal 5, three-quarters).
+
+N: 5
+U: 9
+T: Food waste and the SDGs
+Q: The target of halving food waste per person by 2030 belongs to which Sustainable Development Goal?
+a) SDG 2, Zero hunger
+b) SDG 12, Responsible consumption and production
+c) SDG 13, Climate action
+d) SDG 3, Good health and well-being
+ANS: b
+EXP: Waste is a matter of how we use things, so the target stands under SDG 12 (target 12.3). SDG 2 tempts because food is its subject, but its targets are about access to food, nutrition and farming.
+
+N: 6
+U: 9
+T: Five Ps of the 2030 Agenda
+Q: The goals of the 2030 Agenda are usually grouped under five Ps. Which of these goals come under "Planet"?
+A. Clean water and sanitation
+B. Climate action
+C. Affordable and clean energy
+D. Life below water
+E. Decent work and economic growth
+a) A, B and C only
+b) B, D and E only
+c) A, B and D only
+d) B, C and D only
+ANS: c
+EXP: Water (6), climate (13) and life below water (14) are planet goals, together with 12 and 15. Energy (7) is the trap: it sounds like an environmental goal but stands with jobs, industry and cities under Prosperity.
+
+N: 7
+U: 9
+T: SDGs, universal goals
+Q: Assertion (A): A rich country such as Sweden has to report on its progress towards the Sustainable Development Goals.
+Reason (R): The Sustainable Development Goals were adopted in the year 2015.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: b
+EXP: Both are true. But Sweden is included because the SDGs are universal and apply to every country, not because of the year of adoption. Put "because" between the two sentences and the link fails.
+
+N: 8
+U: 9
+T: SDG India Index, bands
+Q: In the SDG India Index, a state with a score of 64 and a state with a score of 65 are placed in which bands?
+a) Both are Performers
+b) Both are Front Runners
+c) Aspirant and Performer
+d) Performer and Front Runner
+ANS: d
+EXP: The bands are Aspirant 0 to 49, Performer 50 to 64, Front Runner 65 to 99 and Achiever 100. The limit falls between 64 and 65, so the two states are in different bands. Option a forgets that 65 opens the next band.
+
+N: 9
+U: 9
+T: Intergenerational equity
+Q: A district pumps out its groundwater much faster than the rain refills it, so that wells will be dry in thirty years. Which principle of sustainable development does this break most directly?
+a) Polluter pays principle
+b) Intergenerational equity
+c) Common but differentiated responsibilities
+d) Extended producer responsibility
+ANS: b
+EXP: People of the future will not have the water that people of today use up, which is unfair between generations. Nobody is dirtying the water, so the polluter pays principle does not fit, and the other two are about countries and about makers of goods.
+
+N: 10
+U: 9
+T: Human Development Index
+Q: Which of these is not used to calculate the Human Development Index of the UNDP?
+a) Carbon dioxide emissions per person
+b) Life expectancy at birth
+c) Mean years of schooling
+d) Gross national income per person
+ANS: a
+EXP: The HDI joins health (life expectancy), knowledge (mean and expected years of schooling) and income. Nature is not in it, which is a common criticism of the index. Income tempts some readers because the HDI is known as a measure beyond income, but income is one of its three parts.
+
+N: 11
+U: 9
+T: MDGs and SDGs, two statements
+Q: Two statements are given.
+Statement I: The seventh Millennium Development Goal was about access to modern energy.
+Statement II: The Millennium Development Goals had a separate goal on climate action.
+a) Both Statement I and Statement II are true
+b) Statement I is true but Statement II is false
+c) Both Statement I and Statement II are false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: MDG 7 was environmental sustainability in general; energy is number 7 only in the SDGs. Climate action became a goal of its own, number 13, with the SDGs in 2015. Option b is for readers who mix up the two goals with the number 7.
+
+N: 12
+U: 9
+T: Life cycle analysis, inventory
+Q: A team studies a steel bottle. It has written down the iron ore, coal, water and electricity used for one bottle, and the gases and waste given off. It has not yet judged how harmful these are. Which phase of life cycle analysis has it just finished?
+a) Initiation
+b) Improvement
+c) Impact
+d) Inventory
+ANS: d
+EXP: Listing all inputs and outputs is the inventory. Judging the harm is the next phase, impact, and the question says that this is still to come. Initiation, where the goal and the limits of the study are set, was already over.

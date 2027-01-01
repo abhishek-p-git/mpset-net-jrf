@@ -1,0 +1,1222 @@
+{
+ "lessons": [
+  {
+   "id": "m-01",
+   "part": "m",
+   "unit": 0,
+   "title": "The two papers and the clock",
+   "scope": "time, order of attempt, answering everything, second pass"
+  },
+  {
+   "id": "m-02",
+   "part": "m",
+   "unit": 0,
+   "title": "Single-fact questions",
+   "scope": "anchor words, ruling out by period, country and genre"
+  },
+  {
+   "id": "m-03",
+   "part": "m",
+   "unit": 0,
+   "title": "Match the list",
+   "scope": "start with the surest pair, cut options, check one more"
+  },
+  {
+   "id": "m-04",
+   "part": "m",
+   "unit": 0,
+   "title": "Put in order",
+   "scope": "first and last, one comparison at a time, date pegs"
+  },
+  {
+   "id": "m-05",
+   "part": "m",
+   "unit": 0,
+   "title": "Which statements are true",
+   "scope": "use the options, the swing statement, absolute words"
+  },
+  {
+   "id": "m-06",
+   "part": "m",
+   "unit": 0,
+   "title": "Assertion and reason, Statement I and II",
+   "scope": "truth first, then the because test"
+  },
+  {
+   "id": "m-07",
+   "part": "m",
+   "unit": 0,
+   "title": "Not, except, odd one out",
+   "scope": "turn the question round, tick true or false on each option"
+  },
+  {
+   "id": "m-08",
+   "part": "m",
+   "unit": 0,
+   "title": "Passages and unseen poems",
+   "scope": "question first, line proof, tone, form, out-of-text traps"
+  },
+  {
+   "id": "m-09",
+   "part": "m",
+   "unit": 0,
+   "title": "Guessing when you do not know",
+   "scope": "what the papers show about guesses"
+  },
+  {
+   "id": "m-10",
+   "part": "m",
+   "unit": 0,
+   "title": "Remembering names, works and dates",
+   "scope": "pegs, groups of three, recall, error book"
+  },
+  {
+   "id": "p1-01-01",
+   "part": "p1",
+   "unit": 1,
+   "title": "What teaching is: aims, levels and principles",
+   "scope": "concept, objectives, Bloom and the revised taxonomy, memory-understanding-reflective levels, maxims, teaching vs training vs instruction, characteristics, teaching skills, models of teaching"
+  },
+  {
+   "id": "p1-01-02",
+   "part": "p1",
+   "unit": 1,
+   "title": "The learner",
+   "scope": "adolescent and adult learner (andragogy), individual differences, Piaget, Vygotsky, Kohlberg, Erikson, motivation (Maslow), learning styles, inclusive education"
+  },
+  {
+   "id": "p1-01-03",
+   "part": "p1",
+   "unit": 1,
+   "title": "How learning happens and what affects teaching",
+   "scope": "Thorndike, Pavlov, Skinner, Bandura, Gagne, Bruner, Ausubel, constructivism; teacher, learner, material, environment, institution; classroom management"
+  },
+  {
+   "id": "p1-01-04",
+   "part": "p1",
+   "unit": 1,
+   "title": "Methods of teaching, offline and online",
+   "scope": "teacher-centred and learner-centred, lecture, discussion, seminar, tutorial, project, case, flipped, blended, collaborative, team teaching; MOOCs, SWAYAM, SWAYAM Prabha"
+  },
+  {
+   "id": "p1-01-05",
+   "part": "p1",
+   "unit": 1,
+   "title": "Teaching aids and the support system",
+   "scope": "projected and non-projected, Dale's cone, smart class, LMS, Moodle, ICT aids, lesson plan, micro-teaching"
+  },
+  {
+   "id": "p1-01-06",
+   "part": "p1",
+   "unit": 1,
+   "title": "Evaluation",
+   "scope": "formative, summative, diagnostic, placement, norm and criterion, validity and reliability of tests, item types, CBCS, grading, rubrics, computer-based and adaptive tests, innovations"
+  },
+  {
+   "id": "p1-02-01",
+   "part": "p1",
+   "unit": 2,
+   "title": "What research is, its types and paradigms",
+   "scope": "meaning, characteristics, fundamental, applied, action; positivism, post-positivism, interpretivism, critical; inductive and deductive; quantitative and qualitative"
+  },
+  {
+   "id": "p1-02-02",
+   "part": "p1",
+   "unit": 2,
+   "title": "Methods and designs",
+   "scope": "experimental, quasi, ex post facto, descriptive, survey, correlational, historical, case study, ethnography, grounded theory, phenomenology, content analysis, mixed"
+  },
+  {
+   "id": "p1-02-03",
+   "part": "p1",
+   "unit": 2,
+   "title": "Steps, problem, hypothesis and variables",
+   "scope": "steps in order, choosing a problem, review of literature, hypothesis and its kinds, independent, dependent, extraneous, moderator; internal and external validity"
+  },
+  {
+   "id": "p1-02-04",
+   "part": "p1",
+   "unit": 2,
+   "title": "Sampling",
+   "scope": "population, frame, probability and non-probability designs, sampling and non-sampling error, size"
+  },
+  {
+   "id": "p1-02-05",
+   "part": "p1",
+   "unit": 2,
+   "title": "Collecting data: tools, scales, reliability",
+   "scope": "questionnaire, interview, observation, schedule; nominal, ordinal, interval, ratio; Likert, Thurstone, Guttman; kinds of reliability and validity; primary and secondary data"
+  },
+  {
+   "id": "p1-02-06",
+   "part": "p1",
+   "unit": 2,
+   "title": "Statistics and testing a hypothesis",
+   "scope": "mean, median, mode, SD, normal curve, correlation, t, F, chi-square, parametric and not, significance, Type I and II"
+  },
+  {
+   "id": "p1-02-07",
+   "part": "p1",
+   "unit": 2,
+   "title": "Writing it up: thesis, article, referencing",
+   "scope": "format of a thesis, IMRaD, abstract, APA, MLA, Chicago, Harvard, footnotes, bibliography; seminar, conference, workshop, symposium"
+  },
+  {
+   "id": "p1-02-08",
+   "part": "p1",
+   "unit": 2,
+   "title": "ICT in research and research ethics",
+   "scope": "databases, reference managers, SPSS, R, NVivo, plagiarism software, Shodhganga; ethics, plagiarism levels, citation metrics, predatory journals"
+  },
+  {
+   "id": "p1-03-01",
+   "part": "p1",
+   "unit": 3,
+   "title": "How to read a passage",
+   "scope": "skim, question words, inference, tone, title, main idea, fact against opinion, traps"
+  },
+  {
+   "id": "p1-03-02",
+   "part": "p1",
+   "unit": 3,
+   "title": "Passages for practice",
+   "scope": "worked and timed passages of our own, with reasons for each option"
+  },
+  {
+   "id": "p1-04-01",
+   "part": "p1",
+   "unit": 4,
+   "title": "Communication: meaning, process and types",
+   "scope": "elements, sender to feedback, noise, encoding; intra, inter, group, mass; formal, grapevine, upward, downward; verbal, written; 7 Cs"
+  },
+  {
+   "id": "p1-04-02",
+   "part": "p1",
+   "unit": 4,
+   "title": "Models and theories of communication",
+   "scope": "Aristotle, Lasswell, Shannon and Weaver, Schramm, Berlo, Newcomb, Barnlund, Dance, Gerbner, Westley and MacLean; sadharanikaran; agenda setting, gatekeeping, uses and gratifications, cultivation, spiral of silence, two-step, magic bullet, framing"
+  },
+  {
+   "id": "p1-04-03",
+   "part": "p1",
+   "unit": 4,
+   "title": "Non-verbal and intercultural communication, and barriers",
+   "scope": "kinesics, proxemics, haptics, chronemics, paralanguage, oculesics; high and low context; semantic, physical, psychological, cultural barriers"
+  },
+  {
+   "id": "p1-04-04",
+   "part": "p1",
+   "unit": 4,
+   "title": "Classroom communication",
+   "scope": "teacher talk, questioning, feedback, listening, Flanders, presentation, teacher as communicator"
+  },
+  {
+   "id": "p1-04-05",
+   "part": "p1",
+   "unit": 4,
+   "title": "Mass media and society",
+   "scope": "print, radio, television, film, new media in India; functions; McLuhan; propaganda; media bodies and laws; digital media, fake news"
+  },
+  {
+   "id": "p1-05-01",
+   "part": "p1",
+   "unit": 5,
+   "title": "Number series",
+   "scope": "differences, second differences, ratio, squares, cubes, primes, mixed, alternate, wrong term"
+  },
+  {
+   "id": "p1-05-02",
+   "part": "p1",
+   "unit": 5,
+   "title": "Letter series and coding",
+   "scope": "positions, EJOTY, reverse pairs, shift codes, number codes, sentence codes"
+  },
+  {
+   "id": "p1-05-03",
+   "part": "p1",
+   "unit": 5,
+   "title": "Relations, directions, clocks and arrangements",
+   "scope": "blood relations, direction sense, clock angles, calendars, ranking, seating, puzzles"
+  },
+  {
+   "id": "p1-05-04",
+   "part": "p1",
+   "unit": 5,
+   "title": "Fractions, ratio, proportion and ages",
+   "scope": "fractions, ratio, proportion, fourth proportional, mixture, partnership, ages, simple equations"
+  },
+  {
+   "id": "p1-05-05",
+   "part": "p1",
+   "unit": 5,
+   "title": "Percentage and average",
+   "scope": "percent to fraction, successive change, percent of percent, average and weighted average, replacement"
+  },
+  {
+   "id": "p1-05-06",
+   "part": "p1",
+   "unit": 5,
+   "title": "Profit, loss, discount and interest",
+   "scope": "cost, selling, marked price, successive discount, simple and compound interest and their difference"
+  },
+  {
+   "id": "p1-05-07",
+   "part": "p1",
+   "unit": 5,
+   "title": "Time, speed, distance and work",
+   "scope": "average speed, trains, boats, races, pipes, work, areas and simple geometry asked"
+  },
+  {
+   "id": "p1-05-08",
+   "part": "p1",
+   "unit": 5,
+   "title": "Types of reasoning and mixed practice",
+   "scope": "types of reasoning, numerical statements, mixed sets against the clock"
+  },
+  {
+   "id": "p1-06-01",
+   "part": "p1",
+   "unit": 6,
+   "title": "Arguments: deduction, induction, analogy",
+   "scope": "premise, conclusion, validity, soundness, strength, cogency, abduction, Mill, necessary and sufficient, analogy"
+  },
+  {
+   "id": "p1-06-02",
+   "part": "p1",
+   "unit": 6,
+   "title": "Propositions and the square of opposition",
+   "scope": "A E I O, distribution, translation of ordinary sentences, contradictories, contraries, subcontraries, subalterns"
+  },
+  {
+   "id": "p1-06-03",
+   "part": "p1",
+   "unit": 6,
+   "title": "Saying the same thing: conversion, obversion, contraposition",
+   "scope": "immediate inference, equivalence, none but, only, unless"
+  },
+  {
+   "id": "p1-06-04",
+   "part": "p1",
+   "unit": 6,
+   "title": "The syllogism: figure, mood and rules",
+   "scope": "terms, figures, moods, valid forms, rules, fallacies of form"
+  },
+  {
+   "id": "p1-06-05",
+   "part": "p1",
+   "unit": 6,
+   "title": "Venn diagrams",
+   "scope": "one, two and three circles, testing validity, counting with Venn"
+  },
+  {
+   "id": "p1-06-06",
+   "part": "p1",
+   "unit": 6,
+   "title": "Fallacies",
+   "scope": "relevance, presumption, ambiguity, weak induction, formal fallacies, how to tell neighbours apart"
+  },
+  {
+   "id": "p1-06-07",
+   "part": "p1",
+   "unit": 6,
+   "title": "Definition, meaning and uses of language",
+   "scope": "connotation and denotation, stipulative, lexical, precising, theoretical, persuasive; informative, expressive, directive, performative"
+  },
+  {
+   "id": "p1-06-08",
+   "part": "p1",
+   "unit": 6,
+   "title": "Pramanas and the schools of Indian philosophy",
+   "scope": "six pramanas, which school accepts which, pratyaksha kinds, upamana, shabda, arthapatti, anupalabdhi, Jaina and Buddhist logic"
+  },
+  {
+   "id": "p1-06-09",
+   "part": "p1",
+   "unit": 6,
+   "title": "Anumana, vyapti and hetvabhasa",
+   "scope": "five members, paksha sadhya hetu, vyapti and its kinds, purvavat, sheshavat, samanyatodrishta, svartha, parartha, five hetvabhasas and their sub-kinds"
+  },
+  {
+   "id": "p1-07-01",
+   "part": "p1",
+   "unit": 7,
+   "title": "Fast arithmetic for data sets",
+   "scope": "approximation, fractions, percent change, ratio comparing, which option is far apart"
+  },
+  {
+   "id": "p1-07-02",
+   "part": "p1",
+   "unit": 7,
+   "title": "Tables: worked sets",
+   "scope": "reading headings, totals, averages, percentages, growth, step by step on real sets"
+  },
+  {
+   "id": "p1-07-03",
+   "part": "p1",
+   "unit": 7,
+   "title": "Graphs and how to read them",
+   "scope": "bar, grouped, stacked, histogram, polygon, ogive, pie, line, scatter; which graph for what"
+  },
+  {
+   "id": "p1-07-04",
+   "part": "p1",
+   "unit": 7,
+   "title": "Data: sources, kinds and governance",
+   "scope": "primary, secondary, qualitative, quantitative, scales, classification, mapping; data and governance, open data, NDAP, DPDP Act, privacy"
+  },
+  {
+   "id": "p1-08-01",
+   "part": "p1",
+   "unit": 8,
+   "title": "Computer basics and abbreviations",
+   "scope": "hardware, CPU, input, output, generations, printers, ports; abbreviations asked"
+  },
+  {
+   "id": "p1-08-02",
+   "part": "p1",
+   "unit": 8,
+   "title": "Memory and number systems",
+   "scope": "memory hierarchy, RAM, ROM, cache, units of size, binary, octal, hexadecimal, conversions, ASCII, Unicode"
+  },
+  {
+   "id": "p1-08-03",
+   "part": "p1",
+   "unit": 8,
+   "title": "Internet, e-mail and networks",
+   "scope": "LAN to WAN, topology, devices, protocols, IP, MAC, DNS, URL, browsers, e-mail fields, intranet, extranet, video conferencing, cookies"
+  },
+  {
+   "id": "p1-08-04",
+   "part": "p1",
+   "unit": 8,
+   "title": "Software, files, security and new terms",
+   "scope": "system and application software, open source, freeware, file formats, Excel, virus, malware, phishing, firewall, encryption, AI, ML, cloud, blockchain, IoT"
+  },
+  {
+   "id": "p1-08-05",
+   "part": "p1",
+   "unit": 8,
+   "title": "Digital initiatives and e-governance",
+   "scope": "SWAYAM, NDL, NAD, ABC, APAAR, DIKSHA, e-PG Pathshala, Shodhganga, ONOS, NPTEL, e-Yantra, FOSSEE, Vidwan, Samarth, DigiLocker, UMANG, G2C"
+  },
+  {
+   "id": "p1-09-01",
+   "part": "p1",
+   "unit": 9,
+   "title": "Development: MDGs and SDGs",
+   "scope": "sustainable development, Brundtland, MDGs, 17 SDGs with numbers, India's index"
+  },
+  {
+   "id": "p1-09-02",
+   "part": "p1",
+   "unit": 9,
+   "title": "Air and noise pollution and health",
+   "scope": "pollutants, sources, smog, AQI, PM, effects, standards, acid rain, noise limits"
+  },
+  {
+   "id": "p1-09-03",
+   "part": "p1",
+   "unit": 9,
+   "title": "Water, soil and waste",
+   "scope": "BOD, COD, DO, eutrophication, heavy metals and diseases, biomagnification, solid, biomedical, hazardous, e-waste rules, treatment"
+  },
+  {
+   "id": "p1-09-04",
+   "part": "p1",
+   "unit": 9,
+   "title": "Climate change and ozone",
+   "scope": "greenhouse gases, GWP, effects, ozone depletion, carbon footprint, mitigation, adaptation, NAPCC missions, India's targets"
+  },
+  {
+   "id": "p1-09-05",
+   "part": "p1",
+   "unit": 9,
+   "title": "Natural resources and energy",
+   "scope": "solar, wind, hydro, biomass, geothermal, tidal, nuclear, hydrogen, coal, forests, capacity figures"
+  },
+  {
+   "id": "p1-09-06",
+   "part": "p1",
+   "unit": 9,
+   "title": "Hazards and disasters",
+   "scope": "earthquake, flood, drought, cyclone, landslide, tsunami, disaster cycle, NDMA, Sendai"
+  },
+  {
+   "id": "p1-09-07",
+   "part": "p1",
+   "unit": 9,
+   "title": "Laws, treaties and summits",
+   "scope": "Indian acts by year, Stockholm to COP31, Montreal, Kyoto, Paris, CBD, Ramsar, CITES, Basel, Rotterdam, Stockholm convention, ISA"
+  },
+  {
+   "id": "p1-10-01",
+   "part": "p1",
+   "unit": 10,
+   "title": "Ancient and medieval centres of learning",
+   "scope": "gurukul, Takshashila, Nalanda, Vikramashila, Valabhi, Odantapuri, Kanchi, Buddhist and Islamic education, pre-colonial system"
+  },
+  {
+   "id": "p1-10-02",
+   "part": "p1",
+   "unit": 10,
+   "title": "Commissions and acts from 1813 to today",
+   "scope": "Charter Act, Macaulay, Wood, Hunter, 1904 Act, Sadler, Hartog, Sargent, Radhakrishnan, Mudaliar, Kothari, NPE 1968, 1986, Yash Pal, Knowledge Commission, RUSA"
+  },
+  {
+   "id": "p1-10-03",
+   "part": "p1",
+   "unit": 10,
+   "title": "UGC, NAAC and the other bodies",
+   "scope": "UGC Act, AICTE, NCTE, NAAC, NBA, NIRF, INFLIBNET, CEC, ICSSR, ICHR, IUCs, VBSA Bill, governance, autonomy, Visitor, Chancellor"
+  },
+  {
+   "id": "p1-10-04",
+   "part": "p1",
+   "unit": 10,
+   "title": "Universities, learning programmes and skills",
+   "scope": "central, state, deemed, private, INIs; numbers; oriental, conventional, non-conventional, distance and online; professional, technical, skill education; schemes"
+  },
+  {
+   "id": "p1-10-05",
+   "part": "p1",
+   "unit": 10,
+   "title": "Value and environmental education, and the Constitution",
+   "scope": "values, NCERT and UGC frameworks, environmental education, constitutional articles on education, rights and posts asked"
+  },
+  {
+   "id": "p1-10-06",
+   "part": "p1",
+   "unit": 10,
+   "title": "NEP 2020",
+   "scope": "5+3+3+4, GER 50%, 6% of GDP, HECI and its four verticals, multiple entry and exit, credits, MERU, NRF, HEI kinds, languages, teacher education, what has happened since"
+  },
+  {
+   "id": "p2-01-01",
+   "part": "p2",
+   "unit": 1,
+   "title": "Greek and Roman drama",
+   "scope": "Aeschylus, Sophocles, Euripides, Aristophanes, Menander, Plautus, Terence, Seneca; stage, chorus, festivals"
+  },
+  {
+   "id": "p2-01-02",
+   "part": "p2",
+   "unit": 1,
+   "title": "Medieval and early Tudor drama",
+   "scope": "liturgical, mystery cycles, morality, interlude, Everyman, Heywood, Udall, Gorboduc, Gammer Gurton's Needle"
+  },
+  {
+   "id": "p2-01-03",
+   "part": "p2",
+   "unit": 1,
+   "title": "University Wits, Kyd and Marlowe",
+   "scope": "Lyly, Peele, Greene, Lodge, Nashe, Kyd, Marlowe's plays one by one; the Elizabethan stage"
+  },
+  {
+   "id": "p2-01-04",
+   "part": "p2",
+   "unit": 1,
+   "title": "Shakespeare 1: life, order of plays, histories and comedies",
+   "scope": "Folio and quartos, sources, chronology, histories, comedies"
+  },
+  {
+   "id": "p2-01-05",
+   "part": "p2",
+   "unit": 1,
+   "title": "Shakespeare 2: the tragedies and Roman plays",
+   "scope": "Hamlet, Othello, Lear, Macbeth, Romeo, Caesar, Antony, Coriolanus, Timon, Titus"
+  },
+  {
+   "id": "p2-01-06",
+   "part": "p2",
+   "unit": 1,
+   "title": "Shakespeare 3: problem plays, romances and the critics",
+   "scope": "Measure, All's Well, Troilus; Pericles to The Tempest; Shakespeare criticism from Jonson to Greenblatt; adaptations"
+  },
+  {
+   "id": "p2-01-07",
+   "part": "p2",
+   "unit": 1,
+   "title": "Ben Jonson and the Jacobeans",
+   "scope": "humours, Volpone, Alchemist; Webster, Middleton, Dekker, Heywood, Marston, Tourneur, Ford, Massinger, Beaumont and Fletcher, masque, closing of theatres"
+  },
+  {
+   "id": "p2-01-08",
+   "part": "p2",
+   "unit": 1,
+   "title": "Restoration to Sheridan",
+   "scope": "heroic play, comedy of manners, Etherege, Wycherley, Congreve, Behn, Dryden, Otway, Farquhar, Collier, Gay, sentimental comedy, Goldsmith, Sheridan, closet drama"
+  },
+  {
+   "id": "p2-01-09",
+   "part": "p2",
+   "unit": 1,
+   "title": "Ibsen to Eliot: the modern stage begins",
+   "scope": "Ibsen, Strindberg, Chekhov, Shaw, Wilde, Galsworthy, Irish theatre, Synge, Yeats, O'Casey, verse drama, Eliot, Fry"
+  },
+  {
+   "id": "p2-01-10",
+   "part": "p2",
+   "unit": 1,
+   "title": "Absurd, epic and British theatre since 1950",
+   "scope": "Brecht, Artaud, Beckett, Ionesco, Genet, Pinter, Albee, Osborne, Wesker, Bond, Stoppard, Shaffer, Churchill, Kane, Friel"
+  },
+  {
+   "id": "p2-01-11",
+   "part": "p2",
+   "unit": 1,
+   "title": "American drama",
+   "scope": "O'Neill, Glaspell, Odets, Wilder, Williams, Miller, Hansberry, Albee, Baraka, Shepard, Mamet, Wilson, Kushner, Parks"
+  },
+  {
+   "id": "p2-01-12",
+   "part": "p2",
+   "unit": 1,
+   "title": "Indian, African and Caribbean drama",
+   "scope": "Sanskrit drama, Tagore, Karnad, Tendulkar, Sircar, Rakesh, Dattani, Currimbhoy, Padmanabhan, Mahasweta; Soyinka, Fugard, Ngugi, Aidoo, Clark, Walcott; others"
+  },
+  {
+   "id": "p2-01-13",
+   "part": "p2",
+   "unit": 1,
+   "title": "Terms, forms and theory of drama",
+   "scope": "tragedy, comedy, kinds, unities, hamartia, anagnorisis, peripeteia, catharsis, soliloquy, aside, irony, chorus, stage types, Stanislavski, Grotowski, Boal"
+  },
+  {
+   "id": "p2-02-01",
+   "part": "p2",
+   "unit": 2,
+   "title": "Old and Middle English poetry, and Chaucer",
+   "scope": "Beowulf, Caedmon, Cynewulf, elegies, alliterative verse, Langland, Pearl poet, Gower, Chaucer's works and the Tales, Scottish Chaucerians, ballads"
+  },
+  {
+   "id": "p2-02-02",
+   "part": "p2",
+   "unit": 2,
+   "title": "Tudor verse: Wyatt, Surrey, Sidney, Spenser",
+   "scope": "Tottel, sonnet sequences, Shepheardes Calender, Faerie Queene book by book, Epithalamion, Raleigh, Drayton, Daniel, Elizabeth I"
+  },
+  {
+   "id": "p2-02-03",
+   "part": "p2",
+   "unit": 2,
+   "title": "Shakespeare's sonnets and narrative poems",
+   "scope": "sonnets 1 to 154, fair youth, dark lady, most asked sonnets, Venus, Lucrece, Phoenix"
+  },
+  {
+   "id": "p2-02-04",
+   "part": "p2",
+   "unit": 2,
+   "title": "The Metaphysicals and the Cavaliers",
+   "scope": "Donne poem by poem, Herbert, Marvell, Vaughan, Crashaw, Cowley, Johnson's and Eliot's view; Herrick, Lovelace, Suckling, Carew"
+  },
+  {
+   "id": "p2-02-05",
+   "part": "p2",
+   "unit": 2,
+   "title": "Milton",
+   "scope": "Nativity Ode, L'Allegro, Comus, Lycidas, sonnets, Paradise Lost book by book, Regained, Samson"
+  },
+  {
+   "id": "p2-02-06",
+   "part": "p2",
+   "unit": 2,
+   "title": "Dryden, Pope and the satirists",
+   "scope": "Absalom, Mac Flecknoe, odes, Hudibras, Rape of the Lock, Dunciad, Essays, Epistles, Swift, Gay, Johnson's satires, Montagu"
+  },
+  {
+   "id": "p2-02-07",
+   "part": "p2",
+   "unit": 2,
+   "title": "Gray to Blake: before the Romantics",
+   "scope": "Thomson, Young, Gray, Collins, Goldsmith, Cowper, Crabbe, Burns, Macpherson, Chatterton, Blake in detail"
+  },
+  {
+   "id": "p2-02-08",
+   "part": "p2",
+   "unit": 2,
+   "title": "Wordsworth and Coleridge",
+   "scope": "Lyrical Ballads, Tintern, Immortality, Prelude, Lucy poems, Ancient Mariner, Christabel, Kubla Khan, Dejection, Southey, Scott"
+  },
+  {
+   "id": "p2-02-09",
+   "part": "p2",
+   "unit": 2,
+   "title": "Byron, Shelley, Keats",
+   "scope": "Don Juan, Childe Harold, Vision of Judgment; Prometheus, Ozymandias, West Wind, Adonais, Triumph; odes, Eve of St Agnes, Hyperion, Lamia, letters; Clare, Hemans"
+  },
+  {
+   "id": "p2-02-10",
+   "part": "p2",
+   "unit": 2,
+   "title": "The Victorians",
+   "scope": "Tennyson, Browning, Barrett Browning, Arnold, Clough, Rossettis, Morris, Swinburne, Meredith, Hopkins, Hardy, Housman, Fitzgerald"
+  },
+  {
+   "id": "p2-02-11",
+   "part": "p2",
+   "unit": 2,
+   "title": "War poets, Yeats, Eliot and Pound",
+   "scope": "Georgians, Owen, Sassoon, Brooke, Rosenberg, Imagism, Yeats by phases, Eliot poem by poem, Waste Land section by section, Pound, Lawrence, Edith Sitwell, H.D."
+  },
+  {
+   "id": "p2-02-12",
+   "part": "p2",
+   "unit": 2,
+   "title": "British and Irish poetry since Auden",
+   "scope": "Auden group, Thomas, Movement, Larkin poem by poem, Hughes, Gunn, Hill, Heaney, Harrison, Motion, Duffy, Armitage, laureates, Martians"
+  },
+  {
+   "id": "p2-02-13",
+   "part": "p2",
+   "unit": 2,
+   "title": "American poetry",
+   "scope": "Bradstreet, Wheatley, Bryant, Longfellow, Poe, Whitman, Dickinson, Robinson, Frost, Stevens, Williams, Moore, cummings, Hughes, Lowell, Plath, Sexton, Bishop, Ginsberg, Rich, Angelou, Gluck"
+  },
+  {
+   "id": "p2-02-14",
+   "part": "p2",
+   "unit": 2,
+   "title": "Indian poetry in English",
+   "scope": "Derozio, Dutt, Naidu, Tagore, Aurobindo, Ezekiel, Ramanujan, Kamala Das, Mahapatra, Kolatkar, Daruwalla, Parthasarathy, Mehrotra, de Souza, Alexander, Agha Shahid Ali, Thayil, and the anthologies"
+  },
+  {
+   "id": "p2-02-15",
+   "part": "p2",
+   "unit": 2,
+   "title": "Caribbean, African and world poetry",
+   "scope": "Walcott, Brathwaite, Bennett, Goodison, Okigbo, Soyinka, Okot p'Bitek, Senghor, Wright, Hope, Murray, Atwood, Neruda, Faiz, Rilke, Baudelaire, Dante, Homer, Virgil, Khayyam, haiku"
+  },
+  {
+   "id": "p2-02-16",
+   "part": "p2",
+   "unit": 2,
+   "title": "Metre, forms and figures of speech",
+   "scope": "feet and lines, scansion step by step, sonnet kinds, ode, elegy, ballad, villanelle, sestina, terza rima, rhyme royal, Spenserian, ottava rima, figures with examples"
+  },
+  {
+   "id": "p2-02-17",
+   "part": "p2",
+   "unit": 2,
+   "title": "Unseen poems: how to read one in the exam",
+   "scope": "method, speaker, tone, image, form, kinds of question, real sets worked, practice poems from before 1929"
+  },
+  {
+   "id": "p2-03-01",
+   "part": "p2",
+   "unit": 3,
+   "title": "Before the novel, and its rise",
+   "scope": "Malory, Lyly, Sidney, Nashe, Deloney, Bunyan, Behn, Defoe, Richardson, Fielding, Smollett, Sterne, Goldsmith, Burney, Johnson"
+  },
+  {
+   "id": "p2-03-02",
+   "part": "p2",
+   "unit": 3,
+   "title": "Gothic fiction, Austen and Scott",
+   "scope": "Walpole, Beckford, Radcliffe, Lewis, Godwin, Mary Shelley, Maturin; Austen novel by novel; Edgeworth, Scott, Peacock"
+  },
+  {
+   "id": "p2-03-03",
+   "part": "p2",
+   "unit": 3,
+   "title": "Dickens and Thackeray",
+   "scope": "Dickens novel by novel with characters and openings; Thackeray; serial publication, Disraeli, industrial novel"
+  },
+  {
+   "id": "p2-03-04",
+   "part": "p2",
+   "unit": 3,
+   "title": "The Brontes, Gaskell, George Eliot and mid-Victorians",
+   "scope": "novels one by one; Trollope, Collins, Reade, Kingsley, Braddon, sensation novel"
+  },
+  {
+   "id": "p2-03-05",
+   "part": "p2",
+   "unit": 3,
+   "title": "Hardy and the end of the century",
+   "scope": "Hardy novel by novel, Meredith, Butler, Gissing, Moore, Stevenson, Wilde, Stoker, Haggard, Doyle, New Woman"
+  },
+  {
+   "id": "p2-03-06",
+   "part": "p2",
+   "unit": 3,
+   "title": "James, Conrad, Kipling, Wells, Bennett, Forster",
+   "scope": "major novels and tales, criticism of empire, Edwardians, Maugham, Galsworthy"
+  },
+  {
+   "id": "p2-03-07",
+   "part": "p2",
+   "unit": 3,
+   "title": "The modernists: Joyce, Woolf, Lawrence",
+   "scope": "Portrait, Ulysses episode by episode, Finnegans Wake, Woolf novel by novel, Lawrence, Richardson, Mansfield, Ford"
+  },
+  {
+   "id": "p2-03-08",
+   "part": "p2",
+   "unit": 3,
+   "title": "British fiction, 1930 to 1980",
+   "scope": "Huxley, Orwell, Waugh, Greene, Golding, Murdoch, Spark, Lessing, Fowles, Burgess, Durrell, Amis, Tolkien, Rhys, campus novel, crime"
+  },
+  {
+   "id": "p2-03-09",
+   "part": "p2",
+   "unit": 3,
+   "title": "British and Irish fiction since 1980",
+   "scope": "Rushdie, McEwan, Barnes, Martin Amis, Byatt, Swift, Ishiguro, Carter, Winterson, Mantel, Zadie Smith, Evaristo, Hollinghurst, Banville, Toibin, recent Booker winners"
+  },
+  {
+   "id": "p2-03-10",
+   "part": "p2",
+   "unit": 3,
+   "title": "American fiction to 1900",
+   "scope": "Irving, Cooper, Hawthorne, Poe, Melville, Stowe, Twain, James, Chopin, Crane, Norris, Gilman"
+  },
+  {
+   "id": "p2-03-11",
+   "part": "p2",
+   "unit": 3,
+   "title": "American fiction since 1900",
+   "scope": "Wharton, Dreiser, Cather, Fitzgerald, Hemingway, Faulkner, Steinbeck, Hurston, Wright, Ellison, Bellow, Salinger, Nabokov, Morrison, Walker, Pynchon, DeLillo, Roth, Vonnegut"
+  },
+  {
+   "id": "p2-03-12",
+   "part": "p2",
+   "unit": 3,
+   "title": "Indian novels in English to 1980",
+   "scope": "Rajmohan's Wife, Bengal Peasant Life, Sultana's Dream, Anand, Narayan, Raja Rao, Bhattacharya, Khushwant Singh, Malgonkar, Markandaya, Sahgal, Arun Joshi, Desani, Anita Desai"
+  },
+  {
+   "id": "p2-03-13",
+   "part": "p2",
+   "unit": 3,
+   "title": "Indian novels in English since 1981",
+   "scope": "Rushdie, Ghosh, Seth, Tharoor, Mistry, Roy, Chandra, Kiran Desai, Adiga, Lahiri, Divakaruni, Hariharan, Deshpande, Kapur, Chaudhuri, graphic novels; Indian fiction in translation"
+  },
+  {
+   "id": "p2-03-14",
+   "part": "p2",
+   "unit": 3,
+   "title": "African and Caribbean fiction",
+   "scope": "Achebe, Ngugi, Armah, Aidoo, Emecheta, Head, Gordimer, Coetzee, Okri, Adichie, Gurnah; Lamming, Naipaul, Selvon, Rhys, Harris, Kincaid"
+  },
+  {
+   "id": "p2-03-15",
+   "part": "p2",
+   "unit": 3,
+   "title": "Canada, Australia, South Asia and world fiction",
+   "scope": "Atwood, Munro, Laurence, Ondaatje, White, Carey, Malouf, Keneally, Stead, Hulme, Frame; Sidhwa, Hamid, Shamsie, Hosseini, Selvadurai; Cervantes, Tolstoy, Dostoevsky, Flaubert, Kafka, Mann, Proust, Camus, Borges, Marquez, Kundera, Calvino, Eco, Murakami"
+  },
+  {
+   "id": "p2-03-16",
+   "part": "p2",
+   "unit": 3,
+   "title": "The short story",
+   "scope": "Poe's theory, Chekhov, Maupassant, O. Henry, Joyce, Mansfield, Lawrence, Hemingway, Tagore, Anand, Narayan, Manto, Mahasweta, most asked stories"
+  },
+  {
+   "id": "p2-03-17",
+   "part": "p2",
+   "unit": 3,
+   "title": "How stories are told: terms of fiction",
+   "scope": "plot and story, point of view, narrators, free indirect style, stream of consciousness, flat and round, metafiction, bildungsroman, picaresque, epistolary, magic realism, genres; Forster, Booth, James, Lubbock"
+  },
+  {
+   "id": "p2-04-01",
+   "part": "p2",
+   "unit": 4,
+   "title": "Prose to 1660: More, Bacon, Burton, Browne",
+   "scope": "Alfred, Caxton, More, Ascham, Hakluyt, Bible translations, Bacon's essays one by one, Advancement, Novum Organum, Burton, Browne, Walton, Hobbes, characters; Montaigne"
+  },
+  {
+   "id": "p2-04-02",
+   "part": "p2",
+   "unit": 4,
+   "title": "Milton, Bunyan, Pepys, Dryden, Locke",
+   "scope": "Areopagitica, Of Education, Grace Abounding, diaries, Royal Society and plain style, Locke, Halifax"
+  },
+  {
+   "id": "p2-04-03",
+   "part": "p2",
+   "unit": 4,
+   "title": "The age of Johnson: periodicals to Wollstonecraft",
+   "scope": "Tatler, Spectator and its club, Swift's prose, Defoe, Johnson, Boswell, Gibbon, Burke, Goldsmith, Paine, Godwin, Wollstonecraft, Hume, magazines"
+  },
+  {
+   "id": "p2-04-04",
+   "part": "p2",
+   "unit": 4,
+   "title": "Romantic essayists",
+   "scope": "Lamb and Elia, Hazlitt, De Quincey, Hunt, Landor, Cobbett, Dorothy Wordsworth, reviews and magazines"
+  },
+  {
+   "id": "p2-04-05",
+   "part": "p2",
+   "unit": 4,
+   "title": "Victorian prose",
+   "scope": "Carlyle, Macaulay, Mill, Newman, Ruskin, Arnold, Huxley, Darwin, Pater, Morris, Wilde, Butler"
+  },
+  {
+   "id": "p2-04-06",
+   "part": "p2",
+   "unit": 4,
+   "title": "The twentieth century, and the forms of life-writing",
+   "scope": "Chesterton, Belloc, Beerbohm, Lucas, Strachey, Woolf, Forster, Orwell, Russell, Lawrence, Graves, Brittain; essay, biography, autobiography, memoir, letter, diary, travel, testimonio"
+  },
+  {
+   "id": "p2-04-07",
+   "part": "p2",
+   "unit": 4,
+   "title": "American prose and slave narratives",
+   "scope": "Franklin, Paine, Emerson, Thoreau, Fuller, Douglass, Jacobs, Equiano, Prince, Washington, Du Bois, Baldwin, Angelou, Didion, King"
+  },
+  {
+   "id": "p2-04-08",
+   "part": "p2",
+   "unit": 4,
+   "title": "Indian prose in English",
+   "scope": "Ram Mohan Roy, Dean Mahomed, Vivekananda, Tagore, Aurobindo, Gandhi, Nehru, Ambedkar, Radhakrishnan, Chaudhuri, Naipaul, Dalit and women's autobiographies, Ghosh, Roy, Sen, Guha"
+  },
+  {
+   "id": "p2-04-09",
+   "part": "p2",
+   "unit": 4,
+   "title": "Unseen prose: how to work a passage",
+   "scope": "method, real sets worked, tone, argument, vocabulary in context, practice passages"
+  },
+  {
+   "id": "p2-05-01",
+   "part": "p2",
+   "unit": 5,
+   "title": "What language is: Saussure and after",
+   "scope": "design features, langue and parole, sign, syntagm and paradigm, synchrony, Sapir, Whorf, Bloomfield, Jakobson's functions, Chomsky, Halliday; who said what"
+  },
+  {
+   "id": "p2-05-02",
+   "part": "p2",
+   "unit": 5,
+   "title": "Phonetics and phonology",
+   "scope": "organs, consonant chart, vowels, diphthongs, phoneme, allophone, minimal pair, syllable, stress, intonation, assimilation, elision, RP; transcription practice"
+  },
+  {
+   "id": "p2-05-03",
+   "part": "p2",
+   "unit": 5,
+   "title": "Words: morphology and word formation",
+   "scope": "morpheme, free, bound, inflection, derivation, compounding, blending, clipping, back formation, acronym, conversion, eponym"
+  },
+  {
+   "id": "p2-05-04",
+   "part": "p2",
+   "unit": 5,
+   "title": "Sentences: grammar and syntax",
+   "scope": "word classes, phrases, clauses, traditional to structural, IC analysis, PSG, TG, deep and surface, universal grammar, case grammar, minimalism; usage questions"
+  },
+  {
+   "id": "p2-05-05",
+   "part": "p2",
+   "unit": 5,
+   "title": "Meaning: semantics and pragmatics",
+   "scope": "synonymy to hyponymy, polysemy, homonymy, seven types of meaning, deixis, presupposition, entailment, speech acts, Grice, politeness, face, discourse analysis"
+  },
+  {
+   "id": "p2-05-06",
+   "part": "p2",
+   "unit": 5,
+   "title": "Language in society",
+   "scope": "dialect, register, idiolect, diglossia, pidgin, creole, lingua franca, code-switching, Bernstein, Labov, Trudgill, world Englishes, Kachru, Quirk debate, language death, gender and language"
+  },
+  {
+   "id": "p2-05-07",
+   "part": "p2",
+   "unit": 5,
+   "title": "History of English",
+   "scope": "family tree, Grimm, Verner, Old, Middle, Early Modern, Great Vowel Shift, loan words, dictionaries, Bible, printing, American English"
+  },
+  {
+   "id": "p2-05-08",
+   "part": "p2",
+   "unit": 5,
+   "title": "How languages are learned",
+   "scope": "behaviourism, innateness, critical period, interlanguage, error analysis, contrastive analysis, Krashen, Swain, Long, Vygotsky, Schumann, motivation, bilingualism"
+  },
+  {
+   "id": "p2-05-09",
+   "part": "p2",
+   "unit": 5,
+   "title": "Methods of teaching English",
+   "scope": "grammar translation to post-method in order, founders, features, compared"
+  },
+  {
+   "id": "p2-05-10",
+   "part": "p2",
+   "unit": 5,
+   "title": "Testing, syllabus, stylistics and technology",
+   "scope": "test types, validity, washback, syllabus types, Bloom, needs analysis, ESP, EAP, CALL, corpus, stylistics, foregrounding, cohesion"
+  },
+  {
+   "id": "p2-06-01",
+   "part": "p2",
+   "unit": 6,
+   "title": "From the Company to Macaulay, 1600 to 1835",
+   "scope": "charters, Grant's Observations, 1813, Fort William College, Serampore, Orientalists and Anglicists, Roy's letter, 1833, Macaulay's Minute, Bentinck"
+  },
+  {
+   "id": "p2-06-02",
+   "part": "p2",
+   "unit": 6,
+   "title": "From Wood's Despatch to 1947",
+   "scope": "Hardinge, Wood 1854, universities 1857, Hunter, Curzon, 1904, Sadler, Hartog, Wardha, Sargent, Gandhi, Tagore on English"
+  },
+  {
+   "id": "p2-06-03",
+   "part": "p2",
+   "unit": 6,
+   "title": "English after Independence",
+   "scope": "Articles 343 to 351, 1963 and 1967 Acts, Eighth Schedule, three-language formula, commissions, CIEFL, EFLU, CIIL, NEP 2020"
+  },
+  {
+   "id": "p2-06-04",
+   "part": "p2",
+   "unit": 6,
+   "title": "Indian English",
+   "scope": "varieties, sounds, words, grammar, Kachru, nativisation, Hinglish, Hobson-Jobson, Raja Rao's foreword, standards debate"
+  },
+  {
+   "id": "p2-06-05",
+   "part": "p2",
+   "unit": 6,
+   "title": "English studies and the debates",
+   "scope": "Viswanathan, Joshi, Sunder Rajan, Marathe, Devy, Trivedi, Mukherjee, Chandra, early Indian writing, histories by Iyengar and Naik, Dalit goddess English, translation, future of English"
+  },
+  {
+   "id": "p2-07-01",
+   "part": "p2",
+   "unit": 7,
+   "title": "The idea of culture, Williams and the Birmingham Centre",
+   "scope": "Arnold, Leavis, Eliot, Hoggart, Williams in detail, Thompson, CCCS history, subculture, Hebdige, McRobbie, Willis, Geertz"
+  },
+  {
+   "id": "p2-07-02",
+   "part": "p2",
+   "unit": 7,
+   "title": "Stuart Hall: encoding, representation, identity",
+   "scope": "encoding and decoding, circuit of culture, three readings, two paradigms, identity, policing the crisis, audience studies, Morley, Ang, Radway"
+  },
+  {
+   "id": "p2-07-03",
+   "part": "p2",
+   "unit": 7,
+   "title": "Ideology, hegemony and capital",
+   "scope": "Marx, Gramsci, Althusser, Frankfurt School, Adorno, Horkheimer, Benjamin, Marcuse, Habermas, Bourdieu, Laclau and Mouffe"
+  },
+  {
+   "id": "p2-07-04",
+   "part": "p2",
+   "unit": 7,
+   "title": "Popular culture, media and film",
+   "scope": "mass culture debate, Barthes' Mythologies, Fiske, Storey, Eco, McLuhan, Mulvey, film theory, Debord, Jenkins, Dorfman and Mattelart"
+  },
+  {
+   "id": "p2-07-05",
+   "part": "p2",
+   "unit": 7,
+   "title": "Everyday life, space, postmodern and digital culture",
+   "scope": "Lefebvre, de Certeau, Auge, Soja, Foucault's heterotopia, Baudrillard, Haraway, posthuman, Manovich, food, body, fashion, memory"
+  },
+  {
+   "id": "p2-07-06",
+   "part": "p2",
+   "unit": 7,
+   "title": "Race, nation, diaspora and India",
+   "scope": "Anderson, Gellner, Hobsbawm, Gilroy, hooks, Appadurai, Clifford, Brah, Nandy, Chatterjee, caste and culture, Bollywood, Phule, Ambedkar, Dalit Panthers"
+  },
+  {
+   "id": "p2-08-01",
+   "part": "p2",
+   "unit": 8,
+   "title": "Plato and Aristotle",
+   "scope": "mimesis, Ion, Republic, Phaedrus; Poetics chapter by chapter, Rhetoric; worked comparisons"
+  },
+  {
+   "id": "p2-08-02",
+   "part": "p2",
+   "unit": 8,
+   "title": "Horace, Longinus and the long Middle Ages",
+   "scope": "Ars Poetica, On the Sublime, Quintilian, Plotinus, Augustine, Dante, Boccaccio, Scaliger, Castelvetro, Minturno, Giraldi"
+  },
+  {
+   "id": "p2-08-03",
+   "part": "p2",
+   "unit": 8,
+   "title": "Sidney and his age",
+   "scope": "Gosson, Apology step by step, Puttenham, Campion, Daniel, Webbe, Ascham, Jonson, Bacon on poetry"
+  },
+  {
+   "id": "p2-08-04",
+   "part": "p2",
+   "unit": 8,
+   "title": "The neoclassical critics",
+   "scope": "Corneille, Boileau, Dryden's Essay, Rymer, Dennis, Addison, Pope's Essay, Johnson's Preface and Lives, Hume, Burke on the sublime, Young, Reynolds, Lessing"
+  },
+  {
+   "id": "p2-08-05",
+   "part": "p2",
+   "unit": 8,
+   "title": "The Romantic critics",
+   "scope": "Kant, Schiller, Schlegel, Hegel; Wordsworth's Preface, Coleridge's Biographia, Shelley, Peacock, Keats' letters, Hazlitt, Lamb, De Quincey, Poe, Emerson"
+  },
+  {
+   "id": "p2-08-06",
+   "part": "p2",
+   "unit": 8,
+   "title": "Arnold, Pater, Wilde and Henry James",
+   "scope": "touchstone, high seriousness, function of criticism, Pater's Conclusion, Wilde's dialogues, Ruskin, Sainte-Beuve, Taine, Zola, Tolstoy, James, Bradley"
+  },
+  {
+   "id": "p2-08-07",
+   "part": "p2",
+   "unit": 8,
+   "title": "Eliot, Richards, Empson, Leavis",
+   "scope": "tradition, objective correlative, dissociation, Richards' terms, seven types, Scrutiny, Hulme, Pound, Woolf, Forster, Caudwell, Wilson Knight, L. C. Knights, Spurgeon"
+  },
+  {
+   "id": "p2-08-08",
+   "part": "p2",
+   "unit": 8,
+   "title": "New Criticism, Formalism, Bakhtin and Frye",
+   "scope": "Ransom, Tate, Brooks, Warren, Wimsatt and Beardsley, Burke, Blackmur, Winters; Shklovsky, Propp, Jakobson, Prague; Bakhtin's terms; Chicago; Frye's myths and modes; Abrams; Trilling"
+  },
+  {
+   "id": "p2-08-09",
+   "part": "p2",
+   "unit": 8,
+   "title": "Indian poetics",
+   "scope": "Bharata and rasa, bhava, four critics of the rasa sutra, dhvani, alamkara, riti, vakrokti, auchitya, guna, Tolkappiyam and tinai, sahridaya, modern Indian critics"
+  },
+  {
+   "id": "p2-09-01",
+   "part": "p2",
+   "unit": 9,
+   "title": "Structuralism, semiotics and narratology",
+   "scope": "Saussure's legacy, Levi-Strauss, Barthes, Todorov, Genette, Greimas, Propp, Culler, Eco, Peirce"
+  },
+  {
+   "id": "p2-09-02",
+   "part": "p2",
+   "unit": 9,
+   "title": "Derrida, deconstruction and the Yale critics",
+   "scope": "Derrida's terms, de Man, Miller, Hartman, Bloom, Barbara Johnson, late Barthes"
+  },
+  {
+   "id": "p2-09-03",
+   "part": "p2",
+   "unit": 9,
+   "title": "Foucault",
+   "scope": "discourse, episteme, archaeology, genealogy, panopticon, biopower, author, sexuality"
+  },
+  {
+   "id": "p2-09-04",
+   "part": "p2",
+   "unit": 9,
+   "title": "Psychoanalysis: Freud, Lacan and after",
+   "scope": "Freud's terms, Jung, Lacan's orders, mirror stage, Kristeva, Zizek, Bloom, Deleuze and Guattari, Holland"
+  },
+  {
+   "id": "p2-09-05",
+   "part": "p2",
+   "unit": 9,
+   "title": "Marxist theory",
+   "scope": "base and superstructure, Lukacs, Brecht, Benjamin, Goldmann, Macherey, Althusser, Williams, Eagleton, Jameson"
+  },
+  {
+   "id": "p2-09-06",
+   "part": "p2",
+   "unit": 9,
+   "title": "Feminism",
+   "scope": "waves, Woolf, Beauvoir, Friedan, Millett, Showalter's phases, Gilbert and Gubar, French feminism, Spivak, Mohanty, hooks, womanism, Indian feminism"
+  },
+  {
+   "id": "p2-09-07",
+   "part": "p2",
+   "unit": 9,
+   "title": "Gender and queer theory",
+   "scope": "Butler, Sedgwick, Rich, Rubin, Wittig, Halberstam, Foucault's influence, masculinity studies, Indian texts"
+  },
+  {
+   "id": "p2-09-08",
+   "part": "p2",
+   "unit": 9,
+   "title": "Postcolonial theory",
+   "scope": "Cesaire, Fanon, Said, Spivak, Bhabha, Ngugi, Ashcroft, Subaltern Studies, Ahmad, Chakrabarty, Mbembe, neocolonialism, settler colonialism"
+  },
+  {
+   "id": "p2-09-09",
+   "part": "p2",
+   "unit": 9,
+   "title": "New Historicism and Cultural Materialism",
+   "scope": "Greenblatt, Montrose, White, Gallagher, Dollimore, Sinfield, Williams, thick description"
+  },
+  {
+   "id": "p2-09-10",
+   "part": "p2",
+   "unit": 9,
+   "title": "Phenomenology, hermeneutics and the reader",
+   "scope": "Husserl, Heidegger, Gadamer, Ricoeur, Hirsch, Poulet, Ingarden, Iser, Jauss, Fish, Holland, Rosenblatt, speech acts"
+  },
+  {
+   "id": "p2-09-11",
+   "part": "p2",
+   "unit": 9,
+   "title": "Postmodernism",
+   "scope": "Lyotard, Baudrillard, Jameson, Hassan, Hutcheon, Habermas, Eagleton, McHale, modern and postmodern compared"
+  },
+  {
+   "id": "p2-09-12",
+   "part": "p2",
+   "unit": 9,
+   "title": "Ecocriticism and the newer studies",
+   "scope": "Glotfelty, Buell, Garrard, Nixon, Shiva, Guha, Naess, Clark; trauma, memory, affect, disability, posthuman, digital humanities, world literature, translation studies"
+  },
+  {
+   "id": "p2-09-13",
+   "part": "p2",
+   "unit": 9,
+   "title": "Dalit, tribal and indigenous studies",
+   "scope": "Ambedkar, Limbale, Guru, Rege, Ilaiah, Valmiki, Bama, Dangle, tribal writing, aesthetics, autobiographies"
+  },
+  {
+   "id": "p2-10-01",
+   "part": "p2",
+   "unit": 10,
+   "title": "What literary research is, step by step",
+   "scope": "types, topic, question, hypothesis, review, proposal, argument; inductive and deductive; interdisciplinary"
+  },
+  {
+   "id": "p2-10-02",
+   "part": "p2",
+   "unit": 10,
+   "title": "Sources, libraries, bibliography and editing",
+   "scope": "primary and secondary, archives, databases, catalogues; enumerative to textual bibliography, stemma, copy-text, Greg, Bowers, McGann, variorum, folio, quarto, ghost words"
+  },
+  {
+   "id": "p2-10-03",
+   "part": "p2",
+   "unit": 10,
+   "title": "MLA 9, with APA and Chicago",
+   "scope": "core elements, containers, works cited for every common source, in-text, quotations, titles, format of paper; quick APA and Chicago; spot the right entry"
+  },
+  {
+   "id": "p2-10-04",
+   "part": "p2",
+   "unit": 10,
+   "title": "Plagiarism, ethics and the parts of a thesis",
+   "scope": "kinds of plagiarism, UGC 2018 levels, paraphrase, abbreviations and Latin terms, abstract, appendix, glossary, index, footnotes"
+  },
+  {
+   "id": "p2-10-05",
+   "part": "p2",
+   "unit": 10,
+   "title": "Methods, journals and measures",
+   "scope": "qualitative, quantitative, interview, oral history, ethnography, discourse analysis, archival; peer review, impact factor, h-index, ISBN, ISSN, DOI, ORCID; key books on research"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+# id: pr-p1-02-07
+# title: Practice: Writing it up: thesis, article, referencing
+# paper: 1
+# lesson: p1-02-07
+
+N: 1
+U: 2
+T: In-text citation, styles
+Q: Match the style in List I with its sign in the text in List II.
+|! List I | List II |
+| A. APA | I. (Geertz 5) |
+| B. MLA | II. [5] |
+| C. IEEE | III. a raised number that leads to a footnote |
+| D. Oxford | IV. (Geertz, 1973, p. 5) |
+a) A-IV, B-I, C-II, D-III
+b) A-I, B-IV, C-II, D-III
+c) A-IV, B-I, C-III, D-II
+d) A-IV, B-II, C-I, D-III
+ANS: a
+EXP: APA gives author, year and page (A-IV), which removes b. MLA gives only author and page (B-I), which removes d. Square brackets with a number belong to IEEE, and Oxford uses footnotes.
+
+N: 2
+U: 2
+T: Order of an article
+Q: Arrange these parts of a research article in the order in which they are printed.
+A. Discussion
+B. Methods
+C. Abstract
+D. Results
+E. Introduction
+a) E, C, B, D, A
+b) C, E, B, A, D
+c) C, B, E, D, A
+d) C, E, B, D, A
+ANS: d
+EXP: The abstract is printed first, although it is often written last. Then follow why (E), how (B), what was found (D) and what it means (A). Option b discusses results before giving them.
+
+N: 3
+U: 2
+T: Latin abbreviations
+Q: In a set of footnotes, "ibid." tells the reader that the source is
+a) any work cited earlier in the book
+b) the same as in the note immediately before
+c) written by several authors
+d) to be compared with another work
+ANS: b
+EXP: Ibid. (ibidem, in the same place) can be used only when the source is the one just cited. For a work cited further back the old form is op. cit., which is what option a describes. Several authors are et al., and "compare" is cf.
+
+N: 4
+U: 2
+T: References and bibliography
+Q: A list at the end of a dissertation contains 80 works. The text cites 62 of them; the scholar read the other 18 but did not cite them. The list is best called
+a) References
+b) Works Cited
+c) Bibliography
+d) Index
+ANS: c
+EXP: A bibliography may include works that were consulted but not cited. "References" in the strict sense, and "Works Cited" in MLA, list only the cited ones. An index is a list of names and topics with page numbers.
+
+N: 5
+U: 2
+T: Workshop
+Q: Thirty college teachers meet for three days. They learn to write test items, prepare items in groups and improve them with an expert. This gathering is a
+a) symposium
+b) workshop
+c) colloquium
+d) conference
+ANS: b
+EXP: The participants do the work and go home with a skill, which is the mark of a workshop. In a conference they would mainly present and hear papers on many topics. In a symposium a few experts would speak on one theme.
+
+N: 6
+U: 2
+T: Symposium
+Q: At a meeting on "Should board examinations stay?" a lawyer, a psychologist, a principal and an economist each speak on the same question from their own field, and the audience then puts questions. This is closest to
+a) a workshop
+b) a conference with parallel sessions
+c) a tutorial
+d) a symposium
+ANS: d
+EXP: One theme and several experts, each with a different angle, make a symposium. A conference would spread over many themes and papers. Nobody is trained in a skill, so it is not a workshop.
+
+N: 7
+U: 2
+T: Appendix
+Q: Where in a thesis should the full text of a six-page questionnaire be placed?
+a) In an appendix
+b) In the chapter on results
+c) In the preface
+d) In the abstract
+ANS: a
+EXP: An appendix holds material that the reader may want to check but that would break the flow of a chapter. The chapter on method may describe the questionnaire in a paragraph and point to the appendix. The results chapter gives the answers, not the form.
+
+N: 8
+U: 2
+T: APA, book entry
+Q: Which entry follows the APA style (7th edition) for a book?
+a) Said, Edward W. *Orientalism*. Pantheon Books, 1978.
+b) Edward W. Said, *Orientalism* (Pantheon Books, 1978), 3.
+c) Said, E. W. (1978). *Orientalism*. Pantheon Books.
+d) Said EW. Orientalism. New York: Pantheon Books; 1978.
+ANS: c
+EXP: APA puts the year in brackets right after the author and gives only initials. Option a is MLA, with the full first name and the year at the end. Option b is a Chicago footnote, and d is Vancouver.
+
+N: 9
+U: 2
+T: Abstract
+Q: Read the two statements about the abstract of a research article.
+Statement I: It should make sense to a reader who does not have the full article.
+Statement II: It should contain a full review of earlier studies with long quotations.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: An abstract is read alone in databases, so it must stand alone. It gives aim, method, main result and conclusion in one paragraph, which leaves no room for a review or for quotations. Those belong to the introduction or a separate chapter.
+
+N: 10
+U: 2
+T: Results and discussion
+Q: "Marks may have risen because the pupils of this group already knew one another." In which section of an article does this sentence belong?
+a) Abstract
+b) Methods
+c) Results
+d) Discussion
+ANS: d
+EXP: "May have risen because" offers an explanation of a finding, and explaining is the work of the discussion. The results section would only report that marks rose, and by how much. That makes c the near miss.
+
+N: 11
+U: 2
+T: Order of the reference list
+Q: In which style is the list at the end arranged in the order in which the sources first appear in the text?
+a) Vancouver
+b) APA
+c) MLA
+d) Harvard
+ANS: a
+EXP: Vancouver numbers the sources as they turn up, so source 1 is the first one cited. APA, MLA and Harvard give the name in the text, so their lists run alphabetically, and the reader can find the name.
+
+N: 12
+U: 2
+T: Numbered and author-date styles
+Q: Read the assertion and the reason.
+Assertion (A): In a paper that uses a numbered style, the citation in the sentence does not show how old the cited study is.
+Reason (R): In a numbered style the sign in the text is only a number that points to the full entry.
+a) Both A and R are true but R is not the correct explanation of A
+b) Both A and R are true and R is the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: b
+EXP: The year stands only in the list, because the text carries nothing but the number, so R explains A. In APA the year stands beside the name, which is one reason why the social sciences prefer it.

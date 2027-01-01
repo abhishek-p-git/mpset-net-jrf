@@ -1,0 +1,203 @@
+# id: pr-p1-07-01
+# title: Practice: Fast arithmetic for data sets
+# paper: 1
+# lesson: p1-07-01
+
+P: Grants given to four state libraries (in Rs lakh). Data made up for practice.
+|! Library | 2022 | 2023 | 2024 | 2025 |
+| P | 320 | 368 | 400 | 460 |
+| Q | 250 | 300 | 345 | 414 |
+| R | 480 | 456 | 513 | 540 |
+| S | 150 | 180 | 225 | 270 |
+
+N: 1
+U: 7
+T: Per cent growth, counting
+Q: How many times in the table does the grant of a library grow by exactly 20% over the year before?
+a) 2
+b) 3
+c) 4
+d) 5
+ANS: c
+EXP: Look for a rise of one fifth of the old figure: Q in 2023 (50 on 250), Q in 2025 (69 on 345), S in 2023 (30 on 150) and S in 2025 (45 on 225). That is 4. P grows by 15% twice, and S in 2024 by 25%, which are the near misses.
+
+N: 2
+U: 7
+T: Per cent more than, totals
+Q: The total of the four grants in 2025 is about what per cent more than the total in 2022?
+a) 28.7%
+b) 40.3%
+c) 71.3%
+d) 140.3%
+ANS: b
+EXP: Totals are 1,200 in 2022 and 1,684 in 2025. "More than the total in 2022" makes 1,200 the base: 484/1,200 = 40.3%. Option a divides by 1,684, and option d forgets to take away 100%.
+
+N: 3
+U: 7
+T: Fraction to per cent
+Q: The grant of library R in 2023 is about what per cent of its grant in 2024?
+a) 88.9%
+b) 112.5%
+c) 87.5%
+d) 91.2%
+ANS: a
+EXP: 456/513 cancels by 57 (their difference) to 8/9, which is 88.9%. Option b is the fraction upside down (9/8), and option c is 7/8, the neighbour of 8/9 in the table of fractions.
+
+N: 4
+U: 7
+T: Ratio of two totals
+Q: What is the ratio of the grants of P and Q together in 2022 to the grants of R and S together in 2025?
+a) 27 : 19
+b) 19 : 21
+c) 57 : 80
+d) 19 : 27
+ANS: d
+EXP: 320 + 250 = 570 and 540 + 270 = 810. Both divide by 30: 19 : 27. Option a has the sides swapped, and option b takes R and S from 2022 (630).
+
+N: 5
+U: 7
+T: Projecting the same growth
+Q: If the grant of Q in 2026 grows at the same rate as it did in 2025, what will it be, in Rs lakh?
+a) 476.1
+b) 483.0
+c) 496.8
+d) 538.2
+ANS: c
+EXP: The rate in 2025 was 69/345 = 20%, so 2026 is 414 x 1.2 = 496.8. Option b repeats the rise of 69 lakh, but the same rate on a bigger base gives a bigger rise.
+P: end
+
+N: 6
+U: 7
+T: Comparing fractions
+Q: Which of these fractions is the largest?
+a) 45/62
+b) 52/73
+c) 37/52
+d) 61/84
+ANS: d
+EXP: Compare in pairs by cross-multiplying. 61 x 62 = 3,782 and 45 x 84 = 3,780, so 61/84 beats 45/62 by a hair, and 45/62 beats the other two. Rounding to 73% would not settle it, which is why the exact products are needed when values are this close.
+
+N: 7
+U: 7
+T: Per cent more and less
+Q: Read the assertion and the reason.
+Assertion (A): If shop X sells 25% more than shop Y, then shop Y sells 20% less than shop X.
+Reason (R): The two percentages are worked out on different bases.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: Let Y be 100; then X is 125. The gap of 25 is 25% of Y but 25/125 = 20% of X. The figure changes only because the base changes, so R explains A.
+
+N: 8
+U: 7
+T: Points and per cent
+Q: The pass rate of a college went up from 40% to 50% in one year. Which statements must be true?
+I. It rose by 10 percentage points.
+II. It rose by 25 per cent.
+III. The number of students who passed rose by 25 per cent.
+a) I only
+b) I and II only
+c) II and III only
+d) I, II and III
+ANS: b
+EXP: 50 - 40 is 10 points, and 10/40 is 25%. Statement III would hold only if the same number of students appeared in both years, and the question does not say so.
+
+N: 9
+U: 7
+T: The base of a percentage
+Q: A sold 90 books and B sold 120. Match the phrase with its value.
+| A. A's sales as a per cent of B's | I. 25% |
+| B. B's sales as a per cent of A's | II. 33.3% |
+| C. Per cent by which A sold less than B | III. 75% |
+| D. Per cent by which B sold more than A | IV. 133.3% |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-III, C-I, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-II, C-I, D-IV
+ANS: c
+EXP: 90/120 = 75% and 120/90 = 133.3%. The gap is 30: on B's 120 it is 25% less, on A's 90 it is 33.3% more. Option a swaps the last two, which is the wrong base in both.
+
+N: 10
+U: 7
+T: Weighted average
+Q: In three sections of 40, 60 and 100 students the average marks are 55, 65 and 70. What is the average of all 200 students?
+a) 65.5
+b) 63.3
+c) 67.5
+d) 64.0
+ANS: a
+EXP: (40 x 55 + 60 x 65 + 100 x 70)/200 = 13,100/200 = 65.5. Option b is the simple average of 55, 65 and 70, which treats the sections as equal; the largest section pulls the true value up towards 70.
+
+N: 11
+U: 7
+T: Approximation
+Q: Which value is closest to 19.8% of 1,512 added to 33.2% of 897?
+a) 560
+b) 640
+c) 680
+d) 600
+ANS: d
+EXP: Read it as one fifth of 1,500 and one third of 900: 300 + 300 = 600. The exact value is 597.2. The options are 40 apart, so rounding is safe.
+
+N: 12
+U: 7
+T: Finding the old value
+Q: After a rise of 15% the sales of a bookshop are Rs 4,738 (thousand). What were they before the rise, in Rs thousand?
+a) 4,027
+b) 4,120
+c) 4,190
+d) 4,060
+ANS: b
+EXP: New = old x 1.15, so old = 4,738/1.15 = 4,120. Option a takes 15% off the new figure, but the 15% was counted on the old one.
+
+N: 13
+U: 7
+T: Ordering growth rates
+Q: Sales of four firms changed as follows. Arrange the firms from the lowest to the highest per cent growth.
+A. 80 to 100
+B. 150 to 183
+C. 240 to 294
+D. 60 to 76
+a) D, A, B, C
+b) B, A, C, D
+c) B, C, A, D
+d) D, A, C, B
+ANS: c
+EXP: The growth is 25% for A, 33/150 = 22% for B, 54/240 = 22.5% for C and 16/60 = 26.7% for D. So B, C, A, D. Option a is the order of the rises in plain numbers (16, 20, 33, 54). D has the smallest rise and yet the highest growth, because its base is the smallest.
+
+N: 14
+U: 7
+T: Average, overlapping groups
+Q: The average of seven yearly figures is 84. The average of the first four is 80 and of the last four is 90. What is the figure of the fourth year?
+a) 85
+b) 88
+c) 90
+d) 92
+ANS: d
+EXP: First four add up to 320, last four to 360, all seven to 588. The fourth year is counted twice, so it is 320 + 360 - 588 = 92. Option a is the average of 80 and 90, which has nothing to do with one year.
+
+N: 15
+U: 7
+T: Rounding a fraction
+Q: Two statements are given on rounding in a fraction.
+Statement I: If the top is rounded up and the bottom is rounded down, the two errors partly cancel.
+Statement II: If the top and the bottom are both raised by the same per cent, the value does not change.
+a) Both Statement I and Statement II are correct
+b) Statement I is not correct but Statement II is correct
+c) Statement I is correct but Statement II is not correct
+d) Both Statement I and Statement II are incorrect
+ANS: b
+EXP: A bigger top and a smaller bottom both push the value up, so the errors add; they cancel only when both are rounded the same way. Statement II holds because the same factor cancels, as in 412/1,187 and 416/1,200.
+
+N: 16
+U: 7
+T: Shares as fractions
+Q: In a library one eighth of the books are in Hindi, one sixth are in Urdu, and the remaining 8,500 are in English. How many books does the library have?
+a) 12,000
+b) 11,050
+c) 13,600
+d) 10,979
+ANS: a
+EXP: 1/8 + 1/6 = 7/24, so English is 17/24 of the whole. 8,500/17 = 500 and 500 x 24 = 12,000. Option d adds 7/24 of 8,500 to 8,500, which takes the wrong base: the fractions are of the whole library, not of the English books.

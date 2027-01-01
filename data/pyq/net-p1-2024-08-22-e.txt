@@ -1,0 +1,699 @@
+# id: net-p1-2024-08-22-e
+# title: UGC NET Paper 1, 22 August 2024, evening
+# exam: UGC NET
+# cycle: June 2024
+# short: 22 Aug 2024 E
+# paper: 1
+# held: 22 August 2024, second shift
+# sort: 2024.06
+# key: Answer key published by Vision JRF (a coaching site, not NTA); the page does not say whether it follows NTA's final key
+# source: https://visionjrf.com/previous-year-papers/p1-2024-08-22-e (the data table of questions 1-5 from https://prepp.in/paper/ugc-net-paper-1-previous-paper-22-aug-2024-shift-2-684f1b8563117ebe8076db65)
+# complete: no, 48 of 50; questions 13 and 34 left out because they are given only as pictures we could not read
+
+P: Profit, in lakh rupees, earned by five retail stores from 2018 to 2023. Profit = Income - Investment.
+|! Store | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| A | 12 | 18 | 24 | 21 | 15 | 30 |
+| B | 9 | 15 | 18 | 12 | 21 | 24 |
+| C | 27 | 33 | 24 | 21 | 30 | 36 |
+| D | 15 | 12 | 18 | 9 | 9 | 21 |
+| E | 18 | 21 | 15 | 15 | 12 | 24 |
+
+N: 1
+U: 7
+L: p1-07-02
+T: Percentage increase, table
+Q: The profit of Store A in 2023 is about ____% more than its profit in 2019.
+a) 40
+b) 66.67
+c) 266
+d) 33.33
+ANS: b
+EXP: Store A rises from 18 to 30, so the increase is 12/18 x 100 = 66.67%. Dividing the same 12 by the newer value 30 gives 40, which is the trap in option a.
+
+N: 2
+U: 7
+L: p1-07-02
+T: Percentage change, table
+Q: Take the percentage change in profit of store A between 2018 and 2019, of B between 2018 and 2019, of D between 2018 and 2022 and of E between 2018 and 2022. Which store has the greatest percentage change?
+a) A
+b) B
+c) D
+d) E
+ANS: b
+EXP: A: 6/12 = 50%. B: 6/9 = 66.7%. D: 6/15 = 40% (a fall). E: 6/18 = 33.3% (a fall). The change is 6 in every case, so the store with the smallest starting value, B with 9, has the greatest percentage.
+
+N: 3
+U: 7
+L: p1-07-02
+T: Profit per cent, table
+Q: What should the income of store D be in 2020 for its profit per cent to be 30%?
+a) Rs 33 lakh
+b) Rs 42 lakh
+c) Rs 60 lakh
+d) Rs 78 lakh
+ANS: d
+EXP: D's profit in 2020 is 18 lakh. 30% of investment = 18, so investment = 60, and income = 60 + 18 = 78 lakh. Option c is the investment; the question asks for the income.
+
+N: 4
+U: 7
+L: p1-07-02
+T: Ratio, table
+Q: If stores C and E each earned a profit of 20% in 2019, what is the ratio of C's investment to E's investment?
+a) 7:11
+b) 1:5
+c) 5:1
+d) 11:7
+ANS: d
+EXP: At the same rate of profit, investments are in the ratio of the profits: 33:21 = 11:7. (In full: 33/0.2 = 165 and 21/0.2 = 105 lakh.) Option a is the same ratio turned round, so keep the order C to E.
+
+N: 5
+U: 7
+L: p1-07-02
+T: Income and investment, table
+Q: The owner of store C invests Rs 9 lakh in 2021. What should D's investment be in that year for D's income to be double the income of C?
+a) Rs 51 lakh
+b) Rs 6 lakh
+c) Rs 50,000
+d) Rs 33 lakh
+ANS: a
+EXP: C's income = 9 + 21 = 30 lakh, so D's income must be 60 lakh. D's profit in 2021 is 9 lakh, so its investment = 60 - 9 = 51 lakh.
+
+P: end
+
+N: 6
+U: 1
+L: p1-01-05
+T: Classroom resources
+Q: Match the kinds of classroom resources in List I with the descriptions in List II.
+| List I (Kind) | List II (Description) |
+| A. Simple resources | I. Not easily bought, measured or adjusted, such as instructional approaches and teaching philosophies |
+| B. Compound resources | II. Hard to discern and measure, often embedded in a web of relationships and practices such as decision-making and teacher accountability |
+| C. Complex resources | III. Physical objects that can be directly bought, adjusted and measured, such as textbooks, blackboards and chalk |
+| D. Abstract resources | IV. Two or more resources used together, such as smaller classes and the use of technology |
+a) A-I, B-II, C-III, D-IV
+b) A-IV, B-III, C-II, D-I
+c) A-IV, B-III, C-I, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: Simple resources are things you can buy (A-III) and compound ones join two or more (B-IV). Both of these occur only in option d, so you need not decide between the two vague descriptions of complex and abstract resources.
+
+N: 7
+U: 1
+L: p1-01-04
+T: Question-answer technique
+Q: Which of these cannot be a proper motive for using the question-answer technique in teaching?
+a) To test knowledge
+b) To locate a difficulty
+c) To intimidate and hamper self-confidence
+d) To promote thinking and originality
+ANS: c
+EXP: Questions test, diagnose and provoke thought. A question meant to frighten shuts the learner up, which defeats the whole purpose of the technique.
+
+N: 8
+U: 1
+L: p1-01-04
+T: SWAYAM
+Q: The acronym SWAYAM stands for
+a) Scopus Web of Attentive learning for Youth and Apt Minds
+b) Social Web of Agent learning for Youth and Adult Minds
+c) Study Webs of Active learning for Young Aspiring Minds
+d) Science Web of Aspirants and Young Active Minds
+ANS: c
+EXP: The full form is Study Webs of Active-learning for Young Aspiring Minds. It is the national MOOC platform, launched in 2017. "Study Webs" at the start is enough to pick the right option.
+
+N: 9
+U: 1
+L: p1-01-04
+T: Critical thinking
+Q: Which of these are parts of developing critical and logical thinking?
+A. Identifying the problems
+B. Analysing the problems
+C. Establishing subjective truths
+D. Selecting relevant facts and principles
+E. Drawing inferences and conclusions
+a) A and C only
+b) A, B and C only
+c) A, B and D only
+d) A, B, D and E only
+ANS: d
+EXP: Critical thinking moves from a problem through analysis and relevant facts to a conclusion that others can check. A "subjective truth" cannot be checked, so C goes out. Option c is the trap, because it stops before the conclusion is drawn.
+
+N: 10
+U: 1
+L: p1-01-02
+T: Learning styles, Myers-Briggs
+Q: Match the Myers-Briggs types of learner in List I with the indicators in List II.
+| List I (Learner) | List II (Indicator) |
+| A. Judging learners | I. Depend on outside stimulation and interaction to engage in learning |
+| B. Extrovert learners | II. Decide impersonally by analysis and logic, and prefer clear courses and outcomes |
+| C. Intuitors | III. Want to know only the essentials, act quickly and do not tolerate ambiguity |
+| D. Thinkers | IV. Look for patterns and relationships among facts, and infer and guess from context |
+a) A-II, B-III, C-I, D-IV
+b) A-IV, B-I, C-III, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-I, B-II, C-III, D-IV
+ANS: c
+EXP: Extroverts draw energy from interaction (B-I) and thinkers decide by logic (D-II), which leaves b and c. Intuitors look for patterns and read between the lines (C-IV), so c. Judging types like matters settled quickly.
+
+N: 11
+U: 2
+L: p1-02-01
+T: Qualitative research
+Q: Qualitative research is generally associated with
+a) an inductive approach
+b) a deductive approach
+c) positivism
+d) objectivism
+ANS: a
+EXP: Qualitative work starts from particular data and builds up categories or a theory, which is induction. Deduction, positivism and objectivism all belong to the quantitative side, so three of the options are one family and the odd one is the answer.
+
+N: 12
+U: 2
+L: p1-02-02
+T: Longitudinal design
+Q: Qualitative content analysis of documents that belong to different periods of time corresponds to which research design?
+a) Cross-sectional
+b) Longitudinal
+c) Case study
+d) Comparative
+ANS: b
+EXP: A longitudinal design follows something across time, and documents from different periods let you trace change even when the analysis is done in one sitting. A cross-sectional study takes a single point in time.
+
+N: 14
+U: 2
+L: p1-02-08
+T: Plagiarism, UGC 2018 levels
+Q: Under the UGC Regulations of 2018 on plagiarism, for which similarity percentages is a student asked to submit a revised thesis?
+A. 12%
+B. 27%
+C. 46%
+D. 66%
+E. 70%
+a) A, B and C only
+b) B, C and D only
+c) C, D and E only
+d) A and B only
+ANS: a
+EXP: Similarity above 10 and up to 40% (level 1) means a revised script within six months. Above 40 and up to 60% (level 2) the student is debarred from submitting a revised script for a year, so it comes later but still comes. Above 60% (level 3) the registration is cancelled, which rules out D and E.
+
+N: 15
+U: 2
+L: p1-02-05
+T: Scales of measurement
+Q: Match the types of variables in List I with the examples in List II.
+| List I (Variable) | List II (Example) |
+| A. Nominal | I. Level of anger |
+| B. Ordinal | II. Crop yield |
+| C. Interval | III. Type of forest |
+| D. Ratio | IV. Temperature in Fahrenheit |
+a) A-I, B-II, C-IV, D-III
+b) A-I, B-II, C-III, D-IV
+c) A-III, B-I, C-IV, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: c
+EXP: Forest type is only a name, anger can be ranked, Fahrenheit has equal steps but no true zero, and yield can really be zero. Temperature in Fahrenheit or Celsius is the standard example of an interval scale; temperature in kelvin would be ratio.
+
+N: 16
+U: 4
+L: p1-04-01
+T: Communication in ancient India, Bhimbetka
+Q: Which ancient site in India is known for the oldest forms of human communication?
+a) Dholavira
+b) Bhimbetka
+c) Ropar
+d) Sinauli
+ANS: b
+EXP: The rock shelters of Bhimbetka in Madhya Pradesh hold prehistoric paintings, which count as early visual communication. Dholavira and Ropar are Harappan sites of a much later time, and Sinauli is known for its burials.
+
+N: 17
+U: 4
+L: p1-04-01
+T: Communication process
+Q: Without whom can the process of communication not be completed?
+a) Receiver
+b) Media
+c) Writer
+d) Expert
+ANS: a
+EXP: A message that reaches nobody is only an expression, so a receiver is needed to decode it and respond. People can talk face to face without any media, and a writer or an expert is only one kind of sender.
+
+N: 18
+U: 4
+L: p1-04-01
+T: Communication process, order
+Q: Arrange these four parts of communication in the proper sequence.
+A. Transmission
+B. Encoding
+C. Sender
+D. Feedback
+a) C, B, A, D
+b) B, A, C, D
+c) D, C, B, A
+d) A, B, C, D
+ANS: a
+EXP: The sender has an idea, encodes it, transmits it through a channel, and the receiver's feedback comes last. Encoding must come before transmission, because only a coded message can travel.
+
+N: 19
+U: 4
+L: p1-04-01
+T: Communication, definitions
+Q: Which are correct definitions of communication?
+A. The process of ideating, searching and telling
+B. The process of sending, receiving and interpreting a message
+C. Social interaction through messages
+D. The process of thinking, writing and channelising messages
+a) A and B only
+b) A and C only
+c) B and D only
+d) B and C only
+ANS: d
+EXP: Communication needs two sides. B includes both sending and receiving, and C is George Gerbner's well-known definition, social interaction through messages. A and D stop at the sender and leave the receiver out.
+
+N: 20
+U: 4
+L: p1-04-01
+T: Types of communication
+Q: Match the terms in List I with the examples in List II.
+| List I (Term) | List II (Example) |
+| A. Formal communication | I. Religious discourses |
+| B. Informal communication | II. Questioning oneself after making a mistake |
+| C. Group communication | III. Taking part in a meeting |
+| D. Intra-personal communication | IV. Conversation in the canteen |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-I, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: Questioning oneself is intrapersonal (D-II), and only option c has that pair. Canteen talk is informal, a meeting follows a formal order, and a religious discourse is addressed to a group.
+
+N: 21
+U: 5
+L: p1-05-06
+T: Successive discounts
+Q: A shopkeeper first raises the price of an item by 12% and then announces a discount of 20%. What is the actual discount on the original price?
+a) 12.6%
+b) 10.4%
+c) 14.2%
+d) 12%
+ANS: b
+EXP: 1.12 x 0.80 = 0.896, so the price is 89.6% of the original and the real discount is 10.4%. By formula: +12 - 20 - (12 x 20)/100 = -10.4. Simple subtraction would give 8%, which is wrong.
+
+N: 22
+U: 5
+L: p1-05-07
+T: Trains
+Q: A train 200 m long runs at a constant speed of 20 m/s. How long does it take to cross completely a railway platform 1000 m long?
+a) 1 minute
+b) 1.5 minutes
+c) 2 minutes
+d) 2.5 minutes
+ANS: a
+EXP: To cross a platform the train covers its own length too: 200 + 1000 = 1200 m, and 1200/20 = 60 seconds. Speed and length are both in metres, so no conversion is needed.
+
+N: 23
+U: 5
+L: p1-05-04
+T: Fractions
+Q: Arrange these fractions in decreasing order.
+A. 17/21
+B. 15/19
+C. 13/16
+D. 14/17
+a) D, C, B, A
+b) A, B, C, D
+c) C, D, B, A
+d) D, C, A, B
+ANS: d
+EXP: Subtract each from 1: 4/21, 4/19, 3/16, 3/17, that is 0.190, 0.211, 0.1875, 0.176. The smaller the gap, the larger the fraction, so 14/17 > 13/16 > 17/21 > 15/19. With equal numerators in the gaps (4/21 and 4/19) the larger denominator gives the smaller gap.
+
+N: 24
+U: 5
+L: p1-05-01
+T: Number series, cubes
+Q: Which of these numbers occur in the series 0, 7, 26, 63, 124, ...?
+A. 344
+B. 511
+C. 215
+D. 730
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: b
+EXP: The terms are cubes minus 1: 1 - 1, 8 - 1, 27 - 1, 64 - 1, 125 - 1. So 216 - 1 = 215 and 512 - 1 = 511 belong. 344 and 730 are cubes plus 1 (343 + 1 and 729 + 1).
+
+N: 25
+U: 5
+L: p1-05-02
+T: Coding and decoding
+Q: Match the words in List I with their codes in List II.
+| List I (Word) | List II (Code) |
+| A. PRIME | I. NPGKC |
+| B. SIGHT | II. QGEFR |
+| C. QUITE | III. OSGRC |
+| D. RHYME | IV. PFWKC |
+a) A-I, B-II, C-III, D-IV
+b) A-II, B-III, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: a
+EXP: Every letter moves two places back: P to N, R to P, I to G, M to K, E to C. Only the first letters need checking: P to N, S to Q, Q to O, R to P, which gives I, II, III, IV.
+
+N: 26
+U: 6
+L: p1-06-06
+T: Fallacies of relevance
+Q: Which of these is NOT a fallacy of relevance?
+a) Ad hominem (personal attack)
+b) Attacking the motive
+c) Tu quoque (look who's talking)
+d) False alternatives
+ANS: d
+EXP: The first three turn from the argument to the person, so their premises are not relevant. False alternatives (false dilemma) is a fallacy of presumption: it takes for granted that only two choices exist.
+
+N: 27
+U: 6
+L: p1-06-01
+T: Premise and conclusion
+Q: A writer says that science rests on experiment, on a readiness to challenge old dogma and on an openness to see the universe as it really is, and that science accordingly sometimes requires courage, at least the courage to question conventional wisdom. Which can be correctly inferred?
+A. Premise: Science sometimes requires courage.
+B. Premise: Science is based on experiment, on a willingness to see the universe as it really is.
+C. It is merely an illustration.
+D. Conclusion: Science sometimes requires courage.
+E. Conclusion: Science is based on experiment, on a willingness to see the universe as it really is.
+a) A, C and D only
+b) A and D only
+c) B and D only
+d) B, C and E only
+ANS: c
+EXP: "Accordingly" marks the conclusion, as "therefore" does, so what follows it (science needs courage) is the conclusion and what comes before is the premise. A and D cannot both be right, since one statement cannot be the premise and the conclusion of the same argument; that drops a and b.
+
+N: 28
+U: 6
+L: p1-06-01
+T: Argument from analogy
+Q: A has the characteristics X and Y. B has the characteristics X and Y. A has the characteristic Z. Therefore B has the characteristic Z. What form of argument is this?
+a) Statistical argument
+b) Argument from authority
+c) Mathematical argument
+d) Argument from analogy
+ANS: d
+EXP: Two things are alike in some known ways, so they are taken to be alike in one more. This is an argument from analogy, and like all induction it is only probable: B may still lack Z.
+
+N: 29
+U: 6
+L: p1-06-06
+T: Fallacies, descriptions
+Q: Match the fallacies in List I with the descriptions in List II.
+| List I (Fallacy) | List II (Description) |
+| A. Strawman | I. The arguer raises an irrelevant issue to sidetrack the audience and claims that the original issue is settled |
+| B. Red herring | II. The arguer assumes as a premise the very thing that is to be proved |
+| C. Equivocation | III. The arguer distorts an opponent's claim to make it easier to attack |
+| D. Begging the question | IV. A key word is used in two or more senses in the same argument |
+a) A-IV, B-I, C-III, D-II
+b) A-II, B-III, C-IV, D-I
+c) A-I, B-II, C-IV, D-III
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: A straw man is easy to knock down (A-III), and that pair is only in option d. Keep the neighbours apart: the strawman distorts the opponent's view, while the red herring leaves it and changes the subject.
+
+N: 30
+U: 6
+L: p1-06-09
+T: Nyaya syllogism, terms
+Q: Which statements about the Nyaya syllogism are correct?
+A. Sadhya is the major term
+B. Linga is the minor term
+C. Hetu is the middle term
+D. Paksha is the minor term
+E. Anumana is inferential knowledge
+a) A, B and C only
+b) A, C, D and E only
+c) B and D only
+d) B, D and E only
+ANS: b
+EXP: In "the hill has fire, because it has smoke", the hill is paksha (minor), fire is sadhya (major) and smoke is hetu (middle). Linga, the sign, is another name for hetu, so B is wrong, and b is the only option without B.
+
+N: 31
+U: 8
+L: p1-08-04
+T: MS-Excel, cell references
+Q: In MS-Excel the formula =B$1 + C$3 + 5 in cell D9 is copied to cell F12. What does it become?
+a) =D1 + E3 + 5
+b) =B$2 + C$4 + 5
+c) =C$1 + D$3 + 5
+d) =D$1 + E$3 + 5
+ANS: d
+EXP: From D to F is two columns to the right, so B becomes D and C becomes E. The $ sign stands before the row numbers, so 1 and 3 stay fixed although the formula moves down three rows. The signs are copied too, which rules out option a.
+
+N: 32
+U: 8
+L: p1-08-03
+T: Hypertext
+Q: A web page explains that bandwidth is given in bits per second for digital devices and in hertz for analog devices. One underlined word in it links to another page. Which method of organising data is being used?
+a) HTML
+b) Hypertext
+c) Storyboard
+d) Data scheme
+ANS: b
+EXP: Text with links that take the reader to other text is hypertext. HTML is the language used to write such pages, not the method of organising them, and that is the trap.
+
+N: 33
+U: 8
+L: p1-08-01
+T: Computer mouse, sentence order
+Q: Arrange these sentences on the invention of the computer mouse in logical order.
+A. We use the mouse today because it is easier to use than other pointing devices such as joysticks and trackballs.
+B. Bored at a conference, Doug Engelbart began to think about tracking the movement of a plane with two sets of wheels moving at right angles to each other.
+C. He remembered these notes when he was trying to devise a way to select objects on a computer screen.
+D. Doug Engelbart tells the story of how he invented the mouse.
+a) D, C, B, A
+b) A, B, C, D
+c) B, C, D, A
+d) D, B, C, A
+ANS: d
+EXP: D announces the story, B gives its beginning, C refers back with "these notes", and A comes to the present day. C needs something before it for "these" to point to, so B must come before C, which removes option a.
+
+N: 35
+U: 8
+L: p1-08-03
+T: IP and MAC address
+Q: Match the ICT terms in List I with the descriptions in List II.
+| List I (Term) | List II (Description) |
+| A. Authentication | I. Identifies which device is connected at a given IP address |
+| B. Biometrics | II. Relies on unique human characteristics, such as a retina scan |
+| C. IP address | III. Verifies that data come from a secure and trusted source |
+| D. MAC address | IV. Identifies where on the network a device is located |
+a) A-I, B-II, C-IV, D-III
+b) A-III, B-II, C-IV, D-I
+c) A-II, B-III, C-I, D-IV
+d) A-IV, B-III, C-II, D-I
+ANS: b
+EXP: Biometrics means body characteristics (B-II), which leaves a and b, and authentication is about trust (A-III), so b. The IP address tells where a device is and can change; the MAC address tells which device it is and belongs to its network card.
+
+N: 36
+U: 9
+L: p1-09-04
+T: Climate change, adaptation
+Q: The Indigenous Knowledge and Resource Management System can best be regarded as
+a) a mitigation response
+b) an adaptation response
+c) a decarbonisation response
+d) an ethical response
+ANS: b
+EXP: Local knowledge of water, crops and seasons helps people live with a changing climate, and that is adaptation. Mitigation and decarbonisation mean cutting the emissions themselves.
+
+N: 37
+U: 9
+L: p1-09-02
+T: Atmospheric stability
+Q: A cloudless night with low wind speed indicates
+a) a turbulent atmosphere
+b) an unstable atmosphere
+c) a neutral atmosphere
+d) a stable atmosphere
+ANS: d
+EXP: On a clear, calm night the ground loses heat quickly and cools the air next to it, so cold air lies under warm air (an inversion) and nothing rises. Pollutants then stay near the ground. A sunny day with light wind gives the opposite, an unstable atmosphere.
+
+N: 38
+U: 9
+L: p1-09-04
+T: Climate vulnerability of states
+Q: Arrange these states in descending order of climate vulnerability, from the most to the least vulnerable.
+A. Uttar Pradesh
+B. Jharkhand
+C. Maharashtra
+D. Manipur
+E. Punjab
+a) D, B, C, A, E
+b) C, E, A, D, B
+c) B, A, D, E, C
+d) A, E, B, C, D
+ANS: c
+EXP: The vulnerability assessment of Indian states supported by the Department of Science and Technology put Jharkhand at the top and Maharashtra at the bottom. Those two ends are enough: only option c starts with B and ends with C. Option b is the same list upside down.
+
+N: 39
+U: 9
+L: p1-09-05
+T: Renewable energy
+Q: Which of these are renewable energy resources?
+A. Biodiesel
+B. Nuclear energy
+C. Solar energy
+D. Hydroelectric energy
+E. Wind energy
+a) A, B, C, D only
+b) B, C, D, E only
+c) C, D, E, A only
+d) E, A, B only
+ANS: c
+EXP: Nuclear power uses uranium, a mined fuel that runs out, so it is low in carbon but not renewable. The other three options all contain B. Biodiesel comes from crops and waste oil, which can be grown or collected again.
+
+N: 40
+U: 9
+L: p1-09-01
+T: SDG numbers
+Q: Match the Sustainable Development Goals in List I with their numbers in List II.
+| List I (Goal) | List II (Number) |
+| A. Zero Hunger | I. SDG 13 |
+| B. Sustainable Cities and Communities | II. SDG 7 |
+| C. Affordable and Clean Energy | III. SDG 2 |
+| D. Climate Action | IV. SDG 11 |
+a) A-III, B-IV, C-II, D-I
+b) A-I, B-II, C-IV, D-III
+c) A-II, B-III, C-I, D-IV
+d) A-IV, B-I, C-III, D-II
+ANS: a
+EXP: Zero Hunger is Goal 2, right after No Poverty, and no other option gives A-III. The rest: energy 7, cities 11, climate 13.
+
+N: 41
+U: 10
+L: p1-10-01
+T: Ancient centres, Ujjain
+Q: In ancient India, Ujjain was famous for the study of
+a) Anthropology
+b) Astronomy
+c) Archaeology
+d) Geology
+ANS: b
+EXP: Ujjain was the great centre of Indian astronomy, linked with Varahamihira and Brahmagupta, and Indian astronomers took their prime meridian through it. The observatory there, built by Sawai Jai Singh in the 18th century, continues the tradition.
+
+N: 42
+U: 10
+L: p1-10-02
+T: Commissions, heads
+Q: Who headed the Sanskrit Commission of 1956-57?
+a) Sukumar Sen
+b) U. N. Dhebar
+c) Suniti Kumar Chatterji
+d) V. T. Krishnamachari
+ANS: c
+EXP: The linguist Suniti Kumar Chatterji was its chairman. The commission dealt with Sanskrit studies in India, so a scholar of language at its head makes sense. U. N. Dhebar headed a different body, the Scheduled Areas and Scheduled Tribes Commission of 1960-61.
+
+N: 43
+U: 10
+L: p1-10-05
+T: Environmental education, IEEP
+Q: Which agency launched the International Environmental Education Programme?
+a) UNESCO
+b) UNEP
+c) IUCN
+d) GEF
+ANS: a
+EXP: The programme began in 1975, the year of the Belgrade workshop, and led to the Tbilisi conference of 1977. UNESCO ran it in co-operation with UNEP, so option b tempts; when only one can be marked, education points to UNESCO.
+
+N: 44
+U: 10
+L: p1-10-03
+T: Higher education bodies, years
+Q: Arrange these institutions from the earliest to the most recent.
+A. National Council of Rural Institutes (NCRI)
+B. Indian Council of Social Science Research (ICSSR)
+C. Indian Institute of Advanced Study (IIAS)
+D. Indian Council of Historical Research (ICHR)
+E. Indian Council of Philosophical Research (ICPR)
+a) A, B, C, D, E
+b) C, D, B, E, A
+c) B, E, A, C, D
+d) C, B, D, E, A
+ANS: d
+EXP: IIAS Shimla 1965, ICSSR 1969, ICHR 1972, ICPR 1977, NCRI 1995. The three councils come in the order social science, history, philosophy; option b wrongly puts history first.
+
+N: 45
+U: 10
+L: p1-10-06
+T: NEP 2020, adult education
+Q: Which of these are NOT part of the curriculum framework for adult education in NEP 2020?
+A. Critical life skills
+B. Vocational skills development
+C. Continuing education
+D. Art in education
+E. Basic education
+a) A only
+b) B and C only
+c) D only
+d) A, D and E only
+ANS: c
+EXP: The policy lists five parts: foundational literacy and numeracy, critical life skills, vocational skills development, basic education and continuing education. Art is not one of them; the policy speaks of art integration in connection with schools.
+
+P: (Passage summarised in our own words.) The passage describes the heritage of Gujarat, where stone carving is a major art. Junagadh has beautiful shrines of Hindus, Jains and Muslims. In its caves a huge boulder carries fourteen rock edicts of Ashoka, from the 3rd century BCE. The Sun Temple of Modhera is in the Maru-Gurjara, or Chalukyan, style. Architecture of the Solanki period is found at Adalaj, a site in Gandhinagar district protected by the Archaeological Survey of India. A carving of the Ami Khumbor (pot of the water of life) and the tree of life is cut from a single stone. Traces of ancient copper were found in the Indus ruins at Lothal and Dholavira. Shihor is still known for its bell-metal pots and pitchers.
+
+N: 46
+U: 3
+L: p1-03-02
+T: Passage: heritage of Gujarat
+Q: Junagadh is known for the beautiful shrines of which religions?
+a) Hinduism, Buddhism, Christianity
+b) Christianity, Hinduism, Jainism
+c) Hinduism, Buddhism, Islam
+d) Islam, Hinduism, Jainism
+ANS: d
+EXP: The passage names Hindus, Jains and Muslims. Ashoka's edicts may make you think of Buddhism, but the passage does not count it among the shrines; answer from the text.
+
+N: 47
+U: 3
+L: p1-03-02
+T: Passage: heritage of Gujarat
+Q: How many edicts of Ashoka are preserved on a boulder in the Junagadh caves?
+a) Ten
+b) Twelve
+c) Fourteen
+d) Thirteen
+ANS: c
+EXP: The passage says fourteen rock edicts on one huge boulder. Number questions like this are answered fastest by running the eye down the passage for a number word.
+
+N: 48
+U: 3
+L: p1-03-02
+T: Passage: heritage of Gujarat
+Q: Which style of architecture is seen in the Sun Temple of Modhera?
+a) Maru-Gurjara
+b) Solanki
+c) Cholan
+d) Khamboj
+ANS: a
+EXP: The passage joins Modhera with the Maru-Gurjara (Chalukyan) style and uses the word Solanki for Adalaj. The two are close in history, which makes b tempting, but the answer must follow the wording of the text.
+
+N: 49
+U: 3
+L: p1-03-02
+T: Passage: heritage of Gujarat
+Q: The heritage site in Gandhinagar district that is protected by the ASI is known as
+a) Adalaj
+b) Khumbor
+c) Dholavira
+d) Shihor
+ANS: a
+EXP: Adalaj, famous for its stepwell, is the site the passage places in Gandhinagar district. Khumbor is not a place at all but the carved pot, and the other two are named in connection with metal.
+
+N: 50
+U: 3
+L: p1-03-02
+T: Passage: heritage of Gujarat
+Q: Which of these places is NOT connected with traces of copper or with copper work?
+a) Shihor
+b) Lothal
+c) Dholavira
+d) Modhera
+ANS: d
+EXP: Lothal and Dholavira have traces of ancient copper and Shihor makes bell-metal ware, an alloy of copper and tin. Modhera appears only for its Sun Temple.

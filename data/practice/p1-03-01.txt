@@ -1,0 +1,151 @@
+# id: pr-p1-03-01
+# title: Practice: How to read a passage
+# paper: 1
+# lesson: p1-03-01
+
+P: A city tells you whom it respects by what it does with its footpaths. In many towns a road is widened by taking a strip from the people who walk, although more of the town walks than drives. The reason is seldom dislike of walkers. Engineers are asked to count vehicles, and what is not counted is not planned for. A person on foot leaves no number plate, no fuel bill and no record at a showroom. Some cities have begun to count walkers at crossings before a road is redesigned. The results often surprise the officials who ordered them, for the walkers turn out to be a crowd. A count does not build a footpath, of course. But it makes the walker visible on paper, and in an office that is where most roads begin.
+
+N: 1
+U: 3
+T: Passage, footpaths: cause
+Q: According to the passage, walkers are left out of road plans mainly because
+a) officials look down on people who do not own vehicles
+b) their number is not recorded
+c) they are fewer than those who drive
+d) they never complain to the city
+ANS: b
+EXP: The line is "what is not counted is not planned for". Option a is denied in so many words ("seldom dislike"), c is the reverse of the text, and d is only a guess: the passage speaks of records, not of complaints.
+
+N: 2
+U: 3
+T: Passage, footpaths: inference
+Q: It can be inferred that the officials who ordered the counts of walkers had earlier
+a) tried to keep the figures secret
+b) counted vehicles wrongly
+c) refused to build any footpaths
+d) thought that there were fewer walkers than there are
+ANS: d
+EXP: The results surprise them because the walkers "turn out to be a crowd", so they must have expected a smaller number. That is one step from the text. The other three are possible in life but nothing in the passage makes them necessary.
+
+N: 3
+U: 3
+T: Passage, footpaths: phrase in context
+Q: In the passage, "visible on paper" means
+a) taken into account when plans are made
+b) drawn in colour on the city map
+c) written about in the newspapers
+d) able to show an identity document
+ANS: a
+EXP: The next words give the sense: in an office, paper is where roads begin, so to be on paper is to enter the plan. Options b and c take "visible" and "paper" literally.
+
+N: 4
+U: 3
+T: Passage, footpaths: assertion and reason
+Q: Read the assertion and the reason in the light of the passage.
+Assertion (A): Counting walkers does not by itself give them a footpath.
+Reason (R): The counts of walkers made so far have been too small to be of any use.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: A is the sentence "A count does not build a footpath". R has no line behind it and goes against the text, where the counts show a crowd and are called useful. Judge each alone first; once R is false, options a and b are gone.
+
+P: A folk tale has no first edition. We may find the oldest written copy, but the story was old before anybody thought of writing it down, and the person who wrote it was only one of its many tellers. Scholars once treated the differences between versions as mistakes, as if a perfect text had been lost and had to be repaired. Most now take another view. When a grandmother in one district gives the clever jackal a wife, and a grandmother in the next makes him an old bachelor, neither has forgotten the tale. Each has fitted it to her listeners. Print has been kind to folk tales, for it saved many that would have died with their tellers. It has also done them a quiet harm. Once a version is in a book, children correct the grandmother.
+
+N: 5
+U: 3
+T: Passage, folk tales: main idea
+Q: Which statement gives the main idea of the passage?
+a) The jackal is treated differently in different districts.
+b) Print has destroyed the folk tales of the country.
+c) A folk tale lives in its changing versions, not in one correct text.
+d) Folk tales should be written down before their tellers die.
+ANS: c
+EXP: Every part supports it: no first edition, versions that are not mistakes, and the harm done when one version becomes fixed. Option a is only the example, b is too strong because print also saved tales, and d turns one remark into the whole point.
+
+N: 6
+U: 3
+T: Passage, folk tales: statements
+Q: Read the two statements in the light of the passage.
+Statement I: The writer believes that print has brought folk tales nothing but harm.
+Statement II: At one time scholars looked upon the differences between versions as errors.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: d
+EXP: "Print has been kind to folk tales" makes Statement I false; the strong words "nothing but" are the signal. Statement II repeats in other words that scholars "once treated the differences as mistakes".
+
+N: 7
+U: 3
+T: Passage, folk tales: inference
+Q: The last sentence, "children correct the grandmother", suggests that
+a) the printed version comes to be taken as the only right one
+b) children remember stories better than old people do
+c) grandmothers have become careless in telling stories
+d) children no longer enjoy listening to stories
+ANS: a
+EXP: The sentence explains the "quiet harm" of print: one version in a book becomes the standard by which all others are judged wrong. Option b is the literal reading, and the passage has just said that the grandmother has not forgotten the tale.
+
+N: 8
+U: 3
+T: Passage, folk tales: attitude
+Q: The writer's attitude to the printing of folk tales is best described as
+a) hostile
+b) wholly admiring
+c) grateful but uneasy
+d) indifferent
+ANS: c
+EXP: The writer gives both sides: print "saved many" tales, and it did "a quiet harm". A mixed view rules out a and b, and someone who weighs both sides is not indifferent.
+
+P: When a trial shows that a new drug works, the result is soon in print. When it shows that the drug does nothing, the paper often stays in a drawer. Nobody has lied, yet the reader of the journals is misled, because the published record holds the successes and hides the failures. Other teams may then spend years and money on a road that somebody has already found to be closed. One remedy is simple in principle: a trial is entered in a public register before it begins, so that its silence can be noticed later. Registers have helped, though they depend on people to fill them in and on others to look. The deeper change is one of attitude. A careful study that finds nothing has found something: it has told us where not to dig.
+
+N: 9
+U: 3
+T: Passage, unpublished trials: fact and opinion
+Q: Which of these statements from the passage is an opinion of the writer and not a fact that can be checked?
+a) The deeper change needed is a change of attitude.
+b) Some trials are entered in a public register before they begin.
+c) A study with no positive result often stays unpublished.
+d) Registers depend on people to fill them in.
+ANS: a
+EXP: To call one change "deeper" than another is a judgement; nobody can measure it. The other three can be tested by looking at registers and journals. Option c is tempting because it sounds critical, but it is a claim that a count could prove or disprove.
+
+N: 10
+U: 3
+T: Passage, unpublished trials: list
+Q: According to the passage, what follows when failed trials are not published?
+A. Readers of journals get a one-sided picture.
+B. Other teams repeat work that leads nowhere.
+C. The scientists concerned are punished for lying.
+D. Patients are given drugs in larger doses.
+E. Money is wasted.
+a) A, B and C only
+b) A, B and E only
+c) B, D and E only
+d) A, C, D and E only
+ANS: b
+EXP: C is plainly false, since "nobody has lied", and that strikes options a and d. D may worry us in real life but has no line, and that strikes c. One false item and one unsupported item settle the question.
+
+N: 11
+U: 3
+T: Passage, unpublished trials: figure of speech
+Q: "A road that somebody has already found to be closed" refers to
+a) a laboratory that has stopped working
+b) a journal that no longer accepts papers
+c) a trial that the government has banned
+d) a line of research already shown to give no result
+ANS: d
+EXP: The road is a comparison for a way of searching; "closed" means that it leads nowhere. Option a takes the image half literally, and c brings in a ban that the passage never mentions.
+
+N: 12
+U: 3
+T: Passage, unpublished trials: negative
+Q: Which of these is not supported by the passage?
+a) A trial is registered before it starts.
+b) Registers have put an end to the problem of hidden results.
+c) A study that finds nothing can still teach us something.
+d) Successful trials reach print quickly.
+ANS: b
+EXP: Registers "have helped", but they depend on people, so the problem is not over: option b is too strong. Tick the other three in the text: "before it begins", "has found something" and "soon in print".

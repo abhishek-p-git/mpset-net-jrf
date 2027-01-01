@@ -1,0 +1,159 @@
+# id: pr-p1-08-01
+# title: Practice: Computer basics and abbreviations
+# paper: 1
+# lesson: p1-08-01
+
+N: 1
+U: 8
+T: CPU, parts
+Q: Which part of the CPU compares two numbers to find out which is larger?
+a) Control Unit
+b) Program counter
+c) Arithmetic Logic Unit
+d) Address bus
+ANS: c
+EXP: Comparing is a logic operation, and the L in ALU stands for logic. The Control Unit only directs the work of the other parts and does no comparing itself.
+
+N: 2
+U: 8
+T: Printers, impact and non-impact
+Q: An office needs a printer that can fill in forms with carbon copies in one pass. Which kind must it buy?
+a) Dot matrix printer
+b) Laser printer
+c) Inkjet printer
+d) Thermal printer
+ANS: a
+EXP: A carbon copy needs a blow on the paper, and only an impact printer such as the dot matrix strikes through a ribbon. Laser, inkjet and thermal printers do not strike, so nothing would reach the lower sheets.
+
+N: 3
+U: 8
+T: Computer generations, order
+Q: Arrange these electronic parts in the order in which they became the main part of computers.
+A. Integrated circuit
+B. Transistor
+C. Microprocessor
+D. Vacuum tube
+a) D, A, B, C
+b) B, D, A, C
+c) D, B, C, A
+d) D, B, A, C
+ANS: d
+EXP: Vacuum tubes mark the first generation, transistors the second, integrated circuits the third and the microprocessor the fourth. A circuit is made of many transistors, so the transistor must come before it, which removes option a.
+
+N: 4
+U: 8
+T: ICT abbreviations
+Q: Which of these are matched with their correct full form?
+A. BIOS: Basic Input Output System
+B. ALU: Arithmetic Logic Unit
+C. HDMI: High Definition Media Input
+D. SSD: Solid State Drive
+a) A and C only
+b) A, B and D only
+c) B, C and D only
+d) A, B, C and D
+ANS: b
+EXP: HDMI is High Definition Multimedia Interface; the cable carries output from a computer, so "input" cannot be right. The other three are correct. Once C is out, options a, c and d fall together.
+
+N: 5
+U: 8
+T: Early computing, people
+Q: Match the person with the work.
+| A. Ada Lovelace | I. CDC 6600 and Cray-1 |
+| B. Charles Babbage | II. Notes on how to program the Analytical Engine |
+| C. Seymour Cray | III. ENIAC |
+| D. Eckert and Mauchly | IV. Design of the Analytical Engine |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-IV, C-III, D-I
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: Babbage designed the engine and Lovelace wrote the notes on it, which is why she is called the first programmer. Option b swaps these two. The Cray machines carry their maker's name, and ENIAC was the work of two men.
+
+N: 6
+U: 8
+T: Buses
+Q: Two statements are given.
+Statement I: The data bus carries data both from the CPU to memory and from memory to the CPU.
+Statement II: The address bus carries only the data that are to be stored.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: Reading and writing need data to move both ways, so Statement I is true. The address bus says where in memory, not what; the contents travel on the data bus.
+
+N: 7
+U: 8
+T: Units of speed and storage
+Q: Match the quantity with its unit.
+| A. Clock speed of a processor | I. FLOPS |
+| B. Capacity of a pen drive | II. Gigahertz |
+| C. Speed of a supercomputer in calculations | III. Dots per inch |
+| D. Sharpness of a print | IV. Gigabyte |
+a) A-IV, B-II, C-I, D-III
+b) A-II, B-IV, C-III, D-I
+c) A-I, B-IV, C-II, D-III
+d) A-II, B-IV, C-I, D-III
+ANS: d
+EXP: Hertz counts ticks in a second, byte counts storage, FLOPS counts calculations in a second and DPI counts dots on paper. Option a swaps gigahertz and gigabyte, the two that share the word giga.
+
+N: 8
+U: 8
+T: Character recognition
+Q: A library wants to turn a printed book of 1920 into text that can be searched on a computer. After scanning the pages it needs software for
+a) OMR
+b) OCR
+c) MICR
+d) RFID
+ANS: b
+EXP: The scan is only a picture. Optical Character Recognition turns the printed letters in it into text. OMR finds only marks in fixed places, as on an answer sheet, and MICR needs magnetic ink.
+
+N: 9
+U: 8
+T: Input and output devices
+Q: Which group holds only output devices?
+a) Monitor, plotter, scanner
+b) Speaker, printer, webcam
+c) Projector, light pen, monitor
+d) Plotter, projector, speaker
+ANS: d
+EXP: A plotter draws, a projector shows and a speaker sounds: all give results to the user. The scanner, the webcam and the light pen put data in, and each of them spoils one of the other options.
+
+N: 10
+U: 8
+T: Stored program, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): A computer with a stored program can change from one task to another without being rewired.
+Reason (R): In such a computer the instructions are kept in memory, like the data.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: If the instructions lie in memory, a new task needs only new contents of the memory. Early ENIAC had to be set up by cables and switches for each task. So R gives the reason for A.
+
+N: 11
+U: 8
+T: Classes of computers
+Q: A large bank needs one central machine on which thousands of clerks can work with accounts at the same time. Which class of computer is made for this?
+a) Supercomputer
+b) Microcomputer
+c) Mainframe
+d) Workstation
+ANS: c
+EXP: A mainframe is built to serve very many users and transactions together. A supercomputer is faster at a single huge calculation, such as a weather forecast, which is why it tempts but does not fit.
+
+N: 12
+U: 8
+T: Display technology
+Q: Which statements are correct?
+I. In an LCD the liquid crystals themselves give out the light.
+II. An LED screen uses diodes that give out light.
+III. A CRT monitor is a flat panel display.
+a) I only
+b) II only
+c) I and II only
+d) II and III only
+ANS: b
+EXP: Liquid crystals only let light through or stop it; the light comes from a lamp behind them. Diodes do give out light, so II holds. A CRT is the old deep tube and not a flat panel.

@@ -1,0 +1,154 @@
+# id: pr-p1-04-02
+# title: Practice: Models and theories of communication
+# paper: 1
+# lesson: p1-04-02
+
+N: 1
+U: 4
+T: Barnlund, transactional model
+Q: Which model describes communication with the help of public cues, private cues and behavioural cues?
+a) Lasswell's model
+b) Barnlund's transactional model
+c) Newcomb's ABX model
+d) Shannon and Weaver's model
+ANS: b
+EXP: Dean Barnlund (1970) showed two people sending and receiving at the same moment among cues from the room, from their own minds and from behaviour. Newcomb also draws two people, but around a topic X and with the idea of balance, not of cues.
+
+N: 2
+U: 4
+T: Models, distinguishing idea
+Q: Match the author in List I with the idea that the author's model added in List II.
+|! List I | List II |
+| A. Frank Dance | I. A gatekeeper between events and the public |
+| B. Theodore Newcomb | II. Overlapping fields of experience |
+| C. Westley and MacLean | III. A helix that widens as it rises |
+| D. Wilbur Schramm | IV. Balance between two people about a topic |
+a) A-III, B-I, C-IV, D-II
+b) A-II, B-IV, C-I, D-III
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-III, C-I, D-II
+ANS: c
+EXP: The helix belongs to Dance and only to him, which leaves a and c. Westley and MacLean put the gatekeeper into Newcomb's ABX triangle, so C-I, and that leaves c. Option a exchanges Newcomb with the authors who built on him.
+
+N: 3
+U: 4
+T: Lasswell, fields of study
+Q: Each question in Lasswell's model opens a field of study. Which pair is correctly matched?
+a) "Who" and control analysis
+b) "Says what" and audience analysis
+c) "To whom" and content analysis
+d) "In which channel" and effect analysis
+ANS: a
+EXP: "Who" leads to the people who own and control the message, hence control analysis. The right partners of the others are: what, content analysis; channel, media analysis; to whom, audience analysis; effect, effect analysis. Options b and c simply exchange their partners.
+
+N: 4
+U: 4
+T: Media theories, order
+Q: Arrange these theories by the year of the publication that made them known, from the earliest to the latest.
+A. Agenda setting
+B. Diffusion of innovations
+C. Spiral of silence
+D. Two-step flow
+E. Cognitive dissonance
+a) E, D, B, A, C
+b) D, B, E, A, C
+c) D, E, B, C, A
+d) D, E, B, A, C
+ANS: d
+EXP: Two-step flow 1944, cognitive dissonance 1957, diffusion 1962, agenda setting 1972, spiral of silence 1974. Three options begin with D, so the middle matters: Festinger (1957) comes before Rogers (1962), and McCombs and Shaw (1972) come two years before Noelle-Neumann.
+
+N: 5
+U: 4
+T: Cultivation theory, case
+Q: A man who watches crime serials for five hours every day believes that his quiet town is full of robbers. Which theory explains his belief best?
+a) Agenda setting
+b) Cultivation
+c) Uses and gratifications
+d) Two-step flow
+ANS: b
+EXP: Cultivation says that long and heavy viewing makes people see the real world as it is on the screen; Gerbner called the result the mean world syndrome. Agenda setting is tempting, but it explains which issues seem important, not a false picture of the world.
+
+N: 6
+U: 4
+T: Sadharanikaran
+Q: Read the two statements about sadharanikaran.
+Statement I: Its aim is that the sender should win over the receiver by persuasion.
+Statement II: A sahridaya is a person who is of one heart with the other in the act of communication.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is correct but Statement II is incorrect
+d) Statement I is incorrect but Statement II is correct
+ANS: d
+EXP: The word means "making common", and the aim is shared feeling and understanding, in which both sides become sahridaya. Persuasion is the aim in Aristotle's model, and Statement I transfers it to the Indian one.
+
+N: 7
+U: 4
+T: Berlo's SMCR as a linear model
+Q: Read the assertion and the reason.
+Assertion (A): Berlo's SMCR model is counted among the linear models of communication.
+Reason (R): It has no place for the feedback of the receiver.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: The model runs one way, from source through message and channel to receiver. A model is called linear just because nothing comes back, so R explains A. The fame of Berlo's phrase "meanings are in people" should not lead you to call his model transactional.
+
+N: 8
+U: 4
+T: Newcomb, ABX
+Q: Two close friends find that one of them loves and the other detests a new film. According to Newcomb's ABX model, what is the likely result?
+a) The friends will stop exchanging messages about the film.
+b) A gatekeeper will decide which of them is right.
+c) They will communicate more about the film until balance is restored.
+d) The film will have no influence on their relation.
+ANS: c
+EXP: In the ABX triangle a disagreement about X between people who like each other makes a strain, and the strain leads to communication that restores balance. Option a is the opposite of this, and b brings in Westley and MacLean.
+
+N: 9
+U: 4
+T: Framing
+Q: One paper reports a strike as "Nurses fight for fair pay", another as "Patients suffer as nurses walk out". The facts in both reports are the same. This is an example of
+a) gatekeeping
+b) framing
+c) diffusion
+d) redundancy
+ANS: b
+EXP: Framing is the choice of the angle from which the same facts are shown. Gatekeeping would be the decision to print the report or to leave it out, and here both papers have printed it.
+
+N: 10
+U: 4
+T: Two-step flow
+Q: Which of these statements are true of the two-step flow theory?
+A. It grew out of a study of voters in the American election of 1940.
+B. It says that the media act directly and equally on every member of the public.
+C. Opinion leaders follow the media more closely than other people do.
+D. It weakened belief in the magic bullet theory.
+a) A, C and D only
+b) A, B and C only
+c) B, C and D only
+d) A, B and D only
+ANS: a
+EXP: B is the magic bullet theory itself, so every option with B is out. The voters' study by Lazarsfeld, Berelson and Gaudet found that ideas passed from the media to opinion leaders and from them to others.
+
+N: 11
+U: 4
+T: Redundancy
+Q: An announcement at a railway station is repeated three times in two languages, so that it is understood in spite of the noise. In information theory this repetition is called
+a) entropy
+b) feedback
+c) encoding
+d) redundancy
+ANS: d
+EXP: Redundancy is the part of a message that repeats, and it protects the message against noise. Entropy is the opposite quality, the degree of uncertainty or disorder, and is the word most often confused with it.
+
+N: 12
+U: 4
+T: Spiral of silence
+Q: According to the theory of the spiral of silence, people who feel that they are in a minority keep quiet mainly because they
+a) have no access to the media
+b) do not understand the issue
+c) are afraid of being isolated
+d) follow an opinion leader
+ANS: c
+EXP: Elisabeth Noelle-Neumann (1974) built the theory on the fear of isolation: people watch which view is winning and hide a losing one. Option d belongs to the two-step flow.

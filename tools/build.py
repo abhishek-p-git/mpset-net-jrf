@@ -4,8 +4,8 @@ Formats are described in docs/FORMAT.md. Every .html file in the root, notes/ an
 import collections, datetime, hashlib, html, json, pathlib, re, shutil, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import notes_md
-from qparse import parse
+import i18n, learn, notes_md
+from qparse import parse, parse_hi
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = ROOT / 'data'
@@ -20,9 +20,10 @@ P2 = ['Drama', 'Poetry', 'Fiction and Short Story', 'Non-Fictional Prose', 'Lang
 UNITS = {1: P1, 2: P2}
 CUT = 'To compare, UGC NET English cut-offs out of 300 (unreserved): JRF 186 in December 2025 and 226 in the June 2026 re-test; Assistant Professor 164 and 198. MP SET English: 194 in SET 2025.'
 
-NAV = [('index.html', 'Home', 'home'), ('exams.html', 'The exams', 'exams'), ('syllabus.html', 'Syllabus', 'syl'), ('timeline.html', 'Timeline', 'time'),
-       ('plan.html', 'Plan', 'plan'), ('notes/index.html', 'Notes', 'notes'), ('pyq/index.html', 'Past papers', 'pyq'), ('practice.html', 'By unit', 'prac'),
-       ('mock.html', 'Mocks', 'mock'), ('revision.html', 'Revision', 'rev'), ('flashcards.html', 'Flashcards', 'cards'), ('trends.html', 'Trends', 'trend'), ('search.html', 'Search', 'search')]
+NAV = [('index.html', 'Home', 'होम', 'home'), ('learn/index.html', 'Learn', 'पाठ', 'learn'), ('notes/index.html', 'Notes', 'नोट्स', 'notes'), ('pyq/index.html', 'Past papers', 'पिछले प्रश्नपत्र', 'pyq'),
+       ('practice.html', 'By unit', 'इकाई-वार', 'prac'), ('mock.html', 'Mocks', 'मॉक', 'mock'), ('revision.html', 'Revision', 'रिवीज़न', 'rev'), ('flashcards.html', 'Flashcards', 'फ़्लैशकार्ड', 'cards'),
+       ('plan.html', 'Plan', 'योजना', 'plan'), ('syllabus.html', 'Syllabus', 'पाठ्यक्रम', 'syl'), ('exams.html', 'The exams', 'परीक्षाएँ', 'exams'), ('timeline.html', 'Timeline', 'समयरेखा', 'time'),
+       ('trends.html', 'Trends', 'रुझान', 'trend'), ('search.html', 'Search', 'खोज', 'search')]
 
 
 def ver():
@@ -34,15 +35,17 @@ def ver():
 
 def page(path, title, body, nav='', depth=0, scripts='', desc='', cls=''):
     b = '../' * depth
-    links = ''.join(f'<a href="{b}{h}"{" class=on" if k == nav else ""}>{E(t)}</a>' for h, t, k in NAV)
+    links = ''.join(f'<a href="{b}{h}"{" class=on" if k == nav else ""}><span class="l-en">{E(t)}</span><span class="l-hi" lang="hi">{E(th)}</span></a>' for h, t, th, k in NAV)
+    body = i18n.translate(body)
+    foot = i18n.translate(f'''<p>Free study site for MP SET and UGC NET (Paper 1 and English). Not connected with MPPSC, NTA or UGC. Check every date and rule on their own sites before you act on it.</p><p><a class="d" href="{b}sources.html">Sources</a> · <a class="d" href="{b}backup.html">Back up my progress</a> · <a class="d" href="{b}updates.html">Updates</a></p>''')
     out = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title>{f'<meta name="description" content="{E(desc)}">' if desc else ''}
 <link rel="manifest" href="{b}manifest.webmanifest"><link rel="icon" href="{b}assets/icon-192.png"><link rel="apple-touch-icon" href="{b}assets/icon-180.png"><meta name="theme-color" content="#6B2A6E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Literata:ital,wght@0,400;0,700;1,400&family=Martel:wght@400;700&display=swap">
-<link rel="stylesheet" href="{b}assets/style.css?v={V}"><script src="{b}assets/site.js?v={V}" data-base="{b}" data-v="{V}"></script></head><body class="lang-en {cls}">
-<header class="site-h"><div class="in"><a class="brandmark" href="{b}index.html"><i></i>SET + NET English</a><nav class="site-nav">{links}</nav></div></header>
+<link rel="stylesheet" href="{b}assets/style.css?v={V}"><script src="{b}assets/site.js?v={V}" data-base="{b}" data-v="{V}"></script></head><body class="lang-both {cls}"><script>SITE.early()</script>
+<header class="site-h"><div class="in"><a class="brandmark" href="{b}index.html"><i></i>SET + NET English</a><nav class="site-nav" aria-label="Sections">{links}</nav><div class="ctl"><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi" lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div><button class="theme" id="themeBtn" type="button" aria-label="Light or dark theme" title="Light or dark">◐</button></div></div></header>
 {body}
-<footer class="site-f">Free study site for MP SET and UGC NET (Paper 1 and English). Not connected with MPPSC, NTA or UGC. Check every date and rule on their own sites before you act on it. <a href="{b}sources.html">Sources</a> · <a href="{b}backup.html">Back up my progress</a> · <a href="{b}updates.html">Updates</a></footer>
+<footer class="site-f">{foot}</footer>
 {scripts}</body></html>'''
     p = ROOT / path
     p.parent.mkdir(parents=True, exist_ok=True)
@@ -67,8 +70,11 @@ def short(meta):
 # ------------------------------------------------------------------ questions
 def load_papers():
     out = []
-    for f in sorted((D / 'pyq').glob('*.txt')):
+    mp = learn.bank.maps()
+    for f in sorted(x for x in (D / 'pyq').glob('*.txt') if not x.name.endswith('.hi.txt')):
         meta, qs = parse(f)
+        hf = f.with_name(f.stem + '.hi.txt')
+        hq = parse_hi(hf, qs) if hf.exists() else {}
         paper = int(meta['paper'])
         pids, rows = {}, []
         for q in qs:
@@ -77,6 +83,8 @@ def load_papers():
             if q['x']: r['x'] = 1; r['a'] = -1
             if q['p']:
                 r['p'] = q['p']; r['pid'] = f"{meta['id']}:{pids.setdefault(q['p'], len(pids))}"
+            r['l'] = q['l'] or (mp.get(r['id']) or [''])[0]
+            if q['n'] in hq: r['h'] = {k: v for k, v in hq[q['n']].items() if v}
             rows.append(r)
         out.append((meta, rows))
     return out
@@ -87,16 +95,18 @@ def build_questions(papers):
     for meta, rows in papers:
         p = int(meta['paper'])
         for r in rows:
-            bank[p].append({**r, 'y': short(meta), 'e': 'set' if meta['exam'] == 'MP SET' else 'net', 'k': f"From {meta['title']}, question {r['n']}. Answer: {meta['key']}"})
+            bank[p].append({**{k: v for k, v in r.items() if k != 'h'}, 'y': short(meta), 'e': 'set' if meta['exam'] == 'MP SET' else 'net', 'k': f"From {meta['title']}, question {r['n']}. Answer: {meta['key']}"})
         n = len(rows)
         full = 50 if p == 1 else 100
-        t = {'id': meta['id'], 'title': meta['title'], 'desc': f"Held {meta['held']}. Real questions, reworded. Answers: {meta['key']}" + ('' if meta['complete'].lower().startswith('yes') else f" Not the whole paper: {re.sub('^no,? *', '', meta['complete'], flags=re.I)}."),
+        kh = re.sub(r'<[^>]+>', '', html.unescape(i18n.hi(E(meta['key']))))
+        t = {'id': meta['id'], 'title': meta['title'], 'title_hi': i18n.title(meta['title']), 'hi': 1, 'desc_hi': f"परीक्षा {i18n.title(meta['held'])} को हुई। असली प्रश्न, अपने शब्दों में। उत्तर: {kh}" if kh else '', 'desc': f"Held {meta['held']}. Real questions, reworded. Answers: {meta['key']}" + ('' if meta['complete'].lower().startswith('yes') else f" Not the whole paper: {re.sub('^no,? *', '', meta['complete'], flags=re.I)}."),
              'home': '../index.html', 'back': 'index.html', 'minutes': max(5, round(n * 1.2)), 'neg': 0, 'mark': 2, 'cut': CUT if p == 2 or n > 60 else '', 'subject': '', 'questions': rows}
         asset(f"q-{meta['id']}.js", f'window.T={js(t)};')
         sb = '<script src="../assets/srs.js?v={v}"></script><script src="../assets/qtext.js?v={v}"></script><script src="../assets/engine.js?v={v}"></script><script src="../assets/q-{i}.js?v={w}"></script><script>SN.start(T)</script>'.format(v=V, i=meta['id'], w=hashlib.sha1(js(t).encode()).hexdigest()[:8])
         page(f"pyq/{meta['id']}.html", meta['title'], '<div id="app"><div class="wrap"><p class="muted">Loading the paper…</p></div></div>', 'pyq', 1, sb, f"{meta['title']}: {n} real questions as a test with answers and explanations")
     for p in (1, 2):
         asset(f'bank-p{p}.js', f'(window.BANK=window.BANK||{{}}).p{p}={js(bank[p])};')
+        asset(f'bank-p{p}-hi.js', f'(window.BANKHI=window.BANKHI||{{}}).p{p}={js({r["id"]: r["h"] for m, rows in papers if int(m["paper"]) == p for r in rows if "h" in r})};')
     return bank
 
 
@@ -104,8 +114,8 @@ def paper_row(meta, rows, best=True):
     n = len(rows)
     part = '' if meta['complete'].lower().startswith('yes') else f" · {E(re.sub('^no,? *', '', meta['complete'], flags=re.I))}"
     src = f"<a class='btn' href='{E(meta['source'])}'>Where we read it</a>" if meta['source'].startswith('http') else ''
-    return (f"<div class='tr' data-done='{meta['id']}'><span class='bub'></span><div><a class='nm' href='{meta['id']}.html'>{E(meta['title'])}</a>"
-            f"<div class='ds'>{'Paper 1' if meta['paper'] == '1' else 'Paper 2, English'} · held {E(meta['held'])} · {n} questions{part}. <b class='best'></b></div><div class='ds'>Answers: {E(meta['key'])}</div></div>"
+    return (f"<div class='tr' data-done='{meta['id']}'><span class='bub'></span><div><!--nt--><a class='nm' href='{meta['id']}.html'>{learn.two(E(meta['title']), E(i18n.title(meta['title'])), 'span')}</a><!--/nt-->"
+            f"<!--nt--><div class='ds'>{learn.two(('Paper 1' if meta['paper'] == '1' else 'English') + ' · held ' + E(meta['held']) + f' · {n} questions{part}.', ('प्रश्नपत्र 1' if meta['paper'] == '1' else 'अंग्रेज़ी') + ' · ' + E(i18n.title(meta['held'])) + f' · {n} प्रश्न' + (' · ' + i18n.hi(part[3:]) if part else '') + '।', 'span')} <b class='best'></b></div><div class='ds'>{learn.two('Answers: ' + E(meta['key']), 'उत्तर: ' + i18n.hi(E(meta['key'])) if i18n.hi(E(meta['key'])) else '', 'span')}</div><!--/nt--></div>"
             f"<div class='acts'><a class='btn pri' href='{meta['id']}.html'>Take it</a>{src}</div></div>")
 
 
@@ -115,7 +125,7 @@ def build_pyq_index(papers):
     for m, r in papers:
         by[(m['exam'], m['cycle'])].append((m, r))
     nq = sum(len(r) for _, r in papers)
-    h = [f'''<main class="page"><h1>Past papers, year by year</h1><p class="lede">Every UGC NET and MP SET sitting from 2017 to 2026. Papers marked “Take it” are here as timed tests: {len(papers)} papers, {nq:,} real questions, each with the answer and a short explanation. We reworded the questions, so use the official booklet when you want the exact print.</p>
+    h = [f'''<main class="page"><h1>Past papers, year by year</h1><p class="lede">Every UGC NET and MP SET sitting from 2017 to 2026, and the UGC NET English papers back to 2011. Papers marked “Take it” are here as timed tests: {len(papers)} papers, {nq:,} real questions, each with the answer and a short explanation. We reworded the questions, so use the official booklet when you want the exact print.</p>
 <div class="callout"><div class="ct">Who publishes what</div><p>UGC published its question booklets up to July 2018. NTA, which runs NET since December 2018, publishes final answer keys but usually not the papers, so later papers come from pages that collected candidates’ response sheets. MPPSC publishes the MP SET papers.</p><p>Some keyed answers look wrong to us: <a href="../doubts.html">see them on one page</a>.</p></div>''']
     used = set()
     for y in cyc['years']:
@@ -125,7 +135,7 @@ def build_pyq_index(papers):
             got = by.get(key, [])
             used.add(key)
             lk = ''.join(f"<a class='btn' href='{E(l[1])}'>{E(l[0])}</a>" for l in c.get('links', []))
-            h.append(f"<div class='tl-g'>{E(c['exam'])} · {E(c['cycle'])}</div><div class='tr'><span></span><div class='ds'>{E(c['note'])}</div><div class='acts'>{lk}</div></div>")
+            h.append(f"<!--nt--><div class='tl-g'>{learn.two(E(c['exam']) + ' · ' + E(c['cycle']), E(i18n.title(c['exam'] + ' · ' + c['cycle'])), 'span')}</div><!--/nt--><div class='tr'><span></span><div class='ds'>{E(c['note'])}</div><div class='acts'>{lk}</div></div>")
             got.sort(key=lambda x: (x[0]['paper'] == '1', x[0]['id']))
             h += [paper_row(m, r) for m, r in got]
         h.append('</div></section>')
@@ -163,31 +173,59 @@ def build_notes(notes, bank):
         u, p = meta.get('unit'), meta.get('paper')
         more = ''
         if u and cnt.get((int(p), int(u))):
-            more = f"<div class='qz'><b>Now test it:</b> <a class='btn pri' href='../practice.html#p{p}u{u}'>Real questions on this unit ({cnt[(int(p), int(u))]})</a></div>"
-        ticks = ''.join(f"<label class='tick'><input type='checkbox' data-k='note:{nid}:{k}'><span>{E(s)}</span></label>" for k, s in enumerate(secs))
-        lang = '<div class="langbar" id="nl" style="margin-bottom:10px"><button data-l="en">EN</button><button data-l="hi">हिन्दी</button><button data-l="both">EN + हिं</button></div>' if ht else ''
+            more = f"<div class='qz'><span>Now test it:</span> <a class='btn pri' href='../practice.html#p{p}u{u}'>Real questions on this unit ({cnt[(int(p), int(u))]})</a> <a class='btn' href='../learn/index.html#p{p}-{int(u):02d}'>Lessons on this unit</a></div>"
+        hsec = [t for t, _ in notes_md.sections(ht) if t] if ht else []
+        ticks = '<!--nt-->' + ''.join(f"<label class='tick'><input type='checkbox' data-k='note:{nid}:{k}'><span>{learn.two(E(s), E(hsec[k]) if k < len(hsec) else '', 'span')}</span></label>" for k, s in enumerate(secs)) + '<!--/nt-->'
         nav = ''
-        if i: nav += f"<a class='btn' href='{notes[i-1][0]}.html'>← {E(notes[i-1][1]['title'])}</a>"
-        if i + 1 < len(notes): nav += f"<a class='btn' href='{notes[i+1][0]}.html'>{E(notes[i+1][1]['title'])} →</a>"
-        page(f'notes/{nid}.html', meta['title'], f'''<main class="page"><div class="crumb"><a href="index.html">All notes</a></div><h1>{E(meta['title'])}</h1><p class="lede">{E(meta.get('desc', ''))}</p>{lang}
-<div class="notes-wrap"><nav class="toc"><b>On this page</b>{toc}</nav><article class="note">{body}{more}<h2>What I have read</h2>{ticks}<div class="row" style="margin-top:20px">{nav}</div></article></div></main>''', 'notes', 1, desc=meta.get('desc', ''))
-    asset('notes-index.js', f'window.NOTES={js(idx)};')
+        nt = lambda x: learn.two(E(x[1]['title']), E((x[3][0] or {}).get('title', '')), 'span')
+        if i: nav += f"<!--nt--><a class='btn' href='{notes[i-1][0]}.html'>← {nt(notes[i-1])}</a><!--/nt-->"
+        if i + 1 < len(notes): nav += f"<!--nt--><a class='btn' href='{notes[i+1][0]}.html'>{nt(notes[i+1])} →</a><!--/nt-->"
+        two = learn.two
+        hm = hm or {}
+        page(f'notes/{nid}.html', meta['title'], f'''<main class="page"><div class="crumb"><a class="d" href="index.html">All notes</a></div><!--nt--><h1>{two(E(meta['title']), E(hm.get('title', '')), 'span')}</h1><p class="lede">{two(E(meta.get('desc', '')), E(hm.get('desc', '')), 'span')}</p>
+<div class="notes-wrap"><nav class="toc"><b>{two('On this page', 'इस पृष्ठ पर', 'span')}</b>{toc}</nav><article class="note">{body}<!--/nt-->{more}<h2>What I have read</h2>{ticks}<div class="row" style="margin-top:20px">{nav}</div></article></div></main>''', 'notes', 1, desc=meta.get('desc', ''))
     h = ['<main class="page"><h1>Notes</h1><p class="lede">Written for these two exams, in our own words, unit by unit. Each unit ends with the real questions asked on it.</p>']
     for title, sel in (('Paper 2: English', lambda m: m.get('paper') == '2'), ('Quick tables for English', lambda m: m.get('paper') == 'ref'), ('Paper 1: teaching and research aptitude', lambda m: m.get('paper') == '1')):
-        ns = [(n, m) for n, m, _, _ in notes if sel(m)]
+        ns = [(n, m, (h[0] or {})) for n, m, _, h in notes if sel(m)]
         if ns:
-            h.append(f"<section class='sec'><h2>{title}</h2><div class='nl'>" + ''.join(f"<a href='{n}.html'><b>{E(m['title'])}</b><span class='d'>{E(m.get('desc', ''))}</span></a>" for n, m in ns) + '</div></section>')
+            h.append(f"<section class='sec'><h2>{title}</h2><div class='nl'>" + ''.join(f"<!--nt--><a href='{n}.html'><b>{learn.two(E(m['title']), E(hm.get('title', '')), 'span')}</b><span class='d'>{learn.two(E(m.get('desc', '')), E(hm.get('desc', '')), 'span')}</span></a><!--/nt-->" for n, m, hm in ns) + '</div></section>')
     if len(h) == 1:
         h.append('<div class="empty">The notes are being written and appear here unit by unit.</div>')
     page('notes/index.html', 'Notes: Paper 1 and English', ''.join(h) + '</main>', 'notes', 1)
     return idx
 
 
+def build_learn_index(lessons, info):
+    two = learn.two
+    nr, np = sum(a for a, _ in info.values()), sum(b for _, b in info.values())
+    h = [f'''<main class="page"><h1>Learn, topic by topic</h1><p class="lede">{len(lessons)} lessons. Each one teaches its topic from the start, shows how it is asked and how to solve it, works real questions step by step, and ends with every real question on the topic and practice of our own.</p>
+<div class="tb-top"><div class="tb-prog"><!--nt-->{two('Lessons read', 'पढ़े गए पाठ', 'span')}: <b data-prog='learn:'></b><!--/nt--></div></div>''']
+    for part, head in (('m', 'Start here: how to solve the paper'), ('p2', 'Paper 2: English'), ('p1', 'Paper 1: teaching and research aptitude')):
+        ls = [l for l in lessons if l['part'] == part]
+        if not ls:
+            continue
+        h.append(f"<section class='sec'><h2>{head}</h2>")
+        for u in sorted({l['unit'] for l in ls}):
+            if part != 'm':
+                h.append(f"<h3 id='{part}-{u:02d}'>{u}. {E(UNITS[int(part[1])][u - 1])}</h3>")
+            h.append("<!--nt--><div class='lun'>" + ''.join(
+                f"<label class='tick'><input type='checkbox' data-k='learn:{l['id']}'><span><a href='{l['id']}.html'>{two(E(l['title']), E(l['hi']), 'span')}</a>"
+                f"<span class='c'>{two(f'{info[l["id"]][0]} real, {info[l["id"]][1]} practice', f'{info[l["id"]][0]} असली, {info[l["id"]][1]} अभ्यास', 'span') if sum(info[l['id']]) else ''}</span></span></label>"
+                for l in ls if l['unit'] == u) + '</div><!--/nt-->')
+        h.append('</section>')
+    page('learn/index.html', 'Learn: lessons on every topic of Paper 1 and English', ''.join(h) + '</main>', 'learn', 1, desc='Lessons with methods, worked past questions and practice for UGC NET and MP SET')
+
+
 # ------------------------------------------------------------------ pages
 def md_page(name, nav):
-    meta, text = notes_md.split_front((D / 'pages' / f'{name}.md').read_text(encoding='utf-8'))
-    text = re.sub(r'\[\[(ok|tent|wait)\]\]', lambda m: {'ok': '<span class="st-ok">Confirmed</span>', 'tent': '<span class="st-tent">Tentative</span>', 'wait': '<span class="st-wait">Not announced</span>'}[m.group(1)], text)
-    page(f'{name}.html', meta['title'], f'<main class="page doc"><h1>{E(meta["title"])}</h1><p class="lede">{E(meta.get("desc", ""))}</p>{notes_md.render(text)}</main>', nav, desc=meta.get('desc', ''))
+    st = lambda t: re.sub(r'\[\[(ok|tent|wait)\]\]', lambda m: {'ok': '<span class="st-ok">Confirmed</span>', 'tent': '<span class="st-tent">Tentative</span>', 'wait': '<span class="st-wait">Not announced</span>'}[m.group(1)], t)
+    sh = lambda t: re.sub(r'\[\[(ok|tent|wait)\]\]', lambda m: {'ok': '<span class="st-ok">पक्की</span>', 'tent': '<span class="st-tent">संभावित</span>', 'wait': '<span class="st-wait">घोषित नहीं</span>'}[m.group(1)], t)
+    f = D / 'pages' / f'{name}.md'
+    hf = D / 'pages' / f'{name}.hi.md'
+    meta, text = notes_md.split_front(f.read_text(encoding='utf-8'))
+    hm, ht = notes_md.split_front(hf.read_text(encoding='utf-8')) if hf.exists() else ({}, '')
+    _, body = notes_md.render_pair(st(text), sh(ht))
+    page(f'{name}.html', meta['title'], f'<!--nt--><main class="page doc"><h1>{learn.two(E(meta["title"]), E(hm.get("title", "")), "span")}</h1><p class="lede">{learn.two(E(meta.get("desc", "")), E(hm.get("desc", "")), "span")}</p>{body}</main><!--/nt-->', nav, desc=meta.get('desc', ''))
 
 
 def build_syllabus(bank, notes):
@@ -246,14 +284,27 @@ def build_plan():
     days, n = {}, 0
     for w in P['weeks']:
         for items in w['days']:
-            days[(d0 + datetime.timedelta(days=n)).isoformat()] = [inline(t) for t in items]
+            days[(d0 + datetime.timedelta(days=n)).isoformat()] = [i18n.bi(inline(t)) for t in items]
             n += 1
     asset('plan-days.js', f'window.PLAN={js(days)};')
 
 
 def tool_page(path, title, nav, body, call, extra=''):
-    sb = ''.join(f'<script src="assets/{s}.js?v={V}"></script>' for s in ('srs', 'qtext', 'engine')) + f'<script>window.UNITS={js({"p1": P1, "p2": P2})};window.CUT={js(CUT)};window.SHARE2={js(SHARE2)};</script>' + extra + f'<script src="assets/tools.js?v={V}"></script><script>document.addEventListener("DOMContentLoaded",function(){{{call}}})</script>'
+    sb = ''.join(f'<script src="assets/{s}.js?v={V}"></script>' for s in ('srs', 'qtext', 'engine')) + f'<script>window.UNITS={js({"p1": P1, "p2": P2})};window.CUT={js(CUT)};window.SHARE2={js(SHARE2)};</script>' + f'<script>window.HI={js(tool_hi())};</script>' + extra + f'<script src="assets/tools.js?v={V}"></script><script>document.addEventListener("DOMContentLoaded",function(){{{call}}})</script>'
     page(path, title, f'<main class="page" id="top"><h1>{E(title)}</h1>{body}</main><div id="app"></div>', nav, scripts=sb)
+
+
+def tool_hi():
+    """Hindi for every t('...') in tools.js, and for the unit names"""
+    src = (ROOT / 'assets' / 'tools.js').read_text(encoding='utf-8')
+    ks = [k.replace("\\'", "'") for k in re.findall(r"\btp?\('((?:[^'\\]|\\.)*)'", src)] + P1 + P2
+    out = {}
+    for k in dict.fromkeys(ks):
+        if h := i18n.HI.get(E(k, quote=False)):
+            out[k] = html.unescape(h)
+        else:
+            i18n.MISSING.setdefault(E(k, quote=False), 1)
+    return out
 
 
 def seg(name, opts):
@@ -264,17 +315,22 @@ def build_tools(bank):
     tool_page('practice.html', 'Practise by unit', 'prac', '<p class="lede">Every real question on the site, sorted by syllabus unit, with how you are doing on each.</p><div class="card">' +
               seg('p', [(2, 'Paper 2: English'), (1, 'Paper 1')]) + seg('which', [('new', 'New to me'), ('wrong', 'I got wrong'), ('any', 'Any')]) + seg('ex', [('all', 'Both exams'), ('net', 'UGC NET only'), ('set', 'MP SET only')]) +
               seg('n', [(10, '10 questions'), (25, '25'), (50, '50')]) + '<div id="weak" style="margin-top:10px"></div></div><div class="tl" id="list" style="margin-top:16px"></div>',
-              "var m=location.hash.match(/^#p([12])u(\\d+)/);if(m){var o=SITE.get('sn-practice',{which:'new',n:25,ex:'all'});o.p=+m[1];SITE.set('sn-practice',o)}PRACTICE()")
+              "var m=location.hash.match(/^#p([12])u(\\d+)/);if(m){var o=SITE.get('sn-practice',{which:'new',n:25,ex:'all'});o.p=+m[1];SITE.set('sn-practice',o)}PRACTICE()", f'<script src="assets/lessons.js?v={V}"></script>')
     tool_page('mock.html', 'Mock papers', 'mock', f'''<p class="lede">A fresh paper each time, made only of real past questions in the usual share of each unit. No mark is taken off for a wrong answer in either exam, so answer everything.</p>
 <div class="today"><button class="tile go" data-m="full"><span class="t">Full mock, 150 questions</span><span class="d">3 hours, Paper 1 and English together, like the real sitting</span></button><button class="tile" data-m="2"><span class="t">Paper 2 only</span><span class="d">About 100 English questions, 2 hours</span></button><button class="tile" data-m="1"><span class="t">Paper 1 only</span><span class="d">About 50 questions, 1 hour</span></button></div>
 <p class="muted" style="margin-top:16px">Close to the exam, take whole real papers instead: <a href="pyq/index.html">past papers, year by year</a>.</p>''', 'MOCK()')
     tool_page('revision.html', 'Revision', 'rev', '<p class="lede">Every question you get wrong comes back the next day, then after 3, 7 and 21 days, until you know it.</p><div class="filters" id="tabs"></div><div class="row" id="acts"></div><div id="list"></div>', 'REVISION()')
     tool_page('search.html', 'Search', 'search', '<p class="lede">Search the notes and every past question at once.</p><div class="toolbar"><input type="search" id="q" placeholder="Try: Aristotle, hyperreality, ICT, Dryden" autofocus></div><div id="out"></div>', 'SEARCH()', f'<script src="assets/notes-index.js?v={V}"></script>')
     decks = []
-    for f in sorted((D / 'cards').glob('*.txt')):
-        ls = f.read_text(encoding='utf-8').splitlines()
-        cards = [[a.strip(), b.strip()] for a, b in (l.split('|', 1) for l in ls if '|' in l and not l.startswith('#'))]
-        decks.append({'id': f.stem, 't': ls[0].split(':', 1)[1].strip(), 'c': cards})
+    read = lambda f: [[a.strip(), b.strip()] for a, b in (l.split('|', 1) for l in f.read_text(encoding='utf-8').splitlines() if '|' in l and not l.startswith('#'))]
+    for f in sorted(x for x in (D / 'cards').glob('*.txt') if not x.name.endswith('.hi.txt')):
+        d = {'id': f.stem, 't': f.read_text(encoding='utf-8').split('\n', 1)[0].split(':', 1)[1].strip(), 'c': read(f)}
+        hf = f.with_name(f.stem + '.hi.txt')
+        if hf.exists():
+            d['th'] = hf.read_text(encoding='utf-8').split('\n', 1)[0].split(':', 1)[1].strip()
+            d['h'] = read(hf)
+            if len(d['h']) != len(d['c']): raise SystemExit(f'{hf.name}: {len(d["h"])} cards, {len(d["c"])} in English')
+        decks.append(d)
     asset('decks.js', f'window.DECKS={js(decks)};')
     if decks:
         tool_page('flashcards.html', 'Flashcards', 'cards', f'<p class="lede">{sum(len(d["c"]) for d in decks):,} cards. What you know comes back later and later; what you miss comes back tomorrow.</p><div class="filters" id="decks"></div><div class="fc" id="fc"></div><p class="kbd">Keys: space shows the answer, 1 = not yet, 2 = I knew it.</p>', 'CARDS_PAGE()', f'<script src="assets/decks.js?v={V}"></script>')
@@ -289,12 +345,14 @@ def build_doubts(papers):
     n, tot = sum(len(r) for _, r in got), sum(len(r) for _, r in papers)
     h = [f"<main class='page'><h1>Answers to treat with care</h1><p class='lede'>{n} of the {tot:,} past questions here have a keyed answer that looks doubtful to us, or an option list with a fault. The tests follow the key we read, because the key decides the marks. This page says why each one looks doubtful.</p>"]
     for m, r in sorted((x for x in got if x[1]), key=lambda x: x[0]['sort'], reverse=True):
-        h.append(f"<section class='sec'><h2><a href='pyq/{m['id']}.html'>{E(m['title'])}</a></h2><ul>")
+        h.append(f"<!--nt--><section class='sec'><h2><a href='pyq/{m['id']}.html'>{learn.two(E(m['title']), E(i18n.title(m['title'])), 'span')}</a></h2><ul>")
         for q in r:
             a = 'dropped' if q.get('x') else 'key ' + ' or '.join('abcd'[k] for k in [q['a']] + ([] if q.get('b') is None else [q['b']] if isinstance(q['b'], int) else q['b']))
             c = q['ex'].split('Check:', 1)[1].strip()
-            h.append(f"<li><b>Question {q['n']}</b>, {inline(E(q['t']))} ({a}). {inline(E(c[0].upper() + c[1:]))}</li>")
-        h.append('</ul></section>')
+            x = (q.get('h') or {}).get('ex', '')
+            x = re.split(r'(?:जाँच|जांच|Check)\s*:', x, maxsplit=1)[1].strip() if re.search(r'(?:जाँच|जांच|Check)\s*:', x) else ''
+            h.append('<li>' + learn.two(f"<b>Question {q['n']}</b>, {inline(E(q['t']))} ({a}). {inline(E(c[0].upper() + c[1:]))}", f"<b>प्रश्न {q['n']}</b> ({a.replace('key', 'कुंजी').replace('dropped', 'हटाया गया').replace(' or ', ' या ')}). {inline(E(x))}" if x else '', 'div') + '</li>')
+        h.append('</ul></section><!--/nt-->')
     page('doubts.html', 'Answers to treat with care', ''.join(h) + '</main>', 'pyq')
 
 
@@ -315,17 +373,17 @@ def build_trends(papers):
         h.append("</div><h3>Paper by paper</h3><div class='card' style='overflow-x:auto'><table class='heat'><tr><th></th>" + ''.join(f'<th>U{i}</th>' for i in range(1, 11)) + '</tr>')
         for m, r in reversed(ps):
             c = collections.Counter(q['u'] for q in r)
-            h.append(f"<tr><td class='l'><a href='pyq/{m['id']}.html'>{E(short(m))}</a></td>" + ''.join(f"<td style='background:color-mix(in srgb,var(--brand) {min(80, round(c[i] / len(r) * 260))}%,var(--card));color:{'var(--card)' if c[i] / len(r) > .19 else 'var(--ink)'}'>{c[i]}</td>" for i in range(1, 11)) + '</tr>')
+            h.append(f"<tr><td class='l'><!--nt--><a href='pyq/{m['id']}.html'>{E(short(m))}</a><!--/nt--></td>" + ''.join(f"<td style='background:color-mix(in srgb,var(--brand) {min(80, round(c[i] / len(r) * 260))}%,var(--card));color:{'var(--card)' if c[i] / len(r) > .19 else 'var(--ink)'}'>{c[i]}</td>" for i in range(1, 11)) + '</tr>')
         h.append('</table></div>')
         top = collections.Counter(re.split(r'[,:;]', q['t'])[0].strip() for _, r in ps for q in r)
         seen = [(t, c) for t, c in top.most_common(40) if c >= 3]
         if seen:
-            h.append("<h3>Names and topics that keep coming back</h3><div class='chips'>" + ''.join(f"<a class='tag' style='text-decoration:none' href='search.html?q={E(t)}'>{E(t)} · {c}</a>" for t, c in seen) + '</div>')
+            h.append("<h3>Names and topics that keep coming back</h3><div class='chips'><!--nt-->" + ''.join(f"<a class='tag' style='text-decoration:none' href='search.html?q={E(t)}'>{E(t)} · {c}</a>" for t, c in seen) + '<!--/nt--></div>')
         h.append('</section>')
     page('trends.html', 'Trends: what UGC NET and MP SET ask', ''.join(h) + '</main>', 'trend')
 
 
-def build_home(papers, notes, bank):
+def build_home(papers, notes, bank, lessons, linfo):
     nq = sum(len(r) for _, r in papers)
     q1, q2 = len(bank[1]), len(bank[2])
     body = f'''<main class="page"><h1>MP SET and UGC NET JRF, in one place</h1><p class="lede">Paper 1 and English: syllabus, timeline, a day-by-day plan, notes and ten years of real papers as timed tests.</p>
@@ -333,8 +391,9 @@ def build_home(papers, notes, bank):
 <div class="cd"><div class="cd-num" data-left="{NETFROM}"></div><div class="cd-lab">days to mid-June, the usual NET window</div><div class="cd-meta"><b>No date announced</b> for UGC NET June 2027. The last June exams began between 13 and 25 June.</div></div></div>
 <section class="sec"><h2>Today</h2><div class="card" id="td"><p class="muted">The plan starts on 1 January 2027.</p></div></section>
 <section class="sec"><h2>Start here</h2><div class="today">
-<a class="tile go" href="plan.html#today"><span class="t">The plan</span><span class="d">Day by day to 7 March, then week by week to NET</span></a>
-<a class="tile" href="pyq/index.html"><span class="t">Past papers, 2017 to 2026</span><span class="d">{len(papers)} papers here as tests, {nq:,} questions</span></a>
+<a class="tile go" href="learn/index.html"><span class="t">Learn, topic by topic</span><span class="d">{len(lessons)} lessons with methods, worked past questions and practice</span></a>
+<a class="tile" href="plan.html#today"><span class="t">The plan</span><span class="d">Day by day to 7 March, then week by week to NET</span></a>
+<a class="tile" href="pyq/index.html"><span class="t">Past papers, 2011 to 2026</span><span class="d">{len(papers)} papers here as tests, {nq:,} questions</span></a>
 <a class="tile" href="notes/index.html"><span class="t">Notes</span><span class="d">{len(notes)} pages: English, Paper 1 and quick tables</span></a>
 <a class="tile" href="syllabus.html"><span class="t">Full syllabus</span><span class="d">Both papers, with ticks for what you have covered</span></a>
 <a class="tile" href="exams.html"><span class="t">The two exams</span><span class="d">Pattern, eligibility, cut-offs, and how JRF differs from NET</span></a>
@@ -379,7 +438,9 @@ self.addEventListener('fetch', function (e) {
 
 if __name__ == '__main__':
     PAGES = []
-    for f in list((ROOT / 'assets').glob('q-*.js')) + list((ROOT / 'pyq').glob('*.html')) + list((ROOT / 'notes').glob('*.html')):
+    i18n.load()
+    (ROOT / 'learn').mkdir(exist_ok=True)
+    for f in list((ROOT / 'learn').glob('*.html')) + list((ROOT / 'assets').glob('q-*.js')) + list((ROOT / 'pyq').glob('*.html')) + list((ROOT / 'notes').glob('*.html')):
         f.unlink()
     V = ver()
     papers = load_papers()
@@ -389,7 +450,11 @@ if __name__ == '__main__':
     SHARE2 = [max(2, round(c2[i] / n2 * 100)) if n2 else 10 for i in range(1, 11)]
     bank = build_questions(papers)
     notes = load_notes()
-    build_notes(notes, bank)
+    idx = build_notes(notes, bank)
+    lessons, lidx, linfo, lper = learn.build(page, asset, js, UNITS, V)
+    build_learn_index(lessons, linfo)
+    asset('notes-index.js', f'window.NOTES={js(lidx + idx)};')
+    asset('lessons.js', f'window.LESSONS={js({l["id"]: [l["title"], l["hi"]] for l in lessons})};')
     build_pyq_index(papers)
     build_syllabus(bank, notes)
     build_timeline()
@@ -399,6 +464,7 @@ if __name__ == '__main__':
     build_trends(papers)
     for n, nav in (('exams', 'exams'), ('sources', ''), ('updates', '')):
         md_page(n, nav)
-    build_home(papers, notes, bank)
+    build_home(papers, notes, bank, lessons, linfo)
     build_pwa()
-    print(f'{len(PAGES)} pages, {len(papers)} papers, {len(bank[1])} + {len(bank[2])} questions, {len(notes)} notes; English shares {SHARE2}')
+    nm = i18n.report()
+    print(f'{len(PAGES)} pages, {len(papers)} papers, {len(bank[1])} + {len(bank[2])} questions, {len(notes)} notes, {len(lessons)} lessons; English shares {SHARE2}; {nm} fixed texts without Hindi')

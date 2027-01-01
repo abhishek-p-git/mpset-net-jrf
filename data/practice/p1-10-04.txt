@@ -1,0 +1,155 @@
+# id: pr-p1-10-04
+# title: Practice: Universities, learning programmes and skills
+# paper: 1
+# lesson: p1-10-04
+
+N: 1
+U: 10
+T: Types of universities
+Q: Match the type of university in List I with the way it comes into being in List II.
+| A. Central university | I. Notification by the Central Government under Section 3 of the UGC Act |
+| B. State private university | II. Act of Parliament |
+| C. Deemed to be university | III. Act of a state, with a sponsoring trust or company |
+a) A-II, B-I, C-III
+b) A-III, B-II, C-I
+c) A-I, B-III, C-II
+d) A-II, B-III, C-I
+ANS: d
+EXP: Parliament makes central universities, a state legislature makes private ones on the request of a sponsor, and the Central Government declares deemed ones. Option a reverses the last two; the word "Section 3" is the sign of deemed status.
+
+N: 2
+U: 10
+T: Institutes of National Importance
+Q: Which of these is a central university and not an Institute of National Importance?
+a) Jawaharlal Nehru University
+b) Indian Institute of Technology Madras
+c) National Institute of Technology, Bhopal
+d) All India Institute of Medical Sciences, New Delhi
+ANS: a
+EXP: JNU was set up by an Act of Parliament as a central university, but no law declares it an Institute of National Importance. The IITs, NITs and AIIMS have that status through their own Acts. Fame is not the test; the Act is.
+
+N: 3
+U: 10
+T: Open universities, order
+Q: Arrange these events in the history of distance and open learning in India in the right order.
+A. Madhya Pradesh Bhoj (Open) University is set up.
+B. Delhi University starts correspondence courses.
+C. IGNOU is set up.
+D. The first open university of India opens at Hyderabad.
+a) B, C, D, A
+b) D, B, C, A
+c) B, D, C, A
+d) B, D, A, C
+ANS: c
+EXP: Correspondence courses 1962, Hyderabad 1982, IGNOU 1985, Bhoj 1991. The trap is to think of IGNOU as the first open university, as option a does, because it is the largest.
+
+N: 4
+U: 10
+T: Distance and open learning
+Q: Two statements are given.
+Statement I: Distance learning is defined mainly by the separation of teacher and learner.
+Statement II: Open learning is defined mainly by easy entry and freedom of pace and choice.
+a) Statement I is true but Statement II is false
+b) Both Statement I and Statement II are true
+c) Both Statement I and Statement II are false
+d) Statement I is false but Statement II is true
+ANS: b
+EXP: Distance describes where the two sides are, and open describes how free the learner is. Many institutions are both, so the words are often used as one, but a distance course with a strict entrance test is not open.
+
+N: 5
+U: 10
+T: Schemes, full purpose
+Q: Match the scheme in List I with its aim in List II.
+| A. GIAN | I. Research in the social sciences |
+| B. IMPRESS | II. Online refresher courses for teachers |
+| C. ARPIT | III. Short courses by foreign teachers in India |
+| D. STARS | IV. Advanced research in the sciences |
+a) A-III, B-I, C-II, D-IV
+b) A-III, B-IV, C-II, D-I
+c) A-II, B-I, C-III, D-IV
+d) A-I, B-III, C-IV, D-II
+ANS: a
+EXP: GIAN is the Global Initiative of Academic Networks, so it brings teachers from abroad, which removes c and d. IMPRESS works through ICSSR in the social sciences, and the last S of STARS stands for sciences. Option b swaps these two.
+
+N: 6
+U: 10
+T: Autonomous colleges
+Q: An assertion and a reason are given.
+Assertion (A): A student of an autonomous college usually receives the degree of the university to which the college belongs.
+Reason (R): An autonomous college may frame its own syllabus and hold its own examinations.
+a) (A) is correct but (R) is not correct
+b) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+c) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+d) (A) is not correct but (R) is correct
+ANS: c
+EXP: Both are true facts about autonomy. But freedom over the syllabus does not explain why the degree comes from the university. The reason for that is that the college has no legal power of its own to award degrees, so b is the trap.
+
+N: 7
+U: 10
+T: Oriental and conventional programmes
+Q: Which of these is an oriental learning programme?
+a) A degree in Business Administration by online mode
+b) A classroom course in computer applications
+c) A MOOC on solar energy on SWAYAM
+d) A course in Pali and Buddhist texts
+ANS: d
+EXP: Oriental learning is known by its subject: classical languages, texts and Indian knowledge. Options a and c are non-conventional and b is conventional, all three by their mode of teaching. Ask what is studied, not how.
+
+N: 8
+U: 10
+T: National Skills Qualification Framework
+Q: Which statements about skill education in India are correct, as of 1 January 2027?
+A. The National Skills Qualification Framework arranges qualifications in eight levels.
+B. NCVET is the regulator of vocational education and training.
+C. NSDC is a department of the Ministry of Education.
+D. PMKVY is a scheme of the Ministry of Skill Development and Entrepreneurship.
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: NSDC is a corporation in public-private partnership, linked with the skill ministry, so C is false. That removes a, c and d. The framework has had eight levels since its revision in 2023, and NCVET was set up in 2018.
+
+N: 9
+U: 10
+T: STRIVE
+Q: STRIVE, a World Bank supported project of the skill ministry, was designed mainly to improve
+a) research in Indian Institutes of Technology
+b) adult literacy centres in villages
+c) Industrial Training Institutes and apprenticeship
+d) foreign language teaching in schools
+ANS: c
+EXP: STRIVE stands for Skills Strengthening for Industrial Value Enhancement, so "industrial" points to the ITIs. Its sister project SANKALP works on short-term training and on the institutions around it.
+
+N: 10
+U: 10
+T: Number of universities by type
+Q: On the UGC's list at the end of October 2026, which type of university had the largest number?
+a) State private universities
+b) Central universities
+c) Deemed to be universities
+d) State public universities
+ANS: a
+EXP: State private universities stood at 560 and state public ones at 523, with 163 deemed and 57 central. For a long time state public universities were the largest group, which makes d tempting. Central universities are the best known and the fewest.
+
+N: 11
+U: 10
+T: Affiliating and unitary universities
+Q: A university that sets the syllabus and conducts examinations for two hundred colleges spread over six districts is best described as
+a) a unitary university
+b) a deemed to be university
+c) an open university
+d) an affiliating university
+ANS: d
+EXP: Affiliation means that separate colleges teach while the university examines and gives the degree. A unitary university teaches on its own campus, and a deemed university is not allowed to affiliate colleges, so a and b contradict the description.
+
+N: 12
+U: 10
+T: Universities in Madhya Pradesh
+Q: Which two are the central universities located in Madhya Pradesh?
+a) Jiwaji University, Gwalior, and Dr Harisingh Gour Vishwavidyalaya, Sagar
+b) Dr Harisingh Gour Vishwavidyalaya, Sagar, and Indira Gandhi National Tribal University, Amarkantak
+c) Indira Gandhi National Tribal University, Amarkantak, and Barkatullah University, Bhopal
+d) Devi Ahilya Vishwavidyalaya, Indore, and Rani Durgavati University, Jabalpur
+ANS: b
+EXP: Sagar, founded in 1946, became a central university in 2009, and the tribal university at Amarkantak was made by an Act of Parliament. Jiwaji, Barkatullah, Devi Ahilya and Rani Durgavati are state universities, so each of the other options has at least one wrong name.

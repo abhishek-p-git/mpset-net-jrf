@@ -1,0 +1,159 @@
+# id: pr-p1-01-01
+# title: Practice: What teaching is: aims, levels and principles
+# paper: 1
+# lesson: p1-01-01
+
+N: 1
+U: 1
+T: Bloom's revised taxonomy
+Q: In the revised version of Bloom's taxonomy (2001), which pair gives the two highest levels of the cognitive domain, lower one first?
+a) Synthesise, evaluate
+b) Analyse, evaluate
+c) Evaluate, create
+d) Create, evaluate
+ANS: c
+EXP: The revision ends remember, understand, apply, analyse, evaluate, create. Option a mixes in the 1956 noun "synthesis", and option d reverses the order, as if evaluation were still on top as it was in 1956.
+
+N: 2
+U: 1
+T: Teaching and related terms
+Q: Match List I (term) with List II (what a teacher does).
+|! List I | List II |
+| A. Conditioning | I. Has pupils repeat a lab routine until they do it without error |
+| B. Training | II. Explains in an orderly talk why a tragedy needs a flaw |
+| C. Instruction | III. Gives one view of a historical event and forbids doubt |
+| D. Indoctrination | IV. Gives a sweet whenever a hand is raised, until hands go up without thought |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: b
+EXP: Conditioning fixes an unthinking response to a reward (IV), training builds a set skill by practice (I), instruction gives organised knowledge (II) and indoctrination shuts out doubt (III). Option a swaps the first two: a lab routine is a skill the pupil means to learn, not a reflex.
+
+N: 3
+U: 1
+T: Affective domain
+Q: Arrange these levels of the affective domain from the lowest to the highest.
+A. Valuing
+B. Characterisation by a value
+C. Receiving
+D. Organisation
+E. Responding
+a) C, E, A, D, B
+b) E, C, A, B, D
+c) C, A, E, D, B
+d) C, E, D, A, B
+ANS: a
+EXP: One first attends (receiving), then takes part (responding), then holds something to be worthwhile (valuing), then sets values in order (organisation), and at last lives by them (characterisation). Option d is tempting, but values must be held before they can be organised.
+
+N: 4
+U: 1
+T: Objectives and aims
+Q: Which of these is written as an instructional objective that can be tested at the end of one period?
+a) Students will appreciate the beauty of English sonnets.
+b) Students will become lifelong readers of poetry.
+c) Students will understand the importance of form in verse.
+d) Students will mark the rhyme scheme of an unseen sonnet without error.
+ANS: d
+EXP: An objective needs an action that can be seen, and it says under what condition and how well: "mark", "unseen", "without error". "Appreciate" and "understand" name states that cannot be observed as they stand, and option b is a long-term aim.
+
+N: 5
+U: 1
+T: Phases of teaching
+Q: Which activities belong to the pre-active phase of teaching?
+A. Deciding the order in which ideas will be presented
+B. Rephrasing a question because the class looks puzzled
+C. Choosing the map to be used in the lesson
+D. Reading the unit test to see which topic needs to be taught again
+E. Writing the objectives of the lesson
+a) A, B and E only
+b) A, C and E only
+c) C, D and E only
+d) B, C and D only
+ANS: b
+EXP: Pre-active means before the class meets: objectives, order and aids. Rephrasing in response to faces is interactive, and studying the test is post-active. D tempts because it leads to new planning, but it is a look back at teaching already done.
+
+N: 6
+U: 1
+T: Teaching and learning
+Q: Assertion (A): A good teacher may still find, at the end of a lesson, that little learning has taken place.
+Reason (R): Teaching intends learning, but learning depends on the learner's own activity.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A).
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+c) (A) is true, but (R) is false.
+d) (A) is false, but (R) is true.
+ANS: a
+EXP: Teaching is a social act with an aim; learning is a personal act that the learner has to perform. Put "because" between the two lines: the lesson may fail because learning depends on the learner. The link holds, so b is wrong.
+
+N: 7
+U: 1
+T: Maxims of teaching
+Q: A teacher shows pupils eight sentences in the passive voice, lets them notice what is common, and only then states the rule. Which maxim is at work?
+a) From whole to part
+b) From general to particular
+c) From particular to general
+d) From logical to psychological
+ANS: c
+EXP: Examples come first and the rule last, which is the inductive way, from particular to general. Option b is the deductive way: rule first, examples later. Option d reverses a real maxim, which runs from psychological to logical.
+
+N: 8
+U: 1
+T: Models of teaching, families
+Q: Which model is NOT matched with its family, as Joyce and Weil group them?
+a) Advance organiser: information processing
+b) Synectics: behavioural
+c) Role playing: social
+d) Non-directive teaching: personal
+ANS: b
+EXP: Synectics, William Gordon's method of using metaphors to free creative thinking, was placed in the personal family (later editions move it to information processing), never in the behavioural one. Behavioural models are about mastery and training, such as mastery learning and direct instruction. The other three pairs are right.
+
+N: 9
+U: 1
+T: Levels of teaching
+Q: Read the statements on the levels of teaching.
+Statement I: At the understanding level, pupils work out the relation between facts and the principle behind them.
+Statement II: At the reflective level, the teacher presents the matter in a fixed sequence so that pupils can reproduce it quickly.
+a) Both Statement I and Statement II are correct
+b) Both Statement I and Statement II are incorrect
+c) Statement I is incorrect but Statement II is correct
+d) Statement I is correct but Statement II is incorrect
+ANS: d
+EXP: Statement I is a fair account of the understanding level linked with Morrison. Statement II describes the memory level and gives it the wrong name; reflective teaching sets a problem and lets pupils think it through. Look for a swapped label whenever a statement defines one term.
+
+N: 10
+U: 1
+T: Kinds of knowledge, revised taxonomy
+Q: The revised taxonomy of 2001 adds four kinds of knowledge. Match List I (kind) with List II (example).
+|! List I | List II |
+| A. Factual | I. Knowing that you remember a poem better when you read it aloud |
+| B. Conceptual | II. Knowing how to scan a line step by step |
+| C. Procedural | III. Knowing the year in which *Lyrical Ballads* appeared |
+| D. Metacognitive | IV. Knowing how the lyric differs from the epic as a kind |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-III, B-II, C-IV, D-I
+ANS: c
+EXP: Factual knowledge is a single item (a year), conceptual knowledge is about classes and relations (lyric and epic), procedural knowledge is how to do something (scanning), and metacognitive knowledge is about your own way of learning. Option b swaps the last two: "knowing how" a task is done is procedural, knowing yourself as a learner is metacognitive.
+
+N: 11
+U: 1
+T: Variables in teaching
+Q: In the study of teaching, the teacher, the student and the method of teaching are respectively treated as
+a) independent, dependent and intervening variables
+b) dependent, independent and intervening variables
+c) intervening, dependent and independent variables
+d) independent, intervening and dependent variables
+ANS: a
+EXP: The teacher plans and acts, so the teacher is the independent variable; the change shows in the student, the dependent variable; method, content and setting come in between. Option b reverses the first two, as if the student were acting on the teacher.
+
+N: 12
+U: 1
+T: Elements of a model of teaching
+Q: In the language of Joyce and Weil, the "syntax" of a model of teaching means
+a) the rules on how the teacher should respond to what learners do
+b) the roles and relations of teacher and learners
+c) the materials and facilities the model needs
+d) the sequence of steps or phases of the model
+ANS: d
+EXP: As the syntax of a sentence is the order of its words, the syntax of a model is the order of its phases. Option a is the principles of reaction, option b the social system and option c the support system, which are the other elements.

@@ -1,0 +1,155 @@
+# id: pr-p1-06-09
+# title: Practice: Anumana, vyapti and hetvabhasa
+# paper: 1
+# lesson: p1-06-09
+
+N: 1
+U: 6
+T: Terms of an inference
+Q: "This milk is sour, because it has curdled." What is the sadhya in this inference?
+a) Being sour
+b) This milk
+c) Having curdled
+d) The rule that whatever has curdled is sour
+ANS: a
+EXP: Put it in the frame "paksha has sadhya because of hetu". The milk is the paksha, curdling is the hetu, and sourness is what is to be proved. Option d is the vyapti, the link between hetu and sadhya, and not a term.
+
+N: 2
+U: 6
+T: Members of the argument
+Q: Read this argument. "Sound is non-eternal. Because it is produced. Whatever is produced is non-eternal, like a pot. Sound is such a produced thing. Therefore, sound is non-eternal." Which member is the sentence "Sound is such a produced thing"?
+a) Pratijna
+b) Hetu
+c) Udaharana
+d) Upanaya
+ANS: d
+EXP: The fourth member applies the rule, just stated with the pot, to the case in hand. The hetu is the tempting option because it also says that sound is produced, but it stands second and gives the bare reason, before any rule has been stated.
+
+N: 3
+U: 6
+T: Steps of inference in the mind
+Q: Arrange these in the order in which a person comes to know that the hill has fire.
+A. Paramarsha
+B. Seeing smoke on the hill
+C. Anumiti
+D. Remembering the vyapti of smoke and fire
+Choose the correct option.
+a) B, A, D, C
+b) D, B, C, A
+c) B, D, A, C
+d) A, B, D, C
+ANS: c
+EXP: The sign is seen, the rule is remembered, the two are joined in paramarsha, and anumiti is the result. Option a puts paramarsha before the memory of vyapti, but paramarsha is the knowledge of the sign *as* linked by vyapti, so it must come after.
+
+N: 4
+U: 6
+T: Equal and unequal vyapti
+Q: Which of these pairs is an example of sama-vyapti, a link that holds equally in both directions?
+a) Smoke and fire
+b) Being knowable and being nameable
+c) Being a mango tree and being a tree
+d) Swollen river and rain in the hills
+ANS: b
+EXP: Whatever can be known can be named, and whatever can be named can be known, so you may infer either from the other. Smoke and fire, the best known pair, is unequal: fire can be without smoke. Many trees are not mango trees, and it can rain without a river swelling.
+
+N: 5
+U: 6
+T: Upadhi
+Q: "Wherever there is fire, there is smoke." Nyaya says that this rule is spoiled by an upadhi. What is the upadhi?
+a) The presence of a hill
+b) The red-hot iron ball
+c) The kitchen
+d) Contact with wet fuel
+ANS: d
+EXP: An upadhi is a hidden condition on which the link depends, and fire gives smoke only when the fuel is wet. The iron ball is tempting because it is mentioned in the same discussion, but it is the contrary case that shows the rule to be false, not the condition.
+
+N: 6
+U: 6
+T: Samanyatodrishta
+Q: "A person seen first in one place and then in another has moved. The sun is seen in different places. So the sun moves, though no one sees it moving." In Gautama's division this is
+a) purvavat
+b) sheshavat
+c) samanyatodrishta
+d) kevalavyatireki
+ANS: c
+EXP: The step rests on a general likeness with other things that change place and not on a cause giving its effect. Purvavat goes from cause to effect and sheshavat from effect to cause. Kevalavyatireki belongs to another division, by the way the vyapti is known.
+
+N: 7
+U: 6
+T: Viruddha in everyday dress
+Q: "The water in this pot will freeze soon, because it is being heated." Which hetvabhasa is this?
+a) Viruddha
+b) Sadharana
+c) Satpratipaksha
+d) Ashrayasiddha
+ANS: a
+EXP: Heating goes with the very opposite of freezing, so the reason given proves the contrary of the claim. In satpratipaksha, the tempting option, a second and different reason would have to be set against the first. The pot of water exists, so d is out.
+
+N: 8
+U: 6
+T: Fallacies in new examples
+Q: Match List I (Argument) with List II (Fallacy).
+|! List I | List II |
+| A. The present king of India is rich, because he is a king | I. Anupasamhari |
+| B. Everything there is is momentary, because it can be known | II. Badhita |
+| C. This ice is hot, because it is a substance | III. Svarupasiddha |
+| D. Sound is a quality, because it can be tasted | IV. Ashrayasiddha |
+a) A-III, B-I, C-II, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: India has no king today, so the subject is unreal (A-IV). "Everything there is" leaves no example outside (B-I). Touch tells us that ice is cold (C-II). Sound exists, but it has no taste, so the reason is not in the subject (D-III); option a swaps this with A.
+
+N: 9
+U: 6
+T: Svartha and parartha
+Q: An assertion and a reason are given.
+Assertion (A): Inference for oneself (svarthanumana) does not need the five members to be stated.
+Reason (R): The five members are meant to lead another person to the conclusion.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: One who sees smoke and remembers the rule already knows of the fire. The set form of claim, reason, example, application and conclusion serves to convince someone else, which is parartha. So R says why A is true.
+
+N: 10
+U: 6
+T: Trairupya
+Q: Buddhist logicians ask that a good reason have three marks (trairupya). Which of these is NOT one of the three?
+a) It is present in the subject (paksha).
+b) It is present in similar cases (sapaksha).
+c) It is absent from contrary cases (vipaksha).
+d) It is not balanced by an equally strong opposite reason.
+ANS: d
+EXP: The Nyaya list has five marks, and the last two are that the reason is not set aside by a stronger pramana and not balanced by an opposite reason. The Buddhists keep only the first three. That is why satpratipaksha and badhita are not in their basic list of fallacies.
+
+N: 11
+U: 6
+T: Satpratipaksha and badhita
+Q: Two statements are given.
+Statement I: In satpratipaksha the claim is opposed by another inference of equal force.
+Statement II: In badhita the claim is opposed by another inference of equal force.
+a) Both Statement I and Statement II are true
+b) Statement I is true but Statement II is false
+c) Statement I is false but Statement II is true
+d) Both Statement I and Statement II are false
+ANS: b
+EXP: Satpratipaksha is the case of two inferences that hold each other in balance. In badhita the claim is set aside by some other and stronger means of knowledge, as when touch shows that fire is hot. So II gives the definition of the other fallacy.
+
+N: 12
+U: 6
+T: Nyaya and Aristotle compared
+Q: Which of these statements are correct?
+A. The Nyaya argument begins with the proposition that is to be proved.
+B. The Nyaya argument supports its general rule with a concrete example.
+C. The Nyaya argument has more terms than the Aristotelian syllogism.
+D. The fourth member, upanaya, states the general rule for the first time.
+Choose the correct option.
+a) A and C only
+b) B and D only
+c) A and B only
+d) A, B and C only
+ANS: c
+EXP: Pratijna comes first and udaharana gives the rule with an example such as the kitchen, so A and B are right. Nyaya has more propositions, five against three, but the same three terms, so C is wrong. The rule appears in the third member, and the fourth only applies it.

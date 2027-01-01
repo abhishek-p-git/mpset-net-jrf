@@ -1,0 +1,153 @@
+# id: pr-p1-02-04
+# title: Practice: Sampling
+# paper: 1
+# lesson: p1-02-04
+
+N: 1
+U: 2
+T: Systematic sampling, sum
+Q: From a list of 900 names a systematic sample of 45 is to be drawn. The random start is 13. What is the number of the sixth name selected?
+a) 133
+b) 113
+c) 120
+d) 93
+ANS: b
+EXP: The interval is 900 / 45 = 20. The sixth name is 13 + (6 - 1) x 20 = 113. Option a adds six steps instead of five, which is the usual slip: the first name needs no step.
+
+N: 2
+U: 2
+T: Proportionate stratified sampling
+Q: A town has 2,400 Hindi-medium, 1,000 English-medium and 600 Urdu-medium pupils. In a proportionate stratified sample of 200, how many English-medium pupils are needed?
+a) 50
+b) 30
+c) 67
+d) 120
+ANS: a
+EXP: The total is 4,000, so the share is 200 / 4,000 = 1 in 20, and 1,000 / 20 = 50. Option c divides 200 equally by three, which would not be proportionate. 120 and 30 are the numbers for the other two groups.
+
+N: 3
+U: 2
+T: Sampling error and size
+Q: A researcher raises the size of a random sample from 100 to 400, and the standard deviation stays the same. The standard error of the mean
+a) becomes one fourth
+b) is not affected
+c) doubles
+d) becomes half
+ANS: d
+EXP: The standard error is the SD divided by the square root of n. The square root goes from 10 to 20, so the error is halved. Option a forgets the square root.
+
+N: 4
+U: 2
+T: Sampling methods, situations
+Q: Match the method in List I with the situation in List II.
+|! List I | List II |
+| A. Snowball sampling | I. An investigator is told to find any 30 men and any 30 women |
+| B. Cluster sampling | II. Shoppers who happen to be near the entrance are interviewed |
+| C. Quota sampling | III. Ten schools are drawn by lot and every teacher in them is studied |
+| D. Convenience sampling | IV. One street vendor brings the researcher to the next |
+a) A-IV, B-I, C-III, D-II
+b) A-II, B-III, C-I, D-IV
+c) A-IV, B-III, C-I, D-II
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: One person leading to another is the snowball (A-IV), which removes b. Whole schools drawn by lot are clusters (B-III), which removes a. Fixed numbers filled by the investigator make a quota, so C-I, and c is right.
+
+N: 5
+U: 2
+T: Quota and stratified sampling
+Q: Both quota sampling and stratified sampling divide the population into categories. What is the real difference between them?
+a) Quota sampling needs a larger sample
+b) Within each category, chance picks the units in stratified sampling but the investigator picks them in quota sampling
+c) Stratified sampling leaves out some of the categories
+d) Quota sampling can be used only with two categories
+ANS: b
+EXP: The difference lies in who picks inside the groups, and that is why one is a probability method and the other is not. Option c describes cluster sampling, where whole groups are left out. Nothing limits the size or the number of categories in a quota.
+
+N: 6
+U: 2
+T: Stratified sampling, steps
+Q: Arrange the steps of stratified random sampling in order.
+A. Dividing the units into strata
+B. Drawing units at random from each stratum
+C. Defining the population and getting a list of its units
+D. Fixing how many units are to come from each stratum
+a) A, C, D, B
+b) C, D, A, B
+c) C, A, B, D
+d) C, A, D, B
+ANS: d
+EXP: You need the population and its list first (C), then the layers (A), then the number for each layer (D), and only then the draw (B). Option c draws before it knows how many to draw.
+
+N: 7
+U: 2
+T: Parameter and statistic
+Q: The mean income of 500 sampled families is Rs 21,000. A later census puts the mean income of all families in the town at Rs 22,400. Which statement is correct?
+a) Rs 21,000 is a statistic and Rs 22,400 is a parameter
+b) Rs 21,000 is a parameter and Rs 22,400 is a statistic
+c) Both figures are parameters
+d) Both figures are statistics
+ANS: a
+EXP: A statistic describes a sample and a parameter describes the population: s with s, p with p. Both figures are statistics in the everyday sense of the word, which makes d tempting, but in sampling the word has a narrow meaning.
+
+N: 8
+U: 2
+T: Non-sampling errors
+Q: Which of these are non-sampling errors?
+A. A leading question pushes people towards "yes".
+B. The sample mean differs from the population mean by pure chance.
+C. Some figures are typed wrongly into the computer.
+D. Respondents hide their true income.
+a) A and B only
+b) B, C and D only
+c) A, C and D only
+d) A, B, C and D
+ANS: c
+EXP: B is the definition of sampling error, the chance gap that comes from studying a part. The other three would spoil a full census as well, which is a good test for non-sampling error.
+
+N: 9
+U: 2
+T: Sample size and bias
+Q: Read the assertion and the reason.
+Assertion (A): A very large sample can still give a wrong picture of the population.
+Reason (R): A larger sample reduces the sampling error but does not remove bias in the way units are selected.
+a) Both A and R are true but R is not the correct explanation of A
+b) A is true but R is false
+c) A is false but R is true
+d) Both A and R are true and R is the correct explanation of A
+ANS: d
+EXP: If the selection leans one way, more units only repeat the same lean. That is exactly why size does not guarantee a true picture, so R explains A. An online poll with lakhs of volunteers is the everyday example.
+
+N: 10
+U: 2
+T: Sampling frame
+Q: A researcher draws 300 names at random from the voters' list of a ward in order to study the adults of that ward. The voters' list is the
+a) sampling unit
+b) sampling frame
+c) stratum
+d) parameter
+ANS: b
+EXP: The frame is the list from which the sample is drawn. Each voter is a sampling unit. Adults who are missing from the list cannot be chosen at all, which is called a frame error, so the frame and the population are not the same thing.
+
+N: 11
+U: 2
+T: Systematic sampling, weakness
+Q: In which case is systematic sampling most likely to mislead?
+a) The list has been shuffled thoroughly
+b) The population is very large
+c) The list has a regular pattern whose length matches the sampling interval
+d) The sample is small in relation to the population
+ANS: c
+EXP: If every twentieth flat in a list is a corner flat and the interval is 20, the sample may hold nothing but corner flats. A shuffled list makes systematic sampling as good as a random draw. A large population is no difficulty, since only the interval grows.
+
+N: 12
+U: 2
+T: Strata and clusters
+Q: Read the two statements.
+Statement I: An ideal cluster is a small copy of the whole population, with much variety inside it.
+Statement II: An ideal stratum has much variety inside it.
+a) Statement I is true but Statement II is false
+b) Statement I is false but Statement II is true
+c) Both Statement I and Statement II are true
+d) Both Statement I and Statement II are false
+ANS: a
+EXP: In cluster sampling only a few groups are studied, so each should hold the whole variety. Strata are the opposite: alike inside and different from each other, so that a few units from each layer are enough.

@@ -1,0 +1,153 @@
+# id: pr-p1-08-05
+# title: Practice: Digital initiatives and e-governance
+# paper: 1
+# lesson: p1-08-05
+
+N: 1
+U: 8
+T: Platforms and what they keep
+Q: Match the platform with what it keeps.
+| A. National Academic Depository | I. Credits earned by a student |
+| B. Academic Bank of Credits | II. Finished PhD theses |
+| C. Shodhganga | III. Profiles of experts |
+| D. VIDWAN | IV. Degrees and mark sheets |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-I, C-III, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: A depository keeps finished papers, a bank of credits keeps credits. Shodh means research, so Shodhganga has the theses, and a vidwan is a learned person. Option a swaps the first two, the usual mix-up.
+
+N: 2
+U: 8
+T: SWAYAM Prabha channels
+Q: A student of English literature looks for the SWAYAM Prabha channel on language and literature. Which of the first channels is it?
+a) Sanskriti
+b) Prabodh
+c) Saaraswat
+d) Vagish
+ANS: d
+EXP: Vagish, channel 01, has its name from vak, speech. Saaraswat tempts because Saraswati is the goddess of learning, but that channel is for education and home science. Sanskriti is for history, culture and philosophy.
+
+N: 3
+U: 8
+T: E-governance, order in time
+Q: Arrange these in the order of time.
+A. Digital India programme
+B. Information Technology Act
+C. National e-Governance Plan
+D. Setting up of the National Informatics Centre
+a) D, B, C, A
+b) B, D, C, A
+c) D, C, B, A
+d) D, B, A, C
+ANS: a
+EXP: NIC was set up in 1976, the IT Act came in 2000, NeGP in 2006 and Digital India in 2015. Option c puts the plan before the Act, but electronic records needed a law before services could be built on them.
+
+N: 4
+U: 8
+T: E-governance models
+Q: Match the model with an example.
+| A. G2C | I. A ministry sends a file to another ministry through e-Office |
+| B. G2B | II. A teacher of a government school applies for leave online |
+| C. G2G | III. A firm sends its bid for a government tender online |
+| D. G2E | IV. A villager gets a copy of a land record at a kiosk |
+a) A-II, B-III, C-I, D-IV
+b) A-IV, B-I, C-III, D-II
+c) A-IV, B-III, C-I, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: c
+EXP: Ask who stands at the other end: citizen, business, another government office or the government's own employee. The teacher is a citizen too, but acts here as an employee, so option a is wrong.
+
+N: 5
+U: 8
+T: Research platforms of INFLIBNET
+Q: A scholar has just registered for a PhD, and the synopsis has been approved. In which INFLIBNET store does the synopsis belong?
+a) Shodhganga
+b) Shodhgangotri
+c) ShodhShuddhi
+d) e-ShodhSindhu
+ANS: b
+EXP: Gangotri is the source of the river, and Shodhgangotri keeps the first plan of the research. Shodhganga takes the finished thesis. ShodhShuddhi checks for plagiarism, and e-ShodhSindhu gives access to journals.
+
+N: 6
+U: 8
+T: SWAYAM, credits
+Q: Under the UGC regulations of 2021, up to what share of the courses of a programme in a semester may a student take through SWAYAM?
+a) 20 per cent
+b) 25 per cent
+c) 50 per cent
+d) 40 per cent
+ANS: d
+EXP: The limit was 20 per cent under the rules of 2016 and was raised to 40 per cent in 2021. Option a is the old figure, so look at the year in the question.
+
+N: 7
+U: 8
+T: SWAYAM, four quadrants
+Q: Which of these is NOT one of the four quadrants of a SWAYAM course?
+a) Video lectures
+b) Reading material
+c) Written term paper marked by the UGC
+d) Discussion forum
+ANS: c
+EXP: The four are video, reading matter, self-assessment and the discussion forum. The UGC makes rules and looks after postgraduate courses, but it does not mark papers.
+
+N: 8
+U: 8
+T: One Nation One Subscription
+Q: Which statements about One Nation One Subscription are correct?
+I. It gives students and teachers of government higher education institutions access to research journals.
+II. INFLIBNET carries it out.
+III. It gives each student a permanent academic identity number.
+a) I and II only
+b) I and III only
+c) II and III only
+d) I, II and III
+ANS: a
+EXP: The scheme, open since January 2025, pays publishers once for the whole country. The identity number is APAAR, known as "One Nation, One Student ID"; the similar slogan is the trap.
+
+N: 9
+U: 8
+T: Shodhganga, assertion and reason
+Q: Read the assertion and the reason.
+Assertion (A): Universities hand in an electronic copy of each PhD thesis to Shodhganga.
+Reason (R): The UGC made this a rule in 2009, so that theses would be open to all.
+a) Both A and R are correct and R is the correct explanation of A
+b) Both A and R are correct but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: The UGC regulations of 2009 on the PhD degree asked for electronic theses, and INFLIBNET built the store for them. R gives the cause of A.
+
+N: 10
+U: 8
+T: Projects of IIT Bombay
+Q: Which of these is NOT a project of IIT Bombay?
+a) e-Yantra
+b) FOSSEE
+c) National Digital Library of India
+d) Spoken Tutorial
+ANS: c
+EXP: The National Digital Library was built by IIT Kharagpur. The other three are from IIT Bombay: robotics, free software in education, and short audio-video lessons on free software.
+
+N: 11
+U: 8
+T: SMART governance
+Q: In the idea of SMART governance, the letter A stands for
+a) Affordable
+b) Automatic
+c) Accessible
+d) Accountable
+ANS: d
+EXP: SMART is Simple, Moral, Accountable, Responsive and Transparent. All the options sound like good qualities of a service, but the point of the word is that the government must answer for what it does.
+
+N: 12
+U: 8
+T: Rural e-governance, Madhya Pradesh
+Q: Gyandoot, an early network of village kiosks for land records and market prices, began in the year 2000 in which district?
+a) Jhabua
+b) Dhar
+c) Ujjain
+d) Mandla
+ANS: b
+EXP: Gyandoot began in Dhar district of Madhya Pradesh in January 2000 and won the Stockholm Challenge Award. Jhabua tempts because it lies next to Dhar and is also a mainly tribal district.

@@ -1,0 +1,639 @@
+# id: net-2012-12-p2
+# title: UGC NET English, December 2012, Paper 2
+# exam: UGC NET
+# cycle: December 2012
+# short: Dec 2012 P2
+# paper: 2
+# held: 30 December 2012
+# sort: 2012.12
+# key: UGC's official final answer key for December 2012, as given on the source page (Q32 deleted; two answers accepted for Q10; Q47 revised from D to C)
+# source: https://englishfolio.com/previous-year-papers/ugc-net/english/december-2012-paper-2/
+# complete: yes
+
+N: 1
+U: 4
+L: p2-04-01
+T: Bacon, The Advancement of Learning
+Q: Which of these works does not belong to eighteenth-century literature?
+a) *Advancement of Learning*
+b) *Gulliver's Travels*
+c) *The Spectator*
+d) *An Epistle to Dr. Arbuthnot*
+ANS: a
+EXP: Francis Bacon published *The Advancement of Learning* in 1605, in the reign of James I. The others belong to the age of Swift, Addison and Pope: *The Spectator* 1711, *Gulliver's Travels* 1726, *An Epistle to Dr. Arbuthnot* 1735.
+
+N: 2
+U: 3
+L: p2-03-01
+T: Bunyan, The Pilgrim's Progress
+Q: Which place is not on the route of Bunyan's Christian?
+a) The Slough of Despond
+b) Mount Helicon
+c) The Valley of Humiliation
+d) Vanity Fair
+ANS: b
+EXP: Helicon is the Greek mountain of the Muses, so it does not fit a Puritan allegory whose place names come from the Bible and from moral life. Christian falls into the Slough early, fights Apollyon in the Valley of Humiliation and loses Faithful at Vanity Fair.
+
+N: 3
+U: 2
+L: p2-02-10
+T: Victorian age, dates
+Q: What are the dates of Queen Victoria's reign?
+a) 1830 to 1900
+b) 1837 to 1901
+c) 1830 to 1901
+d) 1837 to 1900
+ANS: b
+EXP: Victoria followed William IV in 1837 and died in January 1901. The year 1830 is tempting because some histories start the literary period there, with Tennyson's *Poems, Chiefly Lyrical* and the years before the Reform Act of 1832.
+
+N: 4
+U: 2
+L: p2-02-08
+T: Wordsworth and Coleridge, Lyrical Ballads
+Q: Which statement about *Lyrical Ballads* is not true?
+a) It carried only one ballad proper, Coleridge's *The Rime of the Ancient Mariner*.
+b) It also carried pastoral and other poems.
+c) It carried a Preface, which Wordsworth added in 1800.
+d) It also printed parts of Gray's *Elegy Written in a Country Churchyard*.
+ANS: d
+EXP: The book holds only poems by Wordsworth and Coleridge, and Gray's *Elegy* dates from 1751. Gray does come into the 1800 Preface, where Wordsworth quotes a sonnet of his to attack poetic diction, and that may make d look likely.
+
+N: 5
+U: 1
+L: p2-01-10
+T: Works of the 1950s, chronology
+Q: Which of these texts was published before 1955?
+a) William Golding, *The Inheritors*
+b) Philip Larkin, *The Less Deceived*
+c) William Empson, *Collected Poems*
+d) Samuel Beckett, *Waiting for Godot*
+ANS: d
+EXP: Beckett's play was printed in French in 1952 and in English in 1954. Golding's second novel and Larkin's *The Less Deceived* both came out in 1955. Check: Empson's *Collected Poems* first appeared in the United States in 1949, before the British edition of 1955, so option c can be defended too.
+
+N: 6
+U: 2
+L: p2-02-12
+T: Auden group
+Q: Which group of English poets of the 1930s had left-wing leanings?
+a) T. S. Eliot, Ezra Pound, Richard Aldington
+b) Wilfred Owen, Siegfried Sassoon, Rupert Brooke
+c) W. H. Auden, Louis MacNeice, Cecil Day Lewis
+d) James Elroy Flecker, W. H. Davies, Edward Marsh
+ANS: c
+EXP: With Stephen Spender these poets are the "Auden group", nicknamed "MacSpaunday" by Roy Campbell. Option b is the First World War poets and option d is the Georgians. Eliot and Pound were on the right in politics.
+
+N: 7
+U: 2
+L: p2-02-13
+T: Writers' nicknames
+Q: Match the names with the writers.
+| 1. The Sage of Concord | 5. Emily Dickinson |
+| 2. The Nun of Amherst | 6. R. W. Emerson |
+| 3. Mark Twain | 7. T. S. Eliot |
+| 4. Old Possum | 8. Samuel L. Clemens |
+a) 1-6, 2-5, 3-8, 4-7
+b) 1-5, 2-6, 3-7, 4-8
+c) 1-8, 2-7, 3-6, 4-5
+d) 1-7, 2-8, 3-5, 4-6
+ANS: a
+EXP: Mark Twain was the pen name of Samuel Clemens, and 3-8 is found only in option a. Emerson lived in Concord, Massachusetts, Dickinson kept to her house in Amherst, and Ezra Pound gave Eliot the name Possum, as in *Old Possum's Book of Practical Cats*.
+
+N: 8
+U: 9
+L: p2-09-02
+T: Bloom, The Anxiety of Influence
+Q: Which theorist divided poets into "strong" and "weak" and made the practice of misreading popular?
+a) Alan Bloom
+b) Harold Bloom
+c) Geoffrey Hartman
+d) Stanley Fish
+ANS: b
+EXP: In *The Anxiety of Influence* (1973) and *A Map of Misreading* (1975) strong poets make room for themselves by misreading their great forerunners. Do not mix him up with Allan Bloom, who wrote *The Closing of the American Mind*. Hartman was a colleague at Yale.
+
+N: 9
+U: 2
+L: p2-02-06
+T: Pope, The Rape of the Lock
+Q: To what does Pope repeatedly compare Belinda in *The Rape of the Lock*?
+a) The sun
+b) The moon
+c) The north star
+d) The rose
+ANS: a
+EXP: Her eyes "eclipse the day", and in Canto II she sets out on the Thames as the rival of the sun's beams. The high comparison is part of the mock-heroic joke. The moon appears in Canto V, as the place where lost things are kept.
+
+N: 10
+U: 3
+L: p2-03-13
+T: Literary awards, Indian English
+Q: Which award is not given to Indian writers in English?
+a) The Booker Prize
+b) The Sahitya Akademi Award
+c) The Jnanpith Award
+d) The Whitbread Prize
+ANS: c/d
+EXP: The key accepts both. Until then the Jnanpith had gone only to writers in Indian languages, and the Whitbread was for writers living in Britain and Ireland. The Booker and the Sahitya Akademi Award had both gone to Indian novels in English. Check: the Jnanpith has since been given for English, to Amitav Ghosh in 2018, and Salman Rushdie won a Whitbread award for *The Satanic Verses*.
+
+N: 11
+U: 1
+L: p2-01-02
+T: Early Tudor drama
+Q: Which statement is correct?
+a) *Gorboduc* is a comedy; *Ralph Roister Doister* and *Gammer Gurton's Needle* are tragedies.
+b) *Gorboduc* is a tragedy; *Ralph Roister Doister* and *Gammer Gurton's Needle* are comedies.
+c) All of them are problem plays.
+d) All of them are farces.
+ANS: b
+EXP: *Gorboduc* (1561), by Sackville and Norton, is the first English tragedy in blank verse and follows Seneca. Nicholas Udall's *Ralph Roister Doister* is usually called the first English comedy. A lost needle is hardly matter for tragedy, and that alone rules out option a.
+
+N: 12
+U: 3
+L: p2-03-03
+T: Thackeray, Vanity Fair
+Q: From which work does Thackeray's *Vanity Fair* take its title?
+a) Browning's *Fifine at the Fair*
+b) Shakespeare's *The Merchant of Venice*
+c) Goldsmith's *The Vicar of Wakefield*
+d) Bunyan's *The Pilgrim's Progress*
+ANS: d
+EXP: In Bunyan, Vanity Fair is the market where all worldly goods and honours are on sale, and Thackeray makes it a picture of English society. Browning's *Fifine at the Fair* is only a word trap, and it came out in 1872, long after the novel of 1847-48.
+
+N: 13
+U: 1
+L: p2-01-07
+T: Closing of the theatres
+Q: In which year did the Puritans shut all the theatres in England?
+a) 1642
+b) 1640
+c) 1659
+d) 1660
+ANS: a
+EXP: Parliament passed the order in September 1642, as the Civil War began. In 1660 the Restoration of Charles II brought the theatres back, so option d is the year of opening and not of closing.
+
+N: 14
+U: 2
+L: p2-02-08
+T: Romantic contemporaries
+Q: Who was not a contemporary of Wordsworth and Coleridge?
+a) Robert Southey
+b) Sir Walter Scott
+c) William Hazlitt
+d) A. C. Swinburne
+ANS: d
+EXP: Swinburne was born in 1837, after Coleridge had died, and belongs to the later Victorians and the Pre-Raphaelite circle. Southey was the third Lake Poet, Scott a friend of Wordsworth, and Hazlitt wrote about both poets in "My First Acquaintance with Poets".
+
+N: 15
+U: 1
+L: p2-01-10
+T: Beckett, Waiting for Godot
+Q: Which statement about *Waiting for Godot* is not true?
+1. It has the subtitle "a tragicomedy in two acts".
+2. It has the subtitle "a tragicomedy in two scenes".
+3. It has the subtitle "a tragicomedy in two parts".
+4. It has no subtitle.
+a) 4
+b) 2
+c) 3
+d) 1
+ANS: d
+EXP: The fact to keep is that Beckett's English version is called "a tragicomedy in two acts", which is statement 1. Check: the key marks the one true statement, so the question makes sense only if it asks which statement is true.
+
+N: 16
+U: 4
+L: p2-04-06
+T: Bloomsbury Group
+Q: Which of these were members of the Bloomsbury Group?
+I. John Maynard Keynes, Lytton Strachey
+II. E. M. Forster, Roger Fry, Clive Bell
+III. Patrick Brunty, Paul Haworth
+IV. Thomas Hardy, Henry James, Walter Pater
+a) I and II
+b) I
+c) II and III
+d) IV
+ANS: a
+EXP: The group met in the Bloomsbury homes of the Stephen sisters, Virginia Woolf and Vanessa Bell. Keynes was its economist, Strachey its biographer, and Fry and Bell its art critics. Patrick Brunty was the birth name of the Brontës' father, and Hardy, James and Pater are of an older generation.
+
+N: 17
+U: 4
+L: p2-04-03
+T: Johnson, Dictionary
+Q: Who is credited with the first authoritative dictionary of the English language?
+a) Bishop Berkeley
+b) Samuel Johnson
+c) Edmund Burke
+d) Horace Walpole
+ANS: b
+EXP: Johnson's *A Dictionary of the English Language* (1755) fixed meanings with thousands of quotations from good writers. It was not the very first, since Robert Cawdrey made a word list in 1604, so note the word "authoritative" in the question.
+
+N: 18
+U: 8
+L: p2-08-04
+T: Dryden, An Essay of Dramatic Poesy
+Q: In Dryden's *An Essay of Dramatic Poesy* (1668), who opens the discussion and speaks for the ancients?
+a) Lisideius
+b) Crites
+c) Eugenius
+d) Neander
+ANS: b
+EXP: Learn the order: Crites for the ancients, Eugenius for the moderns, Lisideius for the French, and Neander for the English. Neander, the "new man", stands for Dryden himself and speaks last.
+
+N: 19
+U: 2
+L: p2-02-16
+T: Invective
+Q: What does the term "invective" mean?
+a) Abusive writing or speech with harsh denunciation of a person or thing
+b) An insulting attack on a real person, with caricature and ridicule
+c) A text whose apparently plain statement is undermined by its context
+d) Chanting or reciting words believed to have magical power
+ANS: a
+EXP: Invective is open and direct abuse. Option b, with caricature of a real person, is lampoon, option c is irony, and option d is incantation. The close pair is a and b, and "caricature" is the word that separates them.
+
+N: 20
+U: 3
+L: p2-03-09
+T: Monica Ali, Brick Lane
+Q: Which novel depicts Bangladeshi immigrants in East London?
+a) *How Far Can You Go*
+b) *White Teeth*
+c) *An Equal Music*
+d) *Brick Lane*
+ANS: d
+EXP: Monica Ali's *Brick Lane* (2003) is named after a street in the East End and follows Nazneen, who comes from Bangladesh for an arranged marriage. Zadie Smith's *White Teeth* has the Bangladeshi Iqbal family too, but it is set in north-west London.
+
+N: 21
+U: 2
+L: p2-02-12
+T: Auden, 1939
+Q: The year 1939 was crucial for two writers in English. Which statement is right?
+a) For Yeats, who died, and for Auden, who left England for the United States
+b) For Eliot, who began to publish verse drama, and for Hardy, whose *Wessex Poems* came out
+c) For Evelyn Waugh and Graham Greene, who each published a first novel
+d) For Eliot, who won the Nobel Prize, and for Orwell, who published *Animal Farm*
+ANS: a
+EXP: Both events came in January 1939, and Auden joined them in his elegy "In Memory of W. B. Yeats". The other dates fail: *Wessex Poems* is 1898, *Animal Farm* 1945, Eliot's Nobel Prize 1948, and Waugh and Greene began as novelists in the late 1920s.
+
+N: 22
+U: 4
+L: p2-04-03
+T: Enlightenment
+Q: What marked the Enlightenment?
+a) Faster industrial production and public well-being
+b) A belief in the universal authority of reason, with stress on scientific experiment
+c) The Protestant work ethic and Christian values of life
+d) Undue faith in predestination and neglect of free will
+ANS: b
+EXP: Reason and experiment join thinkers as different as Locke, Voltaire, Hume and Kant, whose motto for the age was "Dare to know". Predestination is a Calvinist belief and belongs to the Reformation, and option a describes the Industrial Revolution.
+
+N: 23
+U: 1
+L: p2-01-05
+T: Shakespeare, Hamlet
+Q: Which play by Shakespeare has the words "there is a special providence in the fall of a sparrow"?
+a) *King Lear*
+b) *Hamlet*
+c) *Coriolanus*
+d) *Macbeth*
+ANS: b
+EXP: Hamlet says this to Horatio in Act V just before the fencing match and goes on to "the readiness is all". It echoes the sparrow in St Matthew's gospel. The line in *King Lear* to compare is "Ripeness is all", spoken by Edgar.
+
+N: 24
+U: 4
+L: p2-04-05
+T: Victorian social prose
+Q: Match the books with their authors.
+| I. *Condition of the Working Class in England* | i. John Ruskin |
+| II. *London Labour and the London Poor* | ii. Henry Mayhew |
+| III. *Past and Present* | iii. Thomas Carlyle |
+| IV. *Unto This Last* | iv. Friedrich Engels |
+a) I-iv, II-i, III-ii, IV-iii
+b) I-iv, II-ii, III-iii, IV-i
+c) I-ii, II-iv, III-i, IV-ii
+d) I-iii, II-ii, III-iv, IV-iv
+ANS: b
+EXP: *Unto This Last* is by Ruskin, the book that Gandhi said changed his life, and IV-i is only in option b. Engels wrote on Manchester, Mayhew interviewed the street people of London, and Carlyle's *Past and Present* (1843) sets a medieval abbey against modern England.
+
+N: 25
+U: 1
+L: p2-01-10
+T: Pinter, The Caretaker
+Q: In which text do Aston, Davies and Mick appear as characters?
+a) Wyndham Lewis's *Enemy*
+b) Harold Pinter's *The Caretaker*
+c) Katherine Mansfield's "Life of Ma Parker"
+d) Graham Greene's *Brighton Rock*
+ANS: b
+EXP: They are the whole cast of *The Caretaker* (1960): the brothers Aston and Mick and the tramp Davies, who tries to play one against the other. All three take turns at power over one shabby room, which is typical of Pinter.
+
+N: 26
+U: 1
+L: p2-01-08
+T: Restoration dramatists
+Q: Which description fits Congreve, Etherege, Wycherley and Otway?
+a) All of them were Restoration playwrights
+b) All of them were critics of Cromwell's regime
+c) All of them edited Shakespeare's plays
+d) All of them wrote tragedies in the same age
+ANS: a
+EXP: They wrote for the stage between the 1660s and 1700. Option d fails because Etherege and Wycherley wrote only comedies, and Otway is the one best known for tragedy, with *Venice Preserv'd*.
+
+N: 27
+U: 3
+L: p2-03-02
+T: Austen, Persuasion
+Q: Which novel by Jane Austen has Anne Elliot, Lady Russell, Louisa Musgrove and Captain Wentworth?
+a) *Emma*
+b) *Mansfield Park*
+c) *Persuasion*
+d) *Northanger Abbey*
+ANS: c
+EXP: Lady Russell once persuaded Anne to give up Wentworth, and the novel brings the two together again eight years later. That act of persuasion explains the title. Louisa is the girl who falls on the Cobb at Lyme Regis.
+
+N: 28
+U: 9
+L: p2-09-08
+T: Bhabha, Signs Taken for Wonders
+Q: In which work does Homi Bhabha discuss the "discovery" of English in colonial India?
+a) "Signs Taken for Wonders"
+b) "Mimicry"
+c) *Nation and Narration*
+d) "The Commitment to Theory"
+ANS: a
+EXP: The essay opens with Indian villagers under a tree near Delhi in 1817 who question the English book, the Bible, which they have been given. From this Bhabha develops his idea of hybridity. "Of Mimicry and Man" is the essay about the colonised who are "almost the same, but not quite".
+
+N: 29
+U: 2
+L: p2-02-02
+T: Sonnet sequences
+Q: Which was the first sonnet sequence in English?
+a) Edmund Spenser's *Amoretti*
+b) Philip Sidney's *Astrophel and Stella*
+c) Samuel Daniel's *Delia*
+d) Michael Drayton's *Idea's Mirror*
+ANS: a
+EXP: The key gives Spenser, but the dates to learn are *Astrophel and Stella*, printed in 1591 and written about ten years earlier, *Delia* 1592, *Idea's Mirror* 1594 and *Amoretti* 1595. Check: standard histories give b, Sidney's *Astrophel and Stella*, as the first great English sonnet sequence, and Anne Lok's sonnets of 1560 came before all four.
+
+N: 30
+U: 3
+L: p2-03-14
+T: Naipaul, novels, chronology
+Q: Which is the correct order of these books by V. S. Naipaul?
+a) *The Mystic Masseur*, *Miguel Street*, *The Suffrage of Elvira*, *A House for Mr Biswas*
+b) *Miguel Street*, *The Mystic Masseur*, *A House for Mr Biswas*, *The Suffrage of Elvira*
+c) *The Suffrage of Elvira*, *Miguel Street*, *The Mystic Masseur*, *A House for Mr Biswas*
+d) *The Mystic Masseur*, *The Suffrage of Elvira*, *Miguel Street*, *A House for Mr Biswas*
+ANS: d
+EXP: The dates are 1957, 1958, 1959 and 1961. *Miguel Street* was written first but printed third, which is why options a and b look possible. *A House for Mr Biswas*, the major novel, closes the early Trinidad group.
+
+N: 31
+U: 2
+L: p2-02-08
+T: Coleridge, Kubla Khan
+Q: From which book does Coleridge's "Kubla Khan" take its opening quotation?
+a) Samuel Purchas, *Purchas His Pilgrimage*
+b) Hakluyt's *Voyages*
+c) *The Book Named the Governour*
+d) Sir Thomas More's *Utopia*
+ANS: a
+EXP: In the note printed with the poem in 1816 Coleridge says that he fell asleep while reading in Purchas about the palace that the Khan Kubla ordered to be built. Hakluyt is the tempting option because he was the earlier collector of voyages, and Purchas carried on his work.
+
+N: 32
+U: 2
+L: p2-02-06
+T: Eighteenth-century works and themes
+Q: Which work is matched correctly with its theme?
+a) *The Battle of the Books*: a tribute to "the rude forefathers of the hamlet"
+b) *The Rape of the Lock*: the quarrel between ancient and modern authors
+c) Gray's "Elegy": the piling up of wealth and the loss of human lives and values
+d) *The Deserted Village*: a quarrel between two families caused by Lord Petre
+ANS: x
+EXP: UGC dropped this question because every pair is wrong. Put right, "the rude forefathers of the hamlet" are in Gray's "Elegy", ancients and moderns in *The Battle of the Books*, wealth that grows while "men decay" in *The Deserted Village*, and Lord Petre's quarrel behind *The Rape of the Lock*.
+
+N: 33
+U: 9
+L: p2-09-06
+T: Woolf, A Room of One's Own
+Q: Which book set the course for academic literary feminism?
+a) *Nostromo*
+b) *From Ritual to Romance*
+c) *A Room of One's Own*
+d) *A Dance to the Music of Time*
+ANS: c
+EXP: Woolf's essay of 1929 grew out of lectures on women and fiction at Cambridge and asks for money and a room with a lock. It raised the questions of a female tradition and a woman's sentence that later critics took up. Jessie Weston's *From Ritual to Romance* is a source for *The Waste Land*.
+
+N: 34
+U: 1
+L: p2-01-10
+T: Stoppard, Indian Ink
+Q: In which play is Forster's *A Passage to India* reworked as a cameo?
+a) *The Birthday Party*
+b) *A Resounding Tinkle*
+c) *Indian Ink*
+d) *Amadeus*
+ANS: c
+EXP: Tom Stoppard's *Indian Ink* (1995) moves between India in 1930 and the 1980s, and its English poet and Indian painter recall Forster's theme of friendship under the Raj. Only its title points to India. *Amadeus* is by Peter Shaffer and *A Resounding Tinkle* by N. F. Simpson.
+
+N: 35
+U: 2
+L: p2-02-03
+T: Shakespeare, Sonnets, dedication
+Q: Which statement is true of Shakespeare's sonnets?
+a) They do not carry a dedication
+b) They are dedicated to James I of England
+c) They are dedicated to Mary Arden
+d) They are dedicated to an unknown "Mr. W. H."
+ANS: d
+EXP: The quarto of 1609 calls Mr. W. H. the "onlie begetter" of the sonnets, and the note is signed T. T., for the publisher Thomas Thorpe. Henry Wriothesley and William Herbert are the usual guesses. Mary Arden was Shakespeare's mother.
+
+N: 36
+U: 2
+L: p2-02-16
+T: Terza rima
+Q: Which poem uses terza rima?
+a) Keats's "Ode to a Nightingale"
+b) Shelley's "Ode to the West Wind"
+c) Wordsworth's "The Solitary Reaper"
+d) Tennyson's "Ulysses"
+ANS: b
+EXP: Terza rima links three-line groups with the rhyme aba bcb cdc, the pattern of Dante's *Divine Comedy*. Shelley closes each section of the ode with a couplet, so that every section has fourteen lines. "Ulysses" is in blank verse.
+
+N: 37
+U: 2
+L: p2-02-16
+T: Euphemism
+Q: To say that someone "is no more" or "has breathed his last" is an example of
+a) euphuism
+b) euphony
+c) understatement
+d) euphemism
+ANS: d
+EXP: A euphemism puts a mild phrase in place of a harsh word, here "died". Euphuism looks almost the same but means the balanced, ornate prose style of Lyly's *Euphues*, and euphony is pleasant sound.
+
+N: 38
+U: 2
+L: p2-02-05
+T: Milton, L'Allegro and Il Penseroso
+Q: Which pair are "companion poems"?
+a) "Gypsy Songs" and "Songs and Sonnets"
+b) "L'Allegro" and "Il Penseroso"
+c) "The Good Morrow" and "The Sun Rising"
+d) "Full Fathom Five" and "Hark, Hark! the Lark"
+ANS: b
+EXP: Milton wrote them as a pair in the same form: one follows the day of a cheerful man and the other the night of a thoughtful man. The two poems by Donne in option c are both love lyrics, but he did not plan them as a pair.
+
+N: 39
+U: 9
+L: p2-09-03
+T: Foucault, episteme
+Q: What does *episteme* mean?
+a) Knowledge
+b) Archive
+c) Theology
+d) Scholarship
+ANS: a
+EXP: *Episteme* is the Greek word for knowledge, as in "epistemology". Foucault uses it in *The Order of Things* for the hidden rules that decide what can count as knowledge in an age. "Archive" is another of his terms, which is why b tempts.
+
+N: 40
+U: 8
+L: p2-08-03
+T: Image, speaking picture
+Q: Which is the better definition of an image in literary writing?
+a) A reflection
+b) A speaking picture
+c) A refraction
+d) A reflected picture
+ANS: b
+EXP: A literary image is a picture made with words, so it can be said to speak. Sidney calls poetry "a speaking picture" in the *Apology*, and the idea goes back to a saying of Simonides that Plutarch records. The other options belong to optics, where nothing is said.
+
+N: 41
+U: 8
+L: p2-08-05
+T: Keats, negative capability
+Q: Whom did Keats see as the prime example of "negative capability"?
+a) John Milton
+b) William Wordsworth
+c) William Shakespeare
+d) P. B. Shelley
+ANS: c
+EXP: In his letter of December 1817 Keats says that Shakespeare had this quality "so enormously": he could stay in doubts and mysteries "without any irritable reaching after fact and reason". Wordsworth is the contrast, whose manner Keats elsewhere called the "egotistical sublime".
+
+N: 42
+U: 3
+L: p2-03-03
+T: Dickens, A Tale of Two Cities
+Q: With which sentence does Dickens's *A Tale of Two Cities* begin?
+a) "It was the best of times, it was the worst of times"
+b) "It was the brightest of times, it was the darkest of times"
+c) "It was the richest of times, it was the poorest of times"
+d) "It was the happiest of times, it was the saddest of times"
+ANS: a
+EXP: The novel (1859) opens with this chain of opposites about the year 1775, before the French Revolution. The light and dark of option b do come a little later in the same sentence, as "the season of Light" and "the season of Darkness".
+
+N: 43
+U: 2
+L: p2-02-10
+T: Hopkins, publication
+Q: Who published the poems of Gerard Manley Hopkins after his death?
+a) Edwin Muir
+b) Edward Thomas
+c) Robert Bridges
+d) Coventry Patmore
+ANS: c
+EXP: Bridges, his friend and by then Poet Laureate, brought out the first edition in 1918, nearly thirty years after Hopkins died in 1889. Patmore also knew Hopkins and wrote letters to him, but he had died in 1896.
+
+N: 44
+U: 2
+L: p2-02-09
+T: English poems, chronology
+Q: Which order of publication is correct?
+a) "A Poison Tree", *The Deserted Village*, "The Blessed Damozel", "Ozymandias"
+b) *The Deserted Village*, "A Poison Tree", "Ozymandias", "The Blessed Damozel"
+c) "The Blessed Damozel", "A Poison Tree", *The Deserted Village*, "Ozymandias"
+d) *The Deserted Village*, "The Blessed Damozel", "Ozymandias", "A Poison Tree"
+ANS: b
+EXP: Goldsmith 1770, Blake's *Songs of Experience* 1794, Shelley 1818 and Rossetti 1850. Rossetti is a Pre-Raphaelite and so a Victorian, which puts "The Blessed Damozel" last, and only option b does that.
+
+N: 45
+U: 9
+L: p2-09-05
+T: Goldmann, homology
+Q: Who developed a theory that relates literary works to social classes through homologies?
+a) Raymond Williams
+b) Christopher Caudwell
+c) Lucien Goldmann
+d) Antonio Gramsci
+ANS: a
+EXP: The key gives Williams, whose own terms are structure of feeling and dominant, residual and emergent culture. Check: standard sources give c, Lucien Goldmann, who in *The Hidden God* links the structure of a work to the world view of a social group and calls the likeness a homology.
+
+N: 46
+U: 4
+L: p2-04-07
+T: Turner, the frontier
+Q: What does F. J. Turner's hypothesis say about the frontier?
+a) It has outlived its ideological use in American civilisation
+b) It has been a challenge to the American creative imagination
+c) It has been the one great determinant of American civilisation
+d) It has been the one great deterrent to American progress
+ANS: c
+EXP: In "The Significance of the Frontier in American History" (1893) Turner argues that the move west into free land made American democracy and character. Options c and d differ by one word: a determinant shapes, and a deterrent holds back.
+
+N: 47
+U: 2
+L: p2-02-16
+T: Spenserian stanza
+Q: Which statements about the Spenserian stanza are accurate?
+I. It is a quatrain, unrhymed but alliterative.
+II. It is a four-line stanza in iambic pentameter.
+III. It has eight lines of iambic pentameter followed by a ninth line of six iambic feet.
+IV. It has eight lines of six iambic feet followed by a ninth line in iambic pentameter.
+a) I and II
+b) II
+c) III
+d) IV
+ANS: c
+EXP: The rhyme is ababbcbcc, and the long last line of six feet is an alexandrine. Statement IV turns the two lengths round. UGC's first key gave d by mistake and the revised key corrected it to c. Keats uses the stanza in "The Eve of St Agnes" and Byron in *Childe Harold*.
+
+N: 48
+U: 4
+L: p2-04-02
+T: Seventeenth-century texts and themes
+Q: Match the texts with their themes.
+| I. *Areopagitica* (Milton) | i. Fashion, courtship, seduction |
+| II. *Leviathan* (Hobbes) | ii. Liberty for unlicensed printing |
+| III. "Alexander's Feast" (Dryden) | iii. Absolute sovereignty |
+| IV. *The Way of the World* (Congreve) | iv. The power of music |
+a) I-i, II-ii, III-iii, IV-iv
+b) I-ii, II-iii, III-iv, IV-i
+c) I-iii, II-iv, III-i, IV-ii
+d) I-iv, II-iii, III-i, IV-ii
+ANS: b
+EXP: *Areopagitica* (1644) argues against the licensing of books, so I-ii, and that is enough for option b. Hobbes wants one absolute sovereign to end the war of all against all, and Dryden's ode for St Cecilia's Day shows the musician Timotheus playing on Alexander's moods.
+
+N: 49
+U: 3
+L: p2-03-07
+T: Joyce, A Portrait of the Artist
+Q: What was the first version of Joyce's *A Portrait of the Artist as a Young Man* called?
+a) *Stephen Hero*
+b) *Bloom's Blunder*
+c) *A Day in the Life of Stephen Dedalus*
+d) "The Dead"
+ANS: a
+EXP: Joyce gave up this long realistic draft and recast it in five tight chapters. The part that survives was printed in 1944, after his death, and it holds his definition of the epiphany. "The Dead" is the last story of *Dubliners*.
+
+N: 50
+U: 9
+L: p2-09-11
+T: Pastiche
+Q: Which statements about pastiche are correct?
+(i) It is a mixture of borrowed themes, stylistic elements or subjects.
+(ii) It is distinguished from parody, since not all parody is pastiche.
+(iii) It is also known as a "purple passage".
+(iv) The name is given to an elevated style with figurative language.
+a) (i) and (ii)
+b) Only (i)
+c) (iii) and (iv)
+d) Only (iv)
+ANS: a
+EXP: Pastiche imitates other styles without the mocking aim of parody, and for that reason Fredric Jameson calls it "blank parody". A purple passage is a stretch of over-rich writing, a phrase that goes back to Horace, so (iii) and (iv) describe something else.

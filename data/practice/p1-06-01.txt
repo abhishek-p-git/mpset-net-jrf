@@ -1,0 +1,155 @@
+# id: pr-p1-06-01
+# title: Practice: Arguments: deduction, induction, analogy
+# paper: 1
+# lesson: p1-06-01
+
+N: 1
+U: 6
+T: Argument and non-argument
+Q: Which of these is an argument?
+a) If the monsoon fails, the price of pulses will rise.
+b) The train was late because a tree had fallen on the track.
+c) The monsoon has failed, so the price of pulses will rise.
+d) Wash the rice first, and then soak it for an hour.
+ANS: c
+EXP: Option c asserts a premise and draws a claim from it with "so". Option a only links two events without asserting either, and option b is tempting because of "because", but it gives the cause of an accepted fact, which is an explanation. Option d is an instruction.
+
+N: 2
+U: 6
+T: Validity and false conclusion
+Q: A deductive argument is valid and its conclusion is false. What must be the case?
+a) All its premises are false.
+b) At least one of its premises is false.
+c) The argument is sound.
+d) The argument is really inductive.
+ANS: b
+EXP: A valid argument cannot go from all true premises to a false conclusion, so some premise is false. One false premise is enough, which is why option a claims too much. A sound argument always has a true conclusion, so c is impossible.
+
+N: 3
+U: 6
+T: Soundness
+Q: Two statements are given.
+Statement I: A sound argument can have a false conclusion.
+Statement II: An unsound argument can have a true conclusion.
+a) Both Statement I and Statement II are true
+b) Both Statement I and Statement II are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: Sound means valid with all premises true, and that always gives a true conclusion, so I is false. "All fish are birds, all sparrows are fish, so all sparrows are birds" is unsound but ends in a truth, so II is true. The trap is to think that a bad argument must have a false conclusion.
+
+N: 4
+U: 6
+T: Mill's methods
+Q: Match List I (Method of Mill) with List II (Case).
+|! List I | List II |
+| A. Agreement | I. Every patient with the illness had drunk from the same well, and nothing else was common to them |
+| B. Difference | II. The more hours the shop stays open, the more it sells |
+| C. Residues | III. Two equal plots were treated alike except that one got compost, and only that one gave a better crop |
+| D. Concomitant variations | IV. Known items explain 40 kg of the load, so the unknown box must weigh the remaining 10 kg |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-I, B-IV, C-II, D-III
+d) A-II, B-III, C-I, D-IV
+ANS: a
+EXP: Residues subtracts what is known (IV), and concomitant variations looks for two things that change together (II). That leaves a and b. Agreement finds the single common factor in all cases of the effect (I), while difference compares two cases that differ in one thing (III); option b swaps the two.
+
+N: 5
+U: 6
+T: Abduction
+Q: A patient has high fever, a rash and a falling platelet count. The doctor concludes that dengue is probably present, because it explains all three signs better than anything else does. This reasoning is best described as
+a) deductive
+b) statistical
+c) abductive
+d) analogical
+ANS: c
+EXP: The doctor moves from facts to the explanation that accounts for them best, which is what Peirce called abduction. It is not deductive, since another illness could cause the same signs. It is not analogical, since no second case is brought in for comparison.
+
+N: 6
+U: 6
+T: Strength of an analogy
+Q: "My cousin's pump of this make lasted eight years. I have bought the same make, so mine will last about eight years." Which new fact would strengthen this argument most?
+a) Both pumps are painted blue.
+b) Twenty other farmers, on different soils, got about eight years from this make.
+c) My pump will run twice as many hours a day as my cousin's.
+d) The conclusion is changed to "exactly eight years and two months".
+ANS: b
+EXP: More cases, and varied ones, strengthen an analogy. Colour is a likeness that has nothing to do with working life, so a adds nothing. Heavier use is a relevant difference and a more exact claim is harder to support, so c and d weaken the argument.
+
+N: 7
+U: 6
+T: Necessary and sufficient conditions
+Q: For a whole number, being divisible by 10 is
+a) a sufficient but not a necessary condition of being divisible by 5
+b) a necessary but not a sufficient condition of being divisible by 5
+c) both a necessary and a sufficient condition of being divisible by 5
+d) neither a necessary nor a sufficient condition of being divisible by 5
+ANS: a
+EXP: Every number divisible by 10 is divisible by 5, so the condition is enough. But 15 is divisible by 5 and not by 10, so it is not needed. Option b turns the relation round: it is divisibility by 5 that is necessary for divisibility by 10.
+
+N: 8
+U: 6
+T: Adding premises to a valid argument
+Q: An assertion and a reason are given.
+Assertion (A): Adding a new premise to a valid deductive argument cannot make it invalid.
+Reason (R): The conclusion of a valid deductive argument already follows necessarily from the premises it has.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: If the old premises already force the conclusion, they still force it after a new one is added, so R gives the reason for A. An inductive argument is different: one new fact can weaken it. A learner who mixes the two families will wrongly pick d.
+
+N: 9
+U: 6
+T: Recognising valid forms
+Q: Which of these arguments are valid?
+A. All metals conduct electricity. Copper is a metal. So copper conducts electricity.
+B. All metals conduct electricity. Graphite conducts electricity. So graphite is a metal.
+C. If today is a holiday, the bank is closed. The bank is not closed. So today is not a holiday.
+D. Ninety of the hundred mangoes tested were sweet. So the next mango will be sweet.
+Choose the correct option.
+a) A and B only
+b) A, B and C only
+c) A, C and D only
+d) A and C only
+ANS: d
+EXP: In A and C the premises leave no way for the conclusion to be false. B shares a property and jumps to membership: graphite conducts but is not a metal, so true premises lead to a false conclusion. D is a strong inductive argument, and strong is not the same as valid.
+
+N: 10
+U: 6
+T: Laws of thought
+Q: "The same statement cannot be both true and false in the same sense at the same time." Which law of thought is this?
+a) Law of identity
+b) Law of non-contradiction
+c) Law of excluded middle
+d) Law of sufficient reason
+ANS: b
+EXP: Non-contradiction rules out *both*. The excluded middle, the tempting option, rules out *neither*: it says that a statement must be either true or false. Identity says only that a thing is what it is.
+
+N: 11
+U: 6
+T: Analogous word pairs
+Q: Famine is to food as
+a) flood is to water
+b) fire is to smoke
+c) darkness is to light
+d) ship is to sea
+ANS: c
+EXP: Say the relation as a sentence: a famine is a severe lack of food. Darkness is the lack of light, so c fits. Option a looks close because both are disasters, but a flood is too much water, not too little.
+
+N: 12
+U: 6
+T: Cogent arguments
+Q: Which of these statements are true of every cogent argument?
+A. It is an inductive argument.
+B. All its premises are true.
+C. Its conclusion is certainly true.
+D. It is strong.
+Choose the correct option.
+a) A and B only
+b) B and C only
+c) A, C and D only
+d) A, B and D only
+ANS: d
+EXP: Cogent means a strong inductive argument with true premises, which gives A, B and D. Its conclusion is probable, not certain, so C is wrong. Certainty belongs to sound deductive arguments.

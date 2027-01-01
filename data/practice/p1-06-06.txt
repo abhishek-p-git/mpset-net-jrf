@@ -1,0 +1,150 @@
+# id: pr-p1-06-06
+# title: Practice: Fallacies
+# paper: 1
+# lesson: p1-06-06
+
+N: 1
+U: 6
+T: Straw man
+Q: Anil: "The college library should close one hour earlier in the vacation." Bina: "Anil wants to keep students away from books. We cannot accept that." Which fallacy does Bina commit?
+a) Red herring
+b) Straw man
+c) Ad hominem
+d) Slippery slope
+ANS: b
+EXP: Bina replaces a small proposal with a much worse one and attacks that. In a red herring, the tempting option, the talk would leave the library for some other subject. Ad hominem would attack Anil as a person, not a twisted form of the proposal.
+
+N: 2
+U: 6
+T: Denying the antecedent
+Q: "If a number is divisible by 6, it is even. 14 is not divisible by 6. Therefore, 14 is not even." Which fallacy is committed here?
+a) Affirming the consequent
+b) Undistributed middle
+c) False dilemma
+d) Denying the antecedent
+ANS: d
+EXP: The second premise denies the "if" part, and the conclusion denies the "then" part. 14 is even for another reason, so the form is invalid. Affirming the consequent would have given "14 is even" as the premise and ended with "14 is divisible by 6".
+
+N: 3
+U: 6
+T: Accident
+Q: "Everyone has a right to speak freely. So Kiran did nothing wrong in shouting through the two minutes of silence." Which fallacy is this?
+a) Accident
+b) Hasty generalisation
+c) Composition
+d) Appeal to the people
+ANS: a
+EXP: A sound general rule is forced on a special case where it was not meant to apply. Hasty generalisation goes the other way: from a few cases it builds a rule. The word "everyone" may suggest the appeal to the people, but no claim is made that a belief is right because many hold it.
+
+N: 4
+U: 6
+T: Complex question
+Q: An officer asks a clerk, "Where did you hide the file that you stole?" No theft has been shown. The fault in this question is called
+a) begging the question
+b) red herring
+c) complex question
+d) appeal to force
+ANS: c
+EXP: Two claims, that the clerk stole the file and that the clerk hid it, are built into the question, and any direct answer admits them. Begging the question also takes something for granted, but it is an argument in which the conclusion supports itself. Nothing here threatens the clerk.
+
+N: 5
+U: 6
+T: Amphiboly
+Q: A notice says: "Sale of second-hand cycles for children in good condition." The comic double meaning comes from
+a) equivocation
+b) amphiboly
+c) division
+d) accident
+ANS: b
+EXP: The words keep their ordinary senses; it is the loose placing of "in good condition" that lets it go with the children or with the cycles. A double meaning that comes from the build of the sentence is amphiboly. Equivocation needs one word used in two senses.
+
+N: 6
+U: 6
+T: Families of fallacies
+Q: Match List I (Fallacy) with List II (Family).
+|! List I | List II |
+| A. Appeal to pity | I. Ambiguity |
+| B. Hasty generalisation | II. Presumption |
+| C. Begging the question | III. Relevance |
+| D. Equivocation | IV. Weak induction |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-III, C-II, D-I
+c) A-III, B-II, C-IV, D-I
+d) A-I, B-IV, C-II, D-III
+ANS: a
+EXP: Equivocation is a matter of words, so D-I, which removes d. Pity has no bearing on the claim, so A-III, which removes b. Begging the question takes the conclusion for granted (presumption), while a hasty generalisation rests on relevant but too few cases (weak induction).
+
+N: 7
+U: 6
+T: Division
+Q: "This orchestra is two hundred years old. So the flute player must be two hundred years old." Which fallacy is this?
+a) Composition
+b) Hasty generalisation
+c) Equivocation
+d) Division
+ANS: d
+EXP: What is true of the whole, the orchestra, is wrongly passed on to one of its parts. Composition is the same mistake in the other direction, from parts to whole. No single word changes its meaning, so equivocation does not fit.
+
+N: 8
+U: 6
+T: Appeal to ignorance
+Q: "No one has been able to prove that the old treatment is harmful. Therefore it is safe." Which fallacy is this?
+a) Appeal to unqualified authority
+b) False cause
+c) Appeal to ignorance
+d) Circular argument
+ANS: c
+EXP: The lack of proof against a claim is offered as proof for it. No expert is quoted, so the appeal to authority does not apply. A circular argument would give "it is safe because it does no harm".
+
+N: 9
+U: 6
+T: Composition and hasty generalisation
+Q: Two statements are given.
+Statement I: "Each player of this team is the best in the country, so the team is the best in the country" commits the fallacy of composition.
+Statement II: "Three players of this team came late, so all its players come late" commits the fallacy of composition.
+a) Both Statement I and Statement II are true
+b) Statement I is true but Statement II is false
+c) Statement I is false but Statement II is true
+d) Both Statement I and Statement II are false
+ANS: b
+EXP: In I the step is from the parts to the team as one whole, since good players may play badly together. In II the step is from some members to all members, which is a hasty generalisation. Ask whether the end point is a single whole or every member.
+
+N: 10
+U: 6
+T: Nature of formal fallacies
+Q: An assertion and a reason are given.
+Assertion (A): A formal fallacy can be found without knowing what the argument is about.
+Reason (R): A formal fallacy is a defect in the structure of a deductive argument.
+a) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+c) (A) is correct but (R) is not correct
+d) (A) is not correct but (R) is correct
+ANS: a
+EXP: Since the fault lies in the structure, letters such as P and Q are enough to show it, so R explains A. Informal fallacies are different: to see a red herring or a weak analogy you must understand the content.
+
+N: 11
+U: 6
+T: False dilemma
+Q: "Either you support this new rule or you do not care about discipline. You do care about discipline. So you must support the rule." What is wrong with this argument?
+a) Its form is invalid.
+b) It denies the antecedent.
+c) It moves from a part to the whole.
+d) Its first premise leaves out other possible positions.
+ANS: d
+EXP: The form, P or Q, not Q, so P, is a valid disjunctive syllogism, so a is wrong. The fault is in the premise: a person may care about discipline and still think the rule a bad one. This is the false dilemma, an informal fallacy.
+
+N: 12
+U: 6
+T: Hasty generalisation and its neighbours
+Q: Which of these are fallacies of weak induction, where the premises are relevant but not enough?
+A. Post hoc ergo propter hoc
+B. Ad baculum
+C. Slippery slope
+D. Tu quoque
+Choose the correct option.
+a) A and B only
+b) B and D only
+c) A and C only
+d) A, C and D only
+ANS: c
+EXP: Post hoc is the false cause and slippery slope rests on an unproved chain; both give some support, but too little. Ad baculum is a threat and tu quoque is a kind of ad hominem, so both are fallacies of relevance.
