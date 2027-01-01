@@ -143,7 +143,7 @@ def build_pyq_index(papers):
         if k not in used:
             raise SystemExit(f'cycles.json has no entry for {k}')
     h.append(cyc['foot'] + '</main>')
-    page('pyq/index.html', 'Past papers 2017 to 2026: UGC NET and MP SET English, Paper 1', ''.join(h), 'pyq', 1)
+    page('pyq/index.html', 'Past papers 2011 to 2026: UGC NET and MP SET English, Paper 1', ''.join(h), 'pyq', 1)
 
 
 # ------------------------------------------------------------------ notes
@@ -262,7 +262,19 @@ def inline(t):
     return notes_md._inline(re.sub(r'\[([^\]]+)\]\(([^)]+)\)', keep, t))
 
 
-def build_plan():
+def plan_item(t, LN):
+    """a line of the plan: a text, or ["L", lesson ids]"""
+    if isinstance(t, str):
+        return i18n.bi(inline(t))
+    ids = t[1:]
+    en = ', '.join(f"<a href='learn/{i}.html'>{E(LN[i]['title'])}</a>" for i in ids)
+    hi = ', '.join(f"<a href='learn/{i}.html'>{E(LN[i].get('hi') or LN[i]['title'])}</a>" for i in ids)
+    a, b = {'m': ('Method', 'तरीका'), 'p1': ('Paper 1', 'प्रश्नपत्र 1'), 'p2': ('English', 'अंग्रेज़ी')}[ids[0].split('-')[0]]
+    return learn.two(f'<strong>{a}:</strong> {en}', f'<strong>{b}:</strong> {hi}', 'span')
+
+
+def build_plan(lessons):
+    LN = {l['id']: l for l in lessons}
     P = json.loads((D / 'plan.json').read_text(encoding='utf-8'))
     h = [f"<main class='page'><h1>The plan</h1><p class='lede'>{E(P['lede'])}</p>{P['intro']}<div class='tb-top'><div class='tb-prog'><span>Done: <b data-prog='plan:'></b></span></div><a class='btn pri' href='#today' id='tdy'>Go to today</a></div>"]
     d0 = datetime.date.fromisoformat(P['start'])
@@ -275,7 +287,7 @@ def build_plan():
             d = d0 + datetime.timedelta(days=n)
             n += 1
             h.append(f"<div class='wk' data-day='{d.isoformat()}' style='padding:6px 14px 10px'><b>{d:%A} {d.day} {d:%b}</b>" + ''.join(
-                f"<label class='tick'><input type='checkbox' data-k='plan:{d.isoformat()}:{k}'><span>{inline(t)}</span></label>" for k, t in enumerate(items)) + '</div>')
+                f"<label class='tick'><input type='checkbox' data-k='plan:{d.isoformat()}:{k}'><!--nt--><span>{plan_item(t, LN)}</span><!--/nt--></label>" for k, t in enumerate(items)) + '</div>')
         h.append('</section>')
     h.append(f"<section class='sec'><h2>{E(P['after']['title'])}</h2><p class='sub'>{E(P['after']['sub'])}</p><div class='card'><table><tr><th>Weeks</th><th>English</th><th>Paper 1</th><th>Tests</th></tr>" + ''.join(
         '<tr>' + ''.join(f'<td>{inline(c)}</td>' for c in r) + '</tr>' for r in P['after']['rows']) + f"</table></div>{P['after']['foot']}</section></main>")
@@ -284,7 +296,7 @@ def build_plan():
     days, n = {}, 0
     for w in P['weeks']:
         for items in w['days']:
-            days[(d0 + datetime.timedelta(days=n)).isoformat()] = [i18n.bi(inline(t)) for t in items]
+            days[(d0 + datetime.timedelta(days=n)).isoformat()] = [plan_item(t, LN) for t in items]
             n += 1
     asset('plan-days.js', f'window.PLAN={js(days)};')
 
@@ -386,7 +398,7 @@ def build_trends(papers):
 def build_home(papers, notes, bank, lessons, linfo):
     nq = sum(len(r) for _, r in papers)
     q1, q2 = len(bank[1]), len(bank[2])
-    body = f'''<main class="page"><h1>MP SET and UGC NET JRF, in one place</h1><p class="lede">Paper 1 and English: syllabus, timeline, a day-by-day plan, notes and ten years of real papers as timed tests.</p>
+    body = f'''<main class="page"><h1>MP SET and UGC NET JRF, in one place</h1><p class="lede">Paper 1 and English: a lesson on every topic, notes, a day-by-day plan, and sixteen years of real papers as timed tests, in Hindi and English.</p>
 <div class="cds"><div class="cd k"><div class="cd-num" data-left="{MPSET}"></div><div class="cd-lab">days to MP SET 2027</div><div class="cd-meta">Sunday 7 March 2027. <b>Tentative</b>: the date is in MPPSC's calendar of 20 November 2026, and the notification is not out.</div></div>
 <div class="cd"><div class="cd-num" data-left="{NETFROM}"></div><div class="cd-lab">days to mid-June, the usual NET window</div><div class="cd-meta"><b>No date announced</b> for UGC NET June 2027. The last June exams began between 13 and 25 June.</div></div></div>
 <section class="sec"><h2>Today</h2><div class="card" id="td"><p class="muted">The plan starts on 1 January 2027.</p></div></section>
@@ -414,7 +426,7 @@ if(due)e.innerHTML+='<p style="margin-bottom:0"><a class="btn pri" href="revisio
 e.querySelectorAll('[data-t]').forEach(function(i){{i.onchange=function(){{var T=SITE.get('sn-ticks',{{}}),k=i.getAttribute('data-t');if(i.checked)T[k]=Date.now();else delete T[k];SITE.set('sn-ticks',T);i.closest('.tick').classList.toggle('ok',i.checked)}}}});
 var ST=SITE.get('sn-stats',{{}});[1,2].forEach(function(p){{var h=U[p].map(function(n){{var s=ST[n];if(!s||!(s.c+s.w))return '';var v=Math.round(s.c/(s.c+s.w)*100);return '<div class="pg"><span>'+n+'</span><div class="bar"><span style="width:'+v+'%"></span></div><b>'+v+'%</b></div>'}}).join('');document.getElementById('pr'+p).innerHTML=h||'<p class="empty">Take a test and your score in each unit shows here.</p>'}});
 }});</script>'''
-    page('index.html', SITE, body, 'home', scripts=sc, desc='Free study site for MP SET and UGC NET JRF in English literature: syllabus, timeline, plan, notes and past papers from 2017 to 2026.')
+    page('index.html', SITE, body, 'home', scripts=sc, desc='Free study site for MP SET and UGC NET JRF in English literature: lessons, notes, plan and past papers from 2011 to 2026, in Hindi and English.')
 
 
 def build_pwa():
@@ -458,7 +470,7 @@ if __name__ == '__main__':
     build_pyq_index(papers)
     build_syllabus(bank, notes)
     build_timeline()
-    build_plan()
+    build_plan(lessons)
     build_tools(bank)
     build_doubts(papers)
     build_trends(papers)

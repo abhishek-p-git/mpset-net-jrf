@@ -17,15 +17,16 @@ desc: Where the facts, papers and answers on this site come from, and what we co
 Each paper's page names where it was read and whose key gives its answers. All questions are reworded and all explanations are our own.
 
 - UGC booklets of 2017 and July 2018: [UGC's archive](https://www.ugcnetonline.in/previous_question_papers.php).
-- NET English since 2017: [EnglishFolio](https://englishfolio.com/previous-year-papers/ugc-net/english/), with later halves of some papers from [NerdSchool](https://notes.ugcnetenglish.in/), [UG English](https://www.ugenglish.in/), [Limitless Literature](https://limitlessliterature.com/), [Arpita Karwa](https://arpitakarwa.com/), and the libraries of [Payyanur College](https://payyanurcollege.ac.in/) and [Loreto College](https://www.loretocollege.edu.in/). December 2026 is from [The Literary Odyssey](https://www.theliteraryodyssey.com/).
-- NET Paper 1: [Vision JRF](https://visionjrf.com/previous-year-papers/paper-1-pyqs), [Human Peritus](https://humanperitus.in/), [EduRev](https://edurev.in/) and [Librarianship Studies](https://www.librarianshipstudies.com/).
+- NET English from June 2011 to 2016, and since 2017: [EnglishFolio](https://englishfolio.com/previous-year-papers/ugc-net/english/), with later halves of some papers from [NerdSchool](https://notes.ugcnetenglish.in/), [UG English](https://www.ugenglish.in/), [Limitless Literature](https://limitlessliterature.com/), [Arpita Karwa](https://arpitakarwa.com/), and the libraries of [Payyanur College](https://payyanurcollege.ac.in/) and [Loreto College](https://www.loretocollege.edu.in/). December 2026 is from [The Literary Odyssey](https://www.theliteraryodyssey.com/).
+- NET Paper 1, with 24 more shifts from December 2022 to June 2026: [Vision JRF](https://visionjrf.com/previous-year-papers/paper-1-pyqs), and for a few tables that came as pictures [Prepp](https://prepp.in/). The other Paper 1 papers also from [Human Peritus](https://humanperitus.in/), [EduRev](https://edurev.in/) and [Librarianship Studies](https://www.librarianshipstudies.com/).
 - MP SET 2024: copies of MPPSC's booklets on [Adda247](https://www.adda247.com/teaching-jobs-exam/mp-set-previous-year-question-papers/).
 
 ## Whose answers
 
 - **NTA's final key**, as marked on EnglishFolio: whole papers for June 2022 and December 2023, December 2022 shift 2, and the first 40 to 70 questions of the other papers from 2019 to December 2025.
 - **Solved copies by colleges and coaching sites**: the rest of those papers, and Paper 1. They usually follow NTA, but we could not check each answer.
-- **EnglishFolio's own answers**: English of 2017 and 2018, because no public copy of those keys survives.
+- **EnglishFolio's answers**: English of 2017 and 2018, and some of 2011 to 2016, where no public copy of the key survives.
+- **Keys given by Vision JRF**: the 24 further Paper 1 shifts. Its pages do not always say whether the key is NTA's final one.
 - **Provisional key**: December 2026. The final key can change a few answers.
 - **Our own answers**: both MP SET 2024 papers. We could not open MPPSC's key.
 - Where a key looks wrong to us, we keep it and say so after the word "Check". [All those questions are on one page](doubts.html). If an official key says something else, trust the official key.
@@ -38,7 +39,8 @@ Each paper's page names where it was read and whose key gives its answers. All q
 | MP SET 2022, both papers | The same two places | Open the booklets from [the year list](pyq/index.html) |
 | MP SET 2017 and 2018 | MPPSC's site, web searches | Old pattern; we found no copy |
 | NET Paper 1, December 2026 | Vision JRF, EnglishFolio, web searches | Not typed out anywhere yet |
-| NET Paper 1, other shifts | One shift of each cycle is here | Lists are linked on [the past papers page](pyq/index.html) |
+| NET Paper 1, other shifts | Most cycles since December 2022 have three to seven shifts here | Lists are linked on [the past papers page](pyq/index.html) |
+| NET English Paper 3, 2012 to 2016 | The last 4 to 21 questions of eight of these papers are cut off on the page we read. Each paper says at its top which ones are missing | Open [UGC's booklets](https://www.ugcnetonline.in/previous_question_papers.php) |
 
 MP SET was not held every year: we found sittings in 2017, 2019 (SET 2018), 2023 (SET 2022), 2024 and 2026 (SET 2025). Single questions left out of a paper, because a picture or an option could not be read, are named at the top of that paper.
 
