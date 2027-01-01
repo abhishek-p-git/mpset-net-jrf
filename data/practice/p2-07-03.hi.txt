@@ -1,0 +1,84 @@
+N: 1
+T: Gramsci, war of position
+Q: एक आंदोलन सीधे हमले से सत्ता नहीं ले सकता, इसलिए वह तय करता है कि कई साल तक स्कूलों, अख़बारों, clubs और trade unions के ज़रिए काम करेगा। Gramsci का कौन सा term इस रणनीति को बताता है?
+EXP: war of position civil society के भीतर सहमति के लिए धीमा संघर्ष है, जैसे खाइयों की लड़ाई। war of manoeuvre राज्य पर सीधा हमला है, और वह सिर्फ़ इसलिए लुभाता है कि दोनों हमेशा जोड़ी में आते हैं। passive revolution ऊपर से किया गया बदलाव है।
+
+N: 2
+T: Althusser, state apparatuses
+Q: Althusser इनमें से किन्हें Repressive State Apparatus में रखते हैं, न कि मुख्य रूप से Ideological State Apparatuses में?
+A. जेल
+B. परिवार
+C. सेना
+D. स्कूल
+E. press यानी अख़बार
+EXP: repressive apparatus मुख्य रूप से ताक़त से चलता है: सरकार, सेना, पुलिस, अदालत और जेल। परिवार, स्कूल और press मुख्य रूप से ideology से चलते हैं। स्कूल सज़ा देता है इसलिए ताक़त की जगह लग सकता है, पर Althusser के लिए वह आधुनिक समाज का सबसे बड़ा ideological apparatus है।
+
+N: 3
+T: ideology और culture, रचनाओं का क्रम
+Q: इन रचनाओं को पहले प्रकाशन के क्रम में रखिए।
+[list]
+EXP: 1944, 1962, 1964, 1979, 1985। *Dialectic of Enlightenment* युद्ध के सालों की है और post-Marxist किताब सबसे बाद की, इससे a और d बचते हैं। Habermas (1962) Marcuse (1964) से दो साल पहले हैं।
+
+N: 4
+T: Marcuse, repressive desublimation
+Q: Marcuse कहते हैं कि आधुनिक समाज sex और सुख पर नियम ढीले कर सकता है और फिर भी लोगों को ज़्यादा मज़बूती से पकड़े रख सकता है, क्योंकि जो ऊर्जा विरोध बन सकती थी वह बिना नुक़सान के निकल जाती है और सामान बिकवाती है। इसे वे क्या कहते हैं?
+EXP: *One-Dimensional Man* में Marcuse "repressive desublimation" उस आज़ादी को कहते हैं जो क़ाबू के काम आती है। surplus repression और performance principle भी उन्हीं के हैं, पर वे *Eros and Civilization* के हैं और उनका अर्थ है अतिरिक्त रोक, यानी उलटी दिशा। symbolic violence Bourdieu का है।
+
+N: 5
+T: Adorno, popular music
+Q: assertion और reason पढ़िए।
+Assertion (A): Adorno के अनुसार एक hit गाने और दूसरे hit गाने के बीच के छोटे फ़र्क़ असली विविधता नहीं दिखाते।
+Reason (R): उनके अनुसार popular गानों का मूल ढाँचा standardised होता है, और ये फ़र्क़ इस एकरूपता को सिर्फ़ छिपाते हैं।
+a) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+b) A सही है, पर R ग़लत है
+c) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+d) A ग़लत है, पर R सही है
+EXP: "On Popular Music" का तर्क यही है: standardisation को "pseudo-individualisation" ढक देता है। दोनों वाक्यों के बीच "क्योंकि" रखिए तो वे जुड़ जाते हैं, क्योंकि फ़र्क़ असली विविधता इसीलिए नहीं हैं कि वे एक ही ढाँचे पर टिके हैं।
+
+N: 6
+T: Benjamin, cult value और exhibition value
+Q: एक देवता की मूर्ति मंदिर के अँधेरे भीतरी कमरे में रखी है, जहाँ सिर्फ़ पुजारी उसे देख सकता है। Benjamin के शब्दों में ऐसी चीज़
+a) की exhibition value ऊँची और cult value कम है।
+b) का कोई aura नहीं है, क्योंकि उसे देखा नहीं जा सकता।
+c) एक mechanical reproduction है।
+d) की cult value ऊँची और exhibition value कम है।
+EXP: cult value के लिए ज़रूरी यह है कि चीज़ मौजूद है, यह नहीं कि लोग उसे देखें। exhibition value तब बढ़ती है जब रचनाएँ दिखाई जाती हैं और उनकी copies बनती हैं। option b बात को उलट देता है: दूरी और ritual ही उस चीज़ को aura देते हैं।
+
+N: 7
+T: Frankfurt School, terms और विचारक
+Q: विचार को विचारक से मिलाइए।
+[table]
+EXP: Lowenthal ने पत्रिकाओं की जीवनियों की तुलना की और देखा कि idols of production की जगह idols of consumption आ गए। Horkheimer का 1937 का निबंध traditional और critical theory को आमने-सामने रखता है। उसके लिए Habermas लुभाते हैं, पर उनके अपने terms हैं public sphere और communicative action।
+
+N: 8
+T: Bourdieu, cultural capital की अवस्थाएँ
+Q: विश्वविद्यालय की degree, जिसे नौकरी देने वाला योग्यता का सबूत मानता है, Bourdieu की योजना में किसका उदाहरण है?
+EXP: प्रमाणपत्र वह cultural capital है जिसकी गारंटी कोई संस्था देती है। पढ़े हुए इंसान के दिमाग़ और तौर-तरीक़े में बसा ज्ञान embodied अवस्था है, और अलमारी की किताबें objectified अवस्था। social capital संबंधों की बात है।
+
+N: 9
+T: Fraser, Habermas की आलोचना
+Q: bourgeois public sphere के Habermas वाले वर्णन की यह आलोचना किसने की कि उसमें औरतें और मज़दूर छूट गए, और "subaltern counterpublics" term किसने दिया?
+EXP: यह term Fraser के निबंध "Rethinking the Public Sphere" (1990) में है। "subaltern" शब्द बहुत से पाठकों को Spivak की ओर खींचता है, और Fraser ने उसे उन्हीं से लिया भी, पर Habermas की आलोचना और यह पूरा term Fraser का है।
+
+N: 10
+T: Althusser, ideology
+Q: कौन से दो statements Althusser के निबंध "Ideology and Ideological State Apparatuses" से मेल खाते हैं?
+A. ideology सिर्फ़ ग़लत विचारों का समूह है जो लोगों को सच बताते ही ग़ायब हो जाता है।
+B. ideology का अस्तित्व material है, कामों और रस्मों में।
+C. लोग पहले आज़ाद subjects होते हैं और बाद में कोई ideology चुनते हैं।
+D. सबसे बड़े ideological apparatus की जो जगह कभी चर्च की थी, वह अब स्कूल ने ले ली है।
+EXP: Althusser के लिए ideology घुटने टेकने या salute करने जैसे कामों में रहती है, और अब स्कूल बाक़ी apparatuses से आगे है। A, ideology को भूल मानने वाला पुराना चित्र है, जिसे वे पीछे छोड़ते हैं। C उन्हें उलट देता है: ideology ही व्यक्ति को subject बनाती है।
+
+N: 11
+T: Laclau और Mouffe, post-Marxism
+Q: *Hegemony and Socialist Strategy* में Laclau और Mouffe कौन सा पुराना विश्वास छोड़ देते हैं?
+a) कि इतिहास में मज़दूर वर्ग की एक ख़ास और तय भूमिका है
+b) कि राजनीतिक समूह अपनी माँगें जोड़ सकते हैं
+c) कि hegemony एक काम का concept है
+d) कि democracy को आगे बढ़ाना चाहिए
+EXP: वे यह विचार नहीं मानते कि आर्थिक स्थिति किसी एक वर्ग को कोई मिशन दे देती है। वे hegemony को रखते हैं, उसे फैलाते हैं, और articulation से बनी radical democracy की बात करते हैं, इसलिए बाक़ी तीन वे चीज़ें हैं जिनका वे बचाव करते हैं।
+
+N: 12
+T: Adorno और Benjamin, रचनाएँ
+Q: इनमें से कौन सी रचना Theodor W. Adorno की नहीं है, न अकेले की, न किसी के साथ की?
+EXP: *The Arcades Project* 19वीं सदी के Paris पर Benjamin का बहुत बड़ा और अधूरा अध्ययन है। Adorno और Benjamin दोस्त थे और इस पर एक-दूसरे को पत्र लिखते थे, यही जाल है। बाक़ी तीन Adorno की हैं, और *Aesthetic Theory* उनकी मृत्यु के बाद निकली।

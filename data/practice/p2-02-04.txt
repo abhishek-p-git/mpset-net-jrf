@@ -1,0 +1,159 @@
+# id: pr-p2-02-04
+# title: Practice: The Metaphysicals and the Cavaliers
+# paper: 2
+# lesson: p2-02-04
+
+N: 1
+U: 2
+T: Donne, first lines
+Q: Match the first lines with the poems by Donne.
+| A. "Busy old fool, unruly sun" | I. "A Valediction: Forbidding Mourning" |
+| B. "As virtuous men pass mildly away" | II. "The Canonization" |
+| C. "For God's sake hold your tongue, and let me love" | III. "The Sun Rising" |
+| D. "I wonder, by my troth, what thou and I / Did, till we loved?" | IV. "The Good-Morrow" |
+a) A-III, B-I, C-II, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-III, B-II, C-I, D-IV
+d) A-II, B-IV, C-III, D-I
+ANS: a
+EXP: Only "The Sun Rising" scolds the sun, and the quiet death of good men opens the poem that forbids noisy mourning, so A-III and B-I. Option b tempts because both "The Good-Morrow" and "The Sun Rising" are set in the morning, but the sun is addressed in only one of them.
+
+N: 2
+U: 2
+T: Herbert, The Pulley
+Q: In George Herbert's "The Pulley", which blessing does God keep back from man?
+a) Wisdom
+b) Beauty
+c) Rest
+d) Honour
+ANS: c
+EXP: Strength, beauty, wisdom, honour and pleasure are poured out of the glass, and "Rest in the bottom lay". God keeps it so that weariness may draw man up to him, and that is why the poem is called a pulley. The other three options are gifts that man does receive.
+
+N: 3
+U: 2
+T: Herbert, Crashaw, Vaughan
+Q: Arrange these books in the order of their first publication.
+A. *Silex Scintillans*
+B. *The Temple*
+C. *Hesperides*
+D. *Steps to the Temple*
+a) B, A, D, C
+b) D, B, C, A
+c) B, C, D, A
+d) B, D, C, A
+ANS: d
+EXP: The dates are 1633 (Herbert), 1646 (Crashaw), 1648 (Herrick) and 1650 (Vaughan). Crashaw's title answers Herbert's, so *The Temple* must stand before *Steps to the Temple*, which removes b. Options a and c fail because they put *Steps* after a later book.
+
+N: 4
+U: 2
+T: Metaphysical poets, critics
+Q: Match the critics with their words on the Metaphysical poets.
+| A. John Dryden | I. "dissociation of sensibility" |
+| B. Samuel Johnson | II. "affects the metaphysics" |
+| C. T. S. Eliot | III. "for not keeping of accent, deserved hanging" |
+| D. Ben Jonson | IV. "yoked by violence together" |
+a) A-II, B-I, C-IV, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-II, C-I, D-III
+ANS: b
+EXP: Dryden says that Donne shows off philosophy in love poems, and Johnson sees unlike ideas tied together by force. Eliot's phrase describes what happened after the Metaphysicals. Jonson's remark is on metre, and only a man who knew Donne would joke like that. Option d exchanges Dryden and Johnson, the pair most often confused.
+
+N: 5
+U: 2
+T: Donne, Batter my heart
+Q: Which figure of speech governs the close of Donne's sonnet "Batter my heart, three-personed God"?
+a) Paradox
+b) Litotes
+c) Personification of Nature
+d) Onomatopoeia
+ANS: a
+EXP: The speaker says that he will never be free unless God enslaves him, nor chaste unless God ravishes him. Each half seems to contradict itself and makes sense only in religion, and that is a paradox. Litotes is understatement, the opposite of this violent language.
+
+N: 6
+U: 2
+T: Cavalier poets and their ladies
+Q: Which poet is NOT correctly paired with the lady of his poems?
+a) Herrick: Julia
+b) Carew: Celia
+c) Lovelace: Lucasta
+d) Suckling: Stella
+ANS: d
+EXP: Stella belongs to Sir Philip Sidney's sequence, two generations earlier. The other three pairs are right. Option b may make you hesitate, because Ben Jonson also wrote a famous song to a Celia, but so did Carew.
+
+N: 7
+U: 2
+T: Marvell, To His Coy Mistress
+Q: Assertion (A): Marvell's "To His Coy Mistress" is often described as having the shape of a syllogism.
+Reason (R): Its three parts move from a condition, through an objection, to a conclusion.
+a) Both (A) and (R) are true, but (R) does not explain (A)
+b) (A) is true, but (R) is false
+c) Both (A) and (R) are true, and (R) explains (A)
+d) (A) is false, but (R) is true
+ANS: c
+EXP: The parts begin "Had we", "But at my back" and "Now therefore", that is, if, but, therefore. This shape is exactly why critics use the word syllogism, so R explains A and a is wrong.
+
+N: 8
+U: 2
+T: Vaughan, The World
+Q: "I saw Eternity the other night, / Like a great ring of pure and endless light." Who wrote these lines?
+a) George Herbert
+b) Henry Vaughan
+c) Richard Crashaw
+d) Thomas Traherne
+ANS: b
+EXP: They open Vaughan's "The World". Light, rings and night are his usual images, and the calm "the other night" for so great a sight is his tone. Herbert tempts because he wrote a poem called "The World" too, but his works with a house that Love builds.
+
+N: 9
+U: 2
+T: Jonson, poems
+Q: Which statements about Ben Jonson's poems are correct?
+A. "To Penshurst" praises the house for its costly marble and gold.
+B. "On My First Son" calls the dead child the poet's "best piece of poetry".
+C. "Drink to me only with thine eyes" is addressed to Celia.
+D. His lines on Shakespeare were first printed in the Second Folio.
+a) A and D only
+b) A, B and C only
+c) B, C and D only
+d) B and C only
+ANS: d
+EXP: A is the reverse of the truth: the poem begins by saying that Penshurst was not built for show. D is wrong because Jonson's lines stand in the First Folio of 1623, and Milton's are in the Second of 1632. So only B and C remain, and c tempts those who mix up the two Folios.
+
+N: 10
+U: 2
+T: Lovelace, To Althea, from Prison
+Q: "Stone walls do not a prison make, / Nor iron bars a cage." What does the speaker mean?
+a) The prison is badly built and he plans to escape
+b) A free and innocent mind makes the cell a place of freedom
+c) He has never been in a real prison
+d) Only love can open the doors of a prison
+ANS: b
+EXP: The next lines say that innocent and quiet minds take the prison for a hermitage. So the freedom is in the soul and not in the walls. Option d tempts because love is named earlier in the poem, but these two lines speak of the mind, and option a takes the image literally.
+
+N: 11
+U: 2
+T: Metaphysical poems, conceits
+Q: Match each conceit with the poem in which it stands.
+| A. An insect as a marriage bed | I. "The Flea" |
+| B. Parallel lines that never meet | II. "A Valediction: Of Weeping" |
+| C. A tear as a coin with a face stamped on it | III. "The Broken Heart" |
+| D. Love as a pike among small fish | IV. "The Definition of Love" |
+a) A-I, B-II, C-IV, D-III
+b) A-I, B-IV, C-III, D-II
+c) A-I, B-IV, C-II, D-III
+d) A-III, B-IV, C-II, D-I
+ANS: c
+EXP: The parallel lines are Marvell's, and the other three poems are Donne's. Three options give A-I, so that pair settles nothing. B-IV removes a, and the tear belongs to the poem with *weeping* in its title, which removes b.
+
+N: 12
+U: 2
+T: Donne, life and works
+Q: Consider these statements on John Donne.
+Statement I: Most of his poems were printed for the first time two years after his death.
+Statement II: The sentence "No man is an island" comes from his *Holy Sonnets*.
+a) Statement I is true but Statement II is false
+b) Both statements are true
+c) Statement I is false but Statement II is true
+d) Both statements are false
+ANS: a
+EXP: He died in 1631, and the *Poems* came out in 1633. The famous sentence is prose, from *Devotions upon Emergent Occasions* (1624). Its rhythm makes it sound like verse, and so b tempts.

@@ -1,0 +1,153 @@
+# id: pr-p2-08-07
+# title: Practice: Eliot, Richards, Empson, Leavis
+# paper: 2
+# lesson: p2-08-07
+
+N: 1
+U: 8
+T: Hulme, Romanticism and Classicism
+Q: In "Romanticism and Classicism" T. E. Hulme uses two objects to show two views of human nature. Which pair is right?
+a) The romantic sees man as a mirror, the classicist as a lamp
+b) The romantic sees man as a bucket, the classicist as a well
+c) The romantic sees man as a halo, the classicist as a gig lamp
+d) The romantic sees man as a well, the classicist as a bucket
+ANS: d
+EXP: A well is full of hidden supply, as the romantic believes man to be. A bucket holds only so much, and needs order and tradition. Option b reverses the pair, the mirror and the lamp are from M. H. Abrams, and the halo is Virginia Woolf's.
+
+N: 2
+U: 8
+T: I. A. Richards, terms
+Q: Match I. A. Richards's terms with their meanings.
+| A. Tenor | I. The speaker's attitude to the listener |
+| B. Tone | II. A sentence whose work is its effect on feeling and not its truth to fact |
+| C. Stock response | III. The thing that a metaphor is really about |
+| D. Pseudo-statement | IV. A ready-made reaction brought to the poem from outside |
+a) A-III, B-I, C-II, D-IV
+b) A-III, B-I, C-IV, D-II
+c) A-I, B-III, C-IV, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: The tenor is the subject and the vehicle the image that carries it, so A goes with III and options c and d fall. What is left is C and D: a stock response is the reader's, a pseudo-statement is the poem's.
+
+N: 3
+U: 8
+T: Shakespeare criticism, chronology
+Q: Arrange these works on Shakespeare in the order of publication.
+A. Caroline Spurgeon, *Shakespeare's Imagery and What It Tells Us*
+B. A. C. Bradley, *Shakespearean Tragedy*
+C. L. C. Knights, "How Many Children Had Lady Macbeth?"
+D. G. Wilson Knight, *The Wheel of Fire*
+a) B, D, C, A
+b) B, C, D, A
+c) D, B, C, A
+d) B, D, A, C
+ANS: a
+EXP: Bradley is of 1904, Wilson Knight of 1930, Knights of 1933 and Spurgeon of 1935. The title of Knights's essay makes fun of Bradley, so Bradley must come first and option c goes at once. Options b and d each move Knights to the wrong side of a neighbour.
+
+N: 4
+U: 8
+T: Forster, story and plot
+Q: Which of these gives a *plot*, and not only a *story*, in the sense of E. M. Forster's *Aspects of the Novel*?
+a) The king died, and then the queen died.
+b) The king died in the morning and the queen died at night.
+c) The king died, and then the queen died of grief.
+d) First the king died, next the queen died, and last of all the prince was crowned.
+ANS: c
+EXP: A story tells events in the order of time. A plot adds the reason why, and only "of grief" gives a cause. Option d has more events but still answers only the question "and then?".
+
+N: 5
+U: 8
+T: T. S. Eliot, Tradition and the Individual Talent
+Q: Which statements agree with T. S. Eliot's "Tradition and the Individual Talent"?
+A. Tradition comes to every poet by inheritance, without effort.
+B. A really new work changes the order of the works that stood before it.
+C. Honest criticism is directed upon the poetry and not upon the poet.
+D. The more perfect the artist, the more completely the man who suffers and the mind which creates are separate in him.
+a) A, B and C only
+b) A, C and D only
+c) B, C and D only
+d) A, B and D only
+ANS: c
+EXP: Eliot says that tradition cannot be inherited and must be won by great labour, so A is false. Every option but c contains A, which makes that one sentence enough. B, C and D are three steps of his own argument.
+
+N: 6
+U: 8
+T: G. Wilson Knight, spatial reading
+Q: Assertion (A): G. Wilson Knight calls his way of reading Shakespeare "spatial".
+Reason (R): He wants the images and themes of a play to be seen together as one whole, and not only followed as a story moving through time.
+a) Both A and R are true and R explains A
+b) Both A and R are true but R does not explain A
+c) A is true but R is false
+d) A is false but R is true
+ANS: a
+EXP: The word *spatial* is set against *temporal*: a play has a plot in time, but its atmosphere is present at every point, as the parts of a picture are. R says just this, so it is the reason for the name and b cannot stand.
+
+N: 7
+U: 8
+T: Spurgeon, Shakespeare's Imagery
+Q: According to Caroline Spurgeon, which image keeps returning in *Macbeth* to show the hero in his stolen greatness?
+a) A hidden ulcer
+b) Clothes that do not fit
+c) Torches and stars against the dark
+d) Greasy food and cooking
+ANS: b
+EXP: Macbeth's new honours sit on him like a giant's robe on a small man. The ulcer and disease belong to *Hamlet*, light against dark to *Romeo and Juliet*, and food to *Troilus and Cressida*.
+
+N: 8
+U: 8
+T: Empson, first type of ambiguity
+Q: William Empson's famous comment on Shakespeare's "Bare ruined choirs, where late the sweet birds sang" finds many reasons for the comparison, all working at the same time. Which type of ambiguity does the line illustrate?
+a) The first
+b) The third
+c) The fifth
+d) The seventh
+ANS: a
+EXP: In the first type one detail is effective in several ways at once. The reasons here support each other, while the third type joins two meanings that have no connection and the seventh shows a contradiction in the author's mind.
+
+N: 9
+U: 8
+T: Pound, three kinds of poetry
+Q: Ezra Pound speaks of "the dance of the intellect among words". Which of his terms does the phrase describe?
+a) Melopoeia
+b) Phanopoeia
+c) Vortex
+d) Logopoeia
+ANS: d
+EXP: Logopoeia works by playing with the habits and expected uses of a word. Melopoeia charges words through sound and phanopoeia through a visual image. "Dance" may tempt one to think of music, but it is the intellect that dances.
+
+N: 10
+U: 8
+T: Leavis and his critics
+Q: In 1937 a scholar praised F. R. Leavis's *Revaluation* but asked him to state and defend his critical assumptions openly. Leavis replied that criticism is not philosophy. Who was the scholar?
+a) René Girard
+b) René Wellek
+c) C. S. Lewis
+d) Allen Tate
+ANS: b
+EXP: Wellek's letter and Leavis's answer appeared in *Scrutiny*, and the answer was reprinted in *The Common Pursuit* as "Literary Criticism and Philosophy". C. S. Lewis also opposed Leavis, but over Milton and the place of Christianity. Wellek later wrote *Theory of Literature* with Austin Warren.
+
+N: 11
+U: 8
+T: Woolf, critical prose
+Q: Match Virginia Woolf's essays and books with the ideas.
+| A. "Modern Fiction" | I. The great mind is androgynous |
+| B. "Mr Bennett and Mrs Brown" | II. Tyranny at home and war abroad are linked |
+| C. *A Room of One's Own* | III. An old lady in a railway carriage stands for human nature |
+| D. *Three Guineas* | IV. The novelist should record an ordinary mind on an ordinary day |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-II, D-I
+c) A-III, B-IV, C-II, D-I
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: Mrs Brown is the lady in the carriage, so B goes with III and options a and c fall. The androgynous mind, an idea Woolf takes from Coleridge, is in *A Room of One's Own* (1929), and *Three Guineas* (1938) is her answer to a letter about preventing war.
+
+N: 12
+U: 8
+T: T. S. Eliot, The Frontiers of Criticism
+Q: Who made fun of very close explication by calling it "the lemon-squeezer school of criticism"?
+a) F. R. Leavis
+b) William Empson
+c) T. S. Eliot
+d) G. Wilson Knight
+ANS: c
+EXP: Eliot used the phrase in "The Frontiers of Criticism" (1956), of critics who press every possible meaning out of each line. It is a surprise, because his own early essays had helped such reading to grow. Empson is the kind of reader the joke is aimed at.

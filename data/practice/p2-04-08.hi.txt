@@ -1,0 +1,110 @@
+N: 1
+T: Dean Mahomet, Travels
+Q: आम तौर पर इनमें से किसे किसी भारतीय की अंग्रेज़ी में लिखी और छपी पहली किताब माना जाता है?
+a) Ram Mohan Roy की *The Precepts of Jesus*
+b) Dean Mahomet की *Travels*
+c) Pandita Ramabai की *The High-Caste Hindu Woman*
+d) Dadabhai Naoroji की *Poverty and Un-British Rule in India*
+EXP: *The Travels of Dean Mahomet* 1794 में Ireland के Cork में छपी, जब Roy अभी नौजवान ही थे। विकल्प a (1820) ललचाता है क्योंकि Roy पहला बड़ा नाम हैं, पर वे किताब लिखने वाले पहले भारतीय नहीं हैं।
+
+N: 2
+T: Roy और Gandhi, dialogue का रूप
+Q: सती के ख़िलाफ़ Ram Mohan Roy की पहली पुस्तिका (1818) और Gandhi की *Hind Swaraj* (1909) में लेखन के रूप में क्या समान है?
+a) दोनों पहले गुजराती में लिखी गईं
+b) दोनों जेल में लिखी गईं
+c) दोनों किसी Governor-General के नाम चिट्ठियाँ हैं
+d) दोनों दो विरोधी वक्ताओं के बीच dialogue हैं
+EXP: Roy इस प्रथा के एक Advocate और एक Opponent में बहस कराते हैं, और Gandhi एक बेसब्र Reader से Editor को सवाल करवाते हैं। विकल्प c ललचाता है क्योंकि Roy ने सच में Lord Amherst को लिखा था, पर वह 1823 की शिक्षा वाली चिट्ठी थी।
+
+N: 3
+T: Gandhi, Hind Swaraj
+Q: *Hind Swaraj* में Gandhi किन तीन को भारत को ग़रीब बनाने वाला बताते हैं?
+A. रेल
+B. मंदिर
+C. वकील
+D. डॉक्टर
+E. बुनकर
+a) केवल A, C और D
+b) केवल A, B और E
+c) केवल B, C और D
+d) केवल C, D और E
+EXP: हर एक पर अलग अध्याय है: रेल महामारी और अकाल फैलाती है, वकील झगड़ों पर जीते हैं, और डॉक्टर हमें बुरी आदतें जारी रखने देते हैं। बुनकर Gandhi के लिए अच्छे पक्ष में हैं, क्योंकि वे हथकरघा वापस चाहते थे, इसलिए b और d तुरंत हट जाते हैं।
+
+N: 4
+T: Gandhi, My Experiments with Truth
+Q: Gandhi के अनुसार 1904 में South Africa की एक रेल यात्रा में पढ़ी कौन सी किताब ने उनका जीवन तुरंत बदल दिया?
+a) Tolstoy की *War and Peace*
+b) Thoreau की *Walden*
+c) Ruskin की *Unto This Last*
+d) Carlyle की *On Heroes*
+EXP: उन्होंने Johannesburg से Durban जाते हुए Ruskin को पढ़ा, कुछ ही समय बाद Phoenix बस्ती शुरू की, और बाद में किताब को गुजराती में *Sarvodaya* नाम से कहा। Thoreau और Tolstoy का भी उन पर असर था, पर Thoreau की रचना "Civil Disobedience" थी और Tolstoy की *The Kingdom of God Is Within You*।
+
+N: 5
+T: Nehru की रचनाएँ
+Q: Jawaharlal Nehru की इन किताबों को छपने के क्रम में लगाइए।
+[list]
+EXP: साल हैं 1929, 1934-35, 1936 और 1946। दस साल की बच्ची के नाम चिट्ठियाँ सूची खोलती हैं, इसलिए b गया। Ahmadnagar Fort वाली किताब सूची बंद करती है, इसलिए c गया। विकल्प a *Glimpses* और *Autobiography* को आपस में बदल देता है, जो समय में सबसे पास-पास हैं।
+
+N: 6
+T: Ambedkar, Annihilation of Caste
+Q: Assertion (A): *Annihilation of Caste* भाषण के रूप में कभी दी नहीं गई।
+Reason (R): Lahore की जिस संस्था ने Ambedkar को बुलाया था, उसने भाषण के कुछ हिस्सों पर आपत्ति की, और उन्होंने उसे बदलने से मना कर दिया।
+a) A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता
+b) A सही है, पर R ग़लत है
+c) A और R दोनों सही हैं, और R, A की व्याख्या करता है
+d) A ग़लत है, पर R सही है
+EXP: Jat-Pat-Todak Mandal ने भाषण पहले से पढ़ लिया और 1936 का अपना सम्मेलन रद्द कर दिया, इसलिए Ambedkar ने उसे अपने ख़र्च पर छपवाया। भाषण न होने का कारण यही इनकार है, इसलिए R, A की व्याख्या करता है।
+
+N: 7
+T: Ambedkar, जाति का विचार
+Q: जो लोग जाति को काम का बँटवारा कहकर उसका बचाव करते हैं, उन्हें Ambedkar *Annihilation of Caste* में जवाब देते हैं कि जाति है:
+a) काम करने वालों का बँटवारा, जो ऊपर-नीचे की सीढ़ियों में रखे गए हैं
+b) अंग्रेज़ों की बनाई हुई प्रथा
+c) परिवारों के बीच ज़मीन का बँटवारा
+d) पिछले जन्म के काम का उचित फल
+EXP: हर समाज काम बाँटता है, पर जाति ख़ुद काम करने वालों को बाँटती है और उन्हें जीवन भर के लिए एक दर्जे में रख देती है, चाहे उनकी प्रतिभा या इच्छा कुछ भी हो। विकल्प d *karma* वाला पारंपरिक बचाव है, जिस पर Ambedkar हमला करते हैं।
+
+N: 8
+T: Naipaul, भारत पर किताबें
+Q: V. S. Naipaul की किताबों का उनके विषय से मिलान कीजिए।
+| A. *An Area of Darkness* | I. कई महाद्वीपों के essays और रिपोर्टें |
+| B. *India: A Wounded Civilization* | II. भारत, जहाँ बहुत से समूह जागकर अपनी ओर से बोल रहे हैं |
+| C. *India: A Million Mutinies Now* | III. Emergency, और एक पुरानी संस्कृति जिसके पास नए विचार नहीं |
+| D. *The Writer and the World* | IV. नाना-दादा के देश की पहली यात्रा |
+EXP: तारीख़ें मदद करती हैं: पहली यात्रा 1964, Emergency के समय लिखी किताब 1977, उम्मीद वाली किताब 1990। विकल्प c दूसरी और तीसरी को आपस में बदल देता है। "Wounded" और "mutinies" दोनों शब्द ग़ुस्से वाले लगते हैं, पर Naipaul के लिए ये mutinies अच्छी निशानी हैं।
+
+N: 9
+T: Dalit autobiographies के शीर्षक
+Q: Dalit autobiographies का उनके शीर्षक के अर्थ से मिलान कीजिए।
+| A. *Joothan* | I. ताड़ (palmyra) के आरी जैसे किनारों वाले पत्ते |
+| B. *Karukku* | II. गाँव की सेवा के बदले मिला फ़सल का हिस्सा |
+| C. *Aaydan* | III. थाली में बचा हुआ खाना |
+| D. *Baluta* | IV. बुनी हुई टोकरियाँ |
+EXP: Valmiki का शीर्षक जूठा खाना है, Bama का दोनों ओर धार वाला पत्ता, Urmila Pawar का उनकी माँ की टोकरियाँ, और Daya Pawar का गाँव के सेवकों को मिलने वाला हिस्सा। *Joothan* और *Baluta* दोनों में खाना मिलने की बात है, और विकल्प a का जाल यही है।
+
+N: 10
+T: Ghosh, In an Antique Land
+Q: *In an Antique Land* (1992) में Amitav Ghosh पुराने काग़ज़ों में क्या खोजते हैं?
+a) China जाने वाले अफ़ीम के जहाज़ों का रास्ता
+b) Bomma के निशान, जो मध्यकाल के एक यहूदी व्यापारी का भारतीय ग़ुलाम था
+c) एक Sanskrit कवि के खोए हुए नाटक
+d) Dhaka की अपनी दादी की चिट्ठियाँ
+EXP: ये काग़ज़ Cairo के एक synagogue (यहूदी उपासना-घर) के गोदाम से मिले थे, और यह खोज Egypt के गाँवों में Ghosh के रहने की कहानी के साथ-साथ चलती है। विकल्प a उनके Ibis novels का है, और Dhaka की दादी *The Shadow Lines* की हैं।
+
+N: 11
+T: Arundhati Roy के essays
+Q: Arundhati Roy का essay "The Doctor and the Saint" किस किताब की भूमिका के रूप में लिखा गया था?
+a) Gandhi की *Hind Swaraj*
+b) Valmiki की *Joothan*
+c) Ambedkar की *Annihilation of Caste*
+d) Sen की *The Argumentative Indian*
+EXP: Doctor Ambedkar हैं और saint Gandhi; यह essay 2014 के टिप्पणियों वाले संस्करण को खोलता है और doctor का पक्ष लेता है। विकल्प a saint की वजह से ललचाता है, पर जिस किताब की भूमिका है वह doctor की है।
+
+N: 12
+T: 1980 के बाद के भारतीय essayists
+Q: इनमें से कौन सी जोड़ी सही नहीं है?
+a) *A Corner of a Foreign Field*: Ranajit Guha, किसान विद्रोहों पर
+b) *The Argumentative Indian*: Amartya Sen, खुली बहस की परंपरा पर
+c) *The Great Derangement*: Amitav Ghosh, climate change और fiction पर
+d) *The Other Side of Silence*: Urvashi Butalia, Partition की आवाज़ों पर
+EXP: *A Corner of a Foreign Field* (2002) Ramachandra Guha का लिखा भारतीय cricket का इतिहास है, और शीर्षक Rupert Brooke से है। *Subaltern Studies* के संस्थापक Ranajit Guha ने सच में किसान विद्रोहों पर लिखा था, *Elementary Aspects of Peasant Insurgency* (1983) में, इसलिए यह जाल केवल शीर्षक से पकड़ में आता है।

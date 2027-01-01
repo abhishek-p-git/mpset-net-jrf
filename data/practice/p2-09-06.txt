@@ -1,0 +1,158 @@
+# id: pr-p2-09-06
+# title: Practice: Feminism
+# paper: 2
+# lesson: p2-09-06
+
+N: 1
+U: 9
+T: Woolf, the androgynous mind
+Q: In the last chapter of *A Room of One's Own* Virginia Woolf says that a great mind is androgynous. From whom does she take the remark?
+a) William Wordsworth
+b) Samuel Taylor Coleridge
+c) Percy Bysshe Shelley
+d) John Stuart Mill
+ANS: b
+EXP: Woolf quotes Coleridge, and understands him to mean a mind in which the male and the female side work together, so that it is "naturally creative, incandescent and undivided". Mill is tempting because he wrote *The Subjection of Women*, but the word androgynous comes to her from Coleridge.
+
+N: 2
+U: 9
+T: Feminist terms and critics
+Q: Match the terms with the critics.
+| A. Anxiety of authorship | I. Kimberlé Crenshaw |
+| B. Intersectionality | II. Gilbert and Gubar |
+| C. Resisting reader | III. Luce Irigaray |
+| D. *Parler femme* | IV. Judith Fetterley |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-II, B-III, C-IV, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: a
+EXP: The anxiety of authorship is from *The Madwoman in the Attic* (1979), intersectionality from Crenshaw's articles of 1989 and after, and the resisting reader is the title idea of Fetterley's book of 1978. D is French, so it must go with Irigaray, which leaves a and b; A then decides.
+
+N: 3
+U: 9
+T: Feminist books, chronology
+Q: Arrange these books in order of publication.
+A. *Gynesis*
+B. *The Second Sex*
+C. *Women Writing in India*, volume 1
+D. *Literary Women*
+E. *Feminist Theory: From Margin to Center*
+a) B, E, D, A, C
+b) D, B, E, A, C
+c) B, D, E, A, C
+d) B, D, A, C, E
+ANS: c
+EXP: Beauvoir 1949, Ellen Moers 1976, bell hooks 1984, Alice Jardine 1985, Tharu and Lalita 1991. Options a, c and d all begin rightly, so the second place decides first: Moers belongs to the gynocritics of the 1970s. Then hooks (1984) has to stand before the Indian anthology.
+
+N: 4
+U: 9
+T: Gilbert and Gubar, anxiety of authorship
+Q: Read the assertion and the reason.
+Assertion (A): Gilbert and Gubar say that the nineteenth-century woman writer suffered from an "anxiety of authorship" rather than from Bloom's "anxiety of influence".
+Reason (R): She had few foremothers to follow, and the images of woman made by men told her that she could not create.
+a) (A) is true, but (R) is false
+b) (A) is false, but (R) is true
+c) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+d) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+ANS: d
+EXP: Bloom's poet fears strong fathers. The woman writer has the earlier fear that she may not be an author at all, and R says where that fear comes from. Note that the usual places of the options are changed here, so read them before you mark a.
+
+N: 5
+U: 9
+T: Showalter, four models
+Q: Which of these is NOT one of the four models of difference in Elaine Showalter's "Feminist Criticism in the Wilderness"?
+a) Biological
+b) Linguistic
+c) Economic
+d) Psychoanalytic
+ANS: c
+EXP: The fourth model is the cultural one, and Showalter thinks it the best, since it holds the other three. "Economic" is tempting because Marxist feminists stress labour and property, but that is Michèle Barrett's ground and not Showalter's.
+
+N: 6
+U: 9
+T: Spivak and Gilbert and Gubar on Bertha Mason
+Q: Bertha Mason in *Jane Eyre* is read by Gilbert and Gubar as Jane's dark double. How does Gayatri Spivak read her?
+a) As a picture of Charlotte Brontë's own sister
+b) As a figure of the colonised woman, sacrificed so that the English heroine can become an individual
+c) As proof that Brontë opposed the empire
+d) As a symbol of the unconscious in Lacan's sense only
+ANS: b
+EXP: In "Three Women's Texts and a Critique of Imperialism" (1985) Spivak blames Western feminism for praising Jane's rise and forgetting its price. Option c turns her point round: she finds the values of imperialism at work in the novel.
+
+N: 7
+U: 9
+T: bell hooks
+Q: Read the two statements.
+Statement I: bell hooks took the title *Ain't I a Woman* from a speech linked with Sojourner Truth.
+Statement II: bell hooks defined the aim of feminism as equality with the men of one's own class.
+a) Statement I is true, but Statement II is false
+b) Statement I is false, but Statement II is true
+c) Both Statement I and Statement II are true
+d) Both Statement I and Statement II are false
+ANS: a
+EXP: The book (1981) recalls the former slave who asked a meeting in 1851 whether she was not a woman too. Hooks rejects the aim in II. She asks which men women want to be equal to, since poor and Black men are not free either, and calls feminism a movement to end sexist oppression.
+
+N: 8
+U: 9
+T: Indian feminism, works
+Q: Match the works with their writers or editors.
+| A. *Stri Purush Tulana* | I. Kumkum Sangari and Sudesh Vaid |
+| B. *The High-Caste Hindu Woman* | II. Tarabai Shinde |
+| C. *Women Writing in India* | III. Pandita Ramabai |
+| D. *Recasting Women* | IV. Susie Tharu and K. Lalita |
+a) A-III, B-II, C-IV, D-I
+b) A-II, B-III, C-I, D-IV
+c) A-III, B-II, C-I, D-IV
+d) A-II, B-III, C-IV, D-I
+ANS: d
+EXP: Tarabai Shinde wrote in Marathi in 1882, Ramabai in English in 1887. Two pairs of editors are easy to exchange: Tharu and Lalita made the large anthology of women's writing (1991-93), Sangari and Vaid the essays on colonial history (1989).
+
+N: 9
+U: 9
+T: Mohanty, Under Western Eyes
+Q: Which statements agree with Mohanty's "Under Western Eyes"?
+A. Western feminist writing often turns many different women into one "Third World woman".
+B. This figure is shown as ignorant, poor, tradition-bound and a victim.
+C. By contrast Western women appear as modern and in control of their lives.
+D. Women all over the world form one group with the same interests before any study begins.
+E. Local history and context are of little use to feminist study.
+a) A, B and D only
+b) A, B and C only
+c) B, C and E only
+d) C, D and E only
+ANS: b
+EXP: D is the very assumption that Mohanty attacks: "women" as a ready-made group. E is the reverse of her method, which asks for careful local study. C is easy to miss, but it is half of her argument, for the picture of the victim flatters the one who draws it.
+
+N: 10
+U: 9
+T: Cixous, The Laugh of the Medusa
+Q: Hélène Cixous's "The Laugh of the Medusa" gives a new and joyful meaning to a figure whom an earlier thinker had read as the image of the fear of castration. Who was he?
+a) Jacques Lacan
+b) Carl Jung
+c) Friedrich Nietzsche
+d) Sigmund Freud
+ANS: d
+EXP: Freud wrote a short paper called "Medusa's Head". Cixous replies that one has only to look at the Medusa to see that she is beautiful and laughing. Lacan is the tempting option, since the essay quarrels with him too, but the reading of the snake-haired head is Freud's.
+
+N: 11
+U: 9
+T: Moi, Sexual/Textual Politics
+Q: In *Sexual/Textual Politics* Toril Moi objects that Anglo-American critics such as Showalter
+a) treat the text as a clear window on the author's experience
+b) know too much French theory
+c) pay no attention to women writers
+d) refuse to take a political position
+ANS: a
+EXP: Moi (1985) says that behind Showalter's search for real female experience stands the old humanist belief in a unified author. She prefers the French view, above all Kristeva's, that language makes the self. Option c cannot be right, as Showalter gave her life to women writers.
+
+N: 12
+U: 9
+T: Showalter, the feminine phase
+Q: Which fact best fits what Showalter calls the Feminine phase of women's writing in Britain?
+a) Dorothy Richardson writes *Pilgrimage* as a stream of a woman's consciousness
+b) Suffragette writers attack the double standard of morals in their novels
+c) Mary Ann Evans publishes *Adam Bede* under the name George Eliot
+d) Kate Millett analyses scenes from D. H. Lawrence
+ANS: c
+EXP: The Feminine phase (1840-1880) takes over male standards, and the male pen-name is its clearest mark; *Adam Bede* is of 1859. Option a belongs to the Female phase after 1920 or just before it, b to the Feminist phase, and d is feminist critique, not a phase at all.

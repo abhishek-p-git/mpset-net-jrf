@@ -1,0 +1,158 @@
+# id: pr-p2-08-06
+# title: Practice: Arnold, Pater, Wilde and Henry James
+# paper: 2
+# lesson: p2-08-06
+
+N: 1
+U: 8
+T: Pater, Conclusion to The Renaissance
+Q: What did Walter Pater do with the famous "Conclusion" of his book on the Renaissance in its second edition (1877)?
+a) He added to it the page on the *Mona Lisa*
+b) He moved it to the front as a Preface
+c) He left it out, for fear that it might mislead young readers
+d) He replaced it with the essay "Style"
+ANS: c
+EXP: Pater feared that his praise of experience for its own sake might mislead some young men, so the second edition has no Conclusion. It came back in the third edition of 1888. Option d tempts because "Style" is also of 1888, but that essay opens *Appreciations*.
+
+N: 2
+U: 8
+T: Wilde, Intentions
+Q: Match the pieces in Oscar Wilde's *Intentions* with the persons or subjects.
+| A. "The Decay of Lying" | I. Gilbert and Ernest |
+| B. "The Critic as Artist" | II. Stage costume in Shakespeare |
+| C. "Pen, Pencil and Poison" | III. Vivian and Cyril |
+| D. "The Truth of Masks" | IV. Thomas Griffiths Wainewright |
+a) A-III, B-I, C-IV, D-II
+b) A-I, B-III, C-IV, D-II
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-III, C-II, D-IV
+ANS: a
+EXP: Start with the easy clue: "Poison" belongs to the poisoner Wainewright and "Masks" to the stage, so c and d go. Then hold that Vivian defends lying and Gilbert defends the critic. Option b only exchanges the two dialogues.
+
+N: 3
+U: 8
+T: Nineteenth-century criticism, chronology
+Q: Arrange these in the order of their first publication.
+A. Henry James, "The Art of Fiction"
+B. Ruskin on the pathetic fallacy, *Modern Painters*, volume 3
+C. Arnold, "The Study of Poetry"
+D. Arnold, Preface to *Poems* on dropping *Empedocles on Etna*
+a) B, D, C, A
+b) D, B, A, C
+c) B, D, A, C
+d) D, B, C, A
+ANS: d
+EXP: The dates are 1853 for the Preface, 1856 for Ruskin's third volume, 1880 for "The Study of Poetry" and 1884 for James. *Modern Painters* began in 1843, which tempts one to put B first, but the question names volume 3.
+
+N: 4
+U: 8
+T: Arnold, The Study of Poetry
+Q: Which of these statements about Matthew Arnold's "The Study of Poetry" are correct?
+A. It was first written as the introduction to an anthology of English poets.
+B. It calls Dryden and Pope classics of our prose.
+C. It finds the high seriousness of the great classics in Burns.
+D. It names Gray as the poetical classic of his age.
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: The essay introduced T. H. Ward's *The English Poets* (1880). Arnold admires the truth and energy of Burns but says that he, like Chaucer, misses high seriousness, so C is false. Once C falls, only option b remains.
+
+N: 5
+U: 8
+T: Henry James, ficelle
+Q: In his Preface to *The Ambassadors*, Henry James calls Maria Gostrey a *ficelle*. What does he mean?
+a) A character who serves the treatment of the story, chiefly by giving the hero someone to talk to
+b) A character through whose mind the whole story is seen
+c) A character who never changes and can be summed up in one sentence
+d) A character who tells the story and cannot be trusted
+ANS: a
+EXP: *Ficelle* is French for string, the hidden thread that works a puppet. She helps the form and not the subject. Option b is the centre of consciousness, who is Strether; c is Forster's flat character and d is Booth's unreliable narrator.
+
+N: 6
+U: 8
+T: Arnold, man and moment
+Q: Assertion (A): In "The Function of Criticism at the Present Time" Arnold holds that the English poetry of the early nineteenth century was in some way premature.
+Reason (R): For Arnold a great work needs not only the power of the man but also the power of the moment, an age supplied with fresh ideas.
+a) A is false but R is true
+b) A is true but R is false
+c) Both A and R are true and R explains A
+d) Both A and R are true but R does not explain A
+ANS: c
+EXP: Arnold says that the Romantics, with all their energy, "did not know enough". The cause he gives is exactly R: no current of ideas stood ready for them, as it did for Goethe. Put "because" between A and R and the sentence is his argument, so d is wrong.
+
+N: 7
+U: 8
+T: Tolstoy, What Is Art?
+Q: In *What Is Art?* Tolstoy says that the strength with which a work infects others depends on three conditions. Which of these is NOT one of them?
+a) The individuality of the feeling
+b) The beauty of the form
+c) The clearness of its expression
+d) The sincerity of the artist
+ANS: b
+EXP: Individuality, clearness and sincerity are the three, and sincerity matters most. Tolstoy begins the book by throwing out beauty and pleasure as definitions of art, so b is the very idea he argues against.
+
+N: 8
+U: 8
+T: Critics and key statements
+Q: Match the critics with the ideas.
+| A. John Ruskin | I. The novelist works like an experimenter with heredity and environment |
+| B. Émile Zola | II. The critic sees the object as in itself it really is not |
+| C. Oscar Wilde | III. A poem is a world by itself, independent and complete |
+| D. A. C. Bradley | IV. The greatest poet feels strongly and yet sees the primrose as it is |
+a) A-III, B-I, C-II, D-IV
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Zola and heredity is the sure pair, and it leaves a and d. The primrose is Ruskin's test in the chapter on the pathetic fallacy, and the poem as its own world is from Bradley's "Poetry for Poetry's Sake". Option a exchanges these two.
+
+N: 9
+U: 8
+T: Zola, The Experimental Novel
+Q: On whose scientific book did Émile Zola model the argument of "The Experimental Novel"?
+a) Claude Bernard
+b) Auguste Comte
+c) Charles Darwin
+d) Hippolyte Taine
+ANS: a
+EXP: Zola follows Bernard's *Introduction to the Study of Experimental Medicine* and often only changes "doctor" to "novelist". Taine and Darwin did shape naturalism, which makes them tempting, and Comte is the founder of positivism, but the model he names is Bernard.
+
+N: 10
+U: 8
+T: Ruskin, pathetic fallacy
+Q: Ruskin explains the pathetic fallacy with a line about "the cruel, crawling foam". From whose work does it come?
+a) William Wordsworth
+b) Charles Kingsley
+c) Alfred Tennyson
+d) S. T. Coleridge
+ANS: b
+EXP: The words are from a ballad in Kingsley's novel *Alton Locke*. Wordsworth and Tennyson are tempting, since Ruskin counts them among the poets who often fall into the habit, but the foam is Kingsley's.
+
+N: 11
+U: 8
+T: Bradley, Shakespearean Tragedy
+Q: Consider these statements about A. C. Bradley's *Shakespearean Tragedy*.
+A. It discusses *Hamlet*, *Othello*, *King Lear* and *Macbeth*.
+B. It finds the centre of tragedy in action that issues from character.
+C. It rejects Hegel's view that tragedy is conflict.
+D. It sees a feeling of waste as part of the tragic effect.
+Which are correct?
+a) A and B only
+b) B, C and D only
+c) A, B and D only
+d) A, C and D only
+ANS: c
+EXP: Bradley builds on Hegel. He keeps the idea of conflict but places much of it inside the hero, so C is false and b and d go. Option a leaves out D, yet the impression of waste is one of his best-known points.
+
+N: 12
+U: 8
+T: Replies to Henry James
+Q: Henry James's "The Art of Fiction" was part of an exchange. Who replied to it in "A Humble Remonstrance"?
+a) Walter Besant
+b) H. G. Wells
+c) Joseph Conrad
+d) R. L. Stevenson
+ANS: d
+EXP: Stevenson answered in December 1884 that a novel does not compete with life but makes an artificial shape of its own. Besant is the trap: he gave the lecture that James was answering. Wells quarrelled with James much later, in *Boon* (1915).

@@ -1,0 +1,164 @@
+# id: pr-p2-01-03
+# title: Practice: University Wits, Kyd and Marlowe
+# paper: 2
+# lesson: p2-01-03
+
+N: 1
+U: 1
+T: University Wits, plays
+Q: Match the plays in List I with their authors in List II.
+|! List I | List II |
+| A. *Friar Bacon and Friar Bungay* | I. Thomas Lodge |
+| B. *The Wounds of Civil War* | II. Thomas Nashe |
+| C. *David and Bethsabe* | III. Robert Greene |
+| D. *Summer's Last Will and Testament* | IV. George Peele |
+a) A-IV, B-I, C-III, D-II
+b) A-III, B-II, C-IV, D-I
+c) A-III, B-I, C-IV, D-II
+d) A-III, B-I, C-II, D-IV
+ANS: c
+EXP: Greene wrote the play of the two magicians, which removes a. Nashe's play puns on Will Summers, the jester, so D goes with II and both b and d fall. Lodge's play is about the Roman civil war of Marius and Sulla, and the Bible play is Peele's.
+
+N: 2
+U: 1
+T: The Spanish Tragedy
+Q: Which of these statements about *The Spanish Tragedy* are correct?
+A. The Ghost of Andrea and Revenge watch the action from the stage.
+B. Hieronimo avenges his father.
+C. A court play called *Soliman and Perseda* brings the revenge about.
+D. Horatio is killed in a garden arbour.
+E. The killers are brought to justice by the King of Spain.
+Choose the correct option.
+a) A, C and D only
+b) A, B and C only
+c) B, D and E only
+d) C, D and E only
+ANS: a
+EXP: B turns the play round: Hieronimo is the father and Horatio the murdered son, and it is *Hamlet* that has a son avenging a father. E is false, because the failure of royal justice is what drives Hieronimo to act himself. Only a is free of both.
+
+N: 3
+U: 1
+T: Greene, Friar Bacon and Friar Bungay
+Q: "Time is", "Time was" and "Time is past" are spoken by
+a) the Chorus in *Doctor Faustus*
+b) the figure of Revenge in *The Spanish Tragedy*
+c) Machiavel in *The Jew of Malta*
+d) the brazen head in *Friar Bacon and Friar Bungay*
+ANS: d
+EXP: In Greene's comedy Bacon has worked seven years on a head of brass that will speak. He sleeps when it does, and his servant Miles lets the chance go by. The Faustus option tempts because the last hour of that play is also about time, but there the hero himself speaks.
+
+N: 4
+U: 1
+T: London playhouses, order
+Q: Arrange these playhouses in the order in which they were opened.
+A. The Globe
+B. The Rose
+C. The Theatre
+D. The Swan
+E. The Red Lion
+Choose the correct option.
+a) C, E, B, D, A
+b) E, C, B, D, A
+c) E, C, D, B, A
+d) E, B, C, A, D
+ANS: b
+EXP: Red Lion 1567, Theatre 1576, Rose 1587, Swan about 1595, Globe 1599. Option a is tempting because the Theatre is often called the first playhouse, but the Red Lion came nine years before it. Between b and c the question is only Rose or Swan, and Henslowe's Rose is the older.
+
+N: 5
+U: 1
+T: Building of the Globe
+Q: Read the two statements.
+Assertion (A): The Globe was built on the Bankside from the timbers of the Theatre.
+Reason (R): The lease of the land on which the Theatre stood had run out, and the company could not agree on new terms with the landlord.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: a
+EXP: Giles Allen owned the land and the Burbages owned the building, so in the winter of 1598 they took the building away and put it up again south of the river. Put "because" between the sentences: why move the beams? Because they had lost the ground under them. The link holds.
+
+N: 6
+U: 1
+T: Marlowe, characters
+Q: Which of these pairs is NOT correctly matched?
+a) Zenocrate: *Tamburlaine the Great*
+b) Ithamore: *The Jew of Malta*
+c) Lightborn: *The Massacre at Paris*
+d) Wagner: *Doctor Faustus*
+ANS: c
+EXP: Lightborn is the hired murderer of *Edward II*, who kills the king in Berkeley Castle. The villain of *The Massacre at Paris* is the Duke of Guise. Ithamore, the slave whom Barabas buys, is the name most readers forget, and so the likely wrong guess.
+
+N: 7
+U: 1
+T: Lyly, Endymion
+Q: In Lyly's *Endymion*, the figure of Cynthia is usually read as a compliment to
+a) Lady Mary Sidney
+b) Queen Elizabeth
+c) Mary, Queen of Scots
+d) the Countess of Pembroke
+ANS: b
+EXP: Cynthia is a name of the moon goddess, chaste and far above her lovers, and court poets used it for the Virgin Queen. Lyly's boys acted before her at court, so the praise went straight to the person meant. Options a and d suggest the Sidney circle, which was a circle of readers and not Lyly's stage.
+
+N: 8
+U: 1
+T: Groatsworth of Wit
+Q: The attack on an "upstart crow, beautified with our feathers" in Greene's *Groatsworth of Wit* is aimed at
+a) a player who has started to write plays himself
+b) a printer who steals the plays of poor authors
+c) a rival university scholar who has turned to prose
+d) a nobleman who does not pay his poets
+ANS: a
+EXP: The crow is an actor who lives on the lines that the university men give him and now thinks that he can write blank verse as well as they can; "Shake-scene" and a twisted line from *3 Henry VI* point to Shakespeare. Option c would fit Nashe's quarrel with Gabriel Harvey, which is another paper war.
+
+N: 9
+U: 1
+T: Marlowe's plays, order
+Q: Arrange these plays by Marlowe in the order in which they are usually thought to have been written.
+A. *Edward II*
+B. *Tamburlaine the Great*, Part 1
+C. *Dido, Queen of Carthage*
+D. *The Jew of Malta*
+a) B, C, D, A
+b) C, B, A, D
+c) C, D, B, A
+d) C, B, D, A
+ANS: d
+EXP: *Dido* is usually placed in the Cambridge years, *Tamburlaine* follows in 1587, *The Jew of Malta* about 1589-90 and *Edward II* about 1592. Option a tempts because *Tamburlaine* made him famous and looks like the first play. The printing date of *The Jew of Malta*, 1633, is no guide to its writing.
+
+N: 10
+U: 1
+T: Doctor Faustus, source
+Q: The main source of Marlowe's *Doctor Faustus* was
+a) a novella by Cinthio
+b) Holinshed's *Chronicles*
+c) an English version of a German book on the life of Faustus
+d) Goethe's verse drama *Faust*
+ANS: c
+EXP: The *English Faust Book*, translated from a German chapbook of 1587, gave Marlowe the contract, the twenty-four years, the jokes and the end. Goethe is the trap, for he wrote two hundred years after Marlowe. Holinshed served for *Edward II*.
+
+N: 11
+U: 1
+T: Elizabethan playhouse, parts
+Q: In an Elizabethan public playhouse the "tiring house" was
+a) the yard where the groundlings stood
+b) the place behind the stage where the actors dressed
+c) the painted roof over the stage
+d) the covered seats in the three galleries
+ANS: b
+EXP: "Tiring" is short for "attiring", so this is the dressing room, and its front wall with its doors was the back of the stage. The painted roof was called the heavens. Nothing in the word has to do with being tired, which is why a, the place where people stood for hours, may tempt.
+
+N: 12
+U: 1
+T: Marlowe, lines and plays
+Q: Match the lines in List I with the plays in List II.
+|! List I | List II |
+| A. "Infinite riches in a little room" | I. *Edward II* |
+| B. "Holla, ye pampered jades of Asia!" | II. *Doctor Faustus* |
+| C. "Why, this is hell, nor am I out of it" | III. *The Jew of Malta* |
+| D. "But perfect shadows in a sunshine day" | IV. *Tamburlaine the Great*, Part 2 |
+a) A-II, B-IV, C-III, D-I
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: Look for the noun in each line. Asia belongs to the conqueror, so B goes with IV and b falls. Hell is Mephistophilis's answer to Faustus, so C goes with II, which leaves only d. Riches are Barabas's, and the line on shadows is what a king says when his power has gone.

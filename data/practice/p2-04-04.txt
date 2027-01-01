@@ -1,0 +1,156 @@
+# id: pr-p2-04-04
+# title: Practice: Romantic essayists
+# paper: 2
+# lesson: p2-04-04
+
+N: 1
+U: 4
+T: Romantic essays and their authors
+Q: Match the essays with their authors.
+|! List I | List II |
+| A. "The Fight" | I. Charles Lamb |
+| B. "A Dissertation upon Roast Pig" | II. Leigh Hunt |
+| C. "Levana and Our Ladies of Sorrow" | III. William Hazlitt |
+| D. "Getting Up on Cold Mornings" | IV. Thomas De Quincey |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-II, C-IV, D-I
+d) A-I, B-III, C-II, D-IV
+ANS: b
+EXP: Sport is Hazlitt's subject, mock learning about food is Lamb's, and three Ladies of Sorrow with a Latin goddess can only come from De Quincey's dreams. A small daily discomfort treated cheerfully is Hunt. Option a exchanges Hazlitt and Hunt, friends who wrote one book together.
+
+N: 2
+U: 4
+T: Lamb, The Two Races of Men
+Q: In Lamb's essay "The Two Races of Men", what are the two races?
+a) Those who borrow and those who lend
+b) Those who read and those who write
+c) The Scots and the English
+d) The rich and the poor
+ANS: a
+EXP: Elia divides mankind into borrowers, a great and open-handed race, and lenders, who look thin and suspicious. Borrowers of books are the worst, and Coleridge is the chief of them. Option c points to another essay, "Imperfect Sympathies", where he speaks of Scotchmen.
+
+N: 3
+U: 4
+T: Dickens, portraits of Hunt and Landor
+Q: Which two writers were the models for Harold Skimpole and Lawrence Boythorn in Dickens's *Bleak House*?
+a) Lamb and Hazlitt
+b) De Quincey and Coleridge
+c) Cobbett and Leigh Hunt
+d) Leigh Hunt and Landor
+ANS: d
+EXP: Skimpole, who calls himself a child in money matters and lives on his friends, hurt Hunt badly. Boythorn has Landor's loud voice, warm heart and quarrels with his neighbour. Option c names Hunt but puts him in the wrong place.
+
+N: 4
+U: 4
+T: De Quincey, literature of knowledge and of power
+Q: Assertion (A): For De Quincey a cookery book belongs to the literature of knowledge and *Paradise Lost* to the literature of power.
+Reason (R): He holds that the first kind of literature exists to teach and the second to move.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: a
+EXP: The cookery book gives a new fact in every paragraph, and the poem gives no facts but enlarges our feeling. The two examples are sorted exactly by the test of teaching and moving, so R explains A. Option b would need some other reason for the division, and De Quincey gives none.
+
+N: 5
+U: 4
+T: Romantic prose, order of books
+Q: Arrange these books in order of publication.
+A. Hazlitt, *The Spirit of the Age*
+B. De Quincey, *Confessions of an English Opium-Eater*
+C. Cobbett, *Rural Rides*
+D. Charles and Mary Lamb, *Tales from Shakespeare*
+E. Hazlitt, *Characters of Shakespear's Plays*
+a) D, B, E, A, C
+b) E, D, B, A, C
+c) D, E, B, A, C
+d) D, E, B, C, A
+ANS: c
+EXP: The dates are 1807, 1817, 1822 for the *Confessions* as a book, 1825 and 1830. *Tales* came long before Lamb was Elia. Option d is the near miss: the rides were made in the 1820s, but the book came out only in 1830.
+
+N: 6
+U: 4
+T: Cobbett, Rural Rides
+Q: Which writer attacks London as "the Great Wen"?
+a) Robert Southey
+b) William Cobbett
+c) Thomas De Quincey
+d) Mary Russell Mitford
+ANS: b
+EXP: A wen is a swelling on the skin, and Cobbett thinks that London feeds on the villages like a diseased growth. The phrase runs through *Rural Rides* (1830). Mitford also wrote of the country, in *Our Village*, but her sketches are gentle and hold no such anger.
+
+N: 7
+U: 4
+T: Periodicals and their editors
+Q: Match the periodicals with the editors who made them famous.
+|! List I | List II |
+| A. *The Edinburgh Review* | I. John Scott |
+| B. *The Quarterly Review* | II. William Gifford |
+| C. *The London Magazine* | III. Francis Jeffrey |
+| D. *The Examiner* (1808) | IV. Leigh Hunt |
+a) A-II, B-III, C-I, D-IV
+b) A-III, B-II, C-IV, D-I
+c) A-I, B-II, C-III, D-IV
+d) A-III, B-II, C-I, D-IV
+ANS: d
+EXP: Jeffrey, a Scottish lawyer, ran the Whig *Edinburgh*, and Gifford its Tory rival. John Scott printed Lamb and Hazlitt and was killed in a duel in 1821. Option a exchanges the editors of the two great reviews, which is the mistake to fear: Jeffrey the Scot belongs to Edinburgh.
+
+N: 8
+U: 4
+T: Lamb, Dream Children
+Q: Which statements about Lamb's "Dream Children: A Reverie" are correct?
+A. The two children are called Alice and John.
+B. The narrator tells them about their great-grandmother Field.
+C. At the end he wakes in his bachelor armchair.
+D. The essay mourns two children whom Lamb had lost by illness.
+a) A and B only
+b) A, B and C only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: Lamb never married. The children are the ones he might have had, and at the end they grow faint and say "We are nothing; less than nothing, and dreams". D takes the title too literally, and that is what the essay prepares the reader to do until the last lines.
+
+N: 9
+U: 4
+T: Jeffrey, The Edinburgh Review
+Q: "This will never do." With these words Francis Jeffrey opened his review of
+a) Wordsworth's *The Excursion*
+b) Keats's *Endymion*
+c) Coleridge's *Christabel*
+d) Byron's *Hours of Idleness*
+ANS: a
+EXP: The review appeared in *The Edinburgh Review* in 1814. Keats was attacked by Croker in the *Quarterly* and by Lockhart in *Blackwood's*, and Byron's first book was mocked in the *Edinburgh* earlier, by Brougham. So b and d are tempting because both were famous bad reviews.
+
+N: 10
+U: 4
+T: Hazlitt, gusto
+Q: What does Hazlitt mean by "gusto" in art?
+a) Good humour in company
+b) Exact copying of nature
+c) Power or passion in defining an object
+d) Obedience to the rules of good taste
+ANS: c
+EXP: In "On Gusto" he finds it in Titian, whose painted flesh seems to feel. The Italian word means "taste", and that makes d tempting, but Hazlitt uses it for intensity and not for correctness. Exact copying without feeling is the very thing that lacks gusto.
+
+N: 11
+U: 4
+T: Dorothy Wordsworth, Grasmere Journal
+Q: Which statement about Dorothy Wordsworth's *Grasmere Journal* is NOT true?
+a) It covers the years 1800 to 1803
+b) It describes the daffodils that William later put into a poem
+c) It records the daily life of brother and sister at Dove Cottage
+d) She published it in 1807 as a companion to William's *Poems*
+ANS: d
+EXP: Dorothy did not write for print, and the journal came out only near the end of the nineteenth century, long after her death in 1855. 1807 is the year of William's "I wandered lonely as a cloud" in print, which gives the false statement its look of truth.
+
+N: 12
+U: 4
+T: Blackwood's, the Cockney School
+Q: The articles "On the Cockney School of Poetry" in *Blackwood's Magazine*, which began in 1817, were aimed first of all at
+a) Charles Lamb
+b) Wordsworth and the Lake poets
+c) Leigh Hunt
+d) Robert Burns
+ANS: c
+EXP: Lockhart, signing himself "Z.", mocked Hunt as a vulgar Londoner, and then turned on Keats and Hazlitt as his followers. Lamb was the most complete Londoner of all, which makes a tempting, but he was not the target. The Lake poets were the other "school", named earlier by the *Edinburgh Review*.

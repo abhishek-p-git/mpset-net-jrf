@@ -1,0 +1,153 @@
+# id: pr-p2-05-03
+# title: Practice: Words: morphology and word formation
+# paper: 2
+# lesson: p2-05-03
+
+N: 1
+U: 5
+T: Inflection and derivation
+Q: In which of these words is the ending *-er* an inflectional morpheme?
+a) painter
+b) smoother
+c) cooker
+d) villager
+ANS: b
+EXP: *Smoother* is the comparative of the adjective *smooth*, one of the eight inflections of English. In *painter*, *cooker* and *villager* the ending makes a new noun, for a person or a thing, so it is derivational. Put the word in a sentence with *than*: only *smoother than* works.
+
+N: 2
+U: 5
+T: Counting morphemes
+Q: Match the words with the number of morphemes in each.
+| A. crocodile | I. Four |
+| B. farmers | II. One |
+| C. wider | III. Three |
+| D. untouchables | IV. Two |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-II, B-IV, C-III, D-I
+d) A-IV, B-III, C-II, D-I
+ANS: a
+EXP: *Crocodile* cannot be cut without losing its sense, so it is one morpheme in spite of its three syllables. Then *farm-er-s* is three, *wide-er* two and *un-touch-able-s* four. Option b is for readers who count syllables in *crocodile*.
+
+N: 3
+U: 5
+T: Word-formation processes
+Q: Match the words with the process that made them.
+| A. motel | I. Back-formation |
+| B. televise | II. Clipping |
+| C. gym | III. Conversion |
+| D. to bookmark | IV. Blending |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-III, C-II, D-I
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-IV, C-II, D-III
+ANS: c
+EXP: *Motel* joins parts of *motor* and *hotel*, and *gym* is *gymnasium* cut short. *Televise* was made later than *television* by taking off a supposed ending, so it is a back-formation, while *to bookmark* is the noun used as a verb with nothing added. Option b swaps these last two.
+
+N: 4
+U: 5
+T: Compounds
+Q: Which of these is an exocentric compound?
+a) raincoat
+b) paperback
+c) bookshelf
+d) teapot
+ANS: b
+EXP: In an exocentric compound the whole is not a kind of the second part: a paperback is a book and not a back. A raincoat is a coat, a bookshelf is a shelf and a teapot is a pot, so those three are endocentric. The test "an X Y is a kind of Y" settles every such question.
+
+N: 5
+U: 5
+T: Blends and compounds
+Q: Assertion (A): *Smog* is a blend, whereas *blackboard* is a compound.
+Reason (R): A blend keeps only parts of its source words, whereas a compound keeps the words whole.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: *Smog* uses the beginning of *smoke* and the end of *fog*, and *blackboard* uses two complete words. Joined with "because", the two statements make good sense, so R explains A. Option b tempts because R is worded as a general definition, but here the definition is exactly the reason.
+
+N: 6
+U: 5
+T: Inflection, statements
+Q: Which statements about inflection in English are correct?
+A. An inflection never changes the word class.
+B. Some inflections of English are prefixes.
+C. Inflections normally come after derivational suffixes.
+D. The possessive *-'s* is usually counted among the inflections.
+a) A and B only
+b) B and D only
+c) A, B and C only
+d) A, C and D only
+ANS: d
+EXP: All eight inflections of English are suffixes, so B is false, and this removes three options at once. *Teach-er-s* shows the order in C, and D belongs to the usual list: plural, possessive, *-s*, *-ing*, *-ed*, *-en*, *-er*, *-est*.
+
+N: 7
+U: 5
+T: Allomorphs
+Q: The prefixes in *inactive*, *impolite*, *illegible* and *irresponsible* are best described as
+a) four derivational morphemes with four different meanings
+b) infixes, because they come before the root
+c) allomorphs of one negative morpheme
+d) inflectional morphemes of the adjective
+ANS: c
+EXP: The meaning is the same, "not", and the shape depends on the next sound: *im-* before *p*, *il-* before *l*, *ir-* before *r*. Shapes of one morpheme are allomorphs. Option a is right in calling them derivational but wrong in counting four, and an infix stands inside a root, not in front of it.
+
+N: 8
+U: 5
+T: Words from names
+Q: Which of these words does NOT come from the name of a real or fictional person?
+a) boycott
+b) quixotic
+c) quisling
+d) denim
+ANS: d
+EXP: *Denim* comes from a place, the French town of Nîmes (*serge de Nîmes*), so it is a toponym. The other three go back to Captain Boycott, Cervantes's Don Quixote and the Norwegian politician Vidkun Quisling. *Quixotic* may tempt you because its source is a character, but the question allows that.
+
+N: 9
+U: 5
+T: Word makers, chronology
+Q: Arrange these words in the order in which their makers gave them to English.
+A. *serendipity*
+B. *pandemonium*
+C. *chortle*
+D. *meme*
+a) A, B, C, D
+b) B, A, C, D
+c) B, C, A, D
+d) A, C, B, D
+ANS: b
+EXP: Milton used *Pandemonium* in *Paradise Lost* (1667), Horace Walpole made *serendipity* in a letter of 1754, Lewis Carroll gave *chortle* in *Through the Looking-Glass* (1871), and Richard Dawkins *meme* in *The Selfish Gene* (1976). Option a is the trap if you place Walpole before Milton.
+
+N: 10
+U: 5
+T: The wug test
+Q: What did Jean Berko's "wug test" (1958) set out to show?
+a) That children copy only the words which adults repeat to them
+b) That children learn nouns earlier than verbs
+c) That adults lose the ability to form new plurals
+d) That children apply rules of word formation to words they have never heard
+ANS: d
+EXP: The children had never met the invented word *wug*, yet they said two *wugs*. They could not have copied it, so they must have had a rule. Option a is the behaviourist view that the test speaks against.
+
+N: 11
+U: 5
+T: Suppletion
+Q: In which pair are the two forms related by suppletion?
+a) sing - sang
+b) foot - feet
+c) bad - worse
+d) buy - bought
+ANS: c
+EXP: In suppletion one form of the lexeme comes from a wholly different root, as in *bad, worse* or *go, went*. The other pairs are irregular, but they are changed shapes of one root, by a change of vowel (*sing, sang*; *foot, feet*) or of the rhyme (*buy, bought*). Irregular is a wider term than suppletive.
+
+N: 12
+U: 5
+T: Terms about words
+Q: Which definition is WRONGLY given?
+a) A nonce word is a word made for a single occasion.
+b) Cognates are words in one language that are spelt alike but have unrelated meanings.
+c) A calque translates a foreign expression part by part.
+d) Doublets are two words in one language that go back to the same source.
+ANS: b
+EXP: The definition in b belongs to homonyms. Cognates are sister words in different languages with a common ancestor, such as English *mother* and Latin *mater*. Doublets, such as *shirt* and *skirt*, are the term to keep apart from cognates: same source, but both words in one language.

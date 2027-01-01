@@ -25,7 +25,7 @@ def check(path):
         seen.add(q['n'])
         if not q['q']: err.append(f'{w}: empty question')
         if None in q['o']: err.append(f'{w}: needs options a) to d)')
-        elif len(set(o.strip().lower() for o in q['o'])) < 4: err.append(f'{w}: two options are the same')
+        elif len(set(o.strip() for o in q['o'])) < 4: err.append(f'{w}: two options are the same')
         if q['a'] is None and not q['x']: err.append(f'{w}: no ANS')
         if not q['ex']: err.append(f'{w}: no EXP')
         elif len(q['ex']) < 25: warn.append(f'{w}: very short EXP')

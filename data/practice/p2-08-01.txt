@@ -1,0 +1,151 @@
+# id: pr-p2-08-01
+# title: Practice: Plato and Aristotle
+# paper: 2
+# lesson: p2-08-01
+
+N: 1
+U: 8
+T: Plato, Ion, the magnet
+Q: In Plato's *Ion*, a magnet holds a chain of iron rings. In this comparison, what does the middle ring stand for?
+a) The Muse
+b) The poet
+c) The rhapsode
+d) The audience
+ANS: c
+EXP: The Muse is the magnet, and the rings that hang from it are the poet, the rhapsode and the audience, in that order. The poet is the tempting option, but he is the first ring, the one that touches the magnet.
+
+N: 2
+U: 8
+T: Aristotle, the six parts
+Q: Aristotle sorts the six parts of tragedy by the medium, the manner and the objects of imitation. Which parts belong to the medium?
+a) Diction and song
+b) Plot and character
+c) Thought and diction
+d) Song and spectacle
+ANS: a
+EXP: The medium is the material the poet works in, that is words and music. Plot, character and thought are the objects, and spectacle is the manner, which makes d half right and wrong.
+
+N: 3
+U: 8
+T: Plato, dialogues and subjects
+Q: Match the dialogues of Plato with their main matter.
+|! List I | List II |
+| A. *Symposium* | I. The last hours of Socrates and the soul |
+| B. *Phaedo* | II. Rhetoric as a knack, like cookery |
+| C. *Gorgias* | III. Whether names fit things by nature |
+| D. *Cratylus* | IV. Speeches on love at a party |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-IV, B-I, C-III, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: The *Symposium* is a drinking party with speeches on love, so A-IV, and the *Phaedo* shows the death of Socrates, so B-I. That leaves c and d; *Gorgias* was a teacher of rhetoric, so C-II settles it.
+
+N: 4
+U: 8
+T: Aristotle, order of ideas
+Q: Arrange these topics in the order in which the *Poetics* takes them up.
+A. Tragedy is judged to be higher than epic
+B. The instinct for imitation as a cause of poetry
+C. Reversal and recognition
+D. Poetry is more philosophical than history
+E. The definition of tragedy
+a) B, E, C, D, A
+b) B, E, D, C, A
+c) E, B, D, C, A
+d) B, D, E, A, C
+ANS: b
+EXP: The chapters are 4, 6, 9, 11 and 26. Option a changes the two in the middle, but Aristotle first says what a poet tells (9) and then how a complex plot turns (11).
+
+N: 5
+U: 8
+T: Aristotle, Rhetoric, kinds of speech
+Q: A minister asks the assembly to vote for a new canal, because it will bring water to dry villages. In Aristotle's *Rhetoric*, what kind of speech is this?
+a) Forensic
+b) Epideictic
+c) Deliberative
+d) Dialectical
+ANS: c
+EXP: A deliberative speech advises an assembly about the future and asks what is useful. Forensic speech judges the past in a court, epideictic speech praises or blames in the present, and dialectic is a method of argument and not a kind of speech.
+
+N: 6
+U: 8
+T: Plato and Aristotle, mimesis
+Q: Assertion (A): For Aristotle the poet's imitation can teach something general about human life.
+Reason (R): In the *Poetics* the poet relates what has happened, and the historian what may happen.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is not correct, but R is correct
+d) A is correct, but R is not correct
+ANS: d
+EXP: Chapter 9 says the opposite of R: the historian tells what has happened and the poet what may happen by probability or necessity. A follows from that correct form, so it is easy to read R too fast and mark a.
+
+N: 7
+U: 8
+T: Aristotle, tragic hero
+Q: Which change of fortune does Aristotle think best for a tragedy?
+a) A completely good man passes from happiness to misery
+b) A man who is neither very good nor wicked passes from happiness to misery through an error
+c) A bad man passes from misery to happiness
+d) A thoroughly wicked man passes from happiness to misery
+ANS: b
+EXP: Chapter 13 works by ruling out: a only shocks, c is the least tragic of all, and d satisfies our sense of justice but raises neither pity nor fear. Only the man in between, who falls by *hamartia*, gives both feelings.
+
+N: 8
+U: 8
+T: Plato, Phaedrus, writing
+Q: Which statements about the myth of Theuth in the *Phaedrus* are correct?
+A. Theuth offers writing as an aid to memory.
+B. King Thamus welcomes the gift and orders it to be taught.
+C. Writing is compared with a painting that cannot answer questions.
+D. The myth is told to prove that poets are divinely mad.
+a) A and C only
+b) A and B only
+c) B and D only
+d) A, C and D only
+ANS: a
+EXP: Thamus refuses the gift, because it will bring forgetfulness, so B is false. The four divine madnesses are also in the *Phaedrus*, which makes D tempting, but they come in another part of the dialogue.
+
+N: 9
+U: 8
+T: Aristotle, recognition
+Q: In the *Poetics*, which kind of recognition does Aristotle place highest?
+a) Recognition by a token such as a scar or a necklace
+b) Recognition that the poet simply makes a character announce
+c) Recognition through a sudden memory
+d) Recognition that grows out of the events of the plot themselves
+ANS: d
+EXP: Chapter 16 puts recognition from the incidents first, as in *Oedipus the King*. The scar of Odysseus is the most famous case of a token, but Aristotle calls that kind the least artistic.
+
+N: 10
+U: 8
+T: Plato, Republic, diegesis and mimesis
+Q: In Book III of the *Republic* Plato divides poetry by who is speaking. Where does he place the epic of Homer?
+a) In pure *diegesis*, because the poet tells a story
+b) In pure *mimesis*, because heroes speak
+c) In a mixed class, because the poet both tells and speaks as others
+d) Outside the division, because epic is history
+ANS: c
+EXP: Plato names the choral hymn as telling, tragedy and comedy as imitation, and epic as a mixture of the two. Option a is tempting because epic is a narrative, but Homer constantly speaks in the voice of his heroes.
+
+N: 11
+U: 8
+T: Aristotle, character
+Q: Which of these is not one of the four things Aristotle asks of character in chapter 15 of the *Poetics*?
+a) It should be good
+b) It should be noble by birth
+c) It should be true to life
+d) It should be consistent
+ANS: b
+EXP: The four are good, fitting, true to life and consistent. High position is mentioned in chapter 13, where the hero is a man of great reputation, so b mixes two chapters; in chapter 15 Aristotle says that even a slave may be good in his own way.
+
+N: 12
+U: 8
+T: Aristotle, epic and tragedy
+Q: Why does Aristotle in the last chapter of the *Poetics* rank tragedy above epic?
+a) It has all that epic has, adds music and spectacle, and reaches its end in less space
+b) It is older than epic and comes directly from religious rites
+c) It is acted before the common people, and epic only before the learned
+d) It uses a single metre, and epic mixes several
+ANS: a
+EXP: Aristotle says that tragedy contains the elements of epic and something more, and that what is concentrated pleases more than what is spread out. Option c turns an objection of his opponents into his own reason, since they held that epic suits the better audience.

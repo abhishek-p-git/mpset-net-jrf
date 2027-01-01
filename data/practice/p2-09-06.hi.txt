@@ -1,0 +1,102 @@
+N: 1
+T: Woolf, androgynous mind
+Q: *A Room of One's Own* के आख़िरी अध्याय में Virginia Woolf कहती हैं कि महान मन androgynous होता है। यह बात वे किससे लेती हैं?
+EXP: Woolf, Coleridge का हवाला देती हैं और इसका मतलब यह समझती हैं कि ऐसे मन में पुरुष और स्त्री पक्ष साथ काम करते हैं, इसलिए वह "naturally creative, incandescent and undivided" होता है। Mill लुभाते हैं क्योंकि उन्होंने *The Subjection of Women* लिखी, पर androgynous शब्द Woolf को Coleridge से मिला।
+
+N: 2
+T: Feminist terms और आलोचक
+Q: Terms को आलोचकों से मिलाइए।
+[table]
+EXP: Anxiety of authorship *The Madwoman in the Attic* (1979) से है, intersectionality Crenshaw के 1989 और बाद के लेखों से, और resisting reader Fetterley की 1978 की किताब का शीर्षक-विचार है। D फ़्रेंच है, इसलिए वह Irigaray के साथ ही जाएगा। इससे a और b बचते हैं, और फिर A फ़ैसला कर देता है।
+
+N: 3
+T: Feminist किताबें, क्रम
+Q: इन किताबों को प्रकाशन के क्रम में रखिए।
+A. *Gynesis*
+B. *The Second Sex*
+C. *Women Writing in India*, खंड 1
+D. *Literary Women*
+E. *Feminist Theory: From Margin to Center*
+EXP: Beauvoir 1949, Ellen Moers 1976, bell hooks 1984, Alice Jardine 1985, Tharu और Lalita 1991। Options a, c और d तीनों की शुरुआत ठीक है, इसलिए पहले दूसरी जगह देखिए: Moers 1970 के दशक की gynocritics में हैं। फिर hooks (1984) को भारतीय संकलन से पहले आना ही है।
+
+N: 4
+T: Gilbert और Gubar, anxiety of authorship
+Q: कथन और कारण पढ़िए।
+Assertion (A): Gilbert और Gubar कहती हैं कि उन्नीसवीं सदी की लेखिका को Bloom वाली "anxiety of influence" नहीं, "anxiety of authorship" सताती थी।
+Reason (R): उसके सामने चलने के लिए पुरखिनें बहुत कम थीं, और मर्दों की बनाई औरत की छवियाँ उससे कहती थीं कि वह रच नहीं सकती।
+a) (A) सही है, पर (R) ग़लत है
+b) (A) ग़लत है, पर (R) सही है
+c) (A) और (R) दोनों सही हैं, पर (R), (A) की सही व्याख्या नहीं है
+d) (A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है
+EXP: Bloom का कवि ताक़तवर पिताओं से डरता है। लेखिका का डर उससे भी पहले का है कि शायद वह लेखक हो ही नहीं सकती, और R बताता है कि यह डर कहाँ से आता है। ध्यान दीजिए कि यहाँ options की आम जगहें बदली हुई हैं, इसलिए a पर निशान लगाने से पहले उन्हें पढ़ लीजिए।
+
+N: 5
+T: Showalter, चार models
+Q: Elaine Showalter के "Feminist Criticism in the Wilderness" में फ़र्क़ के चार models हैं। इनमें से कौन सा उनमें नहीं है?
+EXP: चौथा model cultural है, और Showalter उसे सबसे अच्छा मानती हैं, क्योंकि बाक़ी तीनों उसमें समा जाते हैं। "Economic" लुभाता है क्योंकि Marxist feminists श्रम और संपत्ति पर ज़ोर देती हैं, पर वह Michèle Barrett का क्षेत्र है, Showalter का नहीं।
+
+N: 6
+T: Bertha Mason पर Spivak और Gilbert-Gubar
+Q: Gilbert और Gubar *Jane Eyre* की Bertha Mason को Jane की काली परछाईं के रूप में पढ़ती हैं। Gayatri Spivak उसे कैसे पढ़ती हैं?
+a) Charlotte Brontë की अपनी बहन की तस्वीर के रूप में
+b) उपनिवेश की औरत के रूप में, जिसकी बलि दी जाती है ताकि अंग्रेज़ नायिका एक व्यक्ति बन सके
+c) इस बात के प्रमाण के रूप में कि Brontë साम्राज्य के ख़िलाफ़ थीं
+d) सिर्फ़ Lacan वाले अर्थ में unconscious के प्रतीक के रूप में
+EXP: "Three Women's Texts and a Critique of Imperialism" (1985) में Spivak पश्चिमी feminism को इसलिए दोष देती हैं कि वह Jane के ऊपर उठने की तारीफ़ करता है और उसकी क़ीमत भूल जाता है। Option c उनकी बात को उलट देता है: उन्हें तो उपन्यास में साम्राज्यवाद के मूल्य काम करते दिखते हैं।
+
+N: 7
+T: bell hooks
+Q: दोनों कथन पढ़िए।
+Statement I: bell hooks ने *Ain't I a Woman* शीर्षक Sojourner Truth से जोड़े जाने वाले एक भाषण से लिया।
+Statement II: bell hooks के अनुसार feminism का लक्ष्य अपने ही वर्ग के मर्दों की बराबरी है।
+a) Statement I सही है, पर Statement II ग़लत है
+b) Statement I ग़लत है, पर Statement II सही है
+c) Statement I और Statement II दोनों सही हैं
+d) Statement I और Statement II दोनों ग़लत हैं
+EXP: यह किताब (1981) उस पूर्व-दासी की याद दिलाती है जिसने 1851 की एक सभा में पूछा था कि क्या वह औरत नहीं है। II वाला लक्ष्य hooks को मंज़ूर नहीं। वे पूछती हैं कि औरतें किन मर्दों के बराबर होना चाहती हैं, क्योंकि ग़रीब और Black मर्द भी आज़ाद नहीं हैं, और feminism को sexist उत्पीड़न ख़त्म करने का आंदोलन कहती हैं।
+
+N: 8
+T: भारतीय feminism, रचनाएँ
+Q: रचनाओं को उनके लेखकों या संपादकों से मिलाइए।
+| A. *Stri Purush Tulana* | I. Kumkum Sangari और Sudesh Vaid |
+| B. *The High-Caste Hindu Woman* | II. Tarabai Shinde |
+| C. *Women Writing in India* | III. Pandita Ramabai |
+| D. *Recasting Women* | IV. Susie Tharu और K. Lalita |
+EXP: Tarabai Shinde ने 1882 में मराठी में लिखा, Ramabai ने 1887 में अंग्रेज़ी में। संपादकों के दो जोड़े आसानी से आपस में बदल जाते हैं: औरतों के लेखन का बड़ा संकलन (1991-93) Tharu और Lalita का है, और औपनिवेशिक इतिहास पर निबंध (1989) Sangari और Vaid के।
+
+N: 9
+T: Mohanty, Under Western Eyes
+Q: कौन से कथन Mohanty के "Under Western Eyes" से मेल खाते हैं?
+A. पश्चिमी feminist लेखन अक्सर बहुत सी अलग-अलग औरतों को एक "Third World woman" बना देता है।
+B. इस औरत को अनपढ़, ग़रीब, परंपरा से बँधी और पीड़ित दिखाया जाता है।
+C. इसके सामने पश्चिमी औरतें आधुनिक और अपनी ज़िंदगी की मालिक दिखती हैं।
+D. किसी भी अध्ययन से पहले ही दुनिया भर की औरतें एक समूह हैं जिनके हित एक हैं।
+E. Feminist अध्ययन में स्थानीय इतिहास और संदर्भ का ज़्यादा काम नहीं।
+a) केवल A, B और D
+b) केवल A, B और C
+c) केवल B, C और E
+d) केवल C, D और E
+EXP: D ठीक वही मान्यता है जिस पर Mohanty हमला करती हैं: "women" एक बना-बनाया समूह। E उनकी पद्धति का उलटा है, जो ध्यान से स्थानीय अध्ययन करने को कहती है। C आसानी से छूट जाता है, पर वह उनके तर्क का आधा हिस्सा है, क्योंकि पीड़ित की तस्वीर उसे बनाने वाले की ही तारीफ़ करती है।
+
+N: 10
+T: Cixous, The Laugh of the Medusa
+Q: Hélène Cixous का "The Laugh of the Medusa" एक ऐसी आकृति को नया और ख़ुशी भरा अर्थ देता है जिसे एक पहले के विचारक ने castration के डर की छवि माना था। वह विचारक कौन था?
+EXP: Freud ने "Medusa's Head" नाम का एक छोटा लेख लिखा था। Cixous जवाब देती हैं कि Medusa को बस सीधे देखने की देर है, वह सुंदर है और हँस रही है। Lacan लुभाते हैं, क्योंकि निबंध उनसे भी झगड़ता है, पर साँपों के बालों वाले सिर की यह व्याख्या Freud की है।
+
+N: 11
+T: Moi, Sexual/Textual Politics
+Q: *Sexual/Textual Politics* में Toril Moi को Showalter जैसी Anglo-American आलोचकों पर क्या आपत्ति है?
+a) वे रचना को लेखिका के अनुभव की साफ़ खिड़की मान लेती हैं
+b) वे French theory बहुत ज़्यादा जानती हैं
+c) वे लेखिकाओं पर कोई ध्यान नहीं देतीं
+d) वे कोई political पक्ष लेने से इनकार करती हैं
+EXP: Moi (1985) कहती हैं कि Showalter की असली स्त्री-अनुभव की खोज के पीछे एकजुट author वाला पुराना humanist विश्वास है। उन्हें फ़्रेंच नज़रिया, सबसे बढ़कर Kristeva का, बेहतर लगता है कि भाषा ही self को बनाती है। Option c सही नहीं हो सकता, क्योंकि Showalter ने पूरा जीवन लेखिकाओं को दिया।
+
+N: 12
+T: Showalter, feminine phase
+Q: ब्रिटेन में औरतों के लेखन के जिस दौर को Showalter Feminine phase कहती हैं, उस पर कौन सा तथ्य सबसे ठीक बैठता है?
+a) Dorothy Richardson *Pilgrimage* को एक औरत की चेतना की धारा के रूप में लिखती हैं
+b) Suffragette लेखिकाएँ अपने उपन्यासों में नैतिकता के दोहरे मापदंड पर हमला करती हैं
+c) Mary Ann Evans, George Eliot नाम से *Adam Bede* छपवाती हैं
+d) Kate Millett, D. H. Lawrence के दृश्यों का विश्लेषण करती हैं
+EXP: Feminine phase (1840-1880) मर्दों के मानदंड अपना लेता है, और मर्दाना नाम से लिखना उसकी सबसे साफ़ निशानी है; *Adam Bede* 1859 की है। Option a 1920 के बाद वाले, या उससे ज़रा पहले के, Female phase का है, b Feminist phase का, और d feminist critique है, कोई phase नहीं।

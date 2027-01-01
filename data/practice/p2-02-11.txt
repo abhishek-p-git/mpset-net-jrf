@@ -1,0 +1,170 @@
+# id: pr-p2-02-11
+# title: Practice: War poets, Yeats, Eliot and Pound
+# paper: 2
+# lesson: p2-02-11
+
+N: 1
+U: 2
+T: Poems of 1914-18
+Q: Match the poem with what it describes.
+| A. "Break of Day in the Trenches" | I. A talk with a dead enemy in a tunnel |
+| B. "The Soldier" | II. A blackbird's song at a railway station |
+| C. "Strange Meeting" | III. A rat that visits both armies |
+| D. "Adlestrop" | IV. An English grave in a foreign field |
+a) A-III, B-I, C-IV, D-II
+b) A-I, B-IV, C-III, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: c
+EXP: The rat belongs to Rosenberg's poem, which leaves a and c. Brooke's "corner of a foreign field" is a grave, so B-IV and c. Option a tempts because both other poems are about dead soldiers, but the meeting in the tunnel is Owen's, and Brooke's poem has no second person in it.
+
+N: 2
+U: 2
+T: Yeats, volumes in order
+Q: Arrange these volumes by W. B. Yeats in the order of publication.
+A. *The Tower*
+B. *Responsibilities*
+C. *The Wind Among the Reeds*
+D. *Michael Robartes and the Dancer*
+E. *The Winding Stair and Other Poems*
+a) C, B, D, A, E
+b) C, D, B, A, E
+c) B, C, D, E, A
+d) C, B, A, D, E
+ANS: a
+EXP: The years are 1899, 1914, 1921, 1928 and 1933. Think of one poem from each: Aengus, "September 1913", "The Second Coming", "Sailing to Byzantium", "Byzantium". Option d puts *The Tower* before the book that holds "Easter 1916" and "The Second Coming", the poems of the years just after the Rising and the War.
+
+N: 3
+U: 2
+T: Eliot, places of the Four Quartets
+Q: Match each of T. S. Eliot's *Four Quartets* with the place that gives it its name.
+| A. *Burnt Norton* | I. Rocks off the coast of Massachusetts |
+| B. *East Coker* | II. A seventeenth-century religious community in Huntingdonshire |
+| C. *The Dry Salvages* | III. The Somerset village of Eliot's ancestors |
+| D. *Little Gidding* | IV. A country house in Gloucestershire |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-II, D-I
+c) A-II, B-III, C-I, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: The only American place is the group of rocks, so C-I, which removes b. *East Coker* is the village from which an Eliot left for America in the seventeenth century, and it holds the poet's ashes: B-III, which removes a. *Little Gidding* is the community, so d and not c.
+
+N: 4
+U: 2
+T: Eliot, What the Thunder Said
+Q: In "What the Thunder Said" T. S. Eliot takes three words from the *Brihadaranyaka Upanishad*. What does the second of them, "Dayadhvam", ask of us?
+a) To give
+b) To control ourselves
+c) To feel with others
+d) To be at peace
+ANS: c
+EXP: The three are Datta (give), Dayadhvam (sympathise, from *daya*) and Damyata (control). After "Dayadhvam" the poem speaks of each of us locked in a prison of self, which shows why sympathy is needed. Peace is the tempting option because the poem ends with "Shantih", but that is not one of the thunder's three words.
+
+N: 5
+U: 2
+T: Yeats, The Oxford Book of Modern Verse
+Q: Read the two statements.
+Assertion (A): W. B. Yeats left the war poems of Wilfred Owen out of *The Oxford Book of Modern Verse* (1936).
+Reason (R): Yeats held that passive suffering is not a theme for poetry.
+a) Both A and R are true, but R does not explain A
+b) Both A and R are true, and R explains A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: b
+EXP: Yeats gives exactly this reason in his Introduction, where he defends leaving out the poems of the War. So R answers the question "why?" and explains A. Do not confuse this book with Michael Roberts's Faber anthology of the same year, which begins with Hopkins.
+
+N: 6
+U: 2
+T: Imagism
+Q: Which statements about Imagism are correct?
+A. It asked for direct treatment of the thing.
+B. Amy Lowell edited the volumes called *Some Imagist Poets*.
+C. Its first anthology was *Des Imagistes* (1914).
+D. It asked poets to return to the strict beat of the iambic line.
+E. Edward Marsh was its editor and patron.
+a) A, B and C only
+b) A, B and E only
+c) B, C and D only
+d) A, C and E only
+ANS: a
+EXP: D is the opposite of the third rule, which wanted the rhythm of the musical phrase and not of a metronome. E belongs to the Georgians, whose anthologies began in 1912, the same year as Imagism; that is why it looks possible. Once D and E are out, only a is left.
+
+N: 7
+U: 2
+T: Yeats, The Second Coming
+Q: Chinua Achebe's *Things Fall Apart* and Joan Didion's *Slouching Towards Bethlehem* both take their titles from one poem by W. B. Yeats. Which one?
+a) "Sailing to Byzantium"
+b) "The Second Coming"
+c) "Easter 1916"
+d) "A Prayer for My Daughter"
+ANS: b
+EXP: "Things fall apart; the centre cannot hold" is near the beginning, and the rough beast slouches towards Bethlehem in the last line. "Sailing to Byzantium" also gave a title to a famous novel, Cormac McCarthy's *No Country for Old Men*, and that makes a tempting.
+
+N: 8
+U: 2
+T: Eliot, poems in order
+Q: Arrange these poems by T. S. Eliot in the order of their first publication.
+A. *Ash-Wednesday*
+B. *The Hollow Men*
+C. "Gerontion"
+D. *The Waste Land*
+E. "Journey of the Magi"
+a) D, C, B, E, A
+b) C, D, E, B, A
+c) C, B, D, A, E
+d) C, D, B, E, A
+ANS: d
+EXP: The years are 1920, 1922, 1925, 1927 and 1930. Use his baptism of 1927 as the dividing line: the Christian poems E and A come after it, and the three desert poems before it. "Gerontion" was once meant to open *The Waste Land*, so it is the earliest, which removes a.
+
+N: 9
+U: 2
+T: Eliot, The Waste Land, epigraph
+Q: In the epigraph to *The Waste Land*, taken from Petronius, a figure hanging in a jar is asked what she wants and answers that she wants to die. Who is she?
+a) Philomela
+b) The Sibyl of Cumae
+c) Madame Sosostris
+d) Cassandra
+ANS: b
+EXP: The Sibyl was given very many years of life but forgot to ask for youth, so she shrinks and cannot die. She is a picture of the living death in the poem. Madame Sosostris tempts because she too tells the future, but she is the modern, comic version of a prophetess and appears in Part I.
+
+N: 10
+U: 2
+T: Anthologies and editors
+Q: Match the anthology with its editor.
+| A. *Georgian Poetry* | I. Edward Marsh |
+| B. *Des Imagistes* | II. Edith Sitwell |
+| C. *Wheels* | III. Ezra Pound |
+| D. *The Faber Book of Modern Verse* | IV. Michael Roberts |
+a) A-I, B-III, C-II, D-IV
+b) A-IV, B-III, C-II, D-I
+c) A-I, B-II, C-III, D-IV
+d) A-II, B-III, C-I, D-IV
+ANS: a
+EXP: The Imagist book was Pound's, which removes c. *Georgian Poetry* was Marsh's, which leaves a alone. *Wheels* (1916-21) was the Sitwells' answer to Marsh, so putting Edith Sitwell on the Georgian side, as d does, turns the quarrel round.
+
+N: 11
+U: 2
+T: Yeats, Leda and the Swan
+Q: In "Leda and the Swan" the moment of violence "engenders there / The broken wall, the burning roof and tower". To what do these images refer?
+a) The Irish Civil War
+b) The fall of Byzantium
+c) The fall of Troy
+d) The burning of Lady Gregory's house
+ANS: c
+EXP: Leda gives birth to Helen, for whom Troy is besieged and burnt, and the next words are "And Agamemnon dead". So one act sets a whole age going, which is the theory of *A Vision*. The Civil War is tempting because *The Tower* has a sequence on it, but that is "Meditations in Time of Civil War".
+
+N: 12
+U: 2
+T: Eliot, Prufrock
+Q: Which statements about "The Love Song of J. Alfred Prufrock" are correct?
+A. Its epigraph comes from Dante's *Inferno*.
+B. It is dedicated to Ezra Pound as "il miglior fabbro".
+C. It was first printed in the Chicago magazine *Poetry* in 1915.
+D. Its speaker claims to be a second Hamlet.
+E. It ends with mermaids and drowning.
+a) A, B and C only
+b) B, D and E only
+c) A, D and E only
+d) A, C and E only
+ANS: d
+EXP: B is a fact about *The Waste Land*. In D the words are turned round: Prufrock says "I am not Prince Hamlet" and sees himself as an attendant lord. Without B and D only option d is possible.

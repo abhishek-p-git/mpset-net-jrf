@@ -1,0 +1,160 @@
+# id: pr-p2-04-03
+# title: Practice: The age of Johnson: periodicals to Wollstonecraft
+# paper: 2
+# lesson: p2-04-03
+
+N: 1
+U: 4
+T: The Spectator Club
+Q: Match the members of the Spectator Club with the part of English life they stand for.
+|! List I | List II |
+| A. Sir Andrew Freeport | I. The army |
+| B. Captain Sentry | II. The world of fashion |
+| C. Will Honeycomb | III. The country gentry |
+| D. Sir Roger de Coverley | IV. Trade and the City |
+a) A-III, B-I, C-II, D-IV
+b) A-IV, B-II, C-I, D-III
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: The names help: a sentry is a soldier, and "Freeport" speaks of free trade. Will Honeycomb is the old beau, and Sir Roger is the Worcestershire squire. Option a is the trap, because both men are called "Sir"; it gives the merchant the land and the squire the shop.
+
+N: 2
+U: 4
+T: Addison, The Vision of Mirza
+Q: In Addison's "The Vision of Mirza", what does the long bridge with its broken arches stand for?
+a) The trade between England and the East
+b) Human life
+c) The passage from ancient to modern learning
+d) The British constitution
+ANS: b
+EXP: The bridge has about seventy whole arches, the seventy years that the Bible gives to man, and people drop through hidden trap-doors into the tide of eternity. The Eastern dress of the piece makes option a look possible, but the East is only the frame of the allegory.
+
+N: 3
+U: 4
+T: Swift, A Tale of a Tub
+Q: In Swift's *A Tale of a Tub*, Peter, Martin and Jack twist the words of their father's will so that they may add ornaments to their coats. What does the will stand for?
+a) The Bible
+b) The Act of Settlement of 1701
+c) The Thirty-Nine Articles
+d) The poetry of the ancients
+ANS: a
+EXP: The father's will is the Bible, and the coats are the plain Christian faith, which the Churches have decorated or torn. The Articles belong to one Church only, while the will is left to all three brothers.
+
+N: 4
+U: 4
+T: Defoe, The Shortest Way with the Dissenters
+Q: Assertion (A): Defoe was made to stand in the pillory for *The Shortest Way with the Dissenters*.
+Reason (R): The pamphlet openly demanded that Dissenters should be given every office in Church and State.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: c
+EXP: Defoe stood in the pillory in 1703. But the pamphlet says the opposite of R: it speaks in the voice of a High Church extremist who wants Dissenters destroyed, and the trouble came when people saw that it was a hoax. R describes what Defoe may have wished, not what the text says.
+
+N: 5
+U: 4
+T: The debate on France, order
+Q: Arrange these works in the order in which they first appeared.
+A. Godwin, *An Enquiry Concerning Political Justice*
+B. Paine, *Rights of Man*, Part I
+C. Wollstonecraft, *A Vindication of the Rights of Men*
+D. Burke, *Reflections on the Revolution in France*
+E. Wollstonecraft, *A Vindication of the Rights of Woman*
+a) D, B, C, E, A
+b) C, D, B, E, A
+c) D, C, E, B, A
+d) D, C, B, E, A
+ANS: d
+EXP: Burke comes first in November 1790 and Wollstonecraft answers within weeks. Paine's first part is of 1791, her second *Vindication* of 1792, and Godwin's book of 1793. Option a tempts those who think of Paine as the first to reply.
+
+N: 6
+U: 4
+T: Goldsmith, The Citizen of the World
+Q: Which statements about Goldsmith's *The Citizen of the World* are correct?
+A. Its letters were first printed in a newspaper.
+B. The chief letter-writer is Lien Chi Altangi.
+C. It records Goldsmith's own journey through China.
+D. Beau Tibbs, a poor man who boasts of his noble friends, appears in it.
+a) A, B and D only
+b) A, B and C only
+c) B, C and D only
+d) A, C and D only
+ANS: a
+EXP: The letters ran in *The Public Ledger* in 1760-61 before the book of 1762. Goldsmith never saw China; the Chinese visitor is a mask that lets him look at London with a stranger's eye. Drop C and only one option is left.
+
+N: 7
+U: 4
+T: Johnson and Boswell, order
+Q: Arrange these books in the order of publication.
+A. Boswell, *The Journal of a Tour to the Hebrides*
+B. Johnson, *A Journey to the Western Islands of Scotland*
+C. Mrs Piozzi, *Anecdotes of the Late Samuel Johnson*
+D. Boswell, *The Life of Samuel Johnson*
+a) A, B, C, D
+b) B, A, C, D
+c) B, C, D, A
+d) B, D, A, C
+ANS: b
+EXP: The two men travelled together in 1773, but Johnson printed his account in 1775 and Boswell waited until Johnson was dead, 1785. Mrs Piozzi followed in 1786 and the *Life* came in 1791. Option a forgets that Boswell would not publish Johnson's talk in his lifetime.
+
+N: 8
+U: 4
+T: Chesterfield on the Dictionary
+Q: In which periodical did Lord Chesterfield praise Johnson's *Dictionary* shortly before it came out?
+a) *The Adventurer*
+b) *The Connoisseur*
+c) *The Rambler*
+d) *The World*
+ANS: d
+EXP: Two papers by Chesterfield in *The World*, at the end of 1754, drew Johnson's famous letter of February 1755. *The Adventurer* and *The Rambler* are papers that Johnson himself wrote for, so they cannot be the place of Chesterfield's compliment.
+
+N: 9
+U: 4
+T: Gibbon
+Q: Which statement about Edward Gibbon is NOT true?
+a) He traced the idea of his history to a visit to the ruins of Rome
+b) The first volume of his history came out in the same year as Adam Smith's *The Wealth of Nations*
+c) His chapters on the growth of Christianity were attacked by churchmen
+d) He was one of the nine founding members of Johnson's Literary Club
+ANS: d
+EXP: Gibbon joined the Club only in 1774, ten years after it was founded. The Roman evening of October 1764, the year 1776 and the scandal over chapters 15 and 16 are all facts. The trap is that he did belong to the Club, but not from the start.
+
+N: 10
+U: 4
+T: Hume, Treatise of Human Nature
+Q: "Reason is, and ought only to be the slave of the passions." In which work does this sentence occur?
+a) *A Treatise of Human Nature*
+b) *An Enquiry Concerning Political Justice*
+c) *The Age of Reason*
+d) *An Essay Concerning Human Understanding*
+ANS: a
+EXP: Hume's point is that reason can find the way to a goal but cannot choose the goal; only feeling does that. Godwin and Paine, the authors of b and c, trust reason to rule, so they are the last to say this. Locke's *Essay* (d) is about the sources of knowledge.
+
+N: 11
+U: 4
+T: Eighteenth-century prose, famous lines
+Q: Match the sentences with their writers.
+|! List I | List II |
+| A. "Proper words in proper places, make the true definition of a style." | I. Mary Wollstonecraft |
+| B. "He pities the plumage, but forgets the dying bird." | II. Adam Smith |
+| C. "I do not wish them to have power over men; but over themselves." | III. Jonathan Swift |
+| D. "It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner." | IV. Thomas Paine |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: b
+EXP: Start with "them" and "men" in C: only Wollstonecraft speaks of women and power. The butcher and baker show self-interest at work, which is Smith. In Paine's picture the plumage is the glitter of the French court and the dying bird is the suffering people. Option a gives Paine the calm rule of style, but it is Swift's advice to a young clergyman.
+
+N: 12
+U: 4
+T: Haywood, The Female Spectator
+Q: Who wrote *The Female Spectator* (1744-46)?
+a) Mary Wollstonecraft
+b) Charlotte Lennox
+c) Eliza Haywood
+d) Hannah More
+ANS: c
+EXP: Haywood, known before as a writer of hot romances, borrowed Addison's title for a monthly paper addressed to women. Wollstonecraft and More belong to the end of the century, which the dates rule out. Lennox is best known for the novel *The Female Quixote* (1752), and the word "Female" in that title is the trap.

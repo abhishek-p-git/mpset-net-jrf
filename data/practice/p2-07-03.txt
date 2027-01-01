@@ -1,0 +1,156 @@
+# id: pr-p2-07-03
+# title: Practice: Ideology, hegemony and capital
+# paper: 2
+# lesson: p2-07-03
+
+N: 1
+U: 7
+T: Gramsci, war of position
+Q: A movement that cannot take power by a direct attack decides to work for many years through schools, newspapers, clubs and trade unions. Which of Gramsci's terms describes this strategy?
+a) War of manoeuvre
+b) Passive revolution
+c) War of position
+d) Historic bloc
+ANS: c
+EXP: A war of position is the slow struggle for consent inside civil society, as in trench warfare. The war of manoeuvre is the direct attack on the state, and it is the tempting option only because the two always come as a pair. A passive revolution is change made from above.
+
+N: 2
+U: 7
+T: Althusser, state apparatuses
+Q: Which of these does Althusser place in the Repressive State Apparatus and not mainly among the Ideological State Apparatuses?
+A. The prisons
+B. The family
+C. The army
+D. The school
+E. The press
+a) A and C only
+b) A and D only
+c) B, D and E only
+d) A, C and E only
+ANS: a
+EXP: The repressive apparatus works mainly by force: government, army, police, courts and prisons. Family, school and press work mainly by ideology. The school may look like a place of force because it punishes, but for Althusser it is the leading ideological apparatus of modern society.
+
+N: 3
+U: 7
+T: Ideology and culture, works in order
+Q: Arrange these works in the order of their first publication.
+A. *Hegemony and Socialist Strategy*
+B. *One-Dimensional Man*
+C. *Distinction*
+D. *Dialectic of Enlightenment*
+E. *The Structural Transformation of the Public Sphere*
+a) D, B, E, C, A
+b) E, D, B, A, C
+c) D, E, B, A, C
+d) D, E, B, C, A
+ANS: d
+EXP: 1944, 1962, 1964, 1979, 1985. *Dialectic of Enlightenment* is from the war years and the post-Marxist book comes last, which leaves a and d. Habermas (1962) is two years before Marcuse (1964).
+
+N: 4
+U: 7
+T: Marcuse, repressive desublimation
+Q: Marcuse says that modern society may loosen the rules on sex and pleasure and yet hold people more firmly, because the energy that might have become protest is released harmlessly and sells goods. What does he call this?
+a) Surplus repression
+b) Repressive desublimation
+c) The performance principle
+d) Symbolic violence
+ANS: b
+EXP: In *One-Dimensional Man* Marcuse uses "repressive desublimation" for a freedom that serves control. Surplus repression and the performance principle are also his, but they belong to *Eros and Civilization* and mean extra restraint, the opposite movement. Symbolic violence is Bourdieu's.
+
+N: 5
+U: 7
+T: Adorno, popular music
+Q: Read the assertion and the reason.
+Assertion (A): For Adorno, the small differences between one hit song and the next do not show real variety.
+Reason (R): In his account, the basic frame of popular songs is standardised, and the differences only hide this sameness.
+a) Both A and R are true, but R is not the correct explanation of A
+b) A is true, but R is false
+c) Both A and R are true, and R is the correct explanation of A
+d) A is false, but R is true
+ANS: c
+EXP: This is the argument of "On Popular Music": standardisation is covered by "pseudo-individualisation". Put "because" between the sentences and they join, since the differences are not real variety for the very reason that they sit on one frame.
+
+N: 6
+U: 7
+T: Benjamin, cult value and exhibition value
+Q: A statue of a god is kept in the dark inner room of a temple, where only the priest may see it. In Benjamin's terms, such an object has
+a) high exhibition value and low cult value.
+b) no aura, because it cannot be seen.
+c) the status of a mechanical reproduction.
+d) high cult value and low exhibition value.
+ANS: d
+EXP: For cult value it matters that the object exists, not that people look at it. Exhibition value grows when works are shown and copied. Option b turns the idea round: distance and ritual are just what give the object its aura.
+
+N: 7
+U: 7
+T: Frankfurt School, terms and thinkers
+Q: Match the idea with the thinker.
+| A. Idols of consumption | I. Jürgen Habermas |
+| B. Communicative reason | II. Max Horkheimer |
+| C. Traditional theory and critical theory | III. Walter Benjamin |
+| D. The angel of history | IV. Leo Lowenthal |
+a) A-IV, B-I, C-II, D-III
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: a
+EXP: Lowenthal compared magazine biographies and saw idols of production give way to idols of consumption. Horkheimer's essay of 1937 sets traditional and critical theory side by side. Habermas is the tempting match for it, but his own terms are the public sphere and communicative action.
+
+N: 8
+U: 7
+T: Bourdieu, states of cultural capital
+Q: A university degree that an employer accepts as proof of competence is, in Bourdieu's scheme, an example of
+a) social capital.
+b) embodied cultural capital.
+c) objectified cultural capital.
+d) institutionalised cultural capital.
+ANS: d
+EXP: Certificates are cultural capital that an institution guarantees. The knowledge in the graduate's head and manner is the embodied state, and the books on the shelf are the objectified state. Social capital is a matter of connections.
+
+N: 9
+U: 7
+T: Fraser, criticism of Habermas
+Q: Who criticised Habermas's account of the bourgeois public sphere for passing over women and workers, and proposed the term "subaltern counterpublics"?
+a) Gayatri Chakravorty Spivak
+b) Nancy Fraser
+c) Chantal Mouffe
+d) Angela McRobbie
+ANS: b
+EXP: The term is in Fraser's essay "Rethinking the Public Sphere" (1990). The word "subaltern" pulls many readers to Spivak, and Fraser did take it from her, but the criticism of Habermas and the compound term are Fraser's.
+
+N: 10
+U: 7
+T: Althusser, ideology
+Q: Which two statements agree with Althusser's essay "Ideology and Ideological State Apparatuses"?
+A. Ideology is only a set of false ideas that disappears when people are told the truth.
+B. Ideology has a material existence in practices and rituals.
+C. Individuals first exist as free subjects and choose an ideology later.
+D. The school has taken over the place that the Church once held as the leading ideological apparatus.
+a) A and B only
+b) A and C only
+c) B and D only
+d) C and D only
+ANS: c
+EXP: For Althusser ideology lives in acts such as kneeling or saluting, and the school now leads the other apparatuses. A is the older picture of ideology as a mistake, which he leaves behind. C reverses him: ideology makes the individual into a subject.
+
+N: 11
+U: 7
+T: Laclau and Mouffe, post-Marxism
+Q: Which older belief do Laclau and Mouffe give up in *Hegemony and Socialist Strategy*?
+a) That the working class has a privileged, fixed role in history
+b) That political groups can join their demands
+c) That hegemony is a useful concept
+d) That democracy is worth extending
+ANS: a
+EXP: They reject the idea that economic position gives one class a mission. They keep hegemony, widen it, and argue for a radical democracy built by articulation, so the other three are things they defend.
+
+N: 12
+U: 7
+T: Adorno and Benjamin, works
+Q: Which of these works is NOT by Theodor W. Adorno, alone or with others?
+a) *Minima Moralia*
+b) *Negative Dialectics*
+c) *The Arcades Project*
+d) *Aesthetic Theory*
+ANS: c
+EXP: *The Arcades Project* is Benjamin's huge unfinished study of nineteenth-century Paris. Adorno and Benjamin were friends and wrote letters about it, which is the trap. The other three are Adorno's, and *Aesthetic Theory* came out after his death.

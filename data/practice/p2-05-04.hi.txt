@@ -1,0 +1,95 @@
+N: 1
+T: भाषाविज्ञानी और उनकी रचनाएँ
+Q: भाषाविज्ञानियों को उनकी रचनाओं से मिलाइए।
+[table]
+EXP: Bloomfield की *Language* (1933) सबसे पक्की जोड़ी है, और नाम में "case" होने से Fillmore (1968) पहचान में आ जाते हैं। इससे b और c हट जाते हैं। a और d में फ़र्क Bloomfield और Harris का है: *Methods* (1951) Chomsky के अध्यापक Harris की है, और Fries (1952) ने telephone की recorded बातचीत से अंग्रेज़ी पर लिखा।
+
+N: 2
+T: Form और function
+Q: "The girl in the red coat waved" में *in the red coat* क्या है?
+a) एक adverb phrase जो verb को modify करता है
+b) एक prepositional phrase जो noun को modify करता है
+c) एक noun phrase जो object है
+d) एक relative clause जो noun को modify करती है
+EXP: Head preposition *in* है, इसलिए form में यह prepositional phrase है, और यह बताता है कि कौन सी *girl*। विकल्प d काम में इसके पास है, पर clause को अपनी verb चाहिए, जैसे *who wore the red coat* में।
+
+N: 3
+T: Easy to please, eager to please
+Q: Assertion (A): Immediate Constituent analysis "John is easy to please" और "John is eager to please" को एक ही तरह से काटती है।
+Reason (R): पहले वाक्य में John को खुश किया जाता है, और दूसरे में John खुश करता है।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: दोनों कथन सही हैं। पर cuts एक जैसे इसलिए हैं कि *surface* रूप एक जैसे हैं; R वाला फ़र्क IC analysis से छिपा रहता है और यह समझाता है कि वह तरीका कहाँ चूकता है, यह नहीं कि cuts मिलते क्यों हैं। दोनों को "क्योंकि" से जोड़िए, बात टूटती हुई सुनाई देगी।
+
+N: 4
+T: Chomsky की बाद की किताबें
+Q: Noam Chomsky की इन किताबों को छपने के क्रम में लगाइए।
+[list]
+EXP: साल हैं 1966, 1975, 1981 और 1995। *Cartesian Linguistics* *Aspects* के ठीक बाद पुरखे ढूँढती है, और government and binding 1980 के दशक की theory है। सब विकल्प A पर खत्म होते हैं, इसलिए minimalist वाली किताब से कोई मदद नहीं मिलती; फ़ैसला B और D की जगह से होता है।
+
+N: 5
+T: Case grammar
+Q: "The stone broke the window." "The window broke." Fillmore की case grammar के अनुसार दोनों वाक्यों में क्या एक जैसा रहता है?
+a) ऊपर दिखने वाला subject
+b) agentive case
+c) *the window* की भूमिका
+d) instrumental case
+EXP: दोनों में असर खिड़की पर ही हुआ है, एक बार वह object है और एक बार subject, और भूमिका का इस तरह टिके रहना ही case grammar की बात है। ऊपर का subject *stone* से बदलकर *window* हो गया। Agent का नाम किसी में नहीं है, और औज़ार यानी पत्थर सिर्फ़ पहले वाक्य में है।
+
+N: 6
+T: Lexical और structural ambiguity
+Q: किस वाक्य में ambiguity structural नहीं, lexical है?
+EXP: *Pen* एक शब्द है जिसके दो अर्थ हैं, जानवरों का बाड़ा और लिखने की कलम, इसलिए शक शब्द में ही है। बाकी वाक्यों में शब्द साफ़ हैं और समूह दो तरह से बनता है: *[more intelligent] teachers* या *more [intelligent teachers]*; वह आदमी जिसके पास telescope है या telescope से देखना; जहाज़ उड़ाना या उड़ते हुए जहाज़।
+
+N: 7
+T: Universal Grammar, parameters
+Q: कौन से कथन Chomsky की principles and parameters वाली theory से मेल खाते हैं?
+A. Principles सब इंसानी भाषाओं में साझे हैं।
+B. बच्चा हर parameter उस भाषा से तय करता है जो वह सुनता है।
+C. कोई भाषा subject pronoun छोड़ सकती है या नहीं, इसे एक parameter माना जाता है।
+D. Parameters बच्चे को माता-पिता गलतियाँ सुधारकर सिखाते हैं।
+a) केवल A और B
+b) केवल A, B और C
+c) केवल B, C और D
+d) केवल A, C और D
+EXP: Principles तय हिस्सा हैं और parameters वे switch हैं जो बच्चे की सुनी हुई बातों से लगते हैं; अंग्रेज़ी को बोला हुआ subject चाहिए, Italian को नहीं। D सिखाने और सुधारने की बात लाता है, जिसकी इस theory के अनुसार बच्चे को ज़रूरत नहीं। D गलत है तो c और d गए, और a और b में फ़ैसला C से होता है।
+
+N: 8
+T: Function words गिनना
+Q: "The workers have quickly built a wall across the field" में कितने function words हैं?
+a) पाँच
+b) तीन
+c) चार
+d) छह
+EXP: ये हैं *the, have, a, across, the*: determiners, एक auxiliary और एक preposition। Content words हैं *workers, quickly, built, wall, field*। आम तौर पर auxiliary *have* छूट जाती है, जो verb जैसी दिखती है पर यहाँ सिर्फ़ perfect बनाती है।
+
+N: 9
+T: Adequacy के दर्जे
+Q: Chomsky के अनुसार कोई grammar explanatory adequacy तक तब पहुँचती है जब वह
+a) इकट्ठे किए गए corpus के हर वाक्य को सही-सही दर्ज कर ले
+b) ऐसे नियम दे जो विदेशी सीखने वाले को गलतियों से बचाएँ
+c) यह दिखाए कि बच्चा अपने पास मौजूद सबूत से grammar कैसे जान लेता है
+d) समाज की अलग-अलग स्थितियों में भाषा के इस्तेमाल का वर्णन करे
+EXP: Data को ढक लेना (a) observational adequacy है, और मातृभाषा बोलने वाले की जानकारी से मेल खाना descriptive adequacy। सबसे ऊँचा दर्जा यह समझाता है कि वह जानकारी मिलती कैसे है, और यहीं से Universal Grammar आती है। विकल्प d Chomsky से ज़्यादा Hymes के पास है।
+
+N: 10
+T: वाक्य के प्रकार
+Q: वाक्यों को उनके प्रकार से मिलाइए।
+[table]
+EXP: Finite verbs गिनिए और जोड़ने वाला शब्द देखिए। A में *and* से जुड़ी दो main clauses हैं, B में एक main clause और एक *when* clause, और D में दोनों बातें। C लंबा दिखता है पर simple है: *after the rain* में कोई verb नहीं है, इसलिए वह phrase है, clause नहीं।
+
+N: 11
+T: Minimalism
+Q: कौन सी जोड़ी *Aspects of the Theory of Syntax* की है, पर Minimalist Program में छोड़ दी गई?
+a) Competence और performance
+b) Merge और Move
+c) Deep structure और surface structure
+d) Theme और rheme
+EXP: Minimalist Program सिर्फ़ वे दो स्तर रखता है जहाँ भाषा ध्वनि और अर्थ से मिलती है, इसलिए अलग स्तर के रूप में deep और surface structure हट जाते हैं। Merge और Move उसी की अपनी क्रियाएँ हैं, और theme और rheme Prague School और Halliday के शब्द हैं। Competence और performance भी 1965 से हैं, इसलिए a लुभाता है, पर वह फ़र्क कभी छोड़ा नहीं गया।
+
+N: 12
+T: Usage, dangling participle
+Q: किस वाक्य में dangling participle है?
+EXP: Participle अपने करने वाले को main clause के subject में ढूँढता है, और घंटी पढ़ नहीं सकती। a और d में subject *she* और *Ravi* सही करने वाले हैं। c में participle सीधे अपने noun के बाद आता है और relative clause की तरह काम करता है, *who is standing*।

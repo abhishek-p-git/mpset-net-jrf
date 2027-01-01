@@ -1,0 +1,154 @@
+# id: pr-p2-10-03
+# title: Practice: MLA 9, with APA and Chicago
+# paper: 2
+# lesson: p2-10-03
+
+N: 1
+U: 10
+T: MLA, two containers
+Q: Read this works-cited entry.
+Goldman, Anne. "Questions of Transport: Reading Primo Levi Reading Dante." *The Georgia Review*, vol. 64, no. 1, spring 2010, pp. 69-88. *JSTOR*, www.jstor.org/stable/41403188.
+Which item is the *second container* in the entry?
+a) "Questions of Transport: Reading Primo Levi Reading Dante"
+b) *The Georgia Review*
+c) *JSTOR*
+d) vol. 64, no. 1
+ANS: c
+EXP: The article is the source, the journal that holds it is the first container, and the database that holds the journal is the second. The journal tempts because it is the best-known kind of container, but it is the first one here. The full stop after the page numbers shows where the first container ends.
+
+N: 2
+U: 10
+T: Styles and their in-text forms
+Q: Match the style with the form of its reference in the text.
+| A. MLA | I. a raised number that leads to a footnote |
+| B. APA | II. [4] |
+| C. Chicago, notes and bibliography | III. (Said, 1978, p. 3) |
+| D. IEEE | IV. (Said 3) |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-II, D-I
+c) A-II, B-III, C-I, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: MLA is author and page with nothing between them, and APA is author-date, so the year settles A and B. Option a exchanges these two. Chicago's humanities system uses notes, and IEEE, the style of engineers, puts numbers in square brackets.
+
+N: 3
+U: 10
+T: MLA, order of elements
+Q: These are the parts of an MLA 9 entry for an essay in a collection. Arrange them in the right order after the author's name.
+A. edited by Cary Nelson and Lawrence Grossberg
+B. pp. 271-313
+C. "Can the Subaltern Speak?"
+D. 1988
+E. *Marxism and the Interpretation of Culture*
+F. U of Illinois P
+a) C, E, A, F, D, B
+b) C, A, E, F, D, B
+c) E, C, A, D, F, B
+d) C, E, A, D, F, B
+ANS: a
+EXP: Source, container, contributor, publisher, date, location. The editors made the collection, not the essay, so they stand after the title of the collection; option b puts them before it. Option d has the right start but gives the date before the publisher, which is the commonest slip.
+
+N: 4
+U: 10
+T: MLA, block quotation
+Q: Assertion (A): In MLA style a block quotation is not put in quotation marks.
+Reason (R): The indented block by itself tells the reader that the words are quoted.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Prose of more than four lines is set off half an inch from the margin and carries no quotation marks. The marks would repeat what the indent already says, so R is the real reason. Option b tempts because both are plain rules, but read "A, because R" aloud and it holds.
+
+N: 5
+U: 10
+T: MLA, two works by one author
+Q: Your list has two books by Edward W. Said. Your sentence does not name him. Which citation for page 3 of *Orientalism* follows MLA 9?
+a) (Said 3)
+b) (Said, *Orientalism* 3)
+c) (Said, 1978, p. 3)
+d) (Said, *Orientalism*, p. 3)
+ANS: b
+EXP: With two works by one author the name and page are not enough, so a short title is added: comma after the name, none before the page, and no "p." Option a would leave the reader unsure which book is meant, c is APA, and d adds a comma and "p." that MLA does not use.
+
+N: 6
+U: 10
+T: MLA, verse in running text
+Q: Which is the right way to quote two lines of Keats inside your own sentence in MLA style?
+a) "A thing of beauty is a joy for ever, its loveliness increases"
+b) "A thing of beauty is a joy for ever: // Its loveliness increases"
+c) "A thing of beauty is a joy for ever: [Its loveliness increases]"
+d) "A thing of beauty is a joy for ever: / Its loveliness increases"
+ANS: d
+EXP: Up to three lines of verse stay in the sentence, with a slash and a space on each side for the line break, and capitals are kept. A double slash, as in b, marks a break between stanzas. Square brackets in c would say that the words are yours and not the poet's.
+
+N: 7
+U: 10
+T: MLA, capitals in titles
+Q: How does MLA style capitalize this title in a works-cited list?
+a) *Much Ado About Nothing*
+b) *Much Ado about Nothing*
+c) *Much ado about nothing*
+d) *Much ado About Nothing*
+ANS: b
+EXP: MLA gives a small letter to every preposition in the middle of a title, however long it is, so "about" stays small. Option a is what you see on most covers, and it follows other rules that capitalize longer prepositions. Option c is the sentence case of APA lists.
+
+N: 8
+U: 10
+T: MLA Handbook, ninth edition
+Q: Which statements about the ninth edition of the *MLA Handbook* (2021) are true?
+A. It added a chapter on inclusive language.
+B. It brought back the city of publication for all books.
+C. It writes the seasons with a small letter in the works-cited list.
+D. It kept the template of core elements from the eighth edition.
+E. It replaced the author-page system with an author-date system.
+a) A, B and D only
+b) A, C and E only
+c) A, C and D only
+d) B, D and E only
+ANS: c
+EXP: The ninth edition kept the system of 2016 and made it fuller, so B and E, which would undo it, are false. Author-date is APA's system. C is a small change, as in "spring 2010" where the eighth edition printed "Spring"; you can reach c without it by striking out B and E.
+
+N: 9
+U: 10
+T: MLA, two editors
+Q: How does an MLA 9 entry begin for a collection edited by Cary Nelson and Lawrence Grossberg, in the order of the title page?
+a) Nelson, Cary, and Lawrence Grossberg, editors.
+b) Nelson, Cary, and Grossberg, Lawrence, editors.
+c) Grossberg, Lawrence, and Cary Nelson, editors.
+d) Nelson, C., & Grossberg, L. (Eds.).
+ANS: a
+EXP: Only the first name is turned round, because only the first is used for the alphabet, and "editors" is written in full. Option b turns both, and c changes the order of the title page to make it alphabetical, which MLA does not allow. Option d is APA.
+
+N: 10
+U: 10
+T: MLA, corporate author
+Q: A report names no person. UNESCO wrote it, and UNESCO also published it. How does MLA 9 handle the entry?
+a) UNESCO is given as author and again as publisher
+b) UNESCO is given as author, and the slot of the publisher is left empty
+c) The entry begins with "Anonymous"
+d) The entry begins with the title, and UNESCO is given as publisher
+ANS: d
+EXP: When one body is both author and publisher, MLA names it once, in the publisher's slot, and starts with the title. Option b tempts because a corporate author normally does come first, but that holds only when somebody else is the publisher. MLA never writes "Anonymous" for a missing name.
+
+N: 11
+U: 10
+T: APA, journal article
+Q: Which of these entries for the same article is in APA style, 7th edition?
+a) Baron, Naomi S. "Redefining Reading." *PMLA*, vol. 128, no. 1, 2013, pp. 193-200.
+b) Baron, Naomi S. "Redefining Reading." *PMLA* 128, no. 1 (2013): 193-200.
+c) Baron, N. S. (2013). Redefining reading. *PMLA*, *128*(1), 193-200.
+d) Baron, N. S. "Redefining Reading." *PMLA* 128.1 (2013): 193-200. Print.
+ANS: c
+EXP: APA shows itself at once: initials, the year in brackets straight after the name, and the title in sentence case without quotation marks. Option a is MLA 9 and b is Chicago. Option d has initials to tempt you, but "128.1" and "Print" belong to the old seventh edition of MLA.
+
+N: 12
+U: 10
+T: MLA, indirect source
+Q: You want to quote a remark by Coleridge that you have found only as a quotation on page 120 of a book by Abrams. Which MLA citation is honest and correct?
+a) (Coleridge 120)
+b) (qtd. in Abrams 120)
+c) (Abrams and Coleridge 120)
+d) (Coleridge, op. cit. 120)
+ANS: b
+EXP: "Qtd. in" (quoted in) tells the reader that you saw the words in Abrams and not in Coleridge, and Abrams is the book in your list. Option a would claim that you read the original, and it points to a page 120 that is not in Coleridge. Option c makes them co-authors, and "op. cit." is not used in MLA.

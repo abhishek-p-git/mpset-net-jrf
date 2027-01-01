@@ -1,0 +1,88 @@
+N: 1
+T: The Spectator Club
+Q: Spectator Club के सदस्यों को अंग्रेज़ी जीवन के उस हिस्से से मिलाइए जिसका वे प्रतीक हैं।
+|! List I | List II |
+| A. Sir Andrew Freeport | I. सेना |
+| B. Captain Sentry | II. फ़ैशन की दुनिया |
+| C. Will Honeycomb | III. गाँव के ज़मींदार |
+| D. Sir Roger de Coverley | IV. व्यापार और City |
+EXP: नाम मदद करते हैं: sentry यानी पहरेदार सैनिक, और "Freeport" में खुले व्यापार की बात है। Will Honeycomb बूढ़ा छैला है, और Sir Roger Worcestershire के ज़मींदार हैं। विकल्प a जाल है, क्योंकि दोनों के नाम में "Sir" है; वह व्यापारी को ज़मीन और ज़मींदार को दुकान दे देता है।
+
+N: 2
+T: Addison, The Vision of Mirza
+Q: Addison की "The Vision of Mirza" में टूटी मेहराबों वाला लंबा पुल किसका प्रतीक है?
+a) इंग्लैंड और पूरब के बीच के व्यापार का
+b) मनुष्य के जीवन का
+c) पुरानी विद्या से नई विद्या तक के रास्ते का
+d) British संविधान का
+EXP: पुल में करीब सत्तर पूरी मेहराबें हैं, यानी वे सत्तर साल जो Bible मनुष्य को देती है, और लोग छिपे हुए दरवाज़ों से eternity की धारा में गिरते जाते हैं। रचना का पूरब वाला पहनावा विकल्प a को संभव दिखाता है, पर पूरब यहाँ allegory का केवल ढाँचा है।
+
+N: 3
+T: Swift, A Tale of a Tub
+Q: Swift की *A Tale of a Tub* में Peter, Martin और Jack अपने पिता की वसीयत (will) के शब्दों को मरोड़ते हैं ताकि अपने कोट सजा सकें। वसीयत किसका प्रतीक है?
+a) Bible का
+b) 1701 के Act of Settlement का
+c) Thirty-Nine Articles का
+d) Ancients की कविता का
+EXP: पिता की वसीयत Bible है, और कोट सादा ईसाई धर्म हैं जिसे अलग अलग Churches ने सजाया या फाड़ा है। Articles केवल एक Church के हैं, जबकि वसीयत तीनों भाइयों के लिए है।
+
+N: 4
+T: Defoe, The Shortest Way with the Dissenters
+Q: Assertion (A): *The Shortest Way with the Dissenters* के लिए Defoe को pillory में खड़ा किया गया।
+Reason (R): इस pamphlet ने खुलकर माँग की कि Dissenters को Church और State का हर पद दिया जाए।
+a) A और R दोनों सही हैं और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं पर R, A की सही व्याख्या नहीं है
+c) A सही है पर R गलत है
+d) A गलत है पर R सही है
+EXP: Defoe 1703 में pillory में खड़े किए गए। पर pamphlet R का उलटा कहता है: वह High Church के एक कट्टर आदमी की आवाज़ में बोलता है जो Dissenters को मिटाना चाहता है, और मुसीबत तब आई जब लोगों को पता चला कि यह चाल थी। R शायद Defoe की इच्छा बताता है, रचना की बात नहीं।
+
+N: 5
+T: France पर बहस, क्रम
+Q: इन रचनाओं को उनके पहली बार छपने के क्रम में लगाइए।
+[list]
+EXP: पहले Burke, नवंबर 1790, और कुछ ही हफ़्तों में Wollstonecraft का जवाब। Paine का पहला भाग 1791 का है, Wollstonecraft की दूसरी *Vindication* 1792 की, और Godwin की किताब 1793 की। विकल्प a उन्हें लुभाता है जो Paine को पहला जवाब देने वाला मानते हैं।
+
+N: 6
+T: Goldsmith, The Citizen of the World
+Q: Goldsmith की *The Citizen of the World* के बारे में कौन से कथन सही हैं?
+A. इसकी चिट्ठियाँ पहले एक अखबार में छपीं।
+B. मुख्य चिट्ठी लिखने वाला Lien Chi Altangi है।
+C. यह China में Goldsmith की अपनी यात्रा का वर्णन है।
+D. Beau Tibbs, एक गरीब आदमी जो अपने बड़े दोस्तों की डींग मारता है, इसमें आता है।
+EXP: चिट्ठियाँ 1760-61 में *The Public Ledger* में निकलीं, किताब 1762 में। Goldsmith ने China कभी नहीं देखा; चीनी मेहमान एक मुखौटा है जिससे वे London को अजनबी की आँख से देखते हैं। C हटाइए तो एक ही विकल्प बचता है।
+
+N: 7
+T: Johnson और Boswell, क्रम
+Q: इन किताबों को छपने के क्रम में लगाइए।
+[list]
+EXP: दोनों ने 1773 में साथ यात्रा की, पर Johnson ने अपना वर्णन 1775 में छापा और Boswell ने Johnson की मृत्यु तक इंतज़ार किया, 1785। Mrs Piozzi 1786 में आईं और *Life* 1791 में। विकल्प a भूल जाता है कि Boswell, Johnson के जीते जी उनकी बातचीत नहीं छाप सकते थे।
+
+N: 8
+T: Dictionary पर Chesterfield
+Q: Johnson की *Dictionary* निकलने से कुछ पहले Lord Chesterfield ने किस periodical में उसकी तारीफ़ की?
+EXP: 1754 के अंत में *The World* में Chesterfield के दो लेख छपे, और उन्हीं के जवाब में फ़रवरी 1755 का Johnson का प्रसिद्ध पत्र आया। *The Adventurer* और *The Rambler* में तो Johnson खुद लिखते थे, इसलिए Chesterfield की तारीफ़ वहाँ नहीं हो सकती।
+
+N: 9
+T: Gibbon
+Q: Edward Gibbon के बारे में कौन सा कथन सही नहीं है (NOT true)?
+a) उन्होंने बताया कि अपने इतिहास का विचार उन्हें Rome के खंडहरों में आया
+b) उनके इतिहास का पहला खंड उसी साल आया जिस साल Adam Smith की *The Wealth of Nations*
+c) Christianity के फैलने पर उनके अध्यायों का पादरियों ने विरोध किया
+d) वे Johnson के Literary Club के नौ संस्थापक सदस्यों में से एक थे
+EXP: Gibbon, Club में 1774 में आए, उसके बनने के दस साल बाद। अक्टूबर 1764 की Rome की शाम, 1776 का साल और अध्याय 15 और 16 पर हंगामा, तीनों सच हैं। जाल यह है कि वे Club में थे ज़रूर, पर शुरू से नहीं।
+
+N: 10
+T: Hume, Treatise of Human Nature
+Q: "Reason is, and ought only to be the slave of the passions." यह वाक्य किस रचना में है?
+EXP: Hume की बात यह है कि reason लक्ष्य तक का रास्ता खोज सकता है, पर लक्ष्य चुन नहीं सकता; वह काम भावना करती है। b और c के लेखक Godwin और Paine तो reason को राज देना चाहते हैं, वे ऐसा सबसे कम कहेंगे। Locke की *Essay* (d) ज्ञान के स्रोतों के बारे में है।
+
+N: 11
+T: अठारहवीं सदी का गद्य, प्रसिद्ध पंक्तियाँ
+Q: वाक्यों को उनके लेखकों से मिलाइए।
+[table]
+EXP: C में "them" और "men" से शुरू कीजिए: स्त्रियों और ताकत की बात केवल Wollstonecraft करती हैं। Butcher और baker में अपना फ़ायदा काम करता दिखता है, यह Smith हैं। Paine की तस्वीर में पंख French दरबार की चमक हैं और मरती चिड़िया दुखी जनता। विकल्प a शैली का शांत नियम Paine को दे देता है, पर वह एक नौजवान पादरी को Swift की सलाह है।
+
+N: 12
+T: Haywood, The Female Spectator
+Q: *The Female Spectator* (1744-46) किसने लिखी?
+EXP: Haywood पहले गर्म प्रेम कहानियों के लिए जानी जाती थीं। उन्होंने Addison का शीर्षक लेकर स्त्रियों के लिए मासिक पत्र निकाला। Wollstonecraft और More सदी के अंत की हैं, तारीखें उन्हें हटा देती हैं। Lennox अपने उपन्यास *The Female Quixote* (1752) के लिए जानी जाती हैं, और उसी शीर्षक का "Female" शब्द जाल है।

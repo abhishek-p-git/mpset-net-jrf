@@ -1,0 +1,100 @@
+N: 1
+T: Shakespeare, पहली छपाई
+Q: इनमें से कौन सा नाटक 1623 के First Folio में पहली बार नहीं छपा था?
+EXP: *Richard II* 1597 में quarto में निकला और कई बार फिर छपा, पर Elizabeth के जीते-जी ताज छोड़ने वाले दृश्य के बिना। *As You Like It* लुभाता है, क्योंकि 1600 में printers के register में उसका नाम चढ़ा और फिर उसे रोक लिया गया, इसलिए बाक़ी दो की तरह उसे भी Folio का इंतज़ार करना पड़ा।
+
+N: 2
+T: Shakespeare, राजाओं के क्रम में histories
+Q: इन नाटकों को उन ऐतिहासिक घटनाओं के क्रम में रखिए जो वे दिखाते हैं।
+[list]
+सही विकल्प चुनिए।
+EXP: John का राज 1200 के आसपास था, Richard II का 1399 तक, Henry V 1415 में Agincourt में लड़े, उनके बेटे Henry VI 1422 में आए, और Richard III 1485 में गिरे। Option d उन दो से शुरू होता है जिन्हें Shakespeare ने पहले *लिखा*, और यही आम ग़लती है: सवाल घटनाओं का क्रम पूछता है।
+
+N: 3
+T: Shakespeare, वेश बदलने वाली नायिकाएँ
+Q: List I की नायिकाओं को List II के उन नामों से मिलाइए जो वे वेश बदलकर रखती हैं।
+[table]
+EXP: Sebastian जाल है। *Twelfth Night* में वह Viola का जुड़वाँ भाई है, पर झूठे नाम के तौर पर वह *The Two Gentlemen of Verona* की Julia का है। Viola Cesario बनकर Orsino की सेवा करती है, Portia Balthazar बनकर अदालत में बोलती है, और Arden में Rosalind Ganymede है।
+
+N: 4
+T: First Folio
+Q: First Folio के बारे में इनमें से कौन से कथन सही हैं?
+A. इसे John Heminges और Henry Condell ने तैयार किया।
+B. यह नाटकों को comedies, histories और tragedies में बाँटता है।
+C. इसमें *Sonnets* हैं।
+D. इसमें Ben Jonson की तारीफ़ वाली एक कविता है।
+E. इसमें *Pericles* है।
+सही विकल्प चुनिए।
+a) केवल A, B और C
+b) केवल B, D और E
+c) केवल A, C और E
+d) केवल A, B और D
+EXP: Folio नाटकों की किताब है, इसलिए *Sonnets* (छपे 1609) उसमें नहीं हैं, और C गया। *Pericles* 1623 में छोड़ दिया गया और बाद के एक Folio में ही जुड़ा, इसलिए E भी गया। d को छोड़कर हर option में C या E है।
+
+N: 5
+T: The Merry Wives of Windsor
+Q: दोनों कथन पढ़िए।
+Assertion (A): *The Merry Wives of Windsor* Shakespeare की बाक़ी comedies से अलग है क्योंकि यह England में घटता है।
+Reason (R): *The Merry Wives of Windsor* का ज़्यादातर हिस्सा prose में है।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R सही नहीं है
+d) A सही नहीं है, पर R सही है
+EXP: दोनों तथ्य सच हैं: बाक़ी comedies हमें Ephesus, Messina, Illyria, Arden वग़ैरह ले जाती हैं, और यह उनका सबसे ज़्यादा prose वाला नाटक है। पर prose यह तय नहीं करता कि नाटक कहाँ घटता है। बीच में "क्योंकि" बोलिए, कड़ी टूट जाती है।
+
+N: 6
+T: Shakespeare, histories की पंक्तियाँ
+Q: List I की पंक्तियों को List II के नाटकों से मिलाइए।
+[table]
+EXP: पूछिए कि यह कौन कहेगा। जो आदमी सो नहीं पाता और अपने ताज को लेकर दोषी महसूस करता है वह बूढ़ा Henry IV है, भारी दुश्मन के सामने लड़ाई से पहले का नेता Henry V है, और England की तारीफ़ *Richard II* में मरते हुए Gaunt की है। Option a इसलिए लुभाता है कि Richard II भी ताज को लेकर दुख उठाता है, पर उसे राजा होना इतना पसंद है कि वह इसे बोझ नहीं कहेगा।
+
+N: 7
+T: Meres, Palladis Tamia
+Q: 1598 की कौन सी किताब शुरुआती नाटकों की तारीख़ तय करने में विद्वानों की मदद करती है, क्योंकि वह बारह नाटकों के नाम देती है?
+a) Francis Meres की *Palladis Tamia*
+b) Robert Greene की *Groatsworth of Wit*
+c) Ben Jonson की *Timber*
+d) Stephen Gosson की *The School of Abuse*
+EXP: Meres अंग्रेज़ लेखकों की तुलना पुराने Greek और Roman लेखकों से करते हैं और Shakespeare की तारीफ़ comedy और tragedy दोनों के लिए करते हैं, हर एक के छह नाम देकर। Greene की पुस्तिका में भी Shakespeare का ज़िक्र है, पर वह 1592 की है, ग़ुस्से में लिखी है और किसी नाटक का नाम नहीं देती। Gosson ने 1579 में लिखा, Shakespeare के London आने से पहले।
+
+N: 8
+T: A Midsummer Night's Dream, कारीगर
+Q: *A Midsummer Night's Dream* में "Pyramus and Thisbe" खेलने वाले कारीगरों में इनमें से कौन नहीं है?
+EXP: Dogberry *Much Ado About Nothing* में Messina का सिपाही है। वह Bottom जैसा ही हँसाने वाला आदमी है, गंभीर और अपने ऊपर पूरा भरोसा रखने वाला, इसी लिए उसे ग़लत नाटक में रख देना आसान है। Quince कारीगरों को निर्देश देता है, Flute Thisbe बनता है और Snug शेर।
+
+N: 9
+T: Twelfth Night
+Q: *Twelfth Night* के बारे में इनमें से कौन से कथन सही हैं?
+A. Malvolio को धोखा देने वाला प्रेम-पत्र Maria ने लिखा है।
+B. नाटक Illyria में घटता है।
+C. अंत में Orsino Olivia से शादी करता है।
+D. इसका दूसरा नाम *What You Will* है।
+E. Viola मानती है कि उसका जुड़वाँ भाई डूब गया है।
+सही विकल्प चुनिए।
+a) केवल A, B और C
+b) केवल A, B, D और E
+c) केवल B, C और D
+d) केवल A, C, D और E
+EXP: C ही ग़लत कथन है: Olivia Sebastian से शादी करती है, उसे Cesario समझकर, और Orsino Viola की ओर मुड़ता है। b को छोड़कर हर option में C है। कथन A पर ध्यान चाहिए, क्योंकि पत्र की लिखावट Olivia जैसी है, पर लिखने वाली उसकी नौकरानी है।
+
+N: 10
+T: Henry IV, Part 2, Falstaff का ठुकराया जाना
+Q: "I know thee not, old man. Fall to thy prayers." यह कौन किससे कहता है?
+a) Lear का Fool, Lear से
+b) Prince Hal अपने पिता Henry IV से
+c) नया राजा Henry V, Falstaff से
+d) Bolingbroke, John of Gaunt से
+EXP: *Henry IV, Part 2* के अंत में Falstaff राज्याभिषेक के बाद भीड़ चीरकर अपने पुराने दोस्त से मिलने आता है, और राजा उसे दूर भेज देता है। "Old man" से बेटे और पिता का ख़याल आ सकता है, जैसा b में है, पर आगे का भाषण उसे fool और jester कहता है, जो कोई मरते हुए राजा से नहीं कहेगा।
+
+N: 11
+T: Shakespeare, लिखे जाने का क्रम
+Q: इन नाटकों को उस क्रम में रखिए जिसमें वे आम तौर पर लिखे गए माने जाते हैं।
+[list]
+सही विकल्प चुनिए।
+EXP: *Richard III* शुरू का है (1592-93), *Henry IV, Part 1* 1596-97 का, *As You Like It* 1599 का और *Hamlet* 1600-01 का। *Henry VIII* 1613 का है, histories में आख़िरी, इसलिए d तुरंत कट जाता है। Option b पहले दो में राजाओं का क्रम मानता है, लिखे जाने का नहीं।
+
+N: 12
+T: Shakespeare, comedies के sources
+Q: List I के नाटकों को List II के उनके मुख्य sources से मिलाइए।
+[table]
+EXP: Roman comedy के जुड़वाँ A-III देते हैं, और Rosalind *Rosalynde* से आती है, B-IV, जिससे सिर्फ़ d बचता है। Option b इस बात का फ़ायदा उठाता है कि *Twelfth Night* में भी जुड़वाँ हैं, और उस समय के दर्शकों को भी Plautus याद आए थे, पर अपने मालिक के लिए दूसरी को मनाने वाली लड़की की कहानी Riche की है। एक pound मांस वाली बात *Il Pecorone* में है।

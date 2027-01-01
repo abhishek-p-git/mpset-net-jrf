@@ -1,0 +1,97 @@
+N: 1
+T: Spenser, The Shepheardes Calender
+Q: *The Shepheardes Calender* के महीनों को उनमें होने वाली बात से मिलाइए।
+| A. February | I. चरवाहों की रानी Eliza की तारीफ़ |
+| B. April | II. Cuddie की शिकायत कि कविता का कोई इनाम नहीं मिलता |
+| C. October | III. Dido के लिए elegy |
+| D. November | IV. Oak और briar की नीति कथा |
+EXP: Eliza का गीत वसंत का है, इसलिए B-I, और इससे b तथा c बचते हैं। November मौत का महीना है और elegy उसी में है, इसलिए D-III। दोनों सिर्फ़ c में हैं। विकल्प a इसलिए खींचता है कि उसकी पहली और आख़िरी जोड़ी सही है, पर वह April और October को आपस में बदल देता है।
+
+N: 2
+T: Spenser, चरवाहों वाले नाम
+Q: *The Shepheardes Calender* में चरवाहा Hobbinol असल में कौन है?
+EXP: Hobbinol, Spenser के Cambridge के दोस्त Gabriel Harvey हैं, और Colin Clout ख़ुद Spenser हैं। Raleigh "Shepherd of the Ocean" हैं, पर वह नाम बाद की *Colin Clouts Come Home Againe* में है। Edward Kirke का नाम उस "E. K." के लिए सुझाया गया है जिसने टिप्पणियाँ लिखीं, और वे कविता में चरवाहा नहीं हैं।
+
+N: 3
+T: Spenser, The Faerie Queene, Book 1
+Q: Redcrosse Knight की यात्रा के इन पड़ावों को Book 1 के क्रम में रखिए।
+A. Orgoglio का तहख़ाना
+B. Error की माँद
+C. The House of Holiness
+D. The House of Pride
+E. Despair की गुफा
+EXP: Error Canto 1 में आती है, इसलिए b गया। गिरने से पहले घमंड आता है: वह Lucifera का घर छोड़ता है और तब राक्षस Orgoglio उसे पकड़ता है। Despair (Canto 9) उसे उस हालत में ले आता है कि House of Holiness (Canto 10) उसे ठीक कर सके। इसलिए c, जो ठीक होने को पहले रखता है, ग़लत है।
+
+N: 4
+T: Spenser, The Faerie Queene
+Q: Bower of Bliss को कौन तोड़ता है, और वह bower किसका है?
+EXP: यह bower Acrasia का घर है, जिसके नाम का मतलब है अपने पर काबू न होना, इसलिए इसे Temperance के knight को ही तोड़ना है। चारों विकल्पों में knight के साथ उसका असली दुश्मन दिया है, इसलिए सिर्फ़ नाम पहचानने से काम नहीं चलता। आपको पाप और गुण का रिश्ता जानना होगा।
+
+N: 5
+T: The Faerie Queene में Elizabeth I
+Q: Statement I: *The Faerie Queene* में Gloriana शासक के रूप में Elizabeth I को दिखाती है।
+Statement II: पवित्र शिकारिन Belphoebe, Elizabeth को एक निजी और गुणी स्त्री के रूप में दिखाती है।
+a) Statement I सही है पर Statement II ग़लत है
+b) Statement I ग़लत है पर Statement II सही है
+c) दोनों statements ग़लत हैं
+d) दोनों statements सही हैं
+EXP: Spenser Raleigh वाली चिट्ठी में कहते हैं कि रानी के दो रूप हैं, एक शासन करने वाली रानी का और दूसरा गुणी और सुंदर स्त्री का, और दूसरा रूप वे Belphoebe में दिखाते हैं। विकल्प a उन्हें खींचता है जो सिर्फ़ Gloriana को जानते हैं।
+
+N: 6
+T: Spenser, Epithalamion
+Q: Spenser की *Epithalamion* के बारे में कौन-से कथन सही हैं?
+A. यह Elizabeth Boyle से कवि की अपनी शादी का उत्सव है।
+B. यह *Amoretti* नाम के sonnets के साथ छपी।
+C. इसकी टेक है "Sweete Themmes runne softly, till I end my Song"।
+D. यह एक ही दिन और रात के घंटों से होकर चलती है।
+E. यह Earl of Worcester की बेटियों के लिए लिखी गई।
+a) केवल A, B और D
+b) केवल A, C और D
+c) केवल B, C और E
+d) केवल A, B और E
+EXP: C और E *Prothalamion* (1596) की बातें हैं, जो Thames के किनारे दो बहनों की एक साथ होने वाली शादी का गीत है। *Epithalamion* (1595) कवि की अपनी दुल्हन के लिए है और भोर से पहले से लेकर रात तक दिन के साथ चलती है।
+
+N: 7
+T: Sonnet sequences
+Q: Sonnet sequences को उनके कवियों से मिलाइए।
+[table]
+EXP: *Delia* और Daniel दोनों D से शुरू होते हैं, पर *Diana* भी D से है, जो Constable की है, और b इसी वजह से खींचता है। Daniel की *Delia* के बाद a और c बचते हैं। *Caelica* Sidney के दोस्त और जीवनी लिखने वाले Greville की है, और इससे c तय हो जाता है।
+
+N: 8
+T: English sonnet
+Q: Assertion (A): Surrey के sonnet में तुक की सात आवाज़ें होती हैं, जबकि Petrarch के sonnet में चार या पाँच।
+Reason (R): English में आपस में तुक मिलाने वाले शब्द Italian से कम हैं।
+a) (A) और (R) दोनों सही हैं, पर (R), (A) की व्याख्या नहीं करता
+b) (A) और (R) दोनों सही हैं, और (R), (A) की व्याख्या करता है
+c) (A) सही है, पर (R) ग़लत है
+d) (A) ग़लत है, पर (R) सही है
+EXP: गिन लीजिए: abab cdcd efef gg में a से g तक कुल सात आवाज़ें हैं, और abbaabba cdecde में पाँच। Italian शब्द अक्सर उन्हीं गिने-चुने स्वरों पर ख़त्म होते हैं, इसलिए दो आवाज़ों वाला octave वहाँ आसान है और English में मुश्किल। बदलाव का आम कारण यही मुश्किल बताई जाती है, इसलिए a ग़लत है।
+
+N: 9
+T: Drayton, Idea
+Q: "Since there's no help, come let us kiss and part" किस कवि के sonnet की पहली पंक्ति है?
+EXP: यह sonnet Drayton की *Idea* के 1619 वाले रूप में है। Octave में प्रेमी झटपट विदा ले लेता है, और sestet में उम्मीद करता है कि प्रेम अब भी बच सकता है। Daniel का नाम खींचता है, क्योंकि उनकी *Delia* भी उसी दौर की है, पर उनका मशहूर sonnet "Care-charmer Sleep" है।
+
+N: 10
+T: Marlowe और Raleigh
+Q: "The Passionate Shepherd to His Love" और "The Nymph's Reply to the Shepherd" का आपस में क्या रिश्ता है?
+a) दोनों Marlowe ने एक जोड़ी के रूप में लिखीं
+b) पहली Raleigh ने लिखी, और Marlowe ने उसका जवाब दिया
+c) दोनों Theocritus के अनुवाद हैं, अलग-अलग लोगों के किए हुए
+d) पहली Marlowe ने लिखी, और Raleigh ने उसका जवाब दिया
+EXP: Marlowe का चरवाहा गुलाबों के बिस्तर देने का वादा करता है, और Raleigh की nymph कहती है कि गुलाब मुरझा जाते हैं और वह हाँ तभी कहती जब जवानी टिकती। दोनों में वही metre और वैसी ही तुक है, इसलिए a खींचता है, पर शक वाला जवाब Raleigh का माना जाता है। Donne की "The Bait" इसी नमूने पर तीसरी कविता है।
+
+N: 11
+T: Sidney, Astrophel and Stella
+Q: Sidney की *Astrophel and Stella* के पहले sonnet के metre में क्या बात अलग है?
+a) इसकी पंक्तियों में छह iambic feet हैं
+b) यह blank verse में है
+c) इसकी पंक्तियों में चार trochaic feet हैं
+d) यह terza rima में है
+EXP: "Loving in truth, and fain in verse my love to show" में बारह syllables हैं, इसलिए यह alexandrine पंक्ति है, जैसी French कविता में होती है। English sonnet की आम पंक्ति में पाँच feet होते हैं। कविता में पूरी तुक है, इसलिए b तुरंत कट जाता है।
+
+N: 12
+T: Tudor दौर की किताबें, समय का क्रम
+Q: इन किताबों को पहली बार छपने के क्रम में रखिए।
+[list]
+EXP: तारीखें हैं 1557 (Tottel), 1559 (*Mirror*), 1576 (Gascoigne की *The Steele Glas*), 1591 (Sidney) और 1621 (Wroth)। सबसे पास-पास की जोड़ी पहली दो हैं। Wroth Sidney की भतीजी थीं और उनसे एक पीढ़ी बाद लिख रही थीं, और इससे c कट जाता है।

@@ -1,0 +1,177 @@
+# id: pr-p2-01-04
+# title: Practice: Shakespeare 1, life, order of plays, histories and comedies
+# paper: 2
+# lesson: p2-01-04
+
+N: 1
+U: 1
+T: Shakespeare, first printing
+Q: Which of these plays was NOT printed for the first time in the First Folio of 1623?
+a) *Twelfth Night*
+b) *Macbeth*
+c) *Richard II*
+d) *As You Like It*
+ANS: c
+EXP: *Richard II* came out in quarto in 1597 and was reprinted several times, without the deposition scene while Elizabeth lived. *As You Like It* is the tempting one, because it was entered in the printers' register in 1600 and then held back, so that it had to wait for the Folio like the other two.
+
+N: 2
+U: 1
+T: Shakespeare, histories in order of the reigns
+Q: Arrange these plays in the order of the historical events that they show.
+A. *Henry V*
+B. *Richard III*
+C. *King John*
+D. *Richard II*
+E. *Henry VI, Part 1*
+Choose the correct option.
+a) C, D, E, A, B
+b) C, D, A, E, B
+c) D, C, A, E, B
+d) E, B, C, D, A
+ANS: b
+EXP: John reigned about 1200, Richard II until 1399, Henry V fought at Agincourt in 1415, his son Henry VI followed in 1422, and Richard III fell in 1485. Option d begins with the two that Shakespeare *wrote* first, which is the usual mistake: the question asks for the order of events.
+
+N: 3
+U: 1
+T: Shakespeare, heroines in disguise
+Q: Match the heroines in List I with the names they take in disguise in List II.
+|! List I | List II |
+| A. Viola | I. Balthazar |
+| B. Julia | II. Ganymede |
+| C. Portia | III. Cesario |
+| D. Rosalind | IV. Sebastian |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-I, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: a
+EXP: Sebastian is the trap. He is Viola's twin brother in *Twelfth Night*, but as a false name it belongs to Julia in *The Two Gentlemen of Verona*. Viola serves Orsino as Cesario, Portia pleads in court as Balthazar, and Rosalind is Ganymede in Arden.
+
+N: 4
+U: 1
+T: First Folio
+Q: Which of these statements about the First Folio are correct?
+A. It was put together by John Heminges and Henry Condell.
+B. It divides the plays into comedies, histories and tragedies.
+C. It includes the *Sonnets*.
+D. It contains a poem of praise by Ben Jonson.
+E. It contains *Pericles*.
+Choose the correct option.
+a) A, B and C only
+b) B, D and E only
+c) A, C and E only
+d) A, B and D only
+ANS: d
+EXP: The Folio is a book of plays, so the *Sonnets* (printed in 1609) are not in it, and C falls. *Pericles* was left out in 1623 and added only in a later Folio, so E falls too. Every option but d has C or E.
+
+N: 5
+U: 1
+T: The Merry Wives of Windsor
+Q: Read the two statements.
+Assertion (A): *The Merry Wives of Windsor* stands apart from Shakespeare's other comedies because it is set in England.
+Reason (R): Most of *The Merry Wives of Windsor* is written in prose.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: b
+EXP: Both facts are true: the other comedies take us to Ephesus, Messina, Illyria, Arden and so on, and this one is his most prosaic play in the exact sense of the word. But prose does not decide where a play is set. Say "because" between them and the link breaks.
+
+N: 6
+U: 1
+T: Shakespeare, lines from the histories
+Q: Match the lines in List I with the plays in List II.
+|! List I | List II |
+| A. "Uneasy lies the head that wears a crown" | I. *Richard II* |
+| B. "We few, we happy few, we band of brothers" | II. *Richard III* |
+| C. "This royal throne of kings, this sceptred isle" | III. *Henry IV, Part 2* |
+| D. "A horse! a horse! my kingdom for a horse!" | IV. *Henry V* |
+a) A-I, B-IV, C-III, D-II
+b) A-IV, B-III, C-I, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-II, C-I, D-IV
+ANS: c
+EXP: Ask who would say it. A man who cannot sleep and feels guilty about his crown is the old Henry IV, a leader before a battle against great odds is Henry V, and the praise of England is the dying Gaunt's in *Richard II*. Option a tempts because Richard II also suffers over his crown, but he enjoys being king too much to call it uneasy.
+
+N: 7
+U: 1
+T: Meres, Palladis Tamia
+Q: Which book of 1598 helps scholars to date the early plays because it names twelve of them?
+a) *Palladis Tamia* by Francis Meres
+b) *Groatsworth of Wit* by Robert Greene
+c) *Timber* by Ben Jonson
+d) *The School of Abuse* by Stephen Gosson
+ANS: a
+EXP: Meres compares English writers with the ancients and praises Shakespeare in both comedy and tragedy, with six titles for each. Greene's pamphlet also mentions Shakespeare, but in 1592, in anger, and it names no play. Gosson wrote in 1579, before Shakespeare came to London.
+
+N: 8
+U: 1
+T: A Midsummer Night's Dream, the workmen
+Q: Which of these is NOT one of the workmen who act "Pyramus and Thisbe" in *A Midsummer Night's Dream*?
+a) Peter Quince
+b) Snug
+c) Francis Flute
+d) Dogberry
+ANS: d
+EXP: Dogberry is the constable of Messina in *Much Ado About Nothing*. He is the same kind of comic man as Bottom, solemn and sure of himself, which is why he is easy to place in the wrong play. Quince directs the workmen, Flute plays Thisbe and Snug plays the lion.
+
+N: 9
+U: 1
+T: Twelfth Night
+Q: Which of these statements about *Twelfth Night* are correct?
+A. The love letter that deceives Malvolio is written by Maria.
+B. The play is set in Illyria.
+C. Orsino marries Olivia at the end.
+D. Its other title is *What You Will*.
+E. Viola believes that her twin brother has drowned.
+Choose the correct option.
+a) A, B and C only
+b) A, B, D and E only
+c) B, C and D only
+d) A, C, D and E only
+ANS: b
+EXP: C is the one false statement: Olivia marries Sebastian, whom she takes for Cesario, and Orsino turns to Viola. Every option but b contains C. Statement A needs care, because the letter is in a hand like Olivia's, but the writer is her maid.
+
+N: 10
+U: 1
+T: Henry IV, Part 2, the rejection of Falstaff
+Q: "I know thee not, old man. Fall to thy prayers." Who says this, and to whom?
+a) Lear's Fool to Lear
+b) Prince Hal to his father, Henry IV
+c) The new king Henry V to Falstaff
+d) Bolingbroke to John of Gaunt
+ANS: c
+EXP: At the end of *Henry IV, Part 2* Falstaff pushes through the crowd after the coronation to greet his old friend, and the king sends him away. "Old man" could suggest a son and a father, as in b, but the rest of the speech calls him a fool and jester, which nobody would say to a dying king.
+
+N: 11
+U: 1
+T: Shakespeare, order of writing
+Q: Arrange these plays in the order in which they are usually thought to have been written.
+A. *Hamlet*
+B. *Henry IV, Part 1*
+C. *Henry VIII*
+D. *Richard III*
+E. *As You Like It*
+Choose the correct option.
+a) D, B, E, A, C
+b) B, D, E, A, C
+c) D, B, A, E, C
+d) D, C, B, E, A
+ANS: a
+EXP: *Richard III* is early (1592-93), *Henry IV, Part 1* is of 1596-97, *As You Like It* of 1599 and *Hamlet* of 1600-01. *Henry VIII* is of 1613, the last of the histories, so d falls at once. Option b follows the order of the reigns for the first two and not the order of writing.
+
+N: 12
+U: 1
+T: Shakespeare, sources of the comedies
+Q: Match the plays in List I with their main sources in List II.
+|! List I | List II |
+| A. *The Comedy of Errors* | I. Giovanni Fiorentino, *Il Pecorone* |
+| B. *As You Like It* | II. Barnabe Riche, a tale of Apollonius and Silla |
+| C. *The Merchant of Venice* | III. Plautus, *Menaechmi* |
+| D. *Twelfth Night* | IV. Thomas Lodge, *Rosalynde* |
+a) A-III, B-II, C-I, D-IV
+b) A-II, B-IV, C-I, D-III
+c) A-I, B-IV, C-III, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Twins in Roman comedy give A-III, and Rosalind comes from *Rosalynde*, B-IV, which already leaves only d. Option b uses the fact that *Twelfth Night* also has twins, and early spectators did think of Plautus, but its story of a girl who woos for her master is Riche's. The pound of flesh is in *Il Pecorone*.

@@ -1,0 +1,85 @@
+N: 1
+T: Villanelle की टेक
+Q: Villanelle में दो पंक्तियाँ बार-बार लौटती हैं और कविता के अंत में साथ मिलती हैं। पहले tercet की वे दो पंक्तियाँ कौन-सी हैं?
+a) पहली और दूसरी
+b) पहली और तीसरी
+c) दूसरी और तीसरी
+d) कोई नहीं; टेक दूसरे tercet से शुरू होती है
+EXP: दोनों बाहरी पंक्तियाँ आपस में तुक मिलाती हैं, आगे के tercets के अंत में बारी-बारी से लौटती हैं और quatrain को साथ मिलकर बंद करती हैं। Dylan Thomas की कविता में वे "Do not go gentle" और "Rage, rage" से शुरू होती हैं। दूसरी पंक्ति उनमें नहीं हो सकती, क्योंकि उस पर दूसरी तुक है (aba), इसलिए a और c गलत हैं।
+
+N: 2
+T: कविताएँ और उनके stanzas
+Q: कविता को उसके stanza से मिलाइए।
+[table]
+EXP: Chaucer से शुरू कीजिए: वे Spenser के जन्म से पहले लिख चुके थे, इसलिए B Spenserian stanza नहीं हो सकता, और rhyme royal उन्हीं का है। आठ पंक्तियों के अंत में Byron के मज़ाकिया couplets ottava rima हैं, और Shelley ने अपनी आखिरी, अधूरी कविता के लिए Dante की terza rima ली। c ने दोनों Italian रूपों को आपस में बदल दिया है।
+
+N: 3
+T: Scansion, Longfellow
+Q: Longfellow की *The Song of Hiawatha* की पंक्ति "By the shores of Gitche Gumee" को scan कीजिए। इसका metre क्या है?
+EXP: तय stress वाले शब्द फ़ैसला करते हैं: GIT-che और GU-mee दोनों भारी-हल्के हैं। वहाँ से पीछे चलिए तो BY the / SHORES of / GIT-che / GU-mee मिलता है, आठ syllables में चार trochees। Iambic tetrameter में भी आठ syllables होते हैं, पर उसमें stress "Gitche" के दूसरे हिस्से पर आ जाता।
+
+N: 4
+T: पंक्तियों की गिनती से रूप
+Q: इन रूपों को सबसे कम से सबसे ज़्यादा पंक्तियों के क्रम में लगाइए।
+[list]
+EXP: गिनती है 8, 9, 14, 19 और 39। *Ottava* का अर्थ आठवाँ है और *quatorze* का चौदह, इसलिए तीन चीज़ें अपने आप जगह पर आ जाती हैं। a ने आठ और नौ को उलट दिया है; याद रखिए कि Spenser ने आठ पंक्तियों के stanza में एक लंबी नौवीं पंक्ति जोड़ी।
+
+N: 5
+T: Blank verse, assertion और reason
+Q: दोनों कथन पढ़िए।
+Assertion (A): Milton की *Paradise Lost* blank verse में लिखी गई है।
+Reason (R): उसकी पंक्तियों में न rhyme है, न नियमित metre।
+a) A और R दोनों सही हैं, और R, A का कारण है
+b) A और R दोनों सही हैं, पर R, A का कारण नहीं है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: Reason का आधा हिस्सा सही है, इसीलिए वह ललचाता है: कविता में rhyme नहीं है। पर नियमित metre है, iambic pentameter। जिसमें दोनों न हों वह free verse है, और जो reason आधा गलत है वह गलत है।
+
+N: 6
+T: Anadiplosis
+Q: "The road led to a village, the village to an inn, and the inn to ruin." यह दोहराव का कौन-सा figure है?
+EXP: हर clause उसी शब्द से शुरू होता है जिस पर पिछला खत्म हुआ था, जैसे ज़ंजीर की कड़ियाँ। Anaphora हर clause की शुरुआत में एक ही शब्द दोहराता, और epistrophe हर clause के अंत में। Chiasmus में उन्हीं दो चीज़ों का उलटा क्रम चाहिए, a b b a, जबकि यहाँ नई चीज़ें आती जा रही हैं।
+
+N: 7
+T: Trope और scheme
+Q: इनमें से तीन schemes हैं, जो शब्दों को सजाते हैं पर उनका अर्थ नहीं बदलते। Trope कौन-सा है?
+EXP: Metonymy में शब्द अपने सामान्य अर्थ से मुड़ जाता है: "the crown" का मतलब अब सिर पर रखी चीज़ नहीं रहता। बाकी तीनों हर शब्द को उसके सीधे अर्थ में रखते हैं और क्रम या ध्वनि से काम करते हैं। पूछिए कि dictionary वाला अर्थ खिसका या नहीं; खिसका है तो figure trope है।
+
+N: 8
+T: Sonnet के प्रकार
+Q: Sonnet के बारे में इनमें से कौन-से कथन सही हैं?
+A. Petrarchan sestet का अंत couplet से होना ज़रूरी है।
+B. Shakespearean sonnet में सात rhyme ध्वनियाँ होती हैं।
+C. Spenserian sonnet के quatrains तुक से आपस में जुड़े होते हैं।
+D. Curtal sonnet में साधारण sonnet से ज़्यादा पंक्तियाँ होती हैं।
+E. *Volta* विचार के मोड़ का नाम है।
+a) केवल A, B और D
+b) केवल B, C और E
+c) केवल C, D और E
+d) केवल A, C और E
+EXP: *Curtal* का अर्थ है काटकर छोटा किया हुआ, इसलिए D गलत है, और आम sestets, cdecde और cdcdcd, में couplet नहीं होता, इसलिए A गलत है। A और D हटते ही एक ही option बचता है। Shakespeare की a से g तक सात ध्वनियाँ बनती हैं, जबकि Spenser b और c को एक quatrain से अगले में सौंपते हैं।
+
+N: 9
+T: Synecdoche
+Q: इनमें से किस वाक्य में synecdoche है?
+EXP: Hand मज़दूर का एक हिस्सा है, और हिस्सा पूरे आदमी के लिए खड़ा है। बाकी तीन में नाम किसी जुड़ी हुई चीज़ का है, टुकड़े का नहीं: न्यायाधीशों के लिए उनकी बैठने की जगह, किताबों के लिए लेखक, शासक के लिए इमारत। वे metonymy हैं।
+
+N: 10
+T: Rhyme के प्रकार
+Q: Rhyme के प्रकार को शब्दों की जोड़ी से मिलाइए।
+[table]
+EXP: शब्द बोलकर देखिए। *Cough* और *bough* सिर्फ़ कागज़ पर मिलते हैं, इसलिए C-I। *Hall* और *hell* में व्यंजन वही हैं और स्वर बदलता है, जो Wilfred Owen की pararhyme है। *Weeping, sleeping* हल्के syllable पर खत्म होता है, इसलिए feminine है; a ने पहले दो को आपस में बदल दिया है।
+
+N: 11
+T: Pastoral elegy की परंपराएँ
+Q: इनमें से कौन-सी बात pastoral elegy की आम विशेषता नहीं है?
+a) एक चुप श्रोता, जिसकी प्रतिक्रिया हम वक्ता के शब्दों से भाँपते हैं
+b) शोक करने वालों का एक-एक कर आना
+c) फूल, नदियाँ और जंगल जो दुख में शामिल होते हैं
+d) ऐसा अंत जो इस नुकसान में तसल्ली ढूँढ़ ले
+EXP: चुप श्रोता dramatic monologue की चीज़ है, जैसे Browning की "My Last Duchess" में। बाकी तीनों *Lycidas* में मिल जाते हैं: Camus और St Peter शोक करने आते हैं, फूलों को अर्थी के लिए बुलाया जाता है, और कविता फिर से उठे हुए Lycidas और "pastures new" पर खत्म होती है।
+
+N: 12
+T: Coleridge, Christabel
+Q: *Christabel* की भूमिका में Coleridge कहते हैं कि उनकी पंक्तियों में सात से बारह तक syllables हो सकते हैं, पर हर पंक्ति में accents चार ही मिलेंगे। यह किस तरह के metre का वर्णन है?
+EXP: जो चीज़ तय रहती है वही metre को नाम देती है, और यहाँ accents की गिनती तय है। Syllabic verse में syllables तय होते, जिन्हें Coleridge बदलने देते हैं। Free verse में दोनों में से कुछ तय नहीं होता। Quantitative metre Greek और Latin की तरह लंबे और छोटे syllables नापता है।

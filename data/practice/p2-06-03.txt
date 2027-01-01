@@ -1,0 +1,161 @@
+# id: pr-p2-06-03
+# title: Practice: English after Independence
+# paper: 2
+# lesson: p2-06-03
+
+N: 1
+U: 6
+T: Articles on language
+Q: Match the Articles of the Constitution with their subjects.
+| A. Article 345 | I. Language of the Supreme Court, the High Courts and Acts |
+| B. Article 348 | II. Official language or languages of a state |
+| C. Article 350A | III. Duty of the Union to develop Hindi |
+| D. Article 351 | IV. Teaching in the mother tongue at the primary stage |
+a) A-I, B-II, C-IV, D-III
+b) A-II, B-I, C-III, D-IV
+c) A-II, B-I, C-IV, D-III
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: 345 is the article of the states, 348 of the courts and laws, 350A of small children and 351 of Hindi. Start with 351 and 348, the two surest: they leave c and d, and a state's official language cannot be the subject of an article that carries the letter A, which was added later for minorities. Option b exchanges the last two.
+
+N: 2
+U: 6
+T: Official Languages (Amendment) Act, 1967
+Q: Under the Official Languages (Amendment) Act of 1967, English goes on beside Hindi until:
+a) the legislatures of all the states that have not adopted Hindi, and then both Houses of Parliament, resolve to end it
+b) the Supreme Court declares that Hindi is fully developed
+c) fifteen more years have passed from 1967
+d) the President ends it on the advice of a language commission
+ANS: a
+EXP: The Amendment turned Nehru's promise of 1959 into law, so the decision lies first with the states that do not use Hindi. Option c tempts because the Constitution worked with fifteen years, but that was the limit that had already run out in 1965. The commission of Article 344 can only advise.
+
+N: 3
+U: 6
+T: Order, 1949 to 1968
+Q: Arrange these in chronological order.
+A. Report of the Official Language Commission under B. G. Kher
+B. Official Languages Act
+C. Acceptance of the Munshi-Ayyangar formula
+D. National Policy on Education with the three-language formula
+E. Report of the Kothari Commission
+a) C, B, A, E, D
+b) A, C, B, E, D
+c) C, A, E, B, D
+d) C, A, B, E, D
+ANS: d
+EXP: 1949, 1956, 1963, 1966, 1968. The formula made the articles, the articles made the commission, and the commission came before the Act, so C, A, B is a chain of causes. Option c puts the Act after Kothari, but the Act had to be ready before the deadline of January 1965.
+
+N: 4
+U: 6
+T: Kher Commission, dissent
+Q: Which linguist, a member of the Official Language Commission of 1955, wrote a note of dissent from its report?
+a) Probal Dasgupta
+b) Suniti Kumar Chatterji
+c) D. P. Pattanayak
+d) Braj B. Kachru
+ANS: b
+EXP: Chatterji, the historian of the Bengali language, and P. Subbarayan of Madras did not accept the speed of the change to Hindi. Pattanayak is a tempting name from Indian language planning, but he belongs to the Central Institute of Indian Languages at Mysore, which was founded only in 1969.
+
+N: 5
+U: 6
+T: Eighth Schedule
+Q: Which statements about the Eighth Schedule are correct on 1 January 2027?
+A. Sanskrit has been in it since 1950.
+B. English was added to it in 1967.
+C. Rajasthani is one of its languages.
+D. Sindhi was the first language to be added to the original list.
+a) A and B only
+b) B and C only
+c) C and D only
+d) A and D only
+ANS: d
+EXP: Sanskrit was among the first fourteen and Sindhi came alone in 1967. English has never been added, though Frank Anthony asked for it in 1959. C tempts because the Sahitya Akademi gives awards in Rajasthani and in English, but these two are outside the Schedule.
+
+N: 6
+U: 6
+T: English after 1965
+Q: Read the assertion and the reason.
+Assertion A: English continued in the work of the Union after 26 January 1965.
+Reason R: The Constitution had declared English to be a national language of India.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: c
+EXP: English continued because the Official Languages Act of 1963 allowed it and the Amendment of 1967 secured it. The Constitution names no national language at all; it speaks only of official languages. Whoever accepts R as true has mixed up "associate official" and "national".
+
+N: 7
+U: 6
+T: Kunzru Committee
+Q: What was the main advice of the Kunzru Committee, which the UGC set up in 1955?
+a) Replace English by Hindi in all universities by 1960.
+b) Do not hurry the change of medium, and keep English as a well taught second language.
+c) Teach English literature only to students who want to become teachers.
+d) Begin English in the first class of the primary school.
+ANS: b
+EXP: The committee looked at the universities and warned against a quick change for which books and teachers were not ready. Option d is the advice of the National Knowledge Commission, half a century later. Option a is the opposite of its spirit, since it fixes a date.
+
+N: 8
+U: 6
+T: Bodies and phrases
+Q: Match the bodies with what they are remembered for.
+| A. Radhakrishnan Commission | I. English as a library language |
+| B. Kothari Commission | II. English from Class I |
+| C. National Knowledge Commission | III. Kannada as the first language in schools |
+| D. Gokak Committee | IV. Hindi as the federal language |
+a) A-IV, B-I, C-II, D-III
+b) A-I, B-IV, C-II, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: The Gokak Committee was about Karnataka, and every option has it right, so it gives no help. "Federal language" is a phrase of 1949, before the Constitution spoke of an official language, which puts IV with A. Option c exchanges Kothari and the Knowledge Commission: a library language is for university students who read, not for Class I.
+
+N: 9
+U: 6
+T: NEP 2020, two statements
+Q: Read the two statements on the National Education Policy 2020.
+Statement I: At least two of the three languages learnt at school should be native to India.
+Statement II: English should replace the home language as the medium from Grade 3.
+a) Both statements are true
+b) Both statements are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: The policy keeps the three-language formula with two Indian languages in it. It wants the home language as the medium until at least Grade 5, where possible, and preferably until Grade 8. Statement II sounds like the practice of many private schools, and that is why it tempts, but the policy argues against it.
+
+N: 10
+U: 6
+T: Institutes in order
+Q: Arrange these institutes in the order of their foundation.
+A. Central Institute of Indian Languages, Mysore
+B. English Language Teaching Institute, Allahabad
+C. Regional Institute of English, Bangalore
+D. Central Institute of English, Hyderabad
+a) B, D, C, A
+b) D, B, C, A
+c) B, C, D, A
+d) D, B, A, C
+ANS: a
+EXP: 1954, 1958, 1963, 1969. Allahabad was the first, so b and d go at once although Hyderabad is the more famous. The institute for the Indian languages came last; the country trained teachers of English before it founded a centre for its own languages.
+
+N: 11
+U: 6
+T: Frank Anthony, 1959
+Q: What did Frank Anthony ask Parliament to do in 1959?
+a) To make Hindi compulsory in Anglo-Indian schools
+b) To set up the Central Institute of English
+c) To add English to the Eighth Schedule
+d) To end the use of English in the High Courts
+ANS: c
+EXP: Anthony spoke for the Anglo-Indians, whose mother tongue is English, and wanted it listed among the languages of India. Nehru did not agree, but the debate led to the promise of 7 August 1959 that English would stay as long as the non-Hindi states wanted it. The Hyderabad institute had been opened the year before.
+
+N: 12
+U: 6
+T: Tamil Nadu and the formula
+Q: Which state's Assembly rejected the three-language formula in January 1968 and chose a policy of two languages?
+a) Karnataka
+b) Nagaland
+c) West Bengal
+d) Tamil Nadu
+ANS: d
+EXP: After the protests of 1965 and the election of 1967 the state, then still called Madras, decided for Tamil and English. Karnataka tempts because of the Gokak movement, but that was a quarrel of the 1980s about the place of Kannada. Nagaland made English its official language, which is another matter.

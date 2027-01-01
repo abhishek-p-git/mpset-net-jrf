@@ -1,0 +1,93 @@
+N: 1
+T: Charlotte Brontë, Jane Eyre
+Q: Jane Eyre जिन जगहों पर रहती है, उन्हें उसी क्रम में रखिए जिसमें वह वहाँ रहती है।
+[list]
+EXP: वह Gateshead में बच्ची है, Lowood में छात्रा और शिक्षिका, Thornfield में governess, Moor House में अपने रिश्तेदारों की मेहमान, और अंत में Ferndean में अंधे Rochester की पत्नी। विकल्प a ललचाता है, पर Moor House वह Thornfield से भागने के बाद ही पहुँचती है।
+
+N: 2
+T: Victorian नायिकाएँ
+Q: नायिकाओं को उपन्यासों से मिलाइए।
+[table]
+EXP: Lucy Snowe Charlotte Brontë की वह शिक्षिका है जो पराए शहर में पढ़ाती है, और Gwendolen वह घमंडी जुआ खेलने वाली है जिससे *Daniel Deronda* शुरू होती है। Margaret और Molly दोनों Gaskell की हैं, और b इन्हें बदल देता है: Margaret मिलों के शहर जाती है, Molly Gaskell के आख़िरी उपन्यास में डॉक्टर की बेटी है।
+
+N: 3
+T: Anne Brontë, The Tenant of Wildfell Hall
+Q: *The Tenant of Wildfell Hall* में हमें Helen Graham के बीते जीवन का पता कैसे चलता है?
+a) घर सँभालने वाली एक औरत से, जो उसे बचपन से जानती है
+b) मरने से पहले उसके पति के इक़बाल से
+c) अख़बार में छपी एक मुक़दमे की ख़बर से
+d) उसकी अपनी diary से, जो Gilbert Markham की चिट्ठियों के अंदर रखी है
+EXP: Gilbert एक दोस्त को लिखता है, और अपनी चिट्ठियों के बीच वह diary उतार देता है जो Helen ने उसे दी थी और जिसमें उसके शराबी पति Arthur Huntingdon की कहानी है। विकल्प a Emily Brontë का तरीक़ा है, *Wuthering Heights* में, जहाँ बीती बातें Nelly Dean सुनाती है।
+
+N: 4
+T: Trollope, Barsetshire उपन्यास
+Q: Trollope के इन Barsetshire उपन्यासों को छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1855, 1857, 1858, 1861 और 1867। सबसे मशहूर *Barchester Towers* है, इसलिए कई पाठक उसे पहले रख देते हैं, पर वह *The Warden* के Mr Harding की कहानी आगे बढ़ाती है। आख़िरी किताब तो अपने नाम में ही "Last" कहती है।
+
+N: 5
+T: George Eliot, Middlemarch
+Q: *Middlemarch* में Mr Casaubon का वह बड़ा काम कौन-सा है जो कभी पूरा नहीं होता?
+EXP: Casaubon साबित करना चाहते हैं कि सारी पौराणिक कथाएँ एक ही सच्ची परंपरा के टूटे टुकड़े हैं, पर वे German नहीं पढ़ते और नहीं जानते कि यह सवाल कब का पुराना हो चुका है। Primitive tissue वह चीज़ है जिसे डॉक्टर Lydgate खोजना चाहता है, इसलिए d सही उपन्यास से है, पर अधूरी महत्वाकांक्षा की दूसरी कहानी से।
+
+N: 6
+T: Collins, The Moonstone
+Q: *The Moonstone* के बारे में कौन-से कथन सही हैं?
+A. कहानी कई narrators सुनाते हैं।
+B. जासूस Inspector Bucket है।
+C. बूढ़ा नौकर Betteredge सलाह के लिए *Robinson Crusoe* खोलता है।
+D. Prologue भारत में घटता है।
+a) केवल A और B
+b) केवल A, C और D
+c) केवल B, C और D
+d) केवल A और D
+EXP: परिवार के काग़ज़ और गवाह एक के बाद एक आते हैं, नौकर जब भी मदद चाहता है *Robinson Crusoe* खोलता है, और Prologue 1799 में Seringapatam पर हमले का है। जासूस Sergeant Cuff है; Inspector Bucket Dickens की *Bleak House* में है, इसलिए B वाला हर विकल्प बाहर है।
+
+N: 7
+T: Sensation novel, लेखक
+Q: 1860 के दशक के इन उपन्यासों को उनके लेखकों से मिलाइए।
+[table]
+EXP: आम गड़बड़ी दो महिलाओं में होती है: Braddon ने सुनहरे बालों वाली Lady Audley (1862) लिखी, और Mrs Wood ने उस पत्नी की कहानी जो governess बनकर लौटती है (1861)। Reade ने *Hard Cash* (1863) में निजी पागलख़ानों पर हमला किया, और *No Name* (1862) Collins की रचनाओं में *The Woman in White* और *Armadale* के बीच आती है।
+
+N: 8
+T: George Eliot, Silas Marner
+Q: *Silas Marner* में Eppie का असली पिता कौन है?
+EXP: ज़मींदार के बड़े बेटे Godfrey ने Eppie की माँ से चोरी-छिपे शादी की थी, और जब Silas बच्ची को अपने यहाँ रखता है तो वह चुप रहता है। Dunstan उसका बुरा भाई है, जो बुनकर का सोना चुराता है। Aaron वह नौजवान है जिससे Eppie शादी करती है।
+
+N: 9
+T: Reade, ऐतिहासिक उपन्यास
+Q: Victorian युग का कौन-सा ऐतिहासिक उपन्यास Erasmus के माता-पिता की कहानी कहता है?
+a) Kingsley की *Hypatia*
+b) George Eliot की *Romola*
+c) Reade की *The Cloister and the Hearth*
+d) Thackeray की *The History of Henry Esmond*
+EXP: Gerard और Margaret पंद्रहवीं सदी के यूरोप में अलग कर दिए जाते हैं, और वह साधु बन जाता है क्योंकि उसे लगता है कि Margaret मर चुकी है; उनका बेटा विद्वान Erasmus है। शीर्षक उन दो जीवनों के नाम हैं जिनके बीच वह खिंचा रहता है: cloister यानी मठ, hearth यानी घर। *Romola* उसी सदी की है, पर Savonarola के Florence की।
+
+N: 10
+T: Charlotte Brontë, The Professor
+Q: यह assertion और reason पढ़िए।
+Assertion (A): *The Professor* वह पहला उपन्यास था जिसे Charlotte Brontë ने छपवाने के लिए पूरा किया।
+Reason (R): यह *Jane Eyre* से पहले छपा था।
+a) A और R दोनों सही हैं, और R, A की व्याख्या करता है
+b) A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: उन्होंने इसे *Jane Eyre* से पहले लिखा था, पर एक के बाद एक प्रकाशक ने मना किया, और यह 1857 में जाकर छपा, उनकी मृत्यु के दो साल बाद। इसलिए A सही है और R ग़लत। Brussels की वही यादें फिर से, और बेहतर ढंग से, *Villette* में काम आईं।
+
+N: 11
+T: George Eliot, Daniel Deronda
+Q: George Eliot की *Daniel Deronda* किस दृश्य से शुरू होती है?
+a) Dorothea और Celia अपनी माँ के गहने बाँटती हैं
+b) Gwendolen Harleth जुआ खेलती है और Deronda उसे देखता है
+c) एक बढ़ई काम करते हुए गाता है
+d) एक बुनकर को अपने चूल्हे के पास एक बच्ची मिलती है
+EXP: पहली पंक्ति है "Was she beautiful or not beautiful?", और जगह है Germany का एक जुआघर। विकल्प a *Middlemarch* के पहले अध्याय का है, और c *Adam Bede* की शुरुआत है। बुनकर वाली बच्ची *Silas Marner* की है।
+
+N: 12
+T: George Eliot, realism
+Q: *Adam Bede* के अध्याय 17 में realism का पक्ष लेते हुए George Eliot अपने पसंद के सच की तुलना किससे करती हैं?
+a) रोज़मर्रा के जीवन की Dutch तस्वीरों से
+b) देवताओं की Greek मूर्तियों से
+c) Gothic गिरजाघरों से
+d) शहर की सड़कों के photographs से
+EXP: उन्हें गमले के पास बैठी बूढ़ी औरत या गाँव की शादी वाली Dutch तस्वीरों में "delicious sympathy" मिलती है, और वे इन्हें फ़रिश्तों, पैग़ंबरों और वीर योद्धाओं के सामने रखती हैं। विकल्प b की मूर्तियाँ उस आदर्श सुंदरता की तरफ़ हैं जिसे वे कला का अकेला विषय नहीं बनाना चाहतीं।

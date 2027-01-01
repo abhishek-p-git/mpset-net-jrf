@@ -1,0 +1,160 @@
+# id: pr-p2-01-11
+# title: Practice: American drama
+# paper: 2
+# lesson: p2-01-11
+
+N: 1
+U: 1
+T: Glaspell, Trifles
+Q: In Susan Glaspell's *Trifles*, what do Mrs Hale and Mrs Peters find, understand as the motive, and hide from the men?
+a) A letter from another man
+b) The broken jars of cherry preserves
+c) A dead canary in the sewing box
+d) A rope with a knot used in quilting
+ANS: c
+EXP: The bird with its neck wrung tells the women what John Wright had done to everything that sang in his wife's life, and that his own death copies the bird's. The broken jars are in the play too, and that is why b tempts, but the men see them and laugh at them as "trifles". Nobody hides them.
+
+N: 2
+U: 1
+T: O'Neill, characters
+Q: Match the characters with the plays of Eugene O'Neill.
+| A. Yank | I. *The Iceman Cometh* |
+| B. Nina Leeds | II. *The Hairy Ape* |
+| C. Hickey | III. *Mourning Becomes Electra* |
+| D. Lavinia Mannon | IV. *Strange Interlude* |
+a) A-II, B-IV, C-I, D-III
+b) A-II, B-III, C-I, D-IV
+c) A-I, B-IV, C-II, D-III
+d) A-IV, B-II, C-I, D-III
+ANS: a
+EXP: Yank is the stoker who wants to "belong", so A-II, which removes c and d. The Mannons are O'Neill's House of Atreus, so D-III, and b falls. Hickey is a salesman like Willy Loman, but he sells the end of illusions in Harry Hope's saloon.
+
+N: 3
+U: 1
+T: Tennessee Williams, order
+Q: Arrange these plays by Tennessee Williams in the order of their first staging.
+A. *The Night of the Iguana*
+B. *A Streetcar Named Desire*
+C. *Cat on a Hot Tin Roof*
+D. *The Glass Menagerie*
+a) B, D, C, A
+b) D, B, A, C
+c) D, C, B, A
+d) D, B, C, A
+ANS: d
+EXP: The dates are 1944, 1947, 1955 and 1961. *The Glass Menagerie* made his name, which removes a. Then use the two Pulitzers in order, *Streetcar* before *Cat*, and keep *The Night of the Iguana* for the end of his great period.
+
+N: 4
+U: 1
+T: O'Neill, Mourning Becomes Electra
+Q: Which statement about *Mourning Becomes Electra* is NOT correct?
+a) Its three parts are *Homecoming*, *The Hunted* and *The Haunted*.
+b) The Furies come on the stage and drive Orin to a court that acquits him.
+c) The story is moved to New England after the Civil War.
+d) Ezra Mannon stands in the place of Agamemnon.
+ANS: b
+EXP: O'Neill keeps the crime of the *Oresteia* but leaves out the gods. Guilt works inside Orin, who shoots himself, and no court sets anybody free. Statement b describes *The Eumenides*, the third play of Aeschylus, and tempts a reader who knows the Greek source better than the copy.
+
+N: 5
+U: 1
+T: Odets, Waiting for Lefty
+Q: Assertion (A): In Odets's *Waiting for Lefty* some of the actors sit among the spectators and speak from there.
+Reason (R): The play treats the whole theatre as a union meeting at which a strike is to be decided.
+a) Both (A) and (R) are true, and (R) explains (A)
+b) Both (A) and (R) are true, but (R) does not explain (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: If the theatre is the meeting, the public are the members, and voices may come from any seat. So the reason explains the assertion. The title misleads many into thinking of Beckett, but here the waiting ends with the news of Lefty's murder and the cry "Strike!".
+
+N: 6
+U: 1
+T: Wilder, Our Town
+Q: Which statements about Thornton Wilder's *Our Town* are correct?
+A. It is played with almost no scenery.
+B. It is set in Grover's Corners, New Hampshire.
+C. The Stage Manager is a character who never speaks to the audience.
+D. Emily goes back after her death to live one day again.
+E. The day she chooses is her wedding day.
+a) A, C and E only
+b) B, D and E only
+c) A, B and D only
+d) A, B and C only
+ANS: c
+EXP: C is the reverse of the truth, since the Stage Manager speaks to us from the first line. That removes a and d. E is the trap: she is warned to choose an unimportant day, and takes her twelfth birthday. The wedding is in the second act, while she is alive.
+
+N: 7
+U: 1
+T: Miller, A View from the Bridge
+Q: In *A View from the Bridge*, who tells the story to the audience and comments on it like a Greek chorus?
+a) Eddie Carbone
+b) Alfieri
+c) Marco
+d) Rodolpho
+ANS: b
+EXP: Alfieri is the lawyer of the Brooklyn docks. He sees the disaster coming and, like a chorus, cannot stop it. Eddie is the hero whose passion for his wife's niece destroys him, and Marco and Rodolpho are the two immigrants whom he betrays.
+
+N: 8
+U: 1
+T: Hansberry, A Raisin in the Sun
+Q: In *A Raisin in the Sun*, who visits the Youngers to offer them money if they will stay away from Clybourne Park?
+a) Joseph Asagai
+b) George Murchison
+c) Willy Harris
+d) Karl Lindner
+ANS: d
+EXP: Lindner speaks for the white householders of Clybourne Park and is polite about it, which makes the scene worse. Willy Harris also matters to the family money: he runs off with what Walter Lee gave him. Asagai and Murchison are the two men who court Beneatha.
+
+N: 9
+U: 1
+T: Baraka, Dutchman
+Q: Which play shows a white woman and a young Black man who meet in a New York subway train, where she provokes him and then kills him?
+a) Edward Albee's *The Zoo Story*
+b) August Wilson's *Fences*
+c) Suzan-Lori Parks's *Topdog/Underdog*
+d) Amiri Baraka's *Dutchman*
+ANS: d
+EXP: Lula and Clay are the two people of *Dutchman* (1964), written while the author was still called LeRoi Jones. *The Zoo Story* is the tempting option because it too is a meeting of strangers that ends with a knife, but it has two white men on a bench in Central Park.
+
+N: 10
+U: 1
+T: Shepard and Mamet, settings
+Q: Match the plays with their settings.
+| A. *Buried Child* | I. The office of a university teacher |
+| B. *True West* | II. A farmhouse in Illinois |
+| C. *Oleanna* | III. An estate agents' office and a restaurant in Chicago |
+| D. *Glengarry Glen Ross* | IV. A mother's kitchen near Los Angeles |
+a) A-IV, B-II, C-I, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-II, B-III, C-IV, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: b
+EXP: Something is buried in the field, so *Buried Child* needs a farm: A-II, which removes a and d. *Oleanna* is a quarrel between a professor and a student, so C-I, and of the two that are left only b has it. Two plays are by Shepard (farm, kitchen) and two by Mamet (offices).
+
+N: 11
+U: 1
+T: Albee, Who's Afraid of Virginia Woolf?
+Q: Consider the two statements on *Who's Afraid of Virginia Woolf?*
+Statement I: It won the Pulitzer Prize for Drama in 1963.
+Statement II: Its acts are called "Fun and Games", "Walpurgisnacht" and "The Exorcism".
+a) Both statements are true
+b) Both statements are false
+c) Statement I is true, but Statement II is false
+d) Statement I is false, but Statement II is true
+ANS: d
+EXP: The jury chose the play, but the Pulitzer board refused it because of its language and subject, and no drama prize was given that year. Albee's Pulitzer plays are *A Delicate Balance*, *Seascape* and *Three Tall Women*. The third act is an exorcism because the invented son is driven out.
+
+N: 12
+U: 1
+T: August Wilson, Pittsburgh Cycle
+Q: Match August Wilson's plays with the decade that each one shows.
+| A. *Ma Rainey's Black Bottom* | I. 1950s |
+| B. *The Piano Lesson* | II. 1990s |
+| C. *Fences* | III. 1920s |
+| D. *Radio Golf* | IV. 1930s |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-I, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-I, B-IV, C-III, D-II
+ANS: a
+EXP: All four options have D-II, so the work is in the other three. Ma Rainey was a blues star of the 1920s, which leaves a and c. Troy Maxson in *Fences* was too old for baseball when it was opened to Black players in 1947, so his play must be in the 1950s, and that gives a.

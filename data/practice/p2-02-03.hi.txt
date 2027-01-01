@@ -1,0 +1,104 @@
+N: 1
+T: Shakespeare, Sonnets, समूह
+Q: इन sonnets को उस समूह से मिलाइए जिसमें वे आते हैं।
+| A. Sonnet 12 | I. Rival poet |
+| B. Sonnet 80 | II. Dark Lady |
+| C. Sonnet 138 | III. Cupid और उसकी मशाल |
+| D. Sonnet 154 | IV. Procreation sonnets |
+EXP: नंबर 1 से 17 नौजवान से बच्चा पैदा करने को कहते हैं, 78 से 86 में दूसरे कवि की बात है, 127 से 152 dark औरत पर हैं, और आख़िरी दो Cupid पर। विकल्प a इसलिए खींचता है कि उसकी पहली और आख़िरी जोड़ी सही है, पर 80 तो 127 से बहुत पहले आता है।
+
+N: 2
+T: Shakespeare, Sonnets, अलग रूप वाले
+Q: Shakespeare के इनमें से किस sonnet में सिर्फ़ बारह पंक्तियाँ हैं, सब की सब तुकांत couplets में?
+EXP: Sonnet 126, "O thou, my lovely boy", छह couplets से नौजवान वाले समूह को बंद करता है। Sonnet 99 खींचता है, क्योंकि उसका रूप भी अलग है, पर उसमें पंद्रह पंक्तियाँ हैं। Sonnet 145 में चार-चार feet की चौदह पंक्तियाँ हैं।
+
+N: 3
+T: Shakespeare, Sonnets, छपने का इतिहास
+Q: Shakespeare के sonnets के इतिहास की इन घटनाओं को समय के क्रम में रखिए।
+A. John Benson इन्हें बदले हुए क्रम में छापते हैं
+B. Francis Meres *Palladis Tamia* में इनका ज़िक्र करते हैं
+C. Thomas Thorpe quarto छापते हैं
+D. Edmond Malone quarto वाले पाठ पर लौटते हैं
+E. *The Passionate Pilgrim* में इनमें से दो छपते हैं
+EXP: तारीखें हैं 1598 (Meres), 1599 (*The Passionate Pilgrim*), 1609 (Thorpe), 1640 (Benson) और 1780 (Malone)। सबसे पास की जोड़ी पहली दो हैं। Meres ऐसे sonnets की बात करते हैं जिन्हें सिर्फ़ "his private friends" जानते थे, यानी तब तक कोई छपा नहीं था। इसलिए b ग़लत है।
+
+N: 4
+T: Shakespeare, Sonnet 130
+Q: Assertion (A): Sonnet 130 कहता है कि mistress की आँखें सूरज जैसी बिल्कुल नहीं हैं और उसके बाल काले तार हैं।
+Reason (R): बोलने वाला अब उससे प्रेम नहीं करता और उसका अपमान करना चाहता है।
+a) (A) और (R) दोनों सही हैं, और (R), (A) की व्याख्या करता है
+b) (A) और (R) दोनों सही हैं, पर (R), (A) की व्याख्या नहीं करता
+c) (A) सही है, पर (R) ग़लत है
+d) (A) ग़लत है, पर (R) सही है
+EXP: Couplet कहता है "I think my love as rare / As any she belied with false compare", यानी वह उससे प्रेम करता है और उन कवियों पर हँसता है जो अपनी ladies के बारे में झूठ लिखते हैं। निशाना blazon है, झूठी तुलनाओं की वह सूची। विकल्प a उन्हें खींचता है जो पंक्ति 13 से पहले रुक जाते हैं।
+
+N: 5
+T: Shakespeare, Sonnet 73
+Q: Sonnet 73, "That time of year thou mayst in me behold", में पास आती मौत की तीन छवियाँ किस क्रम में आती हैं?
+a) धुँधलका, पतझड़, बुझती आग
+b) बुझती आग, धुँधलका, पतझड़
+c) पतझड़, बुझती आग, धुँधलका
+d) पतझड़, धुँधलका, बुझती आग
+EXP: छवियाँ छोटी होती जाती हैं: साल का एक मौसम, दिन का अंत, आग की आख़िरी चमक। पहली पंक्ति "That time of year" पतझड़ को पहली जगह दे देती है, जिससे c और d बचते हैं। आग सबसे छोटी और अंत के सबसे पास है, इसलिए वह आख़िर में आती है।
+
+N: 6
+T: Shakespeare, पहली पंक्तियाँ
+Q: इनमें से कौन-सी पहली पंक्ति Shakespeare के sonnet की नहीं है?
+EXP: Huntsman वाली पंक्ति Spenser की *Amoretti* के Sonnet 67 की है, जहाँ हिरनी अपनी मर्ज़ी से लौट आती है। विकल्प a भी "Like as" से ही शुरू होता है, और जाल यही है: वह Shakespeare का Sonnet 60 है, जो भागते मिनटों पर है।
+
+N: 7
+T: Shakespeare, Venus and Adonis
+Q: *Venus and Adonis* के बारे में कौन-से कथन सही हैं?
+A. यह छह पंक्तियों के stanzas में है, जिनकी तुक ababcc है।
+B. यह Earl of Southampton को समर्पित है।
+C. इसमें Adonis प्रेम के लिए उतना ही उत्सुक है जितनी Venus।
+D. इसकी कहानी Ovid की *Metamorphoses* से आई है।
+E. यह *Lucrece* के बाद छपी।
+a) केवल A, B और D
+b) केवल A, C और D
+c) केवल B, D और E
+d) केवल A, B और E
+EXP: C ग़लत है, क्योंकि Shakespeare का Adonis राज़ी नहीं है: वह boar का शिकार करना चाहता है। E ग़लत है, क्योंकि *Venus and Adonis* 1593 की है और *Lucrece* 1594 की। C और E हटते ही सिर्फ़ a बचता है।
+
+N: 8
+T: Shakespeare, Lucrece
+Q: पति का इंतज़ार करते हुए Shakespeare की Lucrece अपना दुख किसमें ढूँढती है?
+a) Diana और Actaeon वाली एक tapestry में
+b) Tarquin के दिए एक दर्पण में
+c) Troy के गिरने की एक painting में
+d) Niobe की एक मूर्ति में
+EXP: वह painting में Troy को देखती है, Hecuba के चेहरे में अपना दुख पाती है, और Sinon की तस्वीर को नोच डालती है। Sinon वह झूठा है जिसने घोड़ा शहर में पहुँचवाया, और वह Tarquin की तरह ही ईमानदार दिखता है। रोने की मशहूर मिसाल Niobe है, इसलिए d खींचता है, पर वह इस दृश्य में नहीं है।
+
+N: 9
+T: Shakespeare, The Phoenix and the Turtle
+Q: "The Phoenix and the Turtle" में Threnos, यानी अंत का विलाप, कौन रचता है?
+a) हंस (the swan)
+b) Phoenix
+c) कौआ (the crow)
+d) Reason (बुद्धि)
+EXP: Reason देखती है कि दो एक हैं, उलझ जाती है, और फिर "the phoenix and the dove" के लिए विलाप रचती है। हंस को पहले ही अंतिम संस्कार में पादरी की तरह बुलाया गया है, जो मौत का संगीत गाए, इसलिए a खींचता है। Phoenix मर चुका है और इस कविता में फिर नहीं उठता।
+
+N: 10
+T: Sonnets पर आलोचक
+Q: Sonnet के बारे में "with this key / Shakespeare unlocked his heart" किसने लिखा?
+EXP: ये शब्द Wordsworth के sonnet "Scorn not the Sonnet" के हैं। Browning का नाम खींचता है, क्योंकि उन्होंने असहमत होने के लिए इन्हें दोहराया: "Did Shakespeare? If so, the less Shakespeare he!" Wilde ने Mr. W. H. पर कहानी लिखी, यह पंक्ति नहीं।
+
+N: 11
+T: Shakespeare, sonnets और समय
+Q: हर sonnet को उस जवाब से मिलाइए जो वह Time को देता है।
+| A. Sonnet 3 | I. प्रेम जो बदलता नहीं |
+| B. Sonnet 55 | II. नौजवान जैसा दिखने वाला बच्चा |
+| C. Sonnet 116 | III. शरीर की जगह आत्मा की फ़िक्र |
+| D. Sonnet 146 | IV. संगमरमर से ज़्यादा टिकने वाली कविता |
+EXP: Sonnet 3 नौजवान से कहता है कि "form another" face, 55 की शुरुआत "Not marble nor the gilded monuments" है, 116 प्रेम को "an ever-fixed mark" कहता है, और 146 "Poor soul" से बात करता है। Sonnet 55 वादा करता है कि कविता टिकेगी, यह नहीं कि प्रेम वैसा ही रहेगा, और इससे विकल्प a कट जाता है।
+
+N: 12
+T: Shakespeare, stanza के रूप
+Q: इन कथनों पर विचार कीजिए।
+Statement I: *Lucrece* में वही सात पंक्तियों वाला stanza है जो Chaucer ने *Troilus and Criseyde* में लिया था।
+Statement II: Shakespeare का Sonnet 145 छह feet की पंक्तियों में है, जैसे *Astrophel and Stella* का पहला sonnet।
+a) दोनों कथन सही हैं
+b) दोनों कथन ग़लत हैं
+c) Statement I सही है पर Statement II ग़लत है
+d) Statement I ग़लत है पर Statement II सही है
+EXP: *Lucrece* rhyme royal में है, ababbcc, यानी Chaucer का *Troilus* वाला stanza। Sonnet 145 का रूप अलग है, पर उसकी पंक्तियाँ आम से छोटी हैं, चार feet की, लंबी नहीं। Sidney के पहले sonnet में सच में छह feet हैं, और यही सही बात Statement II को सही जैसा दिखाती है।

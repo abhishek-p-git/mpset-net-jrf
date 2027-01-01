@@ -1,0 +1,89 @@
+N: 1
+T: Begum Rokeya, Sultana's Dream
+Q: Rokeya Sakhawat Hossain की *Sultana's Dream* के बारे में कौन-सा कथन सही है?
+a) यह बांग्ला में लिखी गई और लेखिका की मृत्यु के बाद अंग्रेज़ी में अनुवाद हुई।
+b) इसमें ऐसा देश है जहाँ पुरुष परदे में रहते हैं और स्त्रियाँ सूरज की गर्मी से ऊर्जा लेती हैं।
+c) यह Calcutta के एक लड़कियों के स्कूल की यथार्थवादी कहानी है।
+d) यह स्त्रियों की सेना के पड़ोसी राज्य को जीतने पर ख़त्म होती है।
+EXP: 1905 की Ladyland में पुरुष *mardana* में रहते हैं और खाना धूप से पकता है। Rokeya ने इसे अंग्रेज़ी में *The Indian Ladies' Magazine* के लिए लिखा। विकल्प d बात को उलट देता है: स्त्रियाँ हमला करने वाले दुश्मन को भगाती हैं, किसी को जीतती नहीं।
+
+N: 2
+T: Lal Behari Day, Bengal Peasant Life
+Q: *Bengal Peasant Life* Lal Behari Day के एक उपन्यास का बाद का शीर्षक है। पहले यह किस शीर्षक से छपा था?
+EXP: *Govinda Samanta, or The History of a Bengal Raiyat* 1874 में आई और 1878 में उसने वह नाम लिया जो ज़्यादा जाना जाता है। *Men and Rivers* लुभाती है क्योंकि वह भी ग़रीब बंगाल पर है, लेकिन वह Humayun Kabir का 1945 का उपन्यास है।
+
+N: 3
+T: भारतीय अंग्रेज़ी उपन्यास, पात्र
+Q: पात्र को उपन्यास से मिलाइए।
+[table]
+EXP: Moorthy Gandhi को Kanthapura तक लाता है, Margayya बरगद के नीचे उधार देता है, Hukum Chand Mano Majra के पास का magistrate है और Nanda Kaul Kasauli में अकेली रहती है। D चारों विकल्पों में एक जैसा है, इसलिए उससे कोई मदद नहीं मिलती: Moorthy और Margayya से शुरू कीजिए।
+
+N: 4
+T: भारतीय अंग्रेज़ी उपन्यास, क्रम
+Q: इन उपन्यासों को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: Narayan 1937, Ahmed Ali 1940, Khushwant Singh 1956, Arun Joshi 1968, Jhabvala 1975। विकल्प b सबसे पास की ग़लती है, जिसमें आख़िरी दो उलट गए हैं: याद रखिए कि *Heat and Dust* को Booker उसी साल मिला जिस साल *Azadi* आई, 1975।
+
+N: 5
+T: Raja Rao, Kanthapura की foreword
+Q: Assertion (A): Raja Rao *Kanthapura* को लंबे, दौड़ते हुए वाक्यों और देवताओं की कथाओं से भर देते हैं।
+Reason (R): वे *sthala-purana* के ढंग से लिखना चाहते थे, यानी वह पौराणिक इतिहास जो गाँव अपने बारे में सुनाता है।
+a) A और R दोनों सही हैं, लेकिन R, A की सही व्याख्या नहीं है
+b) A सही है, लेकिन R ग़लत है
+c) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+d) A ग़लत है, लेकिन R सही है
+EXP: Foreword कहती है कि भारत के हर गाँव की अपनी sthala-purana है और भारतीय ढंग की कथा बिना रुके, बिना अंत के चलती है। Achakka की शैली इसी योजना से निकलती है, इसलिए R ही A का कारण है, और a ज़रूरत से ज़्यादा सावधान है।
+
+N: 6
+T: R. K. Narayan, The Guide
+Q: Narayan के *The Guide* में Raju जेल किस वजह से जाता है?
+a) वह Mangal के गाँव वालों की बचत ठग लेता है
+b) वह एक काग़ज़ पर Rosie के जाली दस्तख़त करता है
+c) वह Malgudi के एक होटल में Marco पर हमला करता है
+d) वह Gandhi के नमक सत्याग्रह में हिस्सा लेता है
+EXP: Marco ने गहनों का जो डिब्बा भेजा है, उसे पाने के लिए वह Rosie के नाम से दस्तख़त करता है और बात उससे छिपाता है। Mangal के गाँव वाले बाद में आते हैं, उसके छूटने के बाद। Gandhi को मानने वाला नायक जो जेल जाता है, वह *Waiting for the Mahatma* का Sriram है।
+
+N: 7
+T: Sahitya Akademi Award, अंग्रेज़ी उपन्यास
+Q: Sahitya Akademi Award के विजेता को उस उपन्यास से मिलाइए जिस पर पुरस्कार मिला।
+[table]
+EXP: साल हैं 1967, 1982, 1986 और 1978। विकल्प b दोनों लेखिकाओं को बदल देता है, इसलिए एक को पक्का कीजिए: *Fire on the Mountain* की Nanda Kaul Anita Desai की नायिका है, और Emergency वाला उपन्यास *Rich Like Us* Nehru की भांजी का है।
+
+N: 8
+T: Partition के उपन्यास
+Q: इन कथनों को देखिए।
+A. *Train to Pakistan* में Juggut Singh मुस्लिम शरणार्थियों की रेलगाड़ी बचाने के लिए अपनी जान देता है।
+B. *Azadi* एक मुस्लिम परिवार के साथ Lucknow से Karachi तक चलती है।
+C. *A Bend in the Ganges* की कहानी का एक हिस्सा Andamans की जेल-बस्ती में है।
+D. *Sunlight on a Broken Column* Attia Hosain की है।
+इनमें से कौन-से सही हैं?
+a) सिर्फ़ A, C और D
+b) सिर्फ़ A, B और D
+c) सिर्फ़ B और C
+d) A, B, C और D
+EXP: सिर्फ़ B ग़लत है: *Azadi* हिंदू अनाज व्यापारी Lala Kanshi Ram के साथ Sialkot से दिल्ली तक चलती है। Lucknow का मुस्लिम परिवार Attia Hosain के उपन्यास का है, और फंदा वहीं से बना है।
+
+N: 9
+T: Mulk Raj Anand, Untouchable
+Q: *Untouchable* के अंत में Bakha की परेशानी के तीन जवाब सामने आते हैं। इनमें से कौन-सा उनमें नहीं है?
+a) Salvation Army के एक missionary की Christianity
+b) छुआछूत के ख़िलाफ़ Gandhi की अपील
+c) Flush toilet, जिससे मैला ढोने का काम ख़त्म हो जाए
+d) Ambedkar के नेतृत्व में बौद्ध धर्म अपनाना
+EXP: 1935 का उपन्यास लड़के के सामने missionary, महात्मा और मशीन को रखता है। Ambedkar ने बौद्ध धर्म 1956 में अपनाया, इसलिए साल से ही d बाहर हो जाता है।
+
+N: 10
+T: Kamala Markandaya, उपन्यास
+Q: Kamala Markandaya के किस उपन्यास में London में बरसों से बसा एक बूढ़ा भारतीय है जिसे नस्ली नफ़रत मौत तक ले जाती है?
+EXP: *The Nowhere Man* (1972) का Srinivas दशकों से London में रह रहा है, और अचानक उससे कहा जाता है कि अपने देश लौट जाओ। *The Coffer Dams* भी अंग्रेज़ों और भारतीयों को आमने-सामने रखता है, पर भारत में बन रहे एक बाँध पर।
+
+N: 11
+T: Arun Joshi, उपन्यास
+Q: Narrator या नायक को Arun Joshi के उपन्यास से मिलाइए।
+[table]
+EXP: Bhaskar *The Last Labyrinth* का बेचैन कारोबारी है, Rathor वह clerk जो क़बूल करता है, और Sindi हर जगह परदेसी। Romi वह दोस्त है जो Billy की अजीब कहानी सुनाता है, यानी वह narrator है, नायक नहीं, और इसीलिए वही कठिन चीज़ है।
+
+N: 12
+T: भारतीय अंग्रेज़ी लेखकों के पहले उपन्यास
+Q: किस जोड़ी में दोनों लेखकों का पहला छपा हुआ उपन्यास दिया गया है?
+EXP: *Nectar in a Sieve* 1954 की है और *Cry, the Peacock* 1963 की, और दोनों पहले उपन्यास हैं। बाक़ी हर जोड़ी में दूसरा हिस्सा सही है और पहला हिस्सा दूसरा उपन्यास है: Narayan ने *Swami and Friends* से, Anand ने *Untouchable* से और Sahgal ने *A Time to Be Happy* से शुरुआत की।

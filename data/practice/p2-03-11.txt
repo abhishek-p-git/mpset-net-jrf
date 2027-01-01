@@ -1,0 +1,162 @@
+# id: pr-p2-03-11
+# title: Practice: American fiction since 1900
+# paper: 2
+# lesson: p2-03-11
+
+N: 1
+U: 3
+T: Faulkner, The Sound and the Fury
+Q: *The Sound and the Fury* has four sections. Who is the only one of these who does NOT narrate a section in the first person?
+a) Benjy
+b) Quentin
+c) Jason
+d) Dilsey
+ANS: d
+EXP: The first three sections are spoken by the Compson brothers Benjy, Quentin and Jason. The fourth stays close to the servant Dilsey but is told in the third person, which is why she is often wrongly called a narrator.
+
+N: 2
+U: 3
+T: American novels and titles
+Q: Match the novel with the source of its title.
+| A. *For Whom the Bell Tolls* | I. John Keats |
+| B. *Tender Is the Night* | II. Robert Burns |
+| C. *Of Mice and Men* | III. John Donne |
+| D. *The Sound and the Fury* | IV. Shakespeare |
+a) A-III, B-I, C-II, D-IV
+b) A-III, B-II, C-I, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-III, C-II, D-IV
+ANS: a
+EXP: The bell is from Donne's Meditation XVII, "tender is the night" from "Ode to a Nightingale", mice and men from Burns's "To a Mouse", and the sound and fury from *Macbeth*. Option b is the tempting one if you give the soft phrase to Burns, but he wrote in Scots about a mouse.
+
+N: 3
+U: 3
+T: American Nobel laureates
+Q: Arrange these American novelists in the order in which they won the Nobel Prize in Literature.
+A. Saul Bellow
+B. Sinclair Lewis
+C. John Steinbeck
+D. Ernest Hemingway
+E. William Faulkner
+a) B, D, E, C, A
+b) E, B, D, A, C
+c) B, E, D, C, A
+d) B, E, C, D, A
+ANS: c
+EXP: Lewis 1930, Faulkner 1949, Hemingway 1954, Steinbeck 1962, Bellow 1976. Option a puts Hemingway before Faulkner because he is the better known, but Faulkner's prize came first.
+
+N: 4
+U: 3
+T: Fitzgerald, The Great Gatsby
+Q: Consider these statements about *The Great Gatsby*.
+A. The story is told by Nick Carraway, a cousin of Daisy.
+B. Gatsby himself is driving the car that kills Myrtle Wilson.
+C. Gatsby lives in East Egg, among families of old money.
+D. Gatsby's real name is James Gatz.
+Which are correct?
+a) A and B only
+b) A and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: Daisy is at the wheel of Gatsby's car, and he only says that he will take the blame, so B is false. He lives in West Egg, the side of the new rich, and looks across the water to East Egg, so C is false too.
+
+N: 5
+U: 3
+T: Morrison, characters
+Q: Match the character with the novel by Toni Morrison.
+| A. Pecola Breedlove | I. *Song of Solomon* |
+| B. Pilate | II. *Jazz* |
+| C. Nel Wright | III. *The Bluest Eye* |
+| D. Joe Trace | IV. *Sula* |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-I, C-III, D-II
+c) A-III, B-II, C-IV, D-I
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Pecola wants blue eyes, Pilate is the aunt of Milkman Dead, Nel is Sula's friend and Joe Trace shoots Dorcas in Harlem. Option a changes Pilate and Nel: remember that Nel and Sula are a pair.
+
+N: 6
+U: 3
+T: Ellison, Invisible Man
+Q: Assertion (A): The narrator of Ralph Ellison's *Invisible Man* calls himself invisible.
+Reason (R): A scientific experiment has made his body transparent to light.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: He is a man of flesh and bone, and he is invisible because people refuse to see him. The experiment belongs to H. G. Wells's *The Invisible Man* (1897), the book that this question wants you to confuse it with.
+
+N: 7
+U: 3
+T: Hemingway, heroes
+Q: Which pairing of hero and novel is wrong?
+a) Jake Barnes: *The Sun Also Rises*
+b) Robert Jordan: *A Farewell to Arms*
+c) Santiago: *The Old Man and the Sea*
+d) Harry Morgan: *To Have and Have Not*
+ANS: b
+EXP: Robert Jordan blows up the bridge in *For Whom the Bell Tolls*. The hero of *A Farewell to Arms* is Frederic Henry. Harry Morgan looks strange, but he really is the smuggler of the novel of 1937.
+
+N: 8
+U: 3
+T: Heller, Catch-22
+Q: What is the "catch" in Joseph Heller's *Catch-22*?
+a) A pilot who asks to be grounded as insane shows by asking that he is sane
+b) A deserter is pardoned only if he names twenty-two others
+c) Every bombing mission needs the consent of twenty-two officers
+d) A wounded man may go home only if he can walk to the plane
+ANS: a
+EXP: Only a madman would go on flying, but a madman must ask to be excused, and to fear danger is the sign of a healthy mind. So nobody gets out. The number has no meaning in the rule itself: options b and c only play with it.
+
+N: 9
+U: 3
+T: Black American fiction, chronology
+Q: Arrange these works in the order of their publication.
+A. *Kindred*
+B. *Cane*
+C. *Go Tell It on the Mountain*
+D. *Native Son*
+E. *Sula*
+a) D, B, C, E, A
+b) B, D, C, A, E
+c) B, C, D, E, A
+d) B, D, C, E, A
+ANS: d
+EXP: Toomer's *Cane* 1923, Wright's *Native Son* 1940, Baldwin's novel 1953, Morrison's *Sula* 1973, Butler's *Kindred* 1979. Option b is the near miss: it changes the two books of the 1970s.
+
+N: 10
+U: 3
+T: Pynchon, The Crying of Lot 49
+Q: In which novel does Oedipa Maas, named executor of a dead man's will, come upon signs of a secret postal system called Tristero?
+a) *White Noise*
+b) *City of Glass*
+c) *The Crying of Lot 49*
+d) *Gravity's Rainbow*
+ANS: c
+EXP: The short novel of 1966 ends at an auction, where "lot 49", a set of stamps, is about to be "cried", that is, called for sale. *Gravity's Rainbow* is also by Pynchon, but it is about rockets and Tyrone Slothrop.
+
+N: 11
+U: 3
+T: Walker, The Color Purple
+Q: Consider the two statements.
+Statement I: *The Color Purple* is an epistolary novel.
+Statement II: All the letters in it are addressed by Celie to God.
+a) Both Statement I and Statement II are true
+b) Statement I is true but Statement II is false
+c) Statement I is false but Statement II is true
+d) Both Statement I and Statement II are false
+ANS: b
+EXP: The whole book is in letters, so I is true. Celie begins by writing to God, but later she writes to her sister Nettie, and Nettie's own letters from Africa are included. The word "all" makes II false.
+
+N: 12
+U: 3
+T: American writers and groups
+Q: Which set contains only novels whose main setting is the Second World War or its aftermath?
+a) *The Naked and the Dead*, *Slaughterhouse-Five*, *Ceremony*
+b) *A Farewell to Arms*, *Catch-22*, *From Here to Eternity*
+c) *The Red Badge of Courage*, *Catch-22*, *Slaughterhouse-Five*
+d) *For Whom the Bell Tolls*, *The Naked and the Dead*, *Ceremony*
+ANS: a
+EXP: Mailer writes of the Pacific, Vonnegut of Dresden, and Silko of a veteran who comes home to Laguna. In b Hemingway's novel is about the First World War, in c Crane's is about the Civil War, and in d *For Whom the Bell Tolls* is about the civil war in Spain.

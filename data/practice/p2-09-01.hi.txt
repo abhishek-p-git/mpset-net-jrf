@@ -1,0 +1,103 @@
+N: 1
+T: Peirce, sign के प्रकार
+Q: List I के sign को List II में दिए Peirce के प्रकार से मिलाइए।
+| A. सुबह दिखी गीली सड़कें, रात की बारिश के sign के रूप में | I. Icon |
+| B. दोस्त के चेहरे का पेंसिल से बना चित्र | II. Symbol |
+| C. English शब्द *justice* | III. Index |
+EXP: सड़कें सचमुच बारिश की वजह से गीली हुईं, यानी रिश्ता असली है, इसलिए यह index है। चित्र समानता से काम करता है (icon), और शब्द convention से (symbol)। विकल्प c उन लोगों को ललचाता है जो "symbol" को आम बोलचाल के अर्थ में लेते हैं, यानी किसी चीज़ की जगह खड़ी तस्वीर।
+
+N: 2
+T: Genette, level और person
+Q: *Wuthering Heights* में नौकरानी Nelly Dean, Lockwood को Earnshaw परिवार की कहानी सुनाती है, जिसके घर में वह पली और काम करती रही। Genette के शब्दों में वह किस तरह की narrator है?
+a) Extradiegetic और heterodiegetic
+b) Extradiegetic और homodiegetic
+c) Intradiegetic और heterodiegetic
+d) Intradiegetic और homodiegetic
+EXP: दोनों सवाल एक-एक करके पूछिए। Nelly, Lockwood के narrative के अंदर बोलती है, इसलिए उसका level intradiegetic है; जो घटनाएँ वह सुनाती है उनमें वह खुद शामिल है, इसलिए वह homodiegetic है। विकल्प b खुद Lockwood का वर्णन है, और विकल्प c Scheherazade पर बैठता, जो दूसरों की कहानियाँ सुनाती है।
+
+N: 3
+T: Todorov, the fantastic
+Q: *The Fantastic* में Todorov की बात से कौन-से कथन मेल खाते हैं?
+A. Fantastic तभी तक रहता है जब तक पाठक कुदरती और अलौकिक वजह के बीच हिचकिचाता है।
+B. अगर अजीब घटनाओं की कोई कुदरती वजह निकल आए, तो रचना marvellous में चली जाती है।
+C. अगर प्रकृति के नए नियम मानने पड़ें, तो रचना marvellous में चली जाती है।
+D. जिस कहानी में भूत हो, वह fantastic ही है।
+a) केवल A और B
+b) केवल B और D
+c) केवल A और C
+d) केवल A, C और D
+EXP: हिचकिचाहट ही परिभाषा का दिल है (A), और अलौकिक को मान लेने से हम marvellous में पहुँचते हैं (C)। B में पड़ोसी गलत है: कुदरती वजह uncanny की ओर ले जाती है। D भूल जाता है कि जिस कहानी में भूत को बस मान लिया गया हो, वह पहले से marvellous है।
+
+N: 4
+T: Structuralist रचनाएँ, क्रम
+Q: इन रचनाओं को पहली बार छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1928, 1958, 1962, 1970 और 1979। Propp पश्चिम में 1958 के English अनुवाद से ही पहुँचे, और यही Lévi-Strauss की किताब का साल है, इसलिए b और d ललचा सकते हैं; पर Russian मूल तीस साल पुराना है।
+
+N: 5
+T: Genette, frequency
+Q: "Every evening that summer my uncle lit his pipe and told us about the war." जो narrator कई बार हुई बात को एक बार में सुनाता है, वह Genette के किस रूप का इस्तेमाल कर रहा है?
+a) iterative
+b) repeating narrative
+c) prolepsis
+d) ellipsis
+EXP: Iterative कई मिलती-जुलती घटनाओं को एक बार में समेट देता है, अक्सर "every evening" जैसे शब्दों के साथ। Repeating narrative इसका उलटा है: एक ही घटना कई बार सुनाई जाती है, जैसे उस उपन्यास में जहाँ चार लोग एक ही हत्या का वर्णन करें। Prolepsis का संबंध order से है और ellipsis का duration से, frequency से नहीं।
+
+N: 6
+T: Barthes, पाँच codes
+Q: List I में एक काल्पनिक उपन्यास के वाक्य हैं। हर वाक्य को List II में *S/Z* के उस code से मिलाइए जो उसमें सबसे ज़्यादा दिखता है।
+| A. "चिट्ठी किसने भेजी थी, और उस पर नाम क्यों नहीं था?" | I. Cultural code |
+| B. "उसने चाबी ली, आँगन पार किया और फाटक खोला।" | II. Hermeneutic code |
+| C. "पैसे देने से पहले उसने सिक्के दो बार गिने।" | III. Proairetic code |
+| D. "Nagpur की जून की हर दोपहर की तरह यह भी बेरहम थी।" | IV. Semic code |
+EXP: पहेली hermeneutic है, कामों की लड़ी proairetic है, स्वभाव का छोटा-सा संकेत (वह सावधान है या गरीब) semic है, और जो बात सब जानते हैं उसका सहारा cultural है। विकल्प a, B और C को उलट देता है: सिक्के गिनना भी एक काम है, पर उसका मतलब यह है कि उससे उस स्त्री के बारे में क्या पता चलता है, यह नहीं कि आगे क्या होगा।
+
+N: 7
+T: Lévi-Strauss, myth
+Q: Lévi-Strauss इनमें से कौन-सी बात नहीं मानेंगे?
+a) Myth अपने सारे रूपों से मिलकर बनता है।
+b) Myth की इकाई रिश्तों का एक गुच्छा है, कोई अकेली image नहीं।
+c) Mythical सोच oppositions के साथ काम करती है और उनके बीच पुल बनाने की कोशिश करती है।
+d) Critic का पहला फ़र्ज़ है myth का सबसे पुराना, यानी सच्चा, रूप ढूँढ निकालना।
+EXP: Lévi-Strauss के लिए कोई ऐसा सच्चा या पहला रूप नहीं है जिसकी बाकी सब नकल हों; Freud का Oedipus भी एक और रूप गिना जाता है। विकल्प a यही बात सीधे ढंग से कहता है, इसलिए a और d दोनों उनके नहीं हो सकते। विकल्प b और c, mytheme और binary सोच का वर्णन हैं।
+
+N: 8
+T: Greimas, actants
+Q: एक राजकुमारी बीमार पड़ती है। राजा एक युवा वैद्य को उसके लिए पहाड़ से जड़ी-बूटी लाने भेजता है; एक गड़रिया वैद्य को रास्ता दिखाता है और एक राक्षस रास्ता रोकता है। Greimas के model में SENDER कौन है?
+a) वैद्य
+b) राजा
+c) गड़रिया
+d) राक्षस
+EXP: Sender वह है जो खोज को शुरू करवाता है, और यहाँ वह राजा है। वैद्य subject है, जड़ी-बूटी object, राजकुमारी receiver, गड़रिया helper और राक्षस opponent। लोग अक्सर वैद्य चुन लेते हैं क्योंकि वह नायक है, पर खोज का नायक subject होता है।
+
+N: 9
+T: Focalisation और voice
+Q: Assertion (A): जिस उपन्यास में एक बूढ़ा अपने बचपन की कहानी सुनाता है, उसमें narrator और focaliser अलग हो सकते हैं।
+Reason (R): Genette के यहाँ "कौन बोलता है?" का सवाल "कौन देखता है?" के सवाल से अलग है।
+a) (A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है
+b) (A) और (R) दोनों सही हैं, पर (R), (A) की सही व्याख्या नहीं है
+c) (A) सही है, पर (R) गलत है
+d) (A) गलत है, पर (R) सही है
+EXP: बोलता बूढ़ा है, पर कई दृश्य वहीं तक सीमित हैं जो बच्चा देख और समझ सकता था। यह इसीलिए संभव है कि Genette में voice और mood दो अलग शीर्षक हैं, इसलिए "क्योंकि" वाली जाँच पास हो जाती है। विकल्प b के लिए ऐसा reason चाहिए जो सही हो पर किसी और बात के बारे में हो।
+
+N: 10
+T: Genette, transtextual रिश्ते
+Q: List I के उदाहरण को List II में दिए Genette के term से मिलाइए।
+| A. उपन्यास का epigraph और dedication | I. Hypertext |
+| B. *Odyssey* के साथ अपने रिश्ते में Joyce का *Ulysses* | II. Metatext |
+| C. *Ulysses* पर लिखा आलोचनात्मक निबंध | III. Paratext |
+EXP: जो किताब की दहलीज़ पर खड़ा है वह paratext है, जो रचना किसी पुरानी रचना पर उगी हो वह hypertext है, और text पर टिप्पणी metatext है। विकल्प a आखिरी दो को उलट देता है: *Ulysses*, Homer पर टिप्पणी नहीं करता, उन्हें नए सिरे से लिखता है।
+
+N: 11
+T: Eco, open और closed texts
+Q: *The Role of the Reader* में Umberto Eco, Superman comics और James Bond के उपन्यासों की चर्चा किसके उदाहरण के रूप में करते हैं?
+a) open texts
+b) closed texts
+c) writerly texts
+d) hypertexts
+EXP: ऐसी रचनाएँ औसत पाठक को एक तय रास्ते पर खींचना चाहती हैं, इसलिए Eco उन्हें closed कहते हैं। वे यह भी जोड़ते हैं कि अपने पाठक की इतनी कम कल्पना करने की वजह से ही उन्हें ऐसे ढंग से पढ़ा जा सकता है जो बनाने वालों ने सोचा भी न हो। "Writerly" Barthes का शब्द है और "hypertext" Genette का, इसलिए c और d दूसरे विचारकों के हैं।
+
+N: 12
+T: Narratology, किसने क्या किया
+Q: कौन-सा जोड़ा सही नहीं है?
+EXP: *Structural Semantics* (1966) Greimas की है। Todorov ने *Decameron* के अपने "grammar" में *narratology* शब्द गढ़ा और *The Poetics of Prose* लिखी। विकल्प a पर शक हो सकता है, क्योंकि यह square अक्सर बिना नाम के छपा मिलता है, पर है यह Greimas का ही।

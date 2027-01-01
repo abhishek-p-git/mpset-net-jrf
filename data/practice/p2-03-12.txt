@@ -1,0 +1,159 @@
+# id: pr-p2-03-12
+# title: Practice: Indian novels in English to 1980
+# paper: 2
+# lesson: p2-03-12
+
+N: 1
+U: 3
+T: Begum Rokeya, Sultana's Dream
+Q: Which statement about Rokeya Sakhawat Hossain's *Sultana's Dream* is correct?
+a) It was written in Bengali and translated into English after the author's death.
+b) It shows a country where men live in seclusion and women use the sun's heat as a source of power.
+c) It is a realistic story about a girls' school in Calcutta.
+d) It ends with an army of women conquering a neighbouring kingdom.
+ANS: b
+EXP: Ladyland of 1905 keeps its men in the *mardana* and cooks with sunlight. Rokeya wrote it in English for *The Indian Ladies' Magazine*. Option d turns the facts round: the women drive back an enemy who attacked them, they do not conquer anyone.
+
+N: 2
+U: 3
+T: Lal Behari Day, Bengal Peasant Life
+Q: *Bengal Peasant Life* is the later title of a novel by Lal Behari Day. Under what title did it first appear?
+a) *The Hindoo Wife*
+b) *Kandan the Patriot*
+c) *Govinda Samanta*
+d) *Men and Rivers*
+ANS: c
+EXP: *Govinda Samanta, or The History of a Bengal Raiyat* came out in 1874 and took its better known title in 1878. *Men and Rivers* tempts because it too is about poor Bengal, but that is Humayun Kabir's novel of 1945.
+
+N: 3
+U: 3
+T: Indian English novels, characters
+Q: Match the character with the novel.
+| A. Moorthy | I. *Train to Pakistan* |
+| B. Margayya | II. *Fire on the Mountain* |
+| C. Hukum Chand | III. *Kanthapura* |
+| D. Nanda Kaul | IV. *The Financial Expert* |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-III, C-I, D-II
+d) A-I, B-IV, C-III, D-II
+ANS: a
+EXP: Moorthy brings Gandhi to Kanthapura, Margayya lends money under the banyan tree, Hukum Chand is the magistrate near Mano Majra and Nanda Kaul lives alone at Kasauli. D is the same in all four options, so it helps nobody: start with Moorthy and Margayya.
+
+N: 4
+U: 3
+T: Indian English novels, chronology
+Q: Arrange these novels in the order of their publication.
+A. *Twilight in Delhi*
+B. *The Bachelor of Arts*
+C. *Heat and Dust*
+D. *Train to Pakistan*
+E. *The Foreigner*
+a) A, B, D, E, C
+b) B, A, D, C, E
+c) B, D, A, E, C
+d) B, A, D, E, C
+ANS: d
+EXP: Narayan 1937, Ahmed Ali 1940, Khushwant Singh 1956, Arun Joshi 1968, Jhabvala 1975. Option b is the near miss, with the last two exchanged: remember that *Heat and Dust* won the Booker in the same year as *Azadi* appeared, 1975.
+
+N: 5
+U: 3
+T: Raja Rao, foreword to Kanthapura
+Q: Assertion (A): Raja Rao fills *Kanthapura* with long, running sentences and with stories of gods.
+Reason (R): He wished to write in the manner of a *sthala-purana*, the legendary history that a village tells of itself.
+a) Both A and R are true, but R is not the correct explanation of A
+b) A is true, but R is false
+c) Both A and R are true, and R is the correct explanation of A
+d) A is false, but R is true
+ANS: c
+EXP: The foreword says that every village in India has its sthala-purana and that the Indian way of telling is breathless and endless. The style of Achakka's story follows from that plan, so R is the reason for A and a is too cautious.
+
+N: 6
+U: 3
+T: R. K. Narayan, The Guide
+Q: In Narayan's *The Guide*, what brings Raju to prison?
+a) He cheats the villagers of Mangal of their savings
+b) He forges Rosie's signature on a document
+c) He attacks Marco in a hotel at Malgudi
+d) He takes part in Gandhi's salt march
+ANS: b
+EXP: He signs her name to get hold of a box of jewels that Marco has sent, and hides the matter from her. The villagers of Mangal come later, after his release. The Gandhian hero who goes to prison is Sriram in *Waiting for the Mahatma*.
+
+N: 7
+U: 3
+T: Sahitya Akademi Award, English novels
+Q: Match the winner of the Sahitya Akademi Award with the novel that won it.
+| A. Bhabani Bhattacharya | I. *Fire on the Mountain* |
+| B. Arun Joshi | II. *Rich Like Us* |
+| C. Nayantara Sahgal | III. *Shadow from Ladakh* |
+| D. Anita Desai | IV. *The Last Labyrinth* |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-II, B-IV, C-III, D-I
+ANS: c
+EXP: The years are 1967, 1982, 1986 and 1978. Option b changes the two women, so fix one of them: Nanda Kaul of *Fire on the Mountain* is Anita Desai's heroine, and the Emergency novel *Rich Like Us* is by Nehru's niece.
+
+N: 8
+U: 3
+T: Partition novels
+Q: Consider these statements.
+A. In *Train to Pakistan* Juggut Singh gives his life to save a train of Muslim refugees.
+B. *Azadi* follows a Muslim family from Lucknow to Karachi.
+C. In *A Bend in the Ganges* part of the action takes place in the penal settlement of the Andamans.
+D. *Sunlight on a Broken Column* is by Attia Hosain.
+Which are correct?
+a) A, C and D only
+b) A, B and D only
+c) B and C only
+d) A, B, C and D
+ANS: a
+EXP: Only B is false: *Azadi* follows the Hindu grain merchant Lala Kanshi Ram from Sialkot to Delhi. It is the Muslim family of Attia Hosain's novel that lives in Lucknow, and that is the source of the trap.
+
+N: 9
+U: 3
+T: Mulk Raj Anand, Untouchable
+Q: Which of these is NOT one of the three answers to Bakha's trouble that are offered at the end of *Untouchable*?
+a) The Christianity of a Salvation Army missionary
+b) Gandhi's appeal against untouchability
+c) The flush toilet, which would end the work of scavengers
+d) Conversion to Buddhism under Ambedkar's leadership
+ANS: d
+EXP: The novel of 1935 sets the missionary, the Mahatma and the machine before the boy. Ambedkar's conversion to Buddhism came only in 1956, so the date alone rules d out.
+
+N: 10
+U: 3
+T: Kamala Markandaya, novels
+Q: Which novel by Kamala Markandaya has an old Indian, long settled in London, who is driven to his death by racial hatred?
+a) *The Coffer Dams*
+b) *The Nowhere Man*
+c) *A Handful of Rice*
+d) *Two Virgins*
+ANS: b
+EXP: Srinivas of *The Nowhere Man* (1972) has lived in London for decades and is suddenly told to go home. *The Coffer Dams* also sets British and Indians face to face, but at a dam site in India.
+
+N: 11
+U: 3
+T: Arun Joshi, novels
+Q: Match the narrator or hero with the novel by Arun Joshi.
+| A. Som Bhaskar | I. *The Apprentice* |
+| B. Ratan Rathor | II. *The Foreigner* |
+| C. Sindi Oberoi | III. *The Strange Case of Billy Biswas* |
+| D. Romi | IV. *The Last Labyrinth* |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-III, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Bhaskar is the restless businessman of *The Last Labyrinth*, Rathor the clerk who confesses, Sindi the foreigner everywhere. Romi is the friend who tells the strange story of Billy, so he is a narrator and not the hero, which makes him the hard item.
+
+N: 12
+U: 3
+T: First novels of Indian English writers
+Q: Which pair gives each writer's FIRST published novel?
+a) R. K. Narayan: *The Bachelor of Arts*; Raja Rao: *Kanthapura*
+b) Kamala Markandaya: *Nectar in a Sieve*; Anita Desai: *Cry, the Peacock*
+c) Mulk Raj Anand: *Coolie*; Arun Joshi: *The Foreigner*
+d) Nayantara Sahgal: *This Time of Morning*; Khushwant Singh: *Train to Pakistan*
+ANS: b
+EXP: *Nectar in a Sieve* is of 1954 and *Cry, the Peacock* of 1963, both first novels. In each of the other pairs the second half is right and the first half is a second novel: Narayan began with *Swami and Friends*, Anand with *Untouchable* and Sahgal with *A Time to Be Happy*.

@@ -1,0 +1,81 @@
+N: 1
+T: Greenblatt, Renaissance Self-Fashioning
+Q: Stephen Greenblatt की *Renaissance Self-Fashioning* छह लेखकों का अध्ययन करती है। इनमें से कौन उन छह में नहीं है?
+EXP: छह हैं More, Tyndale, Wyatt, Spenser, Marlowe और Shakespeare; उपशीर्षक *From More to Shakespeare* दोनों सिरे बता देता है। Bible के अनुवादक Tyndale बाहर के लगते हैं, पर वे हैं। Jonson Renaissance का बड़ा नाम है, इसलिए यही वह नाम है जिस पर आप चूक सकते हैं।
+
+N: 2
+T: New Historicists, रचनाएँ और लेखक
+Q: रचनाओं को उनके लेखकों से मिलाइए।
+[table]
+EXP: *Tropics* शब्द *trope* पर खेलता है, जो figure of speech के लिए White का शब्द है, इसलिए C, II है और option a गया। *Radical Tragedy* Dollimore ने लिखी, तो c गया। "Shaping Fantasies" *A Midsummer Night's Dream* पर Montrose का निबंध है, इससे महिला लेखकों पर लिखी *Nobody's Story* Gallagher के लिए बचती है।
+
+N: 3
+T: New Historicism और Cultural Materialism, क्रम
+Q: इन रचनाओं को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: *Metahistory* 1973, *Marxism and Literature* 1977, *Renaissance Self-Fashioning* 1980, *Political Shakespeare* 1985, *Faultlines* 1992। Williams की किताब British school की तैयारी करती है, पर White के बाद आती है। सिर्फ़ a और c, C से शुरू होते हैं, और 1970 के दशक के Williams, 1980 के Greenblatt से पहले आते हैं।
+
+N: 4
+T: Greenblatt, subversion और containment
+Q: assertion और reason पढ़िए।
+Assertion (A): "Invisible Bullets" में Greenblatt का तर्क है कि Henry वाले नाटकों में सत्ता पर उठाए गए शक आख़िर में राजशाही को कमज़ोर करते हैं।
+Reason (R): Greenblatt के लिए Renaissance की सत्ता ख़ुद वह subversion पैदा कर सकती थी जिसे वह फिर समेट लेती थी।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: R उनका subversion और containment वाला विचार ही है। A उसका उलटा कहता है: शक राजमुकुट को कमज़ोर नहीं करते, उसकी मदद करते हैं। जो critic सचमुच की कमज़ोरी देखना चाहे, वह British school के ज़्यादा पास है, इसीलिए c लुभाता है।
+
+N: 5
+T: Hayden White, emplotment के रूप
+Q: *Metahistory* में Hayden White चार इतिहासकारों को चार तरह के plot से जोड़ते हैं। मिलान कीजिए।
+[table]
+EXP: Michelet France के इतिहास को जनता की जीत की तरह सुनाते हैं (romance), Tocqueville ऐसी ताक़तें देखते हैं जिनसे कोई बच नहीं सकता (tragedy), Ranke झगड़ों का अंत मेल में देखते हैं (comedy), और Burckhardt irony वाली दूरी रखते हैं (satire)। Option a, Ranke और Tocqueville को आपस में बदल देता है, और इन्हीं दोनों को अलग रखना सबसे कठिन है।
+
+N: 6
+T: Geertz और Ryle, thick description
+Q: एक लड़के की पलक बंद होती है और खुलती है। देखने वाला बताता है कि यह फड़कना था, आँख मारना था, या किसी और के आँख मारने की नक़ल थी। thick description का मतलब दिखाने वाला यह उदाहरण Clifford Geertz ने किससे लिया?
+EXP: Geertz खुलकर कहते हैं कि यह वाक्यांश और पलक वाले लड़के, दोनों उन्होंने Oxford के दार्शनिक Gilbert Ryle से लिए। Lévi-Strauss कई cultures के नीचे छिपा structure ढूँढते हैं, जबकि thick description एक घटना के अर्थ पर, उसी के माहौल में, टिकी रहती है।
+
+N: 7
+T: Williams, dominant, residual, emergent
+Q: एक आधुनिक शहर में ज़्यादातर लोग bread दुकान से ख़रीदते हैं, पर कुछ परिवार आज भी त्योहार पर इकट्ठे होकर वैसे ही bread बनाते हैं जैसे उनके दादा-दादी बनाते थे, और उन्हें लगता है कि इससे वह मूल्य ज़िंदा रहता है जिसे बाज़ार नहीं मानता। Raymond Williams के शब्दों में यह practice है
+a) emergent
+b) residual
+c) archaic, और इसलिए बेअसर
+d) dominant
+EXP: Residual अतीत में बना होता है पर आज भी असर रखता है, और उसमें वे मूल्य हो सकते हैं जिन्हें dominant culture छोड़ देती है। Williams उसे *archaic* से अलग करते हैं, जिसे सब पूरी तरह बीती हुई चीज़ मानते हैं, इसलिए c जाल है। Emergent कोई नई practice होती।
+
+N: 8
+T: New Historicism और Cultural Materialism की तुलना
+Q: इनमें से कौन से statements सही हैं?
+A. Cultural Materialism इस पर ध्यान देता है कि आज के स्कूलों और थिएटरों में Shakespeare का इस्तेमाल कैसे होता है।
+B. New Historicism मुख्य रूप से United States में पनपा।
+C. Cultural Materialism राजनीतिक रूप से तटस्थ होने का दावा करता है।
+D. New Historicists अक्सर किसी anecdote से शुरू करते हैं।
+E. Raymond Williams का emergent वाला विचार इस बात से इनकार करता है कि culture बदल सकती है।
+EXP: Political commitment Cultural Materialism की चार पहचानों में से एक है, इसलिए C ग़लत है और option b गया। Emergent Williams का नाम है उभरते हुए नए अर्थों के लिए, इसलिए E ग़लत है और c और d भी गए।
+
+N: 9
+T: Greenblatt, Shakespearean Negotiations
+Q: "I began with the desire to speak with the dead." कौन सी किताब इस वाक्य से शुरू होती है?
+EXP: Greenblatt 1988 की अपनी किताब ऐसे ही शुरू करते हैं और फिर समझाते हैं कि मरे हुए लोग texts में अपने निशान छोड़ गए हैं। Derrida की *Specters of Marx* भी भूतों की बात करती है, पर उसकी शुरुआत अलग है। "The Burden of History" Hayden White का निबंध है, किताब नहीं।
+
+N: 10
+T: Representations, journal
+Q: 1983 में Berkeley में शुरू हुआ कौन सा journal New Historicism से सबसे ज़्यादा जुड़ा है?
+EXP: Greenblatt *Representations* शुरू करने वालों में थे, और Montrose का "Shaping Fantasies" इसी में छपा। *Scrutiny* Leavis के साथियों का Cambridge वाला journal था, और *Screen* British film theory का है। *Glyph* ने 1981 में "Invisible Bullets" छापा था, पर वह Johns Hopkins की एक series थी जो deconstruction से जुड़ी थी।
+
+N: 11
+T: New Historicism, तरीक़ा
+Q: एक critic *King Lear* पर New Historicist की तरह लिखना चाहता है। कौन सी योजना सबसे ठीक बैठती है?
+a) यह दिखाना कि नाटक में देखने और अंधेपन के बिंब मिलकर एक organic pattern बनाते हैं
+b) नाटक से यह साबित करना कि बुढ़ापे के बारे में Shakespeare निजी तौर पर क्या मानते थे
+c) यह दिखाना कि नाटक उस एक world picture का आईना है जो सारे Elizabethans में साझी थी
+d) Edgar के भूत चढ़ने के नाटक को 1603 के झूठी झाड़-फूँक वाले एक pamphlet के साथ पढ़ना और पूछना कि थिएटर को उससे क्या मिलता है
+EXP: साहित्यिक text को ग़ैर-साहित्यिक text के साथ रखना और देखना कि दोनों के बीच क्या आता-जाता है, यही तरीक़ा है, और यह Harsnett से लिया हुआ Greenblatt का अपना उदाहरण है। Option a New Critical है, b लेखक का मन ढूँढता है, और c Tillyard का old historicism है, जिसमें इतिहास सिर्फ़ परदा है।
+
+N: 12
+T: Cultural Materialism, Political Shakespeare
+Q: *Political Shakespeare: New Essays in Cultural Materialism* का afterword किसने लिखा?
+EXP: संपादकों ने यह शब्द Raymond Williams से लिया, और किताब का आख़िरी लेख भी उन्हीं का है। Greenblatt भी इस किताब में हैं, "Invisible Bullets" के साथ, इसलिए वे लुभाते हैं। Eagleton और Hall British Marxist चिंतक हैं, पर यह उन्होंने नहीं लिखा।

@@ -1,0 +1,157 @@
+# id: pr-p2-02-03
+# title: Practice: Shakespeare's sonnets and narrative poems
+# paper: 2
+# lesson: p2-02-03
+
+N: 1
+U: 2
+T: Shakespeare, Sonnets, groups
+Q: Match the sonnets with the group they belong to.
+| A. Sonnet 12 | I. The rival poet |
+| B. Sonnet 80 | II. The Dark Lady |
+| C. Sonnet 138 | III. Cupid and his torch |
+| D. Sonnet 154 | IV. The procreation sonnets |
+a) A-IV, B-II, C-I, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: Numbers 1 to 17 urge the young man to have a child, 78 to 86 speak of another poet, 127 to 152 are on the dark woman, and the last two are on Cupid. Option a tempts because its first and last pairs are right, but 80 lies well before 127.
+
+N: 2
+U: 2
+T: Shakespeare, Sonnets, irregular forms
+Q: Which of these sonnets by Shakespeare has only twelve lines, all in rhymed couplets?
+a) Sonnet 99
+b) Sonnet 145
+c) Sonnet 129
+d) Sonnet 126
+ANS: d
+EXP: Sonnet 126, "O thou, my lovely boy", closes the group for the young man with six couplets. Sonnet 99 is the tempting one, since it is irregular too, but it has fifteen lines. Sonnet 145 has fourteen lines of four feet.
+
+N: 3
+U: 2
+T: Shakespeare, Sonnets, printing
+Q: Arrange these events in the history of Shakespeare's sonnets in order of time.
+A. John Benson prints them in a changed order
+B. Francis Meres mentions them in *Palladis Tamia*
+C. Thomas Thorpe publishes the quarto
+D. Edmond Malone goes back to the quarto text
+E. *The Passionate Pilgrim* prints two of them
+a) B, E, C, A, D
+b) E, B, C, A, D
+c) B, C, E, D, A
+d) B, E, A, C, D
+ANS: a
+EXP: The dates are 1598 (Meres), 1599 (*The Passionate Pilgrim*), 1609 (Thorpe), 1640 (Benson) and 1780 (Malone). The close pair is the first two: Meres speaks of sonnets known only "among his private friends", which fits a time before any were in print, so b fails.
+
+N: 4
+U: 2
+T: Shakespeare, Sonnet 130
+Q: Assertion (A): Sonnet 130 says that the mistress's eyes are nothing like the sun and that her hairs are black wires.
+Reason (R): The speaker has stopped loving her and wishes to insult her.
+a) Both (A) and (R) are true, and (R) explains (A)
+b) Both (A) and (R) are true, but (R) does not explain (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: c
+EXP: The couplet says "I think my love as rare / As any she belied with false compare", so he loves her and laughs at poets who lie about their ladies. The target is the blazon, the list of false comparisons. Option a tempts anyone who stops before line 13.
+
+N: 5
+U: 2
+T: Shakespeare, Sonnet 73
+Q: In what order do the three images of approaching death come in Sonnet 73, "That time of year thou mayst in me behold"?
+a) Twilight, autumn, a dying fire
+b) A dying fire, twilight, autumn
+c) Autumn, a dying fire, twilight
+d) Autumn, twilight, a dying fire
+ANS: d
+EXP: The images shrink: a season of the year, the end of a day, the last glow of a fire. The first line, "That time of year", fixes autumn in first place, which leaves c and d. Fire is the smallest and nearest to the end, so it comes last.
+
+N: 6
+U: 2
+T: Shakespeare, opening lines
+Q: Which opening line is NOT from a sonnet by Shakespeare?
+a) "Like as the waves make towards the pebbled shore"
+b) "Like as a huntsman after weary chase"
+c) "When in disgrace with fortune and men's eyes"
+d) "Let me not to the marriage of true minds"
+ANS: b
+EXP: The huntsman opens Sonnet 67 of Spenser's *Amoretti*, where the deer comes back of her own will. Option a begins with the same two words, "Like as", and that is the trap: it is Shakespeare's Sonnet 60, on the passing minutes.
+
+N: 7
+U: 2
+T: Shakespeare, Venus and Adonis
+Q: Which statements about *Venus and Adonis* are correct?
+A. It is written in stanzas of six lines rhyming ababcc.
+B. It is dedicated to the Earl of Southampton.
+C. In it Adonis is as eager for love as Venus is.
+D. Its story comes from Ovid's *Metamorphoses*.
+E. It was printed after *Lucrece*.
+a) A, B and D only
+b) A, C and D only
+c) B, D and E only
+d) A, B and E only
+ANS: a
+EXP: C is wrong, because Shakespeare makes Adonis unwilling: he wants to hunt the boar. E is wrong, because *Venus and Adonis* is of 1593 and *Lucrece* of 1594. Without C and E only option a is left.
+
+N: 8
+U: 2
+T: Shakespeare, Lucrece
+Q: While she waits for her husband, Shakespeare's Lucrece looks for her own grief in:
+a) a tapestry of Diana and Actaeon
+b) a mirror given by Tarquin
+c) a painting of the fall of Troy
+d) a statue of Niobe
+ANS: c
+EXP: She studies the painted Troy, finds her sorrow in Hecuba's face, and tears at the figure of Sinon, the liar who got the horse into the city, because he looks honest as Tarquin did. Niobe is the usual figure of weeping, which makes d tempting, but she is not in this scene.
+
+N: 9
+U: 2
+T: Shakespeare, The Phoenix and the Turtle
+Q: In "The Phoenix and the Turtle", who composes the Threnos, the lament at the end?
+a) The swan
+b) The phoenix
+c) The crow
+d) Reason
+ANS: d
+EXP: Reason sees two who are one, is confused, and then makes the lament for "the phoenix and the dove". The swan is called earlier to the funeral as the priest who sings the death music, so a tempts. The phoenix is dead and does not rise in this poem.
+
+N: 10
+U: 2
+T: Critics on the sonnets
+Q: Who wrote of the sonnet that "with this key / Shakespeare unlocked his heart"?
+a) Robert Browning
+b) William Wordsworth
+c) John Keats
+d) Oscar Wilde
+ANS: b
+EXP: The words are in Wordsworth's sonnet "Scorn not the Sonnet". Browning is the tempting choice because he quoted them in order to disagree: "Did Shakespeare? If so, the less Shakespeare he!" Wilde wrote a story about Mr. W. H., not this line.
+
+N: 11
+U: 2
+T: Shakespeare, the sonnets and time
+Q: Match each sonnet with the answer it gives to Time.
+| A. Sonnet 3 | I. Love that does not alter |
+| B. Sonnet 55 | II. A child who looks like the young man |
+| C. Sonnet 116 | III. Care for the soul instead of the body |
+| D. Sonnet 146 | IV. Verse that outlasts marble |
+a) A-II, B-I, C-IV, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-II, B-IV, C-III, D-I
+ANS: b
+EXP: Sonnet 3 asks the youth to "form another" face, 55 opens with "Not marble nor the gilded monuments", 116 calls love "an ever-fixed mark", and 146 speaks to the "Poor soul". Sonnet 55 promises that the poem will last, not that love stays the same, and this rules out option a.
+
+N: 12
+U: 2
+T: Shakespeare, stanza forms
+Q: Consider the statements.
+Statement I: *Lucrece* uses the seven-line stanza that Chaucer had used in *Troilus and Criseyde*.
+Statement II: Shakespeare's Sonnet 145 is written in lines of six feet, like the first sonnet of *Astrophel and Stella*.
+a) Both statements are true
+b) Both statements are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: c
+EXP: *Lucrece* is in rhyme royal, ababbcc, Chaucer's stanza for *Troilus*. Sonnet 145 is irregular, but its lines are shorter than usual, with four feet, not longer. Sidney's first sonnet does have six feet, and that true detail makes Statement II sound right.

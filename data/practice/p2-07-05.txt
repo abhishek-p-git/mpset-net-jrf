@@ -1,0 +1,155 @@
+# id: pr-p2-07-05
+# title: Practice: Everyday life, space, postmodern and digital culture
+# paper: 2
+# lesson: p2-07-05
+
+N: 1
+U: 7
+T: Foucault, heterotopia
+Q: A cemetery, a ship and a theatre are real places, yet each stands apart from ordinary space and follows its own rules. Which term does Foucault use for such places?
+a) Utopia
+b) Non-place
+c) Heterotopia
+d) Panopticon
+ANS: c
+EXP: In "Of Other Spaces" heterotopias are real places that mirror or reverse the rest of society. A utopia is the tempting neighbour, but it does not exist anywhere. Non-place is Augé's term for places without memory or relation, and a cemetery is full of memory.
+
+N: 2
+U: 7
+T: Augé, non-places
+Q: Which of these would Marc Augé call a non-place?
+a) The transit lounge of an international airport
+b) A village square with its old banyan tree
+c) A family shrine in the courtyard of a house
+d) A neighbourhood tea stall where the same men meet each day
+ANS: a
+EXP: A place, for Augé, holds relations, history and identity; the lounge holds none, and everyone there is only a passenger. The tea stall looks poor and modern enough to tempt you, but its daily meetings make relations, so it is a place.
+
+N: 3
+U: 7
+T: De Certeau, la perruque
+Q: A clerk writes a poem on the office computer during working hours. Under which idea would Michel de Certeau place this act?
+a) A strategy, because it follows a plan
+b) A tactic, because it uses the time and ground of another
+c) Interpellation, because the clerk obeys a call
+d) Panopticism, because the clerk is watched
+ANS: b
+EXP: This is *la perruque*, one of de Certeau's own kinds of example: the weak have no place of their own and use a chance on the other's ground. A strategy needs an institution with its own place, which is here the firm and not the clerk.
+
+N: 4
+U: 7
+T: Baudrillard, stages of the image
+Q: Arrange Baudrillard's stages of the image in the right order.
+A. It masks the absence of a basic reality.
+B. It has no relation to any reality whatever.
+C. It is the reflection of a basic reality.
+D. It masks and distorts a basic reality.
+a) C, A, D, B
+b) D, C, A, B
+c) C, D, B, A
+d) C, D, A, B
+ANS: d
+EXP: The image moves away from the real step by step: true copy, false copy, cover for something that is not there, and pure simulacrum. The trap is a, which changes the middle two; an image must first distort a reality before it can hide that there is none.
+
+N: 5
+U: 7
+T: Memory studies, terms and scholars
+Q: Match the term with the scholar.
+| A. Postmemory | I. Pierre Nora |
+| B. Sites of memory | II. Maurice Halbwachs |
+| C. Collective memory | III. Jan Assmann |
+| D. Communicative and cultural memory | IV. Marianne Hirsch |
+a) A-IV, B-I, C-II, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: Hirsch settles A and leaves a and b. Nora directed the large French work on *lieux de mémoire*, so B is I. Halbwachs had put forward the collective frame of memory in the 1920s, long before the others.
+
+N: 6
+U: 7
+T: Douglas, purity and dirt
+Q: "Shoes are not dirty in themselves, but it is dirty to place them on the dining-table." Which idea does this example illustrate?
+a) The culinary triangle of Lévi-Strauss
+b) The normate of Garland-Thomson
+c) Conspicuous consumption in Veblen
+d) Dirt as "matter out of place" in Mary Douglas
+ANS: d
+EXP: Douglas argues in *Purity and Danger* (1966) that dirt is never a thing by itself but an offence against order. Lévi-Strauss is close, since he also reads food and order through culture, but his triangle is raw, cooked and rotten.
+
+N: 7
+U: 7
+T: Haraway, cyborg
+Q: Which two statements fit Donna Haraway's "A Cyborg Manifesto"?
+A. Women should return to nature and to the figure of the goddess.
+B. The border between organism and machine can no longer be held.
+C. Technology is always an enemy of feminism.
+D. A politics without a fixed, natural identity of woman is possible.
+a) A and C only
+b) B and D only
+c) A and D only
+d) B and C only
+ANS: b
+EXP: Haraway ends by preferring the cyborg to the goddess, so A is the exact reverse. She is aware of the military origin of much technology, but she asks feminists to take it over and not simply to reject it, which makes C false.
+
+N: 8
+U: 7
+T: Manovich, principles of new media
+Q: Which of these is NOT among the principles of new media that Lev Manovich lists in *The Language of New Media*?
+a) Numerical representation
+b) Modularity
+c) Cult value
+d) Variability
+ANS: c
+EXP: Manovich's five principles are numerical representation, modularity, automation, variability and transcoding. Cult value is from Walter Benjamin's essay on the work of art and describes the sacred object that exists only once, the opposite of a digital file.
+
+N: 9
+U: 7
+T: Space and everyday life, order of works
+Q: Arrange these works in the order of their first publication.
+A. *The Production of Space*
+B. *The Poetics of Space*
+C. *Non-Places*
+D. *The Practice of Everyday Life*
+E. *Postmodern Geographies*
+a) B, A, D, E, C
+b) A, B, D, E, C
+c) B, A, E, D, C
+d) B, D, A, C, E
+ANS: a
+EXP: Bachelard 1958, Lefebvre 1974, de Certeau 1980, Soja 1989, Augé 1992. Bachelard's book on the house and the daydream is the oldest, and Augé's airports come last, which leaves a and c; de Certeau is nine years before Soja.
+
+N: 10
+U: 7
+T: Foucault, surveillance
+Q: Read the assertion and the reason.
+Assertion (A): In the Panopticon good order can continue even when the central tower is empty.
+Reason (R): The guards in the tower punish the prisoners in public as a warning to others.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is false, but R is true
+d) A is true, but R is false
+ANS: d
+EXP: Order continues because prisoners cannot know whether they are being watched, and so they watch themselves. Public punishment belongs to the older system that *Discipline and Punish* describes in its opening pages, and the Panopticon replaces it.
+
+N: 11
+U: 7
+T: Lefebvre, conceived space
+Q: The plan of a new city drawn by its chief architect belongs, in Lefebvre's scheme, to
+a) spatial practice, or perceived space.
+b) representational space, or lived space.
+c) representations of space, or conceived space.
+d) absolute space, which existed before society.
+ANS: c
+EXP: Representations of space are the space of planners, engineers and experts: space as it is thought out. The two long names look alike, so fix them: a *representation of* space is a drawing of it, while *representational* space is the one people live and dream in.
+
+N: 12
+U: 7
+T: Hayles, posthuman
+Q: What does N. Katherine Hayles argue against in *How We Became Posthuman*?
+a) The use of computers in literary study
+b) The belief that information can exist without any body or material form
+c) The idea that humans and machines can work together
+d) The claim that science fiction deserves serious criticism
+ANS: b
+EXP: Hayles tells how information "lost its body" in the thinking of cybernetics, and she wants to bring the body back. She is not against machines and reads science fiction with care, so the other options turn her into the technophobe she is not.

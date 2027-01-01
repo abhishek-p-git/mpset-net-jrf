@@ -1,0 +1,153 @@
+# id: pr-p2-05-09
+# title: Practice: Methods of teaching English
+# paper: 2
+# lesson: p2-05-09
+
+N: 1
+U: 5
+T: Anthony, approach, method, technique
+Q: In Edward Anthony's scheme of 1963, match the level with the example.
+| A. Approach | I. The learners repeat each line of a dialogue after the tape |
+| B. Method | II. Language is speech, and speech is a set of habits |
+| C. Technique | III. An overall plan for presenting the language in graded lessons built on dialogues and drills |
+a) A-II, B-III, C-I
+b) A-III, B-II, C-I
+c) A-II, B-I, C-III
+d) A-I, B-III, C-II
+ANS: a
+EXP: Approach is a belief, method is the plan that follows from it, and technique is what one can see in the classroom. The sentence about habits is a belief, the graded plan is the method, and repeating a line is a technique. Option b swaps belief and plan, the usual slip, because in everyday speech "approach" also means a way of doing things.
+
+N: 2
+U: 5
+T: Gattegno, Silent Way
+Q: In which method would you find coloured Cuisenaire rods, sound charts called Fidel, and a teacher who says very little?
+a) Suggestopedia
+b) Total Physical Response
+c) Community Language Learning
+d) The Silent Way
+ANS: d
+EXP: Caleb Gattegno used the rods, known from the teaching of arithmetic, so that learners could build sentences about them with little help. He wanted teaching to be subordinated to learning. In Total Physical Response the teacher talks a great deal, in commands, so b is the opposite of silence.
+
+N: 3
+U: 5
+T: Curran, Community Language Learning
+Q: Learners sit in a circle. One says a sentence in the mother tongue, the teacher standing behind gives it quietly in English, the learner repeats it to the group, and the talk is recorded. Whose method is this, and what is the teacher's role?
+a) Lozanov; the teacher is an authority
+b) Curran; the teacher is a counsellor
+c) Asher; the teacher is a director
+d) Terrell; the teacher is a source of input
+ANS: b
+EXP: This is a session of Community Language Learning. Charles Curran took the relation of counsellor and client as his model, so that the learner, at first fully dependent, grows independent. In Suggestopedia too there is a relaxed mood, but there the teacher reads long dialogues with authority while music plays.
+
+N: 4
+U: 5
+T: Books on language teaching, order
+Q: Arrange these books in the order of publication.
+A. *The Lexical Approach* (Michael Lewis)
+B. *Notional Syllabuses* (D. A. Wilkins)
+C. *Beyond Methods* (B. Kumaravadivelu)
+D. *The Natural Approach* (Krashen and Terrell)
+a) B, D, A, C
+b) D, B, A, C
+c) B, A, D, C
+d) B, D, C, A
+ANS: a
+EXP: The years are 1976, 1983, 1993 and 2003. The order of ideas helps if the years are gone: communicative syllabuses first, then input, then chunks, and last the book whose title says that the time of methods is over. Option d puts that farewell before Lewis, ten years too early.
+
+N: 5
+U: 5
+T: Prabhu, types of task
+Q: Learners get a list of five hotels with prices, distances and facilities, and the needs of a family of four. They must work out which hotel suits the family best on the given facts. In N. S. Prabhu's terms this is mainly:
+a) an information-gap activity
+b) an opinion-gap activity
+c) a reasoning-gap activity
+d) a mechanical drill
+ANS: c
+EXP: In a reasoning gap the learner derives something new from given information by inference, and the answer can be defended from the facts. In an information gap, the tempting choice, one learner holds facts that another lacks and has to pass them on; here everyone has the same list. An opinion gap asks for a personal feeling with no right answer.
+
+N: 6
+U: 5
+T: Kumaravadivelu, postmethod pedagogy
+Q: Which of these is NOT one of the three principles of B. Kumaravadivelu's postmethod pedagogy?
+a) Particularity
+b) Plausibility
+c) Practicality
+d) Possibility
+ANS: b
+EXP: The three are particularity, practicality and possibility. *Plausibility* tempts because it also begins with P and also belongs to this debate, but it is N. S. Prabhu's word: the teacher's "sense of plausibility" from his paper of 1990.
+
+N: 7
+U: 5
+T: Audiolingual Method, errors
+Q: Assertion (A): In the Audiolingual Method the teacher corrects errors at once and arranges the lesson so that few errors can happen.
+Reason (R): Audiolingual teaching treats errors as a natural and useful sign of the learner's developing system.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: c
+EXP: If language is habit, a repeated error becomes a bad habit, so it must be stopped at once; A is right. R describes the view of error analysis and of communicative teaching, which came later. Option a tempts because R is true of language learning as we see it now, but the statement is about audiolingual teaching.
+
+N: 8
+U: 5
+T: Lewis, Lexical Approach
+Q: "Language consists of grammaticalised lexis, not lexicalised grammar." What follows from this for the classroom?
+a) Grammar rules should be taught first and words filled in later
+b) Learners should learn long lists of single words with translations
+c) Words should be avoided until the sounds are mastered
+d) Learners should notice and record ready chunks and collocations
+ANS: d
+EXP: Michael Lewis means that we speak mainly in word combinations, with grammar in a helping role. So the unit to learn is the chunk, such as *by the way* or *make a decision*. Option b also gives weight to words and therefore tempts, but single words in a list are just what Lewis would not want.
+
+N: 9
+U: 5
+T: Dodson, Bilingual Method
+Q: Which statements are true of C. J. Dodson's Bilingual Method?
+A. The teacher gives the meaning of a new sentence in the mother tongue.
+B. The learners translate each sentence into the mother tongue and write it down.
+C. Practice after the first step goes on in the target language.
+D. It is the same as the Grammar-Translation Method under a new name.
+a) A and B only
+b) A and C only
+c) B and D only
+d) A, C and D only
+ANS: b
+EXP: Dodson lets the teacher, not the pupil, use the mother tongue, and only as a quick way to the meaning of a whole sentence. After that the class drills and speaks in the new language. The word *bilingual* makes people think of translation exercises, but the aim is speech, and no translation by pupils is asked for, so B and D are false.
+
+N: 10
+U: 5
+T: Willis, task-based lesson
+Q: Arrange the parts of a task-based lesson in the order given by Jane Willis.
+A. Report: pairs tell the class what they found
+B. Language focus: the class looks at useful forms
+C. Pre-task: the teacher introduces the topic
+D. Planning: pairs prepare how to tell the class
+E. Task: pairs solve the problem
+a) C, B, E, D, A
+b) C, E, A, D, B
+c) C, E, D, A, B
+d) B, C, E, D, A
+ANS: c
+EXP: The task cycle has three steps, task, planning and report, and the study of language comes after it. Options a and d put the forms before the task; that is the older plan of presentation, practice and production. Option b lets the pairs report before they have prepared the report.
+
+N: 11
+U: 5
+T: Canale and Swain, strategic competence
+Q: A tourist has forgotten the word "towel" and says, "I need the thing to make myself dry after the bath." Which part of communicative competence, in the terms of Canale and Swain, is at work?
+a) Strategic competence
+b) Grammatical competence
+c) Discourse competence
+d) Linguistic competence in Chomsky's sense
+ANS: a
+EXP: Strategic competence is the skill of keeping the talk going when something is missing, by describing, miming or asking. The sentence is correct in grammar as well, which makes b tempting, but that is not what saves the situation. Discourse competence links sentences into a whole text and was added by Canale in 1983.
+
+N: 12
+U: 5
+T: Howatt, weak and strong CLT
+Q: A. P. R. Howatt distinguished a weak and a strong version of Communicative Language Teaching. Which classroom shows the STRONG version?
+a) The teacher explains the past tense, and the class then uses it in a role play
+b) The class repeats a dialogue and then changes the names in it
+c) The teacher presents a pattern in a situation, the class practises and then produces it
+d) The class plans a school trip in English, and language is noticed only as the need arises
+ANS: d
+EXP: The strong version says that language is learned *through* communicating: "using English to learn it". In a the language is taught first and then given a chance to be used, which is the weak version, "learning to use English". Option c is the PPP lesson of Situational Language Teaching, and b is audiolingual.

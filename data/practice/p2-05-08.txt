@@ -1,0 +1,157 @@
+# id: pr-p2-05-08
+# title: Practice: How languages are learned
+# paper: 2
+# lesson: p2-05-08
+
+N: 1
+U: 5
+T: Corder, error and mistake
+Q: A learner writes "She go to college" in an essay. When the teacher points at the sentence, the learner sees nothing wrong in it and explains that "go" is the verb for going. In S. Pit Corder's terms this is:
+a) a mistake, because it is a matter of performance
+b) an error, because it shows the learner's present state of competence
+c) a lapse caused by hurry
+d) a case of positive transfer
+ANS: b
+EXP: Corder keeps *error* for a wrong form that the learner cannot correct, because the rule is not yet known. A mistake is a slip that the same person could put right at once, so the learner's explanation rules out a and c. Positive transfer is help from the first language, and it produces right forms, not wrong ones.
+
+N: 2
+U: 5
+T: Selinker, five processes
+Q: Which of these is NOT among the five central processes of interlanguage that Larry Selinker named in 1972?
+a) Language transfer
+b) Transfer of training
+c) Strategies of second language communication
+d) Parameter resetting
+ANS: d
+EXP: Selinker's five are language transfer, transfer of training, strategies of second language learning, strategies of second language communication, and overgeneralisation. Parameter resetting belongs to the later work that applied Chomsky's principles and parameters to second languages. Option b tempts because it sounds like ordinary classroom drill, but it is on his list: it means errors caused by the way something was taught.
+
+N: 3
+U: 5
+T: SLA theorists and their terms
+Q: Match the scholars with their ideas.
+| A. Zoltán Dörnyei | I. Input becomes intake only when it is noticed |
+| B. Richard Schmidt | II. Investment in a language |
+| C. Bonny Norton | III. Basic interpersonal skills and academic proficiency |
+| D. Jim Cummins | IV. The ideal L2 self |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-III, C-II, D-I
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-III, C-IV, D-I
+ANS: c
+EXP: Cummins is the surest pair: BICS and CALP, so D-III, and only a and c are left. They differ in Dörnyei and Norton. The ideal L2 self is Dörnyei's term for the speaker one dreams of being, and investment is Norton's reply to the psychological idea of motivation, so c.
+
+N: 4
+U: 5
+T: Language learning, order of ideas
+Q: Arrange these in the order in which they were published.
+A. Selinker's paper "Interlanguage"
+B. Lado's *Linguistics Across Cultures*
+C. Swain's paper on comprehensible output
+D. Corder's "The Significance of Learners' Errors"
+a) B, D, A, C
+b) D, B, A, C
+c) B, A, D, C
+d) B, D, C, A
+ANS: a
+EXP: The dates are 1957, 1967, 1972 and 1985. Each idea answers the one before it: errors are predicted from the first language, then studied for themselves, then seen as part of a system, and only after Krashen comes the question of output. Option c puts the system before the study of errors that led to it.
+
+N: 5
+U: 5
+T: Contrastive analysis
+Q: Assertion (A): The strong version of contrastive analysis lost ground in the late 1960s and after.
+Reason (R): Many learners made errors that could not be traced to their mother tongue, and many predicted errors did not appear.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct but R is not correct
+d) A is not correct but R is correct
+ANS: a
+EXP: The strong version promised that a comparison of two languages would predict the errors. When learners of different mother tongues made the same errors, such as *goed*, the promise broke, so R is the very reason for A. Option b tempts those who know both facts but do not join them with "because".
+
+N: 6
+U: 5
+T: Krashen, conditions of the monitor
+Q: According to Krashen, a speaker can use the monitor only when certain conditions are met. Which of these are the conditions?
+A. The speaker has enough time
+B. The speaker attends to form
+C. The speaker has lived in the target country
+D. The speaker knows the rule
+a) A and B only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: The monitor is an editor that works with learned rules. An editor needs time, must look at the form, and must know the rule. Living abroad gives input and may help acquisition, but it has nothing to do with the editing of what one says, so C falls and with it options c and d.
+
+N: 7
+U: 5
+T: Long, negotiation of meaning
+Q: A learner says, "Yesterday I buy a book." The partner answers, "Oh, you bought a book yesterday? Which one?" In the study of interaction, this reply is best described as:
+a) a comprehension check
+b) a display question
+c) a mechanical drill
+d) a recast
+ANS: d
+EXP: A recast gives the learner's sentence back in the right form while the talk goes on. A comprehension check asks whether the *listener* has followed the speaker ("Do you see?"), and here nobody asks that. A display question is one whose answer the teacher already knows.
+
+N: 8
+U: 5
+T: U-shaped development
+Q: A child first says "went", some months later "goed", and later again "went". What is the best explanation of the middle stage?
+a) The child has begun to imitate a playmate's error
+b) The child has lost a habit because it was not reinforced
+c) The child has found the past tense rule and applies it too widely
+d) The child has reached the end of the critical period
+ANS: c
+EXP: The first "went" was learned as a whole word. Then the child finds the rule "add *-ed*" and uses it even where English makes an exception; this is overgeneralisation, and the path is called U-shaped. Option b is the behaviourist answer, but it cannot say where a form comes from that the child was never taught.
+
+N: 9
+U: 5
+T: Lambert, subtractive bilingualism
+Q: A tribal child is taught only in the state language from the first day at school, is told that the home language is useless, and slowly loses it. Which term names this result?
+a) Additive bilingualism
+b) Subtractive bilingualism
+c) Coordinate bilingualism
+d) Simultaneous bilingualism
+ANS: b
+EXP: Wallace Lambert calls bilingualism subtractive when the new language pushes out the old one, and additive when it is gained at no cost to the first. Coordinate describes how two sets of meanings are stored in the mind, not what happens to a language. Simultaneous means that both were learned from birth, which the story excludes.
+
+N: 10
+U: 5
+T: Lenneberg, critical period
+Q: Which finding would be the strongest support for Eric Lenneberg's Critical Period Hypothesis?
+a) Children in many countries babble at about the same age
+b) Adults learn new words in their first language all their lives
+c) Pupils with integrative motivation often get better marks
+d) A person deprived of language until the teens never gains full grammar, in spite of training
+ANS: d
+EXP: The hypothesis says that the door to a full first language closes at about puberty. Only d shows what happens when the door is missed, and the case of Genie is quoted for it. Option a is evidence for an inborn timetable in general, not for an end of it, and b would rather show that vocabulary stays open.
+
+N: 11
+U: 5
+T: Vygotsky and Krashen compared
+Q: Which statements are correct?
+A. Vygotsky's zone of proximal development is defined by what a learner can do with help.
+B. Krashen's *i + 1* describes input a little above the learner's present level.
+C. Both terms were introduced in the same book.
+D. Scaffolding, as Bruner and his colleagues use the word, is support that is taken away as the learner gains skill.
+a) A, B and D only
+b) A and C only
+c) B, C and D only
+d) A, B, C and D
+ANS: a
+EXP: The two ideas look alike, since both point one step ahead, and teachers often quote them together. But Vygotsky wrote in Russia and died in 1934, half a century before Krashen, so C is false. The first is about help between people, the second about the language that reaches the learner.
+
+N: 12
+U: 5
+T: Sources of error
+Q: Match the learner's sentence or form with the likely source. The learner's mother tongue is Hindi.
+| A. "Two childrens was playing" | I. Transfer of a sound pattern from the first language |
+| B. "iskool" for *school* | II. A rule of English applied too widely |
+| C. "the thing for cutting paper" for *scissors* | III. Fossilization |
+| D. The same wrong form kept for thirty years in spite of daily use | IV. Strategy of communication |
+a) A-I, B-II, C-IV, D-III
+b) A-II, B-I, C-III, D-IV
+c) A-II, B-I, C-IV, D-III
+d) A-IV, B-I, C-II, D-III
+ANS: c
+EXP: Begin with D, since "kept for thirty years" can only be fossilization; that removes b. The extra vowel before /sk/ comes from Hindi sound habits, so B-I removes a. *Childrens* adds the plural rule to a word that is already plural, an intralingual error, and describing a thing whose name you lack is a strategy of communication.

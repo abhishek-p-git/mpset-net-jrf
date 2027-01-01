@@ -1,0 +1,154 @@
+# id: pr-p2-04-08
+# title: Practice: Indian prose in English
+# paper: 2
+# lesson: p2-04-08
+
+N: 1
+U: 4
+T: Dean Mahomet, Travels
+Q: Which of these is generally named as the first book written and published in English by an Indian?
+a) Ram Mohan Roy's *The Precepts of Jesus*
+b) Dean Mahomet's *Travels*
+c) Pandita Ramabai's *The High-Caste Hindu Woman*
+d) Dadabhai Naoroji's *Poverty and Un-British Rule in India*
+ANS: b
+EXP: *The Travels of Dean Mahomet* came out at Cork in Ireland in 1794, when Roy was still a young man. Option a (1820) is tempting because Roy is the first great name, but he is not the first author of a book.
+
+N: 2
+U: 4
+T: Roy and Gandhi, the dialogue
+Q: What do Ram Mohan Roy's first tract against sati (1818) and Gandhi's *Hind Swaraj* (1909) have in common as pieces of writing?
+a) Both were first written in Gujarati
+b) Both were written in prison
+c) Both are letters to a Governor-General
+d) Both are dialogues between two opposed speakers
+ANS: d
+EXP: Roy lets an Advocate and an Opponent of the practice argue, and Gandhi lets an impatient Reader question an Editor. Option c is tempting because Roy did write to Lord Amherst, but that was the letter of 1823 on education.
+
+N: 3
+U: 4
+T: Gandhi, Hind Swaraj
+Q: Which three does Gandhi name in *Hind Swaraj* as having made India poor?
+A. Railways
+B. Temples
+C. Lawyers
+D. Doctors
+E. Weavers
+a) A, C and D
+b) A, B and E
+c) B, C and D
+d) C, D and E
+ANS: a
+EXP: Each has a chapter of its own: railways spread plague and famine, lawyers live by quarrels, and doctors let us go on with bad habits. Weavers are on the good side for Gandhi, who wanted the handloom back, so b and d fall at once.
+
+N: 4
+U: 4
+T: Gandhi, My Experiments with Truth
+Q: Which book, read on a train journey in South Africa in 1904, does Gandhi say changed his life at once?
+a) Tolstoy's *War and Peace*
+b) Thoreau's *Walden*
+c) Ruskin's *Unto This Last*
+d) Carlyle's *On Heroes*
+ANS: c
+EXP: He read Ruskin on the way from Johannesburg to Durban, started the Phoenix settlement soon after, and later retold the book in Gujarati as *Sarvodaya*. Thoreau and Tolstoy also influenced him, but Thoreau's text was "Civil Disobedience" and Tolstoy's was *The Kingdom of God Is Within You*.
+
+N: 5
+U: 4
+T: Nehru, works
+Q: Arrange these books by Jawaharlal Nehru in the order of publication.
+A. *The Discovery of India*
+B. *Letters from a Father to His Daughter*
+C. *An Autobiography*
+D. *Glimpses of World History*
+a) B, C, D, A
+b) D, B, C, A
+c) B, D, A, C
+d) B, D, C, A
+ANS: d
+EXP: The years are 1929, 1934-35, 1936 and 1946. The letters to a girl of ten open the list, so b goes, and the book of Ahmadnagar Fort closes it, so c goes. Option a exchanges *Glimpses* and the *Autobiography*, which lie closest together.
+
+N: 6
+U: 4
+T: Ambedkar, Annihilation of Caste
+Q: Assertion (A): *Annihilation of Caste* was never delivered as a speech.
+Reason (R): The society in Lahore that had invited Ambedkar objected to parts of the text, and he refused to change it.
+a) Both A and R are true, but R does not explain A
+b) A is true, but R is false
+c) Both A and R are true, and R explains A
+d) A is false, but R is true
+ANS: c
+EXP: The Jat-Pat-Todak Mandal read the text in advance and cancelled its conference of 1936, so Ambedkar printed it at his own cost. The refusal is the cause of the cancelled speech, which is why R explains A.
+
+N: 7
+U: 4
+T: Ambedkar, the idea of caste
+Q: Against those who defend caste as a division of labour, Ambedkar answers in *Annihilation of Caste* that it is
+a) a division of labourers in grades, one above the other
+b) a custom that the British invented
+c) a division of land between families
+d) a fair reward for work in a former life
+ANS: a
+EXP: Every society divides labour, but caste divides the workers themselves and ranks them for life, without regard to talent or wish. Option d is the traditional defence by *karma*, which Ambedkar attacks.
+
+N: 8
+U: 4
+T: Naipaul, books on India
+Q: Match V. S. Naipaul's books with their matter.
+| A. *An Area of Darkness* | I. Essays and reports from several continents |
+| B. *India: A Wounded Civilization* | II. India as many groups that awake and speak for themselves |
+| C. *India: A Million Mutinies Now* | III. The Emergency and an old culture that lacks new ideas |
+| D. *The Writer and the World* | IV. The first journey to the land of his grandparents |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-III, C-II, D-I
+c) A-IV, B-II, C-III, D-I
+d) A-I, B-III, C-II, D-IV
+ANS: b
+EXP: The dates help: 1964 for the first visit, 1977 for the book written during the Emergency, 1990 for the hopeful book. Option c exchanges the second and third, whose words "wounded" and "mutinies" both sound angry, but the mutinies are for Naipaul a good sign.
+
+N: 9
+U: 4
+T: Dalit autobiographies, titles
+Q: Match the Dalit autobiographies with the meaning of their titles.
+| A. *Joothan* | I. Saw-edged leaves of the palmyra |
+| B. *Karukku* | II. A share of the harvest paid for village service |
+| C. *Aaydan* | III. Food left on the plate |
+| D. *Baluta* | IV. Woven cane baskets |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-I, C-II, D-IV
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Valmiki's title is leftover food, Bama's the double-edged leaf, Urmila Pawar's the baskets of her mother and Daya Pawar's the payment to village servants. *Joothan* and *Baluta* both have to do with food received, which is the trap in option a.
+
+N: 10
+U: 4
+T: Ghosh, In an Antique Land
+Q: What does Amitav Ghosh look for in old papers in *In an Antique Land* (1992)?
+a) The route of opium ships to China
+b) The traces of Bomma, the Indian slave of a medieval Jewish merchant
+c) The lost plays of a Sanskrit poet
+d) The letters of his grandmother from Dhaka
+ANS: b
+EXP: The papers come from the store-room of a synagogue in Cairo, and the search goes side by side with Ghosh's stay in Egyptian villages. Option a fits his Ibis novels, and a grandmother from Dhaka belongs to *The Shadow Lines*.
+
+N: 11
+U: 4
+T: Arundhati Roy, essays
+Q: Arundhati Roy's essay "The Doctor and the Saint" was written as an introduction to which book?
+a) Gandhi's *Hind Swaraj*
+b) Valmiki's *Joothan*
+c) Ambedkar's *Annihilation of Caste*
+d) Sen's *The Argumentative Indian*
+ANS: c
+EXP: The doctor is Ambedkar and the saint is Gandhi; the essay opens the annotated edition of 2014 and takes the doctor's side. Option a tempts because of the saint, but the book introduced is the doctor's.
+
+N: 12
+U: 4
+T: Indian essayists since 1980
+Q: Which of these pairs is NOT correct?
+a) *A Corner of a Foreign Field*: Ranajit Guha, on peasant revolts
+b) *The Argumentative Indian*: Amartya Sen, on the tradition of public debate
+c) *The Great Derangement*: Amitav Ghosh, on climate change and fiction
+d) *The Other Side of Silence*: Urvashi Butalia, on voices from Partition
+ANS: a
+EXP: *A Corner of a Foreign Field* (2002) is Ramachandra Guha's history of Indian cricket, with a title from Rupert Brooke. Ranajit Guha, the founder of *Subaltern Studies*, did write on peasant revolts, in *Elementary Aspects of Peasant Insurgency* (1983), so only the title gives the trap away.

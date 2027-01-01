@@ -1,0 +1,98 @@
+N: 1
+T: Glaspell, Trifles
+Q: Susan Glaspell के *Trifles* में Mrs Hale और Mrs Peters को ऐसी कौन सी चीज़ मिलती है जिससे वे हत्या की वजह समझ जाती हैं और जिसे वे पुरुषों से छिपा देती हैं?
+a) किसी दूसरे पुरुष की चिट्ठी
+b) cherry के मुरब्बे के टूटे मर्तबान
+c) सिलाई के डिब्बे में एक मरी हुई canary
+d) रज़ाई की सिलाई वाली गाँठ लगी एक रस्सी
+EXP: मरोड़ी हुई गर्दन वाली चिड़िया औरतों को बता देती है कि John Wright ने पत्नी के जीवन की हर गाने वाली चीज़ के साथ क्या किया, और यह भी कि उसकी अपनी मौत चिड़िया की मौत जैसी ही है। टूटे मर्तबान भी नाटक में हैं, इसलिए b ललचाता है, पर उन्हें पुरुष देखते हैं और "trifles" कहकर हँसते हैं। उन्हें कोई नहीं छिपाता।
+
+N: 2
+T: O'Neill के पात्र
+Q: पात्रों का मिलान Eugene O'Neill के नाटकों से कीजिए।
+[table]
+EXP: Yank वह मज़दूर है जो "belong" करना चाहता है, इसलिए A-II, और c और d हटते हैं। Mannon परिवार O'Neill का House of Atreus है, इसलिए D-III, और b भी गिरता है। Hickey भी Willy Loman की तरह salesman है, पर Harry Hope के शराबख़ाने में वह भ्रमों का अंत बेचता है।
+
+N: 3
+T: Tennessee Williams, क्रम
+Q: Tennessee Williams के इन नाटकों को पहले मंचन के क्रम में लगाइए।
+[list]
+EXP: साल हैं 1944, 1947, 1955 और 1961। उनका नाम *The Glass Menagerie* से बना, इसलिए a हटता है। फिर दोनों Pulitzer वाले नाटक क्रम से रखिए, *Streetcar* पहले और *Cat* बाद में, और *The Night of the Iguana* को उनके सबसे अच्छे दौर के अंत में रखिए।
+
+N: 4
+T: O'Neill, Mourning Becomes Electra
+Q: *Mourning Becomes Electra* के बारे में कौन सा कथन सही नहीं है?
+a) इसके तीन हिस्से हैं: *Homecoming*, *The Hunted* और *The Haunted*।
+b) Furies मंच पर आती हैं और Orin को एक अदालत तक ले जाती हैं, जो उसे बरी कर देती है।
+c) कहानी को Civil War के बाद के New England में रखा गया है।
+d) Ezra Mannon, Agamemnon की जगह पर है।
+EXP: O'Neill *Oresteia* का अपराध रखते हैं पर देवताओं को हटा देते हैं। अपराध-बोध Orin के अंदर काम करता है, वह ख़ुद को गोली मार लेता है, और कोई अदालत किसी को आज़ाद नहीं करती। कथन b असल में Aeschylus के तीसरे नाटक *The Eumenides* का वर्णन है, और उसी को ललचाता है जो ग्रीक मूल को नई रचना से बेहतर जानता है।
+
+N: 5
+T: Odets, Waiting for Lefty
+Q: अभिकथन (A): Odets के *Waiting for Lefty* में कुछ अभिनेता दर्शकों के बीच बैठते हैं और वहीं से बोलते हैं।
+कारण (R): नाटक पूरे रंगमंच को union की बैठक मानकर चलता है, जिसमें हड़ताल पर फ़ैसला होना है।
+a) (A) और (R) दोनों सही हैं, और (R), (A) की व्याख्या करता है
+b) (A) और (R) दोनों सही हैं, पर (R), (A) की व्याख्या नहीं करता
+c) (A) सही है, पर (R) ग़लत है
+d) (A) ग़लत है, पर (R) सही है
+EXP: अगर पूरा रंगमंच बैठक है, तो दर्शक उसके सदस्य हैं और आवाज़ किसी भी कुर्सी से आ सकती है। इसलिए कारण अभिकथन की व्याख्या करता है। शीर्षक से बहुत लोग Beckett की ओर चले जाते हैं, पर यहाँ इंतज़ार Lefty की हत्या की ख़बर और "Strike!" के नारे पर ख़त्म होता है।
+
+N: 6
+T: Wilder, Our Town
+Q: Thornton Wilder के *Our Town* के बारे में कौन से कथन सही हैं?
+A. यह लगभग बिना सजावट के मंच पर खेला जाता है।
+B. यह New Hampshire के Grover's Corners में है।
+C. Stage Manager ऐसा पात्र है जो दर्शकों से कभी बात नहीं करता।
+D. मृत्यु के बाद Emily एक दिन फिर से जीने के लिए लौटती है।
+E. जो दिन वह चुनती है, वह उसकी शादी का दिन है।
+a) केवल A, C और E
+b) केवल B, D और E
+c) केवल A, B और D
+d) केवल A, B और C
+EXP: C सच का उलटा है, क्योंकि Stage Manager पहली पंक्ति से ही हमसे बात करता है। इससे a और d हटते हैं। E जाल है: उसे सलाह दी जाती है कि कोई मामूली दिन चुने, और वह अपना बारहवाँ जन्मदिन चुनती है। शादी दूसरे अंक में है, जब वह ज़िंदा है।
+
+N: 7
+T: Miller, A View from the Bridge
+Q: *A View from the Bridge* में ग्रीक chorus की तरह दर्शकों को कहानी कौन सुनाता है और उस पर टिप्पणी कौन करता है?
+EXP: Alfieri, Brooklyn की गोदियों का वकील है। वह आने वाली तबाही देखता है और chorus की तरह उसे रोक नहीं पाता। Eddie नायक है, जिसे पत्नी की भांजी के लिए उसका लगाव बरबाद करता है, और Marco और Rodolpho वे दो लोग हैं जो ग़ैरक़ानूनी ढंग से आए हैं और जिन्हें वह पकड़वाता है।
+
+N: 8
+T: Hansberry, A Raisin in the Sun
+Q: *A Raisin in the Sun* में Younger परिवार के पास कौन यह प्रस्ताव लेकर आता है कि पैसे ले लो और Clybourne Park से दूर रहो?
+EXP: Lindner, Clybourne Park के गोरे मकान-मालिकों की ओर से बोलता है, और उसका शिष्ट ढंग दृश्य को और बुरा बना देता है। परिवार के पैसे से Willy Harris का भी संबंध है: Walter Lee के दिए पैसे लेकर वह भाग जाता है। Asagai और Murchison वे दो युवक हैं जो Beneatha को चाहते हैं।
+
+N: 9
+T: Baraka, Dutchman
+Q: किस नाटक में New York की subway में एक गोरी औरत और एक अश्वेत युवक मिलते हैं, जहाँ वह उसे उकसाती है और फिर मार देती है?
+a) Edward Albee का *The Zoo Story*
+b) August Wilson का *Fences*
+c) Suzan-Lori Parks का *Topdog/Underdog*
+d) Amiri Baraka का *Dutchman*
+EXP: Lula और Clay *Dutchman* (1964) के दो लोग हैं। इसे लिखते समय लेखक का नाम अभी LeRoi Jones था। *The Zoo Story* ललचाता है क्योंकि उसमें भी अजनबियों की मुलाक़ात चाक़ू पर ख़त्म होती है, पर उसमें Central Park की bench पर दो गोरे पुरुष हैं।
+
+N: 10
+T: Shepard और Mamet, जगहें
+Q: नाटकों का मिलान उनकी जगह से कीजिए।
+| A. *Buried Child* | I. विश्वविद्यालय के एक शिक्षक का दफ़्तर |
+| B. *True West* | II. Illinois का एक farm वाला घर |
+| C. *Oleanna* | III. Chicago में ज़मीन बेचने वालों का दफ़्तर और एक restaurant |
+| D. *Glengarry Glen Ross* | IV. Los Angeles के पास माँ की रसोई |
+EXP: खेत में कुछ गड़ा है, इसलिए *Buried Child* को farm चाहिए: A-II, और a और d हटते हैं। *Oleanna* professor और छात्रा का झगड़ा है, इसलिए C-I, जो बचे हुओं में सिर्फ़ b में है। दो नाटक Shepard के हैं (farm, रसोई) और दो Mamet के (दफ़्तर)।
+
+N: 11
+T: Albee, Who's Afraid of Virginia Woolf?
+Q: *Who's Afraid of Virginia Woolf?* पर इन दो कथनों को देखिए।
+कथन I: इसे 1963 में Pulitzer Prize for Drama मिला।
+कथन II: इसके अंकों के नाम हैं "Fun and Games", "Walpurgisnacht" और "The Exorcism"।
+a) दोनों कथन सही हैं
+b) दोनों कथन ग़लत हैं
+c) कथन I सही है, पर कथन II ग़लत है
+d) कथन I ग़लत है, पर कथन II सही है
+EXP: जूरी ने यही नाटक चुना था, पर Pulitzer board ने इसकी भाषा और विषय के कारण मना कर दिया, और उस साल drama का कोई इनाम नहीं दिया गया। Albee के Pulitzer वाले नाटक हैं *A Delicate Balance*, *Seascape* और *Three Tall Women*। तीसरे अंक का नाम exorcism (भूत उतारना) इसलिए है कि उसमें मनगढ़ंत बेटे को बाहर निकाला जाता है।
+
+N: 12
+T: August Wilson, Pittsburgh Cycle
+Q: August Wilson के नाटकों का मिलान उस दशक से कीजिए जिसे हर नाटक दिखाता है।
+[table]
+EXP: D-II चारों विकल्पों में है, इसलिए काम बाक़ी तीन में है। Ma Rainey 1920s की blues गायिका थीं, इससे a और c बचते हैं। *Fences* का Troy Maxson तब baseball के लिए बहुत बूढ़ा हो चुका था जब 1947 में खेल अश्वेत खिलाड़ियों के लिए खुला, इसलिए उसका नाटक 1950s का ही होगा, और जवाब a है।

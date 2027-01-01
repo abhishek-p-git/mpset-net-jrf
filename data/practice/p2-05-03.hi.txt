@@ -1,0 +1,90 @@
+N: 1
+T: Inflection और derivation
+Q: इनमें से किस शब्द में *-er* एक inflectional morpheme है?
+EXP: *Smoother* adjective *smooth* का comparative है, जो अंग्रेज़ी के आठ inflections में से एक है। *Painter*, *cooker* और *villager* में यही ending एक नया noun बनाती है, किसी आदमी या चीज़ के लिए, इसलिए वहाँ वह derivational है। शब्द को *than* के साथ रखकर देखिए: सिर्फ़ *smoother than* चलता है।
+
+N: 2
+T: Morpheme गिनना
+Q: शब्दों को उनमें मौजूद morphemes की गिनती से मिलाइए।
+| A. crocodile | I. चार |
+| B. farmers | II. एक |
+| C. wider | III. तीन |
+| D. untouchables | IV. दो |
+EXP: *Crocodile* को काटेंगे तो अर्थ ही खत्म हो जाएगा, इसलिए तीन syllable होने पर भी वह एक morpheme है। फिर *farm-er-s* तीन हैं, *wide-er* दो और *un-touch-able-s* चार। विकल्प b उनके लिए रखा है जो *crocodile* में syllable गिन लेते हैं।
+
+N: 3
+T: शब्द बनाने के तरीके
+Q: शब्दों को उस तरीके से मिलाइए जिससे वे बने।
+[table]
+EXP: *Motel* में *motor* और *hotel* के टुकड़े हैं, और *gym* कटा हुआ *gymnasium* है। *Televise* *television* के बाद बना, एक ऐसी ending हटाकर जिसे suffix मान लिया गया, इसलिए वह back-formation है; *to bookmark* में noun ही verb बन गया और कुछ जुड़ा नहीं। विकल्प b इन्हीं आखिरी दोनों की अदला-बदली करता है।
+
+N: 4
+T: Compounds
+Q: इनमें से कौन सा exocentric compound है?
+EXP: Exocentric compound में पूरा शब्द अपने दूसरे हिस्से की किस्म नहीं होता: paperback एक किताब है, back नहीं। Raincoat एक coat है, bookshelf एक shelf और teapot एक pot, इसलिए वे तीनों endocentric हैं। "X Y एक तरह का Y है" वाली कसौटी ऐसे हर सवाल का फ़ैसला कर देती है।
+
+N: 5
+T: Blend और compound
+Q: Assertion (A): *Smog* एक blend है, जबकि *blackboard* एक compound है।
+Reason (R): Blend अपने मूल शब्दों के सिर्फ़ टुकड़े रखता है, जबकि compound शब्दों को पूरा रखता है।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: *Smog* में *smoke* की शुरुआत और *fog* का अंत है, और *blackboard* में दो पूरे शब्द। दोनों कथनों को "क्योंकि" से जोड़िए तो बात ठीक बैठती है, इसलिए R, A की व्याख्या करता है। विकल्प b इसलिए लुभाता है कि R एक आम परिभाषा की तरह लिखा है, पर यहाँ वही परिभाषा असली वजह है।
+
+N: 6
+T: Inflection, कथन
+Q: अंग्रेज़ी के inflection के बारे में कौन से कथन सही हैं?
+A. Inflection word class को कभी नहीं बदलता।
+B. अंग्रेज़ी के कुछ inflections prefix हैं।
+C. Inflections आम तौर पर derivational suffixes के बाद आते हैं।
+D. Possessive *-'s* को आम तौर पर inflections में गिना जाता है।
+a) केवल A और B
+b) केवल B और D
+c) केवल A, B और C
+d) केवल A, C और D
+EXP: अंग्रेज़ी के आठों inflections suffix हैं, इसलिए B गलत है, और इतने से ही तीन विकल्प एक साथ हट जाते हैं। *Teach-er-s* में C वाला क्रम दिखता है, और D आम सूची में शामिल है: plural, possessive, *-s*, *-ing*, *-ed*, *-en*, *-er*, *-est*।
+
+N: 7
+T: Allomorphs
+Q: *Inactive*, *impolite*, *illegible* और *irresponsible* के prefixes को सबसे सही क्या कहेंगे?
+a) चार derivational morphemes, जिनके चार अलग अर्थ हैं
+b) infixes, क्योंकि वे root से पहले आते हैं
+c) एक ही negative morpheme के allomorphs
+d) adjective के inflectional morphemes
+EXP: अर्थ एक ही है, "नहीं", और शक्ल अगली ध्वनि से तय होती है: *p* से पहले *im-*, *l* से पहले *il-*, *r* से पहले *ir-*। एक morpheme की अलग-अलग शक्लें allomorphs कहलाती हैं। विकल्प a इन्हें derivational कहने में सही है, पर चार गिनने में गलत, और infix root के अंदर होता है, उसके आगे नहीं।
+
+N: 8
+T: नामों से बने शब्द
+Q: इनमें से कौन सा शब्द किसी असली या काल्पनिक व्यक्ति के नाम से नहीं आया है?
+EXP: *Denim* एक जगह से आया है, France के शहर Nîmes से (*serge de Nîmes*), इसलिए वह toponym है। बाकी तीन Captain Boycott, Cervantes के Don Quixote और Norway के नेता Vidkun Quisling से आए हैं। *Quixotic* आपको लुभा सकता है क्योंकि उसका स्रोत एक पात्र है, पर सवाल ने काल्पनिक व्यक्ति की छूट दी है।
+
+N: 9
+T: शब्द बनाने वाले, समय का क्रम
+Q: इन शब्दों को उस क्रम में लगाइए जिसमें इनके बनाने वालों ने इन्हें अंग्रेज़ी को दिया।
+[list]
+EXP: Milton ने *Pandemonium* *Paradise Lost* (1667) में लिखा, Horace Walpole ने *serendipity* 1754 की एक चिट्ठी में बनाया, Lewis Carroll ने *chortle* *Through the Looking-Glass* (1871) में दिया, और Richard Dawkins ने *meme* *The Selfish Gene* (1976) में। अगर आप Walpole को Milton से पहले रख दें, तो विकल्प a में फँस जाएँगे।
+
+N: 10
+T: Wug test
+Q: Jean Berko का "wug test" (1958) क्या दिखाने के लिए था?
+a) बच्चे सिर्फ़ वही शब्द नकल करते हैं जो बड़े उनके सामने दोहराते हैं
+b) बच्चे verbs से पहले nouns सीखते हैं
+c) बड़े होकर लोग नए plural बनाने की क्षमता खो देते हैं
+d) बच्चे शब्द बनाने के नियम उन शब्दों पर भी लगाते हैं जो उन्होंने कभी सुने नहीं
+EXP: बच्चों ने गढ़ा हुआ शब्द *wug* कभी नहीं सुना था, फिर भी उन्होंने दो *wugs* कहा। वे नकल नहीं कर सकते थे, इसलिए उनके पास कोई नियम ज़रूर था। विकल्प a वही behaviourist मत है जिसके खिलाफ़ यह test खड़ा है।
+
+N: 11
+T: Suppletion
+Q: किस जोड़ी के दोनों रूप suppletion से जुड़े हैं?
+EXP: Suppletion में lexeme का एक रूप बिल्कुल अलग root से आता है, जैसे *bad, worse* या *go, went*। बाकी जोड़ियाँ irregular ज़रूर हैं, पर वे एक ही root की बदली हुई शक्लें हैं, जहाँ vowel बदला (*sing, sang*; *foot, feet*) या पूरा rhyme (*buy, bought*)। Irregular का दायरा suppletive से बड़ा है।
+
+N: 12
+T: शब्दों के बारे में शब्द
+Q: कौन सी परिभाषा गलत दी गई है?
+a) Nonce word वह शब्द है जो सिर्फ़ एक मौके के लिए बनाया जाए।
+b) Cognates एक ही भाषा के वे शब्द हैं जिनकी spelling एक जैसी हो पर अर्थ में कोई संबंध न हो।
+c) Calque किसी विदेशी अभिव्यक्ति का टुकड़ा-टुकड़ा करके अनुवाद करता है।
+d) Doublets एक ही भाषा के दो शब्द हैं जो एक ही स्रोत से निकले हैं।
+EXP: b में दी गई परिभाषा homonyms की है। Cognates अलग-अलग भाषाओं के वे बहन शब्द हैं जिनका पुरखा एक हो, जैसे English *mother* और Latin *mater*। Doublets, जैसे *shirt* और *skirt*, वह शब्द है जिसे cognates से अलग रखना है: स्रोत एक ही, पर दोनों शब्द एक ही भाषा में।

@@ -1,0 +1,151 @@
+# id: pr-p2-07-04
+# title: Practice: Popular culture, media and film
+# paper: 2
+# lesson: p2-07-04
+
+N: 1
+U: 7
+T: Macdonald, midcult
+Q: A novel uses a few easy "deep" phrases and symbols so that its readers feel they are enjoying great art. Which term did Dwight Macdonald coin for this middling kind of work?
+a) Kitsch
+b) Midcult
+c) Folk art
+d) Camp
+ANS: b
+EXP: Midcult, from "Masscult and Midcult" (1960), pretends to respect high culture while it waters it down. Kitsch is close in meaning, but it is linked with Clement Greenberg's essay of 1939 and was not Macdonald's coinage. Camp is Susan Sontag's subject.
+
+N: 2
+U: 7
+T: McLuhan, hot and cool media
+Q: Which of these did McLuhan class as a "cool" medium, one that gives little information and asks the user to fill in much?
+a) The radio
+b) The photograph
+c) The printed book
+d) The telephone
+ANS: d
+EXP: The telephone gives the ear a thin signal, so the listener must complete it; the cartoon, speech and the television of his day are cool as well. Radio, photograph and print are hot: full of data for one sense. Radio tempts because it also uses only the ear, but McLuhan calls it hot by contrast with the telephone.
+
+N: 3
+U: 7
+T: Barthes, structure of myth
+Q: In "Myth Today", what does myth use as its signifier?
+a) The complete sign of the first level of language
+b) The signified of the first level alone
+c) A sound without any meaning
+d) The intention of the person who made the image
+ANS: a
+EXP: Myth is a second-order system. It takes the whole first sign (the soldier saluting, already understood) and uses it as the raw form for a new concept (French empire). Option b is tempting, but the picture and its first meaning go up together.
+
+N: 4
+U: 7
+T: Film theory, order of works
+Q: Arrange these works in the order in which they first appeared.
+A. "Visual Pleasure and Narrative Cinema"
+B. "The Myth of Total Cinema"
+C. *Ways of Seeing*
+D. "The Oppositional Gaze"
+E. *The Imaginary Signifier*
+a) B, A, C, E, D
+b) C, B, A, E, D
+c) B, C, A, E, D
+d) B, C, E, A, D
+ANS: c
+EXP: 1946, 1972, 1975, 1977, 1992. Bazin is the oldest and hooks the youngest. Berger comes before Mulvey, and Metz's book two years after her essay, which decides between c and d.
+
+N: 5
+U: 7
+T: Debord, spectacle
+Q: Which statement agrees with Guy Debord's *The Society of the Spectacle*?
+a) The spectacle is the sum of all films and advertisements.
+b) The spectacle is a social relation between people, mediated by images.
+c) The spectacle is a healthy release from the pressure of work.
+d) The spectacle lets every viewer make a new meaning.
+ANS: b
+EXP: Debord says directly that the spectacle is *not* a collection of images, so a is the trap. It is the way people relate to one another once images stand between them. Option d is nearer to Fiske, who is far more hopeful about viewers.
+
+N: 6
+U: 7
+T: Popular culture, concepts and critics
+Q: Match the concept with the critic.
+| A. Transmedia storytelling | I. Umberto Eco |
+| B. Apocalyptic and integrated intellectuals | II. Jim McGuigan |
+| C. The professional plot in the Western | III. Will Wright |
+| D. Cultural populism | IV. Henry Jenkins |
+a) A-IV, B-II, C-III, D-I
+b) A-I, B-IV, C-III, D-II
+c) A-III, B-I, C-IV, D-II
+d) A-IV, B-I, C-III, D-II
+ANS: d
+EXP: Jenkins leaves a and d. Eco's pair of types, those who fear mass culture and those who accept it, settles B. McGuigan used "cultural populism" in 1992 to criticise scholars such as Fiske who, he felt, celebrate consumption.
+
+N: 7
+U: 7
+T: Mulvey, woman spectator
+Q: Read the assertion and the reason.
+Assertion (A): In Mulvey's account, even a woman in the audience of a classic Hollywood film is invited to look with male eyes.
+Reason (R): The camera and the story ask the spectator to identify with the male hero, who controls the look.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: The male gaze is a position built by the film, not the eye of a particular man. Because the film offers the hero as the point of identification, whoever sits in the seat is led to share his look. So R gives the cause of A.
+
+N: 8
+U: 7
+T: Storey, definitions of popular culture
+Q: One definition calls popular culture "what is left over after we have decided what is high culture". Which fact is the best objection to it?
+a) Many people buy recordings of opera.
+b) Folk songs have no known author.
+c) Shakespeare's plays once drew a mixed popular crowd and are now treated as high culture.
+d) Television is watched in every country.
+ANS: c
+EXP: The "left over" definition needs a fixed border between high and low. Shakespeare shows that the same works cross it in the course of history. Option a is an objection to another definition, the one that counts how many people like a thing.
+
+N: 9
+U: 7
+T: Dorfman and Mattelart, statements
+Q: Which two statements are true of *How to Read Donald Duck*?
+A. It was written in Chile during the presidency of Salvador Allende.
+B. It praises Disney comics for showing factory workers at their work.
+C. It points out that the ducks have uncles and nephews but hardly any parents.
+D. It argues that comics are too childish to carry any ideology.
+a) A and B only
+b) A and C only
+c) B and D only
+d) C and D only
+ANS: b
+EXP: The book came out in 1971, in the Allende years, and uses the missing parents and missing workers as evidence of what the comics hide. B reverses the second point. D is the common opinion that the book was written to refute.
+
+N: 10
+U: 7
+T: Mulvey and Barthes, terms
+Q: Which of these terms does NOT belong to Laura Mulvey's "Visual Pleasure and Narrative Cinema"?
+a) To-be-looked-at-ness
+b) Scopophilia
+c) Fetishistic pleasure in the image of the star
+d) Punctum
+ANS: d
+EXP: *Punctum* is from Barthes's *Camera Lucida* and means the detail in a photograph that wounds the viewer. The other three are in Mulvey: she takes scopophilia and fetishism from Freud and makes "to-be-looked-at-ness" herself.
+
+N: 11
+U: 7
+T: Bazin and Eisenstein
+Q: A critic says that deep focus and unbroken shots are better than quick cutting, because they leave the viewer free to choose what to look at and respect the ambiguity of the real world. Whose position is this?
+a) André Bazin
+b) Sergei Eisenstein
+c) Christian Metz
+d) Guy Debord
+ANS: a
+EXP: Respect for reality, the long take and the free eye are Bazin's values. Eisenstein stands for the reverse: two shots collide and push the viewer to one idea. Metz works with signs and psychoanalysis and does not rank styles in this way.
+
+N: 12
+U: 7
+T: Auteur theory
+Q: Who brought the French *politique des auteurs* into American criticism with an essay of 1962?
+a) Laura Mulvey
+b) Gerald Mast
+c) Andrew Sarris
+d) William Rothman
+ANS: c
+EXP: The essay is Andrew Sarris's "Notes on the Auteur Theory in 1962". Mast and Rothman are also American writers on film and appear in real papers, but Mast is known as an editor of the standard anthology and Rothman for *The "I" of the Camera*.

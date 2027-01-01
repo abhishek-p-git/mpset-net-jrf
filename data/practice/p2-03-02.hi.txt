@@ -1,0 +1,91 @@
+N: 1
+T: Radcliffe, terror और horror
+Q: किसने कहा कि terror मन को फैलाता है ("expands the soul"), जबकि horror उसे सिकोड़ता और जमा देता है ("contracts, freezes")?
+EXP: ये शब्द Radcliffe के निबंध "On the Supernatural in Poetry" के हैं, जो उनकी मृत्यु के बाद 1826 में छपा। इनमें वे *The Monk* जैसी किताब के खुले horror के सामने suspense और इशारों वाले अपने तरीक़े का बचाव करती हैं। Lewis इसलिए खींचते हैं कि वे इस तुलना का दूसरा सिरा हैं, पर वे horror की मिसाल हैं, आलोचक नहीं।
+
+N: 2
+T: Gothic उपन्यास, पात्र
+Q: पात्रों को उपन्यासों से मिलाइए।
+[table]
+EXP: दो साधुओं को अलग रखना है: Schedoni Radcliffe की *The Italian* का खलनायक है, और Ambrosio Lewis का monk है; विकल्प a इन दोनों को बदल देता है। Theodore वह किसान है जो Otranto का असली राजकुमार निकलता है, और Falkland Caleb का हत्यारा मालिक है।
+
+N: 3
+T: Austen, उपन्यासों का क्रम
+Q: Jane Austen के इन उपन्यासों को छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1811, 1813, 1814, 1815 और 1817। सबसे पहले *Sense and Sensibility* छपी थी, हालाँकि सबसे मशहूर *Pride and Prejudice* है, इसीलिए विकल्प a ललचाता है। *Mansfield Park* *Emma* से पहले आती है, इसलिए c ग़लत है।
+
+N: 4
+T: Edgeworth, Castle Rackrent
+Q: Maria Edgeworth की *Castle Rackrent* कौन सुनाता है?
+a) Thady Quirk, परिवार का बूढ़ा कारिंदा
+b) Sir Condy Rackrent, आख़िरी मालिक
+c) Ireland आया हुआ एक अंग्रेज़
+d) Jason Quirk, एक वकील
+EXP: Thady ने चार पीढ़ियों की सेवा की है और वफ़ादारी से उनकी तारीफ़ करता है, जबकि उसके बताए तथ्य दिखाते हैं कि वे कितना ख़राब जीते थे। Jason उसका चालाक बेटा है जो अंत में जायदाद अपने हाथ में कर लेता है, यानी d सही किताब का नाम है पर ग़लत भूमिका में। Sir Condy वह आख़िरी मालिक है जिसकी बरबादी Thady सुनाता है।
+
+N: 5
+T: Mary Shelley, Frankenstein
+Q: यह assertion और reason पढ़िए।
+Assertion (A): *Frankenstein* में "मैं" कहकर सुनाने वाले एक से ज़्यादा narrators हैं।
+Reason (R): Walton की चिट्ठियों के अंदर Victor की कहानी है, और Victor की कहानी के अंदर creature की।
+a) A और R दोनों सही हैं, और R, A की व्याख्या करता है
+b) A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: उपन्यास एक के अंदर एक रखे डिब्बों जैसा बना है: खोजी यात्री अपनी बहन को लिखता है, चिट्ठियों के अंदर Victor बोलता है, और Victor की कहानी के अंदर creature बोलता है। तीनों "I" कहते हैं, इसलिए R में बताई गई बनावट ही A का कारण है।
+
+N: 6
+T: Scott, Waverley
+Q: Scott की *Waverley* के बारे में कौन-से कथन सही हैं?
+A. यह लेखक के नाम के बिना छपी थी।
+B. इसकी कहानी 1745 की Jacobite बग़ावत के समय की है।
+C. Waverley Highlands के एक क़िले का नाम है।
+D. इससे पहले Scott ने कोई कविता नहीं लिखी थी।
+a) केवल A और C
+b) केवल A और B
+c) केवल B, C और D
+d) केवल A, B और D
+EXP: 1814 के इस उपन्यास पर Scott ने अपना नाम नहीं दिया, और Edward Waverley 1745 की उस बग़ावत में फँसता है जो किताब शुरू होने से साठ साल पहले की थी। Waverley परिवार का नाम है, जगह का नहीं। D ग़लत है क्योंकि Scott *Marmion* और *The Lady of the Lake* के लिए पहले से मशहूर थे।
+
+N: 7
+T: Austen, Mansfield Park
+Q: *Mansfield Park* में Sir Thomas के लौट आने तक नौजवान किस नाटक की rehearsal करते रहते हैं?
+EXP: *Lovers' Vows* German नाटककार Kotzebue के नाटक का Elizabeth Inchbald का अंग्रेज़ी रूप है, और उसके खुले प्रेम-दृश्यों में Crawford और Bertram अभिनय की आड़ में एक-दूसरे से छेड़छाड़ कर लेते हैं। Fanny हिस्सा लेने से मना करती है। बाक़ी तीन नाटक ज़्यादा मशहूर हैं, और इसी वजह से अच्छे जाल हैं।
+
+N: 8
+T: Austen, Emma
+Q: *Emma* में Frank Churchill की गुप्त सगाई किससे है?
+EXP: Jane Fairfax, यानी Miss Bates की ग़रीब और गुणी भांजी, से सगाई ही वह छिपी बात है जो Frank के अजीब बरताव को समझाती है। Emma से वह सिर्फ़ परदे के लिए छेड़छाड़ करता है, और b का जाल यही है। Augusta Hawkins आगे चलकर असहनीय Mrs Elton बनती है।
+
+N: 9
+T: Scott, समय और जगह
+Q: Scott के उपन्यासों को उनके समय और जगह से मिलाइए।
+| A. *Ivanhoe* | I. Porteous दंगों के समय का Scotland |
+| B. *Kenilworth* | II. Louis XI का France |
+| C. *Quentin Durward* | III. Richard I का England |
+| D. *The Heart of Midlothian* | IV. Elizabeth I का England |
+EXP: *Ivanhoe* में Richard the Lionheart और Robin Hood हैं, और *Kenilworth* में Earl of Leicester Queen Elizabeth की ख़ातिरदारी करते हैं; विकल्प a इन दोनों को बदल देता है। *Quentin Durward* France वाला उपन्यास है, और *The Heart of Midlothian* 1736 के Edinburgh के दंगों से शुरू होती है।
+
+N: 10
+T: Mary Shelley, Frankenstein
+Q: *Frankenstein* में creature को जो किताबें मिलती हैं और जिन्हें वह पढ़ता है, उनमें कौन-सी नहीं है?
+a) Milton की *Paradise Lost*
+b) Plutarch की *Lives*
+c) Goethe की *The Sorrows of Werther*
+d) Rousseau की *Émile*
+EXP: Creature को एक थैले में तीन किताबें मिलती हैं: Milton से उसे Adam और Satan मिलते हैं, Plutarch से वीर पुरुष, और Goethe से मन की निजी भावनाएँ। आलोचक अक्सर उसकी परवरिश की तुलना प्राकृतिक मनुष्य वाले Rousseau के विचारों से करते हैं, इसलिए d ठीक लगता है, पर *Émile* उस थैले में नहीं है।
+
+N: 11
+T: Austen, Northanger Abbey
+Q: Jane Austen ने 1803 में "Susan" नाम से कौन-सा उपन्यास एक प्रकाशक को बेचा था, जो फिर बिना छपे पड़ा रहा?
+EXP: Crosby नाम की firm ने पांडुलिपि दस pound में ख़रीदी और कभी छापी नहीं; परिवार ने उसे वापस ख़रीदा, और नायिका का नाम Catherine हो गया। *Lady Susan* अलग रचना है, चिट्ठियों में लिखा एक छोटा उपन्यास, और जाल यही मिलता-जुलता नाम है।
+
+N: 12
+T: Scott पर Lukács
+Q: *The Historical Novel* में Georg Lukács Scott के नायक के चुनाव में किस बात की तारीफ़ करते हैं?
+a) वह हमेशा कोई राजा या बड़ा सेनापति होता है
+b) वह ऐसा बाग़ी होता है जो हर पक्ष से नाता तोड़ लेता है
+c) वह एक औसत, बीच का आदमी होता है जिसे लड़ते हुए दो पक्षों के बीच रखा जाता है
+d) वह आज का आदमी होता है जो बीते समय पर टिप्पणी करता है
+EXP: Lukács के लिए Edward Waverley जैसा आदमी इसीलिए काम का है कि वह साधारण है: उसके दोस्त दोनों तरफ़ हो सकते हैं, इसलिए पाठक पूरे युग का टकराव देख पाता है। इतिहास के बड़े लोग Scott में आते हैं, पर सिर्फ़ कहानी के किनारे पर, और यह विकल्प a का उलटा है।

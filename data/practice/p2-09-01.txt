@@ -1,0 +1,156 @@
+# id: pr-p2-09-01
+# title: Practice: Structuralism, semiotics and narratology
+# paper: 2
+# lesson: p2-09-01
+
+N: 1
+U: 9
+T: Peirce, kinds of sign
+Q: Match the sign in List I with its kind in Peirce's scheme in List II.
+| A. Wet streets seen in the morning, as a sign of rain in the night | I. Icon |
+| B. A pencil sketch of a friend's face | II. Symbol |
+| C. The English word *justice* | III. Index |
+a) A-I, B-III, C-II
+b) A-III, B-I, C-II
+c) A-III, B-II, C-I
+d) A-II, B-I, C-III
+ANS: b
+EXP: Rain really caused the wet streets, so the tie is a fact and the sign is an index. A sketch works by likeness (icon), and a word by convention (symbol). Option c tempts people who use "symbol" in the everyday sense of a picture that stands for something.
+
+N: 2
+U: 9
+T: Genette, level and person
+Q: In *Wuthering Heights* the servant Nelly Dean tells Lockwood about the Earnshaws, in whose house she grew up and worked. In Genette's terms, what kind of narrator is she?
+a) Extradiegetic and heterodiegetic
+b) Extradiegetic and homodiegetic
+c) Intradiegetic and heterodiegetic
+d) Intradiegetic and homodiegetic
+ANS: d
+EXP: Ask the two questions one after the other. Nelly speaks inside Lockwood's narrative, so her level is intradiegetic; she takes part in the events she tells, so she is homodiegetic. Option b describes Lockwood himself, and option c would fit Scheherazade, who tells stories about other people.
+
+N: 3
+U: 9
+T: Todorov, the fantastic
+Q: Which statements agree with Todorov's account in *The Fantastic*?
+A. The fantastic lasts as long as the reader hesitates between a natural and a supernatural explanation.
+B. If the strange events turn out to have a natural explanation, the work moves into the marvellous.
+C. If new laws of nature must be accepted, the work moves into the marvellous.
+D. Any story with a ghost in it belongs to the fantastic.
+a) A and B only
+b) B and D only
+c) A and C only
+d) A, C and D only
+ANS: c
+EXP: Hesitation is the heart of the definition (A), and accepting the supernatural leads to the marvellous (C). B has the wrong neighbour: a natural explanation leads to the uncanny. D forgets that a ghost story in which the ghost is simply accepted is already marvellous.
+
+N: 4
+U: 9
+T: Structuralist works, order
+Q: Arrange these works in the order of their first publication.
+A. Roland Barthes, *S/Z*
+B. Vladimir Propp, *Morphology of the Folktale*
+C. Claude Lévi-Strauss, *Structural Anthropology*
+D. Umberto Eco, *The Role of the Reader*
+E. Umberto Eco, *The Open Work*
+a) B, C, E, A, D
+b) C, B, A, E, D
+c) B, E, C, D, A
+d) C, E, B, A, D
+ANS: a
+EXP: The years are 1928, 1958, 1962, 1970 and 1979. Propp reached the West only through the English translation of 1958, the year of Lévi-Strauss's book, and that is why b and d may tempt you; but the Russian original is thirty years older.
+
+N: 5
+U: 9
+T: Genette, frequency
+Q: "Every evening that summer my uncle lit his pipe and told us about the war." A narrator who tells once what happened many times is using what Genette calls the
+a) iterative
+b) repeating narrative
+c) prolepsis
+d) ellipsis
+ANS: a
+EXP: The iterative sums up many similar events in one telling, often with words like "every evening". The repeating narrative is its reverse: one event told several times, as in a novel where four people describe the same murder. Prolepsis belongs to order and ellipsis to duration, not to frequency.
+
+N: 6
+U: 9
+T: Barthes, the five codes
+Q: Match the sentence from an imaginary novel in List I with the code of *S/Z* that it mainly shows in List II.
+| A. "Who had sent the letter, and why was it unsigned?" | I. Cultural code |
+| B. "He took the key, crossed the yard and opened the gate." | II. Hermeneutic code |
+| C. "She counted the coins twice before she paid." | III. Proairetic code |
+| D. "Like all June afternoons in Nagpur, this one was merciless." | IV. Semic code |
+a) A-II, B-IV, C-III, D-I
+b) A-I, B-III, C-IV, D-II
+c) A-II, B-III, C-IV, D-I
+d) A-IV, B-III, C-II, D-I
+ANS: c
+EXP: A riddle is hermeneutic, a chain of acts is proairetic, a small trait that hints at character (she is careful or poor) is semic, and an appeal to what everyone knows is cultural. Option a swaps B and C: counting coins is an action too, but its point is what it says about her, not what happens next.
+
+N: 7
+U: 9
+T: Lévi-Strauss, myth
+Q: Which statement would Lévi-Strauss NOT accept?
+a) A myth consists of all its versions.
+b) The unit of a myth is a bundle of relations, not a single image.
+c) Mythical thought works with oppositions and tries to mediate between them.
+d) The critic's first duty is to recover the oldest, and therefore true, version of a myth.
+ANS: d
+EXP: For Lévi-Strauss there is no true or first version of which the others are copies; even Freud's use of Oedipus counts as one more version. Option a is the same idea put positively, so a and d cannot both be his. Options b and c describe the mytheme and binary thinking.
+
+N: 8
+U: 9
+T: Greimas, actants
+Q: A princess falls ill. The king sends a young doctor to fetch a healing herb for her from a mountain; a shepherd shows the doctor the path and a demon blocks it. Who is the SENDER in Greimas's model?
+a) The doctor
+b) The king
+c) The shepherd
+d) The demon
+ANS: b
+EXP: The sender is the one who sets the quest going, and here that is the king. The doctor is the subject, the herb the object, the princess the receiver, the shepherd the helper and the demon the opponent. People often choose the doctor because he is the hero, but the hero of a quest is the subject.
+
+N: 9
+U: 9
+T: Focalisation and voice
+Q: Assertion (A): In a novel told by an old man about his childhood, the narrator and the focaliser may be different.
+Reason (R): In Genette's account the question "who speaks?" is separate from the question "who sees?".
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: The old man speaks, but many scenes are limited to what the child could see and understand. This is possible exactly because voice and mood are two headings in Genette, so the "because" test works. Option b would need a reason that is true but about something else.
+
+N: 10
+U: 9
+T: Genette, transtextual relations
+Q: Match the example in List I with Genette's term in List II.
+| A. The epigraph and the dedication of a novel | I. Hypertext |
+| B. Joyce's *Ulysses* in its relation to the *Odyssey* | II. Metatext |
+| C. A critical essay on *Ulysses* | III. Paratext |
+a) A-III, B-II, C-I
+b) A-I, B-III, C-II
+c) A-II, B-I, C-III
+d) A-III, B-I, C-II
+ANS: d
+EXP: What stands at the threshold of a book is paratext, a work grafted on an earlier work is a hypertext, and commentary on a text is metatext. Option a reverses the last two: *Ulysses* does not comment on Homer, it rewrites him.
+
+N: 11
+U: 9
+T: Eco, open and closed texts
+Q: In *The Role of the Reader* Umberto Eco discusses Superman comics and the James Bond novels as examples of
+a) open texts
+b) closed texts
+c) writerly texts
+d) hypertexts
+ANS: b
+EXP: Such works try to pull an average reader along one fixed path, and so Eco calls them closed. He adds that, just because they imagine so little about their reader, they can be read in ways their makers never thought of. "Writerly" is Barthes's word and "hypertext" Genette's, so c and d belong to other thinkers.
+
+N: 12
+U: 9
+T: Narratology, who did what
+Q: Which pair is NOT correct?
+a) A. J. Greimas: the semiotic square
+b) Michael Riffaterre: *Semiotics of Poetry*
+c) Vladimir Propp: seven spheres of action
+d) Tzvetan Todorov: *Structural Semantics*
+ANS: d
+EXP: *Structural Semantics* (1966) is by Greimas. Todorov coined the word *narratology* in his "grammar" of the *Decameron* and wrote *The Poetics of Prose*. Option a may make you doubt because the square is often drawn without a name, but it is Greimas's.

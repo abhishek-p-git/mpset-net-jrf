@@ -1,0 +1,158 @@
+# id: pr-p2-09-05
+# title: Practice: Marxist theory
+# paper: 2
+# lesson: p2-09-05
+
+N: 1
+U: 9
+T: Lukács, The Theory of the Novel
+Q: The phrase "transcendental homelessness", for the condition of the modern soul that the novel expresses, comes from
+a) Lucien Goldmann, *The Hidden God*
+b) Walter Benjamin, "The Storyteller"
+c) Georg Lukács, *The Theory of the Novel*
+d) Homi K. Bhabha, *The Location of Culture*
+ANS: c
+EXP: Lukács wrote *The Theory of the Novel* (1916) before he became a Marxist. Homer's heroes were at home in a world full of meaning, while the hero of the novel has to search for it. Bhabha is the tempting option because of his "unhomely", but that word is about migrants and colonial culture.
+
+N: 2
+U: 9
+T: Marxist terms and thinkers
+Q: Match the terms with the thinkers.
+| A. Reification | I. Lucien Goldmann |
+| B. World vision | II. Walter Benjamin |
+| C. Symptomatic reading | III. Georg Lukács |
+| D. Aura | IV. Louis Althusser |
+a) A-IV, B-I, C-III, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-II, C-IV, D-I
+d) A-I, B-III, C-II, D-IV
+ANS: b
+EXP: Reification is from *History and Class Consciousness* (1923), and the world vision from *The Hidden God* (1955). Symptomatic reading, which looks for what a text leaves out, is Althusser's way of reading Marx, and Macherey took it over for literature. The surest pair is D-II, which already leaves only a and b.
+
+N: 3
+U: 9
+T: Marxist classics, chronology
+Q: Arrange these works in order of their first publication.
+A. *The Political Unconscious*
+B. *The Hidden God*
+C. *History and Class Consciousness*
+D. *Marxism and Literature*
+E. *A Theory of Literary Production*
+a) C, B, E, D, A
+b) C, E, B, D, A
+c) B, C, E, A, D
+d) C, B, D, E, A
+ANS: a
+EXP: Lukács 1923, Goldmann 1955, Macherey 1966, Williams 1977, Jameson 1981. Option d puts Williams before Macherey, which is tempting because Macherey reached English readers only in 1978, but the question asks for first publication.
+
+N: 4
+U: 9
+T: Lukács, realism and modernism
+Q: Read the assertion and the reason.
+Assertion (A): Lukács prefers Thomas Mann to Franz Kafka.
+Reason (R): Lukács holds that modernist writing shows the lonely individual as the eternal human condition and not as the product of a certain society.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: For Lukács, Mann still draws types and shows society as a whole, while Kafka turns the fear of a certain age into the nature of man. That is his charge against modernism, so R gives the reason for A. Say "because" between the two sentences and the link holds.
+
+N: 5
+U: 9
+T: Althusser, state apparatuses
+Q: Which statements agree with Althusser's essay on Ideological State Apparatuses?
+A. The school has become the dominant Ideological State Apparatus of capitalist society.
+B. Ideology exists only in people's minds and has no material form.
+C. The Repressive State Apparatus works mainly by force.
+D. Ideology calls individuals into place as subjects.
+E. Ideology will vanish as soon as it is shown to be false.
+a) A, B and D only
+b) B, C and E only
+c) A, D and E only
+d) A, C and D only
+ANS: d
+EXP: Althusser says that ideology has a material existence in practices and rituals, so B is the reverse of his view, and a and b fall. E belongs to the older idea of ideology as a mistake that knowledge can cure. For him every society has ideology, because it makes us subjects.
+
+N: 6
+U: 9
+T: Eagleton and Jameson, books
+Q: Which of these books is NOT by Terry Eagleton?
+a) *Myths of Power*
+b) *The Prison-House of Language*
+c) *The Function of Criticism*
+d) *The Ideology of the Aesthetic*
+ANS: b
+EXP: *The Prison-House of Language* (1972) is Fredric Jameson's account of structuralism and Russian Formalism. *The Function of Criticism* is the tempting option, since Arnold and Eliot used the title, but Eagleton gave it to a book of 1984 on purpose.
+
+N: 7
+U: 9
+T: Benjamin, Theses on the Philosophy of History
+Q: Who wrote that there is no document of civilization which is not at the same time a document of barbarism?
+a) Theodor Adorno
+b) Frantz Fanon
+c) Walter Benjamin
+d) Karl Marx
+ANS: c
+EXP: The sentence is in Benjamin's "Theses on the Philosophy of History" (1940): the great works of culture also rest on the unnamed labour of others. Adorno is tempting because he wrote that to write poetry after Auschwitz is barbaric, a different sentence with the same word.
+
+N: 8
+U: 9
+T: Macherey, the silences of the text
+Q: For Pierre Macherey, what should the critic of a literary work do?
+a) Recover the intention of its author
+b) Show how all its parts make one organic whole
+c) Judge whether it reflects the economy correctly
+d) Bring out what the work does not and cannot say
+ANS: d
+EXP: In *A Theory of Literary Production* (1966) a text is made under pressure from ideology, and its gaps show where that ideology fails. Option b is the New Critical idea of unity, which he rejects, and c is the older reflection model that Althusser's circle left behind.
+
+N: 9
+U: 9
+T: Jameson, national allegory
+Q: Read the two statements.
+Statement I: Fredric Jameson argued that third-world texts are to be read as national allegories.
+Statement II: Aijaz Ahmad supported this claim, because it gives all third-world literatures a common theory.
+a) Both Statement I and Statement II are true
+b) Statement I is true, but Statement II is false
+c) Statement I is false, but Statement II is true
+d) Both Statement I and Statement II are false
+ANS: b
+EXP: Jameson made the claim in an essay of 1986. Ahmad attacked it for that very reason: one theory cannot hold literatures so many and so different, and it makes the third world the "other" of the first. Both men are Marxists, and this makes II look likely.
+
+N: 10
+U: 9
+T: Marxist critics and the writers they read
+Q: Match the critical works with the writers they mainly study.
+| A. *The Hidden God* | I. Walter Scott |
+| B. *The Historical Novel* | II. Pascal and Racine |
+| C. *Myths of Power* | III. Nikolai Leskov |
+| D. "The Storyteller" | IV. The Brontës |
+a) A-II, B-I, C-IV, D-III
+b) A-II, B-IV, C-I, D-III
+c) A-III, B-I, C-IV, D-II
+d) A-I, B-II, C-III, D-IV
+ANS: a
+EXP: Goldmann reads Pascal and Racine, Lukács begins the historical novel with Scott, Eagleton's book of 1975 is a Marxist study of the Brontës, and Benjamin's essay starts from the Russian Leskov. A-II leaves a and b, and B then decides, since the historical novel must go with Scott.
+
+N: 11
+U: 9
+T: Williams, dominant, residual, emergent
+Q: In Raymond Williams's terms, organised religion in modern England, formed in an earlier age but still alive in the present, is an example of
+a) the archaic
+b) the emergent
+c) the residual
+d) the dominant
+ANS: c
+EXP: The residual was formed in the past but is still active now. Option a is the trap: Williams keeps "archaic" for what is wholly of the past and only looked at or revived on purpose. The emergent is new, and the dominant is the ruling culture of the day.
+
+N: 12
+U: 9
+T: Mandel and Jameson
+Q: Which pairing of a stage of capitalism with a cultural style follows Jameson's scheme?
+a) Market capitalism: postmodernism
+b) Monopoly capitalism: realism
+c) Multinational capitalism: modernism
+d) Monopoly capitalism: modernism
+ANS: d
+EXP: Jameson takes the three stages from Ernest Mandel: market capitalism goes with realism, monopoly or imperialist capitalism with modernism, multinational or late capitalism with postmodernism. The quick check is the middle one: modernism belongs to the age of empire, about 1900, and to the big monopolies.

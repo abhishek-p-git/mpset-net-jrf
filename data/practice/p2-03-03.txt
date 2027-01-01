@@ -1,0 +1,160 @@
+# id: pr-p2-03-03
+# title: Practice: Dickens and Thackeray
+# paper: 2
+# lesson: p2-03-03
+
+N: 1
+U: 3
+T: Dickens, serial publication
+Q: Which novel did Dickens bring out in weekly instalments in his own magazine *Household Words*?
+a) *Bleak House*
+b) *Hard Times*
+c) *Little Dorrit*
+d) *Great Expectations*
+ANS: b
+EXP: *Hard Times* ran in *Household Words* from April to August 1854, and the small weekly space is one reason why it is so short. *Great Expectations* was also a weekly serial, but in the later magazine *All the Year Round*. *Bleak House* and *Little Dorrit* came out in monthly parts of their own.
+
+N: 2
+U: 3
+T: Dickens, first sentences
+Q: Match the openings with the works.
+| A. "Now, what I want is, Facts." | I. *A Christmas Carol* |
+| B. "Marley was dead: to begin with." | II. *David Copperfield* |
+| C. "Whether I shall turn out to be the hero of my own life ..." | III. *Great Expectations* |
+| D. "My father's family name being Pirrip, and my Christian name Philip ..." | IV. *Hard Times* |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-III, C-II, D-I
+c) A-IV, B-I, C-III, D-II
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: The demand for facts is Gradgrind's, and Marley is Scrooge's dead partner. C and D are both first-person openings, and c is the trap that changes them round: the boy who shortens Philip Pirrip to "Pip" belongs to *Great Expectations*.
+
+N: 3
+U: 3
+T: Thackeray, order of works
+Q: Arrange these works by Thackeray in order of publication.
+A. *The Newcomes*
+B. *The History of Henry Esmond*
+C. *Barry Lyndon*
+D. *The Virginians*
+E. *Vanity Fair*
+a) C, E, B, A, D
+b) E, C, B, A, D
+c) C, E, A, B, D
+d) C, B, E, D, A
+ANS: a
+EXP: The dates are 1844, 1847-48, 1852, 1853-55 and 1857-59. *Vanity Fair* made him famous but was not his first, which rules out b. *The Virginians* tells of Esmond's grandsons, so it must come after *Esmond*.
+
+N: 4
+U: 3
+T: Dickens, Bleak House
+Q: What is unusual in the way *Bleak House* is told?
+a) The whole story is told in letters
+b) Lady Dedlock and Tulkinghorn tell alternate chapters
+c) An outside narrator in the present tense takes turns with Esther Summerson's own account
+d) A dead man tells the story from beyond the grave
+ANS: c
+EXP: The unnamed voice sees all London, from the fog to the Dedlocks' great house, and uses the present tense. Esther writes "my portion of these pages" in the first person and the past tense. Lady Dedlock and Tulkinghorn are the centre of the secret, but they never narrate.
+
+N: 5
+U: 3
+T: Dickens, Great Expectations
+Q: Read the assertion and the reason.
+Assertion (A): The published ending of *Great Expectations* is not the one that Dickens wrote first.
+Reason (R): Edward Bulwer-Lytton read the proofs and urged him to change the last scene between Pip and Estella.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: In the first version Pip and Estella meet once in London and part for good. Bulwer-Lytton asked for something less sad, and Dickens wrote the meeting in the ruined garden, so R gives the cause of A.
+
+N: 6
+U: 3
+T: Dickens, Hard Times
+Q: *Sowing*, *Reaping* and *Garnering* are the three books of which novel?
+a) *A Tale of Two Cities*
+b) *Our Mutual Friend*
+c) *Little Dorrit*
+d) *Hard Times*
+ANS: d
+EXP: The farming words are ironic in a mill town, and they say that Gradgrind will harvest what he sows. *A Tale of Two Cities* also has three books, but they are *Recalled to Life*, *The Golden Thread* and *The Track of a Storm*. *Little Dorrit* has two, *Poverty* and *Riches*.
+
+N: 7
+U: 3
+T: Disraeli, political trilogy
+Q: Which three novels form Disraeli's political trilogy of the 1840s?
+a) *Vivian Grey*, *Coningsby*, *Sybil*
+b) *Coningsby*, *Sybil*, *Tancred*
+c) *Sybil*, *Tancred*, *Lothair*
+d) *Coningsby*, *Shirley*, *Sybil*
+ANS: b
+EXP: The dates are 1844, 1845 and 1847, and the three books carry the ideas of his "Young England" group. *Vivian Grey* was his first novel, of 1826-27, and *Lothair* came in 1870. *Shirley* is by Charlotte Brontë.
+
+N: 8
+U: 3
+T: Dickens, places and institutions
+Q: Match the places with the novels.
+| A. The Marshalsea | I. *Nicholas Nickleby* |
+| B. Dotheboys Hall | II. *Little Dorrit* |
+| C. Satis House | III. *Martin Chuzzlewit* |
+| D. The swamp settlement of Eden | IV. *Great Expectations* |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-II, B-III, C-IV, D-I
+d) A-I, B-II, C-IV, D-III
+ANS: a
+EXP: Amy Dorrit is born in the Marshalsea, Squeers keeps Dotheboys Hall, and Miss Havisham lives in Satis House. Eden is the American swindle in which Martin falls ill. Prisons and convicts also matter in *Great Expectations*, which makes b look possible, but the Marshalsea is not in it.
+
+N: 9
+U: 3
+T: Industrial novel, chronology
+Q: Arrange these industrial or Condition-of-England novels in order of publication.
+A. *Felix Holt*
+B. *Mary Barton*
+C. *Sybil*
+D. *Hard Times*
+E. *Alton Locke*
+a) B, C, E, D, A
+b) C, B, D, E, A
+c) C, B, E, D, A
+d) C, E, B, A, D
+ANS: c
+EXP: The years are 1845, 1848, 1850, 1854 and 1866. Disraeli began the group before Gaskell, so a is wrong. The doubtful pair is Kingsley and Dickens: *Alton Locke* is a book of the Chartist years and came four years before *Hard Times*.
+
+N: 10
+U: 3
+T: Thackeray, Vanity Fair
+Q: Which statements about *Vanity Fair* are correct?
+A. Its subtitle calls it a novel without a hero.
+B. George Osborne dies at the battle of Waterloo.
+C. Becky Sharp marries Joseph Sedley at the beginning of the book.
+D. The narrator compares his characters to puppets.
+a) A and C only
+b) B, C and D only
+c) A, B and C only
+d) A, B and D only
+ANS: d
+EXP: Becky tries to catch Jos Sedley early on, but George Osborne spoils the plan, and she marries Rawdon Crawley. So C is false, and only d leaves it out. The puppets come in the preface, "Before the Curtain", and again in the last lines.
+
+N: 11
+U: 3
+T: Dickens, historical novels
+Q: Which two novels by Dickens are set in the late eighteenth century and use real historical riots or revolution?
+a) *Barnaby Rudge* and *A Tale of Two Cities*
+b) *The Old Curiosity Shop* and *A Tale of Two Cities*
+c) *Barnaby Rudge* and *Little Dorrit*
+d) *The Pickwick Papers* and *Dombey and Son*
+ANS: a
+EXP: *Barnaby Rudge* has the Gordon Riots of 1780, and *A Tale of Two Cities* has the French Revolution. *Little Dorrit* looks back too, but only about thirty years, to the debtors' prison of the author's childhood. *The Old Curiosity Shop* began in the same magazine as *Barnaby Rudge*, and that makes b a fair trap.
+
+N: 12
+U: 3
+T: Thackeray, Henry Esmond
+Q: Which novel by Thackeray is set in the reign of Queen Anne and came out complete in three volumes instead of in monthly parts?
+a) *Pendennis*
+b) *The Newcomes*
+c) *The History of Henry Esmond*
+d) *The Virginians*
+ANS: c
+EXP: *Esmond* (1852) was planned as a whole and was even printed in an old-fashioned type to look like a book of its period. The other three were monthly serials. *The Virginians* is the tempting one, because it continues the family story, but it belongs to the time of the American Revolution.

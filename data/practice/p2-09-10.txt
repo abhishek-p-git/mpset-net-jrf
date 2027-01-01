@@ -1,0 +1,152 @@
+# id: pr-p2-09-10
+# title: Practice: Phenomenology, hermeneutics and the reader
+# paper: 2
+# lesson: p2-09-10
+
+N: 1
+U: 9
+T: Hirsch, meaning and significance
+Q: A critic writes: "What Kipling meant in this story has not changed since he wrote it. What has changed is what the story stands for in a country that is no longer a colony." Whose distinction is the critic using?
+a) Gadamer's, between prejudice and tradition
+b) Hirsch's, between meaning and significance
+c) Iser's, between the artistic and the aesthetic pole
+d) Rosenblatt's, between efferent and aesthetic reading
+ANS: b
+EXP: Hirsch holds that the meaning an author willed stays the same, while its significance, the relation to a reader or a time, changes. Gadamer would not grant the first half, since for him every age understands the text anew. The two poles of Iser are text and reader, not then and now.
+
+N: 2
+U: 9
+T: Kinds of reader
+Q: Match the reader figure with the critic.
+| A. Narratee | I. Umberto Eco |
+| B. Model reader | II. Judith Fetterley |
+| C. Resisting reader | III. Gerald Prince |
+| D. Implied reader | IV. Wolfgang Iser |
+a) A-III, B-II, C-I, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-III, C-II, D-IV
+ANS: c
+EXP: Iser is sure for D, so b goes. Fetterley's book of 1978 is called *The Resisting Reader*, so C is II and a goes. Prince studied the *narratee*, the listener inside the story, and Eco the model reader whom a text foresees, so d is wrong.
+
+N: 3
+U: 9
+T: Hermeneutics and the reader, chronology
+Q: Arrange these works in the order of their first publication.
+A. *Truth and Method*
+B. *Is There a Text in This Class?*
+C. *Being and Time*
+D. *Validity in Interpretation*
+E. *Literature as Exploration*
+a) C, E, A, D, B
+b) C, A, E, D, B
+c) E, C, A, D, B
+d) C, E, D, A, B
+ANS: a
+EXP: Heidegger 1927, Rosenblatt 1938, Gadamer 1960, Hirsch 1967, Fish 1980. Two checks settle it. Rosenblatt wrote long before the movement, so b is wrong, and Hirsch answers Gadamer, so he cannot come before him as in d.
+
+N: 4
+U: 9
+T: Jauss, horizon of expectations
+Q: Read the assertion and the reason.
+Assertion (A): In Jauss's view a work that puzzled its first readers may later become a classic.
+Reason (R): The horizon of expectations against which a work is read changes in the course of history.
+a) Both A and R are true, but R is not the correct explanation of A
+b) A is true, but R is false
+c) A is false, but R is true
+d) Both A and R are true, and R is the correct explanation of A
+ANS: d
+EXP: Jauss's own case is *Madame Bovary*, which was less popular than Feydeau's *Fanny* at first and overtook it when readers' expectations had changed. Ask "why?" after A, and R gives the answer. So the two are not merely true side by side, as option a has it.
+
+N: 5
+U: 9
+T: Ricoeur, hermeneutics of suspicion
+Q: Paul Ricoeur names three masters of the "school of suspicion". Which of these is NOT one of them?
+a) Nietzsche
+b) Husserl
+c) Freud
+d) Marx
+ANS: b
+EXP: Marx, Nietzsche and Freud all teach that consciousness deceives itself: behind it stand class interest, the will to power or the unconscious. Husserl trusts consciousness and describes what appears to it. He is the tempting name because Ricoeur was trained in phenomenology.
+
+N: 6
+U: 9
+T: Rosenblatt, efferent and aesthetic reading
+Q: A student reads Wordsworth's *The Prelude* only to collect the dates of the poet's stay in France for a timetable. In Louise Rosenblatt's terms this reading is
+a) efferent
+b) aesthetic
+c) subjective
+d) resisting
+ANS: a
+EXP: The reader wants to carry something away, and *efferent* comes from the Latin for "carry away". The trap is to look at the text and not at the reader. A poem can be read efferently and a newspaper aesthetically, because the attitude decides.
+
+N: 7
+U: 9
+T: Ingarden, layers of the literary work
+Q: Roman Ingarden finds four layers (strata) in a literary work of art. Which of these is NOT one of the four?
+a) The sounds of words
+b) The units of meaning
+c) The objects represented
+d) The biography of the author
+ANS: d
+EXP: The fourth layer is that of the schematised views or aspects in which the objects appear. Ingarden keeps the author's life and feelings outside the structure of the work. The phenomenological critics who look for the author's consciousness are those of Geneva.
+
+N: 8
+U: 9
+T: Austin, perlocutionary act
+Q: Meena says to a salesman at the gate, "The dog is not tied up." He turns round and leaves. In J. L. Austin's terms, the salesman's leaving belongs to
+a) the locutionary act
+b) the illocutionary act
+c) the perlocutionary act
+d) the constative
+ANS: c
+EXP: The warning that Meena gives *in* speaking is the illocutionary act, and the effect she brings about *by* speaking is the perlocutionary act. Option b is close because the same sentence does both. The question asks about the result in the hearer.
+
+N: 9
+U: 9
+T: Fish, interpretive communities
+Q: Stanley Fish left a list of names on the blackboard and told his next class that it was a religious poem. The students interpreted it as one. What did he want to show?
+a) That religious poetry has fixed formal features
+b) That ways of reading shared by a group produce the features which readers then "find"
+c) That students cannot tell good poems from bad ones
+d) That a poem means what its author intended
+ANS: b
+EXP: The list had no poetic features of its own. The students created them, because they had learnt how one reads a poem. Option a says the opposite, namely that the features come first and make us recognise a poem. Fish's point is not that the students were foolish.
+
+N: 10
+U: 9
+T: Gadamer, Truth and Method
+Q: Which of these statements fit Hans-Georg Gadamer's *Truth and Method*?
+A. Prejudices are only obstacles that a good interpreter must remove.
+B. Understanding is a fusion of horizons.
+C. The author's intention is the final test of a right reading.
+D. Interpreters belong to a tradition that works in them.
+E. Understanding a text is like taking part in a conversation.
+a) A, B and D only
+b) B, C and E only
+c) A, C and E only
+d) B, D and E only
+ANS: d
+EXP: Gadamer defends prejudice as the starting point of all understanding, so A is the Enlightenment's view and not his. C is Hirsch's position, written against him. Once A or C is known to be false, only d is left.
+
+N: 11
+U: 9
+T: Poulet, Phenomenology of Reading
+Q: "I am someone who happens to have as objects of his own thought, thoughts which are part of a book I am reading, and which are therefore the cogitations of another." This account of reading belongs to
+a) Georges Poulet
+b) Stanley Fish
+c) David Bleich
+d) Wimsatt and Beardsley
+ANS: a
+EXP: For Poulet and the Geneva School reading means to think another's thoughts from within, so that two minds share one consciousness. Bleich and Fish give the reader, or the reader's group, the power to make the meaning. Here the reader gives way to someone else's mind.
+
+N: 12
+U: 9
+T: Husserl, bracketing
+Q: What does Edmund Husserl ask for when he speaks of the *epoché* or "bracketing"?
+a) To deny that the outside world exists
+b) To place a text in its historical period
+c) To suspend our beliefs about the outside world and describe what appears to consciousness
+d) To look for the hidden economic interest behind an idea
+ANS: c
+EXP: What is put in brackets is not crossed out, only set aside for a time. So a goes too far: Husserl does not deny the world, he leaves the question open. Option b would bring in what he wants to leave outside, and d is a hermeneutics of suspicion.

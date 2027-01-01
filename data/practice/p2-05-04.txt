@@ -1,0 +1,153 @@
+# id: pr-p2-05-04
+# title: Practice: Sentences: grammar and syntax
+# paper: 2
+# lesson: p2-05-04
+
+N: 1
+U: 5
+T: Linguists and their works
+Q: Match the linguists with their works.
+| A. Leonard Bloomfield | I. *The Structure of English* |
+| B. Zellig Harris | II. "The Case for Case" |
+| C. Charles C. Fries | III. *Language* |
+| D. Charles Fillmore | IV. *Methods in Structural Linguistics* |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Bloomfield's *Language* (1933) is the surest pair, and "case" in the title gives Fillmore (1968) away. That leaves b and d, which differ in Harris and Fries: *Methods* (1951) is by Harris, Chomsky's teacher, and Fries (1952) wrote on English from recorded telephone talk.
+
+N: 2
+U: 5
+T: Form and function
+Q: In the sentence "The girl in the red coat waved", the group *in the red coat* is
+a) an adverb phrase that modifies the verb
+b) a prepositional phrase that modifies a noun
+c) a noun phrase that is the object
+d) a relative clause that modifies a noun
+ANS: b
+EXP: The head is the preposition *in*, so the form is a prepositional phrase, and it tells us which *girl*. Option d is close in function, but a clause needs a verb of its own, as in *who wore the red coat*.
+
+N: 3
+U: 5
+T: Easy to please, eager to please
+Q: Assertion (A): Immediate Constituent analysis gives the same cuts for "John is easy to please" and "John is eager to please".
+Reason (R): In the first sentence John is the one who is pleased, and in the second he is the one who pleases.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: b
+EXP: Both statements are true. But the cuts are alike because the *surface* forms are alike; the difference in R is hidden from IC analysis and explains why the method fails, not why the cuts agree. Join them with "because" and you hear the break.
+
+N: 4
+U: 5
+T: Chomsky's books, late period
+Q: Arrange these books by Noam Chomsky in the order of publication.
+A. *The Minimalist Program*
+B. *Cartesian Linguistics*
+C. *Lectures on Government and Binding*
+D. *Reflections on Language*
+a) B, D, C, A
+b) D, B, C, A
+c) B, C, D, A
+d) C, B, D, A
+ANS: a
+EXP: The years are 1966, 1975, 1981 and 1995. *Cartesian Linguistics* looks for ancestors just after *Aspects*, and government and binding is the theory of the 1980s. All options end with A, so the minimalist book helps you not at all; the choice is made by B and D.
+
+N: 5
+U: 5
+T: Case grammar
+Q: "The stone broke the window." "The window broke." In Fillmore's case grammar, what stays the same in both sentences?
+a) The surface subject
+b) The agentive case
+c) The role of *the window*
+d) The instrumental case
+ANS: c
+EXP: The window is the thing affected in both, once as object and once as subject, and this constancy of roles is the point of case grammar. The surface subject changes from *stone* to *window*. No agent is named in either, and the instrument, the stone, appears only in the first.
+
+N: 6
+U: 5
+T: Lexical and structural ambiguity
+Q: In which sentence is the ambiguity lexical and not structural?
+a) Flying planes can be dangerous.
+b) He saw the man with the telescope.
+c) We need more intelligent teachers.
+d) She could not find the right pen for the pigs.
+ANS: d
+EXP: *Pen* is one word with two meanings, an enclosure and a tool for writing, so the doubt sits in the word. In the others the words are clear and the grouping is double: *[more intelligent] teachers* or *more [intelligent teachers]*, a man who has a telescope or a seeing through one, the act of flying or planes that fly.
+
+N: 7
+U: 5
+T: Universal Grammar, parameters
+Q: Which statements fit Chomsky's theory of principles and parameters?
+A. The principles are common to all human languages.
+B. The child sets each parameter from the language that it hears.
+C. Whether a language may leave out the subject pronoun is treated as a parameter.
+D. Parameters are taught to the child by correction from the parents.
+a) A and B only
+b) A, B and C only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: Principles are the fixed part and parameters the switches, set by what the child hears; English needs a spoken subject and Italian does not. D brings in teaching and correction, which the theory says the child does not need. With D false, c and d go, and C separates a from b.
+
+N: 8
+U: 5
+T: Inflected and function words
+Q: In "The workers have quickly built a wall across the field", how many function words are there?
+a) Five
+b) Three
+c) Four
+d) Six
+ANS: a
+EXP: They are *the, have, a, across, the*: two kinds of determiner, an auxiliary and a preposition. The content words are *workers, quickly, built, wall, field*. The usual miss is the auxiliary *have*, which looks like a verb but here only builds the perfect.
+
+N: 9
+U: 5
+T: Levels of adequacy
+Q: For Chomsky a grammar reaches explanatory adequacy when it
+a) lists correctly every sentence in a collected corpus
+b) gives rules that help a foreign learner to avoid errors
+c) shows how a child can come to know the grammar from the evidence it has
+d) describes the use of language in social situations
+ANS: c
+EXP: Covering the data (a) is observational adequacy, and matching the knowledge of the native speaker is descriptive adequacy. The highest level explains how that knowledge is acquired, and this leads to Universal Grammar. Option d is nearer to Hymes than to Chomsky.
+
+N: 10
+U: 5
+T: Types of sentence
+Q: Match the sentences with their types.
+| A. The rain stopped and the children ran out. | I. Simple |
+| B. The children ran out when the rain stopped. | II. Compound |
+| C. After the rain the children ran out into the street. | III. Complex |
+| D. When the rain stopped, the children ran out and the dogs followed. | IV. Compound-complex |
+a) A-II, B-III, C-IV, D-I
+b) A-III, B-II, C-I, D-IV
+c) A-II, B-I, C-III, D-IV
+d) A-II, B-III, C-I, D-IV
+ANS: d
+EXP: Count the finite verbs and look at the joining word. A has two main clauses with *and*, B a main clause and a *when* clause, D both. C is the longest-looking simple sentence: *after the rain* has no verb, so it is a phrase and not a clause.
+
+N: 11
+U: 5
+T: Minimalism
+Q: Which pair of terms belongs to *Aspects of the Theory of Syntax* but is given up in the Minimalist Program?
+a) Competence and performance
+b) Merge and Move
+c) Deep structure and surface structure
+d) Theme and rheme
+ANS: c
+EXP: The Minimalist Program keeps only the two levels where language meets sound and meaning, so deep and surface structure go as separate levels. Merge and Move are its own operations, and theme and rheme belong to the Prague School and Halliday. Competence and performance also come from 1965, which makes a tempting, but that distinction was never dropped.
+
+N: 12
+U: 5
+T: Usage, dangling participle
+Q: Which sentence has a dangling participle?
+a) Opening the letter, she began to cry.
+b) Reading in the garden, the bell rang suddenly.
+c) The boy standing at the gate is my cousin.
+d) Having finished his work, Ravi went home.
+ANS: b
+EXP: The participle looks for its doer in the subject of the main clause, and a bell cannot read. In a and d the subjects *she* and *Ravi* are the right doers. In c the participle follows its noun directly and works like a relative clause, *who is standing*.

@@ -1,0 +1,150 @@
+# id: pr-p2-08-02
+# title: Practice: Horace, Longinus and the long Middle Ages
+# paper: 2
+# lesson: p2-08-02
+
+N: 1
+U: 8
+T: Horace, Ars Poetica, the opening image
+Q: The *Ars Poetica* opens with a painted monster, a human head on a horse's neck ending in a fish. What does Horace want to show with it?
+a) That a work must be one fitting whole
+b) That painting is a lower art than poetry
+c) That poets should describe strange and new things
+d) That the gods punish a proud artist
+ANS: a
+EXP: The monster makes people laugh because its parts do not belong together, so it is a picture of broken unity and decorum. Option c is the opposite of his use of it: he admits that poets have freedom, but not to join what nature keeps apart.
+
+N: 2
+U: 8
+T: Longinus, silence of Ajax
+Q: Longinus gives the silence of Ajax among the dead in the *Odyssey* as an example. Which source of the sublime does it illustrate?
+a) Dignified arrangement of words
+b) The use of figures
+c) Greatness of thought
+d) Noble diction
+ANS: c
+EXP: A silence has no figure, no diction and no word order, so the three sources that come from art are all excluded. What is left is the greatness of mind that shows through it, his first source.
+
+N: 3
+U: 8
+T: Critics and their key ideas
+Q: Match the critics with their ideas.
+|! List I | List II |
+| A. Quintilian | I. The artist goes back to the Ideas from which nature comes |
+| B. Plotinus | II. The fiction of the poets is a veil over truth |
+| C. Averroes | III. The orator is a good man skilled in speaking |
+| D. Boccaccio | IV. Tragedy is the art of praise |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-II, C-IV, D-I
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: The orator belongs to Quintilian, which removes a, and the Ideas belong to the Neo-Platonist Plotinus, which removes c. Averroes explained Greek tragedy, which he had never seen, as praise, and Boccaccio's veil is in the last books of the *Genealogy of the Pagan Gods*.
+
+N: 4
+U: 8
+T: Italian critics, order
+Q: Arrange these Italian works in the order of their first printing.
+A. Castelvetro's commentary on the *Poetics*
+B. Minturno's *De Poeta*
+C. Scaliger's *Poetices Libri Septem*
+D. Giraldi Cinthio's *Discourse on the Composition of Romances*
+a) B, D, C, A
+b) D, B, C, A
+c) D, C, B, A
+d) D, B, A, C
+ANS: b
+EXP: The years are 1554, 1559, 1561 and 1570. Castelvetro comes last because his full statement of the three unities closes the debate of the middle of the century, and that removes d.
+
+N: 5
+U: 8
+T: Castelvetro, the unities
+Q: On what does Castelvetro mainly rest the unities of time and place?
+a) On the practice of every Greek dramatist
+b) On a clear rule in chapter 9 of the *Poetics*
+c) On the limited imagination of the audience
+d) On the teaching of Horace's letter to the Pisos
+ANS: c
+EXP: He argues that common spectators cannot believe that days pass or places change while they sit for a few hours in one seat. Option b is the usual mistake: chapter 9 is about poetry and history, and the *Poetics* has no rule of place at all.
+
+N: 6
+U: 8
+T: Dante, the four senses
+Q: A reader of "Israel went out of Egypt" says: "This tells me to turn my own soul from sin to grace." Which of the four senses has the reader found?
+a) Literal
+b) Moral
+c) Allegorical
+d) Anagogical
+ANS: b
+EXP: The moral sense tells the reader what to do. The allegorical sense tells what to believe, here that Christ has redeemed mankind, and the anagogical sense looks to the soul's final glory; d is tempting because the soul is named there too.
+
+N: 7
+U: 8
+T: Longinus, faults and sources
+Q: Assertion (A): For Longinus, a great writer with some faults stands above a writer who is correct but never great.
+Reason (R): Longinus holds that every fault in a great writer is in truth a hidden figure of speech.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: c
+EXP: He prefers Homer with his lapses to faultless but small poets, because great natures take risks. He does not explain the faults away; he says that a figure is best when it hides the fact that it is a figure, and R twists that remark.
+
+N: 8
+U: 8
+T: Dante, De Vulgari Eloquentia
+Q: Which statements about Dante's *De Vulgari Eloquentia* are correct?
+A. It argues that the mother tongue is nobler than Latin.
+B. It is written in Italian verse.
+C. It looks for an illustrious vernacular above the single dialects.
+D. It explains the title of the *Divine Comedy*.
+a) A and C only
+b) A and B only
+c) B, C and D only
+d) A, C and D only
+ANS: a
+EXP: The book praises the vernacular but is written in Latin prose, because it speaks to the learned, so B is false. The title *Comedy* is explained in the Letter to Can Grande, which makes D the trap.
+
+N: 9
+U: 8
+T: Horace, phrases and sources
+Q: Which of these phrases of Horace does NOT come from the *Ars Poetica*?
+a) *in medias res*
+b) *ut pictura poesis*
+c) *utile dulci*
+d) *carpe diem*
+ANS: d
+EXP: *Carpe diem* is from the *Odes*, in a poem that tells Leuconoe to pick the fruit of today. The other three are all in the verse letter to the Pisos, as is the advice to keep a work until the ninth year.
+
+N: 10
+U: 8
+T: Augustine, signs
+Q: In *On Christian Doctrine*, which pair gives Augustine's division of signs?
+a) Literal and figurative
+b) Natural and given
+c) Arbitrary and motivated
+d) Sacred and pagan
+ANS: b
+EXP: Smoke that tells of fire is a natural sign; a word that one person uses to another is a given sign. Option c uses the later language of Saussure, and the gold of Egypt, which is about pagan learning, is another point of the same book.
+
+N: 11
+U: 8
+T: Giraldi and Minturno on romance
+Q: What divided Giraldi Cinthio and Minturno?
+a) Whether tragedy may use rhyme
+b) Whether Homer or Virgil is the greater poet
+c) Whether the romance is free from Aristotle's rule of unity
+d) Whether the vernacular may be used for epic
+ANS: c
+EXP: Giraldi said that Ariosto's romance was a new kind, unknown to Aristotle, and so had its own laws; Minturno answered that the rule of unity holds for every age. The comparison of Homer and Virgil belongs to Scaliger, who prefers Virgil.
+
+N: 12
+U: 8
+T: Plotinus, the two stones
+Q: In the *Enneads* Plotinus sets a rough stone beside one that has been carved into a statue. What does he conclude?
+a) Beauty comes into the stone from the form in the artist's mind
+b) The rough stone is nobler, because nature made it
+c) The statue is a copy of a copy and deceives the eye
+d) Beauty is only the right proportion of the parts
+ANS: a
+EXP: Both are stone, so the matter cannot be the cause of the beauty; the artist has brought in a form that he possessed first. Option c is Plato's charge in the *Republic*, which Plotinus answers, and d is the view he argues against in his essay on beauty.

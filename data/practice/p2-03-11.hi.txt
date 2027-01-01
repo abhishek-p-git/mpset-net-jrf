@@ -1,0 +1,87 @@
+N: 1
+T: Faulkner, The Sound and the Fury
+Q: *The Sound and the Fury* में चार हिस्से हैं। इनमें से अकेला कौन है जो किसी हिस्से को first person में नहीं सुनाता?
+EXP: पहले तीन हिस्से Compson भाई Benjy, Quentin और Jason ख़ुद बोलते हैं। चौथा हिस्सा नौकरानी Dilsey के साथ-साथ चलता है, पर third person में कहा गया है, इसलिए लोग अक्सर उसे ग़लती से narrator कह देते हैं।
+
+N: 2
+T: American उपन्यास और उनके शीर्षक
+Q: उपन्यास को उसके शीर्षक के स्रोत से मिलाइए।
+[table]
+EXP: Bell वाला शीर्षक Donne के Meditation XVII से है, "tender is the night" "Ode to a Nightingale" से, mice और men Burns की "To a Mouse" से, और sound और fury *Macbeth* से। अगर आप कोमल शब्द Burns को दे दें तो विकल्प b लुभाता है, लेकिन उन्होंने तो Scots बोली में एक चूहे पर लिखा था।
+
+N: 3
+T: American Nobel विजेता
+Q: इन American उपन्यासकारों को साहित्य का Nobel Prize पाने के क्रम में रखिए।
+[list]
+EXP: Lewis 1930, Faulkner 1949, Hemingway 1954, Steinbeck 1962, Bellow 1976। विकल्प a Hemingway को Faulkner से पहले रखता है क्योंकि उनका नाम ज़्यादा जाना जाता है, लेकिन Faulkner का पुरस्कार पहले आया।
+
+N: 4
+T: Fitzgerald, The Great Gatsby
+Q: *The Great Gatsby* के बारे में इन कथनों को देखिए।
+A. कहानी Nick Carraway सुनाता है, जो Daisy का रिश्ते का भाई है।
+B. Myrtle Wilson को मारने वाली कार ख़ुद Gatsby चला रहा होता है।
+C. Gatsby East Egg में रहता है, पुराने पैसे वाले परिवारों के बीच।
+D. Gatsby का असली नाम James Gatz है।
+इनमें से कौन-से सही हैं?
+a) सिर्फ़ A और B
+b) सिर्फ़ A और D
+c) सिर्फ़ B, C और D
+d) सिर्फ़ A, C और D
+EXP: Gatsby की कार Daisy चला रही है, और Gatsby बस कहता है कि दोष वह अपने सिर लेगा, इसलिए B ग़लत है। वह West Egg में रहता है, यानी नए अमीरों की तरफ़, और पानी के पार East Egg को देखता है, इसलिए C भी ग़लत है।
+
+N: 5
+T: Morrison, पात्र
+Q: पात्र को Toni Morrison के उपन्यास से मिलाइए।
+[table]
+EXP: Pecola को नीली आँखें चाहिए, Pilate Milkman Dead की बुआ है, Nel Sula की सहेली है और Joe Trace Harlem में Dorcas को गोली मारता है। विकल्प a Pilate और Nel को आपस में बदल देता है: याद रखिए कि Nel और Sula की जोड़ी है।
+
+N: 6
+T: Ellison, Invisible Man
+Q: Assertion (A): Ralph Ellison के *Invisible Man* का narrator ख़ुद को अदृश्य कहता है।
+Reason (R): एक वैज्ञानिक प्रयोग ने उसके शरीर को रोशनी के लिए पारदर्शी बना दिया है।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, लेकिन R, A की सही व्याख्या नहीं है
+c) A सही है, लेकिन R ग़लत है
+d) A ग़लत है, लेकिन R सही है
+EXP: वह हाड़-मांस का आदमी है, और अदृश्य इसलिए है कि लोग उसे देखने से इनकार करते हैं। प्रयोग वाली बात H. G. Wells की *The Invisible Man* (1897) की है, और यह प्रश्न चाहता है कि आप दोनों को मिला दें।
+
+N: 7
+T: Hemingway के नायक
+Q: नायक और उपन्यास की कौन-सी जोड़ी ग़लत है?
+EXP: पुल उड़ाने वाला Robert Jordan *For Whom the Bell Tolls* का है। *A Farewell to Arms* का नायक Frederic Henry है। Harry Morgan अनजाना लगता है, पर वह सचमुच 1937 के उस उपन्यास का smuggler है।
+
+N: 8
+T: Heller, Catch-22
+Q: Joseph Heller के *Catch-22* में "catch" यानी फंदा क्या है?
+a) जो pilot पागल बताकर उड़ान से छुट्टी माँगता है, वह माँगने से ही साबित कर देता है कि वह होश में है
+b) भागे हुए सैनिक को तभी माफ़ी मिलती है जब वह बाईस दूसरों के नाम बताए
+c) बमबारी की हर उड़ान के लिए बाईस अफ़सरों की मंज़ूरी चाहिए
+d) घायल आदमी तभी घर जा सकता है जब वह चलकर जहाज़ तक पहुँचे
+EXP: उड़ते रहना पागलपन है, लेकिन छुट्टी के लिए माँगना पड़ता है, और ख़तरे से डरना स्वस्थ दिमाग़ की निशानी है। इसलिए कोई नहीं छूटता। नियम में 22 की संख्या का अपना कोई मतलब नहीं है: b और c बस उसी से खेलते हैं।
+
+N: 9
+T: अश्वेत American कथा, क्रम
+Q: इन रचनाओं को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: Toomer की *Cane* 1923, Wright की *Native Son* 1940, Baldwin का उपन्यास 1953, Morrison की *Sula* 1973, Butler की *Kindred* 1979। विकल्प b सबसे पास वाली ग़लती है: वह 1970 के दशक की दो किताबों को उलट देता है।
+
+N: 10
+T: Pynchon, The Crying of Lot 49
+Q: किस उपन्यास में Oedipa Maas, जिसे एक मरे हुए आदमी की वसीयत पूरी करने का काम मिला है, Tristero नाम की गुप्त डाक व्यवस्था के निशान पाती है?
+EXP: 1966 का यह छोटा उपन्यास एक नीलामी पर ख़त्म होता है, जहाँ "lot 49", यानी डाक टिकटों का एक सेट, "cry" होने वाला है, मतलब उसकी बोली लगने वाली है। *Gravity's Rainbow* भी Pynchon का है, लेकिन वह rockets और Tyrone Slothrop के बारे में है।
+
+N: 11
+T: Walker, The Color Purple
+Q: इन दो कथनों को देखिए।
+Statement I: *The Color Purple* एक epistolary novel है।
+Statement II: इसकी सारी चिट्ठियाँ Celie ने God को लिखी हैं।
+a) Statement I और Statement II दोनों सही हैं
+b) Statement I सही है लेकिन Statement II ग़लत है
+c) Statement I ग़लत है लेकिन Statement II सही है
+d) Statement I और Statement II दोनों ग़लत हैं
+EXP: पूरी किताब चिट्ठियों में है, इसलिए I सही है। Celie शुरू में God को लिखती है, पर बाद में अपनी बहन Nettie को लिखती है, और Africa से Nettie की अपनी चिट्ठियाँ भी इसमें हैं। "सारी" शब्द II को ग़लत कर देता है।
+
+N: 12
+T: American लेखक और समूह
+Q: किस समूह में सिर्फ़ ऐसे उपन्यास हैं जिनकी मुख्य पृष्ठभूमि दूसरा विश्वयुद्ध या उसके ठीक बाद का समय है?
+EXP: Mailer Pacific की लड़ाई पर लिखते हैं, Vonnegut Dresden पर, और Silko एक ऐसे सैनिक पर जो Laguna लौटता है। b में Hemingway का उपन्यास पहले विश्वयुद्ध का है, c में Crane का Civil War का, और d में *For Whom the Bell Tolls* Spain के गृहयुद्ध का।

@@ -1,0 +1,88 @@
+N: 1
+T: Dickens, किस्तों में छपना
+Q: Dickens ने कौन-सा उपन्यास अपनी ही पत्रिका *Household Words* में हर हफ़्ते की किस्तों में निकाला?
+EXP: *Hard Times* अप्रैल से अगस्त 1854 तक *Household Words* में आई, और हर हफ़्ते की कम जगह भी एक वजह है कि यह इतनी छोटी है। *Great Expectations* भी साप्ताहिक थी, पर बाद की पत्रिका *All the Year Round* में। *Bleak House* और *Little Dorrit* अपने अलग मासिक अंकों में आईं।
+
+N: 2
+T: Dickens, पहले वाक्य
+Q: शुरुआती पंक्तियों को रचनाओं से मिलाइए।
+[table]
+EXP: Facts की माँग Gradgrind की है, और Marley Scrooge का मरा हुआ साझेदार है। C और D दोनों "I" वाली शुरुआत हैं, और c का जाल इन्हें आपस में बदल देता है: जो लड़का Philip Pirrip को छोटा करके "Pip" बनाता है, वह *Great Expectations* का है।
+
+N: 3
+T: Thackeray, रचनाओं का क्रम
+Q: Thackeray की इन रचनाओं को छपने के क्रम में रखिए।
+[list]
+EXP: तारीख़ें हैं 1844, 1847-48, 1852, 1853-55 और 1857-59। *Vanity Fair* से वे मशहूर हुए, पर वह उनकी पहली रचना नहीं थी, इसलिए b हट जाता है। *The Virginians* Esmond के पोते-नातियों की कहानी है, इसलिए उसे *Esmond* के बाद आना ही है।
+
+N: 4
+T: Dickens, Bleak House
+Q: *Bleak House* सुनाने का तरीक़ा किस बात में अनोखा है?
+a) पूरी कहानी चिट्ठियों में कही गई है
+b) Lady Dedlock और Tulkinghorn बारी-बारी से अध्याय सुनाते हैं
+c) present tense में बोलने वाला एक बाहरी narrator और Esther Summerson का अपना बयान बारी-बारी से आते हैं
+d) एक मरा हुआ आदमी क़ब्र के पार से कहानी सुनाता है
+EXP: बेनाम आवाज़ कोहरे से लेकर Dedlock के बड़े घर तक पूरा London देखती है और present tense में बोलती है। Esther "my portion of these pages" first person और past tense में लिखती है। Lady Dedlock और Tulkinghorn राज़ के केंद्र में हैं, पर वे कभी narrator नहीं बनते।
+
+N: 5
+T: Dickens, Great Expectations
+Q: यह assertion और reason पढ़िए।
+Assertion (A): *Great Expectations* का छपा हुआ अंत वह नहीं है जो Dickens ने पहले लिखा था।
+Reason (R): Edward Bulwer-Lytton ने proofs पढ़े और Pip तथा Estella का आख़िरी दृश्य बदलने पर ज़ोर दिया।
+a) A और R दोनों सही हैं, और R, A की व्याख्या करता है
+b) A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: पहले रूप में Pip और Estella London में एक बार मिलते हैं और हमेशा के लिए अलग हो जाते हैं। Bulwer-Lytton कुछ कम उदास अंत चाहते थे, और Dickens ने उजड़े बाग़ वाली मुलाक़ात लिखी। इसलिए R ही A का कारण है।
+
+N: 6
+T: Dickens, Hard Times
+Q: *Sowing*, *Reaping* और *Garnering* किस उपन्यास की तीन books के नाम हैं?
+EXP: मिलों के शहर में खेती के ये शब्द व्यंग्य हैं, और कहते हैं कि Gradgrind जो बोएगा वही काटेगा। *A Tale of Two Cities* में भी तीन books हैं, पर उनके नाम हैं *Recalled to Life*, *The Golden Thread* और *The Track of a Storm*। *Little Dorrit* में दो हैं, *Poverty* और *Riches*।
+
+N: 7
+T: Disraeli, राजनीतिक trilogy
+Q: 1840 के दशक की Disraeli की राजनीतिक trilogy, यानी तीन उपन्यासों का समूह, किन तीन उपन्यासों से बनता है?
+EXP: तारीख़ें हैं 1844, 1845 और 1847, और तीनों किताबें उनके "Young England" समूह के विचार लेकर चलती हैं। *Vivian Grey* उनका पहला उपन्यास था, 1826-27 का, और *Lothair* 1870 में आई। *Shirley* Charlotte Brontë की है।
+
+N: 8
+T: Dickens, जगहें और संस्थाएँ
+Q: जगहों को उपन्यासों से मिलाइए।
+| A. Marshalsea जेल | I. *Nicholas Nickleby* |
+| B. Dotheboys Hall | II. *Little Dorrit* |
+| C. Satis House | III. *Martin Chuzzlewit* |
+| D. Eden नाम की दलदली बस्ती | IV. *Great Expectations* |
+EXP: Amy Dorrit Marshalsea में पैदा होती है, Dotheboys Hall Squeers चलाता है, और Miss Havisham Satis House में रहती हैं। Eden America का वह धोखा है जहाँ Martin बीमार पड़ता है। जेल और क़ैदी *Great Expectations* में भी अहम हैं, इसलिए b ठीक लग सकता है, पर Marshalsea उसमें नहीं है।
+
+N: 9
+T: Industrial novel, क्रम
+Q: इन industrial या Condition-of-England उपन्यासों को छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1845, 1848, 1850, 1854 और 1866। यह सिलसिला Disraeli ने Gaskell से पहले शुरू किया, इसलिए a ग़लत है। शक वाला जोड़ा Kingsley और Dickens का है: *Alton Locke* Chartist आंदोलन के सालों की किताब है और *Hard Times* से चार साल पहले आई।
+
+N: 10
+T: Thackeray, Vanity Fair
+Q: *Vanity Fair* के बारे में कौन-से कथन सही हैं?
+A. इसका उपशीर्षक इसे बिना नायक का उपन्यास कहता है।
+B. George Osborne Waterloo की लड़ाई में मारा जाता है।
+C. Becky Sharp किताब की शुरुआत में ही Joseph Sedley से शादी कर लेती है।
+D. Narrator अपने पात्रों की तुलना कठपुतलियों से करता है।
+a) केवल A और C
+b) केवल B, C और D
+c) केवल A, B और C
+d) केवल A, B और D
+EXP: Becky शुरू में Jos Sedley को फँसाने की कोशिश करती है, पर George Osborne खेल बिगाड़ देता है, और वह Rawdon Crawley से शादी करती है। इसलिए C ग़लत है, और सिर्फ़ d उसे बाहर रखता है। कठपुतलियाँ भूमिका "Before the Curtain" में आती हैं और फिर आख़िरी पंक्तियों में।
+
+N: 11
+T: Dickens, ऐतिहासिक उपन्यास
+Q: Dickens के कौन-से दो उपन्यास अठारहवीं सदी के आख़िरी हिस्से में हैं और असली ऐतिहासिक दंगों या क्रांति का इस्तेमाल करते हैं?
+a) *Barnaby Rudge* और *A Tale of Two Cities*
+b) *The Old Curiosity Shop* और *A Tale of Two Cities*
+c) *Barnaby Rudge* और *Little Dorrit*
+d) *The Pickwick Papers* और *Dombey and Son*
+EXP: *Barnaby Rudge* में 1780 के Gordon Riots हैं, और *A Tale of Two Cities* में French Revolution। *Little Dorrit* भी पीछे देखती है, पर सिर्फ़ तीसेक साल, लेखक के बचपन की क़र्ज़दारों की जेल तक। *The Old Curiosity Shop* उसी पत्रिका में शुरू हुई थी जिसमें *Barnaby Rudge*, इसलिए b अच्छा जाल है।
+
+N: 12
+T: Thackeray, Henry Esmond
+Q: Thackeray का कौन-सा उपन्यास Queen Anne के राज का है और मासिक अंकों के बजाय पूरा का पूरा तीन volumes में छपा?
+EXP: *Esmond* (1852) शुरू से एक पूरी रचना की तरह सोची गई थी, और उसे पुराने ढंग के अक्षरों में छापा गया ताकि वह उसी ज़माने की किताब लगे। बाक़ी तीन मासिक serial थीं। *The Virginians* ललचाती है, क्योंकि वह उसी परिवार की कहानी आगे ले जाती है, पर वह American Revolution के समय की है।

@@ -1,0 +1,156 @@
+# id: pr-p2-02-16
+# title: Practice: Metre, forms and figures of speech
+# paper: 2
+# lesson: p2-02-16
+
+N: 1
+U: 2
+T: Villanelle, the refrains
+Q: In a villanelle two lines come back again and again and meet at the end of the poem. Which two lines of the first tercet are they?
+a) The first and the second
+b) The first and the third
+c) The second and the third
+d) None; the refrain begins only in the second tercet
+ANS: b
+EXP: The two outer lines rhyme with each other, return in turn at the end of the later tercets, and close the quatrain together. In Dylan Thomas's poem they begin "Do not go gentle" and "Rage, rage". The second line cannot be one of them, since it carries the other rhyme (aba), so a and c fail.
+
+N: 2
+U: 2
+T: Poems and their stanzas
+Q: Match the poem with its stanza form.
+| A. "The Eve of St Agnes" | I. Spenserian stanza |
+| B. *Troilus and Criseyde* | II. Rhyme royal |
+| C. *Don Juan* | III. Terza rima |
+| D. *The Triumph of Life* | IV. Ottava rima |
+a) A-I, B-II, C-IV, D-III
+b) A-II, B-I, C-IV, D-III
+c) A-I, B-II, C-III, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: a
+EXP: Begin with Chaucer: he wrote before Spenser was born, so B cannot be the Spenserian stanza, and rhyme royal is his. Byron's comic couplets at the end of eight lines are ottava rima, and Shelley took Dante's terza rima for his last, unfinished poem. Option c exchanges the two Italian forms.
+
+N: 3
+U: 2
+T: Scansion, Longfellow
+Q: Scan the line "By the shores of Gitche Gumee" from Longfellow's *The Song of Hiawatha*. What is its metre?
+a) Iambic tetrameter
+b) Anapaestic dimeter
+c) Trochaic tetrameter
+d) Trochaic pentameter
+ANS: c
+EXP: The fixed words decide: GIT-che and GU-mee are both strong-light. Work back from them and you get BY the / SHORES of / GIT-che / GU-mee, four trochees in eight syllables. Iambic tetrameter also has eight syllables, but it would put the stress on the second half of "Gitche".
+
+N: 4
+U: 2
+T: Forms by number of lines
+Q: Arrange these forms from the smallest to the largest number of lines.
+A. Villanelle
+B. Sestina
+C. Spenserian stanza
+D. Ottava rima
+E. Quatorzain
+a) C, D, E, A, B
+b) D, C, A, E, B
+c) D, E, C, B, A
+d) D, C, E, A, B
+ANS: d
+EXP: The numbers are 8, 9, 14, 19 and 39. *Ottava* means eighth and *quatorze* means fourteen, so three items place themselves. Option a turns the eight and the nine round; remember that Spenser added a long ninth line to a stanza of eight.
+
+N: 5
+U: 2
+T: Blank verse, assertion and reason
+Q: Read the two statements.
+Assertion (A): Milton's *Paradise Lost* is written in blank verse.
+Reason (R): Its lines have neither rhyme nor a regular metre.
+a) Both A and R are true, and R is the reason for A
+b) Both A and R are true, but R is not the reason for A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: Half of the reason is right, which makes it tempting: the poem has no rhyme. But it does have a regular metre, iambic pentameter. Verse with neither is free verse, and a reason that is half false is false.
+
+N: 6
+U: 2
+T: Anadiplosis
+Q: "The road led to a village, the village to an inn, and the inn to ruin." Which figure of repetition is this?
+a) Anadiplosis
+b) Anaphora
+c) Epistrophe
+d) Chiasmus
+ANS: a
+EXP: Each clause begins with the word that closed the one before, like links of a chain. Anaphora would repeat one word at the start of every clause, and epistrophe one at the end of every clause. Chiasmus needs a crossed order, a b b a, of the same two items, and here new items keep coming.
+
+N: 7
+U: 2
+T: Trope and scheme
+Q: Three of these are schemes, which arrange words without changing what they mean. Which one is a trope?
+a) Anaphora
+b) Alliteration
+c) Chiasmus
+d) Metonymy
+ANS: d
+EXP: In metonymy a word is turned away from its usual sense: "the crown" no longer means the thing on the head. The other three keep every word in its plain meaning and work by order or by sound. Ask whether a dictionary meaning has shifted; if it has, the figure is a trope.
+
+N: 8
+U: 2
+T: Kinds of sonnet
+Q: Which of these statements about the sonnet are correct?
+A. The Petrarchan sestet must end in a couplet.
+B. A Shakespearean sonnet uses seven rhyme sounds.
+C. The quatrains of a Spenserian sonnet are linked by rhyme.
+D. A curtal sonnet has more lines than an ordinary sonnet.
+E. *Volta* is the name for the turn of thought.
+a) A, B and D only
+b) B, C and E only
+c) C, D and E only
+d) A, C and E only
+ANS: b
+EXP: *Curtal* means cut short, so D is false, and the usual sestets, cdecde and cdcdcd, have no couplet, so A is false. Without A and D only one option is left. Shakespeare's a to g make seven sounds, while Spenser hands b and c from one quatrain to the next.
+
+N: 9
+U: 2
+T: Synecdoche
+Q: Which of these sentences contains a synecdoche?
+a) The farm took on twenty hands for the harvest.
+b) The bench has reserved its judgment.
+c) She has read all of Dickens.
+d) The palace has made no comment.
+ANS: a
+EXP: A hand is a part of the worker, and the part stands for the whole person. In the other three the name belongs to something linked and not to a piece: the seat for the judges, the author for his books, the building for the ruler. Those are metonymies.
+
+N: 10
+U: 2
+T: Kinds of rhyme
+Q: Match the kind of rhyme with the pair of words.
+| A. Masculine rhyme | I. cough, bough |
+| B. Feminine rhyme | II. hall, hell |
+| C. Eye rhyme | III. cold, bold |
+| D. Pararhyme | IV. weeping, sleeping |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-I, C-IV, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Say the words aloud. *Cough* and *bough* match only on paper, so C-I. In *hall* and *hell* the consonants stay and the vowel changes, which is Wilfred Owen's pararhyme. *Weeping, sleeping* ends on a light syllable, so it is feminine; option a exchanges the first two.
+
+N: 11
+U: 2
+T: Pastoral elegy, conventions
+Q: Which of these is NOT a usual feature of the pastoral elegy?
+a) A silent listener whose reactions we guess from the speaker's words
+b) A procession of mourners
+c) Flowers, streams and woods that join in the grief
+d) A close that finds comfort for the loss
+ANS: a
+EXP: The silent listener belongs to the dramatic monologue, as in Browning's "My Last Duchess". The other three can all be found in *Lycidas*: Camus and St Peter pass by as mourners, flowers are called to the hearse, and the poem ends with the risen Lycidas and "pastures new".
+
+N: 12
+U: 2
+T: Coleridge, Christabel
+Q: In the preface to *Christabel* Coleridge says that his lines may vary from seven to twelve syllables, but that each will be found to have four accents. Which kind of metre does this describe?
+a) Syllabic
+b) Quantitative
+c) Accentual
+d) Free verse
+ANS: c
+EXP: What stays fixed gives the metre its name, and here it is the number of accents. Syllabic verse would fix the syllables, which Coleridge lets vary. Free verse would fix neither. Quantitative metre measures long and short syllables, as in Greek and Latin.

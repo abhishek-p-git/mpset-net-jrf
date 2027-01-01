@@ -1,0 +1,156 @@
+# id: pr-p2-09-09
+# title: Practice: New Historicism and Cultural Materialism
+# paper: 2
+# lesson: p2-09-09
+
+N: 1
+U: 9
+T: Greenblatt, Renaissance Self-Fashioning
+Q: Stephen Greenblatt's *Renaissance Self-Fashioning* studies six writers. Which of these is NOT one of the six?
+a) William Tyndale
+b) Thomas Wyatt
+c) Ben Jonson
+d) Christopher Marlowe
+ANS: c
+EXP: The six are More, Tyndale, Wyatt, Spenser, Marlowe and Shakespeare, as the subtitle *From More to Shakespeare* hints at both ends. Tyndale, the Bible translator, looks like the odd one, but he is there. Jonson is a big Renaissance name, which makes him the one you could miss.
+
+N: 2
+U: 9
+T: New Historicists, works and authors
+Q: Match the works with their authors.
+| A. "Shaping Fantasies" | I. Catherine Gallagher |
+| B. *Nobody's Story* | II. Hayden White |
+| C. *Tropics of Discourse* | III. Louis Montrose |
+| D. *Radical Tragedy* | IV. Jonathan Dollimore |
+a) A-III, B-II, C-I, D-IV
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-III, C-II, D-IV
+ANS: b
+EXP: *Tropics* plays on *trope*, White's word for a figure of speech, so C is II and option a goes. Dollimore wrote *Radical Tragedy*, and c goes. "Shaping Fantasies" is Montrose's essay on *A Midsummer Night's Dream*, which leaves *Nobody's Story*, on women writers, to Gallagher.
+
+N: 3
+U: 9
+T: New Historicism and Cultural Materialism, chronology
+Q: Arrange these works in the order of their publication.
+A. *Political Shakespeare*
+B. *Renaissance Self-Fashioning*
+C. *Metahistory*
+D. *Faultlines*
+E. *Marxism and Literature*
+a) C, E, B, A, D
+b) E, C, B, D, A
+c) C, B, E, A, D
+d) E, C, A, B, D
+ANS: a
+EXP: *Metahistory* 1973, *Marxism and Literature* 1977, *Renaissance Self-Fashioning* 1980, *Political Shakespeare* 1985, *Faultlines* 1992. Williams's book prepares the British school but comes after White's. Only options a and c start with C, and Williams in the 1970s comes before Greenblatt in 1980.
+
+N: 4
+U: 9
+T: Greenblatt, subversion and containment
+Q: Read the assertion and the reason.
+Assertion (A): In "Invisible Bullets" Greenblatt argues that the doubts raised about authority in the Henry plays finally weaken the monarchy.
+Reason (R): For Greenblatt, Renaissance power could itself produce the subversion that it then contained.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: d
+EXP: R is his thesis of subversion and containment. A says the reverse: the doubts do not weaken the crown, they help it. A critic who expects real weakening is nearer to the British school, which makes c attractive.
+
+N: 5
+U: 9
+T: Hayden White, modes of emplotment
+Q: In *Metahistory* Hayden White connects four historians with four kinds of plot. Match them.
+| A. Romance | I. Tocqueville |
+| B. Tragedy | II. Michelet |
+| C. Comedy | III. Burckhardt |
+| D. Satire | IV. Ranke |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-I, C-IV, D-II
+ANS: c
+EXP: Michelet tells France's history as the triumph of a people (romance), Tocqueville sees forces that no one can escape (tragedy), Ranke sees conflicts end in harmony (comedy), and Burckhardt keeps an ironic distance (satire). Option a exchanges Ranke and Tocqueville, the two that are hardest to keep apart.
+
+N: 6
+U: 9
+T: Geertz and Ryle, thick description
+Q: A boy's eyelid closes and opens. An observer explains whether it was a twitch, a wink, or a parody of someone else's wink. This example, used to show what thick description means, was taken by Clifford Geertz from
+a) Claude Lévi-Strauss
+b) Bronislaw Malinowski
+c) Ludwig Wittgenstein
+d) Gilbert Ryle
+ANS: d
+EXP: Geertz says openly that he borrows both the phrase and the winking boys from the Oxford philosopher Gilbert Ryle. Lévi-Strauss looks for the hidden structure under many cultures, while thick description stays with the meaning of one event in its own setting.
+
+N: 7
+U: 9
+T: Williams, dominant, residual, emergent
+Q: In a modern city most people buy bread in shops, but some families still meet on feast days to bake as their grandparents did, and they feel that this keeps alive a value that the market denies. In Raymond Williams's terms this practice is
+a) emergent
+b) residual
+c) archaic and therefore without effect
+d) dominant
+ANS: b
+EXP: The residual was formed in the past but is still active in the present, and it can hold values that the dominant culture leaves out. Williams separates it from the *archaic*, which is recognised wholly as a thing of the past, so c is the trap. Emergent would be a new practice.
+
+N: 8
+U: 9
+T: New Historicism and Cultural Materialism compared
+Q: Which of these statements are correct?
+A. Cultural Materialism pays attention to the use made of Shakespeare in present-day schools and theatres.
+B. New Historicism grew up mainly in the United States.
+C. Cultural Materialism claims to be politically neutral.
+D. New Historicists often begin with an anecdote.
+E. Raymond Williams's notion of the emergent denies that a culture can change.
+a) A, B and D only
+b) A, C and D only
+c) B, D and E only
+d) A, B and E only
+ANS: a
+EXP: Political commitment is one of the four marks of Cultural Materialism, so C is false and option b goes. The emergent is Williams's name for new meanings coming up, so E is false and c and d go.
+
+N: 9
+U: 9
+T: Greenblatt, Shakespearean Negotiations
+Q: "I began with the desire to speak with the dead." Which book opens with this sentence?
+a) *The Order of Things*
+b) *The Burden of History*
+c) *Shakespearean Negotiations*
+d) *Specters of Marx*
+ANS: c
+EXP: Greenblatt opens his book of 1988 in this way and then explains that the dead have left traces of themselves in texts. Derrida's *Specters of Marx* also speaks of ghosts, but it begins elsewhere. "The Burden of History" is Hayden White's essay and not a book.
+
+N: 10
+U: 9
+T: Representations, journal
+Q: Which journal, started at Berkeley in 1983, is most closely connected with New Historicism?
+a) *Screen*
+b) *Representations*
+c) *Scrutiny*
+d) *Glyph*
+ANS: b
+EXP: Greenblatt was among the founders of *Representations*, and Montrose's "Shaping Fantasies" came out in it. *Scrutiny* was the Cambridge journal of the Leavis circle, and *Screen* is British film theory. *Glyph* had printed "Invisible Bullets" in 1981, but it was a Johns Hopkins series connected with deconstruction.
+
+N: 11
+U: 9
+T: New Historicism, method
+Q: A critic wants to write on *King Lear* as a New Historicist. Which plan fits best?
+a) To show that the play's images of sight and blindness form one organic pattern
+b) To prove from the play what Shakespeare privately believed about old age
+c) To show that the play mirrors the one world picture shared by all Elizabethans
+d) To read Edgar's pretended possession beside a pamphlet of 1603 on false exorcisms and ask what the theatre gains from it
+ANS: d
+EXP: Setting a literary text beside a non-literary one and following what passes between them is the method, and this is in fact Greenblatt's example from Harsnett. Option a is New Critical, b looks for the author's mind, and c is the old historicism of Tillyard, in which history is a backdrop.
+
+N: 12
+U: 9
+T: Cultural Materialism, Political Shakespeare
+Q: Who wrote the afterword to *Political Shakespeare: New Essays in Cultural Materialism*?
+a) Raymond Williams
+b) Terry Eagleton
+c) Stuart Hall
+d) Stephen Greenblatt
+ANS: a
+EXP: The editors took the term from Raymond Williams, and he closes the volume. Greenblatt is in the book too, with "Invisible Bullets", which makes him the tempting option. Eagleton and Hall are British Marxist thinkers but did not write this piece.

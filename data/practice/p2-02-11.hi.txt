@@ -1,0 +1,102 @@
+N: 1
+T: 1914-18 की कविताएँ
+Q: कविता को उसके विषय से मिलाइए।
+| A. "Break of Day in the Trenches" | I. सुरंग में एक मरे हुए दुश्मन से बातचीत |
+| B. "The Soldier" | II. रेलवे स्टेशन पर blackbird का गीत |
+| C. "Strange Meeting" | III. एक चूहा जो दोनों सेनाओं के पास जाता है |
+| D. "Adlestrop" | IV. विदेशी खेत में एक अंग्रेज़ की कब्र |
+EXP: चूहा Rosenberg की कविता में है, जिससे a और c बचते हैं। Brooke का "corner of a foreign field" एक कब्र है, इसलिए B-IV और जवाब c। a इसलिए खींचता है कि बाकी दोनों कविताएँ भी मरे हुए सैनिकों पर हैं, पर सुरंग वाली मुलाकात Owen की है, और Brooke की कविता में कोई दूसरा व्यक्ति है ही नहीं।
+
+N: 2
+T: Yeats, संग्रहों का क्रम
+Q: W. B. Yeats के इन संग्रहों को छपने के क्रम में लगाइए।
+[list]
+EXP: साल हैं 1899, 1914, 1921, 1928 और 1933। हर संग्रह से एक कविता सोचिए: Aengus, "September 1913", "The Second Coming", "Sailing to Byzantium", "Byzantium"। d में *The Tower* उस किताब से पहले रखी गई है जिसमें "Easter 1916" और "The Second Coming" हैं, जबकि ये कविताएँ विद्रोह और युद्ध के ठीक बाद के सालों की हैं।
+
+N: 3
+T: Eliot, Four Quartets की जगहें
+Q: T. S. Eliot की *Four Quartets* में से हर एक को उस जगह से मिलाइए जिस पर उसका नाम है।
+| A. *Burnt Norton* | I. Massachusetts के तट के पास की चट्टानें |
+| B. *East Coker* | II. Huntingdonshire में सत्रहवीं सदी का एक धार्मिक समुदाय |
+| C. *The Dry Salvages* | III. Somerset का वह गाँव जहाँ Eliot के पुरखे रहते थे |
+| D. *Little Gidding* | IV. Gloucestershire का एक बड़ा घर |
+EXP: अमेरिका की जगह केवल चट्टानें हैं, इसलिए C-I, और b बाहर। *East Coker* वह गाँव है जहाँ से सत्रहवीं सदी में एक Eliot America गए थे, और कवि की अस्थियाँ भी वहीं हैं: B-III, जिससे a बाहर। *Little Gidding* धार्मिक समुदाय है, इसलिए d, c नहीं।
+
+N: 4
+T: Eliot, What the Thunder Said
+Q: "What the Thunder Said" में T. S. Eliot *Brihadaranyaka Upanishad* से तीन शब्द लेते हैं। इनमें दूसरा शब्द "Dayadhvam" हमसे क्या माँगता है?
+a) दान करना
+b) अपने पर काबू रखना
+c) दूसरों का दुख महसूस करना
+d) शांत रहना
+EXP: तीन शब्द हैं Datta (दान करो), Dayadhvam (दया करो, यानी दूसरे के साथ महसूस करो) और Damyata (अपने पर काबू रखो)। "Dayadhvam" के बाद कविता कहती है कि हर इंसान अपनी ही जेल में बंद है, इसलिए हमदर्दी चाहिए। d इसलिए खींचता है कि कविता "Shantih" पर खत्म होती है, पर वह गरज के तीन शब्दों में नहीं है।
+
+N: 5
+T: Yeats, The Oxford Book of Modern Verse
+Q: दोनों कथन पढ़िए।
+Assertion (A): W. B. Yeats ने *The Oxford Book of Modern Verse* (1936) में Wilfred Owen की युद्ध कविताएँ नहीं रखीं।
+Reason (R): Yeats मानते थे कि चुपचाप सहा गया दुख (passive suffering) कविता का विषय नहीं है।
+a) A और R दोनों सही हैं, पर R से A की व्याख्या नहीं होती
+b) A और R दोनों सही हैं, और R से A की व्याख्या होती है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: Yeats अपनी Introduction में ठीक यही कारण देते हैं, जहाँ वे युद्ध की कविताएँ छोड़ने का बचाव करते हैं। यानी R "क्यों?" का जवाब है और A की व्याख्या करता है। इस किताब को उसी साल की Michael Roberts वाली Faber की किताब से मत मिलाइए, जो Hopkins से शुरू होती है।
+
+N: 6
+T: Imagism
+Q: Imagism के बारे में कौन-से कथन सही हैं?
+A. वह चीज़ को सीधे-सीधे लिखने की माँग करता था।
+B. *Some Imagist Poets* नाम के खंड Amy Lowell ने संपादित किए।
+C. उसका पहला संकलन *Des Imagistes* (1914) था।
+D. वह कवियों से कहता था कि iambic पंक्ति की सख्त ताल पर लौटें।
+E. उसके संपादक और सहारा देने वाले Edward Marsh थे।
+a) केवल A, B और C
+b) केवल A, B और E
+c) केवल B, C और D
+d) केवल A, C और E
+EXP: D तीसरे नियम का उलटा है, जो metronome की नहीं, संगीत के वाक्य की लय चाहता था। E Georgian कवियों की बात है, जिनके संकलन 1912 में शुरू हुए, उसी साल जब Imagism शुरू हुआ; इसीलिए यह सही लगता है। D और E हटते ही केवल a बचता है।
+
+N: 7
+T: Yeats, The Second Coming
+Q: Chinua Achebe की *Things Fall Apart* और Joan Didion की *Slouching Towards Bethlehem*, दोनों के शीर्षक W. B. Yeats की एक ही कविता से हैं। कौन-सी?
+EXP: "Things fall apart; the centre cannot hold" शुरू में आता है, और आखिरी पंक्ति में वह जानवर Bethlehem की ओर slouch करता है, यानी भारी कदमों से जाता है। "Sailing to Byzantium" ने भी एक मशहूर उपन्यास को शीर्षक दिया, Cormac McCarthy की *No Country for Old Men*, इसलिए a खींचता है।
+
+N: 8
+T: Eliot, कविताओं का क्रम
+Q: T. S. Eliot की इन कविताओं को पहली बार छपने के क्रम में लगाइए।
+[list]
+EXP: साल हैं 1920, 1922, 1925, 1927 और 1930। 1927 में उनके baptism को बीच की रेखा मानिए: ईसाई कविताएँ E और A उसके बाद आती हैं, और सूखी, बंजर दुनिया वाली तीन कविताएँ पहले। "Gerontion" को कभी *The Waste Land* की शुरुआत बनना था, इसलिए वह सबसे पहली है, और a बाहर।
+
+N: 9
+T: Eliot, The Waste Land, epigraph
+Q: *The Waste Land* का epigraph Petronius से है। उसमें घड़े में टँगी एक स्त्री से पूछा जाता है कि वह क्या चाहती है, और वह कहती है कि वह मरना चाहती है। वह कौन है?
+EXP: Sibyl को बहुत लंबी उम्र मिली थी, पर वह जवानी माँगना भूल गई। इसलिए वह सिकुड़ती जाती है और मर नहीं सकती। कविता में जो ज़िंदा मौत है, वह उसी का चित्र है। Madame Sosostris इसलिए खींचती है कि वह भी भविष्य बताती है, पर वह नबी स्त्री का आधुनिक, हँसाने वाला रूप है और हिस्सा I में आती है।
+
+N: 10
+T: संकलन और संपादक
+Q: संकलन को उसके संपादक से मिलाइए।
+[table]
+EXP: Imagist किताब Pound की थी, इससे c बाहर। *Georgian Poetry* Marsh की थी, इससे केवल a बचता है। *Wheels* (1916-21) Marsh को Sitwell परिवार का जवाब था, इसलिए Edith Sitwell को Georgian पक्ष में रखना, जैसा d करता है, झगड़े को उलटा कर देता है।
+
+N: 11
+T: Yeats, Leda and the Swan
+Q: "Leda and the Swan" में हिंसा का वह क्षण "engenders there / The broken wall, the burning roof and tower"। ये चित्र किस ओर इशारा करते हैं?
+a) Irish Civil War
+b) Byzantium का पतन
+c) Troy का पतन
+d) Lady Gregory के घर का जलना
+EXP: Leda से Helen पैदा होती है, जिसके लिए Troy को घेरकर जला दिया जाता है, और अगले ही शब्द हैं "And Agamemnon dead"। यानी एक घटना पूरे युग को चला देती है, जो *A Vision* का सिद्धांत है। Civil War इसलिए खींचता है कि *The Tower* में उस पर कविताएँ हैं, पर वे "Meditations in Time of Civil War" हैं।
+
+N: 12
+T: Eliot, Prufrock
+Q: "The Love Song of J. Alfred Prufrock" के बारे में कौन-से कथन सही हैं?
+A. इसका epigraph Dante की *Inferno* से है।
+B. यह Ezra Pound को "il miglior fabbro" कहकर समर्पित है।
+C. यह पहली बार 1915 में Chicago की पत्रिका *Poetry* में छपी।
+D. इसका वक्ता दावा करता है कि वह दूसरा Hamlet है।
+E. यह जलपरियों और डूबने पर खत्म होती है।
+a) केवल A, B और C
+b) केवल B, D और E
+c) केवल A, D और E
+d) केवल A, C और E
+EXP: B *The Waste Land* का तथ्य है। D में शब्द उलट दिए गए हैं: Prufrock कहता है "I am not Prince Hamlet" और खुद को केवल एक attendant lord मानता है। B और D हटते ही केवल d संभव है।

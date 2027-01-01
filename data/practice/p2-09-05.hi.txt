@@ -1,0 +1,87 @@
+N: 1
+T: Lukács, The Theory of the Novel
+Q: "Transcendental homelessness", यानी आधुनिक आत्मा की वह हालत जिसे उपन्यास व्यक्त करता है, यह वाक्यांश कहाँ से है?
+EXP: Lukács ने *The Theory of the Novel* (1916) Marxist बनने से पहले लिखी थी। Homer के नायक अर्थ से भरी दुनिया में अपने घर जैसे थे, जबकि उपन्यास के नायक को वह अर्थ खोजना पड़ता है। Bhabha अपने "unhomely" के कारण लुभाते हैं, पर वह शब्द प्रवासियों और औपनिवेशिक culture के बारे में है।
+
+N: 2
+T: Marxist terms और विचारक
+Q: Terms को विचारकों से मिलाइए।
+[table]
+EXP: Reification *History and Class Consciousness* (1923) से है और world vision *The Hidden God* (1955) से। Symptomatic reading, जो रचना में छूटी हुई बात खोजती है, Marx को पढ़ने का Althusser का तरीक़ा है, और Macherey उसे साहित्य में ले आए। सबसे पक्का जोड़ा D-II है, जो अकेला ही सिर्फ़ a और b को बचाता है।
+
+N: 3
+T: Marxist किताबें, क्रम
+Q: इन किताबों को पहली बार छपने के क्रम में रखिए।
+[list]
+EXP: Lukács 1923, Goldmann 1955, Macherey 1966, Williams 1977, Jameson 1981। Option d Williams को Macherey से पहले रखता है। यह लुभाता है, क्योंकि Macherey अंग्रेज़ी पाठकों तक 1978 में ही पहुँचे, पर सवाल पहली बार छपने का है।
+
+N: 4
+T: Lukács, realism और modernism
+Q: कथन और कारण पढ़िए।
+Assertion (A): Lukács, Franz Kafka के मुक़ाबले Thomas Mann को बेहतर मानते हैं।
+Reason (R): Lukács के अनुसार modernist लेखन अकेले व्यक्ति को इंसान की सदा की हालत के रूप में दिखाता है, किसी ख़ास समाज की उपज के रूप में नहीं।
+a) (A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है
+b) (A) और (R) दोनों सही हैं, पर (R), (A) की सही व्याख्या नहीं है
+c) (A) सही है, पर (R) ग़लत है
+d) (A) ग़लत है, पर (R) सही है
+EXP: Lukács की नज़र में Mann अब भी types रचते हैं और समाज को पूरा दिखाते हैं, जबकि Kafka एक ख़ास युग के डर को इंसान का स्वभाव बना देते हैं। Modernism पर उनका आरोप यही है, इसलिए R, A का कारण बताता है। दोनों वाक्यों के बीच "क्योंकि" लगाकर देखिए, बात जुड़ जाती है।
+
+N: 5
+T: Althusser, state apparatuses
+Q: कौन से कथन Ideological State Apparatuses पर Althusser के निबंध से मेल खाते हैं?
+A. पूँजीवादी समाज में स्कूल सबसे प्रमुख Ideological State Apparatus बन गया है।
+B. Ideology सिर्फ़ लोगों के दिमाग़ में होती है और उसका कोई material रूप नहीं होता।
+C. Repressive State Apparatus मुख्य रूप से बल से काम करता है।
+D. Ideology लोगों को पुकारकर subjects बना देती है।
+E. Ideology को झूठा साबित करते ही वह मिट जाएगी।
+a) केवल A, B और D
+b) केवल B, C और E
+c) केवल A, D और E
+d) केवल A, C और D
+EXP: Althusser कहते हैं कि ideology का material अस्तित्व है, वह रोज़ के कामों और रस्मों में रहती है। इसलिए B उनकी बात का उलटा है, और a और b गिर जाते हैं। E उस पुराने विचार का है जिसमें ideology एक ग़लती है जो ज्ञान से ठीक हो जाती है। Althusser के लिए हर समाज में ideology होती है, क्योंकि वही हमें subjects बनाती है।
+
+N: 6
+T: Eagleton और Jameson, किताबें
+Q: इनमें से कौन सी किताब Terry Eagleton की नहीं है?
+EXP: *The Prison-House of Language* (1972) structuralism और Russian Formalism पर Fredric Jameson की किताब है। *The Function of Criticism* लुभाती है, क्योंकि यह शीर्षक Arnold और Eliot का भी है, पर Eagleton ने 1984 की अपनी किताब को जान-बूझकर यही नाम दिया।
+
+N: 7
+T: Benjamin, Theses on the Philosophy of History
+Q: किसने लिखा कि सभ्यता का ऐसा कोई दस्तावेज़ नहीं जो साथ ही बर्बरता का दस्तावेज़ न हो?
+EXP: यह वाक्य Benjamin की "Theses on the Philosophy of History" (1940) में है: culture की महान कृतियाँ भी दूसरों की अनाम मेहनत पर टिकी हैं। Adorno लुभाते हैं क्योंकि उन्होंने लिखा था कि Auschwitz के बाद कविता लिखना barbaric है। वह दूसरा वाक्य है, सिर्फ़ शब्द मिलता है।
+
+N: 8
+T: Macherey, रचना की silences
+Q: Pierre Macherey के अनुसार साहित्यिक रचना के आलोचक को क्या करना चाहिए?
+a) लेखक का इरादा फिर से खोज निकालना
+b) दिखाना कि रचना के सारे हिस्से मिलकर एक organic whole बनाते हैं
+c) परखना कि रचना अर्थव्यवस्था को सही-सही दिखाती है या नहीं
+d) वह सामने लाना जो रचना नहीं कहती और कह नहीं सकती
+EXP: *A Theory of Literary Production* (1966) में रचना ideology के दबाव में बनती है, और उसकी ख़ाली जगहें दिखाती हैं कि वह ideology कहाँ कमज़ोर पड़ती है। Option b एकता का New Critical विचार है, जिसे वे नहीं मानते, और c पुराना reflection model है, जिसे Althusser का समूह पीछे छोड़ चुका था।
+
+N: 9
+T: Jameson, national allegory
+Q: दोनों कथन पढ़िए।
+Statement I: Fredric Jameson ने कहा कि तीसरी दुनिया की रचनाओं को national allegories के रूप में पढ़ना चाहिए।
+Statement II: Aijaz Ahmad ने इस दावे का समर्थन किया, क्योंकि यह तीसरी दुनिया के सारे साहित्यों को एक साझा सिद्धांत देता है।
+a) Statement I और Statement II दोनों सही हैं
+b) Statement I सही है, पर Statement II ग़लत है
+c) Statement I ग़लत है, पर Statement II सही है
+d) Statement I और Statement II दोनों ग़लत हैं
+EXP: Jameson ने यह दावा 1986 के एक निबंध में किया। Ahmad ने ठीक इसी कारण उस पर हमला किया: इतने सारे और इतने अलग साहित्य एक सिद्धांत में नहीं समा सकते, और इससे तीसरी दुनिया पहली दुनिया की "other" बन जाती है। दोनों Marxist हैं, इसी से II सही लगने लगता है।
+
+N: 10
+T: Marxist आलोचक और वे लेखक जिन्हें उन्होंने पढ़ा
+Q: आलोचना की इन रचनाओं को उन लेखकों से मिलाइए जिनका उनमें मुख्य रूप से अध्ययन है।
+[table]
+EXP: Goldmann Pascal और Racine को पढ़ते हैं, Lukács ऐतिहासिक उपन्यास की शुरुआत Scott से मानते हैं, Eagleton की 1975 की किताब Brontë बहनों का Marxist अध्ययन है, और Benjamin का निबंध रूसी लेखक Leskov से शुरू होता है। A-II से a और b बचते हैं, और फिर B फ़ैसला करता है, क्योंकि ऐतिहासिक उपन्यास Scott के साथ ही जाएगा।
+
+N: 11
+T: Williams, dominant, residual, emergent
+Q: आधुनिक इंग्लैंड में संगठित धर्म पुराने युग में बना पर आज भी जीवित है। Raymond Williams के शब्दों में यह किसका उदाहरण है?
+EXP: Residual वह है जो अतीत में बना पर अब भी सक्रिय है। Option a जाल है: "archaic" Williams उसके लिए रखते हैं जो पूरी तरह अतीत का है और जिसे लोग बस देखते हैं या जान-बूझकर फिर से जगाते हैं। Emergent नया होता है, और dominant अपने समय की शासक culture है।
+
+N: 12
+T: Mandel और Jameson
+Q: पूँजीवाद के चरण और culture की शैली का कौन सा जोड़ा Jameson की योजना के अनुसार है?
+EXP: Jameson तीनों चरण Ernest Mandel से लेते हैं: market capitalism के साथ realism, monopoly या imperialist capitalism के साथ modernism, multinational या late capitalism के साथ postmodernism। बीच वाले से जल्दी जाँच हो जाती है: modernism साम्राज्य और बड़ी monopolies के युग का है, यानी लगभग 1900 का।

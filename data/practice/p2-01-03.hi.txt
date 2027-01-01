@@ -1,0 +1,96 @@
+N: 1
+T: University Wits, नाटक
+Q: List I के नाटकों को List II के लेखकों से मिलाइए।
+[table]
+EXP: दो जादूगरों वाला नाटक Greene का है, इससे a कट गया। Nashe के नाटक का नाम विदूषक Will Summers पर खेलता है, इसलिए D के साथ II, और b और d दोनों गए। Lodge का नाटक Marius और Sulla के Roman गृहयुद्ध पर है, और Bible वाला नाटक Peele का है।
+
+N: 2
+T: The Spanish Tragedy
+Q: *The Spanish Tragedy* के बारे में इनमें से कौन से कथन सही हैं?
+A. Andrea का Ghost और Revenge मंच पर से सारी घटनाएँ देखते हैं।
+B. Hieronimo अपने पिता का बदला लेता है।
+C. *Soliman and Perseda* नाम का एक दरबारी नाटक बदला पूरा करवाता है।
+D. Horatio बाग़ के एक मंडप में मारा जाता है।
+E. Spain का राजा हत्यारों को सज़ा देता है।
+सही विकल्प चुनिए।
+a) केवल A, C और D
+b) केवल A, B और C
+c) केवल B, D और E
+d) केवल C, D और E
+EXP: B नाटक को उलट देता है: Hieronimo पिता है और मारा गया बेटा Horatio है; पिता का बदला लेने वाला बेटा तो *Hamlet* में है। E ग़लत है, क्योंकि राजा से न्याय न मिलना ही Hieronimo को ख़ुद कदम उठाने पर मजबूर करता है। इन दोनों से मुक्त सिर्फ़ a है।
+
+N: 3
+T: Greene, Friar Bacon and Friar Bungay
+Q: "Time is", "Time was" और "Time is past" कौन बोलता है?
+a) *Doctor Faustus* का Chorus
+b) *The Spanish Tragedy* में Revenge नाम का पात्र
+c) *The Jew of Malta* में Machiavel
+d) *Friar Bacon and Friar Bungay* में पीतल का सिर
+EXP: Greene की comedy में Bacon सात साल से पीतल के ऐसे सिर पर काम कर रहा है जो बोलेगा। जब वह बोलता है तब Bacon सो रहा होता है, और नौकर Miles मौक़ा गँवा देता है। Faustus वाला option इसलिए लुभाता है कि उस नाटक का आख़िरी घंटा भी समय के बारे में है, पर वहाँ नायक ख़ुद बोलता है।
+
+N: 4
+T: London के playhouses, क्रम
+Q: इन playhouses को उस क्रम में रखिए जिसमें वे खुले।
+[list]
+सही विकल्प चुनिए।
+EXP: Red Lion 1567, Theatre 1576, Rose 1587, Swan लगभग 1595, Globe 1599। Option a इसलिए लुभाता है कि the Theatre को अक्सर पहला playhouse कहा जाता है, पर Red Lion उससे नौ साल पहले बना। b और c में फ़र्क़ बस Rose और Swan का है, और Henslowe का Rose पुराना है।
+
+N: 5
+T: Globe का बनना
+Q: दोनों कथन पढ़िए।
+Assertion (A): Globe को Bankside पर the Theatre की लकड़ियों से बनाया गया।
+Reason (R): जिस ज़मीन पर the Theatre खड़ा था उसका पट्टा ख़त्म हो चुका था, और company की ज़मीन के मालिक से नई शर्तों पर बात नहीं बनी।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R सही नहीं है
+d) A सही नहीं है, पर R सही है
+EXP: ज़मीन Giles Allen की थी और इमारत Burbage परिवार की, इसलिए 1598 की सर्दियों में वे इमारत उठा ले गए और नदी के दक्षिण में उसे फिर खड़ा किया। दोनों वाक्यों के बीच "क्योंकि" रखिए: शहतीरें क्यों हटाईं? क्योंकि पैरों के नीचे की ज़मीन जा चुकी थी। कड़ी टिकती है।
+
+N: 6
+T: Marlowe, पात्र
+Q: इनमें से कौन सा जोड़ा सही नहीं है?
+EXP: Lightborn *Edward II* का भाड़े का हत्यारा है, जो राजा को Berkeley Castle में मारता है। *The Massacre at Paris* का villain Duke of Guise है। Ithamore वह ग़ुलाम है जिसे Barabas ख़रीदता है; यह नाम ज़्यादातर लोग भूल जाते हैं, इसलिए ग़लत अनुमान यहीं होता है।
+
+N: 7
+T: Lyly, Endymion
+Q: Lyly के *Endymion* में Cynthia का पात्र आम तौर पर किसकी तारीफ़ माना जाता है?
+EXP: Cynthia चाँद की देवी का एक नाम है, पवित्र और अपने चाहने वालों से बहुत ऊपर, और दरबारी कवि इसे Virgin Queen के लिए इस्तेमाल करते थे। Lyly के लड़के रानी के सामने दरबार में खेलते थे, इसलिए तारीफ़ सीधे उन्हीं तक पहुँचती थी। Options a और d Sidney के घेरे की ओर इशारा करते हैं, पर वह पाठकों का घेरा था, Lyly का मंच नहीं।
+
+N: 8
+T: Groatsworth of Wit
+Q: Greene की *Groatsworth of Wit* में "upstart crow, beautified with our feathers" वाला हमला किस पर है?
+a) एक अभिनेता पर, जो अब ख़ुद नाटक लिखने लगा है
+b) एक printer पर, जो ग़रीब लेखकों के नाटक चुराता है
+c) एक दूसरे university विद्वान पर, जो गद्य लिखने लगा है
+d) एक रईस पर, जो अपने कवियों को पैसे नहीं देता
+EXP: कौआ वह अभिनेता है जो university वालों की लिखी पंक्तियों पर जीता है और अब सोचता है कि वह भी उतनी ही अच्छी blank verse लिख सकता है; "Shake-scene" और *3 Henry VI* की एक बदली हुई पंक्ति Shakespeare की ओर इशारा करती हैं। Option c Nashe और Gabriel Harvey के झगड़े पर बैठेगा, जो एक अलग काग़ज़ी लड़ाई है।
+
+N: 9
+T: Marlowe के नाटक, क्रम
+Q: Marlowe के इन नाटकों को उस क्रम में रखिए जिसमें वे आम तौर पर लिखे गए माने जाते हैं।
+[list]
+EXP: *Dido* को आम तौर पर Cambridge के सालों में रखा जाता है, *Tamburlaine* 1587 में आता है, *The Jew of Malta* लगभग 1589-90 में और *Edward II* लगभग 1592 में। Option a इसलिए लुभाता है कि *Tamburlaine* ने उन्हें मशहूर किया और वह पहला नाटक लगता है। *The Jew of Malta* के छपने का साल, 1633, उसके लिखे जाने के बारे में कुछ नहीं बताता।
+
+N: 10
+T: Doctor Faustus, source
+Q: Marlowe के *Doctor Faustus* का मुख्य source क्या था?
+a) Cinthio की एक novella
+b) Holinshed की *Chronicles*
+c) Faustus के जीवन पर एक German किताब का अंग्रेज़ी रूप
+d) Goethe का पद्य नाटक *Faust*
+EXP: *English Faust Book*, जो 1587 की एक German chapbook (सस्ती छोटी किताब) का अनुवाद है, से Marlowe को सौदा, चौबीस साल, मज़ाक और अंत मिले। Goethe जाल हैं, क्योंकि उन्होंने Marlowe के दो सौ साल बाद लिखा। Holinshed *Edward II* के काम आए।
+
+N: 11
+T: Elizabethan playhouse के हिस्से
+Q: Elizabethan public playhouse में "tiring house" क्या था?
+a) वह yard जहाँ groundlings खड़े रहते थे
+b) मंच के पीछे की जगह जहाँ अभिनेता कपड़े पहनते थे
+c) मंच के ऊपर की रंगी हुई छत
+d) तीनों galleries की छत वाली सीटें
+EXP: "Tiring" "attiring" का छोटा रूप है, यानी कपड़े पहनना। यह dressing room था, और दरवाज़ों वाली उसकी सामने की दीवार ही मंच का पिछला हिस्सा थी। रंगी हुई छत को heavens कहते थे। इस शब्द का थकने (tired) से कोई रिश्ता नहीं, इसी भ्रम में a लुभाता है, जहाँ लोग घंटों खड़े रहते थे।
+
+N: 12
+T: Marlowe, पंक्तियाँ और नाटक
+Q: List I की पंक्तियों को List II के नाटकों से मिलाइए।
+[table]
+EXP: हर पंक्ति में noun देखिए। Asia विजेता का है, इसलिए B के साथ IV, और b कट गया। Hell वाली बात Mephistophilis का Faustus को जवाब है, इसलिए C के साथ II, और सिर्फ़ d बचता है। Riches Barabas की हैं, और shadows वाली पंक्ति वह राजा कहता है जिसकी ताक़त जा चुकी है।

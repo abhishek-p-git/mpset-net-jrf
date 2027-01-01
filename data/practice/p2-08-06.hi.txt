@@ -1,0 +1,98 @@
+N: 1
+T: Pater, The Renaissance की Conclusion
+Q: Walter Pater ने Renaissance वाली अपनी किताब की मशहूर "Conclusion" के साथ दूसरे संस्करण (1877) में क्या किया?
+a) उसमें *Mona Lisa* वाला पन्ना जोड़ दिया
+b) उसे आगे लाकर Preface बना दिया
+c) उसे हटा दिया, इस डर से कि वह नौजवान पाठकों को भटका सकती है
+d) उसकी जगह "Style" निबंध रख दिया
+EXP: Pater को डर था कि अनुभव को ही लक्ष्य मानने की उनकी बात कुछ नौजवानों को भटका देगी, इसलिए दूसरे संस्करण में Conclusion नहीं है। वह 1888 के तीसरे संस्करण में लौटी। option d इसलिए लुभाता है कि "Style" भी 1888 का है, पर वह निबंध *Appreciations* का पहला निबंध है।
+
+N: 2
+T: Wilde, Intentions
+Q: Oscar Wilde की *Intentions* की रचनाओं को पात्रों या विषयों से मिलाइए।
+| A. "The Decay of Lying" | I. Gilbert और Ernest |
+| B. "The Critic as Artist" | II. Shakespeare में मंच की पोशाक |
+| C. "Pen, Pencil and Poison" | III. Vivian और Cyril |
+| D. "The Truth of Masks" | IV. Thomas Griffiths Wainewright |
+EXP: आसान सुराग़ से शुरू करें: "Poison" ज़हर देने वाले Wainewright का है और "Masks" मंच का, इसलिए c और d बाहर। फिर याद रखिए कि lying का बचाव Vivian करता है और आलोचक का Gilbert। option b ने बस दोनों संवादों की अदला-बदली की है।
+
+N: 3
+T: उन्नीसवीं सदी की आलोचना, क्रम
+Q: इन्हें पहले प्रकाशन के क्रम में रखिए।
+A. Henry James, "The Art of Fiction"
+B. pathetic fallacy पर Ruskin, *Modern Painters*, खंड 3
+C. Arnold, "The Study of Poetry"
+D. Arnold, *Poems* की Preface, जिसमें *Empedocles on Etna* को हटाने का कारण है
+EXP: तारीख़ें: Preface 1853, Ruskin का तीसरा खंड 1856, "The Study of Poetry" 1880 और James 1884। *Modern Painters* 1843 में शुरू हुई थी, इसलिए B को पहले रखने का मन होता है, पर प्रश्न में खंड 3 लिखा है।
+
+N: 4
+T: Arnold, The Study of Poetry
+Q: Matthew Arnold के "The Study of Poetry" के बारे में कौन से statements सही हैं?
+A. यह पहले अंग्रेज़ कवियों के एक संकलन की भूमिका के रूप में लिखा गया।
+B. यह Dryden और Pope को हमारे prose के classics कहता है।
+C. यह Burns में महान classics वाली high seriousness पाता है।
+D. यह Gray को अपने युग का काव्य classic बताता है।
+EXP: यह निबंध T. H. Ward की *The English Poets* (1880) की भूमिका था। Arnold को Burns का सत्य और ऊर्जा पसंद है, पर वे कहते हैं कि Chaucer की तरह उनमें भी high seriousness नहीं है, इसलिए C ग़लत है। C गिरते ही सिर्फ़ option b बचता है।
+
+N: 5
+T: Henry James, ficelle
+Q: *The Ambassadors* की Preface में Henry James, Maria Gostrey को *ficelle* कहते हैं। उनका क्या मतलब है?
+a) ऐसा पात्र जो कहानी को रखने के ढंग के काम आता है, मुख्य रूप से नायक को बात करने के लिए साथी देकर
+b) ऐसा पात्र जिसके मन के भीतर से पूरी कहानी दिखती है
+c) ऐसा पात्र जो कभी नहीं बदलता और एक वाक्य में समा जाता है
+d) ऐसा पात्र जो कहानी सुनाता है पर जिस पर भरोसा नहीं किया जा सकता
+EXP: *Ficelle* फ़्रांसीसी में डोरी को कहते हैं, वह छिपा धागा जो कठपुतली को चलाता है। वह विषय के नहीं, form के काम आती है। option b centre of consciousness है, यानी Strether; c Forster का flat character है और d Booth का unreliable narrator।
+
+N: 6
+T: Arnold, man और moment
+Q: assertion और reason पढ़िए।
+Assertion (A): "The Function of Criticism at the Present Time" में Arnold मानते हैं कि उन्नीसवीं सदी के शुरू की अंग्रेज़ी कविता एक तरह से समय से पहले आ गई थी।
+Reason (R): Arnold के अनुसार महान रचना को सिर्फ़ man की ताक़त नहीं, moment की ताक़त भी चाहिए, यानी ताज़ा विचारों से भरा युग।
+a) A ग़लत है पर R सही है
+b) A सही है पर R ग़लत है
+c) A और R दोनों सही हैं और R, A की व्याख्या करता है
+d) A और R दोनों सही हैं पर R, A की व्याख्या नहीं करता
+EXP: Arnold कहते हैं कि सारी ऊर्जा के बावजूद Romantics "did not know enough"। वे जो कारण देते हैं वह ठीक R है: विचारों की कोई धारा उनके लिए तैयार नहीं थी, जैसी Goethe के लिए थी। A और R के बीच "क्योंकि" रखिए, वही उनका तर्क है, इसलिए d ग़लत है।
+
+N: 7
+T: Tolstoy, What Is Art?
+Q: *What Is Art?* में Tolstoy कहते हैं कि रचना दूसरों पर कितने ज़ोर से छूत की तरह असर करेगी, यह तीन शर्तों पर टिका है। इनमें से कौन सी शर्त उनमें नहीं है?
+a) भावना का निजी होना (individuality)
+b) form की सुंदरता (beauty)
+c) अभिव्यक्ति का साफ़ होना (clearness)
+d) कलाकार की सच्चाई (sincerity)
+EXP: तीन शर्तें individuality, clearness और sincerity हैं, और सबसे ज़रूरी sincerity है। Tolstoy किताब की शुरुआत ही इससे करते हैं कि कला की परिभाषा सुंदरता और आनंद से नहीं हो सकती, इसलिए b वही विचार है जिसका वे विरोध करते हैं।
+
+N: 8
+T: आलोचक और उनकी मुख्य बातें
+Q: आलोचकों को उनके विचारों से मिलाइए।
+| A. John Ruskin | I. उपन्यासकार heredity और environment के साथ प्रयोग करने वाले की तरह काम करता है |
+| B. Émile Zola | II. आलोचक चीज़ को वैसा देखता है जैसी वह सचमुच नहीं है |
+| C. Oscar Wilde | III. कविता अपने आप में एक दुनिया है, आज़ाद और पूरी |
+| D. A. C. Bradley | IV. सबसे बड़ा कवि गहराई से महसूस करता है और फिर भी primrose को वैसा ही देखता है जैसा वह है |
+EXP: Zola और heredity की जोड़ी पक्की है, और उससे a और d बचते हैं। primrose वाली कसौटी Ruskin की है, pathetic fallacy वाले अध्याय में, और कविता के अपनी दुनिया होने की बात Bradley के "Poetry for Poetry's Sake" की है। option a ने इन्हीं दोनों को बदल दिया है।
+
+N: 9
+T: Zola, The Experimental Novel
+Q: Émile Zola ने "The Experimental Novel" का तर्क किसकी वैज्ञानिक किताब के नमूने पर बनाया?
+EXP: Zola, Bernard की *Introduction to the Study of Experimental Medicine* के पीछे चलते हैं और अक्सर सिर्फ़ "डॉक्टर" की जगह "उपन्यासकार" लिख देते हैं। Taine और Darwin का naturalism पर असर सचमुच था, इसलिए वे लुभाते हैं, और Comte positivism के संस्थापक हैं, पर Zola जिस नमूने का नाम लेते हैं वह Bernard है।
+
+N: 10
+T: Ruskin, pathetic fallacy
+Q: Ruskin "the cruel, crawling foam" वाली पंक्ति से pathetic fallacy समझाते हैं। यह किसकी रचना से है?
+EXP: ये शब्द Kingsley के उपन्यास *Alton Locke* के एक ballad से हैं। Wordsworth और Tennyson लुभाते हैं, क्योंकि Ruskin उन्हें उन कवियों में गिनते हैं जो अक्सर इस आदत में पड़ते हैं, पर यह झाग Kingsley का है।
+
+N: 11
+T: Bradley, Shakespearean Tragedy
+Q: A. C. Bradley की *Shakespearean Tragedy* के बारे में ये statements देखिए।
+A. इसमें *Hamlet*, *Othello*, *King Lear* और *Macbeth* पर बात है।
+B. इसके अनुसार tragedy का केंद्र character से निकलने वाला action है।
+C. यह Hegel के इस विचार को नहीं मानती कि tragedy टकराव है।
+D. यह tragic असर में waste की भावना को भी गिनती है।
+कौन से सही हैं?
+EXP: Bradley, Hegel पर ही आगे बढ़ते हैं। वे टकराव का विचार रखते हैं पर उसका बड़ा हिस्सा नायक के भीतर ले जाते हैं, इसलिए C ग़लत है और b और d बाहर। option a में D छूट गया है, जबकि waste की भावना उनकी सबसे जानी-मानी बातों में है।
+
+N: 12
+T: Henry James को जवाब
+Q: Henry James का "The Art of Fiction" एक बहस का हिस्सा था। "A Humble Remonstrance" में उसका जवाब किसने दिया?
+EXP: Stevenson ने दिसंबर 1884 में जवाब दिया कि उपन्यास जीवन से होड़ नहीं करता, वह अपनी एक बनाई हुई शक्ल रचता है। Besant जाल है: James तो ख़ुद उनके भाषण का जवाब दे रहे थे। Wells की James से लड़ाई बहुत बाद में हुई, *Boon* (1915) में।

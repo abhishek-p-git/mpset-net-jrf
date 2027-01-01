@@ -1,0 +1,160 @@
+# id: pr-p2-03-04
+# title: Practice: The Brontës, Gaskell, George Eliot and the mid-Victorians
+# paper: 2
+# lesson: p2-03-04
+
+N: 1
+U: 3
+T: Charlotte Brontë, Jane Eyre
+Q: Put the places of Jane Eyre's life in the order in which she lives there.
+A. Thornfield
+B. Lowood
+C. Ferndean
+D. Gateshead
+E. Moor House
+a) D, B, E, A, C
+b) B, D, A, E, C
+c) D, B, A, E, C
+d) D, A, B, C, E
+ANS: c
+EXP: She is a child at Gateshead, a pupil and teacher at Lowood, a governess at Thornfield, a guest of her cousins at Moor House, and at last the wife of the blind Rochester at Ferndean. Option a is tempting, but she reaches Moor House only after she has run away from Thornfield.
+
+N: 2
+U: 3
+T: Victorian heroines
+Q: Match the heroines with the novels.
+| A. Lucy Snowe | I. *Daniel Deronda* |
+| B. Margaret Hale | II. *Wives and Daughters* |
+| C. Gwendolen Harleth | III. *Villette* |
+| D. Molly Gibson | IV. *North and South* |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-II, C-I, D-IV
+c) A-I, B-IV, C-III, D-II
+d) A-IV, B-III, C-I, D-II
+ANS: a
+EXP: Lucy Snowe is Charlotte Brontë's teacher in a foreign town, and Gwendolen is the proud gambler with whom *Daniel Deronda* opens. Margaret and Molly are both Gaskell's, and b exchanges them: Margaret goes to the mill town, Molly is the doctor's daughter of Gaskell's last novel.
+
+N: 3
+U: 3
+T: Anne Brontë, The Tenant of Wildfell Hall
+Q: How do we learn the past of Helen Graham in *The Tenant of Wildfell Hall*?
+a) From a housekeeper who has known her since childhood
+b) From her husband's confession before his death
+c) From the report of a trial in a newspaper
+d) From her own diary, placed inside Gilbert Markham's letters
+ANS: d
+EXP: Gilbert writes to a friend, and in the middle of his letters he copies the diary that Helen gave him, with the story of her drunken husband, Arthur Huntingdon. Option a describes Emily Brontë's method in *Wuthering Heights*, where Nelly Dean tells the past.
+
+N: 4
+U: 3
+T: Trollope, Barsetshire novels
+Q: Arrange these Barsetshire novels by Trollope in order of publication.
+A. *Framley Parsonage*
+B. *The Last Chronicle of Barset*
+C. *Barchester Towers*
+D. *The Warden*
+E. *Doctor Thorne*
+a) C, D, E, A, B
+b) D, C, E, A, B
+c) D, E, C, A, B
+d) D, C, A, E, B
+ANS: b
+EXP: The years are 1855, 1857, 1858, 1861 and 1867. *Barchester Towers* is the best known, so many readers put it first, but it continues the story of Mr Harding from *The Warden*. The last one names itself.
+
+N: 5
+U: 3
+T: George Eliot, Middlemarch
+Q: What is the great work that Mr Casaubon never finishes in *Middlemarch*?
+a) *A History of the Reform*
+b) *The Lives of the Saints*
+c) *The Key to All Mythologies*
+d) *The Primitive Tissue*
+ANS: c
+EXP: Casaubon wants to prove that all myths are broken pieces of one true tradition, but he reads no German and does not know that the question is already out of date. The primitive tissue is what the doctor Lydgate hopes to discover, so d comes from the right novel but from the other story of a failed ambition.
+
+N: 6
+U: 3
+T: Collins, The Moonstone
+Q: Which statements about *The Moonstone* are correct?
+A. The story is told by several narrators.
+B. The detective is Inspector Bucket.
+C. Betteredge, the old servant, looks for advice in *Robinson Crusoe*.
+D. The Prologue takes place in India.
+a) A and B only
+b) A, C and D only
+c) B, C and D only
+d) A and D only
+ANS: b
+EXP: Family papers and witnesses follow one another, the steward opens *Robinson Crusoe* whenever he needs help, and the Prologue is set at the storming of Seringapatam in 1799. The detective is Sergeant Cuff; Inspector Bucket is in Dickens's *Bleak House*, so every option with B is out.
+
+N: 7
+U: 3
+T: Sensation novel, authors
+Q: Match these novels of the 1860s with their authors.
+| A. *Lady Audley's Secret* | I. Charles Reade |
+| B. *East Lynne* | II. Wilkie Collins |
+| C. *Hard Cash* | III. Ellen (Mrs Henry) Wood |
+| D. *No Name* | IV. Mary Elizabeth Braddon |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-II, D-I
+c) A-IV, B-II, C-I, D-III
+d) A-IV, B-III, C-I, D-II
+ANS: d
+EXP: The two women are the usual confusion: Braddon wrote of the golden-haired Lady Audley (1862), and Mrs Wood wrote of the fallen wife who comes back as a governess (1861). Reade attacked private asylums in *Hard Cash* (1863), and *No Name* (1862) stands between *The Woman in White* and *Armadale* in the work of Collins.
+
+N: 8
+U: 3
+T: George Eliot, Silas Marner
+Q: In *Silas Marner*, who is the real father of Eppie?
+a) Godfrey Cass
+b) Dunstan Cass
+c) William Dane
+d) Aaron Winthrop
+ANS: a
+EXP: Godfrey, the squire's eldest son, has secretly married Eppie's mother, and he keeps silent when Silas takes the child in. Dunstan is his bad brother, who steals the weaver's gold. Aaron is the young man whom Eppie marries.
+
+N: 9
+U: 3
+T: Reade, historical novel
+Q: Which Victorian historical novel tells the story of the parents of Erasmus?
+a) Kingsley's *Hypatia*
+b) George Eliot's *Romola*
+c) Reade's *The Cloister and the Hearth*
+d) Thackeray's *The History of Henry Esmond*
+ANS: c
+EXP: Gerard and Margaret are kept apart in fifteenth-century Europe, and he becomes a monk because he believes that she is dead; their son is the scholar Erasmus. The title names the two lives between which he is torn. *Romola* is set in the same century, but in the Florence of Savonarola.
+
+N: 10
+U: 3
+T: Charlotte Brontë, The Professor
+Q: Read the assertion and the reason.
+Assertion (A): *The Professor* was the first novel that Charlotte Brontë completed for publication.
+Reason (R): It was published before *Jane Eyre*.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: She wrote it before *Jane Eyre*, but publisher after publisher refused it, and it was printed only in 1857, two years after her death. So A is true and R is false. The same Brussels memories were used again, and better, in *Villette*.
+
+N: 11
+U: 3
+T: George Eliot, Daniel Deronda
+Q: With which scene does George Eliot's *Daniel Deronda* begin?
+a) Dorothea and Celia divide their mother's jewels
+b) Gwendolen Harleth gambles while Deronda watches her
+c) A carpenter sings at his work
+d) A weaver finds a child on his hearth
+ANS: b
+EXP: "Was she beautiful or not beautiful?" is the first line, and the place is a gaming room in Germany. Option a is from the first chapter of *Middlemarch*, and c is the opening of *Adam Bede*. The weaver's child belongs to *Silas Marner*.
+
+N: 12
+U: 3
+T: George Eliot, realism
+Q: When she defends realism in chapter 17 of *Adam Bede*, with what does George Eliot compare the kind of truth she values?
+a) Dutch paintings of everyday life
+b) Greek statues of the gods
+c) Gothic cathedrals
+d) Photographs of city streets
+ANS: a
+EXP: She finds "delicious sympathy" in Dutch pictures of an old woman with her flowerpot or a village wedding, and sets them against angels, prophets and heroic warriors. The statues of option b stand for the ideal beauty that she does not want to be the only subject of art.

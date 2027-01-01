@@ -1,0 +1,84 @@
+N: 1
+T: MLA, दो containers
+Q: यह works-cited entry पढ़िए।
+Goldman, Anne. "Questions of Transport: Reading Primo Levi Reading Dante." *The Georgia Review*, vol. 64, no. 1, spring 2010, pp. 69-88. *JSTOR*, www.jstor.org/stable/41403188.
+इस entry में *दूसरा container* कौन-सा है?
+EXP: लेख source है, जिस journal में वह है वह पहला container है, और जिस database में वह journal है वह दूसरा। Journal ललचाता है, क्योंकि वह सबसे जाना-पहचाना container है, पर यहाँ वह पहला है। Page numbers के बाद का full stop दिखाता है कि पहला container कहाँ खत्म हुआ।
+
+N: 2
+T: Styles और text में उनका रूप
+Q: हर style को text में उसके reference के रूप से मिलाइए।
+| A. MLA | I. ऊपर उठा हुआ अंक, जो footnote तक ले जाता है |
+| B. APA | II. [4] |
+| C. Chicago, notes and bibliography | III. (Said, 1978, p. 3) |
+| D. IEEE | IV. (Said 3) |
+EXP: MLA में author और page होते हैं और बीच में कुछ नहीं, और APA author-date है, इसलिए साल देखते ही A और B तय हो जाते हैं। विकल्प a इन्हीं दोनों को बदल देता है। Chicago की humanities वाली पद्धति notes चलाती है, और IEEE, यानी engineers की style, square brackets में अंक देती है।
+
+N: 3
+T: MLA, elements का क्रम
+Q: ये किसी संग्रह में छपे निबंध की MLA 9 entry के हिस्से हैं। लेखक के नाम के बाद इन्हें सही क्रम में रखिए।
+[list]
+EXP: Source, container, contributor, publisher, date, location। Editors ने संग्रह तैयार किया, निबंध नहीं, इसलिए वे संग्रह के title के बाद आते हैं; विकल्प b उन्हें पहले रख देता है। विकल्प d की शुरुआत ठीक है, पर उसमें तारीख publisher से पहले है, और यही सबसे आम चूक है।
+
+N: 4
+T: MLA, block quotation
+Q: Assertion (A): MLA style में block quotation को quotation marks में नहीं रखा जाता।
+Reason (R): भीतर खिसका हुआ block अपने आप पाठक को बता देता है कि शब्द किसी और के हैं।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: चार से ज़्यादा पंक्तियों का prose margin से आधा inch भीतर रखा जाता है और उसमें quotation marks नहीं लगते। Marks वही बात दोहराते जो indent कह चुका है, इसलिए R ही असली कारण है। विकल्प b ललचाता है, क्योंकि दोनों सीधे नियम लगते हैं, पर "A, क्योंकि R" ज़ोर से पढ़िए, और वाक्य ठीक बैठता है।
+
+N: 5
+T: MLA, एक लेखक की दो रचनाएँ
+Q: आपकी सूची में Edward W. Said की दो किताबें हैं। आपके वाक्य में उनका नाम नहीं है। *Orientalism* के page 3 के लिए कौन-सा citation MLA 9 के अनुसार है?
+EXP: एक ही लेखक की दो रचनाएँ हों तो नाम और page काफ़ी नहीं, इसलिए छोटा title जोड़ा जाता है: नाम के बाद comma, page से पहले नहीं, और "p." भी नहीं। विकल्प a से पाठक को पता नहीं चलेगा कि कौन-सी किताब है, c APA है, और d में ऐसा comma और "p." है जो MLA नहीं लगाता।
+
+N: 6
+T: MLA, वाक्य के भीतर verse
+Q: MLA style में Keats की दो पंक्तियाँ अपने वाक्य के भीतर quote करने का सही तरीका कौन-सा है?
+EXP: Verse की तीन पंक्तियों तक वाक्य में ही रहती हैं, पंक्ति जहाँ टूटे वहाँ slash आता है जिसके दोनों ओर खाली जगह हो, और capitals वैसे ही रहते हैं। b वाला double slash दो stanzas के बीच का निशान है। c के square brackets का मतलब होगा कि ये शब्द आपके हैं, कवि के नहीं।
+
+N: 7
+T: MLA, titles में capitals
+Q: Works-cited सूची में MLA style इस title के capitals कैसे रखती है?
+EXP: Title के बीच में आए हर preposition को MLA छोटे अक्षर से लिखता है, चाहे वह कितना भी लंबा हो, इसलिए "about" छोटा रहता है। विकल्प a वह रूप है जो ज़्यादातर covers पर दिखता है; वह दूसरे नियमों का है, जिनमें लंबे prepositions को capital मिलता है। विकल्प c APA की सूची वाला sentence case है।
+
+N: 8
+T: MLA Handbook, नौवाँ edition
+Q: *MLA Handbook* के नौवें edition (2021) के बारे में कौन-से कथन सही हैं?
+A. इसने inclusive language पर एक chapter जोड़ा।
+B. इसने सारी किताबों के लिए प्रकाशन का शहर फिर से लौटा दिया।
+C. Works-cited सूची में यह ऋतुओं को छोटे अक्षर से लिखता है।
+D. इसने आठवें edition का core elements वाला साँचा बनाए रखा।
+E. इसने author-page पद्धति की जगह author-date पद्धति रख दी।
+a) केवल A, B और D
+b) केवल A, C और E
+c) केवल A, C और D
+d) केवल B, D और E
+EXP: नौवें edition ने 2016 की व्यवस्था रखी और उसे और पूरा किया, इसलिए B और E, जो उसे उलट देते, गलत हैं। Author-date तो APA की पद्धति है। C छोटा-सा बदलाव है, जैसे "spring 2010", जहाँ आठवाँ edition "Spring" छापता था; B और E काटकर आप इसके बिना भी c तक पहुँच सकते हैं।
+
+N: 9
+T: MLA, दो editors
+Q: Cary Nelson और Lawrence Grossberg ने एक संग्रह edit किया है, और title page पर नाम इसी क्रम में हैं। MLA 9 की entry कैसे शुरू होगी?
+EXP: केवल पहला नाम पलटा जाता है, क्योंकि alphabetical order में केवल पहला काम आता है, और "editors" पूरा लिखा जाता है। विकल्प b दोनों को पलट देता है, और c नामों को alphabetical बनाने के लिए title page का क्रम बदल देता है, जिसकी MLA इजाज़त नहीं देता। विकल्प d APA है।
+
+N: 10
+T: MLA, corporate author
+Q: एक report में किसी व्यक्ति का नाम नहीं है। उसे UNESCO ने लिखा है, और UNESCO ने ही छापा है। MLA 9 में entry कैसे बनेगी?
+a) UNESCO को author की जगह और फिर publisher की जगह भी दिया जाता है
+b) UNESCO को author की जगह दिया जाता है, और publisher की जगह खाली छोड़ी जाती है
+c) Entry "Anonymous" से शुरू होती है
+d) Entry title से शुरू होती है, और UNESCO को publisher की जगह दिया जाता है
+EXP: जब एक ही संस्था author भी हो और publisher भी, तो MLA उसका नाम एक बार देता है, publisher की जगह, और entry title से शुरू करता है। विकल्प b ललचाता है, क्योंकि आम तौर पर corporate author पहले ही आता है, पर ऐसा तभी होता है जब publisher कोई और हो। नाम न मिले तो MLA "Anonymous" कभी नहीं लिखता।
+
+N: 11
+T: APA, journal का लेख
+Q: एक ही लेख की इन entries में से कौन-सी APA style, 7th edition में है?
+EXP: APA तुरंत पहचान में आ जाता है: initials, नाम के ठीक बाद bracket में साल, और sentence case में बिना quotation marks का title। विकल्प a MLA 9 है और b Chicago। विकल्प d में initials ललचाने के लिए हैं, पर "128.1" और "Print" MLA के पुराने सातवें edition के हैं।
+
+N: 12
+T: MLA, indirect source
+Q: आप Coleridge की एक बात quote करना चाहते हैं, जो आपको केवल Abrams की किताब के page 120 पर quotation के रूप में मिली है। कौन-सा MLA citation ईमानदार और सही है?
+EXP: "Qtd. in" (quoted in) पाठक को बताता है कि आपने ये शब्द Abrams में देखे हैं, Coleridge में नहीं, और आपकी सूची में किताब Abrams की है। विकल्प a का मतलब होगा कि आपने मूल पढ़ा है, और वह ऐसे page 120 की ओर भेजेगा जो Coleridge में है ही नहीं। विकल्प c दोनों को सह-लेखक बना देता है, और "op. cit." MLA में चलता ही नहीं।
