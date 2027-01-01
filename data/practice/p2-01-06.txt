@@ -1,0 +1,159 @@
+# id: pr-p2-01-06
+# title: Practice: Shakespeare 3: problem plays, romances and the critics
+# paper: 2
+# lesson: p2-01-06
+
+N: 1
+U: 1
+T: Problem plays, bed trick
+Q: In which two plays by Shakespeare does a "bed trick" settle the plot?
+A. *Troilus and Cressida*
+B. *Measure for Measure*
+C. *The Winter's Tale*
+D. *All's Well That Ends Well*
+a) A and B only
+b) A and D only
+c) B and D only
+d) B and C only
+ANS: c
+EXP: Mariana takes Isabella's place with Angelo, and Helena takes Diana's place with Bertram. *Troilus* belongs to the same group of problem plays, which makes A tempting, but Troilus and Cressida meet openly with the help of Pandarus.
+
+N: 2
+U: 1
+T: Romances and problem plays, characters
+Q: Match the characters with the plays.
+| A. Paulina | I. *Pericles* |
+| B. Thaisa | II. *Measure for Measure* |
+| C. Belarius | III. *The Winter's Tale* |
+| D. Mariana | IV. *Cymbeline* |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Paulina keeps the "statue" of Hermione, Thaisa is the wife Pericles loses at sea, Belarius brings up the two stolen princes in a cave, and Mariana is Angelo's deserted betrothed. Option c changes round Thaisa and Belarius; remember that the sea belongs to Pericles and the cave to Cymbeline's sons.
+
+N: 3
+U: 1
+T: Shakespeare criticism, order
+Q: Arrange these comments on Shakespeare in order of publication.
+A. Ben Jonson's poem in the First Folio
+B. Francis Meres, *Palladis Tamia*
+C. Samuel Johnson's *Preface*
+D. Dryden, *Of Dramatic Poesy: An Essay*
+E. Thomas Rymer, *A Short View of Tragedy*
+a) B, A, D, E, C
+b) A, B, D, E, C
+c) B, A, E, D, C
+d) B, D, A, C, E
+ANS: a
+EXP: The dates are 1598, 1623, 1668, 1693 and 1765. Option c puts Rymer before Dryden, but Dryden's essay came out soon after the Restoration and Rymer's attack on *Othello* belongs to the last years of Dryden's life.
+
+N: 4
+U: 1
+T: Shakespeare criticism, books
+Q: Match the critics with their books.
+| A. Caroline Spurgeon | I. *Shakespeare Our Contemporary* |
+| B. C. L. Barber | II. *The Elizabethan World Picture* |
+| C. Jan Kott | III. *Shakespeare's Imagery and What It Tells Us* |
+| D. E. M. W. Tillyard | IV. *Shakespeare's Festive Comedy* |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-II, B-IV, C-I, D-III
+ANS: b
+EXP: Spurgeon counted images, Barber linked the comedies with holidays, Kott read Shakespeare through the theatre of Beckett, and Tillyard described the Elizabethan belief in order. Option c changes round the last two; "contemporary" is the word of a modern theatre man, not of a historian of ideas.
+
+N: 5
+U: 1
+T: The Winter's Tale, Time
+Q: Which play by Shakespeare brings in Time as a chorus to tell the audience that sixteen years have passed?
+a) *The Winter's Tale*
+b) *Pericles*
+c) *Cymbeline*
+d) *The Tempest*
+ANS: a
+EXP: Time enters between the tragic first half in Sicilia and the pastoral second half in Bohemia. *Pericles* also has a chorus and a long gap in time, which is the trap, but its chorus is the poet Gower. In *The Tempest* the twelve years have passed before the play begins.
+
+N: 6
+U: 1
+T: The Tempest, statements
+Q: Which statements about *The Tempest* are correct?
+A. The action keeps to one place and to a few hours of one day.
+B. It was first printed in a quarto of 1609.
+C. Gonzalo's picture of an ideal commonwealth draws on an essay by Montaigne.
+D. Ariel is the son of the witch Sycorax.
+a) A and B only
+b) A and C only
+c) B and D only
+d) A, C and D only
+ANS: b
+EXP: A is why the play is often named, with *The Comedy of Errors*, as one that keeps the unities, and C refers to "Of Cannibals". *The Tempest* was first printed in the Folio of 1623; the 1609 quarto is *Pericles*. Sycorax's son is Caliban. She was Ariel's jailer.
+
+N: 7
+U: 1
+T: Pericles and the First Folio
+Q: Read the assertion and the reason, then choose the right answer.
+Assertion (A): *Pericles* was left out of the First Folio of 1623.
+Reason (R): *Pericles* had not been acted or printed before 1623.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: The Folio has 36 plays and *Pericles* is not one of them. But it had been a great success at the Globe and was printed in quarto in 1609, so R is false. The usual guess at the reason is that the editors knew that another hand, probably George Wilkins, had a share in it.
+
+N: 8
+U: 1
+T: Hazlitt on Hamlet
+Q: Who wrote of *Hamlet*, "It is we who are Hamlet"?
+a) Samuel Taylor Coleridge
+b) Charles Lamb
+c) T. S. Eliot
+d) William Hazlitt
+ANS: d
+EXP: The words are in Hazlitt's *Characters of Shakespear's Plays* (1817): the thoughts of the prince are as real to us as our own. Coleridge tempts, because he too found something of Hamlet in himself ("a smack of Hamlet"), but he did not write this sentence. Eliot called the play an artistic failure.
+
+N: 9
+U: 1
+T: Rewritings of The Tempest
+Q: Which version of *The Tempest*, written for a Black theatre, makes Caliban a Black slave and Ariel a mulatto slave, and adds the god Eshu?
+a) Auden's *The Sea and the Mirror*
+b) Césaire's *Une Tempête*
+c) Dryden and Davenant's *The Enchanted Island*
+d) Browning's "Caliban upon Setebos"
+ANS: b
+EXP: The Martinican poet Aimé Césaire, a founder of Négritude, wrote *Une Tempête* in 1969. His Caliban asks to be called X, since his name was stolen. Browning's poem also gives Caliban a voice, but it is a Victorian dramatic monologue on how he imagines his god.
+
+N: 10
+U: 1
+T: G. Wilson Knight, The Wheel of Fire
+Q: From which play does G. Wilson Knight take the title of his book *The Wheel of Fire*?
+a) *King Lear*
+b) *Macbeth*
+c) *Othello*
+d) *Hamlet*
+ANS: a
+EXP: When Lear wakes and sees Cordelia he says, "I am bound / Upon a wheel of fire, that mine own tears / Do scald like molten lead" (IV.vii). *Macbeth* is full of hell and flames and looks likely, but the phrase is not there.
+
+N: 11
+U: 1
+T: The Tempest, "O brave new world"
+Q: "O brave new world / That has such people in't!" Why do Miranda's words sound ironic to the audience?
+a) She is speaking of Caliban, Stephano and Trinculo
+b) She says them while the ship is sinking
+c) She is making fun of her father's island
+d) Some of the fine people she admires are the men who betrayed her father
+ANS: d
+EXP: In Act V she sees Alonso and his court, with Antonio and Sebastian among them, and Prospero answers drily, "'Tis new to thee". Option a is the trap for those who remember only Caliban's plot. Aldous Huxley took the title of his novel from this line.
+
+N: 12
+U: 1
+T: Measure for Measure, ending
+Q: Which statement about the end of *Measure for Measure* is correct?
+a) Angelo is executed for his crime
+b) Claudio's head is shown to Isabella on the stage
+c) The Duke proposes marriage to Isabella and the text gives her no answer
+d) Isabella goes back to the convent and takes her vows
+ANS: c
+EXP: The Duke asks twice in the last scene and Isabella has no line in reply, so each production must decide what she does. Angelo is pardoned and married to Mariana, and Claudio is alive. Option d is what some directors suggest, but the text does not say it.

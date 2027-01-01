@@ -1,0 +1,89 @@
+N: 1
+T: तीन हिस्सों वाला label
+Q: *Chair* की पहली ध्वनि का सही तीन हिस्सों वाला label कौन सा है?
+EXP: /tʃ/ में पूरा closure है और वह धीरे से छूटता है, इसलिए यह affricate है, और गला नहीं गूँजता। विकल्प c इसका voiced जोड़ीदार /dʒ/ है, जैसे *jar* में। विकल्प d /ʃ/ है, जैसे *share* में, जिसमें closure होता ही नहीं।
+
+N: 2
+T: Minimal pair
+Q: RP में इनमें से कौन सी जोड़ी minimal pair है?
+EXP: Minimal pair में एक ही जगह पर ठीक एक ध्वनि अलग होती है: /kɒf/ और /kʌf/। *Thin* और *then* ललचाते हैं, पर उनमें दो ध्वनियाँ अलग हैं, consonant (/θ/, /ð/) और vowel। *Write* और *right* में कोई फ़र्क है ही नहीं, और *stone* में *tone* से एक ध्वनि ज़्यादा है।
+
+N: 3
+T: Phonemes की गिनती
+Q: *Thought* शब्द में कितने phonemes हैं?
+a) तीन
+b) चार
+c) पाँच
+d) सात
+EXP: शब्द है /θɔːt/: एक consonant, एक लंबा vowel, एक consonant। सात तो अक्षरों की गिनती है। जो सुनाई दे वही गिनिए: *th* एक ध्वनि है, *ough* एक vowel है।
+
+N: 4
+T: ध्वनि-परिवर्तन
+Q: प्रक्रियाओं को उदाहरणों से मिलाइए।
+| A. Assimilation | I. *film* का उच्चारण /ˈfɪləm/ |
+| B. Elision | II. *last week* का उच्चारण /lɑːs wiːk/ |
+| C. Metathesis | III. *wasp* और उसका पुराना रूप *wæps* |
+| D. Epenthesis | IV. *good morning* का उच्चारण /gʊb ˈmɔːnɪŋ/ |
+EXP: *Good morning* में /d/ अगले /m/ जैसा होने के लिए /b/ बन जाता है; *last week* में /t/ गिर जाता है; *sp* और *ps* जगह बदल लेते हैं; और *film* में एक vowel ज़्यादा आ जाता है। ज़्यादा वाले vowel से शुरू कीजिए, D-I, इससे c कटता है, फिर गिरे हुए /t/ से, B-II।
+
+N: 5
+T: Allophones
+Q: Assertion (A) और Reason (R) पर विचार कीजिए।
+Assertion (A): English में *pin* का झोंके वाला *p* और *spin* का सादा *p* एक ही phoneme के allophones हैं।
+Reason (R): English में एक की जगह दूसरा रखने से कोई शब्द कभी दूसरा शब्द नहीं बनता।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: दो ध्वनियाँ अलग phonemes तभी हैं जब उनकी अदला-बदली से नया शब्द बन सके, इसलिए R वही जाँच है जो A को साबित करती है। विकल्प b ललचाता है, पर R कोई अलग-थलग तथ्य नहीं है। हिंदी में यही अदला-बदली नया शब्द बना देती है ("पल", "फल"), और वहाँ ये दो phonemes हैं।
+
+N: 6
+T: Syllables, क्रम
+Q: इन शब्दों को RP के उच्चारण के अनुसार syllables की गिनती से रखिए, सबसे कम से सबसे ज़्यादा।
+[list]
+EXP: *Knives* 1, *business* 2 (/ˈbɪznəs/), *beau-ti-ful* 3, *pho-tog-ra-pher* 4, *u-ni-ver-si-ty* 5। जाल *business* है, जो कागज़ पर तीन syllables का लगता है, और उसी से a और b के बीच दुविधा होती है।
+
+N: 7
+T: Syllable की बनावट
+Q: *Squares* शब्द onset, nucleus और coda में कैसे बँटता है?
+EXP: Nucleus सिर्फ़ vowel है, और यहाँ वह diphthong /eə/ है, जो एक ही vowel गिना जाता है। उससे पहले का सब onset है: /s/ + /k/ + /w/। विकल्प d इसलिए ललचाता है कि /w/ vowel जैसा लगता है, पर English में वह consonant है।
+
+N: 8
+T: RP के vowels
+Q: RP के vowels के बारे में इनमें से कौन से कथन सही हैं?
+A. /ə/ stress वाले syllables में नहीं आता।
+B. /iː/ और /uː/ दोनों close vowels हैं।
+C. Diphthongs बारह हैं।
+D. Diphthong /ɔɪ/, /ɪ/ की ओर सरकता है।
+E. Cardinal vowels वे vowels हैं जिन्हें RP बोलने वाले सबसे ज़्यादा काम में लेते हैं।
+a) केवल A, B और C
+b) केवल A, B और D
+c) केवल B, C और E
+d) केवल C, D और E
+EXP: Pure vowels बारह हैं पर diphthongs सिर्फ़ आठ, इसलिए C गलत है और उसके साथ a, c और d तीनों गिर जाते हैं। Cardinal vowels नापने के पक्के बिंदु हैं जो किसी भाषा के नहीं हैं, इसलिए E भी गलत है।
+
+N: 9
+T: शब्दों में voicing
+Q: कौन सा शब्द voiced consonant से शुरू और voiceless consonant पर खत्म होता है?
+EXP: /l/ voiced है, और voiceless /p/ के बाद आने वाला *-s* /s/ है। *Cheese* इसका उल्टा है, /tʃ/ voiceless और /z/ voiced, और वह इसलिए ललचाता है कि लिखने में *s* है। *Thick* के दोनों सिरे voiceless हैं, *judge* के दोनों voiced।
+
+N: 10
+T: Word stress
+Q: किस शब्द में मुख्य stress दूसरे syllable पर है?
+EXP: pho-TOG-ra-phy। *-ic* वाले शब्दों में stress अंत से ठीक पहले आता है (eco-NOM-ic, तीसरा syllable) और *-ee* खुद stress ले लेता है (refu-GEE, तीसरा)। *Photograph* उसी परिवार का होने से ललचाता है, पर उसका stress पहले syllable पर है।
+
+N: 11
+T: Diphthongs
+Q: RP में इनमें से किस शब्द में centring diphthong है?
+EXP: *Beard* है /bɪəd/, और उसका glide बीच के vowel /ə/ पर खत्म होता है। *Voice* /ɔɪ/ और *lied* /aɪ/ /ɪ/ की ओर जाते हैं, और *coat* /əʊ/ /ʊ/ की ओर। *Coat* इसलिए ललचाता है कि उसका glide /ə/ से *शुरू* होता है, पर नाम अंत वाले बिंदु से पड़ता है।
+
+N: 12
+T: IPA और उसके चिह्न
+Q: दोनों कथन पढ़िए।
+Statement I: International Phonetic Alphabet उस संस्था के बनने से पहले छप गई थी जो उसकी ज़िम्मेदार है।
+Statement II: Transcription में चौकोर कोष्ठक phonemes के लिए और तिरछी लकीरें एकदम सही ध्वनियों के लिए होती हैं।
+a) Statement I और Statement II दोनों सही हैं
+b) Statement I सही है पर Statement II गलत है
+c) Statement I गलत है पर Statement II सही है
+d) Statement I और Statement II दोनों गलत हैं
+EXP: संस्था 1886 में बनी और उसकी वर्णमाला 1888 में आई, इसलिए I क्रम को उलट देता है। II चिह्नों को उलटता है: phoneme तिरछी लकीरों में रहता है, /p/, और सही-सही ध्वनि चौकोर कोष्ठक में, [pʰ]। दोनों सच्चे कथन हैं जिन्हें पलट दिया गया है।

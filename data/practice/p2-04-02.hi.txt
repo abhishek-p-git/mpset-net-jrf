@@ -1,0 +1,91 @@
+N: 1
+T: Milton, Of Education
+Q: Milton की रचना *Of Education* (1644) किसके नाम पत्र के रूप में लिखी गई है?
+EXP: Samuel Hartlib सुधारक थे जो बेहतर स्कूलों की योजनाएँ इकट्ठी करते थे, और उन्होंने Milton से उनके विचार माँगे थे। Marvell का नाम लुभाता है, क्योंकि वे बाद में Milton के सहायक बने, पर 1644 में दोनों साथ काम नहीं करते थे।
+
+N: 2
+T: Milton, Areopagitica
+Q: Assertion (A): *Areopagitica* में Milton कहते हैं कि छपने से पहले किताबों को licence की ज़रूरत नहीं होनी चाहिए।
+Reason (R): Milton मानते हैं कि किताब एक बार छप जाए तो वह कितना भी नुकसान करे, उससे कभी हिसाब नहीं माँगा जा सकता।
+a) A और R दोनों सही हैं और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं पर R, A की सही व्याख्या नहीं है
+c) A सही है पर R गलत है
+d) A गलत है पर R सही है
+EXP: Milton छपने से पहले के नियंत्रण पर हमला करते हैं, पर यह मानते हैं कि शरारती या बदनाम करने वाली किताब पर छपने के बाद कार्रवाई हो सकती है। R उन्हें पूरी आज़ादी का समर्थक बना देता है, जो आज की आम गलतफ़हमी है।
+
+N: 3
+T: Halifax, The Character of a Trimmer
+Q: Halifax की *The Character of a Trimmer* में "trimmer" शब्द के पीछे कौन सी छवि है?
+a) एक दर्ज़ी जो हर ग्राहक को खुश करने के लिए कपड़ा काटता है
+b) नाव में बैठा वह आदमी जो चाहता है कि नाव सीधी चले, जबकि दूसरे उसे एक ओर झुका रहे हैं
+c) एक नाई जो हर ग्राहक को उसकी पसंद की खबर सुनाता है
+d) एक माली जो हर ऊँची उगती चीज़ को काट देता है
+EXP: Halifax यह शब्द नाव से समझाते हैं: कुछ यात्री उसे एक ओर झुकाते हैं, कुछ दूसरी ओर, और trimmer सोचता है कि नाव सीधी चले तो भी काम चल जाएगा। उनके विरोधी यह शब्द बिना सिद्धांत वाले आदमी के लिए कहते थे, इसलिए a और c ठीक लगते हैं, पर Halifax इसे संतुलन की तारीफ़ बना देते हैं।
+
+N: 4
+T: Bunyan की किताबों का क्रम
+Q: John Bunyan की इन किताबों को छपने के क्रम में लगाइए।
+[list]
+EXP: साल हैं 1666, 1678, 1680, 1682 और 1684। जाल यह है कि *The Pilgrim's Progress* के दोनों भाग साथ साथ रख दिए जाएँ; उनके बीच *Mr Badman* और *The Holy War* आईं।
+
+N: 5
+T: सत्रहवीं सदी का गद्य, लेखक
+Q: लेखकों को उनकी रचनाओं से मिलाइए।
+[table]
+EXP: *Fumifugium* (1661) London के धुएँ के खिलाफ़ Evelyn का pamphlet है, और उसके Latin नाम में "fumes", यानी धुआँ, छिपा है। कल्पना से भरी *Blazing World* Cavendish की है, और Harrington की *Oceana* (1656) एक गणतंत्र की योजना है। विकल्प a ने duchess और marquess को आपस में बदल दिया है।
+
+N: 6
+T: Locke, Essay Concerning Human Understanding
+Q: Locke की *An Essay Concerning Human Understanding* के बारे में कौन से कथन सही हैं?
+A. यह innate ideas के सिद्धांत पर हमले से शुरू होती है।
+B. यह sensation और reflection को ideas के दो स्रोत बताती है।
+C. यह गुरु और शिष्य के संवाद के रूप में लिखी गई है।
+D. इसकी चार books में से एक words पर है।
+EXP: चार books innate ideas, ideas, words और knowledge पर हैं, और sensation तथा reflection दूसरी book का केंद्र हैं। यह Locke की अपनी आवाज़ में लिखा ग्रंथ है, संवाद नहीं; संवाद Dryden की *Of Dramatic Poesy* या Berkeley में मिलता है।
+
+N: 7
+T: Milton, Eikonoklastes
+Q: Milton की *Eikonoklastes* (1649) किसके जवाब में लिखी गई?
+EXP: *Eikon Basilike*, यानी "राजसी मूर्ति", Charles I की प्रार्थनाओं और विचारों के नाम पर बिकी और उसने राजा के लिए बहुत सहानुभूति जगाई। Milton के शीर्षक का अर्थ है "मूर्ति तोड़ने वाला"। *Patriarcha* Filmer की किताब है जो राजाओं का बचाव करती है; उसका जवाब बाद में Locke ने दिया।
+
+N: 8
+T: Sprat, History of the Royal Society
+Q: किसने लिखा कि एक विद्वत् संस्था के सदस्य "a close, naked, natural way of speaking" की ओर लौट आए हैं?
+EXP: ये शब्द Sprat की *History of the Royal Society* (1667) में हैं, और नई सादी शैली का सबसे प्रसिद्ध बयान हैं। Browne ने भी विज्ञान पर लिखा, पर उनका गद्य वही भरा-पूरा, Latin से लदा गद्य है जिसे Sprat के साथी पीछे छोड़ना चाहते थे।
+
+N: 9
+T: Locke, Two Treatises of Government
+Q: Locke की *Two Treatises of Government* में पहला Treatise मुख्य रूप से किसका जवाब है?
+a) Hobbes के state of nature के चित्र का
+b) Filmer के इस दावे का कि राजा Adam से विरासत में मिले अधिकार से राज करते हैं
+c) Charles I के वध के Milton द्वारा किए बचाव का
+d) बीच के रास्ते पर चलने की Halifax की सलाह का
+EXP: Sir Robert Filmer की *Patriarcha* (1680 में छपी) राजा की ताकत को पिता के रूप में Adam की ताकत से निकालती थी, और First Treatise इसी को तोड़ता है। Hobbes लुभाते हैं, क्योंकि Second Treatise उनसे अलग बात कहता है, पर नाम लेकर जिसका विरोध है वे Hobbes नहीं हैं।
+
+N: 10
+T: Pepys, Diary
+Q: Samuel Pepys की डायरी के बारे में कौन सा कथन सही नहीं है (NOT true)?
+a) वह shorthand में लिखी गई है
+b) उसकी जिल्दें Magdalene College, Cambridge को मिलीं
+c) उसकी आखिरी तारीख मई 1669 की है
+d) Pepys ने बुढ़ापे में उसे खुद छपवाया
+EXP: डायरी निजी थी। उसे पढ़कर 1825 में ही छापा गया, यानी 1703 में Pepys की मृत्यु के सौ साल से भी ज़्यादा बाद। a, b और c तीनों याद रखने लायक तथ्य हैं।
+
+N: 11
+T: Bunyan, The Pilgrim's Progress
+Q: *The Pilgrim's Progress* के लोगों को उनके काम से मिलाइए।
+|! List I | List II |
+| A. Giant Despair | I. Part II में Christiana और उसके बच्चों को रास्ता दिखाता है |
+| B. Lord Hate-good | II. Christian को Morality गाँव में Legality के पास जाने की सलाह देता है |
+| C. Mr Worldly Wiseman | III. Christian और Hopeful को Doubting Castle में बंद करता है |
+| D. Mr Great-heart | IV. Faithful के मुकदमे में न्यायाधीश है |
+EXP: Bunyan के नाम अपना अर्थ खुद बताते हैं: despair आपको शंका के किले में बंद करता है, भलाई से नफ़रत करने वाला भले आदमी को सज़ा देता है, दुनियादार समझदारी बिना आस्था वाली morality बेचती है। Great-heart दूसरे भाग का है, यानी Christian की पत्नी की यात्रा का।
+
+N: 12
+T: Hobbes और Locke
+Q: कौन सा विचार Locke का है, Hobbes का नहीं (NOT)?
+a) राजनीतिक सत्ता लोगों के आपसी समझौते से शुरू होती है
+b) राज्य बनने से पहले लोग एक प्राकृतिक दशा में रहते थे
+c) जो शासक भरोसा तोड़े, जनता उसका विरोध कर सकती है और उसे बदल सकती है
+d) राज्य का मुख्य कारण हिंसक मृत्यु का डर है
+EXP: दोनों प्राकृतिक दशा और समझौते से शुरू करते हैं, इसलिए a और b साझे हैं। d केवल Hobbes का है। Locke के लिए सत्ता जनता की भलाई के लिए दी गई अमानत है, और अमानत तोड़ने वाले शासक का विरोध किया जा सकता है। Hobbes यह नहीं मानते।

@@ -1,0 +1,99 @@
+N: 1
+T: Milton, Comus
+Q: Milton की *Comus* में Lady को जादुई कुर्सी से आख़िर में कौन छुड़ाता है?
+a) उसके दोनों भाई, अपनी तलवारों से
+b) देवी Diana
+c) Severn नदी की nymph Sabrina
+d) Comus की माँ Circe
+EXP: भाई घुसकर Comus को भगा देते हैं, पर उसे उसकी छड़ी के साथ निकल जाने देते हैं, इसलिए जादू बना रहता है। तब Attendant Spirit Sabrina को बुलाता है, जो अपने पवित्र पानी से उसे तोड़ती है। विकल्प a इसलिए खींचता है कि भाई सच में बचाने आते हैं, पर यही एक काम उनसे नहीं होता।
+
+N: 2
+T: Milton, पात्र और रचनाएँ
+Q: List I के पात्र को List II में दी गई Milton की रचना से मिलाइए।
+[table]
+EXP: Manoa Samson के पिता हैं, Abdiel Book 5 का वफ़ादार angel है, Attendant Spirit masque का मार्गदर्शक है, और Pilot "Lycidas" के St Peter हैं। विकल्प b इसलिए खींचता है कि Manoa और Abdiel दोनों नाम बाइबल जैसे लगते हैं। Book of Judges में Samson के पिता का नाम Manoa है।
+
+N: 3
+T: Milton, Paradise Lost, books का क्रम
+Q: इन घटनाओं को उस क्रम में रखिए जिसमें वे पाठक को *Paradise Lost* में मिलती हैं।
+A. Satan सूर्य के angel Uriel को धोखा देता है
+B. Sin और Death Hell से पृथ्वी तक पुल बनाते हैं
+C. Son विद्रोही angels को स्वर्ग से खदेड़ता है
+D. Beelzebub नई दुनिया पर हमले का सुझाव देता है
+EXP: Beelzebub Book 2 में बोलता है, Uriel Book 3 में धोखा खाता है, Son की जीत Raphael Book 6 में सुनाते हैं, और पुल Book 10 में बनता है। विकल्प a समय का क्रम देता है, जिसमें युद्ध सबसे पहले है, पर सवाल कविता का क्रम पूछता है।
+
+N: 4
+T: Milton, Paradise Lost, epic की बनावट
+Q: Assertion और Reason पढ़िए।
+Assertion (A): *Paradise Lost* स्वर्ग के युद्ध से शुरू नहीं होती, हालाँकि वह युद्ध Hell के दृश्यों से पहले हो चुका है।
+Reason (R): Milton epic की वह रीति अपनाते हैं जिसमें कहानी बीच से शुरू होती है और पहले की घटनाएँ बाद में कोई पात्र सुनाता है।
+a) A और R दोनों सही हैं, और R, A की व्याख्या करता है
+b) A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: कविता खुलती है तो Satan पहले से Hell में है, और Raphael Books 5 और 6 में युद्ध सुनाते हैं, जैसे Virgil में Aeneas Troy के गिरने की कहानी सुनाता है। शुरुआत ऐसी होने का कारण यही रीति है, इसलिए b ग़लत है।
+
+N: 5
+T: Milton, Paradise Lost, Hell की सभा
+Q: *Paradise Lost*, Book 2 की सभा में एक वक्ता खुली लड़ाई के भी ख़िलाफ़ है और माफ़ी माँगने के भी। वह चाहता है कि devils Hell का सोना और रत्न खोदकर वहीं अपना साम्राज्य बनाएँ। वह कौन है?
+EXP: Mammon की नज़र विद्रोह से पहले भी स्वर्ग के सोने के फ़र्श पर रहती थी। वह दौलत और मेहनत पर भरोसा करता है। Belial भी लड़ाई के ख़िलाफ़ बोलता है, पर वह सिर्फ़ आराम चाहता है और उम्मीद करता है कि God का ग़ुस्सा ठंडा हो जाएगा। इसलिए b जाल है।
+
+N: 6
+T: Milton से लिए गए नाम
+Q: List I के बाद के नामों को List II में दी गई Milton की उस रचना से मिलाइए जिससे वे लिए गए हैं।
+[table]
+EXP: "Look homeward, Angel, now" "Lycidas" के अंत के पास है, Samson ख़ुद को "Eyeless in Gaza" कहता है, "His dark materials to create more worlds" *Paradise Lost* की Book 2 में है, और विचार में डूबे आदमी को सिर्फ़ "the cricket on the hearth" सुनाई देता है। A में Angel शब्द *Paradise Lost* की याद दिलाता है, और विकल्प a का जाल यही है।
+
+N: 7
+T: Milton, Lycidas
+Q: "Lycidas" के बारे में इनमें से कौन-से कथन सही हैं?
+A. यह पहली बार Edward King की याद में बनी कविताओं की किताब में छपी।
+B. इसमें बुरे पादरियों पर हमला है, जो St Peter के मुँह से कराया गया है।
+C. यह पूरी की पूरी heroic couplets में लिखी है।
+D. इसका अंत चरवाहे के "fresh woods, and pastures new" की ओर मुड़ने से होता है।
+a) केवल A और C
+b) केवल A, B और D
+c) केवल B, C और D
+d) A, B, C और D
+EXP: कविता की पंक्तियाँ अलग-अलग लंबाई की हैं, तुक बेतरतीब है और कुछ पंक्तियाँ बिना तुक की हैं, इसलिए C ग़लत है। बाकी तीनों सही हैं: यादगार किताब 1638 में आई, St Peter "Blind mouths" कहते हैं, और आख़िरी पंक्ति आगे की ओर देखती है।
+
+N: 8
+T: Milton, Paradise Lost, Book 4
+Q: "Which way I fly is Hell; myself am Hell." Satan यह *Paradise Lost* की किस book में कहता है?
+EXP: वह यह Book 4 में कहता है, जब पहली बार Eden और सूर्य को देखकर उसे याद आता है कि उसने क्या खोया। Book 1 इसलिए खींचती है कि वहाँ भी Satan Hell की बात करता है, पर घमंड से: "Better to reign in Hell than serve in Heaven"।
+
+N: 9
+T: Milton, Paradise Regained
+Q: *Paradise Regained* के बारे में कौन-सा कथन सही है?
+a) इसमें बारह books हैं और crucifixion तथा resurrection की कहानी है
+b) यह तुकांत है, क्योंकि blank verse के बारे में Milton का मन बदल गया था
+c) इसमें Flood के बाद Adam और Eve Eden लौटते हैं
+d) इसमें चार books हैं और दिखाया गया है कि Son वीराने में Satan का सामना कैसे करता है
+EXP: 1671 का यह छोटा epic Gospels की temptation वाली कहानी लेता है: जो Adam ने झुककर खोया, वह Son ठुकराकर जीतता है। नाम पढ़कर ज़्यादातर लोग विकल्प a सोचते हैं, पर cross इसका विषय नहीं है। कविता blank verse में है।
+
+N: 10
+T: Milton, The Verse पर टिप्पणी
+Q: *Paradise Lost* के साथ जोड़ी गई "The Verse" नाम की टिप्पणी में Milton बिना तुक के लिखने का बचाव कैसे करते हैं?
+a) तुक सिर्फ़ धार्मिक विषयों के लिए ठीक है
+b) तुक बर्बर युग की ईजाद थी, और सबसे अच्छे प्राचीन epics उसके बिना लिखे गए
+c) English में स्वर इतने कम हैं कि तुक हो ही नहीं सकती
+d) Puritan सरकार ने तुक पर रोक लगा दी थी
+EXP: Milton Homer और Virgil की मिसाल देते हैं और कहते हैं कि तुक छोड़ने से "ancient liberty" वापस मिलती है। विकल्प c विद्वानों जैसा लगता है, पर Milton ने "L'Allegro", "Lycidas" और sonnets में ख़ुद अच्छी तुक मिलाई और ऐसा दावा कभी नहीं किया।
+
+N: 11
+T: Milton, sonnets
+Q: "Avenge, O Lord, thy slaughtered saints, whose bones / Lie scattered on the Alpine mountains cold" से शुरू होने वाला sonnet किस घटना पर लिखा गया?
+a) 1649 में Charles I को मौत की सज़ा
+b) 1637 में Edward King की मौत
+c) 1655 में Piedmont में Waldensians का क़त्लेआम
+d) 1665 में London का Great Plague
+EXP: Waldensians Alps के Protestant लोग थे, जिन्हें Duke of Savoy की सेना ने मारा। Milton ने Cromwell की ओर से विरोध की सरकारी चिट्ठियाँ भी लिखीं। दूसरी पंक्ति में Alps का नाम बाकी तीनों को काट देता है, क्योंकि वे London और Irish Sea की घटनाएँ हैं।
+
+N: 12
+T: Milton, Samson Agonistes
+Q: *Samson Agonistes* में अंधे Samson से मिलने ये लोग किस क्रम में आते हैं?
+A. Harapha, Gath का giant
+B. Manoa, उसके पिता
+C. Dalila
+D. Philistines का Public Officer
+EXP: पहले Manoa फिरौती की उम्मीद लेकर आते हैं, फिर Dalila बहाने लेकर, फिर Harapha अपमान लेकर, और आख़िर में Officer, जो उसे मंदिर में बुलाता है। हर मुलाकात Samson को थोड़ी ताकत लौटाती है। Officer को आख़िर में ही होना है, क्योंकि उसके बाद विनाश आता है। इससे विकल्प c कट जाता है।

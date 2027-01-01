@@ -1,0 +1,157 @@
+# id: pr-p2-03-09
+# title: Practice: British and Irish fiction since 1980
+# paper: 2
+# lesson: p2-03-09
+
+N: 1
+U: 3
+T: McEwan, Atonement
+Q: At the end of Ian McEwan's *Atonement* the reader learns that:
+a) Robbie Turner has written the whole story in a prison cell
+b) Cecilia has forgiven her sister and lives with her in London
+c) the novel we have read is Briony's own work, and its happy reunion is invented
+d) Briony never accused Robbie, but only dreamed that she did
+ANS: c
+EXP: In the last part, set in 1999, the old novelist Briony Tallis admits that the lovers never met again and that she gave them a better ending on paper. Option b is tempting because the sisters do meet in the main story, but that scene is part of her invention.
+
+N: 2
+U: 3
+T: British novelists and narrators
+Q: Match the narrator with the novel.
+| A. Tom Crick | I. *Flaubert's Parrot* |
+| B. Geoffrey Braithwaite | II. *Never Let Me Go* |
+| C. John Self | III. *Waterland* |
+| D. Kathy H. | IV. *Money* |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-I, C-III, D-II
+ANS: b
+EXP: The name John Self in a novel called *Money* is a joke about greed, so start with C-IV, which only option b has. Tom Crick is Swift's history teacher and Braithwaite is the widowed doctor who looks for Flaubert's parrot.
+
+N: 3
+U: 3
+T: Martin Amis, Time's Arrow
+Q: What is unusual about the narration of Martin Amis's *Time's Arrow* (1991)?
+a) The life of a Nazi doctor is told backwards, from death to birth
+b) The story is told in letters that are never answered
+c) It is told by a chorus of the dead in a graveyard
+d) Every chapter covers the same day from another point of view
+ANS: a
+EXP: The novel runs in reverse, so that the killing in the camp looks like an act of creation, and the horror lies in that false comfort. A chorus of the dead belongs to George Saunders's *Lincoln in the Bardo*, which is why c may sound familiar.
+
+N: 4
+U: 3
+T: Pat Barker, Regeneration trilogy
+Q: Put the novels of Pat Barker's First World War trilogy in order of publication.
+A. *The Ghost Road*
+B. *Regeneration*
+C. *The Eye in the Door*
+a) A, B, C
+b) B, A, C
+c) C, B, A
+d) B, C, A
+ANS: d
+EXP: *Regeneration* 1991, *The Eye in the Door* 1993, *The Ghost Road* 1995. The trilogy carries the name of its first book and the Booker went to the last, so B must open and A must close.
+
+N: 5
+U: 3
+T: Zadie Smith, On Beauty
+Q: Zadie Smith's *On Beauty* (2005) is built on the plot of which earlier English novel?
+a) *Mrs Dalloway*
+b) *Howards End*
+c) *Middlemarch*
+d) *A Room with a View*
+ANS: b
+EXP: Forster's two families, the Schlegels and the Wilcoxes, become the Belseys and the Kippses, and a bequest of a house becomes the bequest of a painting. Option d is also by Forster, but its story is a young woman's choice between two men in Italy and England.
+
+N: 6
+U: 3
+T: Hilary Mantel
+Q: Which statements about Hilary Mantel are correct?
+A. Her Cromwell trilogy ends with *The Mirror and the Light*.
+B. She won the Booker Prize for all three volumes of the trilogy.
+C. The trilogy is written in the present tense and stays close to Cromwell's mind.
+D. *A Place of Greater Safety* is set in the French Revolution.
+a) A, C and D only
+b) A and B only
+c) B, C and D only
+d) A, B and C only
+ANS: a
+EXP: *Wolf Hall* and *Bring Up the Bodies* won, in 2009 and 2012, but *The Mirror and the Light* (2020) only reached the longlist, so B is false. Every option except a contains B, so this one fact is enough.
+
+N: 7
+U: 3
+T: Historiographic metafiction
+Q: Assertion (A): Graham Swift's *Waterland* and A. S. Byatt's *Possession* are often read as historiographic metafiction.
+Reason (R): Both novels deal with the past and at the same time ask how, and how far, the past can be known.
+a) Both A and R are true, but R is not the correct explanation of A
+b) A is true, but R is false
+c) Both A and R are true, and R is the correct explanation of A
+d) A is false, but R is true
+ANS: c
+EXP: The term is Linda Hutcheon's and means fiction that uses real or invented history while it questions how history is made. R is almost the definition of the term, so it explains A. Option a would be right only if R gave some other true fact, such as a prize.
+
+N: 8
+U: 3
+T: Irish novelists and works
+Q: Which pair is NOT correctly matched?
+a) Colm Tóibín: *The Master*
+b) Anne Enright: *The Gathering*
+c) Anna Burns: *Milkman*
+d) Roddy Doyle: *Amongst Women*
+ANS: d
+EXP: *Amongst Women* (1990) is John McGahern's novel about Moran, an old IRA man who rules his family. Roddy Doyle's books of those years are the Barrytown Trilogy and *Paddy Clarke Ha Ha Ha*. *The Master* is Tóibín's novel about Henry James.
+
+N: 9
+U: 3
+T: Angela Carter, Nights at the Circus
+Q: In Angela Carter's *Nights at the Circus*, what does the journalist Jack Walser at first want to find out?
+a) Whether Fevvers's wings are real
+b) Who murdered the owner of the circus
+c) Whether the twins Dora and Nora are sisters
+d) Where the circus hides its stolen money
+ANS: a
+EXP: Walser interviews the winged trapeze artist Fevvers in order to expose her as a fraud, and then joins the circus to follow her. Dora and Nora Chance are the twins of *Wise Children*, Carter's last novel, which makes c a trap for those who know both books a little.
+
+N: 10
+U: 3
+T: Booker winners, order
+Q: Arrange these Booker Prize winners in the order in which they won.
+A. *The Sense of an Ending*
+B. *Shuggie Bain*
+C. *The Line of Beauty*
+D. *Hotel du Lac*
+E. *Orbital*
+a) D, A, C, B, E
+b) C, D, A, B, E
+c) D, C, A, B, E
+d) D, C, B, A, E
+ANS: c
+EXP: The years are 1984 (Brookner), 2004 (Hollinghurst), 2011 (Barnes), 2020 (Stuart) and 2024 (Harvey). All four options end in E, so do not waste time on *Orbital*; settle C before A, because Hollinghurst won seven years before Barnes.
+
+N: 11
+U: 3
+T: Peter Ackroyd, Hawksmoor
+Q: In Peter Ackroyd's *Hawksmoor*, the name Nicholas Hawksmoor belongs to:
+a) the eighteenth-century architect who builds the churches
+b) a modern detective who investigates murders near the churches
+c) the printer who finds the builder's diary
+d) a ghost who tells both halves of the story
+ANS: b
+EXP: Ackroyd gives the name of the real architect to his twentieth-century policeman and calls the eighteenth-century builder Nicholas Dyer. Option a is true of history but false of the novel, and that is the point the question tests.
+
+N: 12
+U: 3
+T: Migrant Britain, novels and characters
+Q: Match the novel with its character.
+| A. *The Buddha of Suburbia* | I. Nazneen |
+| B. *Brick Lane* | II. Eilis Lacey |
+| C. *White Teeth* | III. Karim Amir |
+| D. *Brooklyn* | IV. Irie Jones |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-III, D-II
+d) A-III, B-I, C-IV, D-II
+ANS: d
+EXP: Irie is the daughter of Archie Jones in *White Teeth*, and Eilis is the Irish girl who goes to America in Tóibín's novel. The trap is the name Karim: Nazneen's lover in *Brick Lane* is also a Karim, but Karim Amir is the teller of Kureishi's novel.

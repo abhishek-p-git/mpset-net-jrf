@@ -1,0 +1,101 @@
+N: 1
+T: Greek नाटक और पात्र
+Q: List I के पात्रों को List II के नाटकों से मिलाइए।
+[table]
+EXP: Creon का बेटा Haemon Antigone से प्रेम करता है, इसलिए B के साथ I, और सिर्फ़ b और c बचते हैं। Strepsiades क़र्ज़ में डूबा वह बूढ़ा है जो Socrates की पाठशाला जाता है, इससे C-IV तय हो जाता है। Pentheus वह राजा है जिसे उसकी माँ टुकड़े-टुकड़े कर देती है, और Atossa Xerxes की माँ है।
+
+N: 2
+T: प्राचीन नाटककार, समय का क्रम
+Q: इन नाटककारों को समय के क्रम में रखिए।
+[list]
+सही विकल्प चुनिए।
+EXP: पहले यूनानी: Aeschylus (जन्म लगभग 525 BC), Aristophanes (लगभग 446 BC), Menander (लगभग 342 BC)। फिर रोम के लेखक: Plautus (लगभग 254 BC) और Seneca (लगभग 4 BC)। option d Plautus को Menander से पहले रखता है, जबकि Plautus तो Menander की New Comedy को ही Latin में ढाल रहे थे।
+
+N: 3
+T: Old Comedy, parabasis
+Q: Old Comedy में वह हिस्सा जहाँ कहानी रुक जाती है और chorus कवि की ओर से दर्शकों से बात करता है, क्या कहलाता है?
+EXP: parabasis में chorus आगे आकर दर्शकों से कवि के बारे में या उस समय की राजनीति पर बोलता है। parodos सुनने में मिलता-जुलता है, इसलिए वही जाल है, पर वह chorus के अंदर आने का गीत है। agon दो पात्रों की बाक़ायदा बहस है।
+
+N: 4
+T: Thebes की कहानी, घटनाओं का क्रम
+Q: Thebes की कहानी की इन घटनाओं को उसी क्रम में रखिए जिसमें वे घटती हैं।
+A. Jocasta फाँसी लगा लेती है।
+B. Oedipus Sphinx की पहेली बूझता है।
+C. Antigone Polynices को दफ़नाती है।
+D. तीन रास्तों के मिलने की जगह पर Laius मारा जाता है।
+E. Corinth का messenger Polybus की मौत की ख़बर देता है।
+सही विकल्प चुनिए।
+EXP: Oedipus Thebes पहुँचकर Sphinx से मिलने से पहले ही रास्ते में Laius को मार चुका है, इसलिए D पहले, B बाद में। messenger की ख़बर Jocasta को सच तक और मौत तक ले जाती है, इसलिए E पहले, A बाद में। *Antigone* अगली पीढ़ी की कहानी है। option a आम भूल है: हत्या बाद की लगती है क्योंकि नाटक उसे बाद में खोलता है।
+
+N: 5
+T: Greek मंच पर हिंसा
+Q: दोनों कथन पढ़िए।
+Assertion (A): Greek tragedy में हिंसा से हुई मौतें आम तौर पर दिखाई नहीं जातीं, messenger उनकी ख़बर देता है।
+Reason (R): Greek रंगमंच के पास दर्शकों को लाश दिखाने का कोई साधन नहीं था।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R सही नहीं है
+d) A सही नहीं है, पर R सही है
+EXP: Jocasta की मौत और Medea की सौत की मौत, दोनों messenger बताते हैं, इसलिए A सही है। R ग़लत है, क्योंकि पहियों वाले तख़्ते ekkyklema पर लाश बाहर लाकर दिखाई जाती थी। यह पूछने से पहले कि reason कुछ समझाता है या नहीं, उसे अकेले जाँच लीजिए।
+
+N: 6
+T: Seneca
+Q: Seneca के बारे में इनमें से कौन से कथन सही हैं?
+A. वे सम्राट Nero के शिक्षक थे।
+B. उन्होंने अपनी tragedies Greek भाषा में लिखीं।
+C. उनकी tragedies पाँच अंकों में बँटी हैं।
+D. वे *Menaechmi* और *Amphitruo* के लेखक हैं।
+E. उनका *Thyestes* इंसानी मांस की दावत पर टिका है।
+सही विकल्प चुनिए।
+a) केवल A, B और E
+b) केवल A, C और E
+c) केवल B, C और D
+d) केवल C, D और E
+EXP: Seneca ने Latin में लिखा, इसलिए B ग़लत है और उसके साथ options a और c भी गए। *Menaechmi* और *Amphitruo* Plautus की comedies हैं, इसलिए D ग़लत है और option d भी गया। पाँच अंक और इंसानी मांस की दावत, ये दो चीज़ें Elizabethan लेखकों ने उनसे लीं।
+
+N: 7
+T: डींग मारने वाला सिपाही
+Q: Plautus के *Miles Gloriosus* के डींग मारने वाले सिपाही की परंपरा में कौन सा जोड़ा आता है?
+a) Ralph Roister Doister और Captain Bobadill
+b) Shylock और Volpone
+c) Hieronimo और Vindice
+d) Mosca और Face
+EXP: Udall का Ralph और Jonson का Bobadill (*Every Man in His Humour*), दोनों बहादुरी की डींग मारते हैं और लड़ाई से भागते हैं। option d के Mosca और Face भी Roman comedy से ही आते हैं, पर उसके दूसरे पात्र से, यानी चालाक नौकर या parasite से। Hieronimo और Vindice बदला लेने वाले हैं।
+
+N: 8
+T: नए रूप में Greek कहानियाँ
+Q: List I के बाद के नाटकों को List II के उन Greek नाटकों से मिलाइए जिन पर वे बने हैं।
+[table]
+EXP: Rotimi Oedipus की कहानी को Nigeria ले जाते हैं, और Fugard के *The Island* में दो क़ैदी *Antigone* खेलते हैं। Heaney का *The Cure at Troy* *Philoctetes* का रूप है, और O'Neill के नाटक में सौतेली माँ अपने सौतेले बेटे को चाहती है, जैसे *Hippolytus* में। option a सबसे आसानी से गड़बड़ होने वाले दो, B और C, को आपस में बदल देता है।
+
+N: 9
+T: Aeschylus, The Eumenides
+Q: *The Eumenides* के बारे में कौन सा कथन सही नहीं है?
+a) Clytemnestra का भूत सोती हुई Furies को जगाता है।
+b) Furies ही chorus हैं।
+c) नाटक Argos में Orestes की ताजपोशी पर ख़त्म होता है।
+d) Athena Orestes के पक्ष में वोट देती हैं, और वह छूट जाता है।
+EXP: नाटक Delphi से Athens जाता है और वहीं ख़त्म होता है, जहाँ Furies को दयालु देवियों के रूप में सम्मान के साथ ले जाया जाता है। Orestes छूटकर घर चला जाता है, पर कोई ताजपोशी नहीं दिखाई जाती। बाक़ी तीनों कथन इस नाटक के सबसे मशहूर पल हैं।
+
+N: 10
+T: Greek tragedy और ताज़ा इतिहास
+Q: बची हुई Greek tragedies में से किसका विषय वे घटनाएँ हैं जो दर्शकों ने अपने जीवन में देखी थीं?
+EXP: *The Persians* (472 BC) दिखाता है कि आठ साल पहले Salamis में हुई हार की ख़बर Persian दरबार तक कैसे पहुँची। *The Trojan Women* लुभाने वाला option है, क्योंकि उसे अक्सर Athens के युद्ध-अपराधों पर टिप्पणी माना जाता है, पर उसकी कहानी Troy की पुरानी कथा है।
+
+N: 11
+T: एक कहानी, तीन नाटककार
+Q: Aeschylus, Sophocles और Euripides, तीनों के बचे हुए नाटकों में एक ही विषय मिलता है। वह कौन सा है?
+a) Phaedra का अपने सौतेले बेटे से प्रेम
+b) Ajax का पागलपन और मौत
+c) Polynices को दफ़नाना
+d) Orestes और Electra का अपनी माँ से बदला
+EXP: Aeschylus इसे *The Libation Bearers* में कहते हैं, और Sophocles और Euripides दोनों का एक-एक *Electra* है। Phaedra का प्रेम सिर्फ़ Euripides में है, और Ajax पर नाटक सिर्फ़ Sophocles का है। Polynices को दफ़नाना Sophocles के *Antigone* का विषय है।
+
+N: 12
+T: Terence
+Q: Terence के बारे में कौन सा कथन सही है?
+a) उन्होंने Menander की परंपरा में छह comedies लिखीं, जिनमें अक्सर double plot है।
+b) उन्होंने Old Comedy लिखी जो रोम के नेताओं पर नाम लेकर हमला करती थी।
+c) उनके *Menaechmi* से Shakespeare को *The Comedy of Errors* का plot मिला।
+d) उन्होंने पढ़कर सुनाने के लिए tragedies लिखीं।
+EXP: Terence की छह comedies, जैसे *Andria* और *The Brothers*, New Comedy पर चलती हैं और Plautus से ज़्यादा शांत हैं। option c लुभाता है, क्योंकि वह रोम के एक comic कवि को Shakespeare से जोड़ता है, पर *Menaechmi* Plautus का है। option d Seneca का वर्णन है।

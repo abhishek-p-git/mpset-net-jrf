@@ -1,0 +1,88 @@
+N: 1
+T: Henry James की नायिकाएँ
+Q: पात्रों को Henry James की रचनाओं से मिलाइए।
+[table]
+EXP: Milly 1902 वाले उपन्यास की मरती हुई अमेरिकी अमीर लड़की है, और Maggie 1904 वाले उपन्यास की वह पत्नी है जिसे पति के संबंध का पता चलता है। विकल्प a इन्हीं दो उपन्यासों की अदला-बदली करता है, और यही आम चूक है। स्त्रियों के अधिकारों पर बोलने वाली जवान Verena Boston की है, और Catherine New York की।
+
+N: 2
+T: Forster, A Passage to India
+Q: E. M. Forster ने *A Passage to India* शीर्षक कहाँ से लिया?
+a) Rudyard Kipling के एक ballad से
+b) Walt Whitman की एक कविता से
+c) T. B. Macaulay के एक निबंध से
+d) Flora Annie Steel के एक उपन्यास से
+EXP: Whitman की "Passage to India" Suez Canal के खुलने का उत्सव मनाती है और उम्मीद करती है कि सारी दुनिया जुड़ जाएगी। Forster के उपन्यास को इस पर शक है। भारत के कारण Kipling का नाम खींचता है, पर इस विषय पर उनकी पंक्ति है "East is East, and West is West"।
+
+N: 3
+T: Conrad, उपन्यासकार का लक्ष्य
+Q: "My task which I am trying to achieve is, by the power of the written word to make you hear, to make you feel - it is, before all, to make you *see*." यह किस किताब की preface से है?
+a) Ford Madox Ford की *The Good Soldier*
+b) Henry James की *The Ambassadors*
+c) Joseph Conrad की *The Secret Agent*
+d) Joseph Conrad की *The Nigger of the 'Narcissus'*
+EXP: 1897 की यह preface Conrad की कला का मुख्य बयान है और fiction में impressionism समझने के लिए ज़रूरी है। विकल्प c में लेखक सही है पर किताब ग़लत। James की prefaces point of view और बनावट की बात करती हैं, शब्दों से पाठक को दिखाने की नहीं।
+
+N: 4
+T: Forster, क्रम
+Q: E. M. Forster के इन उपन्यासों को छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1905, 1907, 1908 और 1910। *Howards End* हर विकल्प में आख़िर में है, इसलिए सारा काम पहले तीन में है। विकल्प b इसलिए खींचता है कि दोनों Italian उपन्यास साथ-साथ लगते हैं, पर उनके बीच में *The Longest Journey* है।
+
+N: 5
+T: Kipling, Kim
+Q: Kipling के *Kim* के बारे में कौन-से कथन सही हैं?
+A. Kim एक Irish सिपाही का अनाथ बेटा है।
+B. वह एक Tibetan lama के साथ घूमता है जो एक पवित्र नदी खोज रहा है।
+C. उसे Great Game, यानी Britain और Russia की गुप्त खींचतान, के लिए तैयार किया जाता है।
+D. उपन्यास का अंत Kim के अंग्रेज़ों के ख़िलाफ़ विद्रोह की अगुवाई पर होता है।
+a) केवल A और B
+b) केवल A, B और C
+c) केवल B, C और D
+d) केवल A, C और D
+EXP: A, B और C उपन्यास के तीन धागे बताते हैं: जन्म, तीर्थयात्रा और जासूसी। D ग़लत है। Edward Said की शिकायत यही है कि Kipling कभी Kim को भारत और उस साम्राज्य के बीच असली टकराव महसूस नहीं करने देते जिसके लिए वह काम करता है।
+
+N: 6
+T: Conrad, Lord Jim
+Q: "In the destructive element immerse" की सलाह कौन देता है, और किस उपन्यास में?
+EXP: तितलियाँ जमा करने वाला व्यापारी Stein, Marlow से कहता है कि पैदा होने वाला आदमी सपने में ऐसे गिरता है जैसे समुद्र में, और उसे गहरे पानी को ही अपना सहारा बनाने देना चाहिए। Decoud पास का फंदा है, क्योंकि उसका अंत गहरे पानी में ही होता है, पर वह निराशा में की गई आत्महत्या है।
+
+N: 7
+T: Conrad, The Secret Agent
+Q: Conrad के *The Secret Agent* में जिस बम से Stevie मरता है उसका निशाना क्या था?
+EXP: एक विदेशी राजनयिक Verloc को हुक्म देता है कि वह विज्ञान पर ही हमला करे, इसलिए निशाना Observatory है। Verloc अपनी पत्नी के भोले भाई का इस्तेमाल करता है, जो रास्ते में ही धमाके में मर जाता है। Conrad ने 1894 में Greenwich Park में हुए एक असली धमाके को आधार बनाया।
+
+N: 8
+T: Woolf और Edwardian लेखक
+Q: Assertion और reason पढ़िए।
+Assertion (A): Virginia Woolf ने Wells, Bennett और Galsworthy को "materialists" कहा।
+Reason (R): उनके हिसाब से ये लेखक अपना हुनर जीवन के बाहरी हिस्से पर ख़र्च करते थे और मन का जीवन छूट जाता था।
+a) (A) और (R) दोनों सही हैं, पर (R), (A) की सही व्याख्या नहीं है
+b) (A) सही है, पर (R) ग़लत है
+c) (A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है
+d) (A) ग़लत है, पर (R) सही है
+EXP: "Modern Fiction" में वे कहती हैं कि इन लेखकों को आत्मा की नहीं, शरीर की फ़िक्र है, और उनकी अच्छी बनी किताबों से जीवन निकल भागता है। R इसी शब्द का कारण बताता है, इसलिए वह A की व्याख्या है। विकल्प a तब सही होता जब कारण सच तो होता पर इस आरोप से उसका कोई संबंध न होता।
+
+N: 9
+T: 1895-1909 के उपन्यास, क्रम
+Q: इन रचनाओं को छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1895, 1901, 1904, 1906 और 1909। सूची के दोनों सिरों पर Wells हैं: पहला scientific romance और सामाजिक उपन्यास। विकल्प a में बस Conrad और Galsworthy उल्टे हैं, जिनमें दो साल का फ़र्क़ है।
+
+N: 10
+T: Galsworthy, The Forsyte Saga
+Q: *The Forsyte Saga* में वह architect कौन है जिससे Soames की पत्नी Irene को प्रेम हो जाता है?
+EXP: Soames, Robin Hill में गाँव का घर बनवाने के लिए Bosinney को रखता है और अपनी पत्नी को उसी के हाथों खो देता है। Clayhanger भटकाने वाला नाम है, क्योंकि Bennett का नायक architect बनना चाहता है पर उसे पिता के छपाई के काम में जाना पड़ता है। Bast *Howards End* में है और Strickland *The Moon and Sixpence* में।
+
+N: 11
+T: Maugham, The Moon and Sixpence
+Q: Charles Strickland अपना परिवार और नौकरी छोड़कर चित्र बनाता है और Tahiti में मरता है। यह पात्र किसके जीवन से निकला है?
+EXP: Gauguin ने कला के लिए कारोबार छोड़ा और South Seas चले गए। 1919 के इस उपन्यास की सामग्री जुटाने के लिए Maugham ख़ुद Tahiti गए थे। Van Gogh दूसरे मशहूर अकेले चित्रकार हैं, इसलिए खींचते हैं, पर वे कभी यूरोप से बाहर नहीं गए।
+
+N: 12
+T: Conrad, Under Western Eyes
+Q: Conrad के *Under Western Eyes* में Razumov की कहानी कौन सुनाता है?
+a) Geneva में भाषाएँ पढ़ाने वाला एक अंग्रेज़ अध्यापक
+b) Captain Marlow
+c) Razumov की बहन Nathalie
+d) Thames पर बैठा एक बिना नाम का नाविक
+EXP: बूढ़े अध्यापक के पास Razumov की डायरी है, और वह बार-बार कहता है कि पश्चिम का मन Russia को पूरा नहीं समझ सकता। शीर्षक का यही मतलब है। Marlow *Heart of Darkness*, *Lord Jim* और *Chance* सुनाता है, इसलिए b स्वाभाविक चूक है। Nathalie Haldin की बहन है, उस आदमी की जिसे Razumov ने धोखा दिया।

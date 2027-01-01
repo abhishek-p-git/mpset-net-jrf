@@ -1,0 +1,88 @@
+N: 1
+T: McEwan, Atonement
+Q: Ian McEwan के *Atonement* के अंत में पाठक को क्या पता चलता है?
+a) Robbie Turner ने पूरी कहानी जेल की कोठरी में लिखी है
+b) Cecilia ने अपनी बहन को माफ़ कर दिया है और London में उसके साथ रहती है
+c) जो उपन्यास हमने पढ़ा वह Briony का अपना लिखा हुआ है, और उसका सुखद मिलन गढ़ा हुआ है
+d) Briony ने Robbie पर कभी आरोप नहीं लगाया, बस सपना देखा था कि उसने लगाया
+EXP: 1999 में रखे गए आख़िरी हिस्से में बूढ़ी उपन्यासकार Briony Tallis मानती है कि प्रेमी फिर कभी नहीं मिले और उसने काग़ज़ पर उन्हें बेहतर अंत दे दिया। विकल्प b इसलिए लुभाता है कि मुख्य कहानी में बहनें मिलती हैं, लेकिन वह दृश्य भी Briony का गढ़ा हुआ है।
+
+N: 2
+T: British उपन्यासकार और narrators
+Q: Narrator को उपन्यास से मिलाइए।
+[table]
+EXP: *Money* नाम के उपन्यास में John Self नाम लालच पर एक मज़ाक़ है, इसलिए C-IV से शुरू कीजिए, जो सिर्फ़ विकल्प b में है। Tom Crick Swift का इतिहास का अध्यापक है और Braithwaite वह विधुर डॉक्टर है जो Flaubert का तोता खोजता है।
+
+N: 3
+T: Martin Amis, Time's Arrow
+Q: Martin Amis के *Time's Arrow* (1991) में कहानी कहने का ढंग किस बात में अनोखा है?
+a) एक Nazi डॉक्टर की ज़िंदगी उलटी कही गई है, मौत से जन्म तक
+b) कहानी ऐसी चिट्ठियों में है जिनका कभी जवाब नहीं आता
+c) इसे एक क़ब्रिस्तान के मरे हुए लोगों का समूह सुनाता है
+d) हर अध्याय उसी एक दिन को किसी और की नज़र से दिखाता है
+EXP: उपन्यास उलटी दिशा में चलता है, इसलिए शिविर में हत्या भी रचना का काम लगती है, और इसी झूठी तसल्ली में डर है। मरे हुए लोगों का समूह George Saunders के *Lincoln in the Bardo* में है, इसलिए c सुना हुआ लग सकता है।
+
+N: 4
+T: Pat Barker, Regeneration trilogy
+Q: पहले विश्वयुद्ध पर Pat Barker की trilogy के उपन्यासों को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: *Regeneration* 1991, *The Eye in the Door* 1993, *The Ghost Road* 1995। Trilogy का नाम उसकी पहली किताब का नाम है और Booker आख़िरी किताब को मिला, इसलिए शुरू में B और अंत में A ही होगा।
+
+N: 5
+T: Zadie Smith, On Beauty
+Q: Zadie Smith का *On Beauty* (2005) किस पुराने अंग्रेज़ी उपन्यास के कथानक पर बना है?
+EXP: Forster के दो परिवार, Schlegels और Wilcoxes, यहाँ Belseys और Kippses बन जाते हैं, और वसीयत में मिला घर वसीयत में मिला चित्र बन जाता है। विकल्प d भी Forster का है, लेकिन उसकी कहानी Italy और England में दो पुरुषों के बीच एक युवती के चुनाव की है।
+
+N: 6
+T: Hilary Mantel
+Q: Hilary Mantel के बारे में कौन-से कथन सही हैं?
+A. उनकी Cromwell trilogy *The Mirror and the Light* पर ख़त्म होती है।
+B. उन्हें trilogy के तीनों खंडों के लिए Booker Prize मिला।
+C. Trilogy present tense में लिखी है और Cromwell के मन के पास रहती है।
+D. *A Place of Greater Safety* फ़्रांसीसी क्रांति के समय में रखा गया है।
+EXP: *Wolf Hall* और *Bring Up the Bodies* 2009 और 2012 में जीते, लेकिन *The Mirror and the Light* (2020) सिर्फ़ longlist तक पहुँचा, इसलिए B ग़लत है। विकल्प a को छोड़कर हर विकल्प में B है, यानी यही एक तथ्य काफ़ी है।
+
+N: 7
+T: Historiographic metafiction
+Q: Assertion (A): Graham Swift के *Waterland* और A. S. Byatt के *Possession* को अक्सर historiographic metafiction की तरह पढ़ा जाता है।
+Reason (R): दोनों उपन्यास अतीत की बात करते हैं और साथ ही पूछते हैं कि अतीत को कैसे और कहाँ तक जाना जा सकता है।
+a) A और R दोनों सही हैं, लेकिन R, A की सही व्याख्या नहीं है
+b) A सही है, लेकिन R ग़लत है
+c) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+d) A ग़लत है, लेकिन R सही है
+EXP: यह शब्द Linda Hutcheon का है और इसका मतलब है ऐसी कथा जो असली या गढ़े हुए इतिहास का इस्तेमाल करती है और साथ ही पूछती है कि इतिहास बनता कैसे है। R लगभग इस शब्द की परिभाषा ही है, इसलिए वह A को समझाता है। विकल्प a तभी सही होता जब R में कोई और सच्ची बात होती, जैसे कोई पुरस्कार।
+
+N: 8
+T: Irish उपन्यासकार और रचनाएँ
+Q: कौन-सी जोड़ी सही नहीं मिलाई गई है?
+EXP: *Amongst Women* (1990) John McGahern का उपन्यास है, जिसमें IRA का पुराना सैनिक Moran अपने परिवार पर राज करता है। Roddy Doyle की उन सालों की किताबें Barrytown Trilogy और *Paddy Clarke Ha Ha Ha* हैं। *The Master* Henry James पर Tóibín का उपन्यास है।
+
+N: 9
+T: Angela Carter, Nights at the Circus
+Q: Angela Carter के *Nights at the Circus* में पत्रकार Jack Walser शुरू में क्या पता लगाना चाहता है?
+a) Fevvers के पंख असली हैं या नहीं
+b) Circus के मालिक की हत्या किसने की
+c) जुड़वाँ Dora और Nora सच में बहनें हैं या नहीं
+d) Circus चोरी का पैसा कहाँ छिपाता है
+EXP: Walser पंखों वाली trapeze कलाकार Fevvers से बात करने जाता है ताकि उसे झूठा साबित कर सके, और फिर उसके पीछे चलने के लिए circus में भर्ती हो जाता है। Dora और Nora Chance Carter के आख़िरी उपन्यास *Wise Children* की जुड़वाँ बहनें हैं, इसलिए c उनके लिए फंदा है जो दोनों किताबें थोड़ी-थोड़ी जानते हैं।
+
+N: 10
+T: Booker विजेता, क्रम
+Q: Booker Prize के इन विजेताओं को जीतने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1984 (Brookner), 2004 (Hollinghurst), 2011 (Barnes), 2020 (Stuart) और 2024 (Harvey)। चारों विकल्प E पर ख़त्म होते हैं, इसलिए *Orbital* पर समय मत लगाइए; बस यह तय कीजिए कि C, A से पहले है, क्योंकि Hollinghurst Barnes से सात साल पहले जीते।
+
+N: 11
+T: Peter Ackroyd, Hawksmoor
+Q: Peter Ackroyd के *Hawksmoor* में Nicholas Hawksmoor नाम किसका है?
+a) अठारहवीं सदी के उस वास्तुकार का जो गिरजाघर बनाता है
+b) आज के उस जासूस का जो गिरजाघरों के पास हुई हत्याओं की जाँच करता है
+c) उस मुद्रक का जिसे बनाने वाले की डायरी मिलती है
+d) उस भूत का जो कहानी के दोनों हिस्से सुनाता है
+EXP: Ackroyd ने असली वास्तुकार का नाम अपने बीसवीं सदी के पुलिस अफ़सर को दे दिया और अठारहवीं सदी के बनाने वाले को Nicholas Dyer कहा। विकल्प a इतिहास में सही है लेकिन उपन्यास में ग़लत, और प्रश्न यही जाँचता है।
+
+N: 12
+T: प्रवासी Britain, उपन्यास और पात्र
+Q: उपन्यास को उसके पात्र से मिलाइए।
+[table]
+EXP: Irie *White Teeth* में Archie Jones की बेटी है, और Eilis Tóibín के उपन्यास की वह Irish लड़की है जो America जाती है। फंदा Karim नाम में है: *Brick Lane* में Nazneen के प्रेमी का नाम भी Karim है, लेकिन Karim Amir Kureishi के उपन्यास का narrator है।

@@ -1,0 +1,153 @@
+# id: pr-p2-05-01
+# title: Practice: What language is: Saussure and after
+# paper: 2
+# lesson: p2-05-01
+
+N: 1
+U: 5
+T: Hockett, design features
+Q: The sounds /k/, /æ/ and /t/ mean nothing alone, yet they can be joined to give *cat*, *act* and *tack*. Which design feature of language does this show?
+a) Displacement
+b) Discreteness
+c) Interchangeability
+d) Duality of patterning
+ANS: d
+EXP: Duality means two levels: meaningless sounds below, meaningful words above. Discreteness tempts, but it only says that each sound is a separate unit and says nothing about joining them into meaning. Displacement is about absent things.
+
+N: 2
+U: 5
+T: Jakobson, six functions
+Q: Match the factors of communication with the functions that Roman Jakobson gives them.
+| A. Addresser | I. Conative |
+| B. Addressee | II. Metalingual |
+| C. Contact | III. Emotive |
+| D. Code | IV. Phatic |
+a) A-I, B-III, C-IV, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-III, C-II, D-IV
+ANS: b
+EXP: The speaker's feelings give the emotive function and the push on the listener gives the conative, so A-III and B-I. Then contact is phatic and code is metalingual. Option a tempts because addresser and addressee look so alike; the addressee is the one who receives.
+
+N: 3
+U: 5
+T: Books on language, chronology
+Q: Arrange these works in the order of their publication.
+A. *Learning How to Mean* (M. A. K. Halliday)
+B. *Language* (Edward Sapir)
+C. "The Origin of Speech" (Charles Hockett)
+D. *Language* (Leonard Bloomfield)
+a) B, D, C, A
+b) D, B, C, A
+c) B, C, D, A
+d) D, B, A, C
+ANS: a
+EXP: Sapir 1921, Bloomfield 1933, Hockett 1960, Halliday 1975. The trap is the pair of books with the same title: Sapir's came twelve years before Bloomfield's, which removes b and d.
+
+N: 4
+U: 5
+T: Saussure, onomatopoeia
+Q: Consider the Assertion (A) and the Reason (R).
+Assertion (A): For Saussure, onomatopoeic words do not overturn the principle that the sign is arbitrary.
+Reason (R): Onomatopoeic words make up the largest class of words in every language.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: Saussure's answer is that such words are few, and that they differ from one language to the next, so they are partly conventional too. R says the reverse about their number. If R were true, A would be hard to defend, and that shows that the two do not belong together.
+
+N: 5
+U: 5
+T: Saussure, relations between signs
+Q: In "She drank cold water", the speaker could have put *hot*, *dirty* or *sweet* in the place of *cold*. By what name does Saussure himself call the relation between *cold* and these absent words?
+a) Syntagmatic
+b) Phatic
+c) Diachronic
+d) Associative
+ANS: d
+EXP: Saussure's own word is associative; "paradigmatic" is the later name for the same axis of choice. Syntagmatic is the tempting one, but it names the relation between words that are present in the line, such as *cold* and *water*.
+
+N: 6
+U: 5
+T: Halliday, metafunctions
+Q: Which of these is NOT one of the three metafunctions that Halliday finds in adult language?
+a) Ideational
+b) Heuristic
+c) Interpersonal
+d) Textual
+ANS: b
+EXP: Heuristic is one of the seven functions of child language ("tell me why") in *Learning How to Mean*. In adult language the seven shrink to three: ideational, interpersonal and textual.
+
+N: 7
+U: 5
+T: Peirce, types of sign
+Q: A bullet hole in a wall tells us that a shot was fired. In the scheme of C. S. Peirce, the hole is
+a) an index
+b) an icon
+c) a symbol
+d) a signified
+ANS: a
+EXP: The hole was made by the shot, so sign and object are physically linked, and that is an index. It does not resemble a shot, so it is no icon, and no convention is needed, so it is no symbol. "Signified" is Saussure's term, not Peirce's.
+
+N: 8
+U: 5
+T: Saussure, value
+Q: Which of these statements agree with Saussure?
+A. The value of a word depends on the other words of the system.
+B. A language is a list of names for things that exist before it.
+C. The signified is a concept and not the thing itself.
+D. A single speaker can change *langue* by an act of will.
+E. Signifier and signified are like the two sides of a sheet of paper.
+a) A, B and C only
+b) B, D and E only
+c) A, C and E only
+d) C, D and E only
+ANS: c
+EXP: B is the common idea of language that Saussure attacks, and D goes against the social nature of *langue*. Strike out every option with B or D and only c remains. C is a favourite trap: the signified is in the mind and is not the object in the world.
+
+N: 9
+U: 5
+T: Sapir-Whorf hypothesis
+Q: Read the two statements.
+Statement I: Linguistic determinism makes a stronger claim than linguistic relativity.
+Statement II: Sapir and Whorf first stated their hypothesis in a book that they wrote together.
+a) Both Statement I and Statement II are correct
+b) Statement I is correct but Statement II is incorrect
+c) Statement I is incorrect but Statement II is correct
+d) Both Statement I and Statement II are incorrect
+ANS: b
+EXP: Determinism says that language fixes thought, relativity only that it influences thought, so I is right. The joint name was given by others: teacher and student wrote separately and never published one joint statement.
+
+N: 10
+U: 5
+T: Saussure, making of the Course
+Q: The text of the *Course in General Linguistics* rests mainly on
+a) a manuscript that Saussure had finished before his death
+b) letters that Saussure wrote to Charles Bally
+c) lectures that Saussure gave in Paris and published himself
+d) notes that students took in his three courses at Geneva
+ANS: d
+EXP: Bally and Sechehaye worked from students' notebooks, because Saussure left very little in writing. Option c tempts since he did teach in Paris earlier, but the lectures of the book were given at Geneva between 1907 and 1911, and he did not publish them.
+
+N: 11
+U: 5
+T: Jakobson, aphasia
+Q: A patient cannot find the word *knife* and says *fork*, a thing that lies beside it on the table. How would Jakobson describe the case?
+a) Contiguity disorder; the patient falls back on metaphor
+b) Contiguity disorder; the patient falls back on metonymy
+c) Similarity disorder; the patient falls back on metonymy
+d) Similarity disorder; the patient falls back on metaphor
+ANS: c
+EXP: The patient cannot select the right word, and selection works by similarity, so that is the skill which is damaged. What is left is the link of nearness: fork lies next to knife, which is metonymy. Option d tempts because it has the right disorder, but metaphor is exactly what such a patient has lost.
+
+N: 12
+U: 5
+T: Thinkers and terms
+Q: Which of these pairings is NOT correct?
+a) Leonard Bloomfield: language games
+b) Louis Hjelmslev: expression and content
+c) Bronislaw Malinowski: phatic communion
+d) Émile Durkheim: social fact
+ANS: a
+EXP: Language games belong to Wittgenstein's *Philosophical Investigations*, where the meaning of a word is its use. Bloomfield goes with observable speech and with stimulus and response. The other three pairs are right, and the one on Durkheim surprises those who credit the phrase to Saussure.

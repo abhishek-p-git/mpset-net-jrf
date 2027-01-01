@@ -1,0 +1,159 @@
+# id: pr-p2-03-13
+# title: Practice: Indian novels in English since 1981
+# paper: 2
+# lesson: p2-03-13
+
+N: 1
+U: 3
+T: Rushdie, Midnight's Children
+Q: In *Midnight's Children*, who exchanges the two babies born at midnight, so that the rich family brings up the poor child?
+a) Padma
+b) Mary Pereira
+c) Parvati
+d) Amina Sinai
+ANS: b
+EXP: Mary Pereira, a nurse at the hospital, changes the name tags of Saleem and Shiva. Padma is the tempting choice because she is the woman we hear most, but she belongs to the present, where she listens to Saleem in the pickle factory. Amina is the mother who takes home the wrong child.
+
+N: 2
+U: 3
+T: Indian English novels, chronology
+Q: Arrange these novels in order of publication.
+A. *The Shadow Lines*
+B. *The Golden Gate*
+C. *The Great Indian Novel*
+D. *The Moor's Last Sigh*
+E. *A Suitable Boy*
+a) A, B, C, E, D
+b) B, C, A, D, E
+c) B, A, C, E, D
+d) B, A, E, C, D
+ANS: c
+EXP: The years are 1986, 1988, 1989, 1993 and 1995. Seth's novel in verse comes before his long prose novel, which removes nothing by itself, but *The Shadow Lines* belongs to 1988 and Tharoor's book to 1989, so a, b and d fail. Option b also puts Rushdie's book of 1995 before *A Suitable Boy*.
+
+N: 3
+U: 3
+T: Characters in recent Indian novels
+Q: Match the characters with the novels.
+| A. Gustad Noble | I. *Difficult Daughters* |
+| B. Virmati | II. *Sacred Games* |
+| C. Sartaj Singh | III. *The Thousand Faces of Night* |
+| D. Devi | IV. *Such a Long Journey* |
+a) A-IV, B-III, C-II, D-I
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Gustad is Mistry's Parsi bank clerk, which removes b, and Sartaj Singh is Vikram Chandra's Sikh policeman in Bombay, which removes c. Options a and d differ on the two daughters: Virmati, who loves a married professor in Amritsar, is Manju Kapur's, and Devi, back from America, is Githa Hariharan's.
+
+N: 4
+U: 3
+T: Roy, The God of Small Things
+Q: Which of these statements about *The God of Small Things* are correct?
+A. Its main setting is Ayemenem in Kerala.
+B. Velutha is a carpenter from an untouchable caste.
+C. The events are told in strict order of time.
+D. Sophie Mol is the daughter of Chacko.
+a) A, B and D only
+b) A, B and C only
+c) B, C and D only
+d) A, C and D only
+ANS: a
+EXP: The novel moves between 1969 and 1993 and lets the reader know of the deaths at the start, so C is false, and every option with C goes. Sophie Mol is the English cousin, the child of Ammu's brother Chacko and Margaret.
+
+N: 5
+U: 3
+T: Seth, The Golden Gate
+Q: From which earlier work did Vikram Seth take the stanza of *The Golden Gate*?
+a) Byron's *Don Juan*
+b) Pushkin's *Eugene Onegin*
+c) Spenser's *The Faerie Queene*
+d) Chaucer's *Troilus and Criseyde*
+ANS: b
+EXP: Seth uses the fourteen-line stanza that Pushkin made for his novel in verse. *Don Juan* is tempting because it too is a long, witty story in verse, but Byron's stanza is ottava rima, which has eight lines.
+
+N: 6
+U: 3
+T: Novels of the Emergency
+Q: Which of these books is NOT set during the Emergency of 1975-77?
+a) Rohinton Mistry's *A Fine Balance*
+b) Nayantara Sahgal's *Rich Like Us*
+c) Vishwajyoti Ghosh's *Delhi Calm*
+d) Rohinton Mistry's *Such a Long Journey*
+ANS: d
+EXP: *Such a Long Journey* belongs to 1971, the year of the war over Bangladesh. The author's name misleads, because Mistry's other big novel, *A Fine Balance*, is a well-known novel of the Emergency. *Delhi Calm* (2010) is a graphic novel on the same period.
+
+N: 7
+U: 3
+T: Translators of Indian fiction
+Q: Match the English translators with the works.
+| A. Daisy Rockwell | I. *Raag Darbari* |
+| B. Deepa Bhasthi | II. *Tomb of Sand* |
+| C. Gillian Wright | III. *Samskara* |
+| D. A. K. Ramanujan | IV. *Heart Lamp* |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-IV, C-I, D-III
+d) A-II, B-IV, C-III, D-I
+ANS: c
+EXP: Rockwell and Bhasthi shared the International Booker with their authors in 2022 and 2025, which fixes A-II and B-IV. Ramanujan translated from Kannada and Tamil, so the Kannada *Samskara* is his, and the Hindi satire *Raag Darbari* goes to Wright.
+
+N: 8
+U: 3
+T: Midnight's Children, unreliable narrator
+Q: Read the assertion and the reason.
+Assertion (A): Saleem Sinai in *Midnight's Children* is an unreliable narrator.
+Reason (R): He puts Gandhi's death on a wrong date and, when he notices it, lets the mistake stand.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: A narrator is unreliable when the book itself gives us reason to doubt the account. The wrong date, admitted and then kept, is just such a reason, so R does explain A. Option b would be right only if the error had nothing to do with our trust in the teller.
+
+N: 9
+U: 3
+T: Ghosh, The Shadow Lines
+Q: In Amitav Ghosh's *The Shadow Lines*, in which city is Tridib killed by a mob in 1964?
+a) Calcutta
+b) London
+c) Dhaka
+d) Srinagar
+ANS: c
+EXP: The grandmother has gone back to Dhaka to bring away her old uncle, and Tridib dies when the car is attacked. Srinagar is tempting because the riots began with the theft of a relic there, and Calcutta because the narrator lives through a riot there on the same days.
+
+N: 10
+U: 3
+T: Adiga, The White Tiger
+Q: What does Balram mean by the "Rooster Coop" in *The White Tiger*?
+a) The servitude in which the poor keep one another and do not rebel
+b) The call centres of Bangalore where young people work by night
+c) The parliament in Delhi, where politicians fight for bribes
+d) The crowded school of his village, from which he was taken away
+ANS: a
+EXP: In the market the birds see others being cut and stay where they are; so servants, he says, guard their own cage. Option b is tempting because Balram does grow rich in Bangalore, by running cars for the call centres, but this is not the image.
+
+N: 11
+U: 3
+T: Lahiri, works
+Q: Which of these statements about Jhumpa Lahiri are correct?
+A. *Interpreter of Maladies* won the Pulitzer Prize.
+B. *The Lowland* deals with the Naxalite movement through two brothers.
+C. *Whereabouts* was first written in Italian.
+D. *Translating Myself and Others* is a novel about an interpreter.
+a) A, B and D only
+b) A, B and C only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: *Translating Myself and Others* (2022) is a book of essays on translation, so D is false and only b is free of it. The trap is to mix it up with the title story of *Interpreter of Maladies*, which does have an interpreter in it.
+
+N: 12
+U: 3
+T: Indian novelists, prizes
+Q: Which of these Indian novels won the Booker Prize itself?
+a) *A Fine Balance*
+b) *Sea of Poppies*
+c) *Tomb of Sand*
+d) *The Inheritance of Loss*
+ANS: d
+EXP: Kiran Desai won it in 2006. *A Fine Balance* and *Sea of Poppies* were only shortlisted, and *Tomb of Sand* won a different prize, the International Booker, which goes to a book in translation and is shared by author and translator.

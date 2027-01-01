@@ -1,0 +1,166 @@
+# id: pr-p2-01-02
+# title: Practice: Medieval and early Tudor drama
+# paper: 2
+# lesson: p2-01-02
+
+N: 1
+U: 1
+T: Early drama, chronology
+Q: Arrange these in chronological order.
+A. *Gorboduc*
+B. *The Castle of Perseverance*
+C. The *Quem quaeritis* trope
+D. *Supposes*
+E. *Ralph Roister Doister*
+Choose the correct option.
+a) C, E, B, A, D
+b) C, B, E, A, D
+c) B, C, E, D, A
+d) C, B, A, E, D
+ANS: b
+EXP: The trope is of the 10th century and *The Castle of Perseverance* of the early 15th. Then come Udall's comedy (about 1552), *Gorboduc* (1561) and Gascoigne's *Supposes* (1566). Option d is the tempting one, because *Gorboduc* is the more famous "first", but the first comedy is older than the first tragedy.
+
+N: 2
+U: 1
+T: Characters in early plays
+Q: Match the characters in List I with the plays in List II.
+|! List I | List II |
+| A. Titivillus | I. *Gammer Gurton's Needle* |
+| B. Mak | II. *Gorboduc* |
+| C. Diccon | III. *Mankind* |
+| D. Videna | IV. *The Second Shepherds' Play* |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Mak is the sheep stealer, so B goes with IV, and only c and d are left. Videna is the queen who kills her son Porrex, so D goes with II. Titivillus is the devil of the morality *Mankind*, and Diccon is the beggar who stirs up the quarrel over the needle.
+
+N: 3
+U: 1
+T: N-Town plays
+Q: In the name "N-Town plays", the letter N most probably stands for
+a) the name of whatever town the plays were to be acted in
+b) Norwich, where the manuscript was written
+c) Nativity, the chief subject of the cycle
+d) Northampton, where the plays were last performed
+ANS: a
+EXP: The opening announcement of the plays says that they will begin "in N-Town", and N (Latin *nomen*, name) was to be replaced by the name of the place. Norwich is tempting because the plays do come from the east of England, but the letter is a blank and not an initial.
+
+N: 4
+U: 1
+T: End of the mystery cycles
+Q: Read the two statements.
+Assertion (A): The great mystery cycles stopped being performed in the second half of the sixteenth century.
+Reason (R): After the Reformation, Bible plays that carried Catholic teaching were no longer welcome to the authorities.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: a
+EXP: York, Chester and Coventry gave their last performances in the 1560s and 1570s, under Elizabeth, and pressure from the reformed Church is the main cause. Put "because" between the sentences: here the centuries agree and the link holds, unlike a reason taken from another age.
+
+N: 5
+U: 1
+T: Gorboduc
+Q: Which of these statements about *Gorboduc* are correct?
+A. It is also known as *Ferrex and Porrex*.
+B. Each act is introduced by a dumb show.
+C. It is written in rhymed couplets.
+D. The king divides his realm between his two sons.
+E. The two sons agree to rule together in the end.
+Choose the correct option.
+a) A, C and D only
+b) B, D and E only
+c) A, B and D only
+d) A, B and E only
+ANS: c
+EXP: C is wrong, because the play is famous as the first English play in blank verse, and E is wrong, because Porrex kills Ferrex and is killed by his mother. Strike every option with C or E and only c is left.
+
+N: 6
+U: 1
+T: First secular play
+Q: Which play is usually named as the earliest known secular play in English?
+a) *Everyman*
+b) *Ralph Roister Doister*
+c) *The Four P's*
+d) *Fulgens and Lucrece*
+ANS: d
+EXP: Henry Medwall's interlude of about 1497 has no Bible story and no allegory: a Roman lady chooses between two suitors. *Ralph Roister Doister* is the trap, since it is the first *regular comedy*, which is a later and different "first".
+
+N: 7
+U: 1
+T: Sidney on Gorboduc
+Q: Who praised *Gorboduc* for "climbing to the height of Seneca his style" but blamed it for not keeping the unities of time and place?
+a) Ben Jonson
+b) Sir Philip Sidney
+c) Roger Ascham
+d) George Puttenham
+ANS: b
+EXP: The judgement is in Sidney's *An Apology for Poetry* (printed 1595), in the pages on the English stage of his day. Jonson also cared for the unities and is the tempting choice, but his own comments on drama are in *Timber* and his prologues.
+
+N: 8
+U: 1
+T: Early plays and their characters
+Q: Which pair is NOT correctly matched?
+a) Dame Custance: *Ralph Roister Doister*
+b) Hodge: *Gammer Gurton's Needle*
+c) Matthew Merrygreek: *Fulgens and Lucrece*
+d) Gill: *The Second Shepherds' Play*
+ANS: c
+EXP: Merrygreek is the parasite who flatters and mocks Ralph in Udall's comedy. His name points to the Greek and Roman comedy from which the type comes. Gill is the wife of Mak, who pretends that the stolen sheep is her baby.
+
+N: 9
+U: 1
+T: Everyman, plot
+Q: In *Everyman*, who leads the hero to Confession, so that Good Deeds becomes strong enough to walk?
+a) Discretion
+b) Knowledge
+c) Fellowship
+d) Five Wits
+ANS: b
+EXP: Knowledge is the sister of Good Deeds, and here the word means the knowledge of one's own sins. Discretion and Five Wits join only after the penance has been done, and Fellowship has left long before.
+
+N: 10
+U: 1
+T: Everyman, order of companions
+Q: Arrange these figures in the order in which Everyman first turns to them for company.
+A. Goods
+B. Good Deeds
+C. Fellowship
+D. Beauty
+E. Kindred
+Choose the correct option.
+a) E, C, A, D, B
+b) C, A, E, B, D
+c) A, C, E, B, D
+d) C, E, A, B, D
+ANS: d
+EXP: He asks friends first, then family, then money, and only then his neglected Good Deeds. Beauty comes with Strength, Discretion and Five Wits near the end. The order goes from what is outside him to what is his own, and that is the way to remember it.
+
+N: 11
+U: 1
+T: Early Tudor playwrights
+Q: Match the writers in List I with the plays in List II.
+|! List I | List II |
+| A. John Skelton | I. *King Johan* |
+| B. Sir David Lyndsay | II. *Damon and Pythias* |
+| C. John Bale | III. *Magnificence* |
+| D. Richard Edwards | IV. *A Satire of the Three Estates* |
+a) A-III, B-IV, C-I, D-II
+b) A-IV, B-III, C-I, D-II
+c) A-III, B-IV, C-II, D-I
+d) A-I, B-IV, C-III, D-II
+ANS: a
+EXP: The "three estates" are the clergy, the lords and the burgesses of Scotland, so B is Lyndsay, which removes b. Skelton's play on a ruined prince is *Magnificence*, which removes d. Bale, a Protestant, used King John as a hero against the Pope, and Edwards wrote the play of the two friends.
+
+N: 12
+U: 1
+T: Gascoigne, Supposes
+Q: Which early play gave Shakespeare the story of Bianca and her disguised suitors in *The Taming of the Shrew*?
+a) *Jocasta*
+b) *Damon and Pythias*
+c) *Supposes*
+d) *Gammer Gurton's Needle*
+ANS: c
+EXP: Gascoigne's *Supposes* (1566), the first English prose comedy, is taken from Ariosto and turns on people who take one another's places. *Jocasta* is the trap, since it was also translated by Gascoigne for Gray's Inn in the same year, but it is a tragedy on the Theban story.

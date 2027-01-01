@@ -1,0 +1,154 @@
+# id: pr-p2-05-02
+# title: Practice: Phonetics and phonology
+# paper: 2
+# lesson: p2-05-02
+
+N: 1
+U: 5
+T: Three-term label
+Q: Which three-term label describes the first sound of *chair*?
+a) Voiceless, alveolar, plosive
+b) Voiceless, palato-alveolar, affricate
+c) Voiced, palato-alveolar, affricate
+d) Voiceless, palato-alveolar, fricative
+ANS: b
+EXP: /tʃ/ has full closure and a slow release, so it is an affricate, and the throat does not hum. Option c is its voiced partner /dʒ/, as in *jar*. Option d is /ʃ/, as in *share*, which has no closure at all.
+
+N: 2
+U: 5
+T: Minimal pair
+Q: Which of these is a minimal pair in RP?
+a) *thin*, *then*
+b) *write*, *right*
+c) *cough*, *cuff*
+d) *stone*, *tone*
+ANS: c
+EXP: A minimal pair differs in exactly one sound in the same place: /kɒf/ and /kʌf/. *Thin* and *then* tempt, but they differ in two sounds, the consonant (/θ/, /ð/) and the vowel. *Write* and *right* do not differ at all, and *stone* has one sound more than *tone*.
+
+N: 3
+U: 5
+T: Phonemes, counting
+Q: How many phonemes are there in the word *thought*?
+a) Three
+b) Four
+c) Five
+d) Seven
+ANS: a
+EXP: The word is /θɔːt/: one consonant, one long vowel, one consonant. Seven is the number of letters. Count what you hear: *th* is one sound, *ough* is one vowel.
+
+N: 4
+U: 5
+T: Sound changes
+Q: Match the processes with the examples.
+| A. Assimilation | I. *film* said as /ˈfɪləm/ |
+| B. Elision | II. *last week* said as /lɑːs wiːk/ |
+| C. Metathesis | III. *wasp* beside the older form *wæps* |
+| D. Epenthesis | IV. *good morning* said as /gʊb ˈmɔːnɪŋ/ |
+a) A-IV, B-III, C-II, D-I
+b) A-II, B-IV, C-III, D-I
+c) A-IV, B-II, C-I, D-III
+d) A-IV, B-II, C-III, D-I
+ANS: d
+EXP: In *good morning* /d/ becomes /b/ to be like the following /m/; in *last week* the /t/ is dropped; *sp* and *ps* change places; and *film* gets an extra vowel. Start with the extra vowel, D-I, which removes c, and then with the lost /t/, B-II.
+
+N: 5
+U: 5
+T: Allophones
+Q: Consider the Assertion (A) and the Reason (R).
+Assertion (A): In English the aspirated *p* of *pin* and the plain *p* of *spin* are allophones of one phoneme.
+Reason (R): In English the exchange of the one for the other never turns a word into a different word.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Sounds are separate phonemes only if the exchange can make a new word, so R is the very test that proves A. Option b tempts, but R is not just another fact. In Hindi the same exchange does give a new word (*pal*, *phal*), and there the two sounds are two phonemes.
+
+N: 6
+U: 5
+T: Syllables, order
+Q: Arrange these words by number of syllables, from fewest to most, as they are said in RP.
+A. Photographer
+B. Knives
+C. University
+D. Business
+E. Beautiful
+a) B, E, D, A, C
+b) B, D, E, A, C
+c) D, B, E, C, A
+d) B, D, A, E, C
+ANS: b
+EXP: *Knives* 1, *business* 2 (/ˈbɪznəs/), *beau-ti-ful* 3, *pho-tog-ra-pher* 4, *u-ni-ver-si-ty* 5. The trap is *business*, which looks like three syllables on paper, and that leads to doubt between a and b.
+
+N: 7
+U: 5
+T: Syllable structure
+Q: How is the word *squares* divided into onset, nucleus and coda?
+a) Onset /s/, nucleus /kweə/, coda /z/
+b) Onset /skw/, nucleus /e/, coda /əz/
+c) Onset /skw/, nucleus /eə/, coda /z/
+d) Onset /sk/, nucleus /weə/, coda /z/
+ANS: c
+EXP: The nucleus is the vowel alone, and here it is the diphthong /eə/, which counts as one vowel. Everything before it is onset: /s/ + /k/ + /w/. Option d tempts since /w/ is vowel-like, but in English it is a consonant.
+
+N: 8
+U: 5
+T: Vowels of RP
+Q: Which of these statements about the vowels of RP are correct?
+A. The vowel /ə/ does not occur in stressed syllables.
+B. Both /iː/ and /uː/ are close vowels.
+C. There are twelve diphthongs.
+D. The diphthong /ɔɪ/ glides towards /ɪ/.
+E. Cardinal vowels are the vowels that RP speakers use most.
+a) A, B and C only
+b) A, B and D only
+c) B, C and E only
+d) C, D and E only
+ANS: b
+EXP: There are twelve pure vowels but only eight diphthongs, so C is false and a, c and d all fall with it. Cardinal vowels are fixed reference points that belong to no language, so E is false as well.
+
+N: 9
+U: 5
+T: Voicing in words
+Q: Which word begins with a voiced consonant and ends with a voiceless one?
+a) *cheese*
+b) *thick*
+c) *judge*
+d) *lamps*
+ANS: d
+EXP: /l/ is voiced, and the *-s* after the voiceless /p/ is /s/. *Cheese* is the reverse, /tʃ/ voiceless and /z/ voiced, and it tempts because the final letter is *s*. In *thick* both ends are voiceless, in *judge* both are voiced.
+
+N: 10
+U: 5
+T: Word stress
+Q: In which word does the main stress fall on the second syllable?
+a) *photography*
+b) *economic*
+c) *refugee*
+d) *photograph*
+ANS: a
+EXP: pho-TOG-ra-phy. Words in *-ic* are stressed just before the ending (eco-NOM-ic, third syllable) and *-ee* takes the stress itself (refu-GEE, third). *Photograph* is the tempting relative, but it is stressed on the first.
+
+N: 11
+U: 5
+T: Diphthongs
+Q: Which of these words contains a centring diphthong in RP?
+a) *voice*
+b) *coat*
+c) *beard*
+d) *lied*
+ANS: c
+EXP: *Beard* is /bɪəd/, and its glide ends in the central vowel /ə/. *Voice* /ɔɪ/ and *lied* /aɪ/ move towards /ɪ/, and *coat* /əʊ/ moves towards /ʊ/. *Coat* tempts because its glide *starts* at /ə/, but the name depends on the end point.
+
+N: 12
+U: 5
+T: IPA and its signs
+Q: Read the two statements.
+Statement I: The International Phonetic Alphabet was published before the association that is responsible for it was founded.
+Statement II: In transcription, square brackets are used for phonemes and slanting lines for the exact sounds.
+a) Both Statement I and Statement II are correct
+b) Statement I is correct but Statement II is incorrect
+c) Statement I is incorrect but Statement II is correct
+d) Both Statement I and Statement II are incorrect
+ANS: d
+EXP: The association began in 1886 and its alphabet came out in 1888, so I reverses the order. II reverses the signs: phonemes stand between slanting lines, /p/, and exact sounds in square brackets, [pʰ]. Both are true statements turned round.

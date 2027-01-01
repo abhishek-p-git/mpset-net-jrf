@@ -1,0 +1,159 @@
+# id: pr-p2-03-01
+# title: Practice: Before the novel, and its rise
+# paper: 2
+# lesson: p2-03-01
+
+N: 1
+U: 3
+T: Defoe, A Journal of the Plague Year
+Q: Who tells the story in Defoe's *A Journal of the Plague Year*?
+a) A doctor who signs himself Dr Heath
+b) A saddler who signs himself H. F.
+c) A soldier who has come back from the civil wars
+d) A clergyman who stays with his parish
+ANS: b
+EXP: The narrator is a London saddler, known only by the initials H. F., who decides to stay in the city in 1665. Defoe himself was a small child in that year, so the "journal" is invented. The soldier in option c belongs to *Memoirs of a Cavalier*, Defoe's other imitation of history.
+
+N: 2
+U: 3
+T: Eighteenth-century novels, characters
+Q: Match the characters with the works.
+| A. Imlac | I. *Clarissa* |
+| B. Parson Adams | II. *Humphry Clinker* |
+| C. Lovelace | III. *Rasselas* |
+| D. Matthew Bramble | IV. *Joseph Andrews* |
+a) A-III, B-I, C-IV, D-II
+b) A-II, B-IV, C-I, D-III
+c) A-IV, B-III, C-II, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Imlac is the poet who guides Johnson's prince, which leaves a and d. Parson Adams walks the roads of *Joseph Andrews* with Joseph and Fanny, so d is right. Lovelace is the rake of *Clarissa*, and Bramble is the gouty squire of Smollett's last novel.
+
+N: 3
+U: 3
+T: Eighteenth-century novels, order
+Q: Arrange these works in order of publication.
+A. *Rasselas*
+B. *Joseph Andrews*
+C. *Humphry Clinker*
+D. *Clarissa*
+E. *The Vicar of Wakefield*
+a) B, D, A, E, C
+b) D, B, A, C, E
+c) B, D, E, A, C
+d) D, A, B, E, C
+ANS: a
+EXP: The dates are 1742, 1747-48, 1759, 1766 and 1771. *Joseph Andrews* answers *Pamela* (1740) and not *Clarissa*, so it comes first, which removes b and d. Johnson's tale is of 1759 and Goldsmith's of 1766, so c fails.
+
+N: 4
+U: 3
+T: Bunyan, The Pilgrim's Progress
+Q: Which statements about *The Pilgrim's Progress* are correct?
+A. Part I is presented as a dream.
+B. Hopeful is put to death at Vanity Fair.
+C. Christian's burden falls from him at the Cross.
+D. Christiana makes her journey alone in Part II.
+a) A and B only
+b) B and D only
+c) A and C only
+d) A, C and D only
+ANS: c
+EXP: The narrator sleeps in a "den" and dreams the journey, and the burden rolls away at the Cross, early in the road. It is Faithful who dies at Vanity Fair; Hopeful takes his place. Christiana travels with her sons, Mercy and Great-heart, so D is false and option d falls.
+
+N: 5
+U: 3
+T: Smollett, Humphry Clinker
+Q: Read the assertion and the reason.
+Assertion (A): *Humphry Clinker* belongs to the epistolary tradition.
+Reason (R): The whole journey is described in the letters of a single writer, Humphry Clinker himself.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: Smollett's novel of 1771 is made of letters, so A is true. But five people write them, chiefly Matthew Bramble and his nephew Jery Melford, and the pleasure lies in the different accounts of the same place. Clinker, the poor servant of the title, writes none of them.
+
+N: 6
+U: 3
+T: Watt, formal realism
+Q: In *The Rise of the Novel*, what does Ian Watt mean by "formal realism"?
+a) A strict division of the story into acts and scenes
+b) The use of polite, formal language by all the characters
+c) The belief that fiction must teach good conduct
+d) A way of telling that gives the exact persons, times and places of an honest report
+ANS: d
+EXP: For Watt the new thing in Defoe and Richardson is the manner of presentation: particular names, dates, places and objects, in plain prose. "Formal" here refers to form, not to good manners, which is the trap in option b. The moral aim of option c is older than the novel.
+
+N: 7
+U: 3
+T: Epistolary novel
+Q: Which of these novels is NOT told in letters?
+a) *Amelia*
+b) *Evelina*
+c) *Clarissa*
+d) *Humphry Clinker*
+ANS: a
+EXP: Fielding never gave up his own narrator, and *Amelia* (1751) is told in the third person like *Tom Jones*. Richardson's *Clarissa* (1747-48), Smollett's *Humphry Clinker* (1771) and Burney's *Evelina* (1778) are all novels in letters.
+
+N: 8
+U: 3
+T: Sterne, A Sentimental Journey
+Q: In *A Sentimental Journey*, Sterne laughs at a bad-tempered traveller whom he calls Smelfungus. Which writer does he mean?
+a) Samuel Johnson
+b) Tobias Smollett
+c) Henry Fielding
+d) Daniel Defoe
+ANS: b
+EXP: Smollett had published his complaining *Travels through France and Italy* in 1766, two years before Sterne's book, and the sound of the name points to him. Johnson is tempting because of his travels in the Hebrides, but he made that journey in 1773, after Sterne's death.
+
+N: 9
+U: 3
+T: Prose tales and the plays made from them
+Q: Match the prose work with the play that borrowed from it.
+| A. Greene's *Pandosto* | I. *The Shoemaker's Holiday* |
+| B. Lodge's *Rosalynde* | II. *King Lear* |
+| C. Deloney's *The Gentle Craft* | III. *The Winter's Tale* |
+| D. Sidney's *Arcadia* | IV. *As You Like It* |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-II, C-IV, D-I
+d) A-II, B-IV, C-I, D-III
+ANS: b
+EXP: *Rosalynde* keeps its heroine's name in *As You Like It*, and Deloney wrote of shoemakers, which gives Dekker's play. The blind king of Paphlagonia in *Arcadia* became Gloucester in *King Lear*. *Pandosto*, a tale of jealousy, became *The Winter's Tale*; option a swaps the two romances.
+
+N: 10
+U: 3
+T: Romance and novel, Clara Reeve
+Q: "The Novel is a picture of real life and manners, and of the times in which it is written." From which work does this definition come?
+a) Fielding's preface to *Joseph Andrews*
+b) Congreve's preface to *Incognita*
+c) Johnson's *Rambler* essay on fiction
+d) Clara Reeve's *The Progress of Romance*
+ANS: d
+EXP: Reeve wrote it in 1785, in a book that compares the two kinds of story; the romance, she adds, "describes what never happened nor is likely to happen". Congreve drew a similar line in 1692, which makes b tempting, but he speaks of novels as being "of a more familiar nature".
+
+N: 11
+U: 3
+T: Bunyan, Doubting Castle
+Q: With what do Christian and Hopeful get out of Doubting Castle?
+a) A key called Promise
+b) A sword given by Great-heart
+c) A lamp given by the Interpreter
+d) A roll given by Evangelist
+ANS: a
+EXP: After days of beating by Giant Despair, Christian remembers that he has in his bosom a key called Promise, and it opens every lock. The allegory is plain: despair is cured by trust in God's promises. Great-heart appears only in Part II, so b cannot be right.
+
+N: 12
+U: 3
+T: Fielding, career
+Q: Which statements about Henry Fielding are correct?
+A. He wrote plays before he turned to novels.
+B. *Shamela* was his reply to *Clarissa*.
+C. *Tom Jones* is divided into eighteen books.
+D. *Amelia* was his last novel.
+a) A and B only
+b) B, C and D only
+c) A, C and D only
+d) A, B, C and D
+ANS: c
+EXP: The Licensing Act of 1737 ended his work for the stage, *Tom Jones* (1749) has eighteen books with an essay before each, and *Amelia* (1751) closed his career as a novelist. *Shamela* came out in 1741 and mocks *Pamela*; *Clarissa* was still six years away.

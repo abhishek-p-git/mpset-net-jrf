@@ -133,6 +133,9 @@ def build(page, asset, js, units, V, ticks_prog=True):
     own = {m['lesson']: (m, qs) for m, qs in prac}
     have = [l for l in L if (D / 'learn' / f"{l['id']}.md").exists()]
     hv = {l['id'] for l in have}
+    for l in have:
+        hf = D / 'learn' / f"{l['id']}.hi.md"
+        l['hi'] = notes_md.split_front(hf.read_text(encoding='utf-8'))[0].get('title', '') if hf.exists() else ''
     idx, info = [], {}
     for i, l in enumerate(have):
         lid = l['id']
@@ -145,7 +148,7 @@ def build(page, asset, js, units, V, ticks_prog=True):
         for t, md in notes_md.sections(text):
             pos = [s for s, _ in notes_md.sections(text)].index(t)
             plain = re.sub(r'\s+', ' ', re.sub(r'[#*`|>\-]{1,}|```\w*', ' ', md)).strip()
-            idx.append({'u': f'learn/{lid}.html#s{pos}', 'h': t or meta['title'], 'p': meta['title'], 'x': plain[:700]})
+            idx.append({'u': f'learn/{lid}.html#s{pos}', 'h': t or meta['title'], 'p': 'Lesson: ' + meta['title'], 'x': plain[:700]})
         e1, s1 = solve_html(text, by, False)
         h1, s2 = solve_html(ht, by, True) if ht else ('', [])
         toc, art = notes_md.render_pair(e1, h1)
@@ -196,7 +199,6 @@ def build(page, asset, js, units, V, ticks_prog=True):
         done = f"<label class='tick'><input type='checkbox' data-k='learn:{lid}'><span>{two('I have read this lesson', 'मैंने यह पाठ पढ़ लिया', 'span')}</span></label>"
         page(f'learn/{lid}.html', meta['title'], f'''<!--nt--><main class="page">{crumb}<h1>{two(E(meta['title']), E(hm.get('title', '')), 'span')}</h1><p class="lede">{two(E(meta.get('desc', '')), E(hm.get('desc', '')), 'span')}</p><div class="lmeta">{chips}</div>
 <div class="notes-wrap"><nav class="toc"><b>{two('In this lesson', 'इस पाठ में', 'span')}</b>{toc}</nav><article class="note">{art}{extra}{done}<div class="row" style="margin-top:20px">{nav}</div></article></div></main><!--/nt-->''', 'learn', 1, desc=meta.get('desc', ''))
-        l['hi'] = hm.get('title', '')
         l['desc'] = meta.get('desc', '')
     asset('bank-pr.js', '(window.BANK=window.BANK||{}).pr=' + js([slim(m, q, units) for m, qs in prac for q in qs]) + ';')
     return have, idx, info, per

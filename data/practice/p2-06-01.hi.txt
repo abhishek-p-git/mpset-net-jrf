@@ -1,0 +1,98 @@
+N: 1
+T: Fort William College
+Q: 1800 में कलकत्ता में बने Fort William College का मुख्य मक़सद क्या था?
+a) बंगाली ज़मींदारों के बेटों को अंग्रेज़ी साहित्य पढ़ाना
+b) Serampore mission के लिए भारतीय पादरी तैयार करना
+c) कंपनी के नौजवान अंग्रेज़ अधिकारियों को भारतीय भाषाएँ पढ़ाना
+d) भारतीय छात्रों के लिए संस्कृत और अरबी की किताबें छापना
+EXP: Wellesley ने यह कॉलेज इसलिए खोला कि कंपनी के नए अधिकारी उन लोगों की भाषाएँ सीख सकें जिन पर उन्हें राज करना था। विकल्प a उस तरह का काम है जो Hindu College ने 1817 में शुरू किया। Carey Fort William College में पढ़ाते थे, इसलिए b लुभाता है, पर Serampore का mission अलग संस्था थी।
+
+N: 2
+T: संस्थापक और संस्थाएँ
+Q: संस्थापकों का उनकी संस्थाओं से मिलान कीजिए।
+[table]
+EXP: Hastings ने 1781 में Madrasa, Jones ने 1784 में Asiatic Society, Duncan ने 1791 में बनारस का कॉलेज और Wellesley ने 1800 में Fort William College बनाया। विकल्प b इसलिए लुभाता है कि Hastings ने Asiatic Society की मदद की थी, पर उसके संस्थापक और पहले अध्यक्ष Jones थे।
+
+N: 3
+T: घटनाओं का क्रम, 1792 से 1824
+Q: इन घटनाओं को समय के क्रम में लगाइए।
+A. कलकत्ता में Hindu College खुलता है
+B. Charles Grant अपनी *Observations* लिखते हैं
+C. General Committee of Public Instruction बनती है
+D. Charter Act साल के एक लाख रुपये अलग रखवाता है
+E. Fort William College की स्थापना होती है
+EXP: 1792, 1800, 1813, 1817, 1823। लोग Fort William College को ही ग़लत जगह रखते हैं: यह Wellesley के समय का है, Charter Act से पहले का, इससे a हटता है। Hindu College उस Act के बाद आया, इससे d हटता है।
+
+N: 4
+T: Serampore Trio
+Q: इनमें से कौन "Serampore Trio" में नहीं था?
+EXP: Carey, Marshman और Ward ने 1800 से डेनिश बस्ती Serampore में साथ काम किया। Duff एक स्कॉटिश मिशनरी थे, जो 1830 में कलकत्ता पहुँचे और Trio से अलग, अंग्रेज़ी में पढ़ाते थे। मिशनरी शिक्षक के रूप में उनकी प्रसिद्धि ही सवाल को कठिन बनाती है।
+
+N: 5
+T: 1813 का Charter Act
+Q: 1813 के Charter Act के बारे में कौन से कथन सही हैं?
+A. इसने विद्या के लिए साल में कम से कम एक लाख रुपये अलग रखवाए।
+B. इसने मिशनरियों को कंपनी के इलाक़े में काम करने दिया।
+C. इसने अंग्रेज़ी को शिक्षा का माध्यम बताया।
+D. इसने Governor-General की council में एक law member जोड़ा।
+EXP: शिक्षा से जुड़ी Act की दो बातें A और B हैं। भाषा पर वह चुप था, और इसी चुप्पी से Orientalist और Anglicist का झगड़ा हुआ, इसलिए C ग़लत है। Law member 1833 के Charter Act से आया, जिसने Macaulay को भारत पहुँचाया।
+
+N: 6
+T: Macaulay, दुभाषियों का वर्ग
+Q: Assertion और Reason पढ़िए।
+Assertion A: Macaulay ने शासकों और जनता के बीच दुभाषियों का एक वर्ग बनाने का प्रस्ताव रखा।
+Reason R: उनका मानना था कि सरकार के सीमित साधनों से पूरी जनता को पढ़ाना असंभव है।
+a) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+b) A सही है, पर R ग़लत है
+c) A और R दोनों सही हैं और R, A की सही व्याख्या है
+d) A ग़लत है, पर R सही है
+EXP: Minute कहता है कि सीमित साधनों से सारे लोगों को पढ़ाना नामुमकिन है, इसलिए सरकार को पहले एक वर्ग बनाना होगा। R में ठीक वही कारण है जो Macaulay देते हैं। विकल्प a तब बैठता जब R कोई दूसरा तथ्य होता, जैसे oriental किताबों का न बिकना।
+
+N: 7
+T: Grant, एक उद्धरण
+Q: "The true cure of darkness is the introduction of light." भारत में अंग्रेज़ी शिक्षा माँगते हुए ये शब्द किसने लिखे?
+EXP: अंधेरे और रोशनी की यह भाषा एक evangelical की है, और पंक्ति Grant की 1792 की *Observations* से है। Roy भी 1823 की चिट्ठी में देश को अंधेरे में रखने की बात करते हैं, इसलिए c लुभाता है, पर उनका इलाज विज्ञान है, धार्मिक रोशनी नहीं।
+
+N: 8
+T: Macaulay के तर्क
+Q: 2 फ़रवरी 1835 के Minute में Macaulay इनमें से कौन सा तर्क नहीं देते?
+a) 1813 के Act के शब्द "literature" में England का साहित्य भी आ सकता है।
+b) अंग्रेज़ी भारत के लिए वही कर सकती है जो Renaissance में ग्रीक और लैटिन ने यूरोप के लिए किया।
+c) अरबी और संस्कृत के छात्रों को पैसे देने पड़ते हैं, जबकि अंग्रेज़ी के छात्र ख़ुद पैसे देते हैं।
+d) सरकार को भारतीयों को ईसाई बनाने के लिए अंग्रेज़ी पढ़ानी चाहिए।
+EXP: धर्म बदलवाने की उम्मीद Charles Grant की थी। Macaulay कहते हैं कि सरकार धर्म परिवर्तन के काम से दूर रहे, और वे अपनी दलील काम के ज्ञान पर टिकाते हैं। बाक़ी तीनों तर्क Minute में हैं।
+
+N: 9
+T: झगड़े के लोग
+Q: व्यक्तियों का उनके काम से मिलान कीजिए।
+| A. Charles Trevelyan | I. 1835 के झगड़े में Orientalists की ओर से बोले |
+| B. H. T. Prinsep | II. 1839 में oriental colleges को कुछ पैसा लौटाया |
+| C. Lord Auckland | III. *On the Education of the People of India* लिखी |
+| D. H. H. Wilson | IV. कालिदास के *Meghaduta* का अनुवाद किया |
+EXP: Trevelyan, जो Macaulay के बहनोई और Anglicist थे, ने 1838 में अपनी किताब छापी। Prinsep ने Minute के ख़िलाफ़ दलील दी, Auckland ने Governor-General के रूप में बीच का रास्ता निकाला, और Wilson संस्कृत के विद्वान थे। विकल्प a Anglicist को ग़लत पक्ष में रख देता है।
+
+N: 10
+T: Roy की 1823 की चिट्ठी
+Q: Rammohan Roy की 1823 की चिट्ठी पर दो कथन पढ़िए।
+Statement I: इसमें सरकार से कलकत्ता में Sanskrit College खोलने को कहा गया।
+Statement II: इसमें mathematics, natural philosophy, chemistry और anatomy की पढ़ाई माँगी गई।
+a) दोनों कथन सही हैं
+b) Statement I ग़लत है, पर Statement II सही है
+c) Statement I सही है, पर Statement II ग़लत है
+d) दोनों कथन ग़लत हैं
+EXP: Sanskrit College का फ़ैसला सरकार पहले ही कर चुकी थी, और Roy ने उसके ख़िलाफ़ लिखा। वे चाहते थे कि पैसा यूरोप के विज्ञान पर लगे। जो पाठक Roy को संस्कृत के विद्वान के रूप में जानता है, वह Statement I में फँस सकता है।
+
+N: 11
+T: Halhed की रचनाएँ
+Q: Nathaniel Brassey Halhed की दो किताबें कौन सी हैं?
+[list]
+EXP: Halhed की दोनों किताबें 1776 और 1778 की हैं। *Sacontala* (1789) William Jones की है और *Bhagvat-Geeta* (1785) Charles Wilkins की। Halhed के व्याकरण के लिए टाइप Wilkins ने काटे थे, इसलिए दोनों नाम अक्सर पास-पास मिलते हैं।
+
+N: 12
+T: Macaulay का पद
+Q: 1834 में T. B. Macaulay किस पद पर भारत आए?
+a) भारत के Governor-General
+b) Hindu College के Principal
+c) Board of Control के President
+d) Governor-General की council के law member
+EXP: Law member का पद 1833 के Charter Act ने बनाया था, और Macaulay उस पर पहले व्यक्ति थे। Committee of Public Instruction की अध्यक्षता उन्हें इसके अलावा मिली। Board of Control का President London में बैठता था; 1854 का Despatch भेजते समय Charles Wood इसी पद पर थे।

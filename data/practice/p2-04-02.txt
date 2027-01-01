@@ -1,0 +1,156 @@
+# id: pr-p2-04-02
+# title: Practice: Milton, Bunyan, Pepys, Dryden, Locke
+# paper: 2
+# lesson: p2-04-02
+
+N: 1
+U: 4
+T: Milton, Of Education
+Q: Milton's tract *Of Education* (1644) is written as a letter to
+a) Oliver Cromwell
+b) Henry Oldenburg
+c) Andrew Marvell
+d) Samuel Hartlib
+ANS: d
+EXP: Samuel Hartlib was a reformer who collected plans for better schools, and he had asked Milton for his ideas. Marvell, Milton's later assistant, is the tempting name, but in 1644 the two did not yet work together.
+
+N: 2
+U: 4
+T: Milton, Areopagitica
+Q: Assertion (A): In *Areopagitica* Milton argues that books should not need a licence before they are printed.
+Reason (R): Milton holds that a book, once it has been published, can never be called to account, whatever harm it does.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: c
+EXP: Milton attacks control before printing, but he accepts that a mischievous or libellous book may be dealt with after it has appeared. R makes him a defender of total freedom, which is the usual modern misreading.
+
+N: 3
+U: 4
+T: Halifax, The Character of a Trimmer
+Q: In Halifax's *The Character of a Trimmer*, what does the image behind the word "trimmer" suggest?
+a) A tailor who cuts the cloth to please each customer
+b) A person in a boat who wants it to go even while others weigh it down on one side
+c) A barber who tells every client the news he likes
+d) A gardener who cuts down whatever grows too high
+ANS: b
+EXP: Halifax explains the word from a boat: some passengers weigh it down on one side, some on the other, and the trimmer thinks it would do as well if the boat went even. His enemies used the word for a man without principles, which is why a and c look right, but he turns it into praise of balance.
+
+N: 4
+U: 4
+T: Bunyan, works in order
+Q: Arrange these books by John Bunyan in the order of publication.
+A. *The Holy War*
+B. *Grace Abounding to the Chief of Sinners*
+C. *The Pilgrim's Progress*, Part II
+D. *The Life and Death of Mr Badman*
+E. *The Pilgrim's Progress*, Part I
+a) B, E, D, A, C
+b) B, E, C, D, A
+c) E, B, D, C, A
+d) B, D, E, A, C
+ANS: a
+EXP: The dates are 1666, 1678, 1680, 1682 and 1684. The trap is to put the two parts of *The Pilgrim's Progress* side by side; *Mr Badman* and *The Holy War* came between them.
+
+N: 5
+U: 4
+T: Seventeenth-century prose, authors
+Q: Match the writers with their works.
+|! List I | List II |
+| A. John Evelyn | I. *The Blazing World* |
+| B. Margaret Cavendish | II. *Advice to a Daughter* |
+| C. Marquess of Halifax | III. *Fumifugium* |
+| D. James Harrington | IV. *Oceana* |
+a) A-III, B-II, C-I, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-III, C-IV, D-II
+ANS: c
+EXP: *Fumifugium* (1661) is Evelyn's pamphlet against London smoke, and its Latin name hides the word for fumes. Cavendish wrote the fantastic *Blazing World*, and Harrington's *Oceana* (1656) is a plan for a republic. Option a exchanges the duchess and the marquess.
+
+N: 6
+U: 4
+T: Locke, Essay Concerning Human Understanding
+Q: Which statements about Locke's *An Essay Concerning Human Understanding* are correct?
+A. It opens with an attack on the doctrine of innate ideas.
+B. It names sensation and reflection as the two sources of ideas.
+C. It is written as a dialogue between a master and a pupil.
+D. One of its four books is about words.
+a) A, B and C only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: The four books are on innate ideas, ideas, words and knowledge, and sensation with reflection is the centre of the second. It is a treatise in Locke's own voice, not a dialogue; the dialogue belongs to Dryden's *Of Dramatic Poesy* or to Berkeley.
+
+N: 7
+U: 4
+T: Milton, Eikonoklastes
+Q: Milton's *Eikonoklastes* (1649) was written to answer
+a) *Leviathan*
+b) *Patriarcha*
+c) *Eikon Basilike*
+d) *Religio Medici*
+ANS: c
+EXP: *Eikon Basilike*, the "royal image", was sold as the prayers and thoughts of Charles I and won him great sympathy. Milton's title means "image-breaker". *Patriarcha* is Filmer's defence of kings, which Locke answered later.
+
+N: 8
+U: 4
+T: Sprat, History of the Royal Society
+Q: Who reported that the members of a learned society had returned to "a close, naked, natural way of speaking"?
+a) Thomas Sprat
+b) Thomas Browne
+c) Thomas Rymer
+d) Thomas Fuller
+ANS: a
+EXP: The words are in Sprat's *History of the Royal Society* (1667), the best known statement of the new plain style. Browne also wrote on science, but his prose is the rich, Latin kind that Sprat's friends wished to leave behind.
+
+N: 9
+U: 4
+T: Locke, Two Treatises of Government
+Q: The first of Locke's *Two Treatises of Government* is mainly a reply to
+a) Hobbes's picture of the state of nature
+b) Filmer's claim that kings rule by a right inherited from Adam
+c) Milton's defence of the execution of Charles I
+d) Halifax's advice to keep to the middle way
+ANS: b
+EXP: Sir Robert Filmer's *Patriarcha* (printed 1680) derived royal power from Adam's power as a father, and the First Treatise takes this apart. Hobbes is the tempting choice, because the Second Treatise differs from him, but he is not the named opponent.
+
+N: 10
+U: 4
+T: Pepys, Diary
+Q: Which statement about the diary of Samuel Pepys is NOT true?
+a) It is written in shorthand
+b) Its volumes were left to Magdalene College, Cambridge
+c) Its last entry is of May 1669
+d) Pepys himself published it in old age
+ANS: d
+EXP: The diary was private. It was deciphered and printed only in 1825, more than a century after Pepys died in 1703. Options a, b and c are all facts worth keeping.
+
+N: 11
+U: 4
+T: Bunyan, The Pilgrim's Progress
+Q: Match the persons in *The Pilgrim's Progress* with what they do.
+|! List I | List II |
+| A. Giant Despair | I. Guides Christiana and her children in Part II |
+| B. Lord Hate-good | II. Advises Christian to seek Legality in the village of Morality |
+| C. Mr Worldly Wiseman | III. Locks Christian and Hopeful in Doubting Castle |
+| D. Mr Great-heart | IV. Is the judge at the trial of Faithful |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-III, C-II, D-I
+c) A-III, B-II, C-IV, D-I
+d) A-II, B-IV, C-I, D-III
+ANS: a
+EXP: Bunyan's names explain themselves: despair shuts you in a castle of doubt, a hater of good condemns the faithful man, worldly wisdom offers morality without faith. Great-heart belongs to the second part, the journey of Christian's wife.
+
+N: 12
+U: 4
+T: Hobbes and Locke
+Q: Which view belongs to Locke and NOT to Hobbes?
+a) Political power begins in an agreement among men
+b) Before there was a state, men lived in a natural condition
+c) A people may resist and replace a ruler who breaks his trust
+d) The chief reason for the state is the fear of violent death
+ANS: c
+EXP: Both start from a natural condition and an agreement, so a and b are shared. Option d is Hobbes alone. For Locke power is held in trust for the good of the people, and a ruler who breaks the trust may be resisted, which Hobbes would not grant.

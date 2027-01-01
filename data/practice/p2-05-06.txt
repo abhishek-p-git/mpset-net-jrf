@@ -1,0 +1,157 @@
+# id: pr-p2-05-06
+# title: Practice: Language in society
+# paper: 2
+# lesson: p2-05-06
+
+N: 1
+U: 5
+T: Ferguson, diglossia
+Q: Charles Ferguson built his idea of diglossia (1959) on four speech communities. Which of these was NOT one of them?
+a) Arabic
+b) Swiss German
+c) Haitian Creole
+d) Hindi and Urdu
+ANS: d
+EXP: Ferguson's four cases were Arabic, Modern Greek, Swiss German and Haitian Creole with French. In each, one community gives a High and a Low variety different work. Hindi and Urdu tempt because they are close to each other, but they are two standards with different scripts and not a High and a Low form of one community.
+
+N: 2
+U: 5
+T: Sociolinguists and their concepts
+Q: Match the concepts with the scholars.
+| A. Covert prestige in Norwich | I. Basil Bernstein |
+| B. Elaborated code | II. Dell Hymes |
+| C. The SPEAKING model | III. Peter Trudgill |
+| D. Convergence and divergence | IV. Howard Giles |
+a) A-III, B-I, C-II, D-IV
+b) A-I, B-III, C-II, D-IV
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-I, C-III, D-II
+ANS: a
+EXP: Norwich is Trudgill's town, as New York is Labov's. Codes belong to Bernstein, which leaves only options a and d, and Trudgill removes d. SPEAKING is Hymes's list of the parts of a speech event, and the two directions of accommodation are from Giles.
+
+N: 3
+U: 5
+T: Books on language and gender
+Q: Arrange these books in the order of publication.
+A. *You Just Don't Understand*
+B. *Language and Woman's Place*
+C. *Language: Its Nature, Development and Origin*
+D. *Man Made Language*
+a) B, C, D, A
+b) C, D, B, A
+c) C, B, D, A
+d) C, B, A, D
+ANS: c
+EXP: Jespersen's *Language* is of 1922 and has a chapter on "The Woman". Then come Lakoff (1975), Spender (1980) and Tannen (1990), in the order deficit, dominance, difference. Option b puts Spender before Lakoff, the usual slip, because both belong to the women's movement of those years.
+
+N: 4
+U: 5
+T: Bernstein, codes
+Q: Which statements fit Basil Bernstein's theory of codes?
+A. The restricted code leans on a context that the speakers already share.
+B. The elaborated code makes its meaning explicit to people who do not share the context.
+C. Working-class dialects have no grammatical rules.
+D. The school expects and rewards the elaborated code.
+a) A and B only
+b) A, B and D only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: The codes differ in how much is left unsaid, and the school works with the explicit one, so A, B and D hold. C is the trap: Bernstein spoke of how meanings are made explicit, not of a lack of grammar, and Labov showed in 1969 that non-standard speech is fully rule-governed.
+
+N: 5
+U: 5
+T: Lingua franca and pidgin
+Q: Assertion (A): English between a Thai pilot and a Turkish engineer is a lingua franca, but it is not for that reason a pidgin.
+Reason (R): A lingua franca is defined by its use between people of different mother tongues, and a fully developed language can do this work.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Join them with "because" and the sentence works: the term lingua franca says what a language is used for, not how simple it is. Option b tempts those who treat the two terms as two separate facts, but R gives the very ground on which A rests.
+
+N: 6
+U: 5
+T: Code-switching, types
+Q: A village clerk speaks the standard language with a visitor about a form, and when the visitor asks about the clerk's family, both move to the local dialect. The topic and the relation have changed, and the variety with them. What did Gumperz call this?
+a) Metaphorical code-switching
+b) Divergence
+c) Situational code-switching
+d) Decreolisation
+ANS: c
+EXP: Situational switching follows a change in the scene: a new topic, new people or a new relation. Metaphorical switching, the tempting option, happens while the scene stays as it was, for an effect such as humour or emphasis. Divergence is a move away from the listener, and here both speakers move together.
+
+N: 7
+U: 5
+T: Dialect and accent
+Q: Which pair shows a difference of dialect and not only of accent?
+a) One speaker sounds the *r* in *car* and another does not
+b) One speaker says *bath* with a short vowel and another with a long one
+c) One speaker says *I didn't do anything* and another says *I didn't do nothing*
+d) One speaker says *tomayto* and another says *tomahto*
+ANS: c
+EXP: Accent is a matter of pronunciation only, and a, b and d are the same words said with other sounds. In c the grammar itself is different, since one variety marks the negative twice. That is a dialect difference.
+
+N: 8
+U: 5
+T: Kachru, norms
+Q: In Braj Kachru's model, which countries use a "norm-developing" English?
+a) The United Kingdom and Canada
+b) India and Nigeria
+c) China and Japan
+d) The United States and New Zealand
+ANS: b
+EXP: The Outer Circle has made English its own through long use in courts, schools and writing, so it develops norms. The Inner Circle (a and d) provides norms, and the Expanding Circle (c) depends on them. Do not read "developing" as "developing countries": the word is about rules of usage.
+
+N: 9
+U: 5
+T: The Quirk debate
+Q: Who wrote the reply "Liberation Linguistics and the Quirk Concern" (1991)?
+a) Randolph Quirk
+b) Robert Phillipson
+c) David Crystal
+d) Braj Kachru
+ANS: d
+EXP: Quirk had used "liberation linguistics" as a name for those who praised local varieties, and had asked for one native standard. Kachru took up the phrase in his title and defended norms with many centres. Option a tempts because Quirk's name stands in the title, but a writer rarely calls his own worry "the Quirk concern".
+
+N: 10
+U: 5
+T: Haugen, standardisation
+Q: Einar Haugen describes how a dialect becomes a standard language. Arrange his steps.
+A. Codification of form
+B. Acceptance by the community
+C. Selection of a variety
+D. Elaboration of function
+a) C, A, D, B
+b) A, C, D, B
+c) C, B, A, D
+d) D, C, A, B
+ANS: a
+EXP: First one variety is chosen, then its form is fixed in grammars and dictionaries, then it is stretched to serve science, law and literature, and the people must accept it. Option b puts the dictionary before the choice, but there is nothing to codify until a variety has been selected.
+
+N: 11
+U: 5
+T: Language death and shift
+Q: Which statements about language death are correct?
+A. Language shift means that a community moves, over generations, to another language.
+B. A semi-speaker, in Nancy Dorian's sense, is a child who has not yet finished learning its first language.
+C. Nancy Dorian studied the Gaelic of East Sutherland.
+D. A language is in danger when parents stop passing it on to their children.
+a) A and B only
+b) B, C and D only
+c) A, B and C only
+d) A, C and D only
+ANS: d
+EXP: Dorian's semi-speaker is a member of a shrinking community who understands the dying language well but speaks it with gaps, so B is false. Every option except d holds B, which makes the false line enough to settle it. The other three describe shift, her field and the first danger sign.
+
+N: 12
+U: 5
+T: Halliday, field, tenor and mode
+Q: A student writes about the same lost library book twice, first to the librarian and then to a close friend. Both are written messages. Which of Halliday's features of register has changed most?
+a) Field
+b) Tenor
+c) Mode
+d) Code
+ANS: b
+EXP: Tenor is the relation between the people, and it has moved from formal to close. The field (the lost book) is the same and the mode (writing) is the same, so a and c go. Code is not one of Halliday's three features of register.

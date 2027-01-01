@@ -1,0 +1,100 @@
+N: 1
+T: Defoe, A Journal of the Plague Year
+Q: Defoe के *A Journal of the Plague Year* में कहानी कौन सुनाता है?
+a) एक डॉक्टर जो Dr Heath के नाम से हस्ताक्षर करता है
+b) एक saddler (काठी बनाने वाला) जो H. F. के नाम से हस्ताक्षर करता है
+c) एक सैनिक जो गृहयुद्धों से लौटा है
+d) एक पादरी जो अपने इलाक़े के लोगों के साथ रुका रहता है
+EXP: Narrator London का एक saddler है, जिसके नाम के सिर्फ़ शुरुआती अक्षर H. F. पता हैं। वह 1665 में शहर में ही रुकने का फ़ैसला करता है। Defoe उस साल छोटे बच्चे थे, इसलिए यह "journal" गढ़ा हुआ है। Option c का सैनिक *Memoirs of a Cavalier* का है, जो Defoe की इतिहास जैसी दूसरी किताब है।
+
+N: 2
+T: अठारहवीं सदी के उपन्यास, पात्र
+Q: पात्रों का रचनाओं से मिलान करें।
+[table]
+EXP: Imlac वह कवि है जो Johnson के राजकुमार को राह दिखाता है; इससे a और d बचते हैं। Parson Adams *Joseph Andrews* में Joseph और Fanny के साथ सड़कों पर चलते हैं, इसलिए d सही है। Lovelace *Clarissa* का ऐयाश है, और Bramble Smollett के आख़िरी उपन्यास के गठिया वाले squire हैं।
+
+N: 3
+T: अठारहवीं सदी के उपन्यास, क्रम
+Q: इन रचनाओं को छपने के क्रम में रखें।
+[list]
+EXP: तारीख़ें हैं 1742, 1747-48, 1759, 1766 और 1771। *Joseph Andrews* जवाब *Pamela* (1740) का है, *Clarissa* का नहीं, इसलिए वह सबसे पहले है; इससे b और d हट जाते हैं। Johnson की कहानी 1759 की है और Goldsmith की 1766 की, इसलिए c भी ग़लत है।
+
+N: 4
+T: Bunyan, The Pilgrim's Progress
+Q: *The Pilgrim's Progress* के बारे में कौन-से कथन सही हैं?
+A. Part I एक सपने के रूप में सुनाया गया है।
+B. Hopeful को Vanity Fair में मार दिया जाता है।
+C. Christian का बोझ Cross पर उसकी पीठ से गिर जाता है।
+D. Part II में Christiana अपनी यात्रा अकेले करती है।
+a) केवल A और B
+b) केवल B और D
+c) केवल A और C
+d) केवल A, C और D
+EXP: Narrator एक "den" में सोकर पूरी यात्रा सपने में देखता है, और बोझ रास्ते के शुरू में ही Cross पर गिर जाता है। Vanity Fair में Faithful मरता है; Hopeful उसकी जगह लेता है। Christiana अपने बेटों, Mercy और Great-heart के साथ चलती है, इसलिए D ग़लत है और option d भी।
+
+N: 5
+T: Smollett, Humphry Clinker
+Q: Assertion और Reason पढ़ें।
+Assertion (A): *Humphry Clinker* epistolary परंपरा का उपन्यास है।
+Reason (R): पूरी यात्रा का हाल एक ही लिखने वाले, ख़ुद Humphry Clinker, की चिट्ठियों में है।
+a) A और R दोनों सही हैं, और R, A की व्याख्या करता है
+b) A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: Smollett का यह उपन्यास (1771) चिट्ठियों से बना है, इसलिए A सही है। पर चिट्ठियाँ पाँच लोग लिखते हैं, ख़ासकर Matthew Bramble और उनका भांजा Jery Melford, और मज़ा एक ही जगह के अलग-अलग बयानों में है। शीर्षक वाला ग़रीब नौकर Clinker एक भी चिट्ठी नहीं लिखता।
+
+N: 6
+T: Watt, formal realism
+Q: *The Rise of the Novel* में Ian Watt "formal realism" से क्या मतलब लेते हैं?
+a) कहानी को acts और scenes में सख़्ती से बाँटना
+b) सभी पात्रों का शिष्ट, औपचारिक भाषा बोलना
+c) यह मानना कि कहानी को अच्छा आचरण सिखाना चाहिए
+d) कहने का वह ढंग जो एक ईमानदार रिपोर्ट की तरह ठीक-ठीक व्यक्ति, समय और जगह देता है
+EXP: Watt के लिए Defoe और Richardson में नई चीज़ पेश करने का ढंग है: ख़ास नाम, तारीख़ें, जगहें और चीज़ें, सीधे गद्य में। यहाँ "formal" का मतलब form, यानी रूप, से है, शिष्टाचार से नहीं; यही option b का जाल है। Option c का नैतिक उद्देश्य तो novel से भी पुराना है।
+
+N: 7
+T: Epistolary novel
+Q: इनमें से कौन-सा उपन्यास चिट्ठियों में नहीं कहा गया है?
+EXP: Fielding ने अपना narrator कभी नहीं छोड़ा, और *Amelia* (1751) *Tom Jones* की तरह third person में है। Richardson की *Clarissa* (1747-48), Smollett का *Humphry Clinker* (1771) और Burney की *Evelina* (1778), तीनों चिट्ठियों वाले उपन्यास हैं।
+
+N: 8
+T: Sterne, A Sentimental Journey
+Q: *A Sentimental Journey* में Sterne एक चिड़चिड़े यात्री पर हँसते हैं, जिसे वे Smelfungus कहते हैं। इशारा किस लेखक की ओर है?
+EXP: Smollett ने Sterne की किताब से दो साल पहले, 1766 में, शिकायतों से भरी *Travels through France and Italy* छापी थी, और नाम की आवाज़ भी उन्हीं की ओर जाती है। Hebrides की यात्रा के कारण Johnson का ख़याल आता है, पर वह यात्रा 1773 की है, Sterne की मृत्यु के बाद की।
+
+N: 9
+T: गद्य कथाएँ और उनसे बने नाटक
+Q: गद्य रचना का उस नाटक से मिलान करें जिसने उससे कुछ लिया।
+[table]
+EXP: *Rosalynde* की नायिका का नाम *As You Like It* में भी वही रहता है, और Deloney ने जूते बनाने वालों पर लिखा, जिससे Dekker का नाटक मिलता है। *Arcadia* का अंधा राजा *King Lear* में Gloucester बन गया। जलन की कहानी *Pandosto* से *The Winter's Tale* बना; option a इन दोनों romances को आपस में बदल देता है।
+
+N: 10
+T: Romance और novel, Clara Reeve
+Q: "The Novel is a picture of real life and manners, and of the times in which it is written." यह परिभाषा किस रचना की है?
+a) *Joseph Andrews* की Fielding वाली भूमिका
+b) *Incognita* की Congreve वाली भूमिका
+c) कहानी पर Johnson का *Rambler* निबंध
+d) Clara Reeve की *The Progress of Romance*
+EXP: Reeve ने यह 1785 में लिखा, उस किताब में जो दोनों तरह की कहानियों की तुलना करती है; वे जोड़ती हैं कि romance "describes what never happened nor is likely to happen"। Congreve ने 1692 में ऐसा ही भेद किया था, इसलिए b ललचाता है, पर उनके शब्द हैं कि novel "of a more familiar nature" होते हैं।
+
+N: 11
+T: Bunyan, Doubting Castle
+Q: Christian और Hopeful Doubting Castle से किस चीज़ की मदद से निकलते हैं?
+a) Promise नाम की चाबी
+b) Great-heart की दी हुई तलवार
+c) Interpreter का दिया हुआ दीया
+d) Evangelist का दिया हुआ पत्र (roll)
+EXP: Giant Despair की कई दिन की मार के बाद Christian को याद आता है कि उसके पास Promise नाम की एक चाबी है, और उससे ताले खुल जाते हैं। Allegory साफ़ है: निराशा का इलाज ईश्वर के वादों पर भरोसा है। Great-heart सिर्फ़ Part II में आता है, इसलिए b सही नहीं हो सकता।
+
+N: 12
+T: Fielding, जीवन और रचनाएँ
+Q: Henry Fielding के बारे में कौन-से कथन सही हैं?
+A. उपन्यासों की ओर आने से पहले उन्होंने नाटक लिखे।
+B. *Shamela* उनका *Clarissa* को जवाब था।
+C. *Tom Jones* अठारह books में बँटा है।
+D. *Amelia* उनका आख़िरी उपन्यास था।
+a) केवल A और B
+b) केवल B, C और D
+c) केवल A, C और D
+d) A, B, C और D
+EXP: 1737 के Licensing Act से मंच का उनका काम ख़त्म हुआ, *Tom Jones* (1749) में अठारह books हैं और हर एक से पहले एक निबंध है, और *Amelia* (1751) के साथ उपन्यासकार के रूप में उनका सफ़र पूरा हुआ। *Shamela* 1741 में आई और *Pamela* का मज़ाक़ उड़ाती है; *Clarissa* तब छह साल दूर थी।

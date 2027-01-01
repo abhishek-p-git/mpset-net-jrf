@@ -118,6 +118,15 @@ def sections(text):
     return out
 
 
+TABLE = re.compile(r'(?:^\|.*(?:\n|\Z))+', re.M)
+
+
+def with_tables(hi_md, en_md):
+    """In a Hindi section a line [[table]] stands for the next table of the English section (tables of names, titles and years)"""
+    it = iter(TABLE.findall(en_md))
+    return re.sub(r'(?m)^\[\[table\]\]\s*$', lambda m: '\n' + next(it, '').strip() + '\n', hi_md)
+
+
 def render_pair(en_text, hi_text, after=None):
     """Returns (toc_html, body_html). Sections are paired by position."""
     en = sections(en_text)
@@ -133,7 +142,7 @@ def render_pair(en_text, hi_text, after=None):
                        if h_t else f'<li><a href="#{sid}">{html.escape(t)}</a></li>')
         if h_md:
             body.append(f'<section class="pair" id="{sid}"><div class="l-en">{render(md)}</div>'
-                        f'<div class="l-hi" lang="hi">{render(h_md)}</div></section>')
+                        f'<div class="l-hi" lang="hi">{render(with_tables(h_md, md))}</div></section>')
         else:
             body.append(f'<section class="pair one" id="{sid}"><div>{render(md)}</div></section>')
         if after and i < len(after) and after[i]:

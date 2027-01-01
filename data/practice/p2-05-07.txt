@@ -1,0 +1,157 @@
+# id: pr-p2-05-07
+# title: Practice: History of English
+# paper: 2
+# lesson: p2-05-07
+
+N: 1
+U: 5
+T: Grimm's Law, native and borrowed words
+Q: By Grimm's Law, which pair puts the native English word first and a later loan from the same Indo-European root second?
+a) *hearty*, *hard*
+b) *dental*, *tooth*
+c) *fish*, *piscatorial*
+d) *cordial*, *heart*
+ANS: c
+EXP: Indo-European *p* became *f* in Germanic, so *fish* is native, while *piscatorial* keeps the *p* of Latin *piscis* and was borrowed later. Options b and d have true pairs (*dent-* and *tooth*, *cord-* and *heart*), but with the loan first. In a both words are native and they come from different roots.
+
+N: 2
+U: 5
+T: Verner's Law
+Q: What did Karl Verner explain in the 1870s?
+a) Why some consonants became voiced in Germanic where Grimm's Law led one to expect voiceless fricatives
+b) Why the long vowels of English moved upward after 1400
+c) Why Sanskrit, Greek and Latin have words in common
+d) Why English lost its case endings after the Norman Conquest
+ANS: a
+EXP: Verner showed that the place of the old stress decides it: if the stress did not stand just before the consonant, the fricative was voiced, as in Old English *fæder*. Option b is the Great Vowel Shift and c is the insight of Sir William Jones. Verner completes Grimm and does not replace him.
+
+N: 3
+U: 5
+T: Languages and their branches
+Q: Match the languages with their branches.
+| A. Gothic | I. Celtic |
+| B. Danish | II. West Germanic |
+| C. Frisian | III. East Germanic |
+| D. Breton | IV. North Germanic |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-II, C-IV, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-III, B-IV, C-II, D-I
+ANS: d
+EXP: Gothic is the one well-recorded East Germanic language, and Danish goes with Swedish and Icelandic in the north. Frisian stands beside English in the west. Breton is spoken in France, but it is a Celtic language close to Welsh and Cornish. Option a swaps the east and the north.
+
+N: 4
+U: 5
+T: English dictionaries, order
+Q: Arrange these dictionaries in the order of publication.
+A. Nathaniel Bailey's *Universal Etymological English Dictionary*
+B. Thomas Blount's *Glossographia*
+C. Samuel Johnson's *Dictionary of the English Language*
+D. Robert Cawdrey's *A Table Alphabeticall*
+a) B, D, A, C
+b) D, B, A, C
+c) D, A, B, C
+d) D, B, C, A
+ANS: b
+EXP: The years are 1604 (Cawdrey), 1656 (Blount), 1721 (Bailey) and 1755 (Johnson). Bailey came before Johnson, who used a copy of Bailey's later dictionary while he worked, and that removes d. Hard-word lists come first, full dictionaries later.
+
+N: 5
+U: 5
+T: Norse loans
+Q: Assertion (A): Old Norse gave English not only nouns and verbs but also the pronouns *they*, *their* and *them*.
+Reason (R): Scandinavian settlers and the English lived close together in the Danelaw and spoke related languages.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Pronouns are seldom borrowed. It happens only where two peoples mix in daily life and can half follow each other, and that is what R describes. Option b tempts because R says nothing of pronouns, but close contact is the reason that such small words could pass over.
+
+N: 6
+U: 5
+T: Great Vowel Shift
+Q: Which statements about the Great Vowel Shift are correct?
+A. It changed the long vowels and left the short vowels mostly as they were.
+B. The two highest long vowels became diphthongs.
+C. It was complete before the Norman Conquest.
+D. It helps to explain why English spelling and pronunciation do not match.
+a) A, B and C only
+b) B, C and D only
+c) A, B and D only
+d) A, C and D only
+ANS: c
+EXP: The shift ran from about 1400 to 1700, long after 1066, so C is false and only c leaves it out. The short vowel in *divinity* stayed while the long one in *divine* moved. Spelling was settling in the same centuries and kept the older sounds.
+
+N: 7
+U: 5
+T: Change of meaning
+Q: In Old and Middle English *silly* meant "blessed" or "innocent". What is its change to the present meaning called?
+a) Amelioration
+b) Widening
+c) Folk etymology
+d) Pejoration
+ANS: d
+EXP: The word has sunk from a good sense to a bad one, and that is pejoration. Amelioration is the opposite road, as in *nice*, which once meant "ignorant". Widening is about how many things a word covers, not about whether it praises or blames.
+
+N: 8
+U: 5
+T: Re-establishment of English
+Q: Which event of 1204 pushed the nobles of England to see themselves as English and weakened the place of French?
+a) The Black Death
+b) The loss of Normandy under King John
+c) The Statute of Pleading
+d) Caxton's first press at Westminster
+ANS: b
+EXP: After 1204 a noble could hardly keep lands on both sides of the Channel, and the tie with France grew loose. The other three also helped English, but later: the Black Death in 1348-50, the Statute of Pleading in 1362 and the press in 1476.
+
+N: 9
+U: 5
+T: Loan words, source languages
+Q: Match the words with their source languages.
+| A. kindergarten | I. Italian |
+| B. balcony | II. Arabic |
+| C. algebra | III. Dutch |
+| D. yacht | IV. German |
+a) A-IV, B-I, C-III, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-IV, B-II, C-I, D-III
+ANS: c
+EXP: *Algebra* begins with the Arabic article *al-*, so C-II, which leaves b and c. *Kindergarten* is German for "children's garden", so A-IV and the answer is c. Ships were a Dutch speciality and buildings an Italian one. Option b tempts because Dutch and German words look alike.
+
+N: 10
+U: 5
+T: Prescriptive grammarians
+Q: Who wrote *A Short Introduction to English Grammar* (1762), the model of the prescriptive school grammar?
+a) Robert Lowth
+b) Jonathan Swift
+c) Lindley Murray
+d) Ernest Gowers
+ANS: a
+EXP: Lowth, later Bishop of London, corrected even the best authors by rule. Lindley Murray is the tempting name, since his *English Grammar* of 1795 sold far more copies, but it came a generation later and drew on Lowth. Swift asked for an academy in 1712 and wrote no grammar.
+
+N: 11
+U: 5
+T: Inkhorn terms
+Q: What were "inkhorn terms" in the sixteenth century?
+a) Printers' signs for thorn and eth
+b) Learned words from Latin and Greek that critics found showy
+c) Old native words that had fallen out of use
+d) Words that occurred only in court documents
+ANS: b
+EXP: An inkhorn is a small vessel for ink, so the name mocks words that smell of the study. Thomas Wilson made fun of them in 1553. Option c describes what some purists, and Spenser in his verse, wished to revive, which is the opposite taste.
+
+N: 12
+U: 5
+T: English and American dictionaries
+Q: Which statements are correct?
+A. Noah Webster's dictionary of 1828 gave authority to spellings such as *color* and *center*.
+B. Merriam Webster was Noah Webster's son and successor.
+C. James Murray was the first main editor to see parts of the *OED* into print.
+D. The *OED* sets out the history of each word with dated quotations.
+a) A and B only
+b) B, C and D only
+c) A, B and D only
+d) A, C and D only
+ANS: d
+EXP: Merriam is the surname of the brothers whose firm bought Webster's rights after his death, so B is false and every option except d falls. Murray's first part came out in 1884, and the whole was finished in 1928. Dated quotations are what "on historical principles" means.

@@ -1,0 +1,157 @@
+# id: pr-p2-06-02
+# title: Practice: From Wood's Despatch to 1947
+# paper: 2
+# lesson: p2-06-02
+
+N: 1
+U: 6
+T: Hardinge, 1844
+Q: Which Governor-General announced in 1844 that government posts would go by preference to those educated in English?
+a) Lord Auckland
+b) Lord Hardinge
+c) Lord Dalhousie
+d) Lord Ripon
+ANS: b
+EXP: Hardinge's resolution of October 1844 tied English to employment and so made it popular. Auckland made the compromise of 1839 with the oriental colleges, Dalhousie received Wood's Despatch in 1854, and Ripon appointed the Hunter Commission.
+
+N: 2
+U: 6
+T: Commissions and ideas
+Q: Match the commission or scheme with its leading idea.
+| A. Hunter Commission | I. Wastage and stagnation |
+| B. Sadler Commission | II. Learning through a craft in the mother tongue |
+| C. Hartog Committee | III. Care for primary education |
+| D. Wardha scheme | IV. Three-year degree after the intermediate stage |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-I, C-IV, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Hunter (1882) belongs with primary schools, Sadler (1917-19) with the university, Hartog (1929) with wastage and Wardha (1937) with the craft. Option a exchanges the first two, which is the common slip, since both commissions are remembered only as "colonial".
+
+N: 3
+U: 6
+T: Order, 1844 to 1937
+Q: Arrange these in chronological order.
+A. Indian Universities Act
+B. Hardinge's order on government posts
+C. Wardha conference on basic education
+D. Universities of Calcutta, Bombay and Madras
+E. Hunter Commission
+a) B, D, E, A, C
+b) D, B, E, A, C
+c) B, E, D, A, C
+d) B, D, A, E, C
+ANS: a
+EXP: 1844, 1857, 1882, 1904, 1937. Hunter was asked to see how the system founded after 1854 was working, so E must follow D. The Act of 1904 belongs to Curzon, a generation after Ripon and Hunter, which removes d.
+
+N: 4
+U: 6
+T: Wood's Despatch, language
+Q: What did Wood's Despatch of 1854 say about the Indian languages?
+a) They should be replaced by English at every stage.
+b) They should be taught only to British officials.
+c) They should carry European knowledge to the mass of the people, while English served the higher branches.
+d) They should become the medium of the three new universities.
+ANS: c
+EXP: The Despatch plans a ladder: Indian languages at the base, English at the top. Option a is the usual trap, because readers mix up Wood with Bentinck's "English education alone". The new universities examined in English, so d is wrong too.
+
+N: 5
+U: 6
+T: Gandhi, Hind Swaraj
+Q: "To give millions a knowledge of English is to enslave them." In which work do these words appear?
+a) *The Discovery of India*
+b) *Hind Swaraj*
+c) "Shikshar Herpher"
+d) *Young India*
+ANS: b
+EXP: The line is from the chapter on education in Gandhi's *Hind Swaraj*, written in Gujarati in 1909. *Young India* is tempting because Gandhi edited it, but it began to carry his writing only in 1919; there he wrote that he wanted the cultures of all lands to blow about his house.
+
+N: 6
+U: 6
+T: Hardinge and demand for English
+Q: Read the assertion and the reason.
+Assertion A: The demand for English schools among Indian families grew strongly after the middle of the 1840s.
+Reason R: The universities of Calcutta, Bombay and Madras had already begun to give degrees by then.
+a) A is true but R is false
+b) A is false but R is true
+c) Both A and R are true and R is the correct explanation of A
+d) Both A and R are true but R is not the correct explanation of A
+ANS: a
+EXP: The cause of the demand was Hardinge's order of 1844, which linked posts with English. The universities came only in 1857, so R is false in its date. Option c tempts because a degree would indeed be a good reason, if it had existed.
+
+N: 7
+U: 6
+T: Tagore on the medium
+Q: Which statements about Rabindranath Tagore and English are correct?
+A. In "Shikshar Herpher" he argued for the mother tongue in education.
+B. He gave a convocation address of Calcutta University in Bengali.
+C. He made the English prose version of *Gitanjali* himself.
+D. He called for English as the medium of primary education.
+a) A and B only
+b) B and D only
+c) A, C and D only
+d) A, B and C only
+ANS: d
+EXP: The essay is of 1892, the English *Gitanjali* of 1912 and the Bengali convocation address of 1937. D is the reverse of what he taught at Santiniketan. Option a leaves out C, and people often think that Yeats made the translation; Yeats wrote the introduction.
+
+N: 8
+U: 6
+T: Michael West
+Q: Who argued in the 1920s, from work in Bengal, that reading should come first for Indian learners of English?
+a) Harold Palmer
+b) Michael Sadler
+c) Michael West
+d) Philip Hartog
+ANS: c
+EXP: West taught at Dacca, wrote *Bilingualism* (1926) and made the *New Method Readers*. Palmer is the tempting name from language teaching, but his work was done in London and Japan and put speech first. Sadler and Hartog were administrators who led commissions.
+
+N: 9
+U: 6
+T: Curzon, language in the Resolution of 1904
+Q: The Government of India's Resolution on education of 1904 advised that English should:
+a) be taught from the first year of the primary school
+b) come only after a good grounding in the mother tongue, at about the age of thirteen
+c) be removed from the universities
+d) be replaced by Hindustani in government schools
+ANS: b
+EXP: Curzon's government tightened control of the universities but was cautious about early English. Option a is the guess of a reader who thinks of every viceroy as an Anglicist. Option d belongs to Gandhi's wishes of a later time.
+
+N: 10
+U: 6
+T: Gandhi and Tagore, two statements
+Q: Read the two statements.
+Statement I: Gandhi rejected every use of English by Indians.
+Statement II: The Wardha scheme of 1937 left English out of the seven years of basic education.
+a) Both statements are true
+b) Both statements are false
+c) Statement I is true but Statement II is false
+d) Statement I is false but Statement II is true
+ANS: d
+EXP: Gandhi opposed English as the medium and as a mark of rank, but he accepted it for commerce and contact with the world, and he wrote a great deal in it himself. The word "every" in Statement I is the warning. Basic education was in the mother tongue and had no English.
+
+N: 11
+U: 6
+T: Universities before 1947
+Q: Which university, opened in 1918, chose Urdu as its medium and kept English as a compulsory language?
+a) Osmania University, Hyderabad
+b) Aligarh Muslim University
+c) University of the Punjab, Lahore
+d) Patna University
+ANS: a
+EXP: Osmania was the large experiment in teaching modern subjects through an Indian language, and it had its own office for translating textbooks. Aligarh is the tempting choice because of its link with Urdu culture, but it taught in English and became a university in 1920.
+
+N: 12
+U: 6
+T: Sargent Report
+Q: Which statements about the Sargent Report of 1944 are correct?
+A. It planned education for the years after the war.
+B. It was the work of a committee set up by Lord Curzon.
+C. It wanted Indian languages as the medium in high schools.
+D. It wanted English to be dropped from high schools.
+a) A and B only
+b) B and D only
+c) A and C only
+d) C and D only
+ANS: c
+EXP: John Sargent, the government's educational adviser, looked ahead to forty years of growth after 1945. English stayed as a compulsory second language, so D is false; it is the Wardha scheme, for younger children, that had no English. Curzon had left India in 1905.

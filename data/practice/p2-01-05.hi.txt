@@ -1,0 +1,102 @@
+N: 1
+T: Macbeth, पंक्तियों का क्रम
+Q: *Macbeth* की इन पंक्तियों को उसी क्रम में रखिए जिसमें वे नाटक में आती हैं।
+[list]
+EXP: नाटक witches से खुलता है (I.i), Lady Macbeth आत्माओं को बुलाती है (I.v), खंजर Macbeth को Duncan के कमरे तक ले जाता है (II.i), कड़ाही वाला scene IV.i है और नींद में चलना V.i। Option c इसलिए ललचाता है कि witches की दोनों पंक्तियाँ शुरुआत जैसी लगती हैं, पर कड़ाही Macbeth की उनसे दूसरी मुलाक़ात की है।
+
+N: 2
+T: Shakespeare, छोटे पात्र
+Q: पात्रों को नाटकों से मिलाइए।
+[table]
+EXP: Enobarbus, Antony का मुँहफट दोस्त है, Menenius *Coriolanus* में पेट वाली fable सुनाता है, Apemantus *Timon* का cynic है और Aaron the Moor *Titus* का खलनायक। Option b में पहले दो सही हैं और आख़िरी दो उलटे; Apemantus यूनानी नाम है, इसलिए उसकी जगह Athens है।
+
+N: 3
+T: First Folio, tragedies
+Q: इनमें से कौन सी tragedies पहली बार 1623 की First Folio में छपीं?
+[list]
+a) केवल A, C और E
+b) केवल A, B और C
+c) केवल B, D और E
+d) केवल A, D और E
+EXP: *Hamlet* 1603 और 1604-05 में quarto में छप चुका था और *King Lear* 1608 में, इसलिए B या D वाला हर option गिर जाता है। बाकी तीन, और *Timon* और *Coriolanus*, पहली बार Folio में छपे। *Hamlet* और *Lear* की शोहरत देखकर उन्हें चुनने का मन करता है, पर शुरू की शोहरत की वजह से ही वे जल्दी छप गए थे।
+
+N: 4
+T: Julius Caesar, पंक्तियाँ
+Q: इनमें से कौन सी पंक्ति *Julius Caesar* की नहीं है?
+EXP: Rome से निकाले जाने पर Coriolanus कहता है "There is a world elsewhere"। बाकी तीन पंक्तियाँ Brutus, Antony और Cassius की हैं। यह पंक्ति Roman और घमंडी लगती है, इसलिए मौका देखिए: *Julius Caesar* में किसी को देश से नहीं निकाला जाता।
+
+N: 5
+T: Macbeth, Birnam Wood
+Q: Assertion और reason पढ़िए, फिर सही उत्तर चुनिए।
+Assertion (A): *Macbeth* के Act V में लगता है कि Birnam Wood, Dunsinane की ओर चल रहा है।
+Reason (R): Malcolm हर सैनिक को एक डाली काटकर साथ लेने का हुक्म देता है, ताकि सेना की संख्या छिपी रहे।
+a) A और R दोनों सही हैं, और R, A को समझाता है
+b) A और R दोनों सही हैं, पर R, A को नहीं समझाता
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: Malcolm यह हुक्म V.iv में देता है, और V.v में एक दूत Macbeth को बताता है कि जंगल चलने लगा है। दूत ने जो देखा उसकी पूरी वजह ये डालियाँ हैं, इसलिए A और R के बीच "क्योंकि" बैठ जाता है। Option b तब सही होता जब reason सही तो होता पर जंगल के चलने से उसका कोई लेना-देना न होता।
+
+N: 6
+T: King Lear, वक्ता
+Q: "As flies to wanton boys are we to the gods; / They kill us for their sport" कौन कहता है?
+a) Lear, तूफ़ान में
+b) Edgar, Poor Tom के भेस में
+c) Kent, जब वह stocks में बँधा है
+d) Gloucester, अंधा किए जाने के बाद
+EXP: Gloucester यह IV.i में कहता है, जब Cornwall उसकी आँखें निकाल चुका है और एक बूढ़ा किसान उसे रास्ता दिखा रहा है। तूफ़ान में Lear अपनी बेटियों को दोष देता है और देवताओं से कहता है कि वे अपने दुश्मन ढूँढें, इसलिए a नहीं बैठता। Edgar का मत इसका उलटा है: उसके लिए "the gods are just"।
+
+N: 7
+T: Tragedy पर Bradley
+Q: A. C. Bradley की *Shakespearean Tragedy* के बारे में कौन से कथन सही हैं?
+A. इसमें *Hamlet*, *Othello*, *King Lear* और *Macbeth* पर विस्तार से बात है।
+B. इसके अनुसार Shakespeare की tragedy के अंत में waste, यानी बर्बादी, का गहरा असर बचता है।
+C. यह पाठक से कहती है कि हर नाटक को स्वभाव की कहानी नहीं, एक फैला हुआ metaphor माने।
+D. यह 1904 में छपी।
+a) केवल A और C
+b) केवल B, C और D
+c) केवल A, B और D
+d) A, B, C और D
+EXP: A, B और D सही हैं। C, G. Wilson Knight का तरीका है, *The Wheel of Fire* (1930) में, जो Bradley के स्वभाव पर ज़ोर देने के जवाब में था, इसलिए C वाला हर option गया। एक सूची में दो critics अक्सर इसी फ़र्क को जाँचने के लिए साथ रखे जाते हैं।
+
+N: 8
+T: Tragedies, अंत में सत्ता किसके पास
+Q: नाटकों को उस व्यक्ति से मिलाइए जो अंत में सत्ता या कमान सँभालता है।
+[table]
+EXP: मरते हुए Hamlet, Fortinbras का नाम लेता है, Cassio को Cyprus की कमान मिलती है, Duncan का बेटा Malcolm Scotland का राजा कहलाता है, और Titus का बेटा Lucius सम्राट बनता है। Option a, Malcolm और Fortinbras को उलट देता है, क्योंकि दोनों सेना वाले जवान राजकुमार हैं; याद रखिए कि Fortinbras, Norway का है।
+
+N: 9
+T: Antony and Cleopatra, barge
+Q: "The barge she sat in, like a burnish'd throne, / Burn'd on the water" वाले भाषण के बारे में कौन सा कथन सही है?
+a) Antony इसे पहली मुलाक़ात में Cleopatra से कहता है
+b) Octavius इसे Senate में कहता है, ताकि Antony शर्मिंदा हो
+c) Enobarbus इसे Rome में Agrippa और Maecenas से कहता है
+d) Charmian इसे Cleopatra की मौत के बाद कहती है
+EXP: II.ii में सीधा-सादा सैनिक Enobarbus दो उत्सुक Romans को Cleopatra के बारे में बताता है, और Shakespeare यहाँ North वाले Plutarch के बहुत पास चलते हैं। Antony का नाम ललचाता है क्योंकि वह उसी से मिलने आई थी, पर यह भाषण एक गवाह का बयान है। T. S. Eliot, *The Waste Land* के "A Game of Chess" की शुरुआत में इसकी गूँज लाते हैं।
+
+N: 10
+T: King Lear, दूसरी कहानी का source
+Q: *King Lear* में Gloucester और उसके दो बेटों की कहानी Shakespeare ने किस रचना से ली?
+a) Sidney की *Arcadia*
+b) Holinshed की *Chronicles*
+c) Spenser की *The Faerie Queene*
+d) पुराना नाटक *King Leir*
+EXP: Sidney, Paphlagonia के एक अंधे राजा की कहानी सुनाते हैं, जिसे एक बेटा धोखा देता है और दूसरा रास्ता दिखाता है। बाकी तीन Lear और उसकी बेटियों के sources हैं, Gloucester के नहीं, और इसीलिए ललचाते हैं: Lear की कहानी तीनों में है, दूसरा परिवार किसी में नहीं।
+
+N: 11
+T: Rome पर नाटक, इतिहास का क्रम
+Q: इन नाटकों को Rome के इतिहास में उनकी कहानी के समय के हिसाब से रखिए, सबसे पुराने से शुरू करके।
+[list]
+EXP: Coriolanus नए republic के लिए लड़ता है, Caesar 44 BC में मरता है, Antony और Cleopatra 30 BC में, और *Titus* में Goths से लड़ता एक मनगढ़ंत, बाद का साम्राज्य है। Option a वह क्रम है जिसमें Shakespeare ने इन्हें लिखा। देखिए कि सवाल नाटक की तारीख़ पूछ रहा है या कहानी की।
+
+N: 12
+T: Hamlet, आख़िरी scene
+Q: *Hamlet* के आख़िरी scene में इनमें से क्या-क्या होता है?
+A. Gertrude ज़हर वाले प्याले से पीती है।
+B. Laertes अपने ही ज़हर लगे हथियार से घायल होता है।
+C. Horatio बचा हुआ ज़हर पीकर मर जाता है।
+D. Hamlet ताज के लिए Fortinbras का नाम लेता है।
+a) केवल A, B और D
+b) केवल A, B और C
+c) केवल B, C और D
+d) केवल A, C और D
+EXP: हाथापाई में Hamlet और Laertes के हथियार बदल जाते हैं, इसलिए Laertes अपनी ही चाल से मरता है। Horatio प्याले की ओर हाथ बढ़ाता ज़रूर है, इसीलिए C ललचाता है, पर Hamlet उसे रोकता है और कहता है कि ज़िंदा रहकर कहानी सुनाए। हर ग़लत option में C है।

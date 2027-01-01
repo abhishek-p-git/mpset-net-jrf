@@ -1,0 +1,90 @@
+N: 1
+T: Hall, oppositional पाठ
+Q: एक दर्शक हड़ताल पर समाचार अच्छी तरह समझती है, पर जब भी बोलने वाला "the national interest" कहता है, वह उसे "मालिकों का हित" सुनती है। Stuart Hall की कौन सी स्थिति उसकी है?
+EXP: वह दिया गया अर्थ समझती है और उसे दूसरे ढाँचे में रखती है, यही oppositional code है। negotiated पाठक "the national interest" को आम तौर पर मान लेता और अपने मामले के लिए छूट माँगता।
+
+N: 2
+T: Circuit of culture
+Q: *Doing Cultural Studies: The Story of the Sony Walkman* में दिए गए "circuit of culture" के पाँच पड़ावों में से इनमें से कौन सा नहीं है?
+EXP: पाँच पड़ाव हैं representation, identity, production, consumption और regulation। Reproduction "Encoding/Decoding" की पुरानी कड़ी का आख़िरी चरण है, और यहाँ उन पाठकों को पकड़ने के लिए रखा गया है जो दोनों सूचियाँ मिला देते हैं।
+
+N: 3
+T: audience के अध्ययन, विद्वान और सामग्री
+Q: विद्वान को उस सामग्री से मिलाइए जिसके दर्शकों या पाठकों का उन्होंने अध्ययन किया।
+| A. Ien Ang | I. *Nationwide* |
+| B. David Morley | II. *Crossroads* |
+| C. Dorothy Hobson | III. लोकप्रिय romance उपन्यास |
+| D. Janice Radway | IV. *Dallas* |
+EXP: Ang ने *Watching Dallas* लिखी और Radway ने *Reading the Romance*, इससे a और b बचते हैं। *Nationwide* BBC का वह कार्यक्रम था जिसका नाम Morley की किताब में है, और *Crossroads* वह soap opera जिसका Hobson ने अध्ययन किया।
+
+N: 4
+T: दो paradigms, culturalism
+Q: "Cultural Studies: Two Paradigms" में Hall कौन सा विचार culturalist paradigm से जोड़ते हैं?
+a) लोग उन structures के वाहक हैं जो उनके ज़रिए बोलते हैं।
+b) अर्थ signs की व्यवस्था के भीतर के फ़र्क़ से बनता है।
+c) जिया हुआ अनुभव वह ज़मीन है जिस पर लोग अपनी culture बनाते हैं।
+d) ideology अपनी श्रेणियों के ज़रिए अनजाने में काम करती है।
+EXP: *Experience* यानी अनुभव Hoggart, Williams और Thompson का मुख्य शब्द है। बाक़ी तीन options structuralist हैं: a और d Althusser की परंपरा से, और b Saussure और Lévi-Strauss से।
+
+N: 5
+T: Policing the Crisis
+Q: *Policing the Crisis* के अनुसार, 1970 के दशक में "mugging" पर जनता की घबराहट ने मुख्य रूप से क्या पैदा करने में मदद की?
+a) ज़्यादा सख़्त राज्य के लिए जनता की सहमति
+b) अख़बारों की बिक्री में गिरावट
+c) काले और गोरे मज़दूरों का नया गठबंधन
+d) पुलिस की stop and search का अंत
+EXP: Hall और उनके साथी इस घबराहट को उस समय का moral panic मानते हैं जब सहमति टूट रही थी: डरे हुए नागरिकों ने ज़्यादा सख़्त पुलिस को मान लिया। बात संकट में पड़े hegemony की है, अपराध के आँकड़ों की नहीं।
+
+N: 6
+T: representation के नज़रिए
+Q: "चीज़ों का अपने आप कोई अर्थ नहीं होता। हम signs की व्यवस्थाओं की मदद से उन्हें अर्थ देते हैं।" यह वाक्य representation के किस नज़रिए को बताता है?
+EXP: constructionist नज़रिया कहता है कि अर्थ साझा व्यवस्थाओं में और उनके ज़रिए बनता है। reflective या mimetic नज़रिया अर्थ को दुनिया में पहले से मौजूद मानता है, और intentional उसे बोलने वाले की इच्छा में खोजता है। "हम अर्थ देते हैं" आपको c की तरफ़ लुभा सकता है, पर "signs की व्यवस्थाएँ" उसे काट देता है, क्योंकि उनका मालिक कोई एक बोलने वाला नहीं होता।
+
+N: 7
+T: Hall, रचनाओं का क्रम
+Q: Stuart Hall से जुड़ी इन रचनाओं को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: *The Popular Arts* 1964, *Policing the Crisis* 1978, "Two Paradigms" 1980, "New Ethnicities" 1988, *Representation* 1997। Birmingham का काम identity वाले निबंधों से पहले आता है, और Open University की textbook सबसे बाद में।
+
+N: 8
+T: Hall, cultural identity
+Q: assertion और reason पढ़िए।
+Assertion (A): Stuart Hall के अनुसार diaspora की identity को African अतीत में लौटकर पूरा का पूरा वापस पाया जा सकता है।
+Reason (R): "Cultural Identity and Diaspora" में वे कहते हैं कि cultural identity "becoming" भी है और "being" भी।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A ग़लत है, पर R सही है
+c) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+d) A सही है, पर R ग़लत है
+EXP: Hall एक साझे अतीत की खोज की इज़्ज़त करते हैं पर उसे पूरा सच नहीं मानते, क्योंकि identities इतिहास के साथ बदलती हैं। R उनका अपना विचार है, और वह A के ख़िलाफ़ जाता है।
+
+N: 9
+T: Morley, नतीजे
+Q: *Nationwide* के दर्शकों पर David Morley के अध्ययन ने Hall के model के बारे में क्या बताया?
+a) दर्शक हमेशा preferred meaning मान लेते हैं।
+b) television का अपने दर्शकों पर कोई असर नहीं होता।
+c) oppositional पाठ सिर्फ़ मध्य वर्ग के दर्शक कर सकते हैं।
+d) अकेला social class यह नहीं बताता कि कोई समूह कार्यक्रम को कैसे decode करेगा।
+EXP: Morley ने पाया कि बहुत अलग वर्गों के समूह, जैसे bank managers और apprentices, अपने पाठ में एक-दूसरे के क़रीब थे। उन्होंने तीनों स्थितियाँ रखीं, पर देखा कि पेशा, राजनीति और दूसरे रिश्ते भी decoding को बनाते हैं। इसलिए a और b हद से आगे जाते हैं।
+
+N: 10
+T: Radway, दो स्तर
+Q: *Reading the Romance* में Janice Radway के निष्कर्ष को कौन से दो statements बताते हैं?
+A. पढ़ने का काम औरतों को अपने लिए समय लेने देता है।
+B. romance उपन्यास अपनी पाठिकाओं को सक्रिय feminist बना देते हैं।
+C. इन उपन्यासों की कहानियाँ ज़्यादातर पितृसत्तात्मक शादी का साथ देती हैं।
+D. romance की पाठिकाएँ एक उपन्यास को दूसरे से अलग नहीं पहचान पातीं।
+EXP: Radway पढ़ने के काम को और कहानी को अलग करती हैं: पढ़ना एक छोटा विरोध है, जबकि कहानी पाठिका को पितृसत्ता से समझौता कराती है। B ऐसा नतीजा बताता है जिसकी वे उम्मीद करती हैं पर जो उन्हें मिलता नहीं, और जिन पाठिकाओं से वे मिलीं वे चुन-चुनकर पढ़ती थीं, इसलिए D ग़लत है।
+
+N: 11
+T: Hall, Thatcherism
+Q: Margaret Thatcher की राजनीति राज्य के कड़े नियंत्रण को आम समझदारी की भाषा से जोड़ती थी। इसके लिए Stuart Hall ने कौन सा वाक्यांश इस्तेमाल किया?
+EXP: "Authoritarian populism" Hall का अपना वाक्यांश है, जो 1979 के आसपास के सालों में बना। passive revolution Gramsci का term है, इसलिए सबसे क़रीबी जाल वही है। repressive desublimation Marcuse का है और banal nationalism Michael Billig का।
+
+N: 12
+T: Articulation
+Q: Hall "articulation" को ऐसी lorry की तस्वीर से समझाते हैं जिसका cab और trailer जुड़े हुए हैं। यह तस्वीर क्या दिखाने के लिए है?
+a) कि आर्थिक ताक़तें culture को ज़रूरी तौर पर अपने पीछे खींचती हैं
+b) कि विचारों और सामाजिक समूहों के बीच के जोड़ बनाए भी जा सकते हैं और तोड़े भी
+c) कि भाषा एक गाड़ी है जो बने-बनाए अर्थ ढोती है
+d) कि हर ideology स्वभाव से ही एक class की होती है
+EXP: cab और trailer जुड़े हैं पर हमेशा जुड़े रहना ज़रूरी नहीं, इसलिए कोई भी विचार हमेशा के लिए एक समूह का नहीं होता। a और d उलटी बात कहते हैं, यानी एक तय और ज़रूरी जोड़, जो वही पुराना Marxism है जिसे Hall पीछे छोड़ना चाहते थे।

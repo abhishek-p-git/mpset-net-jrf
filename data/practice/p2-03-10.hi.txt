@@ -1,0 +1,88 @@
+N: 1
+T: Cooper, Leatherstocking Tales
+Q: इन *Leatherstocking Tales* को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: *The Pioneers* 1823, *The Last of the Mohicans* 1826, *The Prairie* 1827, *The Deerslayer* 1841। विकल्प a Natty Bumppo की ज़िंदगी का क्रम है, जिसमें नौजवान Deerslayer पहले आता है, लेकिन Cooper ने वह किताब सबसे आख़िर में लिखी।
+
+N: 2
+T: Hawthorne, The Scarlet Letter
+Q: *The Scarlet Letter* में Roger Chillingworth कौन है?
+a) वह पादरी जो Pearl का पिता है
+b) वह governor जो Hester को सज़ा सुनाता है
+c) Hester का पति, जो अपनी पहचान छिपाता है और Dimmesdale पर नज़र रखता है
+d) चुंगी का वह अफ़सर जिसे पुराने बक्से में वह अक्षर मिलता है
+EXP: वह Boston आता है, Hester को scaffold पर देखता है, उससे वचन लेता है कि वह उसका भेद नहीं खोलेगी, और डॉक्टर बनकर Dimmesdale के साथ रहने लगता है। Pearl का पिता Dimmesdale है, और अक्षर पाने वाला "The Custom-House" का narrator है।
+
+N: 3
+T: Hawthorne, romance और novel
+Q: किस रचना की भूमिका में Hawthorne "romance" और "novel" का फ़र्क़ बताते हैं और romance के लिए अद्भुत बातें इस्तेमाल करने की आज़ादी माँगते हैं?
+EXP: 1851 की भूमिका कहती है कि novel को संभव के प्रति बारीकी से सच्चा रहना होता है, जबकि romance को बस मनुष्य के हृदय के प्रति सच्चा रहना है। कहानियों के दोनों संग्रहों में भी भूमिकाएँ हैं, लेकिन यह फ़र्क़ *The House of the Seven Gables* से ही मशहूर है।
+
+N: 4
+T: American पात्र और उपन्यास
+Q: पात्र को रचना से मिलाइए।
+[table]
+EXP: Legree *Uncle Tom's Cabin* का क्रूर मालिक है और Fleming Crane के उपन्यास का डरा हुआ नौजवान सैनिक। Bartley Hubbard, जो Howells के *A Modern Instance* का पत्रकार है, *The Rise of Silas Lapham* की शुरुआत में उसके नायक का interview भी लेता है। यही कठिन जोड़ी है, लेकिन बाक़ी तीन के बाद सिर्फ़ d बचता है।
+
+N: 5
+T: Naturalism
+Q: Assertion (A): Frank Norris के *McTeague* को आम तौर पर सिर्फ़ realist नहीं, naturalist उपन्यास कहा जाता है।
+Reason (R): यह अपने पात्रों को वंश, सहज वृत्ति और माहौल से चलता हुआ दिखाता है, जिन पर उनका बस नहीं है।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, लेकिन R, A की सही व्याख्या नहीं है
+c) A सही है, लेकिन R ग़लत है
+d) A ग़लत है, लेकिन R सही है
+EXP: Realism साधारण ज़िंदगी को जैसी है वैसी दिखाता है; naturalism उसमें Zola और विज्ञान से लिया यह सिद्धांत जोड़ता है कि लोग आज़ाद नहीं हैं। San Francisco का dentist McTeague शराब, लालच और विरासत में मिली पशुता से डूबता है, इसलिए R ठीक वही कारण देता है जिससे यह नाम पड़ा।
+
+N: 6
+T: Melville, Bartleby
+Q: Melville की "Bartleby, the Scrivener" का narrator कौन है?
+a) whaling जहाज़ का एक captain
+b) Wall Street का एक वकील
+c) Salem का एक पादरी
+d) San Francisco का एक पत्रकार
+EXP: उपशीर्षक है "A Story of Wall Street", और सुनाने वाला वह बुज़ुर्ग वकील है जिसके दफ़्तर में Bartleby काग़ज़ों की नक़ल करता है और फिर कहता है कि वह यह नहीं करना चाहेगा ("prefers not to")। विकल्प a Melville के बारे में सबकी जानी हुई बात का फ़ायदा उठाता है, लेकिन इस कहानी में कोई जहाज़ नहीं है।
+
+N: 7
+T: Twain, Huckleberry Finn
+Q: *Adventures of Huckleberry Finn* के बारे में कौन-से कथन सही हैं?
+A. कहानी Huck अपनी बोलचाल की अंग्रेज़ी में सुनाता है।
+B. Huck के पिता को Pap कहा जाता है।
+C. यह Civil War से पहले के समय में रखी गई है, हालाँकि उसके बाद छपी।
+D. अंत में Jim पकड़ा जाता है और Deep South में बेच दिया जाता है।
+EXP: Jim पकड़ा जाता है और Phelps के farm पर बंद रहता है, लेकिन पता चलता है कि Miss Watson अपनी वसीयत में उसे पहले ही आज़ाद कर चुकी थी, इसलिए D ग़लत है। लोग कथन C भूल जाते हैं: कहानी 1830 या 1840 के दशक की है, जब ग़ुलामी क़ानूनी थी।
+
+N: 8
+T: Chopin, The Awakening
+Q: Kate Chopin के *The Awakening* में Edna Pontellier Grand Isle में एक काम सीखती है जो उपन्यास के आख़िरी दृश्य में लौटता है। वह क्या है?
+a) घुड़सवारी
+b) piano बजाना
+c) चित्र बनाना
+d) तैरना
+EXP: पहली लंबी तैराकी उसे अपनी ताक़त का नया एहसास देती है, और अंत में वह तैरती हुई चली जाती है और लौटती नहीं। उपन्यास में वह चित्र भी बनाती है, इसलिए c लुभाता है, और piano Mademoiselle Reisz का है, लेकिन दोनों में से कोई आख़िरी काम नहीं है।
+
+N: 9
+T: Gilman, rest cure
+Q: "The Yellow Wallpaper" में Charlotte Perkins Gilman ने जिस इलाज पर हमला किया, वह किसके नाम से जुड़ा है?
+EXP: Mitchell Philadelphia के वे डॉक्टर थे जिनका "rest cure" काम, लिखना और लोगों से मिलना मना करता था। Gilman उनकी मरीज़ रह चुकी थीं, और कहानी में उनका नाम आता है। सूची में Freud मशहूर नाम है, लेकिन उनका बातचीत वाला इलाज बाद का है और बिल्कुल अलग है।
+
+N: 10
+T: American कथा, क्रम
+Q: इन रचनाओं को प्रकाशन के क्रम में रखिए।
+A. *Uncle Tom's Cabin* (किताब के रूप में)
+B. *The Scarlet Letter*
+C. *Typee*
+D. *Little Women* (पहला भाग)
+E. *Moby-Dick*
+EXP: साल हैं 1846, 1850, 1851, 1852 और 1868। बीच के तीन को एक कड़ी की तरह याद कीजिए: S, M, U। विकल्प b उनके लिए है जो भूल जाते हैं कि Hawthorne के उपन्यास से पहले ही Melville एक लोकप्रिय लेखक थे।
+
+N: 11
+T: American लेखक और रचनाएँ
+Q: कौन-सी जोड़ी सही नहीं मिलाई गई है?
+EXP: *The Octopus* (1901) Frank Norris का उपन्यास है, जिसमें railway California के गेहूँ के किसानों का गला घोंटती है। Crane ने *Maggie* और *The Red Badge of Courage* लिखीं। दोनों को आसानी से बदल दिया जाता है, क्योंकि दोनों naturalist थे और जवानी में मर गए।
+
+N: 12
+T: Poe, कहानियाँ
+Q: पात्र को Poe की कहानी से मिलाइए।
+[table]
+EXP: Dupin जासूस है, इसलिए D-III, जिससे d हट जाता है। Montresor वह आदमी है जो अपने दुश्मन को शराब के पास दीवार में चुन देता है, और Madeline Usher की बहन है। क़िले में बंद राजकुमार Prospero का नाम *The Tempest* से लिया गया है, लेकिन वह महामारी वाली कहानी का है।

@@ -1,0 +1,155 @@
+# id: pr-p2-03-02
+# title: Practice: Gothic fiction, Austen and Scott
+# paper: 2
+# lesson: p2-03-02
+
+N: 1
+U: 3
+T: Radcliffe, terror and horror
+Q: Who argued that terror "expands the soul", while horror "contracts, freezes" it?
+a) Horace Walpole
+b) M. G. Lewis
+c) Ann Radcliffe
+d) Clara Reeve
+ANS: c
+EXP: The words are from Radcliffe's essay "On the Supernatural in Poetry", printed in 1826 after her death. They defend her own method of suspense and hints against the open horrors of a book like *The Monk*. Lewis is tempting because he is the other half of the contrast, but he is the example of horror and not the critic.
+
+N: 2
+U: 3
+T: Gothic novels, characters
+Q: Match the characters with the novels.
+| A. Schedoni | I. *The Castle of Otranto* |
+| B. Ambrosio | II. *Caleb Williams* |
+| C. Theodore | III. *The Italian* |
+| D. Falkland | IV. *The Monk* |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-I, B-IV, C-III, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Two monks must be kept apart: Schedoni is the villain of Radcliffe's *The Italian*, and Ambrosio is Lewis's monk; option a swaps them. Theodore is the peasant who proves to be the true prince of Otranto, and Falkland is Caleb's murderous master.
+
+N: 3
+U: 3
+T: Austen, order of novels
+Q: Arrange these novels by Jane Austen in order of publication.
+A. *Emma*
+B. *Persuasion*
+C. *Pride and Prejudice*
+D. *Mansfield Park*
+E. *Sense and Sensibility*
+a) C, E, D, A, B
+b) E, C, D, A, B
+c) E, C, A, D, B
+d) E, D, C, B, A
+ANS: b
+EXP: The years are 1811, 1813, 1814, 1815 and 1817. *Sense and Sensibility* was her first book in print, although *Pride and Prejudice* is the most famous, which is why option a tempts. *Mansfield Park* comes before *Emma*, so c is wrong.
+
+N: 4
+U: 3
+T: Edgeworth, Castle Rackrent
+Q: Who narrates Maria Edgeworth's *Castle Rackrent*?
+a) Thady Quirk, an old family steward
+b) Sir Condy Rackrent, the last owner
+c) An English visitor to Ireland
+d) Jason Quirk, a lawyer
+ANS: a
+EXP: Thady has served four generations and praises them loyally, while his facts show how badly they lived. Jason is his clever son, who ends by getting the estate into his own hands, so d is a name from the right book in the wrong role. Sir Condy is the last master whose ruin Thady describes.
+
+N: 5
+U: 3
+T: Mary Shelley, Frankenstein
+Q: Read the assertion and the reason.
+Assertion (A): *Frankenstein* has more than one first-person narrator.
+Reason (R): Walton's letters enclose Victor's story, and Victor's story encloses the creature's.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: The novel is built like a set of boxes: the explorer writes to his sister, Victor speaks inside the letters, and the creature speaks inside Victor's tale. Each of them says "I", so the structure named in R is exactly the cause of A.
+
+N: 6
+U: 3
+T: Scott, Waverley
+Q: Which statements about Scott's *Waverley* are correct?
+A. It was published without the author's name.
+B. It is set during the Jacobite rising of 1745.
+C. Waverley is the name of a castle in the Highlands.
+D. Scott had written no poetry before it.
+a) A and C only
+b) A and B only
+c) B, C and D only
+d) A, B and D only
+ANS: b
+EXP: Scott kept his name off the novel of 1814, and Edward Waverley is caught up in the rising of 1745, sixty years before the book was begun. Waverley is a family name, not a place. D is false because Scott was already famous for *Marmion* and *The Lady of the Lake*.
+
+N: 7
+U: 3
+T: Austen, Mansfield Park
+Q: Which play do the young people rehearse in *Mansfield Park*, until Sir Thomas comes home?
+a) *The School for Scandal*
+b) *She Stoops to Conquer*
+c) *The Rivals*
+d) *Lovers' Vows*
+ANS: d
+EXP: *Lovers' Vows* is Elizabeth Inchbald's English version of a play by the German Kotzebue, and its scenes of open courtship let the Crawfords and Bertrams flirt under cover of acting. Fanny refuses to take part. The other three plays are better known, and for that reason they are good traps.
+
+N: 8
+U: 3
+T: Austen, Emma
+Q: To whom is Frank Churchill secretly engaged in *Emma*?
+a) Harriet Smith
+b) Emma Woodhouse
+c) Jane Fairfax
+d) Augusta Hawkins
+ANS: c
+EXP: The engagement with Jane Fairfax, the poor and gifted niece of Miss Bates, is the hidden fact that explains Frank's odd behaviour. He flirts with Emma only as a cover, which is the trap in b. Augusta Hawkins becomes the unbearable Mrs Elton.
+
+N: 9
+U: 3
+T: Scott, settings
+Q: Match Scott's novels with their time and place.
+| A. *Ivanhoe* | I. Scotland at the time of the Porteous riots |
+| B. *Kenilworth* | II. France under Louis XI |
+| C. *Quentin Durward* | III. England under Richard I |
+| D. *The Heart of Midlothian* | IV. England under Elizabeth I |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-II, C-IV, D-I
+d) A-III, B-IV, C-I, D-II
+ANS: b
+EXP: *Ivanhoe* has Richard the Lionheart and Robin Hood, and *Kenilworth* has the Earl of Leicester entertaining Queen Elizabeth; option a changes these two round. *Quentin Durward* is the French novel, and the Edinburgh riots of 1736 open *The Heart of Midlothian*.
+
+N: 10
+U: 3
+T: Mary Shelley, Frankenstein
+Q: Which of these books is NOT among those that the creature finds and reads in *Frankenstein*?
+a) Milton's *Paradise Lost*
+b) Plutarch's *Lives*
+c) Goethe's *The Sorrows of Werther*
+d) Rousseau's *Émile*
+ANS: d
+EXP: The creature finds a bag with three books: Milton gives him Adam and Satan, Plutarch gives him heroes, and Goethe gives him private feeling. Critics often compare his upbringing with Rousseau's ideas of natural man, which makes d look likely, but *Émile* is not in the bag.
+
+N: 11
+U: 3
+T: Austen, Northanger Abbey
+Q: Which novel did Jane Austen sell to a publisher in 1803 under the title "Susan", only to see it lie unprinted?
+a) *Northanger Abbey*
+b) *Lady Susan*
+c) *Mansfield Park*
+d) *Persuasion*
+ANS: a
+EXP: The firm of Crosby bought the manuscript for ten pounds and never printed it; the family bought it back, and the heroine became Catherine. *Lady Susan* is a different work, a short novel in letters, and the shared name is the trap.
+
+N: 12
+U: 3
+T: Lukács on Scott
+Q: In *The Historical Novel*, what does Georg Lukács admire in Scott's choice of a hero?
+a) He is always a king or a great general
+b) He is a rebel who breaks with every party
+c) He is an average, middling man placed between two warring sides
+d) He is a modern man who comments on the past
+ANS: c
+EXP: For Lukács a man like Edward Waverley is useful because he is ordinary: he can have friends in both camps, so the reader sees the whole conflict of an age. Great historical persons appear in Scott, but only at the edge of the story, which is the opposite of option a.

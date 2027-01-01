@@ -1,0 +1,158 @@
+# id: pr-p2-03-10
+# title: Practice: American fiction to 1900
+# paper: 2
+# lesson: p2-03-10
+
+N: 1
+U: 3
+T: Cooper, Leatherstocking Tales
+Q: Arrange these *Leatherstocking Tales* in the order of their publication.
+A. *The Deerslayer*
+B. *The Pioneers*
+C. *The Prairie*
+D. *The Last of the Mohicans*
+a) A, D, B, C
+b) B, D, C, A
+c) B, C, D, A
+d) D, B, A, C
+ANS: b
+EXP: *The Pioneers* 1823, *The Last of the Mohicans* 1826, *The Prairie* 1827, *The Deerslayer* 1841. Option a follows the order of Natty Bumppo's life, in which the young Deerslayer comes first, but Cooper wrote that book last.
+
+N: 2
+U: 3
+T: Hawthorne, The Scarlet Letter
+Q: In *The Scarlet Letter*, who is Roger Chillingworth?
+a) The minister who is the father of Pearl
+b) The governor who sentences Hester
+c) Hester's husband, who hides his identity and watches Dimmesdale
+d) The customs officer who finds the letter in an old box
+ANS: c
+EXP: He comes to Boston, sees Hester on the scaffold, makes her promise not to reveal him, and moves in with Dimmesdale as his doctor. The father of Pearl is Dimmesdale, and the finder of the letter is the narrator of "The Custom-House".
+
+N: 3
+U: 3
+T: Hawthorne, romance and novel
+Q: In which preface does Hawthorne distinguish the "romance" from the "novel" and claim for the romance a freedom to use the marvellous?
+a) *The House of the Seven Gables*
+b) *Fanshawe*
+c) *Mosses from an Old Manse*
+d) *Twice-Told Tales*
+ANS: a
+EXP: The preface of 1851 says that a novel aims at minute faithfulness to the probable, while a romance must only stay true to the human heart. The two collections of tales also have prefaces or introductions, but this distinction is famous from *The House of the Seven Gables*.
+
+N: 4
+U: 3
+T: American characters and novels
+Q: Match the character with the work.
+| A. Natty Bumppo | I. *The Red Badge of Courage* |
+| B. Simon Legree | II. *The Rise of Silas Lapham* |
+| C. Henry Fleming | III. *The Prairie* |
+| D. Bartley Hubbard | IV. *Uncle Tom's Cabin* |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-III, C-I, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Legree is the cruel planter of *Uncle Tom's Cabin* and Fleming the frightened young soldier of Crane's novel. Bartley Hubbard, the journalist of Howells's *A Modern Instance*, also interviews the hero at the start of *The Rise of Silas Lapham*. He is the hard pair, but the other three leave only d.
+
+N: 5
+U: 3
+T: Naturalism
+Q: Assertion (A): Frank Norris's *McTeague* is usually called a naturalist and not simply a realist novel.
+Reason (R): It shows its characters as driven by heredity, instinct and surroundings that they cannot control.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Realism shows ordinary life as it is; naturalism adds a theory borrowed from Zola and science, that people are not free. McTeague, the San Francisco dentist, sinks through drink, greed and inherited brutality, so R gives the very reason for the label.
+
+N: 6
+U: 3
+T: Melville, Bartleby
+Q: The narrator of Melville's "Bartleby, the Scrivener" is:
+a) a whaling captain
+b) a Wall Street lawyer
+c) a minister in Salem
+d) a journalist in San Francisco
+ANS: b
+EXP: The subtitle is "A Story of Wall Street", and the teller is the elderly lawyer in whose office Bartleby copies papers and then "prefers not to". Option a uses what everybody knows about Melville, but this story has no ship.
+
+N: 7
+U: 3
+T: Twain, Huckleberry Finn
+Q: Which statements about *Adventures of Huckleberry Finn* are correct?
+A. It is told by Huck in his own spoken English.
+B. Huck's father is called Pap.
+C. It is set before the Civil War, though it was published after it.
+D. Jim is recaptured at the end and sold to the Deep South.
+a) A and D only
+b) B, C and D only
+c) A, B and C only
+d) A, B, C and D
+ANS: c
+EXP: Jim is caught and locked up on the Phelps farm, but it turns out that Miss Watson had already set him free in her will, so D is false. Statement C is the one people forget: the story belongs to the 1830s or 1840s, when slavery was still law.
+
+N: 8
+U: 3
+T: Chopin, The Awakening
+Q: Edna Pontellier in Kate Chopin's *The Awakening* learns to do something at Grand Isle that returns in the last scene of the novel. What is it?
+a) To ride
+b) To play the piano
+c) To paint
+d) To swim
+ANS: d
+EXP: Her first long swim gives her a new sense of power, and at the end she swims out and does not come back. She does paint in the novel, which makes c tempting, and the piano belongs to Mademoiselle Reisz, but neither is the last act.
+
+N: 9
+U: 3
+T: Gilman, rest cure
+Q: The treatment that Charlotte Perkins Gilman attacked in "The Yellow Wallpaper" is associated with:
+a) S. Weir Mitchell
+b) Sigmund Freud
+c) William James
+d) Oliver Wendell Holmes
+ANS: a
+EXP: Mitchell was the Philadelphia doctor whose "rest cure" forbade work, writing and company. Gilman had been his patient, and the story names him. Freud is the famous name in the list, but his talking cure is later and quite different.
+
+N: 10
+U: 3
+T: American fiction, order
+Q: Arrange these works in the order of their publication.
+A. *Uncle Tom's Cabin* (as a book)
+B. *The Scarlet Letter*
+C. *Typee*
+D. *Little Women* (first part)
+E. *Moby-Dick*
+a) C, E, B, A, D
+b) B, C, E, A, D
+c) C, B, E, A, D
+d) C, B, A, E, D
+ANS: c
+EXP: The years are 1846, 1850, 1851, 1852 and 1868. Learn the three in the middle as a chain, S, M, U. Option b is for those who forget that Melville was already a popular author before Hawthorne's novel.
+
+N: 11
+U: 3
+T: American authors and works
+Q: Which pair is NOT correctly matched?
+a) Sarah Orne Jewett: *The Country of the Pointed Firs*
+b) Stephen Crane: *The Octopus*
+c) Charles Brockden Brown: *Wieland*
+d) Bret Harte: "The Luck of Roaring Camp"
+ANS: b
+EXP: *The Octopus* (1901) is Frank Norris's novel in which the railway strangles the wheat farmers of California. Crane wrote *Maggie* and *The Red Badge of Courage*. The two are easily exchanged because both are naturalists who died young.
+
+N: 12
+U: 3
+T: Poe, tales
+Q: Match the character with the tale by Poe.
+| A. Prince Prospero | I. "The Fall of the House of Usher" |
+| B. Montresor | II. "The Masque of the Red Death" |
+| C. Madeline | III. "The Murders in the Rue Morgue" |
+| D. C. Auguste Dupin | IV. "The Cask of Amontillado" |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-II, B-III, C-I, D-IV
+ANS: a
+EXP: Dupin is the detective, so D-III, which removes d. Montresor is the man who walls up his enemy beside the wine, and Madeline is Usher's sister. Prospero, a prince in a castle, borrows his name from *The Tempest*, but he belongs to the plague story.

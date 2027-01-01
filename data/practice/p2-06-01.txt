@@ -1,0 +1,161 @@
+# id: pr-p2-06-01
+# title: Practice: From the Company to Macaulay, 1600 to 1835
+# paper: 2
+# lesson: p2-06-01
+
+N: 1
+U: 6
+T: Fort William College
+Q: What was the main purpose of Fort William College, founded at Calcutta in 1800?
+a) To teach English literature to the sons of Bengali landowners
+b) To train Indian priests for the Serampore mission
+c) To teach Indian languages to young British officials of the Company
+d) To print Sanskrit and Arabic books for Indian students
+ANS: c
+EXP: Wellesley founded the college so that new Company servants could learn the languages of the people they were to govern. Option a describes the kind of work that Hindu College began in 1817. Carey taught at Fort William College, which makes b tempting, but the mission at Serampore was a separate body.
+
+N: 2
+U: 6
+T: Founders and institutions
+Q: Match the founders with the institutions.
+| A. Warren Hastings | I. Sanskrit College, Benares |
+| B. William Jones | II. Calcutta Madrasa |
+| C. Jonathan Duncan | III. Fort William College |
+| D. Lord Wellesley | IV. Asiatic Society |
+a) A-II, B-IV, C-I, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: a
+EXP: Hastings founded the Madrasa in 1781, Jones the Asiatic Society in 1784, Duncan the college at Benares in 1791 and Wellesley Fort William College in 1800. Option b tempts because Hastings supported the Asiatic Society, but its founder and first president was Jones.
+
+N: 3
+U: 6
+T: Order of events, 1792 to 1824
+Q: Arrange these events in chronological order.
+A. Hindu College opens in Calcutta
+B. Charles Grant writes his *Observations*
+C. The General Committee of Public Instruction is set up
+D. The Charter Act sets apart one lakh rupees a year
+E. Fort William College is founded
+a) B, D, E, A, C
+b) B, E, D, A, C
+c) E, B, D, C, A
+d) B, E, A, D, C
+ANS: b
+EXP: 1792, 1800, 1813, 1817, 1823. Fort William College is the one that people misplace: it is a work of Wellesley's time, before the Charter Act, which removes a. Hindu College followed the Act, which removes d.
+
+N: 4
+U: 6
+T: Serampore Trio
+Q: Which of these men was not one of the "Serampore Trio"?
+a) William Carey
+b) Joshua Marshman
+c) William Ward
+d) Alexander Duff
+ANS: d
+EXP: Carey, Marshman and Ward worked together at the Danish settlement of Serampore from 1800. Duff was a Scottish missionary who reached Calcutta in 1830 and, unlike the Trio, taught through English. His fame as a missionary teacher is what makes the question hard.
+
+N: 5
+U: 6
+T: Charter Act of 1813
+Q: Which statements about the Charter Act of 1813 are correct?
+A. It set apart at least one lakh rupees a year for learning.
+B. It allowed missionaries to work in the Company's territory.
+C. It named English as the medium of instruction.
+D. It added a law member to the Governor-General's council.
+a) A and B only
+b) A, B and C only
+c) A and D only
+d) B, C and D only
+ANS: a
+EXP: A and B are the two educational points of the Act. It was silent on the language, and that silence caused the Orientalist and Anglicist quarrel, so C is false. The law member came with the Charter Act of 1833, which brought Macaulay to India.
+
+N: 6
+U: 6
+T: Macaulay, class of interpreters
+Q: Read the assertion and the reason.
+Assertion A: Macaulay proposed to form a class of interpreters between the rulers and the people.
+Reason R: He held that with the limited means of the government it was impossible to educate the body of the people.
+a) Both A and R are true but R is not the correct explanation of A
+b) A is true but R is false
+c) Both A and R are true and R is the correct explanation of A
+d) A is false but R is true
+ANS: c
+EXP: The Minute says that limited means make it impossible to teach the whole people, and that the state must therefore begin by forming a class. R gives the very reason that Macaulay gives. Option a would fit only if R were some other fact, such as the unsold oriental books.
+
+N: 7
+U: 6
+T: Grant, a quotation
+Q: "The true cure of darkness is the introduction of light." Who wrote these words while asking for English education in India?
+a) T. B. Macaulay
+b) Charles Grant
+c) Rammohan Roy
+d) Lord William Bentinck
+ANS: b
+EXP: The language of darkness and light is that of an evangelical, and the line is from Grant's *Observations* of 1792. Roy also speaks of keeping a country in darkness in his letter of 1823, which makes c tempting, but his remedy is science and not a religious light.
+
+N: 8
+U: 6
+T: Macaulay's arguments
+Q: Which of these arguments does Macaulay not use in his Minute of 2 February 1835?
+a) The word "literature" in the Act of 1813 can include the literature of England.
+b) English can do for India what Greek and Latin did for Europe at the Renaissance.
+c) Students of Arabic and Sanskrit have to be paid, while students of English pay.
+d) The state should teach English in order to convert Indians to Christianity.
+ANS: d
+EXP: Conversion was the hope of Charles Grant. Macaulay says that the government should stay out of the work of making converts, and he rests his case on useful knowledge. The other three arguments all stand in the Minute.
+
+N: 9
+U: 6
+T: People of the quarrel
+Q: Match the persons with what they did.
+| A. Charles Trevelyan | I. Spoke for the Orientalists in the quarrel of 1835 |
+| B. H. T. Prinsep | II. Gave some money back to the oriental colleges in 1839 |
+| C. Lord Auckland | III. Wrote *On the Education of the People of India* |
+| D. H. H. Wilson | IV. Translated Kalidasa's *Meghaduta* |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-I, C-II, D-IV
+d) A-II, B-I, C-III, D-IV
+ANS: c
+EXP: Trevelyan, Macaulay's brother-in-law and an Anglicist, published his book in 1838. Prinsep argued against the Minute, Auckland made a compromise as Governor-General, and Wilson was the Sanskrit scholar. Option a puts the Anglicist on the wrong side.
+
+N: 10
+U: 6
+T: Roy's letter of 1823
+Q: Read the two statements about Rammohan Roy's letter of 1823.
+Statement I: It asked the government to open a Sanskrit College in Calcutta.
+Statement II: It asked for teaching in mathematics, natural philosophy, chemistry and anatomy.
+a) Both statements are true
+b) Statement I is false but Statement II is true
+c) Statement I is true but Statement II is false
+d) Both statements are false
+ANS: b
+EXP: The government had already decided on the Sanskrit College, and Roy wrote against it. He wanted the money spent on European science. A reader who knows Roy as a Sanskrit scholar may fall for Statement I.
+
+N: 11
+U: 6
+T: Halhed's works
+Q: Which two books are by Nathaniel Brassey Halhed?
+A. *A Code of Gentoo Laws*
+B. *Sacontala*
+C. *A Grammar of the Bengal Language*
+D. *Bhagvat-Geeta*
+a) A and C only
+b) A and B only
+c) B and D only
+d) C and D only
+ANS: a
+EXP: Halhed's two books are of 1776 and 1778. *Sacontala* (1789) is by William Jones and the *Bhagvat-Geeta* (1785) by Charles Wilkins. Wilkins cut the types for Halhed's grammar, so the two names often stand close together.
+
+N: 12
+U: 6
+T: Macaulay's office
+Q: In what office did T. B. Macaulay come to India in 1834?
+a) Governor-General of India
+b) Principal of Hindu College
+c) President of the Board of Control
+d) Law member of the Governor-General's council
+ANS: d
+EXP: The Charter Act of 1833 created the post of law member, and Macaulay was the first to hold it. The chair of the Committee of Public Instruction came to him in addition. The President of the Board of Control sat in London, and Charles Wood held that post when he sent the Despatch of 1854.

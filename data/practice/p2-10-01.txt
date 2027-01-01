@@ -1,0 +1,155 @@
+# id: pr-p2-10-01
+# title: Practice: What literary research is, step by step
+# paper: 2
+# lesson: p2-10-01
+
+N: 1
+U: 10
+T: Kinds of literary research
+Q: Match the project in List I with the kind of research in List II.
+| A. Comparing the 1603 and the 1604-05 texts of *Hamlet* line by line | I. Source study |
+| B. Reading Keats's letters to understand his odes | II. Textual criticism |
+| C. Setting *Macbeth* beside Holinshed's *Chronicles* | III. Comparative |
+| D. Setting Valmiki's *Ramayana* beside Kamban's | IV. Biographical |
+a) A-II, B-I, C-IV, D-III
+b) A-III, B-IV, C-I, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-I, B-IV, C-III, D-II
+ANS: c
+EXP: Two early texts of one play are a matter for textual criticism, and letters lead to a biographical study. Holinshed is the source of *Macbeth*, so C is source study, while two poets in two languages call for a comparative study. Option b is tempting because comparing texts sounds "comparative", but that word is used for different literatures, not for two printings of one play.
+
+N: 2
+U: 10
+T: Null hypothesis
+Q: A researcher wants to test whether women novelists of the 1930s use more first-person narrators than men. Which of these is the null hypothesis?
+a) There is no difference between women and men novelists of the 1930s in the use of first-person narrators
+b) Women novelists of the 1930s use more first-person narrators than men
+c) Men novelists of the 1930s use more first-person narrators than women
+d) Women and men novelists of the 1930s differ in the use of first-person narrators
+ANS: a
+EXP: The null hypothesis always denies a difference or a relation, and it is the one that the test tries to reject. Options b and c are directional research hypotheses, and d is a non-directional one. Do not take c for the null: the opposite claim is still a claim.
+
+N: 3
+U: 10
+T: Research steps, order
+Q: Arrange these stages in the right order.
+A. Deciding that only a false name or a disguise will count as "false identity"
+B. Reading what critics have written on the railway in fiction
+C. Checking the results against a second group of novels
+D. Noticing that nobody has asked why characters change identity at stations
+E. Marking every station scene in thirty novels
+a) D, B, A, E, C
+b) B, D, A, E, C
+c) B, A, D, C, E
+d) B, D, E, A, C
+ANS: b
+EXP: The review (B) shows the gap (D), then the concept is made workable (A, operationalisation), then the data are collected (E) and the result is validated (C). Option d collects first and defines afterwards, which would mean reading all thirty novels twice. Option a names the gap before anything has been read.
+
+N: 4
+U: 10
+T: Abduction
+Q: The logician who used the word "abduction" for reasoning to the best explanation of a surprising fact was:
+a) Francis Bacon
+b) Karl Popper
+c) David Hume
+d) C. S. Peirce
+ANS: d
+EXP: Charles Sanders Peirce, the American pragmatist, set abduction beside deduction and induction. Bacon is the name for induction (*Novum Organum*, 1620) and Popper for falsifiability, so each is right for a neighbouring question.
+
+N: 5
+U: 10
+T: Literature review
+Q: Assertion (A): A literature review should be written before the research question is given its final form.
+Reason (R): The review shows which questions have been answered and which have been left open.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Read "A because R": review first, because the review shows what is still open. The link holds, so R explains A. Option b is the answer in many questions on the nature of research, but there the two statements speak of different things, and here they do not.
+
+N: 6
+U: 10
+T: Interdisciplinary and multidisciplinary
+Q: Which statements are correct?
+A. In multidisciplinary work several disciplines study a topic side by side, each keeping its own method.
+B. Interdisciplinary work joins the methods or ideas of two or more disciplines.
+C. Roland Barthes thought that interdisciplinary work leaves the old disciplines exactly as they were.
+D. Medical humanities and ecocriticism are examples of interdisciplinary study.
+a) A and B only
+b) A, C and D only
+c) B, C and D only
+d) A, B and D only
+ANS: d
+EXP: In "From Work to Text" Barthes says the opposite of C: real interdisciplinary work begins when the solidarity of the old disciplines breaks down. Removing C leaves a and d. D is true as well, so a is not complete.
+
+N: 7
+U: 10
+T: Altick
+Q: Which of these books by Richard D. Altick tells true stories of literary detective work?
+a) *The English Common Reader*
+b) *The Scholar Adventurers*
+c) *The Scholar-Critic*
+d) *The Craft of Research*
+ANS: b
+EXP: *The Scholar Adventurers* appeared in 1950, thirteen years before *The Art of Literary Research*. *The English Common Reader* is also by Altick, but it is a history of the reading public. *The Scholar-Critic* is by F. W. Bateson, and *The Craft of Research* is by Booth, Colomb and Williams.
+
+N: 8
+U: 10
+T: Wellek and Warren, extrinsic approach
+Q: In the terms of Wellek and Warren's *Theory of Literature*, which of these studies is extrinsic?
+a) The metre of Tennyson's *In Memoriam*
+b) Image patterns in *King Lear*
+c) *Sons and Lovers* as evidence of Lawrence's childhood
+d) The handling of point of view in *The Turn of the Screw*
+ANS: c
+EXP: Extrinsic study approaches the work from outside, through biography, psychology, society or ideas. Metre, imagery and narrative method are parts of the work itself, so a, b and d are intrinsic. *Point of view* may sound psychological, but it is a technique of telling.
+
+N: 9
+U: 10
+T: Deduction, example
+Q: "Every Petrarchan sonnet turns after the eighth line. This poem is a Petrarchan sonnet. So it will turn after the eighth line." This reasoning is:
+a) deductive, and its conclusion is certain if the premises are true
+b) inductive, and its conclusion is only probable
+c) inductive, and its conclusion is certain
+d) deductive, but its conclusion is only probable
+ANS: a
+EXP: It begins with a general rule and comes down to one case, so it is deduction. In a valid deduction the conclusion must be true if the premises are. Whether the first premise is really true of every sonnet is another question: a false premise spoils the result, not the form of the argument.
+
+N: 10
+U: 10
+T: Research question
+Q: Which of these is the best research question for a dissertation?
+a) Is Girish Karnad's *Tughlaq* a good play?
+b) What is Indian drama?
+c) When was *Tughlaq* first published?
+d) How does Karnad's *Tughlaq* use the failed change of capital to question the politics of the 1960s?
+ANS: d
+EXP: A good question is open, narrow and answerable with evidence. Option a can be answered with yes or no and rests on taste, b has no limits, and c is settled by looking up one date. Only d needs an argument.
+
+N: 11
+U: 10
+T: Falsifiability
+Q: To say with Karl Popper that a hypothesis must be "falsifiable" means that:
+a) it must turn out to be false in the end
+b) it must be the opposite of the null hypothesis
+c) some possible evidence could show it to be wrong
+d) it must be supported by a large number of cases
+ANS: c
+EXP: Falsifiable means open to being refuted, not actually refuted, which is the trap in a. Option d describes support by induction, and Popper's point was that no number of supporting cases can prove a general claim. Option b mixes up philosophy and statistics.
+
+N: 12
+U: 10
+T: Research proposal
+Q: Which of these do NOT belong in a research proposal (synopsis)?
+A. Plan of chapters
+B. Findings
+C. Working bibliography
+D. Recommendations based on the results
+E. Objectives
+a) A and B only
+b) B and D only
+c) C and D only
+d) B, D and E only
+ANS: b
+EXP: A proposal is written before the work, so it can hold neither findings nor recommendations drawn from them. Objectives, a plan of chapters and a working bibliography are its normal parts. Option d fails because without objectives there is nothing to approve.

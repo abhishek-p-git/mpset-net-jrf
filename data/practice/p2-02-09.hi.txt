@@ -1,0 +1,105 @@
+N: 1
+T: Shelley, Ozymandias
+Q: Shelley की "Ozymandias" में "two vast and trunkless legs of stone" का वर्णन कौन करता है?
+a) मूर्ति बनाने वाला मूर्तिकार
+b) वह "I" जो कविता के पहले शब्द बोलता है
+c) पुराने देश से आया एक यात्री
+d) खुद Ozymandias
+EXP: "I" केवल इतना कहता है कि वह एक यात्री से मिला। दूसरी पंक्ति से यात्री बताता है कि उसने क्या देखा, और उसकी बात के भीतर राजा के घमंड भरे शब्द हैं। जाल b है: पहले वक्ता ने रेगिस्तान कभी देखा ही नहीं।
+
+N: 2
+T: Romantic कविताओं के पात्र
+Q: पात्रों को कविताओं से मिलाइए।
+[table]
+EXP: Haidée Greek द्वीप पर Juan से प्रेम करती है और Asia Prometheus की दुल्हन है। इससे a और d बचते हैं। Lycius वह युवक है जिसे नागिन स्त्री Lamia मोह लेती है, और Lorenzo का सिर Isabella के basil के गमले में छिपा है। विकल्प a Keats की इन दो कहानियों को आपस में बदल देता है।
+
+N: 3
+T: Shelley, रचनाओं का क्रम
+Q: Shelley की इन रचनाओं को पहली बार छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1813, 1816, 1820, 1821 और 1832। *The Mask of Anarchy* 1819 में, Peterloo के ठीक बाद लिखी गई थी, इसीलिए b लुभाता है। Leigh Hunt को इसे छापना खतरनाक लगा, और यह Shelley की मृत्यु के दस साल बाद छपी।
+
+N: 4
+T: Shelley, Ode to the West Wind
+Q: "Ode to the West Wind" के बारे में कौन से कथन सही हैं?
+A. इसमें पाँच हिस्से हैं।
+B. हर हिस्सा एक couplet पर खत्म होता है।
+C. दूसरा हिस्सा समुद्र पर हवा की ताकत दिखाता है।
+D. आखिरी हिस्से में कवि हवा से कहता है कि वह उसे अपनी lyre बना ले।
+E. यह ottava rima में लिखी है।
+a) केवल A, B और C
+b) केवल B, D और E
+c) केवल A, B और D
+d) केवल A, C और D
+EXP: क्रम है पत्ते, बादल, लहरें। समुद्र तीसरे हिस्से में है, इसलिए C गलत है। Stanza terza rima और एक couplet का है, इसलिए E भी गलत है। C को हटाने से a और d जाते हैं, और E को हटाने से b।
+
+N: 5
+T: Keats, Hyperion
+Q: Assertion (A): Keats ने *Hyperion* अधूरी छोड़ दी और कहानी को नए रूप में फिर से शुरू किया।
+Reason (R): उन्हें लगा कि कविता की शैली Milton के बहुत करीब है।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: सितंबर 1819 की एक चिट्ठी में Keats कहते हैं कि उन्होंने *Hyperion* छोड़ दी, क्योंकि उसमें Miltonic inversions बहुत थे। यानी R, A का वही कारण है जो वे खुद देते हैं। *The Fall of Hyperion* उसी कहानी को Moneta वाले सपने के रूप में फिर से कहती है।
+
+N: 6
+T: Clare, I Am
+Q: "I Am" लिखते समय John Clare कहाँ रह रहे थे?
+a) London में, अपने प्रकाशक के मेहमान बनकर
+b) एक मानसिक अस्पताल (asylum) में
+c) सैनिक टुकड़ी (militia) में
+d) समुद्र किनारे की एक झोपड़ी में
+EXP: Clare 1841 से 1864 में अपनी मृत्यु तक Northampton के asylum में रहे, और "I Am" 1840 के दशक की है। इसकी शुरुआत "I am - yet what I am none cares or knows" दोस्तों द्वारा भुला दिए जाने की बात कहती है। विकल्प a की London यात्राएँ 1820 के दशक की हैं, जब वे "peasant poet" के रूप में चर्चा में थे।
+
+N: 7
+T: Keats, stanza के रूप
+Q: Keats की कौन सी कविता उसी stanza में है जिसमें Byron की *Don Juan* है?
+EXP: *Isabella; or, The Pot of Basil* में ottava rima है, तुक abababcc: Boccaccio की Italian कहानी के लिए Italian stanza। लुभाने वाला विकल्प *The Eve of St Agnes* है, क्योंकि उसका stanza भी Renaissance का है, पर वह नौ पंक्तियों वाला Spenserian है। *Lamia* और *Endymion* couplets में हैं।
+
+N: 8
+T: Shelley, Adonais
+Q: *Adonais* में शोक करने वालों के बीच "the Pilgrim of Eternity" आता है। वह कौन है?
+a) Lord Byron
+b) William Wordsworth
+c) John Milton
+d) खुद Shelley
+EXP: "Pilgrim" शब्द *Childe Harold's Pilgrimage* के लेखक की ओर इशारा करता है। Shelley खुद भी इस जुलूस में हैं, पर "one frail Form, / A phantom among men" के रूप में। Milton का ज़िक्र पहले आता है, बीते ज़माने के महान कवि के रूप में, शोक करने वाले के रूप में नहीं।
+
+N: 9
+T: Byron, Don Juan
+Q: Byron की *Don Juan* के बारे में कौन से कथन सही हैं?
+A. Byron की मृत्यु के समय यह अधूरी थी।
+B. इसका नायक एक ठंडा, चालाक आदमी है जो हर स्त्री को जीतने की योजना बनाता है।
+C. "The Isles of Greece" इसी के भीतर का एक गीत है।
+D. इसकी Dedication Robert Southey का मज़ाक उड़ाती है।
+E. यह Spenserian stanza में है।
+a) केवल A, B और C
+b) केवल B, C और E
+c) केवल A, D और E
+d) केवल A, C और D
+EXP: Byron कथा को उलट देते हैं: उनका Juan कम उम्र का और कुछ निष्क्रिय है, और स्त्रियाँ उसका पीछा करती हैं। इसलिए B गलत है। Stanza ottava rima है; Spenserian stanza *Childe Harold* का है, इसलिए E गलत है। B और E के बिना केवल d बचता है।
+
+N: 10
+T: Byron, The Destruction of Sennacherib
+Q: Assertion (A): "The Assyrian came down like the wolf on the fold" anapaestic metre का अच्छा उदाहरण है।
+Reason (R): यह कविता *Hebrew Melodies* में छपी थी।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: इस पंक्ति में चार feet हैं, हर foot में दो हल्के syllables और एक भारी: the As-SYR, ian came DOWN, like the WOLF, on the FOLD। यह *Hebrew Melodies* (1815) में छपी भी थी। पर कविता किस किताब में छपी, इससे उसका metre नहीं समझाया जा सकता, इसलिए a गलत है।
+
+N: 11
+T: Romantic दौर की स्त्री कवि
+Q: इनमें से कौन सी रचना Felicia Hemans की नहीं है?
+EXP: *The Improvisatrice* (1824) Letitia Elizabeth Landon की है, जो "L. E. L." नाम से लिखती थीं। यही लुभाती है, क्योंकि दोनों ने स्त्री कलाकार पर लिखा और दोनों के पाठक एक ही थे। "Casabianca" जलते हुए जहाज़ पर खड़े लड़के की कविता है।
+
+N: 12
+T: Keats, Ode to a Nightingale
+Q: "Ode to a Nightingale" के इन क्षणों को उस क्रम में रखिए जिसमें वे आते हैं।
+A. "forlorn" शब्द वक्ता को अपने आप में लौटा लाता है।
+B. वक्ता ठंडी शराब के एक घूँट के लिए तरसता है।
+C. वह कहता है कि वह "half in love with easeful Death" रहा है।
+D. वह "the viewless wings of Poesy" पर चिड़िया तक उड़ने का फ़ैसला करता है।
+EXP: पहले वह शराब चाहता है, फिर Bacchus को छोड़कर कविता की ओर मुड़ता है, फिर खुशबू भरे अँधेरे में आसान मौत के बारे में सोचता है, और अंत में "forlorn" जादू तोड़ देता है। वापसी कविता के अंत में ही होगी, इससे d हट जाता है। मौत का विचार उड़ान के बाद आता है, क्योंकि अँधेरे में चिड़िया के साथ होने पर ही मरना सुंदर लगता है।

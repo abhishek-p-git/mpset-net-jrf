@@ -1,0 +1,100 @@
+N: 1
+T: Dryden, The Hind and the Panther
+Q: Dryden की *The Hind and the Panther* के जानवर को उस Church या sect से मिलाइए जिसका वह प्रतीक है।
+[table]
+EXP: Dryden ने यह कविता नए-नए Catholic बनकर लिखी, इसलिए शुद्ध सफ़ेद Hind Rome का Church है, और सुंदर पर धब्बेदार Panther Anglican Church। विकल्प a Hind को Church of England बनाता है। यह 1682 की *Religio Laici* पर जँचता, 1687 की इस कविता पर नहीं।
+
+N: 2
+T: Dryden के बाद के Poets Laureate
+Q: इन Poets Laureate को उस क्रम में रखिए जिसमें वे इस पद पर रहे।
+[list]
+EXP: Dryden (1668) की जगह 1689 में Shadwell आए, 1692 में Tate, और Cibber 1730 से इस पद पर रहे। विकल्प a इसलिए खींचता है कि Tate ने *Absalom and Achitophel* के दूसरे भाग में Dryden के साथ काम किया, पर दोनों के बीच में Shadwell थे।
+
+N: 3
+T: Hudibras और Mac Flecknoe, burlesque
+Q: Assertion और Reason पढ़िए।
+Assertion (A): *Mac Flecknoe* और *Hudibras* उल्टे तरीकों से अपने विषय को हास्यास्पद बनाती हैं।
+Reason (R): *Mac Flecknoe* छोटे विषय को epic की शानदार शैली देती है, जबकि *Hudibras* गंभीर विषय, यानी धर्म के युद्धों, को नीची और मसख़री शैली में कहती है।
+a) A और R दोनों सही हैं, और R, A की व्याख्या करता है
+b) A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: पहला तरीका high burlesque या mock-heroic कहलाता है, दूसरा low burlesque, और Reason ठीक यही बताता है कि दोनों उल्टे कैसे हैं। विकल्प b तब सही होता जब Reason इन कविताओं के बारे में कोई और सच बताता।
+
+N: 4
+T: Dryden, Annus Mirabilis
+Q: Dryden की *Annus Mirabilis* के मुख्य विषय 1666 की कौन-सी दो घटनाएँ हैं?
+a) Charles II की वापसी और plague
+b) Cromwell की मौत और London की Great Fire
+c) Plague और Royal Society की स्थापना
+d) Dutch के साथ समुद्री युद्ध और London की Great Fire
+EXP: नाम का मतलब है "चमत्कारों का साल"। Dryden समुद्री लड़ाइयों और आग को ऐसी परीक्षा के रूप में दिखाते हैं जिससे London बच निकला। Plague मुख्य रूप से 1665 में फैला था, और राजा की 1660 की वापसी *Astraea Redux* का विषय है।
+
+N: 5
+T: Satire, पंक्तियाँ और कविताएँ
+Q: List I की पंक्ति को List II की कविता से मिलाइए।
+[table]
+EXP: पंक्ति A से *Mac Flecknoe* खुलती है, जैसे किसी राजा का झूठा मातम हो। B संगीत वाले ode का refrain है, C Johnson की कविता की शुरुआत से है, और D Achitophel यानी Shaftesbury का वर्णन है। पंक्ति A इंसान की इच्छाओं पर उपदेश जैसी लगती है, और विकल्प a का जाल यही है।
+
+N: 6
+T: Pope, The Rape of the Lock, sylphs
+Q: *The Rape of the Lock* में Ariel के अनुसार कौन-सी औरतें मरने के बाद हवा की sylphs बनती हैं?
+a) चंचल coquettes
+b) गंभीर prudes
+c) तेज़ मिज़ाज की झगड़ालू औरतें
+d) नरम, जल्दी मान जाने वाली औरतें
+EXP: Coquettes को दिखावा और हलचल पसंद है, इसलिए वे हवा में उठकर sylphs बनती हैं। Prudes नीचे धरती की gnomes बनती हैं, झगड़ालू औरतें आग की salamanders और नरम औरतें पानी की nymphs। Sylphs chastity की रक्षा करते हैं, इसलिए prudes वाला विकल्प खींचता है, पर prudes का साथी तो gnome Umbriel है।
+
+N: 7
+T: Pope, The Rape of the Lock, घटनाओं का क्रम
+Q: *The Rape of the Lock* की इन घटनाओं को उसी क्रम में रखिए जिसमें वे होती हैं।
+A. Umbriel का Cave of Spleen जाना
+B. Belinda का Thames पर नाव से जाना
+C. समझदारी और अच्छे मिज़ाज पर Clarissa का भाषण
+D. ताश के खेल में Belinda की जीत
+EXP: नाव Canto 2 में है, ताश का खेल (ombre) Canto 3 में, Cave of Spleen Canto 4 में और भाषण Canto 5 में। विकल्प c उन्हें खींचता है जिन्हें Canto 3 में कैंची देती हुई Clarissa याद है, पर उसका भाषण अंत में ही आता है।
+
+N: 8
+T: Pope, An Essay on Man
+Q: Pope की *An Essay on Man* के बारे में इनमें से कौन-से कथन सही हैं?
+A. यह Bolingbroke के नाम लिखी गई है।
+B. यह blank verse में है।
+C. इसमें चार epistles हैं।
+D. "The proper study of mankind is Man" इसी की पंक्ति है।
+a) केवल A, C और D
+b) केवल A, B और D
+c) केवल B और C
+d) A, B, C और D
+EXP: कविता heroic couplets में है, जैसे Pope की सारी मुख्य कविताएँ, इसलिए B ग़लत है। चार epistles इन पर हैं: मनुष्य और सृष्टि, स्वयं मनुष्य, समाज में मनुष्य, और सुख। B इसलिए खींचता है कि *The Prelude* जैसी लंबी दार्शनिक कविताएँ अक्सर blank verse में होती हैं।
+
+N: 9
+T: Gay, Trivia
+Q: John Gay की *Trivia* (1716) किस बारे में है?
+a) अमीर घरों में ताश के खेल
+b) Newgate जेल में चोरों की ज़िंदगी
+c) London की सड़कों पर पैदल चलना
+d) इंग्लैंड के गाँवों के चरवाहे
+EXP: पूरा नाम है *Trivia, or the Art of Walking the Streets of London*। यह कीचड़, गाड़ियों और जेबकतरों पर मज़ाक में लिखी गई सीख देने वाली कविता है। Newgate उनकी *Beggar's Opera* में है और चरवाहे *The Shepherd's Week* में, यानी b और d Gay की ही दूसरी रचनाएँ हैं।
+
+N: 10
+T: Dryden, Zimri का चित्र
+Q: "Was everything by starts, and nothing long; / But, in the course of one revolving moon, / Was chemist, fiddler, statesman, and buffoon." Zimri के इस चित्र में Dryden किसका मज़ाक उड़ाते हैं?
+EXP: Buckingham कई हुनर वाला पर चंचल आदमी था। उसने *The Rehearsal* (1671) में Dryden का मंच पर मज़ाक उड़ाया था, और यह चित्र उसी का जवाब है। Shaftesbury कविता का मुख्य निशाना है, इसलिए वह विकल्प खींचता है, पर उसका मुखौटा Achitophel है, जो चालाक और ख़तरनाक दिखाया गया है, बेवक़ूफ़ नहीं।
+
+N: 11
+T: Lady Mary Wortley Montagu
+Q: Lady Mary Wortley Montagu ने कविता में एक मज़ाक भरा जवाब लिखा, जिसमें किसी कविता के पीछे एक घटिया निजी कारण गढ़ा गया है। वह कविता कौन-सी थी?
+a) Pope की *The Rape of the Lock*
+b) Johnson की *London*
+c) Gay की *The Shepherd's Week*
+d) Swift की "The Lady's Dressing Room"
+EXP: उनकी कविता वे "reasons" बताती है जिनकी वजह से Dr Swift ने एक lady के कमरे का घिनौना चित्र लिखा, और उन्हें एक वेश्या का नाकाम ग्राहक बना देती है। Pope उनके सबसे जाने-माने दुश्मन थे, इसलिए a खींचता है, पर *The Rape of the Lock* दोनों की दोस्ती के दिनों की है।
+
+N: 12
+T: Johnson, The Vanity of Human Wishes
+Q: *The Vanity of Human Wishes* में किस नेता का नाम "To point a moral, or adorn a tale" के लिए बचा रह जाता है, यानी युद्ध के यश की बेकार इच्छा की मिसाल बनकर?
+a) Cardinal Wolsey
+b) Sweden के Charles XII
+c) Alexander the Great
+d) Duke of Marlborough
+EXP: Sweden के इस राजा ने Poltava में अपनी सेना खोई और एक छोटे-से क़िले के सामने मारा गया। Juvenal में जहाँ Hannibal है, वहाँ Johnson ने इसे रखा। Wolsey भी कविता में है, पर राजनीतिक सत्ता की मिसाल के रूप में, और Alexander Dryden के ode का पात्र है।

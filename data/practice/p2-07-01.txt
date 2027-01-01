@@ -1,0 +1,155 @@
+# id: pr-p2-07-01
+# title: Practice: The idea of culture, Williams and the Birmingham Centre
+# paper: 2
+# lesson: p2-07-01
+
+N: 1
+U: 7
+T: Arnold, class names
+Q: In *Culture and Anarchy*, which class does Matthew Arnold call the "Philistines"?
+a) The aristocracy
+b) The clergy
+c) The middle class
+d) The working class
+ANS: c
+EXP: The Philistines are the busy, self-satisfied middle class, Arnold's own class and his main target. The aristocracy are the Barbarians and the working class the Populace. He has no separate name for the clergy.
+
+N: 2
+U: 7
+T: Culture, key sentences
+Q: Match the description of culture with the writer.
+| A. A complex whole acquired by man as a member of society | I. T. S. Eliot |
+| B. Webs of significance that man himself has spun | II. F. R. Leavis |
+| C. Fine taste kept alive in each age by a very small minority | III. Clifford Geertz |
+| D. A people's way of life, which is also bound up with its religion | IV. E. B. Tylor |
+a) A-IV, B-III, C-II, D-I
+b) A-III, B-IV, C-II, D-I
+c) A-IV, B-I, C-II, D-III
+d) A-IV, B-III, C-I, D-II
+ANS: a
+EXP: "Complex whole" is Tylor's phrase, which removes b, and the webs are Geertz's, which removes c. Options a and d differ only in Eliot and Leavis: the word *minority* belongs to Leavis and the tie with religion to Eliot. Both are conservative, so the clue has to be the exact word.
+
+N: 3
+U: 7
+T: Founding texts, chronology
+Q: Arrange these books in the order of their publication.
+A. *The Making of the English Working Class*
+B. *The Uses of Literacy*
+C. *Subculture: The Meaning of Style*
+D. *Learning to Labour*
+E. *Culture and Society*
+a) E, B, A, C, D
+b) B, E, A, D, C
+c) B, A, E, D, C
+d) E, A, B, D, C
+ANS: b
+EXP: Hoggart 1957, Williams 1958, Thompson 1963, Willis 1977, Hebdige 1979. Hoggart comes one year before Williams, which removes a and d, and Thompson comes after both, which removes c.
+
+N: 4
+U: 7
+T: Williams, residual and archaic
+Q: Raymond Williams separates the "residual" from the "archaic". What makes an element of culture residual?
+a) It was formed in the past and has no place in the present.
+b) It is new and not yet accepted by the dominant culture.
+c) It is promoted by the state as national heritage.
+d) It was formed in the past but is still active in the present.
+ANS: d
+EXP: For Williams the residual comes from an earlier time but still works as a live element of today's culture, and it may even oppose the dominant. Option a describes the archaic, which is recognised wholly as an element of the past. Option b is the emergent.
+
+N: 5
+U: 7
+T: Williams, three levels of culture
+Q: Later generations keep a small number of Victorian novels and forget the rest. Which of Raymond Williams's terms names the result of this process?
+a) The selective tradition
+b) The lived culture
+c) The recorded culture
+d) The structure of feeling
+ANS: a
+EXP: The selective tradition is what later periods choose to keep and teach, and the choice is shaped by their own interests. Recorded culture is tempting, but it means everything that has survived, not only the chosen part.
+
+N: 6
+U: 7
+T: Hebdige, incorporation
+Q: A few years after punk began, fashion shops were selling ready-torn jackets with safety pins. What would Dick Hebdige call this?
+a) Homology
+b) Incorporation through the commodity form
+c) Incorporation through the ideological form
+d) Bricolage
+ANS: b
+EXP: When the signs of a subculture are turned into goods for sale, it is taken back into the mainstream by way of the commodity form. The ideological form would be newspapers that label punks as harmless or as monsters. Bricolage is the first step, when punks gave the pin a new meaning.
+
+N: 7
+U: 7
+T: Hoggart, two halves
+Q: Which statements are true of Richard Hoggart's *The Uses of Literacy*?
+A. It describes an older working-class life from close knowledge.
+B. It welcomes American-style mass entertainment as a liberation of the workers.
+C. It discusses the "scholarship boy" who is cut off from his class by education.
+D. It uses the framework of Gramsci's hegemony.
+a) A and B only
+b) B and D only
+c) A and C only
+d) C and D only
+ANS: c
+EXP: Hoggart writes warmly of the older order and with regret of the "candy-floss world" of mass entertainment, so B is false. Gramsci entered British cultural studies later, mainly through Stuart Hall in the 1970s, so D is false as well.
+
+N: 8
+U: 7
+T: Williams, cultural materialism
+Q: Read the assertion and the reason.
+Assertion (A): Raymond Williams rejects the view that culture merely reflects the economic base.
+Reason (R): For him writing, acting and broadcasting are themselves material practices with real effects.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: This is cultural materialism. Because cultural work is itself material, it cannot be only a shadow of something else, so R gives the ground for A. Option b tempts those who read R as a separate fact about the media.
+
+N: 9
+U: 7
+T: Willis, Learning to Labour
+Q: What is the central irony of Paul Willis's *Learning to Labour*?
+a) Girls do better at school but get worse jobs than boys.
+b) Teachers who support the lads harm their chances of work.
+c) Hard-working pupils end up in the same factory as the lads.
+d) The lads' rebellion against school prepares them for working-class jobs.
+ANS: d
+EXP: The lads see through the school's promises and refuse to conform, but the refusal itself leads them to manual work, so resistance helps to reproduce class. Girls are almost absent from the book, a silence that Angela McRobbie criticised.
+
+N: 10
+U: 7
+T: Geertz and Ryle
+Q: "Thick description" became famous through Clifford Geertz. From whom did he take the phrase?
+a) Claude Lévi-Strauss
+b) Bronislaw Malinowski
+c) Gilbert Ryle
+d) Ludwig Wittgenstein
+ANS: c
+EXP: Geertz says so himself and repeats Ryle's example of the wink and the twitch. Malinowski and Lévi-Strauss are anthropologists and look likelier, but Ryle was an Oxford philosopher.
+
+N: 11
+U: 7
+T: Williams, books and their subjects
+Q: Match the book by Raymond Williams with its subject.
+| A. *The Country and the City* | I. A reply to George Steiner |
+| B. *Modern Tragedy* | II. The idea of culture from Burke to Orwell |
+| C. *Culture and Society* | III. Pastoral images and the labour they hide |
+| D. *Television: Technology and Cultural Form* | IV. Planned flow |
+a) A-II, B-I, C-III, D-IV
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-II, C-I, D-IV
+d) A-III, B-I, C-IV, D-II
+ANS: b
+EXP: "Flow" can only be television, which removes d. Steiner wrote *The Death of Tragedy*, so *Modern Tragedy* is the reply to him, which removes c. The pastoral belongs to the country and not to *Culture and Society*, which removes a.
+
+N: 12
+U: 7
+T: E. P. Thompson on Williams
+Q: Which criticism did E. P. Thompson make of Raymond Williams's definition of culture as a whole way of life?
+a) Culture should be seen as a whole way of struggle.
+b) Culture should be limited to recorded works.
+c) Culture should be explained through language alone.
+d) Culture should be left to anthropologists.
+ANS: a
+EXP: In his review of *The Long Revolution* Thompson objected that "way of life" sounds peaceful and hides conflict between classes, so he spoke of struggle. Option c would be the structuralist position, which Thompson attacked.

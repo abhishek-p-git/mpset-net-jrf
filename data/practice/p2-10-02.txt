@@ -1,0 +1,154 @@
+# id: pr-p2-10-02
+# title: Practice: Sources, libraries, bibliography and editing
+# paper: 2
+# lesson: p2-10-02
+
+N: 1
+U: 10
+T: Stemma, shared errors
+Q: Four manuscripts of a poem survive. P and R have the same three meaningless readings, which are absent from Q and S. All four have the same correct reading in line 40. What may the editor conclude?
+a) All four come directly from the author's own copy, because they agree in line 40
+b) Q and S must come from one lost parent, because neither has the three errors
+c) P and R probably come from one lost parent that already had the errors
+d) R must be the oldest manuscript, because it has the most errors
+ANS: c
+EXP: Shared errors show shared descent, since two scribes hardly invent the same nonsense independently. Option b is the tempting one, but the mere absence of an error, like a shared correct reading, proves nothing about kinship. The number of errors says nothing certain about age.
+
+N: 2
+U: 10
+T: Octavo
+Q: A printer folds each sheet three times. What is the format, and how many pages does one sheet give?
+a) Octavo, 16 pages
+b) Octavo, 8 pages
+c) Quarto, 8 pages
+d) Sextodecimo, 16 pages
+ANS: a
+EXP: Each fold doubles the leaves: 2, 4, 8. Eight leaves make an octavo, and each leaf has two pages, so 16. Option b gives the number of leaves and forgets that a leaf has two sides.
+
+N: 3
+U: 10
+T: Greg, accidentals and substantives
+Q: In W. W. Greg's terms, which of these differences between two early editions is a *substantive* variant?
+a) "honour" and "honor"
+b) a semicolon and a comma after the same word
+c) "Nature" and "nature"
+d) "solid flesh" and "sallied flesh"
+ANS: d
+EXP: Substantives are the words themselves, the readings that carry meaning, and "solid" (the Folio *Hamlet*) is another word than "sallied" (the quarto of 1604-05). Spelling, punctuation and capitals are accidentals. Option c can tempt a critic, since a capital N may look meaningful, but Greg counts capitals among the accidentals.
+
+N: 4
+U: 10
+T: Textual scholars and their books
+Q: Match List I with List II.
+| A. Fredson Bowers | I. *Bibliography and the Sociology of Texts* |
+| B. D. F. McKenzie | II. *A Critique of Modern Textual Criticism* |
+| C. Jerome McGann | III. *An Introduction to Bibliography for Literary Students* |
+| D. R. B. McKerrow | IV. *Principles of Bibliographical Description* |
+a) A-III, B-II, C-I, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-I, B-IV, C-II, D-III
+ANS: b
+EXP: Bowers is the great describer of books (1949), and McKerrow wrote the older introduction for students (1927). McKenzie and McGann both see the text as a social product, which is why c exchanges them; the word "sociology" belongs to McKenzie (1986), the "critique" to McGann (1983).
+
+N: 5
+U: 10
+T: McGann, two codes
+Q: The view that a book speaks through "bibliographical codes" such as typeface, paper and layout as well as through its "linguistic code" is developed in:
+a) *The Art of Literary Research*
+b) *Principles of Textual Criticism*
+c) *The Textual Condition*
+d) "The Rationale of Copy-Text"
+ANS: c
+EXP: Jerome McGann developed the two codes in *The Textual Condition* (1991). Thorpe's *Principles of Textual Criticism* defends the author's intention, and Greg's "Rationale" looks at spelling and punctuation only to decide which text to follow, not as carriers of meaning.
+
+N: 6
+U: 10
+T: Kinds of edition
+Q: Match the edition in List I with its kind in List II.
+| A. Allt and Alspach's Yeats (1957) | I. Critical edition from many manuscripts |
+| B. Valerie Eliot's *The Waste Land* drafts (1971) | II. Synoptic edition |
+| C. Hans Walter Gabler's *Ulysses* (1984) | III. Variorum edition |
+| D. The Bhandarkar *Mahabharata* | IV. Facsimile with transcript |
+a) A-III, B-IV, C-II, D-I
+b) A-III, B-II, C-IV, D-I
+c) A-I, B-IV, C-II, D-III
+d) A-II, B-IV, C-III, D-I
+ANS: a
+EXP: The Yeats volume prints all the variants, so it is a variorum, and the Eliot volume shows photographs of the drafts beside a transcript. Gabler set out the growth of *Ulysses* stage by stage. Option c is tempting because a variorum and a critical edition both give variants, but the Pune editors rebuilt one text from many manuscripts.
+
+N: 7
+U: 10
+T: Shakespeare in print, order
+Q: Arrange these in chronological order.
+A. The First Folio
+B. The first "bad" quarto of *Hamlet*
+C. The New Variorum Shakespeare begins
+D. The quarto of *King Lear*
+E. Theobald's edition with "a' babbled of green fields"
+a) B, D, E, A, C
+b) D, B, A, E, C
+c) B, A, D, C, E
+d) B, D, A, E, C
+ANS: d
+EXP: *Hamlet* Q1 is of 1603, the *Lear* quarto of 1608, the First Folio of 1623, Theobald's edition of 1733 and Furness's New Variorum of 1871. Quartos of single plays come before the collected Folio, and editors come after both. Option a puts an eighteenth-century editor before the Folio he was correcting.
+
+N: 8
+U: 10
+T: Primary and secondary sources
+Q: For which of these projects would the book reviews of 1847-48 be *primary* sources?
+a) A study of imagery in *Jane Eyre*
+b) A study of how *Jane Eyre* was received by its first readers
+c) A study of Charlotte Bronte's use of the Gothic
+d) A comparison of *Jane Eyre* and *Wide Sargasso Sea*
+ANS: b
+EXP: The class of a source depends on the question. If the subject is the reception of the novel, the reviews are the very thing under study. In the other three the novels are primary, and the reviews only say something about them.
+
+N: 9
+U: 10
+T: Scribal errors
+Q: A scribe copies a poem in which lines 12 and 15 both end in "the sea", and leaves out lines 13 to 15. What is this error called?
+a) Dittography
+b) Emendation
+c) Homeoteleuton (eye-skip)
+d) *Lectio difficilior*
+ANS: c
+EXP: The words mean "same ending": the scribe looked back at the page, found the second "the sea" and went on from there. Dittography is the opposite fault, writing something twice. Emendation is the editor's correction, not the scribe's mistake.
+
+N: 10
+U: 10
+T: Greg, copy-text
+Q: Assertion (A): An editor who follows Greg may take a word from the third edition although the first edition is the copy-text.
+Reason (R): For Greg the copy-text has authority in accidentals, while substantive readings are left to the editor's judgement.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: The division into accidentals and substantives is exactly what sets the editor free to accept a later word, if it looks like the author's revision. So R explains A. If you thought that an editor must follow the copy-text in everything, that is the "tyranny" Greg wrote against.
+
+N: 11
+U: 10
+T: Libraries and places
+Q: Match the library with its place.
+| A. Khuda Bakhsh Oriental Public Library | I. Thanjavur |
+| B. Sarasvati Mahal Library | II. Washington |
+| C. Folger Shakespeare Library | III. Oxford |
+| D. Bodleian Library | IV. Patna |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-I, C-III, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: Khuda Bakhsh is in Patna and the Sarasvati Mahal is the palace library of Thanjavur. The trap is c: the world's largest Shakespeare collection is not in England but in Washington, while the Bodleian is the library of Oxford University.
+
+N: 12
+U: 10
+T: Analytical bibliography at work
+Q: In 1934 John Carter and Graham Pollard showed that rare pamphlets sold by T. J. Wise were forgeries, by examining their paper and type. This is an example of:
+a) enumerative bibliography
+b) annotated bibliography
+c) recension
+d) analytical bibliography
+ANS: d
+EXP: Evidence from the physical make-up of single copies is the field of analytical bibliography. Enumerative bibliography would only have listed the pamphlets. Recension compares the readings of manuscripts, and no reading was compared here.

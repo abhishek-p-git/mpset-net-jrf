@@ -1,0 +1,160 @@
+# id: pr-p2-02-06
+# title: Practice: Dryden, Pope and the satirists
+# paper: 2
+# lesson: p2-02-06
+
+N: 1
+U: 2
+T: Dryden, The Hind and the Panther
+Q: Match the beast in Dryden's *The Hind and the Panther* with the Church or sect it stands for.
+|! List I | List II |
+| A. The milk-white Hind | I. The Church of England |
+| B. The spotted Panther | II. The Presbyterians |
+| C. The Wolf | III. The Church of Rome |
+| D. The bloody Bear | IV. The Independents |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-II, C-I, D-IV
+d) A-III, B-I, C-IV, D-II
+ANS: b
+EXP: Dryden wrote the poem as a new Catholic, so the pure white Hind is Rome and the handsome but spotted Panther is the Anglican Church. Option a gives the Hind to the Church of England, which would suit *Religio Laici* of 1682 but not this poem of 1687.
+
+N: 2
+U: 2
+T: Poets Laureate after Dryden
+Q: Arrange these Poets Laureate in the order in which they held the post.
+A. Colley Cibber
+B. Thomas Shadwell
+C. John Dryden
+D. Nahum Tate
+a) C, D, B, A
+b) D, C, B, A
+c) C, B, D, A
+d) C, B, A, D
+ANS: c
+EXP: Dryden (1668) was replaced by Shadwell in 1689, Tate followed in 1692, and Cibber held the post from 1730. Option a tempts because Tate worked with Dryden on the second part of *Absalom and Achitophel*, but Shadwell came between them.
+
+N: 3
+U: 2
+T: Hudibras and Mac Flecknoe, burlesque
+Q: Read the assertion and the reason.
+Assertion (A): *Mac Flecknoe* and *Hudibras* make their subjects ridiculous by opposite methods.
+Reason (R): *Mac Flecknoe* gives a small subject a grand epic style, while *Hudibras* treats a grave subject, the religious wars, in a low and clownish style.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: The first method is called high burlesque or mock-heroic, the second low burlesque, and the reason says exactly how they are opposite. Option b would be right only if the reason gave some other true fact about the poems.
+
+N: 4
+U: 2
+T: Dryden, Annus Mirabilis
+Q: Which two events of 1666 are the main subjects of Dryden's *Annus Mirabilis*?
+a) The return of Charles II and the plague
+b) The death of Cromwell and the Great Fire of London
+c) The plague and the founding of the Royal Society
+d) The naval war with the Dutch and the Great Fire of London
+ANS: d
+EXP: The title means "year of wonders", and Dryden presents the sea fights and the fire as trials that London survived. The plague raged mainly in 1665, and the king's return of 1660 is the subject of *Astraea Redux*.
+
+N: 5
+U: 2
+T: Satire, lines and poems
+Q: Match the line in List I with the poem in List II.
+|! List I | List II |
+| A. "All human things are subject to decay" | I. *The Vanity of Human Wishes* |
+| B. "None but the brave deserves the fair" | II. *Absalom and Achitophel* |
+| C. "Survey mankind, from China to Peru" | III. *Mac Flecknoe* |
+| D. "Great wits are sure to madness near allied" | IV. *Alexander's Feast* |
+a) A-I, B-IV, C-III, D-II
+b) A-III, B-II, C-I, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: c
+EXP: Line A opens *Mac Flecknoe* as a mock royal funeral, B is the refrain of the music ode, C is from Johnson's opening, and D describes Achitophel, that is, Shaftesbury. Line A sounds like a sermon on human wishes, which is the trap in option a.
+
+N: 6
+U: 2
+T: Pope, The Rape of the Lock, sylphs
+Q: According to Ariel in *The Rape of the Lock*, which women turn into sylphs of the air after death?
+a) Light coquettes
+b) Grave prudes
+c) Fiery scolds
+d) Soft, yielding women
+ANS: a
+EXP: Coquettes, who love show and movement, rise into the air and become sylphs. Prudes sink down as gnomes of the earth, scolds become salamanders of the fire and soft women nymphs of the water. Prudes are the tempting choice because sylphs protect chastity, but it is a gnome, Umbriel, who belongs to them.
+
+N: 7
+U: 2
+T: Pope, The Rape of the Lock, order of events
+Q: Arrange these events of *The Rape of the Lock* in the order in which they happen.
+A. Umbriel visits the Cave of Spleen
+B. Belinda sails up the Thames
+C. Clarissa speaks on good sense and good humour
+D. Belinda wins at a game of cards
+a) B, A, D, C
+b) D, B, A, C
+c) B, D, C, A
+d) B, D, A, C
+ANS: d
+EXP: The boat is in Canto 2, the card game (ombre) in Canto 3, the Cave of Spleen in Canto 4 and the speech in Canto 5. Option c tempts those who remember Clarissa with the scissors in Canto 3, but her speech comes only at the end.
+
+N: 8
+U: 2
+T: Pope, An Essay on Man
+Q: Which of these statements about Pope's *An Essay on Man* are correct?
+A. It is addressed to Bolingbroke.
+B. It is written in blank verse.
+C. It has four epistles.
+D. It contains the line "The proper study of mankind is Man".
+a) A, C and D only
+b) A, B and D only
+c) B and C only
+d) A, B, C and D
+ANS: a
+EXP: The poem is in heroic couplets, as all Pope's major poems are, so B is false. The four epistles treat man and the universe, man himself, man in society, and happiness. Statement B tempts because blank verse is the usual form of long philosophical poems such as *The Prelude*.
+
+N: 9
+U: 2
+T: Gay, Trivia
+Q: What is John Gay's *Trivia* (1716) about?
+a) Card games in fashionable houses
+b) The life of thieves in Newgate prison
+c) Walking the streets of London
+d) Shepherds in the English countryside
+ANS: c
+EXP: The full title is *Trivia, or the Art of Walking the Streets of London*, a mock-instructive poem on mud, coaches and pickpockets. Newgate belongs to his *Beggar's Opera* and the shepherds to *The Shepherd's Week*, so b and d are other works by Gay.
+
+N: 10
+U: 2
+T: Dryden, portrait of Zimri
+Q: "Was everything by starts, and nothing long; / But, in the course of one revolving moon, / Was chemist, fiddler, statesman, and buffoon." Whom does Dryden mock in this portrait of Zimri?
+a) The Earl of Shaftesbury
+b) The Duke of Buckingham
+c) Titus Oates
+d) The Duke of Monmouth
+ANS: b
+EXP: Buckingham was a restless man of many talents who had laughed at Dryden on the stage in *The Rehearsal* (1671), and this portrait is the answer. Shaftesbury is the tempting choice because he is the chief target of the poem, but his mask is Achitophel, who is drawn as clever and dangerous and not as silly.
+
+N: 11
+U: 2
+T: Lady Mary Wortley Montagu
+Q: Lady Mary Wortley Montagu wrote a mocking verse reply that invents a low personal motive behind which poem?
+a) Pope's *The Rape of the Lock*
+b) Johnson's *London*
+c) Gay's *The Shepherd's Week*
+d) Swift's "The Lady's Dressing Room"
+ANS: d
+EXP: Her poem gives "the reasons that induced Dr Swift" to write his disgusted picture of a lady's room, and makes him the disappointed customer of a prostitute. Pope is the tempting choice because he was her best-known enemy, but *The Rape of the Lock* dates from their friendly years.
+
+N: 12
+U: 2
+T: Johnson, The Vanity of Human Wishes
+Q: In *The Vanity of Human Wishes*, which leader's name is left "To point a moral, or adorn a tale", as the example of the vain wish for military glory?
+a) Cardinal Wolsey
+b) Charles XII of Sweden
+c) Alexander the Great
+d) The Duke of Marlborough
+ANS: b
+EXP: The Swedish king lost his army at Poltava and died before a small fortress. Johnson puts him where Juvenal had Hannibal. Wolsey is also in the poem, but as the example of political power, and Alexander belongs to Dryden's ode.

@@ -1,0 +1,156 @@
+# id: pr-p2-02-10
+# title: Practice: The Victorians
+# paper: 2
+# lesson: p2-02-10
+
+N: 1
+U: 2
+T: Browning, The Lost Leader
+Q: "Just for a handful of silver he left us, / Just for a riband to stick in his coat." Which poet was in Browning's mind when he wrote "The Lost Leader"?
+a) P. B. Shelley
+b) Alfred Tennyson
+c) Robert Southey
+d) William Wordsworth
+ANS: d
+EXP: The young Browning was hurt that Wordsworth, once a radical, had taken a government pension and then the laurel (1843). The poem came out in 1845. Tennyson was not Laureate until 1850, and Southey, who had turned conservative long before, was not the leader whom young liberals had loved. Shelley was Browning's hero.
+
+N: 2
+U: 2
+T: Browning, silent listeners
+Q: Match the speaker with the person who listens.
+| A. Andrea del Sarto | I. The night watch |
+| B. Bishop Blougram | II. A Count's envoy |
+| C. Fra Lippo Lippi | III. Lucrezia |
+| D. The Duke of Ferrara | IV. Gigadibs |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-IV, B-III, C-II, D-I
+ANS: a
+EXP: Andrea talks to his wife Lucrezia, and only a and b have that pair. Gigadibs is the journalist who dines with the Bishop, which settles a. Lippo is stopped in the street by the watch, and the Duke speaks to the envoy who has come about his next bride.
+
+N: 3
+U: 2
+T: Victorian poetry, order of publication
+Q: Arrange these books in the order of publication.
+A. *Goblin Market and Other Poems*
+B. *Men and Women*
+C. *A Shropshire Lad*
+D. *In Memoriam A. H. H.*
+E. *Poems and Ballads* (Swinburne, first series)
+a) B, D, A, E, C
+b) D, B, A, E, C
+c) D, A, B, C, E
+d) D, B, E, A, C
+ANS: b
+EXP: The years are 1850, 1855, 1862, 1866 and 1896. The hard pair is *Goblin Market* and *Poems and Ballads*: Christina Rossetti's book of 1862 was the first success of the Pre-Raphaelite circle, and Swinburne's scandal came four years later. Option d reverses them.
+
+N: 4
+U: 2
+T: Tennyson, In Memoriam
+Q: Which statements about *In Memoriam A. H. H.* are correct?
+A. Its stanza is four tetrameter lines rhyming abba.
+B. It mourns the poet Arthur Hugh Clough.
+C. It was printed before *On the Origin of Species*.
+D. It closes in trust and not in despair.
+E. It is a pastoral elegy with shepherds and nymphs.
+a) A, B and C only
+b) B, D and E only
+c) A, C and D only
+d) A, D and E only
+ANS: c
+EXP: The A. H. H. of the title is Arthur Henry Hallam, and Clough is mourned in Arnold's "Thyrsis", so B is wrong. The poem has no shepherds: it is an elegy, but not a pastoral one, so E is wrong too. It appeared in 1850, and Darwin's book in 1859.
+
+N: 5
+U: 2
+T: Hopkins, publication
+Q: Assertion (A): Hopkins, who died in 1889, is often studied with the poets of the twentieth century.
+Reason (R): The first edition of his poems did not appear until 1918.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Readers met his broken syntax and sprung rhythm only after the First World War, side by side with Eliot and Pound. So the late edition, by Robert Bridges, is the reason why he is placed with the moderns. By birth and education he is a Victorian.
+
+N: 6
+U: 2
+T: Arnold, Oxford poems
+Q: Which poem by Matthew Arnold calls Oxford "that sweet city with her dreaming spires"?
+a) "The Scholar-Gipsy"
+b) "Thyrsis"
+c) "Dover Beach"
+d) "Memorial Verses"
+ANS: b
+EXP: The phrase is from "Thyrsis", the elegy for Clough. "The Scholar-Gipsy" is the tempting answer, since both poems walk over the same hills near Oxford and share a stanza. Remember that the friend who shared the dream is dead in "Thyrsis", so the poet looks down on the city alone.
+
+N: 7
+U: 2
+T: Barrett Browning, Sonnets from the Portuguese
+Q: Assertion (A): The poems in *Sonnets from the Portuguese* are translations of Portuguese love sonnets.
+Reason (R): Elizabeth Barrett Browning chose a title that would hide how personal the poems were.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: d
+EXP: The forty-four sonnets are her own, on her love for Robert Browning, so A is false. R is true: the title makes them look like translations. Options a and b are for a reader who takes the title at its word.
+
+N: 8
+U: 2
+T: Hardy, The Convergence of the Twain
+Q: Which poem by Thomas Hardy was written on the loss of the *Titanic*?
+a) "Channel Firing"
+b) "The Darkling Thrush"
+c) "The Convergence of the Twain"
+d) "In Time of 'The Breaking of Nations'"
+ANS: c
+EXP: "Twain" is an old word for two: the ship and the iceberg grow up apart until the "Immanent Will" brings them together in April 1912. "Channel Firing" also has the sea and the modern machine, but it is about naval guns at practice before the war.
+
+N: 9
+U: 2
+T: FitzGerald, Rubáiyát stanza
+Q: What is the rhyme scheme of the quatrain in FitzGerald's *Rubáiyát of Omar Khayyám*?
+a) abab
+b) abba
+c) aaba
+d) abcb
+ANS: c
+EXP: The third line is left unrhymed, and the fourth brings the rhyme back like a door closing. Option b is the stanza of *In Memoriam*, option a that of Gray's *Elegy* and option d that of the ballad. Four stanzas of four lines, four different schemes: a favourite place for a mistake.
+
+N: 10
+U: 2
+T: Morris, The Earthly Paradise
+Q: Which poet calls himself "the idle singer of an empty day"?
+a) A. C. Swinburne
+b) William Morris
+c) Ernest Dowson
+d) Dante Gabriel Rossetti
+ANS: b
+EXP: The words are a refrain in the opening verses of *The Earthly Paradise* (1868-70), where Morris offers old tales as rest from "six counties overhung with smoke". Dowson tempts because the weary tone sounds like the 1890s, but Morris was neither idle nor a poet of the Decadence.
+
+N: 11
+U: 2
+T: Victorian long poems, characters
+Q: Match the characters with the works.
+| A. Romney | I. *The Ring and the Book* |
+| B. Ida | II. *Enoch Arden* |
+| C. Caponsacchi | III. *Aurora Leigh* |
+| D. Annie | IV. *The Princess* |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-I, C-II, D-IV
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Romney is the cousin whom Aurora first refuses, and Ida is the princess who founds a university for women. Caponsacchi is the priest who tries to save Pompilia. Annie marries Philip when she believes that Enoch is dead. Option a swaps the two poems about women and learning.
+
+N: 12
+U: 2
+T: Swinburne, Ave atque Vale
+Q: For whom is Swinburne's elegy "Ave atque Vale" written?
+a) Charles Baudelaire
+b) Arthur Hallam
+c) Arthur Hugh Clough
+d) John Keats
+ANS: a
+EXP: Swinburne admired the author of *Les Fleurs du mal*, and wrote the elegy when a false report of his death reached him in 1867. Baudelaire did die later in that year. Hallam, Clough and Keats have their elegies by Tennyson, Arnold and Shelley. The Latin title, "hail and farewell", is from Catullus.

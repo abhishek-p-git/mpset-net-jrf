@@ -1,0 +1,87 @@
+N: 1
+T: Stemma, साझा गलतियाँ
+Q: एक कविता के चार manuscripts बचे हैं। P और R में वही तीन बेमतलब readings हैं, जो Q और S में नहीं हैं। पंक्ति 40 में चारों में एक ही सही reading है। Editor क्या निष्कर्ष निकाल सकता है?
+a) चारों सीधे लेखक की अपनी प्रति से निकले हैं, क्योंकि पंक्ति 40 में वे एक जैसे हैं
+b) Q और S किसी एक खोई हुई प्रति से निकले होंगे, क्योंकि दोनों में वे तीन गलतियाँ नहीं हैं
+c) P और R शायद किसी एक खोई हुई प्रति से निकले हैं, जिसमें ये गलतियाँ पहले से थीं
+d) R सबसे पुराना manuscript है, क्योंकि उसमें सबसे ज़्यादा गलतियाँ हैं
+EXP: साझा गलतियाँ साझा वंश दिखाती हैं, क्योंकि दो scribes अलग-अलग बैठकर एक ही बकवास शायद ही गढ़ते हैं। ललचाने वाला विकल्प b है, पर किसी गलती का न होना, साझा सही reading की तरह, रिश्ते के बारे में कुछ साबित नहीं करता। गलतियों की गिनती से उम्र का पक्का पता नहीं चलता।
+
+N: 2
+T: Octavo
+Q: एक printer हर sheet को तीन बार मोड़ता है। Format क्या है, और एक sheet से कितने pages बनते हैं?
+EXP: हर मोड़ leaves को दुगना करता है: 2, 4, 8। आठ leaves से octavo बनता है, और हर leaf के दो pages होते हैं, यानी 16। विकल्प b leaves की गिनती दे देता है और भूल जाता है कि पत्ते के दो पहलू होते हैं।
+
+N: 3
+T: Greg, accidentals और substantives
+Q: W. W. Greg की भाषा में, दो शुरुआती editions के बीच का इनमें से कौन-सा फ़र्क *substantive* variant है?
+a) "honour" और "honor"
+b) एक ही शब्द के बाद semicolon और comma
+c) "Nature" और "nature"
+d) "solid flesh" और "sallied flesh"
+EXP: Substantives खुद शब्द हैं, यानी वे readings जिनमें अर्थ होता है, और "solid" (Folio का *Hamlet*) "sallied" (1604-05 का quarto) से अलग शब्द है। Spelling, punctuation और capitals accidentals हैं। विकल्प c critic को ललचा सकता है, क्योंकि बड़ा N अर्थ वाला लग सकता है, पर Greg capitals को accidentals में गिनते हैं।
+
+N: 4
+T: Textual scholars और उनकी किताबें
+Q: List I को List II से मिलाइए।
+[table]
+EXP: Bowers किताबों का वर्णन करने वाले बड़े scholar हैं (1949), और McKerrow ने विद्यार्थियों के लिए पुरानी introduction लिखी (1927)। McKenzie और McGann दोनों text को social product मानते हैं, इसीलिए c दोनों की अदला-बदली करता है; "sociology" शब्द McKenzie का है (1986), "critique" McGann का (1983)।
+
+N: 5
+T: McGann, दो codes
+Q: किताब अपने "linguistic code" के साथ-साथ typeface, काग़ज़ और सजावट जैसे "bibliographical codes" से भी बोलती है, यह विचार किस रचना में आगे बढ़ाया गया है?
+EXP: Jerome McGann ने ये दो codes *The Textual Condition* (1991) में समझाए। Thorpe की *Principles of Textual Criticism* लेखक के इरादे का बचाव करती है, और Greg का "Rationale" spelling और punctuation को केवल यह तय करने के लिए देखता है कि किस text के पीछे चलें, उन्हें अर्थ वाली चीज़ नहीं मानता।
+
+N: 6
+T: Editions के प्रकार
+Q: List I के edition को List II में दिए प्रकार से मिलाइए।
+| A. Allt और Alspach का Yeats (1957) | I. कई manuscripts से बना critical edition |
+| B. Valerie Eliot का *The Waste Land* के drafts का edition (1971) | II. Synoptic edition |
+| C. Hans Walter Gabler का *Ulysses* (1984) | III. Variorum edition |
+| D. Bhandarkar का *Mahabharata* | IV. Transcript के साथ facsimile |
+EXP: Yeats वाली किताब सारे variants छापती है, इसलिए वह variorum है, और Eliot वाली किताब drafts की तस्वीरों के साथ transcript देती है। Gabler ने दिखाया कि *Ulysses* कदम-दर-कदम कैसे बढ़ा। विकल्प c ललचाता है, क्योंकि variorum और critical edition दोनों variants देते हैं, पर Pune के editors ने बहुत-से manuscripts से एक text फिर से बनाया।
+
+N: 7
+T: छपा हुआ Shakespeare, क्रम
+Q: इन्हें समय के क्रम में रखिए।
+A. First Folio
+B. *Hamlet* का पहला "bad" quarto
+C. New Variorum Shakespeare की शुरुआत
+D. *King Lear* का quarto
+E. Theobald का edition, जिसमें "a' babbled of green fields" है
+EXP: *Hamlet* Q1 1603 का है, *Lear* का quarto 1608 का, First Folio 1623 का, Theobald का edition 1733 का और Furness का New Variorum 1871 का। अलग-अलग नाटकों के quartos संकलित Folio से पहले आते हैं, और editors दोनों के बाद। विकल्प a अठारहवीं सदी के editor को उसी Folio से पहले रख देता है जिसे वे सुधार रहे थे।
+
+N: 8
+T: Primary और secondary sources
+Q: इनमें से किस project के लिए 1847-48 की book reviews *primary* sources होंगी?
+a) *Jane Eyre* की imagery का अध्ययन
+b) *Jane Eyre* के पहले पाठकों ने उसे कैसे लिया, इसका अध्ययन
+c) Charlotte Bronte ने Gothic का इस्तेमाल कैसे किया, इसका अध्ययन
+d) *Jane Eyre* और *Wide Sargasso Sea* की तुलना
+EXP: Source का वर्ग सवाल पर निर्भर है। अगर विषय उपन्यास का स्वागत है, तो reviews ही वह चीज़ हैं जिसका अध्ययन हो रहा है। बाकी तीनों में उपन्यास primary हैं, और reviews केवल उनके बारे में कुछ कहती हैं।
+
+N: 9
+T: Scribes की गलतियाँ
+Q: एक scribe ऐसी कविता की नकल कर रहा है जिसमें पंक्ति 12 और 15 दोनों "the sea" पर खत्म होती हैं, और वह पंक्ति 13 से 15 छोड़ देता है। इस गलती को क्या कहते हैं?
+EXP: इस शब्द का मतलब है "एक जैसा अंत": scribe ने पन्ने पर वापस देखा, उसकी नज़र दूसरे "the sea" पर पड़ी और वह वहीं से आगे बढ़ गया। Dittography इसकी उल्टी गलती है, किसी चीज़ को दो बार लिखना। Emendation editor का सुधार है, scribe की गलती नहीं।
+
+N: 10
+T: Greg, copy-text
+Q: Assertion (A): Greg के पीछे चलने वाला editor तीसरे edition से कोई शब्द ले सकता है, भले ही copy-text पहला edition हो।
+Reason (R): Greg के लिए copy-text का अधिकार accidentals में है, जबकि substantive readings editor के फ़ैसले पर छोड़ी जाती हैं।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: Accidentals और substantives का यही बँटवारा editor को आज़ाद करता है कि बाद का शब्द ले ले, अगर वह लेखक का अपना सुधार लगे। इसलिए R, A को समझाता है। अगर आपको लगा कि editor को हर बात में copy-text के पीछे चलना होगा, तो वह वही "tyranny" है जिसके खिलाफ़ Greg ने लिखा।
+
+N: 11
+T: Libraries और जगहें
+Q: Library को उसकी जगह से मिलाइए।
+[table]
+EXP: Khuda Bakhsh Patna में है और Sarasvati Mahal Thanjavur के महल की library है। जाल c है: Shakespeare का दुनिया का सबसे बड़ा संग्रह इंग्लैंड में नहीं, Washington में है, जबकि Bodleian Oxford University की library है।
+
+N: 12
+T: Analytical bibliography काम करते हुए
+Q: 1934 में John Carter और Graham Pollard ने काग़ज़ और type की जाँच करके दिखाया कि T. J. Wise के बेचे दुर्लभ pamphlets जाली थे। यह किसका उदाहरण है?
+EXP: एक-एक प्रति की भौतिक बनावट से मिला सबूत analytical bibliography का क्षेत्र है। Enumerative bibliography तो pamphlets की केवल सूची बनाती। Recension manuscripts की readings मिलाती है, और यहाँ कोई reading मिलाई ही नहीं गई।

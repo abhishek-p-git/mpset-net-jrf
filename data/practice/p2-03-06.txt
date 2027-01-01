@@ -1,0 +1,155 @@
+# id: pr-p2-03-06
+# title: Practice: James, Conrad, Kipling, Wells, Bennett, Forster
+# paper: 2
+# lesson: p2-03-06
+
+N: 1
+U: 3
+T: Henry James, heroines
+Q: Match the characters with the works by Henry James.
+| A. Milly Theale | I. *Washington Square* |
+| B. Maggie Verver | II. *The Bostonians* |
+| C. Catherine Sloper | III. *The Wings of the Dove* |
+| D. Verena Tarrant | IV. *The Golden Bowl* |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-IV, C-II, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: c
+EXP: Milly is the dying American heiress of 1902, and Maggie the wife who learns of her husband's affair in 1904. Option a swaps these two late novels, which is the usual slip. Verena, the young speaker for women's rights, belongs to Boston, and Catherine to New York.
+
+N: 2
+U: 3
+T: Forster, A Passage to India
+Q: E. M. Forster took the title *A Passage to India* from
+a) a ballad by Rudyard Kipling
+b) a poem by Walt Whitman
+c) an essay by T. B. Macaulay
+d) a novel by Flora Annie Steel
+ANS: b
+EXP: Whitman's "Passage to India" celebrates the opening of the Suez Canal and hopes that the whole world will be joined. Forster's novel doubts it. Kipling is the tempting name because of India, but his line on the subject is "East is East, and West is West".
+
+N: 3
+U: 3
+T: Conrad, aim of the novelist
+Q: "My task which I am trying to achieve is, by the power of the written word to make you hear, to make you feel - it is, before all, to make you *see*." This is from the preface to
+a) Ford Madox Ford's *The Good Soldier*
+b) Henry James's *The Ambassadors*
+c) Joseph Conrad's *The Secret Agent*
+d) Joseph Conrad's *The Nigger of the 'Narcissus'*
+ANS: d
+EXP: The preface of 1897 is Conrad's main statement of his art and a key text for impressionism in fiction. Option c has the right author but the wrong book. James's prefaces speak of point of view and construction, not of making the reader see by the written word.
+
+N: 4
+U: 3
+T: Forster, chronology
+Q: Arrange these novels by E. M. Forster in the order of publication.
+A. *A Room with a View*
+B. *The Longest Journey*
+C. *Howards End*
+D. *Where Angels Fear to Tread*
+a) D, B, A, C
+b) D, A, B, C
+c) B, D, A, C
+d) A, D, B, C
+ANS: a
+EXP: The years are 1905, 1907, 1908 and 1910. *Howards End* closes every option, so the work is in the first three. Option b is tempting because the two Italian novels seem to belong together, but *The Longest Journey* stands between them.
+
+N: 5
+U: 3
+T: Kipling, Kim
+Q: Which statements about Kipling's *Kim* are correct?
+A. Kim is the orphan son of an Irish soldier.
+B. He travels with a Tibetan lama who is looking for a sacred river.
+C. He is trained for the Great Game, the secret struggle between Britain and Russia.
+D. The novel ends with Kim leading a revolt against the British.
+a) A and B only
+b) A, B and C only
+c) B, C and D only
+d) A, C and D only
+ANS: b
+EXP: A, B and C give the three threads of the novel: birth, pilgrimage and spying. D is false. Edward Said's complaint is exactly that Kipling never lets Kim feel a real conflict between India and the empire he serves.
+
+N: 6
+U: 3
+T: Conrad, Lord Jim
+Q: Who gives the advice "In the destructive element immerse", and in which novel?
+a) Kurtz, *Heart of Darkness*
+b) Decoud, *Nostromo*
+c) Heyst, *Victory*
+d) Stein, *Lord Jim*
+ANS: d
+EXP: Stein, the trader and butterfly collector, tells Marlow that a man who is born falls into a dream as into the sea, and must let the deep water hold him up. Decoud is the near trap because he does end in deep water, but by suicide and out of despair.
+
+N: 7
+U: 3
+T: Conrad, The Secret Agent
+Q: In Conrad's *The Secret Agent*, what is the target of the bomb that kills Stevie?
+a) Greenwich Observatory
+b) The Houses of Parliament
+c) The British Museum
+d) Scotland Yard
+ANS: a
+EXP: A foreign diplomat orders Verloc to attack science itself, and so the target is the Observatory. Verloc uses his wife's simple brother, who is blown up on the way. Conrad worked from a real explosion in Greenwich Park in 1894.
+
+N: 8
+U: 3
+T: Woolf and the Edwardians
+Q: Read the assertion and the reason.
+Assertion (A): Virginia Woolf called Wells, Bennett and Galsworthy "materialists".
+Reason (R): She thought that they spent their skill on the outside of life and missed the life of the mind.
+a) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+b) (A) is true, but (R) is false
+c) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+d) (A) is false, but (R) is true
+ANS: c
+EXP: In "Modern Fiction" she says that these writers care for the body and not the spirit, and that life escapes from their well-made books. R gives her reason for the word, so it explains A. Option a would need a reason that is true but has nothing to do with the charge.
+
+N: 9
+U: 3
+T: Novels 1895-1909, chronology
+Q: Arrange these works in the order of publication.
+A. *Nostromo*
+B. *The Time Machine*
+C. *Tono-Bungay*
+D. *The Man of Property*
+E. *Kim*
+a) B, E, D, A, C
+b) B, E, A, D, C
+c) E, B, A, D, C
+d) B, A, E, C, D
+ANS: b
+EXP: The years are 1895, 1901, 1904, 1906 and 1909. Wells stands at both ends of the list: his first scientific romance and his social novel. Option a has only Conrad and Galsworthy the wrong way round, two years apart.
+
+N: 10
+U: 3
+T: Galsworthy, The Forsyte Saga
+Q: In *The Forsyte Saga*, who is the architect with whom Soames's wife Irene falls in love?
+a) Leonard Bast
+b) Charles Strickland
+c) Edwin Clayhanger
+d) Philip Bosinney
+ANS: d
+EXP: Soames hires Bosinney to build a country house at Robin Hill and loses his wife to him. Clayhanger is the misleading one, because Bennett's hero wants to be an architect but has to go into his father's printing business. Bast is in *Howards End* and Strickland in *The Moon and Sixpence*.
+
+N: 11
+U: 3
+T: Maugham, The Moon and Sixpence
+Q: Charles Strickland, who leaves his family and his job to paint and dies in Tahiti, was suggested by the life of
+a) Vincent van Gogh
+b) Paul Cézanne
+c) Paul Gauguin
+d) Augustus John
+ANS: c
+EXP: Gauguin gave up business for art and went to the South Seas, and Maugham travelled to Tahiti to collect material for the novel of 1919. Van Gogh is tempting as the other famous outcast painter, but he never left Europe.
+
+N: 12
+U: 3
+T: Conrad, Under Western Eyes
+Q: Who tells the story of Razumov in Conrad's *Under Western Eyes*?
+a) An English teacher of languages in Geneva
+b) Captain Marlow
+c) Razumov's sister Nathalie
+d) An unnamed sailor on the Thames
+ANS: a
+EXP: The old teacher has Razumov's diary and keeps saying that a western mind cannot fully understand Russia, and that is the sense of the title. Marlow tells *Heart of Darkness*, *Lord Jim* and *Chance*, so b is the natural slip. Nathalie is the sister of Haldin, the man Razumov betrays.

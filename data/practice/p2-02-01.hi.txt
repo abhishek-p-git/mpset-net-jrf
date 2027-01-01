@@ -1,0 +1,89 @@
+N: 1
+T: Old English की manuscripts
+Q: Old English कविताओं को उन manuscripts से मिलाइए जिनमें वे बची हैं।
+[table]
+EXP: *Deor* एक elegy है और सारी elegies Exeter Book में हैं, इसलिए b और d गए। *The Dream of the Rood* Vercelli Book में है, जिससे a बचता है। *Judith* और *Beowulf* एक ही manuscript में हैं, और Junius Manuscript में *Exodus* जैसी Bible की कहानियाँ हैं।
+
+N: 2
+T: Cynewulf, दस्तखत वाली कविताएँ
+Q: इनमें से किस कविता में Cynewulf के runes वाले दस्तखत नहीं हैं?
+EXP: Cynewulf ने अपने नाम के runes *Juliana*, *Elene*, *Christ II* और *The Fates of the Apostles* में बुने। *The Dream of the Rood* इसलिए लुभाता है कि वह Vercelli Book में इनमें से दो के साथ है और कभी उन्हीं का माना जाता था, पर उसमें दस्तखत नहीं है।
+
+N: 3
+T: Beowulf, घटनाओं का क्रम
+Q: *Beowulf* की इन घटनाओं को उस क्रम में लगाइए जिसमें वे कविता में होती हैं।
+A. Wiglaf अकेला अपने मालिक की मदद के लिए रुकता है
+B. Unferth, Breca के साथ हुई तैराकी का मज़ाक उड़ाता है
+C. Beowulf को पानी के नीचे की गुफ़ा में एक पुरानी giant sword मिलती है
+D. Heorot में Grendel की एक बाँह जाती है
+EXP: Unferth पहली लड़ाई से पहले दावत में बोलता है, इसलिए B सबसे पहले है और a गया। Grendel से लड़ाई हॉल में होती है, फिर उसकी माँ से गुफ़ा में, और dragon पचास साल बाद आता है। माँ को giant sword मारती है, क्योंकि Unferth की दी हुई Hrunting काम नहीं आई थी।
+
+N: 4
+T: Sir Gawain and the Green Knight, रूप
+Q: *Sir Gawain and the Green Knight* में "bob and wheel" क्या है?
+a) हर alliterative पंक्ति के दो हिस्से
+b) हर stanza के अंत की एक बहुत छोटी पंक्ति और चार छोटी तुकदार पंक्तियाँ
+c) Gawain की ढाल पर बने चिह्न
+d) वह refrain जो एक stanza को अगले stanza से जोड़ता है
+EXP: हर stanza लंबी alliterative पंक्तियों में चलता है और bob (लगभग दो syllable की पंक्ति) तथा wheel (चार छोटी पंक्तियाँ) पर ख़त्म होता है, और इन पाँचों में तुक है। d इसलिए लुभाता है कि इसी कवि की *Pearl* में stanzas सचमुच दोहराए शब्दों से जुड़ते हैं। ढाल का चिह्न pentangle है।
+
+N: 5
+T: Langland, Piers Plowman
+Q: *Piers Plowman* के बारे में कौन से कथन सही हैं?
+A. यह तीन मुख्य रूपों में बची है, जिन्हें A, B और C texts कहते हैं।
+B. यह तुकदार octosyllabic couplets में लिखी है।
+C. इसका सपना देखने वाला Dowel, Dobet और Dobest को खोजता है।
+D. Lady Meed इनाम और रिश्वत की जगह खड़ी है।
+E. इसके अध्याय fitts कहलाते हैं।
+a) केवल A, B और C
+b) केवल B, D और E
+c) केवल A, C और D
+d) केवल A, C और E
+EXP: Langland बिना तुक की alliterative पंक्ति लिखते हैं, इसलिए B गलत है, और उनके हिस्से *passus* कहलाते हैं, इसलिए E गलत है। बचे A, C और D। "Fitts" शब्द *Sir Gawain* और कुछ ballads के हिस्सों के लिए चलता है।
+
+N: 6
+T: Chaucer के स्रोत
+Q: Chaucer की रचनाओं को उनके पीछे के स्रोतों से मिलाइए।
+[table]
+EXP: *Filostrato* उसी नायक Troilus की कविता है, और *Teseida* Theseus की किताब है, जो Knight's Tale में राज करता है। विकल्प a, Boccaccio की इन दो रचनाओं को आपस में बदल देता है, जो सबसे आम गलती है। Clerk खुद कहता है कि उसने कहानी Padua में Petrarch से सीखी।
+
+N: 7
+T: The Canterbury Tales, कहानी के प्रकार
+Q: कहानियों को उनके प्रकार से मिलाइए।
+[table]
+EXP: Franklin अपनी कहानी को पुराने Britons का lay कहता है, इसलिए A-II पक्का है और b गया। Nun संत की जीवनी (St Cecilia) सुनाती है, जिससे केवल d बचता है। Merchant के January और May fabliau के पात्र हैं, और Pardoner के तीन आवारा लालच वाले वाक्य को समझाते हैं।
+
+N: 8
+T: Chaucer, Marriage Group
+Q: G. L. Kittredge ने कहानियों के किस समूह को "Marriage Group" कहा?
+EXP: ये चारों एक दूसरे को जवाब देते हैं कि शादी में किसकी चले: पत्नी की (Wife of Bath), पति की (Clerk), कोई सुखी नहीं (Merchant), या बारी बारी दोनों की (Franklin)। c लुभाता है क्योंकि Friar और Summoner सचमुच Wife को टोकते हैं, पर उनकी कहानियाँ एक दूसरे पर हमला हैं, शादी पर नहीं।
+
+N: 9
+T: Chaucer, Troilus and Criseyde
+Q: Assertion (A): Henryson की *The Testament of Cresseid* को आम तौर पर Chaucer की *Troilus and Criseyde* की कठोर अगली कड़ी माना जाता है।
+Reason (R): Henryson की कविता में, Diomede के छोड़ देने के बाद, देवता Cresseid को कोढ़ की सज़ा देते हैं।
+a) दोनों सही हैं, पर (R), (A) की व्याख्या नहीं करता
+b) (A) सही है, पर (R) गलत है
+c) दोनों सही हैं और (R), (A) की व्याख्या करता है
+d) (A) गलत है, पर (R) सही है
+EXP: Henryson कहते हैं कि उन्होंने Chaucer की किताब उठाई और फिर पूछा कि उसके बाद उस औरत का क्या हुआ, इसलिए A सही है। R वही बताता है जो होता है: Diomede उसे छोड़ देता है, वह Venus और Cupid को दोष देती है, और ग्रह-देवता उसका फ़ैसला करते हैं। यही सज़ा इस कड़ी को कठोर बनाती है, यानी R, A की व्याख्या करता है और a गलत है।
+
+N: 10
+T: Chaucer के stanza
+Q: Chaucer की इनमें से कौन सी रचना rhyme royal में नहीं है?
+EXP: *The Book of the Duchess* शुरुआती रचना है और फ़्रेंच नमूने पर octosyllabic couplets में है। Rhyme royal (ababbcc) *Troilus*, *The Parliament of Fowls* और कुछ गंभीर कहानियों का stanza है, जैसे Prioress, Clerk, Man of Law और Second Nun की। d इसलिए लुभाता है कि ज़्यादातर *Tales* couplets में हैं।
+
+N: 11
+T: Scottish Chaucerians, रचनाएँ
+Q: Scottish कवियों को उनकी रचनाओं से मिलाइए।
+[table]
+EXP: *The Kingis Quair* का मतलब है राजा की किताब, इसलिए वह James I की ही है, और a तथा d गए। *Eneados* Scots में *Aeneid* है, Gavin Douglas की, जिससे b गया। Dunbar ने 1503 की शाही शादी के लिए thistle और rose को मिलाया।
+
+N: 12
+T: Popular ballad
+Q: पारंपरिक popular ballad के बारे में कौन सा कथन सही नहीं है?
+a) वह अक्सर घटना के बीच से शुरू होती है
+b) वह थोड़े बदलाव के साथ पंक्तियाँ दोहराती है, और इससे कहानी आगे बढ़ती है
+c) उसमें आम तौर पर चार और तीन stresses की पंक्तियाँ और abcb तुक होती है
+d) उसका narrator विस्तार से समझाता है कि हर पात्र क्या महसूस करता है
+EXP: Ballad का narrator सामने नहीं आता। वह घटना और संवाद से कहानी कहता है और भावनाओं पर टिप्पणी नहीं करता, इसलिए d गलत है। b में incremental repetition की बात है, जैसे "Lord Randal" में। a कुछ लोगों को इसलिए खटकता है कि वह epic का नियम लगता है, पर ballads पर भी सही बैठता है।

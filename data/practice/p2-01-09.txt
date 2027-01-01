@@ -1,0 +1,162 @@
+# id: pr-p2-01-09
+# title: Practice: Ibsen to Eliot: the modern stage begins
+# paper: 2
+# lesson: p2-01-09
+
+N: 1
+U: 1
+T: Ibsen, The Wild Duck
+Q: In which play by Ibsen does a doctor say that the average man needs a "life-lie", and that to take it away is to take away his happiness?
+a) *Rosmersholm*
+b) *Ghosts*
+c) *The Wild Duck*
+d) *The Master Builder*
+ANS: c
+EXP: Dr Relling says it in *The Wild Duck*, against Gregers Werle, who forces the truth on the Ekdal family and causes Hedvig's death. *Ghosts* is the tempting option because it also deals with a family lie, but there the lie is what destroys the son, and no one defends it as a medicine.
+
+N: 2
+U: 1
+T: Shaw, characters
+Q: Match the characters with the plays by G. B. Shaw.
+| A. Andrew Undershaft | I. *Heartbreak House* |
+| B. Captain Shotover | II. *The Doctor's Dilemma* |
+| C. Dick Dudgeon | III. *Major Barbara* |
+| D. Louis Dubedat | IV. *The Devil's Disciple* |
+a) A-III, B-I, C-IV, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-I, B-III, C-IV, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: Undershaft is the arms maker of *Major Barbara*, and Shotover the old sea captain whose house looks like a ship. Dudgeon calls himself the devil's disciple, which fixes C-IV and removes b. Option c exchanges the two old men, Undershaft and Shotover.
+
+N: 3
+U: 1
+T: Ibsen, order of plays
+Q: Arrange these plays by Ibsen in the order of their publication.
+A. *The Master Builder*
+B. *Peer Gynt*
+C. *The Wild Duck*
+D. *A Doll's House*
+a) B, C, D, A
+b) D, B, C, A
+c) D, C, A, B
+d) B, D, C, A
+ANS: d
+EXP: The verse plays come first: *Peer Gynt* is from 1867. The prose plays follow: *A Doll's House* 1879, *The Wild Duck* 1884, *The Master Builder* 1892. Option a is the trap for those who forget that *A Doll's House* opens the great series of prose plays and comes before *Ghosts* and *The Wild Duck*.
+
+N: 4
+U: 1
+T: O'Casey, Dublin trilogy
+Q: Assertion (A): *The Plough and the Stars* was the last of O'Casey's three Dublin plays to be staged.
+Reason (R): It deals with events that are later in Irish history than those of *The Shadow of a Gunman* and *Juno and the Paycock*.
+a) Both (A) and (R) are true, and (R) explains (A)
+b) (A) is true, but (R) is false
+c) Both (A) and (R) are true, but (R) does not explain (A)
+d) (A) is false, but (R) is true
+ANS: b
+EXP: The plays were staged in 1923, 1924 and 1926, so A is true. R is false: *The Plough* goes back to the Easter Rising of 1916, while *Gunman* is set in 1920 and *Juno* in the Civil War of 1922. The order of writing is not the order of history.
+
+N: 5
+U: 1
+T: Synge, Riders to the Sea
+Q: Which statements about Synge's *Riders to the Sea* are correct?
+A. It is a one-act play.
+B. It is set on the Dublin coast.
+C. Maurya loses her last son, Bartley.
+D. It ends with Maurya cursing God and the sea.
+E. Her daughters are Cathleen and Nora.
+a) A, C and E only
+b) A, B and C only
+c) C, D and E only
+d) B, D and E only
+ANS: a
+EXP: The play is set in a cottage on an island off the west coast, which removes B. Maurya ends in acceptance: "No man at all can be living for ever, and we must be satisfied", so D is wrong as well. Once B and D are out, only a is left.
+
+N: 6
+U: 1
+T: Eliot and Greek drama
+Q: Match T. S. Eliot's plays with the Greek plays that lie behind them.
+| A. *The Family Reunion* | I. *Alcestis* |
+| B. *The Cocktail Party* | II. *Ion* |
+| C. *The Confidential Clerk* | III. *Oedipus at Colonus* |
+| D. *The Elder Statesman* | IV. The *Oresteia* |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: c
+EXP: The Furies who follow Harry fix A-IV. In *The Cocktail Party* a lost wife is given back to her husband, as in Euripides's *Alcestis*. An old public man near his death in *The Elder Statesman* recalls the aged Oedipus at Colonus. Option b exchanges the two plays taken from Euripides.
+
+N: 7
+U: 1
+T: Shaw on Ibsen
+Q: Who wrote *The Quintessence of Ibsenism* (1891)?
+a) William Archer
+b) George Bernard Shaw
+c) J. T. Grein
+d) Edmund Gosse
+ANS: b
+EXP: Shaw wrote the book from a lecture to the Fabian Society and made Ibsen a critic of society after his own heart. Archer is the tempting name, since he was Ibsen's chief translator. Grein staged *Ghosts* at his Independent Theatre, and Gosse introduced Ibsen to English readers in articles.
+
+N: 8
+U: 1
+T: Chekhov, The Cherry Orchard
+Q: Which statement about Chekhov's *The Cherry Orchard* is NOT true?
+a) Chekhov called it a comedy.
+b) It was first staged by the Moscow Art Theatre.
+c) The old servant Firs is left behind in the locked house.
+d) The student Trofimov buys the estate at the auction.
+ANS: d
+EXP: The buyer is the merchant Lopakhin, whose father had been a serf there. Trofimov is the "eternal student" who talks of the future and owns nothing. Option a surprises many readers because the play is so sad, but it is Chekhov's own word and the cause of his quarrel with Stanislavski's tragic staging.
+
+N: 9
+U: 1
+T: Shaw, collections
+Q: Which of these plays was NOT printed in Shaw's *Three Plays for Puritans* (1901)?
+a) *The Devil's Disciple*
+b) *Caesar and Cleopatra*
+c) *The Man of Destiny*
+d) *Captain Brassbound's Conversion*
+ANS: c
+EXP: *The Man of Destiny*, a one-act play on Napoleon, is one of the *Plays Pleasant* of 1898. The other three make up the volume for Puritans. Caesar and Napoleon are both great commanders brought down to human size by Shaw, and that is why the two plays are easy to confuse.
+
+N: 10
+U: 1
+T: Wilde, characters
+Q: Match the characters with the plays by Oscar Wilde.
+| A. Mrs Erlynne | I. *An Ideal Husband* |
+| B. Lord Illingworth | II. *The Importance of Being Earnest* |
+| C. Mrs Cheveley | III. *Lady Windermere's Fan* |
+| D. Canon Chasuble | IV. *A Woman of No Importance* |
+a) A-IV, B-III, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-I, B-IV, C-III, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Mrs Erlynne is the unknown mother in *Lady Windermere's Fan*, and Mrs Cheveley the blackmailer of *An Ideal Husband*. All four options give D-II, so the Canon helps nobody; decide by the two ladies. Option a fails because it gives Mrs Erlynne the play of Mrs Arbuthnot.
+
+N: 11
+U: 1
+T: Yeats and the Noh
+Q: Which play by W. B. Yeats is the first that he shaped on the Japanese Noh theatre, with masks, a dance and musicians?
+a) *Cathleen ni Houlihan*
+b) *At the Hawk's Well*
+c) *The Countess Cathleen*
+d) *The Land of Heart's Desire*
+ANS: b
+EXP: *At the Hawk's Well* was acted in a London drawing room in 1916, after Ezra Pound had shown Yeats the Noh plays. The other three belong to the years before 1903, when Yeats did not yet know this form. The date of his friendship with Pound, around 1913-16, is the quickest way to the answer.
+
+N: 12
+U: 1
+T: Irish theatre, order of events
+Q: Arrange these events in the order in which they happened.
+A. The Abbey Theatre refuses *The Silver Tassie*.
+B. Riots at *The Playboy of the Western World*.
+C. The Irish Literary Theatre stages *The Countess Cathleen*.
+D. The Abbey Theatre opens its doors.
+a) C, D, B, A
+b) D, C, B, A
+c) C, B, D, A
+d) D, B, C, A
+ANS: a
+EXP: The Irish Literary Theatre came first, in 1899. The Abbey opened in December 1904, the *Playboy* riots were in January 1907, and O'Casey's play was refused in 1928. Option b is the trap: Yeats's play is linked with the Abbey in our minds, but it was staged five years before the Abbey existed.

@@ -1,0 +1,164 @@
+# id: pr-p2-02-14
+# title: Practice: Indian poetry in English
+# paper: 2
+# lesson: p2-02-14
+
+N: 1
+U: 2
+T: Naidu, order of books
+Q: Arrange these books by Sarojini Naidu in the order of their publication.
+A. *The Broken Wing*
+B. *The Sceptred Flute*
+C. *The Golden Threshold*
+D. *The Bird of Time*
+a) C, D, A, B
+b) D, C, A, B
+c) C, A, D, B
+d) C, D, B, A
+ANS: a
+EXP: The years are 1905, 1912, 1917 and 1928. A picture helps: you cross the threshold, the bird flies, its wing breaks, and the flute collects the songs. Option d puts the collected volume before the last single one, which cannot be.
+
+N: 2
+U: 2
+T: Anthologies and editors
+Q: Match the anthologies with their editors.
+| A. *Ten Twentieth-Century Indian Poets* | I. Eunice de Souza |
+| B. *Nine Indian Women Poets* | II. Jeet Thayil |
+| C. *60 Indian Poets* | III. A. K. Mehrotra |
+| D. *The Oxford India Anthology of Twelve Modern Indian Poets* | IV. R. Parthasarathy |
+a) A-III, B-I, C-II, D-IV
+b) A-IV, B-II, C-I, D-III
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: c
+EXP: The editor of the women's anthology is a woman, B-I, and the youngest editor made the latest book, C-II (2008). These two stand in a and c. *Ten* came first, in 1976, from Parthasarathy, and Mehrotra's *Twelve* in 1992; option a exchanges them.
+
+N: 3
+U: 2
+T: Toru Dutt, two books
+Q: Which statement about Toru Dutt's two books of verse is correct?
+a) Both were published in London with an introduction by W. B. Yeats
+b) The first holds translations from French and the second appeared after her death
+c) The first holds Indian legends and the second translations from French
+d) Both were published after her death by her father
+ANS: b
+EXP: *A Sheaf Gleaned in French Fields* (1876) came out the year before she died, and *Ancient Ballads and Legends of Hindustan* (1882) five years after. Option c turns the two round. The writer who introduced the second book was Edmund Gosse; Yeats belongs to Tagore's *Gitanjali*.
+
+N: 4
+U: 2
+T: Parthasarathy, Rough Passage
+Q: What are the three parts of R. Parthasarathy's *Rough Passage*, in order?
+a) Trial, Exile, Homecoming
+b) Exile, Homecoming, Trial
+c) Departure, Exile, Return
+d) Exile, Trial, Homecoming
+ANS: d
+EXP: The poem follows a life: the young man goes away to England (Exile), is tested in love and self-doubt (Trial), and comes back to Tamil (Homecoming). Option c describes the same journey in the wrong words, and a starts with the test before he has left.
+
+N: 5
+U: 2
+T: Ezekiel, Night of the Scorpion
+Q: In Nissim Ezekiel's "Night of the Scorpion", who tries powder, mixture, herb and hybrid to save the mother?
+a) The holy man
+b) The peasants
+c) The speaker
+d) The father
+ANS: d
+EXP: The father is called a sceptic and rationalist, and even he tries every cure, scientific or not. The holy man uses a chant, and the peasants buzz the name of God and speak of past and future births. The speaker is only a child who watches.
+
+N: 6
+U: 2
+T: Classical Tamil poetics
+Q: Read the two statements.
+Assertion (A): In classical Tamil *akam* poems the lovers are not given personal names.
+Reason (R): *Akam* means outer, and such poems deal with war, kings and public life.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: c
+EXP: *Akam* means inner: love is private, so the man and the woman stay unnamed. The reason gives the meaning of the other class, *puram*. Ramanujan put the two into one title, *Poems of Love and War*.
+
+N: 7
+U: 2
+T: Poets and places
+Q: Match the poets with the places that mark their poetry.
+| A. Jayanta Mahapatra | I. Malabar |
+| B. Agha Shahid Ali | II. Odisha |
+| C. Kamala Das | III. Kashmir |
+| D. Nissim Ezekiel | IV. Bombay |
+a) A-II, B-III, C-I, D-IV
+b) A-II, B-I, C-III, D-IV
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: a
+EXP: Puri and Cuttack are in Odisha, so A-II, and "Postcard from Kashmir" gives B-III. Only option a has both. Das says in "An Introduction" that she was born in Malabar.
+
+N: 8
+U: 2
+T: Jejuri
+Q: Which statements about *Jejuri* are correct?
+A. It is a sequence of poems about a visit to a pilgrim town.
+B. The god of the place is Khandoba.
+C. It was first written in Marathi and translated by the poet's wife.
+D. It won the Commonwealth Poetry Prize.
+E. Its tone is that of a devotee in prayer.
+a) A, C and D only
+b) B, C and E only
+c) A, B and D only
+d) A, B, D and E only
+ANS: c
+EXP: Kolatkar wrote Marathi verse too, but *Jejuri* was written in English, so C is false. The visitor looks on with dry curiosity, so E is false. Strike out every option with C or E and only c is left.
+
+N: 9
+U: 2
+T: Poets and professions
+Q: Which poet is wrongly matched with a profession?
+a) Keki N. Daruwalla: police officer
+b) A. K. Ramanujan: lawyer
+c) Gieve Patel: doctor
+d) Jayanta Mahapatra: teacher of physics
+ANS: b
+EXP: Ramanujan was a professor of linguistics and Dravidian studies at Chicago. The poet and lawyer you may have in mind is the American Wallace Stevens. The other three are right, and each shows in the work, as in Daruwalla's poems of riot and curfew.
+
+N: 10
+U: 2
+T: Indian English poetry, order of books
+Q: Arrange these books in the order of publication.
+A. *The Striders*
+B. *A Time to Change*
+C. *The Country Without a Post Office*
+D. *Relationship*
+E. *The Captive Ladie*
+a) B, E, A, D, C
+b) E, B, A, D, C
+c) E, A, B, D, C
+d) E, B, D, A, C
+ANS: b
+EXP: The years are 1849, 1952, 1966, 1980 and 1997. Madhusudan Dutt is the only one of the nineteenth century, so E is first and option a goes. Ezekiel opens the modern period in 1952, before Ramanujan's first book in 1966.
+
+N: 11
+U: 2
+T: Sahitya Akademi Award, English poetry
+Q: Who was the first poet to win the Sahitya Akademi Award for a book of poems in English?
+a) Nissim Ezekiel
+b) Kamala Das
+c) Jayanta Mahapatra
+d) A. K. Ramanujan
+ANS: c
+EXP: Mahapatra won it in 1981 for *Relationship*. Ezekiel, the older and better known poet, tempts, but his award came in 1983 for *Latter-Day Psalms*. Das followed in 1985, and Ramanujan was honoured only after his death.
+
+N: 12
+U: 2
+T: Women poets, themes
+Q: Match the work with its central idea.
+| A. "Advice to Women" | I. The veil as both shelter and confinement |
+| B. *Purdah* | II. A bird whose wings are clipped by a possessive husband |
+| C. "The Old Playhouse" | III. A daughter mocks a clean, respectable father |
+| D. "Tribute to Papa" | IV. Cats teach how to bear the otherness of lovers |
+a) A-IV, B-III, C-II, D-I
+b) A-II, B-I, C-IV, D-III
+c) A-IV, B-II, C-I, D-III
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: *Purdah* means veil, B-I, and Papa is the father, D-III. Only b and d hold both, and the cats of de Souza's poem decide for d. In Kamala Das's poem the swallow is the wife who forgets how to fly.

@@ -1,0 +1,166 @@
+# id: pr-p2-01-01
+# title: Practice: Greek and Roman drama
+# paper: 2
+# lesson: p2-01-01
+
+N: 1
+U: 1
+T: Greek plays and characters
+Q: Match the characters in List I with the plays in List II.
+|! List I | List II |
+| A. Pentheus | I. *Antigone* |
+| B. Haemon | II. *The Persians* |
+| C. Strepsiades | III. *The Bacchae* |
+| D. Atossa | IV. *The Clouds* |
+a) A-II, B-III, C-I, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-III, B-I, C-IV, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: c
+EXP: Haemon, Creon's son, loves Antigone, so B goes with I and only b and c are left. Strepsiades is the old man in debt who goes to the school of Socrates, which settles C-IV. Pentheus is the king torn apart by his mother, and Atossa is the mother of Xerxes.
+
+N: 2
+U: 1
+T: Ancient dramatists, chronology
+Q: Arrange these dramatists in chronological order.
+A. Plautus
+B. Seneca
+C. Aristophanes
+D. Menander
+E. Aeschylus
+Choose the correct option.
+a) E, C, D, A, B
+b) E, D, C, A, B
+c) C, E, D, B, A
+d) E, C, A, D, B
+ANS: a
+EXP: The Greeks come first: Aeschylus (born about 525 BC), Aristophanes (about 446 BC), Menander (about 342 BC). Then the Romans: Plautus (about 254 BC) and Seneca (about 4 BC). Option d puts Plautus before Menander, whose New Comedy he was adapting.
+
+N: 3
+U: 1
+T: Old Comedy, parabasis
+Q: In Old Comedy, the passage in which the action stops and the chorus speaks to the audience for the poet is called the
+a) parodos
+b) agon
+c) exodos
+d) parabasis
+ANS: d
+EXP: In the parabasis the chorus steps forward and talks to the spectators about the poet or the politics of the day. The tempting word is parodos, which sounds alike, but that is the entry song of the chorus. The agon is the formal debate between two characters.
+
+N: 4
+U: 1
+T: The Theban story, order of events
+Q: Arrange these events of the Theban story in the order in which they happen.
+A. Jocasta hangs herself.
+B. Oedipus answers the riddle of the Sphinx.
+C. Antigone buries Polynices.
+D. Laius is killed at the meeting of three roads.
+E. A messenger from Corinth reports the death of Polybus.
+Choose the correct option.
+a) B, D, E, A, C
+b) D, B, E, A, C
+c) D, E, B, A, C
+d) D, B, A, E, C
+ANS: b
+EXP: Oedipus kills Laius on the road before he reaches Thebes and meets the Sphinx, so D comes before B. The messenger's news leads Jocasta to the truth and to her death, so E comes before A. *Antigone* belongs to the next generation. Option a is the usual slip: the killing seems later because the play reveals it later.
+
+N: 5
+U: 1
+T: Violence on the Greek stage
+Q: Read the two statements.
+Assertion (A): In Greek tragedy, deaths by violence are usually reported by a messenger and not shown.
+Reason (R): The Greek theatre had no means of showing a dead body to the audience.
+a) Both A and R are correct, and R is the correct explanation of A
+b) Both A and R are correct, but R is not the correct explanation of A
+c) A is correct, but R is not correct
+d) A is not correct, but R is correct
+ANS: c
+EXP: The deaths of Jocasta and of Medea's rival are both told by messengers, so A holds. R is wrong, because the ekkyklema, a platform on wheels, was rolled out to show the bodies after the deed. Test the reason alone before you ask whether it explains anything.
+
+N: 6
+U: 1
+T: Seneca
+Q: Which of these statements about Seneca are correct?
+A. He was the tutor of the emperor Nero.
+B. He wrote his tragedies in Greek.
+C. His tragedies are divided into five acts.
+D. He is the author of *Menaechmi* and *Amphitruo*.
+E. His *Thyestes* turns on a feast of human flesh.
+Choose the correct option.
+a) A, B and E only
+b) A, C and E only
+c) B, C and D only
+d) C, D and E only
+ANS: b
+EXP: Seneca wrote in Latin, so B falls, and with it options a and c. *Menaechmi* and *Amphitruo* are comedies by Plautus, so D falls and takes option d with it. The five acts and the cannibal feast are two of the things that the Elizabethans took from him.
+
+N: 7
+U: 1
+T: The braggart soldier
+Q: Which pair of characters descends from the boasting soldier of Plautus's *Miles Gloriosus*?
+a) Ralph Roister Doister and Captain Bobadill
+b) Shylock and Volpone
+c) Hieronimo and Vindice
+d) Mosca and Face
+ANS: a
+EXP: Udall's Ralph and Jonson's Bobadill (*Every Man in His Humour*) both boast of courage and run from a fight. Mosca and Face in option d do come from Roman comedy, but from its other stock figure, the clever servant or parasite. Hieronimo and Vindice are revengers.
+
+N: 8
+U: 1
+T: Greek stories retold
+Q: Match the later plays in List I with the Greek plays behind them in List II.
+|! List I | List II |
+| A. *The Gods Are Not to Blame* | I. *Philoctetes* |
+| B. *The Island* | II. *Hippolytus* |
+| C. *The Cure at Troy* | III. *Oedipus the King* |
+| D. *Desire Under the Elms* | IV. *Antigone* |
+a) A-III, B-I, C-IV, D-II
+b) A-IV, B-III, C-I, D-II
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Rotimi moves the Oedipus story to Nigeria, and in Fugard's *The Island* two prisoners act *Antigone*. Heaney's *The Cure at Troy* is a version of *Philoctetes*, and O'Neill's play has a stepmother who desires her stepson, as in *Hippolytus*. Option a swaps the two that are easiest to confuse, B and C.
+
+N: 9
+U: 1
+T: Aeschylus, The Eumenides
+Q: Which statement about *The Eumenides* is NOT correct?
+a) The ghost of Clytemnestra wakes the sleeping Furies.
+b) The Furies form the chorus.
+c) The play closes with Orestes crowned at Argos.
+d) Athena votes for Orestes, and he is set free.
+ANS: c
+EXP: The play moves from Delphi to Athens and ends there, with the Furies honoured as the Kindly Ones in a procession. Orestes is set free and leaves for home, but no coronation is shown. The other three statements are the best-known moments of the play.
+
+N: 10
+U: 1
+T: Greek tragedy and recent history
+Q: Which surviving Greek tragedy takes its subject from events that the audience had lived through?
+a) *The Trojan Women*
+b) *The Persians*
+c) *Seven Against Thebes*
+d) *The Suppliants*
+ANS: b
+EXP: *The Persians* (472 BC) shows the news of the defeat at Salamis, eight years earlier, reaching the Persian court. *The Trojan Women* is the tempting option, because it is often read as a comment on Athenian war crimes, but its story is the legend of Troy.
+
+N: 11
+U: 1
+T: One story, three tragedians
+Q: Surviving plays by Aeschylus, Sophocles and Euripides all treat one of these subjects. Which is it?
+a) The love of Phaedra for her stepson
+b) The madness and death of Ajax
+c) The burial of Polynices
+d) The revenge of Orestes and Electra on their mother
+ANS: d
+EXP: Aeschylus tells it in *The Libation Bearers*, and Sophocles and Euripides each have an *Electra*. Phaedra's love is in Euripides only, and Ajax has a play by Sophocles only. The burial of Polynices is the subject of Sophocles's *Antigone*.
+
+N: 12
+U: 1
+T: Terence
+Q: Which statement about Terence is correct?
+a) He wrote six comedies, often with double plots, in the line of Menander.
+b) He wrote Old Comedy that attacked the politicians of Rome by name.
+c) His *Menaechmi* gave Shakespeare the plot of *The Comedy of Errors*.
+d) He wrote tragedies that were meant to be recited.
+ANS: a
+EXP: Terence's six comedies, such as *Andria* and *The Brothers*, follow New Comedy and are quieter than those of Plautus. Option c is the tempting one, because it joins a Roman comic poet to Shakespeare, but *Menaechmi* is by Plautus. Option d describes Seneca.

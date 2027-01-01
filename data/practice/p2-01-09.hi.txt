@@ -1,0 +1,85 @@
+N: 1
+T: Ibsen, The Wild Duck
+Q: Ibsen के किस नाटक में एक डॉक्टर कहता है कि आम आदमी को एक "life-lie" चाहिए, और उसे छीनना उसकी ख़ुशी छीनना है?
+EXP: यह बात *The Wild Duck* में Dr Relling कहते हैं, Gregers Werle के ख़िलाफ़, जो Ekdal परिवार पर सच थोपता है और Hedvig की मौत का कारण बनता है। *Ghosts* लुभाता है क्योंकि वहाँ भी परिवार का एक झूठ है, पर वहाँ वही झूठ बेटे को नष्ट करता है और कोई उसे दवा नहीं बताता।
+
+N: 2
+T: Shaw के पात्र
+Q: पात्रों का मिलान G. B. Shaw के नाटकों से कीजिए।
+[table]
+EXP: Undershaft *Major Barbara* का हथियार बनाने वाला है, और Shotover वह बूढ़ा जहाज़ी captain जिसका घर जहाज़ जैसा दिखता है। Dudgeon ख़ुद को the devil's disciple कहता है, इससे C-IV पक्का होता है और b हट जाता है। विकल्प c दोनों बूढ़ों, Undershaft और Shotover, को आपस में बदल देता है।
+
+N: 3
+T: Ibsen, नाटकों का क्रम
+Q: Ibsen के इन नाटकों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: पहले पद्य नाटक आते हैं: *Peer Gynt* 1867 का है। फिर गद्य नाटक: *A Doll's House* 1879, *The Wild Duck* 1884, *The Master Builder* 1892। विकल्प a उनके लिए जाल है जो भूल जाते हैं कि गद्य नाटकों की बड़ी शृंखला के शुरू में *A Doll's House* है और वह *Ghosts* और *The Wild Duck* से पहले आता है।
+
+N: 4
+T: O'Casey, Dublin trilogy
+Q: अभिकथन (A): O'Casey के तीन Dublin नाटकों में *The Plough and the Stars* सबसे आख़िर में खेला गया।
+कारण (R): इसकी घटनाएँ आयरिश इतिहास में *The Shadow of a Gunman* और *Juno and the Paycock* की घटनाओं से बाद की हैं।
+a) (A) और (R) दोनों सही हैं, और (R), (A) की व्याख्या करता है
+b) (A) सही है, पर (R) ग़लत है
+c) (A) और (R) दोनों सही हैं, पर (R), (A) की व्याख्या नहीं करता
+d) (A) ग़लत है, पर (R) सही है
+EXP: नाटक 1923, 1924 और 1926 में खेले गए, इसलिए A सही है। R ग़लत है: *The Plough* 1916 के Easter Rising में लौटता है, जबकि *Gunman* 1920 में और *Juno* 1922 के गृहयुद्ध में रखा गया है। लिखने का क्रम इतिहास का क्रम नहीं है।
+
+N: 5
+T: Synge, Riders to the Sea
+Q: Synge के *Riders to the Sea* के बारे में कौन-से कथन सही हैं?
+A. यह एकांकी है।
+B. इसकी कहानी Dublin के तट पर चलती है।
+C. Maurya अपना आख़िरी बेटा Bartley खो देती है।
+D. अंत में Maurya ईश्वर और समुद्र को कोसती है।
+E. उसकी बेटियाँ Cathleen और Nora हैं।
+a) केवल A, C और E
+b) केवल A, B और C
+c) केवल C, D और E
+d) केवल B, D और E
+EXP: नाटक पश्चिमी तट के पास के एक द्वीप की झोपड़ी में चलता है, इसलिए B हटता है। Maurya अंत में स्वीकार कर लेती है: "No man at all can be living for ever, and we must be satisfied", इसलिए D भी ग़लत है। B और D हटते ही सिर्फ़ a बचता है।
+
+N: 6
+T: Eliot और Greek नाटक
+Q: T. S. Eliot के नाटकों का मिलान उन Greek नाटकों से कीजिए जो उनके पीछे हैं।
+[table]
+EXP: Harry के पीछे लगी Furies से A-IV पक्का होता है। *The Cocktail Party* में खोई हुई पत्नी पति को वापस मिलती है, जैसे Euripides के *Alcestis* में। *The Elder Statesman* में मृत्यु के पास पहुँचा बूढ़ा नेता Colonus के बूढ़े Oedipus की याद दिलाता है। विकल्प b, Euripides से लिए गए दोनों नाटकों को आपस में बदल देता है।
+
+N: 7
+T: Ibsen पर Shaw
+Q: *The Quintessence of Ibsenism* (1891) किसने लिखी?
+EXP: Shaw ने यह किताब Fabian Society में दिए एक भाषण से बनाई और Ibsen को अपने मन का समाज-आलोचक बना दिया। Archer का नाम लुभाता है, क्योंकि वे Ibsen के मुख्य अनुवादक थे। Grein ने अपने Independent Theatre में *Ghosts* खेला, और Gosse ने लेखों से अंग्रेज़ी पाठकों को Ibsen से मिलवाया।
+
+N: 8
+T: Chekhov, The Cherry Orchard
+Q: Chekhov के *The Cherry Orchard* के बारे में कौन-सा कथन सही नहीं है?
+a) Chekhov ने इसे comedy कहा।
+b) इसे सबसे पहले Moscow Art Theatre ने खेला।
+c) बूढ़ा नौकर Firs ताला लगे घर में पीछे छूट जाता है।
+d) नीलामी में जागीर छात्र Trofimov ख़रीदता है।
+EXP: ख़रीदने वाला व्यापारी Lopakhin है, जिसके पिता वहाँ serf थे। Trofimov "eternal student" है, जो भविष्य की बातें करता है और जिसके पास कुछ नहीं है। विकल्प a कई पाठकों को चौंकाता है क्योंकि नाटक बहुत उदास है, पर यह शब्द Chekhov का अपना है, और Stanislavski के tragic मंचन से उनका झगड़ा इसी पर था।
+
+N: 9
+T: Shaw के संग्रह
+Q: इनमें से कौन-सा नाटक Shaw के *Three Plays for Puritans* (1901) में नहीं छपा?
+EXP: *The Man of Destiny*, Napoleon पर एक एकांकी, 1898 के *Plays Pleasant* में है। बाक़ी तीनों से Puritans वाला संग्रह बनता है। Caesar और Napoleon दोनों बड़े सेनापति हैं जिन्हें Shaw साधारण इंसान के क़द पर ले आते हैं, इसीलिए ये दो नाटक आपस में मिल जाते हैं।
+
+N: 10
+T: Wilde के पात्र
+Q: पात्रों का मिलान Oscar Wilde के नाटकों से कीजिए।
+[table]
+EXP: Mrs Erlynne *Lady Windermere's Fan* की वह माँ है जिसे बेटी नहीं पहचानती, और Mrs Cheveley *An Ideal Husband* में blackmail करने वाली स्त्री। चारों विकल्पों में D-II है, इसलिए Canon से कोई मदद नहीं मिलती; फ़ैसला दोनों स्त्रियों से कीजिए। विकल्प a ग़लत है क्योंकि वह Mrs Erlynne को Mrs Arbuthnot वाला नाटक दे देता है।
+
+N: 11
+T: Yeats और Noh
+Q: W. B. Yeats का वह पहला नाटक कौन-सा है जिसे उन्होंने जापानी Noh के ढंग पर बनाया, मुखौटों, एक नृत्य और वादकों के साथ?
+EXP: *At the Hawk's Well* 1916 में London के एक drawing room में खेला गया, जब Ezra Pound Yeats को Noh नाटक दिखा चुके थे। बाक़ी तीनों 1903 से पहले के हैं, जब Yeats इस रूप को जानते नहीं थे। Pound से उनकी दोस्ती का समय, लगभग 1913-16, जवाब तक पहुँचने का सबसे छोटा रास्ता है।
+
+N: 12
+T: आयरिश रंगमंच, घटनाओं का क्रम
+Q: इन घटनाओं को उसी क्रम में लगाइए जिसमें वे हुईं।
+A. Abbey Theatre *The Silver Tassie* लेने से मना करता है।
+B. *The Playboy of the Western World* पर दंगे।
+C. Irish Literary Theatre *The Countess Cathleen* खेलता है।
+D. Abbey Theatre खुलता है।
+EXP: सबसे पहले Irish Literary Theatre आया, 1899 में। Abbey दिसंबर 1904 में खुला, *Playboy* के दंगे जनवरी 1907 में हुए, और O'Casey का नाटक 1928 में लौटाया गया। विकल्प b जाल है: Yeats का यह नाटक हमारे मन में Abbey से जुड़ा है, पर वह Abbey बनने से पाँच साल पहले खेला जा चुका था।

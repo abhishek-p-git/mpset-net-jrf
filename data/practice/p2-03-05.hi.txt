@@ -1,0 +1,90 @@
+N: 1
+T: Hardy, Wessex के जगहों के नाम
+Q: Hardy के Wessex वाले नामों को असली जगहों से मिलाइए।
+[table]
+EXP: Christminster वह university वाला शहर है जो Jude को अंदर नहीं आने देता, इसलिए वह Oxford है। Casterbridge Hardy के अपने ज़िले का मुख्य शहर Dorchester है। Wintoncester में Winchester की आवाज़ बची है, जहाँ Tess को फाँसी होती है। विकल्प a तभी खींचता है जब आप "minster" सुनकर cathedral वाले Salisbury की सोचें।
+
+N: 2
+T: Hardy, Far from the Madding Crowd
+Q: Hardy के किस उपन्यास का शीर्षक Gray की "Elegy Written in a Country Churchyard" से लिया गया है?
+EXP: Gray उन गाँव वालों की बात करते हैं जो "far from the madding crowd's ignoble strife" जीते थे। *Under the Greenwood Tree* पास का फंदा है: वह भी उद्धरण है, पर *As You Like It* के एक गीत से। *Life's Little Ironies* कहानियों का संग्रह है।
+
+N: 3
+T: Hardy, उपन्यासों के समूह
+Q: 1912 की general preface में Hardy ने अपनी रचनाओं को समूहों में रखा। इनमें से कौन-सा उपन्यास "Novels of Character and Environment" में नहीं है?
+EXP: *Two on a Tower* एक जवान खगोलशास्त्री और उससे बड़ी उम्र की महिला की कहानी है और "Romances and Fantasies" में आता है। पहले समूह में Wessex के सबसे जाने-माने उपन्यास हैं। *Under the Greenwood Tree* हल्का और शुरुआती है, इसलिए वही खींचता है, पर Hardy ने उसे पहले समूह में ही रखा था।
+
+N: 4
+T: Hardy, Tess of the d'Urbervilles
+Q: *Tess of the d'Urbervilles* की इन घटनाओं को उसी क्रम में रखिए जिसमें वे होती हैं।
+A. घोड़ा Prince सड़क पर मारा जाता है।
+B. Tess Talbothays में दूध दुहने का काम करती है।
+C. बच्चे Sorrow को दफ़नाया जाता है।
+D. Tess Flintcomb-Ash के खेतों में कड़ी मज़दूरी करती है।
+E. Tess Stonehenge पर गिरफ़्तार होती है।
+EXP: Prince की मौत के कारण ही Tess मदद माँगने d'Urberville परिवार के पास जाती है, और उसके बाद जो होता है उसी से Sorrow पैदा होता है। Talbothays Angel के साथ उसकी नई शुरुआत है, और Flintcomb-Ash तब आता है जब Angel उसे छोड़ चुका है। विकल्प b dairy को बच्चे से पहले रखता है, तब Angel के सदमे का कोई मतलब ही नहीं रहता।
+
+N: 5
+T: Hardy, The Return of the Native
+Q: *The Return of the Native* पर यह assertion और reason पढ़िए।
+Assertion (A): Mrs Yeobright यह मानकर heath पार करके लौटती हैं कि उनके बेटे ने उन्हें दरवाज़े से लौटा दिया।
+Reason (R): Eustacia, जिसके घर में उस समय Wildeve है, उन्हें खिड़की से देखती है पर दरवाज़ा नहीं खोलती।
+a) (A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है
+b) (A) और (R) दोनों सही हैं, पर (R), (A) की सही व्याख्या नहीं है
+c) (A) सही है, पर (R) ग़लत है
+d) (A) ग़लत है, पर (R) सही है
+EXP: Clym सो रहा है, और Eustacia समझती है कि वह जाग गया है और दरवाज़ा खोल देगा, इसलिए कोई नहीं खोलता। बंद दरवाज़े के कारण ही माँ टूटे मन से लौटती है और heath पर मर जाती है। पूछिए "उन्होंने ऐसा क्यों माना?" और R जवाब दे देता है, इसलिए b हट जाता है।
+
+N: 6
+T: Meredith, The Egoist
+Q: Sir Willoughby Patterne, Clara Middleton और Laetitia Dale किस रचना के पात्र हैं?
+EXP: Sir Willoughby ही Meredith के शीर्षक (1879) वाला egoist है, और Clara किताब के ज़्यादातर हिस्से में उससे सगाई तोड़ने की कोशिश करती है। *Diana of the Crossways* भी Meredith की है और आज़ादी चाहने वाली स्त्री पर है, पर Diana पहले से शादीशुदा है। *The Way of All Flesh* Butler की है।
+
+N: 7
+T: Gissing, New Grub Street
+Q: Gissing के *New Grub Street* के बारे में कौन-से कथन सही हैं?
+A. Edwin Reardon गंभीर उपन्यासकार है जिसे गरीबी और बाज़ार तोड़ देते हैं।
+B. Jasper Milvain लेखन को एक धंधा मानता है और उससे अच्छा कमाता है।
+C. इसकी कहानी Manchester के factory मज़दूरों के बीच की है।
+D. शीर्षक London की एक पुरानी गली की याद दिलाता है जो पैसे के लिए लिखने वाले लेखकों के लिए जानी जाती थी।
+a) केवल A और C
+b) केवल B, C और D
+c) केवल A, B और C
+d) केवल A, B और D
+EXP: उपन्यास (1891) London की साहित्यिक दुनिया का है और ईमानदारी से हारने वाले को चालाकी से जीतने वाले के सामने रखता है। C तो Gaskell की *Mary Barton* का वर्णन है। C हटते ही सिर्फ़ विकल्प d बचता है।
+
+N: 8
+T: सदी के अंत का romance, पात्र
+Q: पात्रों को रचनाओं से मिलाइए।
+[table]
+EXP: Ayesha Haggard की "She-who-must-be-obeyed" है, Breck Stevenson का Jacobite, Sibyl Vane वह अभिनेत्री जिसे Dorian छोड़ देता है, और Renfield Stoker का वह पागलख़ाने वाला मरीज़ जो मक्खियाँ खाता है। C-I और D-II से ही c और d बचते हैं, और फिर Ayesha बात तय कर देती है।
+
+N: 9
+T: New Woman fiction
+Q: New Woman fiction के लेखकों को उनकी किताबों से मिलाइए।
+[table]
+EXP: Schreiner South Africa की थीं, इसलिए farm उन्हीं का है। सूची के अकेले पुरुष Allen ने 1895 की वह चर्चित किताब लिखी जिसमें स्त्री अपने प्रेमी से शादी करने से मना कर देती है। विकल्प b में Grand और Allen की अदला-बदली है। यह आम चूक है, क्योंकि दोनों किताबें विवाह पर हैं।
+
+N: 10
+T: Butler, Erewhon
+Q: Samuel Butler के *Erewhon* में बीमार पड़ने वाले आदमी के साथ वह देश कैसा व्यवहार करता है?
+a) संत जैसा
+b) राज्य के मेहमान जैसा
+c) ऐसे आदमी जैसा जिसे और मेहनत करनी चाहिए
+d) अपराधी जैसा
+EXP: Butler Victorian नैतिकता को उलट देते हैं: बीमारी पर अदालत में मुक़दमा चलता है, जबकि चोर पर दया की जाती है और उसे इलाज के लिए "straightener" के पास भेजा जाता है। शीर्षक "nowhere" है, बस अक्षर इधर-उधर किए हुए। विकल्प b बीमार से ज़्यादा ग़लत काम करने वालों के हाल जैसा है।
+
+N: 11
+T: उन्नीसवीं सदी के अंत का fiction, क्रम
+Q: इन रचनाओं को किताब के रूप में छपने के क्रम में रखिए।
+[list]
+EXP: साल हैं 1872, 1883, 1885, 1891 और 1897। Haggard ने *King Solomon's Mines* को *Treasure Island* की सफलता के जवाब में लिखा था, इसलिए E, A से पहले आता है और विकल्प a हट जाता है। Wilde की किताब Stoker की किताब से छह साल पहले आई।
+
+N: 12
+T: Moore, Esther Waters
+Q: Zola के naturalism के असर वाला कौन-सा उपन्यास उस नौकरानी की कहानी है जिसे गर्भवती होने पर छोड़ दिया जाता है, पर जो अपने बेटे को अपने पास रखकर पालती है?
+a) Hardy का *Tess of the d'Urbervilles*
+b) Gaskell का *Ruth*
+c) George Moore का *Esther Waters*
+d) Gissing का *The Odd Women*
+EXP: Moore Paris में रह चुके थे और Zola का काम जानते थे, और उनकी 1894 की नायिका लड़ती है और जीतती है। Tess खींचने वाला जवाब है, पर उसका बच्चा मर जाता है और उसे ख़ुद फाँसी होती है। Gaskell की *Ruth* (1853) Zola के उपन्यासों से पहले की है।

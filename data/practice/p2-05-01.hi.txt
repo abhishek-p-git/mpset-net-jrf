@@ -1,0 +1,90 @@
+N: 1
+T: Hockett, design features
+Q: /k/, /æ/ और /t/ ध्वनियों का अकेले कोई अर्थ नहीं है, फिर भी उन्हें जोड़कर *cat*, *act* और *tack* बनते हैं। इससे भाषा का कौन सा design feature दिखता है?
+EXP: Duality यानी दो स्तर: नीचे बिना अर्थ की ध्वनियाँ, ऊपर अर्थ वाले शब्द। Discreteness ललचाता है, पर वह सिर्फ़ इतना कहता है कि हर ध्वनि एक अलग इकाई है; उन्हें जोड़कर अर्थ बनाने की बात वह नहीं करता। Displacement उन चीज़ों के बारे में है जो सामने नहीं हैं।
+
+N: 2
+T: Jakobson, छह functions
+Q: संचार के इन factors को उन functions से मिलाइए जो Roman Jakobson उन्हें देते हैं।
+[table]
+EXP: बोलने वाले की भावना से emotive function बनता है और सुनने वाले पर ज़ोर से conative, इसलिए A-III और B-I। फिर contact phatic है और code metalingual। विकल्प a इसलिए ललचाता है कि addresser और addressee देखने में एक जैसे हैं; addressee वह है जिसे बात मिलती है।
+
+N: 3
+T: भाषा पर किताबें, क्रम
+Q: इन रचनाओं को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: Sapir 1921, Bloomfield 1933, Hockett 1960, Halliday 1975। जाल एक ही नाम की दो किताबों का है: Sapir की किताब Bloomfield की किताब से बारह साल पहले आई, इससे b और d कट जाते हैं।
+
+N: 4
+T: Saussure, onomatopoeia
+Q: Assertion (A) और Reason (R) पर विचार कीजिए।
+Assertion (A): Saussure के अनुसार onomatopoeia वाले शब्द इस सिद्धांत को नहीं गिराते कि sign arbitrary है।
+Reason (R): हर भाषा में शब्दों का सबसे बड़ा वर्ग onomatopoeia वाले शब्दों का होता है।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: Saussure का जवाब यह है कि ऐसे शब्द कम हैं, और एक भाषा से दूसरी में बदल जाते हैं, यानी वे भी कुछ हद तक रिवाज से चलते हैं। R उनकी गिनती के बारे में उल्टी बात कहता है। अगर R सही होता तो A को बचाना मुश्किल होता; इसी से दिखता है कि दोनों साथ नहीं चल सकते।
+
+N: 5
+T: Saussure, signs के आपसी रिश्ते
+Q: "She drank cold water" में बोलने वाला *cold* की जगह *hot*, *dirty* या *sweet* रख सकता था। *Cold* और इन गैरमौजूद शब्दों के रिश्ते को Saussure खुद किस नाम से पुकारते हैं?
+EXP: Saussure का अपना शब्द associative है; "paradigmatic" चुनने वाली इसी axis का बाद का नाम है। Syntagmatic ललचाता है, पर वह उन शब्दों का रिश्ता है जो वाक्य की कतार में मौजूद हैं, जैसे *cold* और *water*।
+
+N: 6
+T: Halliday, metafunctions
+Q: इनमें से कौन सा उन तीन metafunctions में से नहीं है जो Halliday को बड़ों की भाषा में दिखते हैं?
+EXP: Heuristic बच्चे की भाषा के सात functions में से एक है ("tell me why"), जो *Learning How to Mean* में हैं। बड़ों की भाषा में सात घटकर तीन रह जाते हैं: ideational, interpersonal और textual।
+
+N: 7
+T: Peirce, sign के प्रकार
+Q: दीवार में गोली का छेद बताता है कि गोली चली थी। C. S. Peirce की योजना में यह छेद क्या है?
+EXP: छेद गोली से ही बना है, इसलिए sign और चीज़ सच में जुड़े हैं, और यही index है। वह गोली चलने जैसा दिखता नहीं, इसलिए icon नहीं। उसे समझने के लिए कोई रिवाज नहीं चाहिए, इसलिए symbol नहीं। "Signified" Saussure का शब्द है, Peirce का नहीं।
+
+N: 8
+T: Saussure, value
+Q: इनमें से कौन से कथन Saussure से मेल खाते हैं?
+A. किसी शब्द की value व्यवस्था के दूसरे शब्दों पर निर्भर है।
+B. भाषा उन चीज़ों के नामों की सूची है जो उससे पहले से मौजूद हैं।
+C. Signified एक विचार है, खुद वह चीज़ नहीं।
+D. कोई एक बोलने वाला अपनी मर्ज़ी से *langue* को बदल सकता है।
+E. Signifier और signified कागज़ के एक पन्ने के दो पहलुओं जैसे हैं।
+a) केवल A, B और C
+b) केवल B, D और E
+c) केवल A, C और E
+d) केवल C, D और E
+EXP: B भाषा की वही आम समझ है जिस पर Saussure हमला करते हैं, और D *langue* के सामाजिक स्वभाव के खिलाफ़ है। B या D वाला हर विकल्प काटिए, तो सिर्फ़ c बचता है। C एक पुराना जाल है: signified मन में होता है, वह दुनिया में रखी चीज़ नहीं है।
+
+N: 9
+T: Sapir-Whorf hypothesis
+Q: दोनों कथन पढ़िए।
+Statement I: Linguistic determinism का दावा linguistic relativity से ज़्यादा कड़ा है।
+Statement II: Sapir और Whorf ने अपनी hypothesis पहली बार एक ऐसी किताब में रखी जो दोनों ने साथ मिलकर लिखी थी।
+a) Statement I और Statement II दोनों सही हैं
+b) Statement I सही है पर Statement II गलत है
+c) Statement I गलत है पर Statement II सही है
+d) Statement I और Statement II दोनों गलत हैं
+EXP: Determinism कहता है कि भाषा सोच को बाँध देती है, relativity सिर्फ़ इतना कि वह सोच पर असर डालती है, इसलिए I सही है। साझा नाम दूसरों ने दिया: गुरु और शिष्य ने अलग-अलग लिखा और कभी कोई साझा बयान नहीं छपवाया।
+
+N: 10
+T: Saussure, Course कैसे बनी
+Q: *Course in General Linguistics* का text मुख्य रूप से किस पर टिका है?
+a) उस पांडुलिपि पर जो Saussure अपनी मृत्यु से पहले पूरी कर चुके थे
+b) उन चिट्ठियों पर जो Saussure ने Charles Bally को लिखीं
+c) उन व्याख्यानों पर जो Saussure ने Paris में दिए और खुद छपवाए
+d) उन notes पर जो छात्रों ने Geneva के उनके तीन courses में लिए
+EXP: Bally और Sechehaye ने छात्रों की कॉपियों से काम किया, क्योंकि Saussure ने लिखकर बहुत कम छोड़ा था। विकल्प c इसलिए ललचाता है कि वे पहले Paris में भी पढ़ा चुके थे, पर किताब वाले व्याख्यान 1907 से 1911 के बीच Geneva में हुए, और उन्होंने इन्हें छपवाया नहीं।
+
+N: 11
+T: Jakobson, aphasia
+Q: एक मरीज़ को *knife* शब्द नहीं मिलता और वह *fork* कह देता है, जो मेज़ पर उसके पास रखा होता है। Jakobson इस मामले को कैसे बताएँगे?
+a) Contiguity disorder; मरीज़ metaphor का सहारा लेता है
+b) Contiguity disorder; मरीज़ metonymy का सहारा लेता है
+c) Similarity disorder; मरीज़ metonymy का सहारा लेता है
+d) Similarity disorder; मरीज़ metaphor का सहारा लेता है
+EXP: मरीज़ सही शब्द चुन नहीं पाता, और चुनना similarity से होता है, इसलिए बिगड़ा हुआ हुनर वही है। जो बचा है, वह पास होने का रिश्ता है: fork, knife के पास रहता है, और यह metonymy है। विकल्प d इसलिए ललचाता है कि उसमें disorder सही है, पर metaphor तो वही है जो ऐसा मरीज़ खो चुका है।
+
+N: 12
+T: विचारक और शब्द
+Q: इनमें से कौन सी जोड़ी सही नहीं है?
+EXP: Language games Wittgenstein की *Philosophical Investigations* का विचार है, जहाँ शब्द का अर्थ उसका इस्तेमाल है। Bloomfield के साथ दिखने-सुनने वाली बोली और stimulus-response जाते हैं। बाकी तीनों जोड़ियाँ सही हैं, और Durkheim वाली उन्हें चौंकाती है जो यह शब्द Saussure का मानते हैं।

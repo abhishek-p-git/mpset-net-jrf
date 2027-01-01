@@ -1,0 +1,158 @@
+# id: pr-p2-01-10
+# title: Practice: Absurd, epic and British theatre since 1950
+# paper: 2
+# lesson: p2-01-10
+
+N: 1
+U: 1
+T: Brecht, Mother Courage
+Q: In Brecht's *Mother Courage and Her Children*, who is shot while beating a drum to wake a town that is about to be attacked?
+a) Eilif
+b) Swiss Cheese
+c) Yvette
+d) Kattrin
+ANS: d
+EXP: Kattrin is the dumb daughter, and the drum is the only voice she has. Eilif is executed for an act of plunder in a short peace, and Swiss Cheese is shot for hiding the regimental cash box. Yvette is no child of Mother Courage; she survives the war as a colonel's rich widow.
+
+N: 2
+U: 1
+T: Absurd drama, characters
+Q: Match the characters with the plays.
+| A. Berenger | I. *Endgame* |
+| B. Clov | II. *The Maids* |
+| C. Claire and Solange | III. *The Caretaker* |
+| D. Aston | IV. *Rhinoceros* |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-III, C-II, D-I
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: Berenger is the last man who stays human in Ionesco's town, which gives A-IV and removes a and d. Clov serves blind Hamm in *Endgame*, and Aston is one of Pinter's two brothers. Option c exchanges these two, perhaps because both men look after somebody else.
+
+N: 3
+U: 1
+T: Stoppard, order of plays
+Q: Arrange these plays by Tom Stoppard in the order of their first staging.
+A. *Arcadia*
+B. *Jumpers*
+C. *Rosencrantz and Guildenstern Are Dead*
+D. *The Real Thing*
+a) C, B, D, A
+b) B, C, D, A
+c) C, D, B, A
+d) C, B, A, D
+ANS: a
+EXP: The dates are 1966, 1972, 1982 and 1993. *Rosencrantz* made his name, so b fails at once. Option d is the trap: *Arcadia* sounds older because half of it is set in 1809, but it is the latest of the four.
+
+N: 4
+U: 1
+T: Brecht, placards
+Q: Assertion (A): In epic theatre a placard may tell the audience how a scene will end before the scene begins.
+Reason (R): Brecht wanted the audience to be curious about how and why things happen, and not about what happens next.
+a) Both (A) and (R) are true, and (R) explains (A)
+b) Both (A) and (R) are true, but (R) does not explain (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: The placard kills suspense on purpose. Once the result is known, the mind is free to ask for the causes, which is the critical attitude that Brecht wanted. Put "because" between the two sentences: it makes sense, so the reason explains the assertion and b fails.
+
+N: 5
+U: 1
+T: Churchill, Top Girls
+Q: Who is NOT a guest at Marlene's dinner in Act I of Caryl Churchill's *Top Girls*?
+a) Pope Joan
+b) Isabella Bird
+c) Florence Nightingale
+d) Patient Griselda
+ANS: c
+EXP: The five guests are Isabella Bird the traveller, Lady Nijo, Dull Gret from a painting by Bruegel, Pope Joan and Patient Griselda. Florence Nightingale would fit the idea of a successful woman, and that is why she tempts, but Churchill does not invite her. Griselda seems out of place, and she is there to show what obedience costs.
+
+N: 6
+U: 1
+T: Sartre, No Exit
+Q: Which play contains the statement "Hell is other people"?
+a) Camus's *Caligula*
+b) Sartre's *No Exit*
+c) Genet's *The Balcony*
+d) Ionesco's *Exit the King*
+ANS: b
+EXP: Garcin says it near the end of Sartre's play of 1944, in which three dead people find that hell needs no torturer, because each torments the others. *Exit the King* looks like it only because of the word "exit"; that play shows a king who has to learn to die.
+
+N: 7
+U: 1
+T: Shaffer, Equus
+Q: Which statement about Peter Shaffer's *Equus* is NOT correct?
+a) Alan Strang has blinded six horses.
+b) Dr Martin Dysart is a psychiatrist.
+c) Dysart envies the boy his capacity for worship.
+d) The play is set at the court of the Emperor in Vienna.
+ANS: d
+EXP: Vienna is the scene of *Amadeus*, where Salieri envies Mozart. *Equus* (1973) is set in a hospital in southern England. The two plays share one pattern, a cool and dissatisfied man who envies a possessed one, so option c, which sounds strange, is in fact the heart of the play.
+
+N: 8
+U: 1
+T: Friel, Philadelphia, Here I Come!
+Q: In which play by Brian Friel is the hero acted by two players, one for the man whom people see and one for the man within?
+a) *Translations*
+b) *Faith Healer*
+c) *Philadelphia, Here I Come!*
+d) *Dancing at Lughnasa*
+ANS: c
+EXP: Gar O'Donnell, on the night before he leaves for America, appears as Gar Public and Gar Private. *Faith Healer* also has an unusual form, four monologues by three speakers, which makes it the tempting option. *Dancing at Lughnasa* has a narrator who remembers himself as a boy.
+
+N: 9
+U: 1
+T: Artaud, theatre of cruelty
+Q: Which statements describe Artaud's theatre of cruelty?
+A. It gives the written text the highest place.
+B. It works on the nerves of the audience by sound, light and gesture.
+C. It was influenced by a performance of Balinese dancers.
+D. It asks the audience to stay cool and to judge.
+E. Its main statement is *The Theatre and Its Double*.
+a) A, B and C only
+b) B, C and E only
+c) B, D and E only
+d) A, C and D only
+ANS: b
+EXP: A is the reverse of what Artaud says, since he wanted "no more masterpieces" and a language of the stage in place of literature. D describes Brecht. With A and D struck out only b is left.
+
+N: 10
+U: 1
+T: Labels and critics
+Q: Match the label with the critic who is linked with it.
+| A. Comedy of menace | I. Aleks Sierz |
+| B. Theatre of the Absurd | II. Irving Wardle |
+| C. Kitchen sink | III. David Sylvester |
+| D. In-yer-face theatre | IV. Martin Esslin |
+a) A-II, B-IV, C-III, D-I
+b) A-IV, B-II, C-III, D-I
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-IV, C-II, D-I
+ANS: a
+EXP: Esslin with the Absurd is the sure pair and removes b. Sierz writes on the plays of the 1990s, so D-I, and c goes. Wardle applied "comedy of menace" to Pinter in 1958, while Sylvester was an art critic who wrote about painters, which settles a against d.
+
+N: 11
+U: 1
+T: British theatre, order of events
+Q: Arrange these events in chronological order.
+A. The Theatres Act ends the Lord Chamberlain's censorship.
+B. Sarah Kane's *Blasted* opens at the Royal Court.
+C. John Osborne's *Look Back in Anger* opens at the Royal Court.
+D. Edward Bond's *Saved* is refused a licence for public performance.
+a) C, A, D, B
+b) D, C, A, B
+c) A, C, D, B
+d) C, D, A, B
+ANS: d
+EXP: Osborne opens the period in 1956. Bond's play was stopped in 1965 and helped to bring about the Act of 1968, and *Blasted* came in 1995. Logic alone rules out a and c: a play cannot be refused a licence after the licence has been abolished.
+
+N: 12
+U: 1
+T: Pinter, Betrayal
+Q: Which play by Harold Pinter tells the story of a love affair in reverse, from two years after its end back to its first evening?
+a) *Old Times*
+b) *The Homecoming*
+c) *Betrayal*
+d) *No Man's Land*
+ANS: c
+EXP: *Betrayal* (1978) starts with Emma and Jerry meeting when all is over and closes at the party where it began, so that the audience always knows more than the characters. *Old Times* also deals with the past of a couple and a friend, but there the past is only talked about and disputed, in one evening.

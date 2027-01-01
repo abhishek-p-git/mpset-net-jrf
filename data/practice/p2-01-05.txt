@@ -1,0 +1,168 @@
+# id: pr-p2-01-05
+# title: Practice: Shakespeare 2: the tragedies and Roman plays
+# paper: 2
+# lesson: p2-01-05
+
+N: 1
+U: 1
+T: Macbeth, order of lines
+Q: Arrange these lines from *Macbeth* in the order in which they come in the play.
+A. "Is this a dagger which I see before me"
+B. "Fair is foul, and foul is fair"
+C. "Out, damned spot! out, I say!"
+D. "Double, double toil and trouble"
+E. "Come, you spirits / That tend on mortal thoughts, unsex me here"
+a) B, A, E, D, C
+b) B, E, A, D, C
+c) D, B, E, A, C
+d) B, E, D, A, C
+ANS: b
+EXP: The witches open the play (I.i), Lady Macbeth calls on the spirits (I.v), the dagger leads Macbeth to Duncan's room (II.i), the cauldron scene is IV.i and the sleepwalking is V.i. Option c tempts because both lines of the witches sound like a beginning, but the cauldron belongs to Macbeth's second visit to them.
+
+N: 2
+U: 1
+T: Shakespeare, minor characters
+Q: Match the characters with the plays.
+| A. Enobarbus | I. *Coriolanus* |
+| B. Menenius | II. *Timon of Athens* |
+| C. Apemantus | III. *Titus Andronicus* |
+| D. Aaron | IV. *Antony and Cleopatra* |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-III, D-II
+c) A-II, B-I, C-IV, D-III
+d) A-IV, B-I, C-II, D-III
+ANS: d
+EXP: Enobarbus is Antony's blunt friend, Menenius tells the fable of the belly in *Coriolanus*, Apemantus is the cynic of *Timon* and Aaron the Moor is the villain of *Titus*. Option b has the first two right and crosses the last two; Apemantus is a Greek name, so he belongs in Athens.
+
+N: 3
+U: 1
+T: First Folio, tragedies
+Q: Which of these tragedies were printed for the first time in the First Folio of 1623?
+A. *Macbeth*
+B. *Hamlet*
+C. *Julius Caesar*
+D. *King Lear*
+E. *Antony and Cleopatra*
+a) A, C and E only
+b) A, B and C only
+c) B, D and E only
+d) A, D and E only
+ANS: a
+EXP: *Hamlet* had come out in quarto in 1603 and 1604-05, and *King Lear* in 1608, so every option with B or D falls. The three others, with *Timon* and *Coriolanus*, were first printed in the Folio. The great fame of *Hamlet* and *Lear* makes them look safe, but early fame is just why they were printed early.
+
+N: 4
+U: 1
+T: Julius Caesar, quotations
+Q: Which of these lines does NOT come from *Julius Caesar*?
+a) "There is a tide in the affairs of men"
+b) "Cry 'Havoc!', and let slip the dogs of war"
+c) "There is a world elsewhere"
+d) "The fault, dear Brutus, is not in our stars"
+ANS: c
+EXP: Coriolanus says "There is a world elsewhere" when Rome banishes him. The other three are spoken by Brutus, Antony and Cassius. The line sounds Roman and proud, so look at the situation: nobody is banished in *Julius Caesar*.
+
+N: 5
+U: 1
+T: Macbeth, Birnam Wood
+Q: Read the assertion and the reason, then choose the right answer.
+Assertion (A): In Act V of *Macbeth*, Birnam Wood seems to move towards Dunsinane.
+Reason (R): Malcolm orders each soldier to cut a branch and carry it, so as to hide the number of his army.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Malcolm gives the order in V.iv, and in V.v a messenger tells Macbeth that the wood has begun to move. The branches are the whole cause of what the messenger sees, so "because" fits between A and R. Option b would need a reason that is true but has nothing to do with the moving wood.
+
+N: 6
+U: 1
+T: King Lear, speaker
+Q: Who says, "As flies to wanton boys are we to the gods; / They kill us for their sport"?
+a) Lear, in the storm
+b) Edgar, disguised as Poor Tom
+c) Kent, in the stocks
+d) Gloucester, after he has been blinded
+ANS: d
+EXP: Gloucester says this in IV.i as an old tenant leads him, just after Cornwall has put out his eyes. Lear in the storm blames his daughters and calls on the gods to find their enemies, so a does not fit. Edgar's view is the opposite: for him "the gods are just".
+
+N: 7
+U: 1
+T: Bradley on tragedy
+Q: Which statements are true of A. C. Bradley's *Shakespearean Tragedy*?
+A. It deals at length with *Hamlet*, *Othello*, *King Lear* and *Macbeth*.
+B. It holds that a strong impression of waste remains at the end of a Shakespearean tragedy.
+C. It asks the reader to see each play as an expanded metaphor and not as a story of character.
+D. It came out in 1904.
+a) A and C only
+b) B, C and D only
+c) A, B and D only
+d) A, B, C and D
+ANS: c
+EXP: A, B and D are right. C is the approach of G. Wilson Knight in *The Wheel of Fire* (1930), who reacted against Bradley's stress on character, so every option with C goes. Two critics in one list are often set side by side to test this very contrast.
+
+N: 8
+U: 1
+T: Tragedies, who rules at the end
+Q: Match the plays with the person who takes over power or command at the end.
+| A. *Hamlet* | I. Cassio |
+| B. *Othello* | II. Malcolm |
+| C. *Macbeth* | III. Lucius |
+| D. *Titus Andronicus* | IV. Fortinbras |
+a) A-II, B-I, C-IV, D-III
+b) A-IV, B-I, C-II, D-III
+c) A-IV, B-III, C-II, D-I
+d) A-III, B-I, C-II, D-IV
+ANS: b
+EXP: Hamlet gives his dying voice to Fortinbras, Cassio is left in command of Cyprus, Duncan's son Malcolm is hailed king of Scotland, and Titus's son Lucius becomes emperor. Option a changes round Malcolm and Fortinbras, both young princes with an army; remember that Fortinbras is from Norway.
+
+N: 9
+U: 1
+T: Antony and Cleopatra, the barge
+Q: Which statement about the speech "The barge she sat in, like a burnish'd throne, / Burn'd on the water" is correct?
+a) Antony speaks it to Cleopatra at their first meeting
+b) Octavius speaks it to the Senate to shame Antony
+c) Enobarbus speaks it to Agrippa and Maecenas in Rome
+d) Charmian speaks it after Cleopatra's death
+ANS: c
+EXP: In II.ii the blunt soldier Enobarbus describes Cleopatra to two curious Romans, and Shakespeare follows North's Plutarch closely. Antony is the tempting choice because he was the man she came to meet, but the speech is a report by a witness. T. S. Eliot echoes it at the start of "A Game of Chess" in *The Waste Land*.
+
+N: 10
+U: 1
+T: King Lear, source of the second plot
+Q: From which work did Shakespeare take the story of Gloucester and his two sons in *King Lear*?
+a) Sidney's *Arcadia*
+b) Holinshed's *Chronicles*
+c) Spenser's *The Faerie Queene*
+d) The old play *King Leir*
+ANS: a
+EXP: Sidney tells of a blind king of Paphlagonia, deceived by one son and led by the other. The other three are sources for Lear and his daughters, not for Gloucester, which is why they tempt: each of them has a Lear story, but none has the second family.
+
+N: 11
+U: 1
+T: Plays set in Rome, historical order
+Q: Arrange these plays by the time in Roman history in which they are set, from the earliest.
+A. *Julius Caesar*
+B. *Titus Andronicus*
+C. *Coriolanus*
+D. *Antony and Cleopatra*
+a) B, A, D, C
+b) A, D, C, B
+c) B, C, A, D
+d) C, A, D, B
+ANS: d
+EXP: Coriolanus fights for the young republic, Caesar dies in 44 BC, Antony and Cleopatra die in 30 BC, and *Titus* shows an invented late empire at war with the Goths. Option a is the order in which Shakespeare wrote them. Read whether the question wants the date of the play or the date of the story.
+
+N: 12
+U: 1
+T: Hamlet, the last scene
+Q: Which events happen in the last scene of *Hamlet*?
+A. Gertrude drinks from the poisoned cup.
+B. Laertes is wounded with his own poisoned weapon.
+C. Horatio drinks the rest of the poison and dies.
+D. Hamlet names Fortinbras as his choice for the crown.
+a) A, B and D only
+b) A, B and C only
+c) B, C and D only
+d) A, C and D only
+ANS: a
+EXP: Hamlet and Laertes change weapons in the scuffle, so Laertes dies by his own trick. Horatio does reach for the cup, which makes C tempting, but Hamlet stops him and asks him to live and tell the story. Every wrong option holds C.

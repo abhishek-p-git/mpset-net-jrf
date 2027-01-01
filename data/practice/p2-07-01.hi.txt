@@ -1,0 +1,98 @@
+N: 1
+T: Arnold, वर्गों के नाम
+Q: *Culture and Anarchy* में Matthew Arnold किस वर्ग को "Philistines" कहते हैं?
+a) कुलीन वर्ग (aristocracy)
+b) पादरी वर्ग (clergy)
+c) मध्य वर्ग (middle class)
+d) मज़दूर वर्ग (working class)
+EXP: Philistines अपने काम में डूबा और अपने से संतुष्ट मध्य वर्ग है, जो Arnold का अपना वर्ग था और उनका मुख्य निशाना भी। कुलीन वर्ग Barbarians है और मज़दूर वर्ग Populace। पादरियों के लिए उनके पास कोई अलग नाम नहीं है।
+
+N: 2
+T: culture, मुख्य वाक्य
+Q: culture के वर्णन को लेखक से मिलाइए।
+| A. वह complex whole जो इंसान समाज के सदस्य के रूप में पाता है | I. T. S. Eliot |
+| B. अर्थों के जाले जो इंसान ने ख़ुद बुने हैं | II. F. R. Leavis |
+| C. अच्छी रुचि जिसे हर युग में बहुत थोड़े लोग ज़िंदा रखते हैं | III. Clifford Geertz |
+| D. एक समाज का जीने का ढंग, जो उसके धर्म से भी जुड़ा है | IV. E. B. Tylor |
+EXP: "Complex whole" Tylor का वाक्यांश है, इससे b बाहर हो जाता है, और जाले Geertz के हैं, इससे c बाहर। a और d में फ़र्क़ सिर्फ़ Eliot और Leavis का है: *minority* शब्द Leavis का है और धर्म से जोड़ना Eliot का। दोनों रूढ़िवादी हैं, इसलिए पहचान ठीक उसी शब्द से होगी।
+
+N: 3
+T: बुनियादी किताबें, क्रम
+Q: इन किताबों को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: Hoggart 1957, Williams 1958, Thompson 1963, Willis 1977, Hebdige 1979। Hoggart, Williams से एक साल पहले हैं, इससे a और d बाहर हो जाते हैं। Thompson इन दोनों के बाद हैं, इससे c बाहर हो जाता है।
+
+N: 4
+T: Williams, residual और archaic
+Q: Raymond Williams "residual" को "archaic" से अलग करते हैं। culture के किसी तत्व को residual क्या बनाता है?
+a) वह अतीत में बना और वर्तमान में उसकी कोई जगह नहीं है।
+b) वह नया है और dominant culture ने उसे अभी स्वीकार नहीं किया।
+c) सरकार उसे राष्ट्रीय धरोहर के रूप में बढ़ावा देती है।
+d) वह अतीत में बना पर वर्तमान में अब भी सक्रिय है।
+EXP: Williams के अनुसार residual पुराने समय से आता है पर आज की culture में जीवित तत्व की तरह काम करता है, और कभी-कभी dominant का विरोध भी करता है। option a archaic का वर्णन है, जिसे पूरी तरह अतीत की चीज़ माना जाता है। option b emergent है।
+
+N: 5
+T: Williams, culture के तीन स्तर
+Q: बाद की पीढ़ियाँ थोड़े से Victorian उपन्यास याद रखती हैं और बाक़ी भूल जाती हैं। इस प्रक्रिया के नतीजे को Raymond Williams का कौन सा term नाम देता है?
+EXP: selective tradition वह है जिसे बाद के युग रखने और पढ़ाने के लिए चुनते हैं, और यह चुनाव उनके अपने हितों से बनता है। recorded culture लुभाता है, पर उसका मतलब वह सब है जो बच गया, सिर्फ़ चुना हुआ हिस्सा नहीं।
+
+N: 6
+T: Hebdige, incorporation
+Q: punk शुरू होने के कुछ साल बाद fashion की दुकानें safety pin लगी, पहले से फटी jackets बेचने लगीं। Dick Hebdige इसे क्या कहेंगे?
+a) Homology
+b) commodity form के ज़रिए incorporation
+c) ideological form के ज़रिए incorporation
+d) Bricolage
+EXP: जब किसी subculture के निशान बिकाऊ माल बन जाते हैं, तो वह commodity form के रास्ते मुख्यधारा में वापस ले ली जाती है। ideological form तब होता जब अख़बार punks को भोला या राक्षस बताते। bricolage पहला क़दम है, जब punks ने pin को नया अर्थ दिया।
+
+N: 7
+T: Hoggart, किताब के दो हिस्से
+Q: Richard Hoggart की *The Uses of Literacy* के बारे में कौन से statements सही हैं?
+A. यह पुराने मज़दूर जीवन का वर्णन क़रीबी जानकारी से करती है।
+B. यह American ढंग के mass entertainment का स्वागत मज़दूरों की मुक्ति के रूप में करती है।
+C. यह उस "scholarship boy" की बात करती है जो पढ़ाई के कारण अपने वर्ग से कट जाता है।
+D. यह Gramsci के hegemony वाले ढाँचे का इस्तेमाल करती है।
+EXP: Hoggart पुराने जीवन के बारे में अपनेपन से लिखते हैं और mass entertainment की "candy-floss world" के बारे में अफ़सोस से, इसलिए B ग़लत है। Gramsci British cultural studies में बाद में आए, मुख्य रूप से 1970 के दशक में Stuart Hall के ज़रिए, इसलिए D भी ग़लत है।
+
+N: 8
+T: Williams, cultural materialism
+Q: assertion और reason पढ़िए।
+Assertion (A): Raymond Williams इस विचार को नहीं मानते कि culture सिर्फ़ economic base की परछाईं है।
+Reason (R): उनके लिए लिखना, अभिनय और प्रसारण ख़ुद material practices हैं जिनका असली असर होता है।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: यही cultural materialism है। cultural काम ख़ुद material है, इसलिए वह किसी और चीज़ की परछाईं भर नहीं हो सकता, यानी R, A का आधार देता है। option b उन्हें लुभाता है जो R को media के बारे में एक अलग तथ्य मान लेते हैं।
+
+N: 9
+T: Willis, Learning to Labour
+Q: Paul Willis की *Learning to Labour* की केंद्रीय विडंबना क्या है?
+a) लड़कियाँ स्कूल में बेहतर करती हैं पर उन्हें लड़कों से ख़राब नौकरियाँ मिलती हैं।
+b) lads का साथ देने वाले अध्यापक उनके काम पाने के मौक़े बिगाड़ते हैं।
+c) मेहनती छात्र भी lads वाले ही कारख़ाने में पहुँचते हैं।
+d) स्कूल के ख़िलाफ़ lads का विद्रोह उन्हें मज़दूर वर्ग की नौकरियों के लिए तैयार करता है।
+EXP: lads स्कूल के वादों की सच्चाई समझ लेते हैं और झुकने से इनकार करते हैं, पर यही इनकार उन्हें शारीरिक मेहनत के काम तक ले जाता है। इस तरह विरोध ही class को दोबारा पैदा करने में मदद करता है। लड़कियाँ किताब में लगभग नहीं हैं; Angela McRobbie ने इसी चुप्पी की आलोचना की।
+
+N: 10
+T: Geertz और Ryle
+Q: "Thick description" Clifford Geertz के ज़रिए मशहूर हुआ। उन्होंने यह वाक्यांश किससे लिया?
+EXP: Geertz यह बात ख़ुद बताते हैं और Ryle का आँख मारने और आँख फड़कने वाला उदाहरण दोहराते हैं। Malinowski और Lévi-Strauss मानवशास्त्री हैं और ज़्यादा सही लगते हैं, पर Ryle Oxford के दार्शनिक थे।
+
+N: 11
+T: Williams, किताबें और उनके विषय
+Q: Raymond Williams की किताब को उसके विषय से मिलाइए।
+| A. *The Country and the City* | I. George Steiner को जवाब |
+| B. *Modern Tragedy* | II. Burke से Orwell तक culture का विचार |
+| C. *Culture and Society* | III. Pastoral तस्वीरें और उनके पीछे छिपी मेहनत |
+| D. *Television: Technology and Cultural Form* | IV. योजना से बनाया गया flow |
+EXP: "Flow" सिर्फ़ television का हो सकता है, इससे d बाहर। Steiner ने *The Death of Tragedy* लिखी, इसलिए उन्हें जवाब *Modern Tragedy* है, इससे c बाहर। pastoral का संबंध country से है, *Culture and Society* से नहीं, इससे a बाहर।
+
+N: 12
+T: Williams पर E. P. Thompson
+Q: Raymond Williams ने culture को एक पूरा way of life कहा। E. P. Thompson ने इस परिभाषा की कौन सी आलोचना की?
+a) culture को पूरा way of struggle मानना चाहिए।
+b) culture को सिर्फ़ दर्ज रचनाओं तक सीमित रखना चाहिए।
+c) culture को सिर्फ़ भाषा के ज़रिए समझाना चाहिए।
+d) culture को मानवशास्त्रियों पर छोड़ देना चाहिए।
+EXP: *The Long Revolution* की समीक्षा में Thompson ने कहा कि "way of life" शांत लगता है और वर्गों का टकराव छिपा देता है, इसलिए उन्होंने struggle की बात की। option c structuralist नज़रिया होता, जिस पर Thompson ने हमला किया था।

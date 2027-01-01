@@ -1,0 +1,161 @@
+# id: pr-p2-02-02
+# title: Practice: Tudor verse: Wyatt, Surrey, Sidney, Spenser
+# paper: 2
+# lesson: p2-02-02
+
+N: 1
+U: 2
+T: Spenser, The Shepheardes Calender
+Q: Match the months of *The Shepheardes Calender* with what happens in them.
+| A. February | I. Praise of Eliza, queen of shepherds |
+| B. April | II. Cuddie complains that poetry is not rewarded |
+| C. October | III. Elegy for Dido |
+| D. November | IV. Fable of the oak and the briar |
+a) A-IV, B-II, C-I, D-III
+b) A-III, B-I, C-II, D-IV
+c) A-IV, B-I, C-II, D-III
+d) A-I, B-IV, C-III, D-II
+ANS: c
+EXP: The song for Eliza belongs to spring, so B-I, which leaves b and c. November is the month of death and holds the elegy, so D-III, and only c has both. Option a tempts because its first and last pairs are right, but it exchanges April and October.
+
+N: 2
+U: 2
+T: Spenser, pen names
+Q: In *The Shepheardes Calender* the shepherd Hobbinol stands for:
+a) Gabriel Harvey
+b) Philip Sidney
+c) Walter Raleigh
+d) Edward Kirke
+ANS: a
+EXP: Hobbinol is Spenser's Cambridge friend Gabriel Harvey, and Colin Clout is Spenser himself. Raleigh is the "Shepherd of the Ocean", but in the later *Colin Clouts Come Home Againe*. Edward Kirke has been proposed as the "E. K." who wrote the notes, and he is no shepherd in the poem.
+
+N: 3
+U: 2
+T: Spenser, The Faerie Queene, Book 1
+Q: Arrange these stages of the Redcrosse Knight's journey in the order of Book 1.
+A. Orgoglio's dungeon
+B. The den of Error
+C. The House of Holiness
+D. The House of Pride
+E. The cave of Despair
+a) B, A, D, E, C
+b) D, B, A, C, E
+c) B, D, A, C, E
+d) B, D, A, E, C
+ANS: d
+EXP: Error comes in Canto 1, so b is out. Pride comes before the fall: he leaves Lucifera's house and is then caught by the giant Orgoglio. Despair (Canto 9) makes him ready to be healed in the House of Holiness (Canto 10), so c, which puts the healing first, is wrong.
+
+N: 4
+U: 2
+T: Spenser, The Faerie Queene
+Q: Who destroys the Bower of Bliss, and whose bower is it?
+a) Artegall; Radigund
+b) Guyon; Acrasia
+c) Britomart; Busirane
+d) Redcrosse; Lucifera
+ANS: b
+EXP: The bower is the home of Acrasia, whose name means lack of self-control, so the knight of Temperance must break it. All four options pair a knight with his or her real enemy, so the names alone do not help. You need the link between the sin and the virtue.
+
+N: 5
+U: 2
+T: Elizabeth I in The Faerie Queene
+Q: Statement I: In *The Faerie Queene* Gloriana represents Elizabeth I as a ruler.
+Statement II: The chaste huntress Belphoebe represents Elizabeth as a private and virtuous lady.
+a) Statement I is true but Statement II is false
+b) Statement I is false but Statement II is true
+c) Both statements are false
+d) Both statements are true
+ANS: d
+EXP: Spenser says in the letter to Raleigh that the queen bears two persons, one a royal queen and the other a virtuous and beautiful lady, and that he shows the second in Belphoebe. Option a tempts readers who know only Gloriana.
+
+N: 6
+U: 2
+T: Spenser, Epithalamion
+Q: Which statements about Spenser's *Epithalamion* are correct?
+A. It celebrates the poet's own marriage to Elizabeth Boyle.
+B. It was printed with the sonnets called *Amoretti*.
+C. Its refrain is "Sweete Themmes runne softly, till I end my Song".
+D. It moves through the hours of a single day and night.
+E. It was written for the daughters of the Earl of Worcester.
+a) A, B and D only
+b) A, C and D only
+c) B, C and E only
+d) A, B and E only
+ANS: a
+EXP: C and E describe *Prothalamion* (1596), the song for the double wedding of two noble sisters beside the Thames. *Epithalamion* (1595) is for the poet's own bride and follows the day from before dawn into the night.
+
+N: 7
+U: 2
+T: Sonnet sequences
+Q: Match the sonnet sequences with their poets.
+| A. *Delia* | I. Thomas Lodge |
+| B. *Phillis* | II. Fulke Greville |
+| C. *Caelica* | III. Samuel Daniel |
+| D. *Diana* | IV. Henry Constable |
+a) A-III, B-II, C-I, D-IV
+b) A-IV, B-I, C-II, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-III, C-II, D-IV
+ANS: c
+EXP: *Delia* and Daniel both begin with D, but so does *Diana*, which is Constable's, and that is why b tempts. Daniel's *Delia* leaves a and c. *Caelica* is by Greville, Sidney's friend and biographer, which settles c.
+
+N: 8
+U: 2
+T: The English sonnet
+Q: Assertion (A): Surrey's form of the sonnet uses seven rhyme sounds, while Petrarch's uses four or five.
+Reason (R): English has fewer words that rhyme with one another than Italian has.
+a) Both (A) and (R) are true, but (R) does not explain (A)
+b) Both (A) and (R) are true, and (R) explains (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: b
+EXP: Count them: abab cdcd efef gg has the sounds a to g, seven in all, and abbaabba cdecde has five. Italian words often end in the same few vowels, so the octave with two sounds is easy there and hard in English. That difficulty is the usual explanation of the change, so a is wrong.
+
+N: 9
+U: 2
+T: Drayton, Idea
+Q: "Since there's no help, come let us kiss and part" is the opening line of a sonnet by:
+a) Samuel Daniel
+b) Philip Sidney
+c) Michael Drayton
+d) Walter Raleigh
+ANS: c
+EXP: The sonnet stands in the 1619 version of Drayton's *Idea*. The lover says a brisk goodbye in the octave and hopes in the sestet that love can still be saved. Daniel is the tempting choice, since his *Delia* belongs to the same fashion, but his famous sonnet is "Care-charmer Sleep".
+
+N: 10
+U: 2
+T: Marlowe and Raleigh
+Q: What is the relation between "The Passionate Shepherd to His Love" and "The Nymph's Reply to the Shepherd"?
+a) Marlowe wrote both, as a pair
+b) Raleigh wrote the first, and Marlowe answered it
+c) Both are translations from Theocritus by different hands
+d) Marlowe wrote the first, and Raleigh answered it
+ANS: d
+EXP: Marlowe's shepherd offers beds of roses, and Raleigh's nymph replies that roses fade and that she would say yes only if youth could last. The same metre and the same rhymes return, which makes a tempting, but the sceptical answer is credited to Raleigh. Donne's "The Bait" is a third poem on the same model.
+
+N: 11
+U: 2
+T: Sidney, Astrophel and Stella
+Q: What is unusual about the metre of the first sonnet of Sidney's *Astrophel and Stella*?
+a) Its lines have six iambic feet
+b) It is in blank verse
+c) Its lines have four trochaic feet
+d) It is in terza rima
+ANS: a
+EXP: "Loving in truth, and fain in verse my love to show" has twelve syllables, so the line is an alexandrine, as in French poetry. The usual line of an English sonnet has five feet. The poem is fully rhymed, so b fails at once.
+
+N: 12
+U: 2
+T: Tudor books, chronology
+Q: Arrange these books in the order of their first printing.
+A. *Astrophel and Stella*
+B. *The Steele Glas*
+C. *A Mirror for Magistrates*
+D. *Tottel's Miscellany*
+E. *Pamphilia to Amphilanthus*
+a) C, D, B, A, E
+b) D, C, B, A, E
+c) D, B, C, E, A
+d) D, C, A, B, E
+ANS: b
+EXP: The dates are 1557 (Tottel), 1559 (*Mirror*), 1576 (Gascoigne's *The Steele Glas*), 1591 (Sidney) and 1621 (Wroth). The close pair is the first two. Wroth was Sidney's niece and wrote a generation after him, which removes c.

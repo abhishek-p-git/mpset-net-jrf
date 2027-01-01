@@ -1,0 +1,102 @@
+N: 1
+T: अमेरिकी कविता की किताबें, क्रम
+Q: इन किताबों को पहली बार छपने के क्रम में लगाइए।
+[list]
+EXP: साल हैं 1650 (Bradstreet), 1773 (Wheatley), 1855 (Whitman), 1914 (Frost) और 1923 (Stevens)। पहले दोनों सिरे पक्के कीजिए: Puritan सबसे पहले और modernist सबसे बाद में। इससे b और c बचते हैं, और Whitman Frost से पहले आते हैं। a इसलिए खींचता है कि Wheatley की किताब किसी African American की पहली किताब है, पर Bradstreet 123 साल पहले छप चुकी थीं।
+
+N: 2
+T: Whitman, When Lilacs Last
+Q: Whitman की "When Lilacs Last in the Dooryard Bloom'd" में खुद Abraham Lincoln का प्रतीक कौन है?
+a) hermit thrush (गाने वाला पक्षी)
+b) दिल के आकार की पत्तियों वाला lilac
+c) बंदरगाह में पहुँचता जहाज़
+d) पश्चिमी आकाश में झुकता बड़ा तारा
+EXP: तारा पश्चिम में जल्दी डूब जाता है, जैसे West से आए Lincoln समय से पहले चले गए। Lilac शोक करने वाले का प्रेम है और thrush मृत्यु का गीत गाता है। जहाज़ Lincoln पर लिखी दूसरी कविता "O Captain! My Captain!" का है।
+
+N: 3
+T: Longfellow, छंद
+Q: Longfellow की *The Song of Hiawatha* किस छंद में लिखी गई है?
+EXP: "BY the SHORES of GITche GUmee" में चार feet हैं, हर एक में पहले stressed फिर unstressed syllable। Dactylic hexameter इसलिए खींचता है कि Longfellow ने अपनी दूसरी लंबी कविता *Evangeline* में वही छंद लिया था।
+
+N: 4
+T: Dickinson, संस्करण
+Q: दोनों कथन पढ़िए।
+Assertion (A): 1890 के पाठकों को Emily Dickinson की कविताएँ वैसी नहीं मिलीं जैसी उन्होंने लिखी थीं।
+Reason (R): उनके पहले संपादकों, Mabel Loomis Todd और T. W. Higginson, ने तुकें, विराम चिह्न और कुछ शब्द बदल दिए थे।
+a) A और R दोनों सही हैं, पर R, A का कारण नहीं है
+b) A और R दोनों सही हैं, और R, A का कारण है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: संपादकों ने कविता को नियमित दिखाने के लिए बदलाव किए, और ठीक इसी वजह से पहले पाठकों ने एक दूसरी Dickinson देखी। उनकी हस्तलिपि के करीब का पाठ 1955 में Thomas H. Johnson के संस्करण से आया। a और b में चुनने के लिए A के बाद "क्यों?" पूछिए: जवाब R देता है।
+
+N: 5
+T: Poe, कविता और सिद्धांत
+Q: Edgar Allan Poe के बारे में कौन-से कथन सही हैं?
+A. उन्होंने "The Raven" के बनने की बात "The Philosophy of Composition" में समझाई।
+B. वे मानते थे कि कविता इतनी छोटी हो कि एक बैठक में पढ़ी जा सके।
+C. वे मानते थे कि कविता का मुख्य उद्देश्य नैतिक सच सिखाना है।
+D. Baudelaire ने उनकी कहानियों का फ्रेंच में अनुवाद किया।
+E. "The Raven" में पक्षी Apollo की मूर्ति पर बैठता है।
+a) केवल A, B और D
+b) केवल A, C और E
+c) केवल B, D और E
+d) केवल A, B, C और D
+EXP: C उनके विचार का उलटा है: उपदेश देने वाली कविता को वे भ्रम मानते थे और केवल सुंदरता चाहते थे। E एक ही शब्द में गलत है, क्योंकि मूर्ति Pallas Athena की है। C और E हटते ही केवल a साफ़ बचता है।
+
+N: 6
+T: Stevens, Anecdote of the Jar
+Q: Wallace Stevens की "Anecdote of the Jar" में वक्ता jar कहाँ रखता है, और फिर क्या होता है?
+a) Key West के समुद्र तट पर, और समुद्र चुप हो जाता है
+b) Hartford में मेज़ पर, और कमरे में अँधेरा हो जाता है
+c) Tennessee की एक पहाड़ी पर, और जंगल का जंगलीपन चला जाता है
+d) New England की एक दीवार पर, और पड़ोसी एतराज़ करता है
+EXP: इंसान की बनाई एक साधारण चीज़ "slovenly wilderness" को एक केंद्र दे देती है, और प्रकृति उसके चारों ओर सज जाती है। यही Stevens का विषय है: कल्पना यथार्थ को व्यवस्था देती है। a उनकी दूसरी कविता "The Idea of Order at Key West" से उधार है, और d Frost की "Mending Wall" से।
+
+N: 7
+T: Confessional कवि और किताबें
+Q: List I की किताबों को List II के कवियों से मिलाइए।
+[table]
+EXP: सबसे पक्की जोड़ी है Berryman की *Dream Songs*, जिनका नायक Henry है, और *Transformations* में Sexton ने Grimm की कहानियाँ फिर से कही हैं। इन दो से केवल b बचता है। *Lord Weary's Castle* (1946) शुरुआती Lowell है, confessional बनने से पहले का।
+
+N: 8
+T: Rich, किताबों का क्रम
+Q: Adrienne Rich की इन किताबों को छपने के क्रम में लगाइए।
+[list]
+EXP: साल हैं 1951, 1963, 1973 और 1978। शीर्षक ही उनके बढ़ने की कहानी कहते हैं: आज्ञाकारी पहली किताब, गुस्से वाली daughter-in-law, wreck में खोज, और आखिर में वह भाषा जो स्त्रियों की साझी है। c में आखिरी दो का क्रम उलटा है।
+
+N: 9
+T: Harlem Renaissance
+Q: इनमें से कौन 1920 के दशक की Harlem Renaissance का लेखक नहीं है?
+EXP: Brooks का जन्म 1917 में हुआ और उनकी पहली किताब *A Street in Bronzeville* 1945 में आई; उनका शहर New York नहीं, Chicago है। McKay, Cullen और Toomer तीनों 1920 के दशक में छपे। Brooks का नाम इसलिए खींचता है कि वे भी काले शहरी जीवन पर लिखती हैं और Pulitzer Prize पाने वाली पहली Black writer थीं।
+
+N: 10
+T: Bishop, जीवन और रचना
+Q: Elizabeth Bishop के बारे में कौन-से कथन सही हैं?
+A. "One Art" एक villanelle है।
+B. वे confessional poetry शुरू करने वालों में थीं।
+C. "The Fish" के अंत में वक्ता मछली को छोड़ देती है।
+D. Robert Lowell ने "Skunk Hour" उन्हें समर्पित की।
+a) केवल A, C और D
+b) केवल A और B
+c) केवल B, C और D
+d) केवल B और D
+EXP: Bishop अपने निजी जीवन को कविता से बाहर रखती थीं और confessional ढंग उन्हें पसंद नहीं था, इसलिए B गलत है और B वाला हर विकल्प गिर जाता है। Lowell से उनकी दोस्ती के कारण B सही लगने लगता है।
+
+N: 11
+T: Whitman, कविताओं के समूह
+Q: Whitman की कविता या समूह को उसके विषय से मिलाइए।
+| A. "Calamus" | I. Suez Canal का खुलना और पूरब-पश्चिम का मिलना |
+| B. *Drum-Taps* | II. साथियों का प्रेम |
+| C. "Passage to India" | III. ferry की भीड़, जो पुराने और आने वाले पाठकों को जोड़ती है |
+| D. "Crossing Brooklyn Ferry" | IV. अमेरिका का Civil War |
+EXP: Drum युद्ध का निशान है, इसलिए B-IV, और Suez Canal (1869) India की ओर ले जाती है, इसलिए C-I। ये दोनों c और d में हैं, और साथियों वाली "Calamus" c के पक्ष में फ़ैसला देती है। Ferry वाली कविता में Whitman उन लोगों से बात करते हैं जो उनके बहुत बाद नदी पार करेंगे।
+
+N: 12
+T: शपथ समारोह की कविताएँ
+Q: कवि और राष्ट्रपति के शपथ समारोह की कौन-सी जोड़ियाँ सही हैं?
+[list]
+a) केवल A, B और C
+b) केवल A, B और D
+c) केवल B, D और E
+d) केवल A, D और E
+EXP: Frost ने "The Gift Outright" याद से सुनाई, Angelou ने "On the Pulse of Morning" पढ़ी और Gorman ने "The Hill We Climb"। किसी शपथ समारोह में भाग लेने वाले पहले कवि Frost थे, इसलिए 1961 से पहले की तारीख वाला C गलत ही होगा।

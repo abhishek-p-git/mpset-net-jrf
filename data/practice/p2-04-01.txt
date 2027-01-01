@@ -1,0 +1,157 @@
+# id: pr-p2-04-01
+# title: Practice: Prose to 1660: More, Bacon, Burton, Browne
+# paper: 2
+# lesson: p2-04-01
+
+N: 1
+U: 4
+T: More, Utopia, gold
+Q: In Book II of *Utopia*, how do the islanders teach their citizens to despise gold?
+a) They throw it into the river Anyder once a year
+b) They make chamber pots and the chains of slaves out of it
+c) They allow only the priests to touch it
+d) They bury it with their kings
+ANS: b
+EXP: The lowest objects of the house and the chains of criminals are made of gold, so gold becomes a sign of shame. The river Anyder is a real name in the book, which makes option a tempting, but nothing of the kind is done with it.
+
+N: 2
+U: 4
+T: Bacon, essays by their lines
+Q: Match the lines with the essays of Francis Bacon.
+|! List I | List II |
+| A. "He that hath wife and children hath given hostages to fortune" | I. "Of Truth" |
+| B. "What is truth? said jesting Pilate" | II. "Of Death" |
+| C. "Men fear death, as children fear to go in the dark" | III. "Of Marriage and Single Life" |
+| D. "Men in great place are thrice servants" | IV. "Of Great Place" |
+| E. "Revenge is a kind of wild justice" | V. "Of Revenge" |
+a) A-II, B-I, C-III, D-IV, E-V
+b) A-III, B-I, C-II, D-V, E-IV
+c) A-III, B-II, C-I, D-IV, E-V
+d) A-III, B-I, C-II, D-IV, E-V
+ANS: d
+EXP: Bacon usually names his subject in the first sentence, so four of the five lines carry their own title. Wife and children are the "hostages" of the essay on marriage, and with A-III and B-I only b and d are left; b exchanges the two easiest pairs.
+
+N: 3
+U: 4
+T: Bacon, the four idols
+Q: A reader believes a theory of history only because a famous school of philosophers teaches it as a complete system. Which of Bacon's idols is at work?
+a) Idols of the Theatre
+b) Idols of the Cave
+c) Idols of the Market-place
+d) Idols of the Tribe
+ANS: a
+EXP: Bacon compares whole systems of philosophy to stage plays that show an invented world, and calls them idols of the Theatre. The Cave is the tempting option, but it stands for one person's own habits and schooling, not for a received system.
+
+N: 4
+U: 4
+T: English Bibles, order
+Q: Arrange these English Bibles from the earliest to the latest.
+A. Bishops' Bible
+B. Coverdale's Bible
+C. Geneva Bible
+D. Great Bible
+E. King James Bible
+a) B, C, D, A, E
+b) D, B, C, A, E
+c) B, D, C, A, E
+d) B, D, A, C, E
+ANS: c
+EXP: The dates are Coverdale 1535, Great Bible 1539, Geneva 1560, Bishops' Bible 1568 and King James 1611. The Bishops' Bible was the church's answer to the popular Geneva version, so it cannot come before it, and that removes d.
+
+N: 5
+U: 4
+T: Ascham, The Schoolmaster
+Q: Which Tudor writer complained that the whole pleasure of Malory's *Morte Darthur* lies in "open manslaughter and bold bawdry"?
+a) William Caxton
+b) Roger Ascham
+c) Thomas Wilson
+d) Sir Thomas Elyot
+ANS: b
+EXP: Ascham says it in *The Schoolmaster* (1570), where he worries about what the young read. Caxton is the trap, since he printed Malory in 1485, but his preface praises the book for its noble chivalry.
+
+N: 6
+U: 4
+T: Burton, The Anatomy of Melancholy
+Q: Which statements about *The Anatomy of Melancholy* are correct?
+A. It is divided into three parts called Partitions.
+B. Its author was a practising physician in Norwich.
+C. Its author says that he writes of melancholy by being busy to avoid melancholy.
+D. It was written in Latin and translated into English after the author's death.
+a) A and B only
+b) B and D only
+c) A, C and D only
+d) A and C only
+ANS: d
+EXP: The doctor of Norwich is Sir Thomas Browne; Burton was a clergyman and scholar at Oxford, so B is false. The book is full of Latin quotations, which makes D tempting, but its own language is English.
+
+N: 7
+U: 4
+T: Hobbes, Leviathan
+Q: Assertion (A): In *Leviathan* Hobbes holds that people agree to hand over their natural freedom to a sovereign power.
+Reason (R): In the natural condition, as Hobbes pictures it, every person lives in continual fear of violent death.
+a) Both A and R are true and R is the correct explanation of A
+b) Both A and R are true but R is not the correct explanation of A
+c) A is true but R is false
+d) A is false but R is true
+ANS: a
+EXP: The fear of a life that is "solitary, poor, nasty, brutish, and short" is the very motive that makes men enter the covenant, so R explains A. Option b would fit only if the fear were mentioned as a separate matter.
+
+N: 8
+U: 4
+T: The seventeenth-century character
+Q: Joseph Hall, Sir Thomas Overbury and John Earle are grouped together because each of them
+a) translated a part of the King James Bible
+b) wrote a reply to Hobbes's *Leviathan*
+c) published a collection of short prose sketches of human types
+d) wrote a life of John Donne
+ANS: c
+EXP: They are the three chief English writers of "characters", sketches of types on the model of the Greek Theophrastus (1608, 1614 and 1628). The life of Donne is by Izaak Walton, and *Leviathan* came out long after Overbury's death.
+
+N: 9
+U: 4
+T: Walton, Lives
+Q: Izaak Walton wrote short lives of all of these men EXCEPT
+a) George Herbert
+b) Richard Hooker
+c) John Donne
+d) John Milton
+ANS: d
+EXP: Walton's five *Lives* are of Donne, Sir Henry Wotton, Hooker, Herbert and Bishop Sanderson. He was a royalist who loved the English church, so the Puritan Milton would be an unlikely subject.
+
+N: 10
+U: 4
+T: Caxton, preface to Eneydos
+Q: In the preface to *Eneydos* William Caxton tells of a woman who does not understand the word "egges". What does he want to show by the story?
+a) That English differs from one region to another and changes quickly
+b) That French is a better language for books than English
+c) That women should be taught to read
+d) That Virgil cannot be translated into English
+ANS: a
+EXP: The merchant says "egges", the Kentish woman knows only "eyren", and a printer has to choose one form for all readers. The woman thinks that the merchant is speaking French, which is why b looks possible, but Caxton's subject is the variety of English.
+
+N: 11
+U: 4
+T: Tudor prose, order
+Q: Arrange these works in the order of their publication.
+A. *Acts and Monuments*
+B. *Toxophilus*
+C. *The Principal Navigations*
+D. *Euphues: The Anatomy of Wit*
+E. *The Art of Rhetoric*
+a) E, B, A, D, C
+b) B, E, A, D, C
+c) B, A, E, C, D
+d) B, E, D, A, C
+ANS: b
+EXP: Ascham 1545, Wilson 1553, Foxe 1563, Lyly 1578, Hakluyt 1589. *Toxophilus* was written for Henry VIII, so it must be first; Foxe wrote about the martyrs of Queen Mary, so he comes soon after her reign and well before Lyly.
+
+N: 12
+U: 4
+T: Bacon, New Atlantis
+Q: What is Salomon's House in Bacon's *New Atlantis*?
+a) The palace of the king of Bensalem
+b) A temple where several religions worship together
+c) A college of scholars who study nature by experiment
+d) The prison in which the travellers are kept at first
+ANS: c
+EXP: Salomon's House is a state college of research, whose aim is the knowledge of causes, and it is often seen as a forerunner of the Royal Society. The shared temple in option b belongs to the other island, More's Utopia.

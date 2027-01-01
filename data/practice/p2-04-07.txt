@@ -1,0 +1,151 @@
+# id: pr-p2-04-07
+# title: Practice: American prose and slave narratives
+# paper: 2
+# lesson: p2-04-07
+
+N: 1
+U: 4
+T: Franklin, Autobiography
+Q: What does Benjamin Franklin describe in the *Autobiography* as his plan for reaching "moral perfection"?
+a) A vow to attend church on thirteen Sundays in a row
+b) A little book in which he marked his faults against a list of thirteen virtues
+c) A daily letter of confession to his son William
+d) A club in which members fined one another for their faults
+ANS: b
+EXP: Franklin gave each of thirteen virtues a week of special attention and put black marks in a notebook for each fault. Option c is tempting because the book begins as a letter to William, but the letter is the story of his life and not a confession.
+
+N: 2
+U: 4
+T: Paine, works
+Q: Match Thomas Paine's works with what they attack or defend.
+| A. *Common Sense* | I. Attacks organised religion |
+| B. *Rights of Man* | II. Keeps up the courage of the American army |
+| C. *The Age of Reason* | III. Calls for American independence |
+| D. *The American Crisis* | IV. Answers Burke on the French Revolution |
+a) A-II, B-IV, C-I, D-III
+b) A-III, B-I, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-III, C-I, D-II
+ANS: c
+EXP: *Common Sense* (January 1776) argued for the break with Britain some months before it came; *The American Crisis* then spoke to soldiers in a bad winter. Option a exchanges these two American works, which is the easiest mistake to make.
+
+N: 3
+U: 4
+T: Emerson, The American Scholar
+Q: In "The American Scholar" Emerson tells his hearers that they have listened too long to
+a) the courtly muses of Europe
+b) the sermons of the Puritans
+c) the voice of Nature
+d) the counsels of Cause and Effect
+ANS: a
+EXP: The speech of 1837 asks Americans to stop copying Europe and to think for themselves, which is why it was called an intellectual declaration of independence. Option d mixes in a phrase from "Self-Reliance", where Cause and Effect are to be trusted.
+
+N: 4
+U: 4
+T: Thoreau, Walden
+Q: Which statement about *Walden* is NOT correct?
+a) Its first and longest chapter is called "Economy"
+b) Thoreau moved to the pond on 4 July 1845
+c) It presents a stay of more than two years as one year
+d) It was written in jail after he refused to pay a tax
+ANS: d
+EXP: The night in jail led to "Civil Disobedience", although Thoreau mentions it briefly in *Walden* as well. The book was written over several years and came out in 1854. The other three statements are true, and c is a fact that examiners like.
+
+N: 5
+U: 4
+T: American prose, chronology
+Q: Arrange these works in the order of publication.
+A. Thoreau's *Walden*
+B. Margaret Fuller's *Woman in the Nineteenth Century*
+C. Emerson's *Nature*
+D. Du Bois's *The Souls of Black Folk*
+E. Harriet Jacobs's *Incidents in the Life of a Slave Girl*
+a) C, B, A, E, D
+b) B, C, A, D, E
+c) C, A, B, E, D
+d) A, C, B, E, D
+ANS: a
+EXP: The years are 1836, 1845, 1854, 1861 and 1903. Emerson's *Nature* starts the movement, so it stands first, which leaves a and c. Fuller died in 1850, so her book must come before *Walden*.
+
+N: 6
+U: 4
+T: Fuller, The Dial
+Q: Who was the first editor of *The Dial*, the magazine of the New England Transcendentalists?
+a) Henry David Thoreau
+b) Nathaniel Hawthorne
+c) Margaret Fuller
+d) Ralph Waldo Emerson
+ANS: c
+EXP: Fuller edited *The Dial* from 1840 to 1842, and then Emerson took it over until it closed in 1844. Emerson is therefore the near miss; the word "first" decides.
+
+N: 7
+U: 4
+T: Mary Prince, editor and scribe
+Q: Assertion (A): *The History of Mary Prince* (1831) cannot be read simply as her own unaided words.
+Reason (R): Mary Prince told her story to Susanna Strickland, who wrote it down, and Thomas Pringle edited it.
+a) Both A and R are true, but R does not explain A
+b) Both A and R are true, and R explains A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: b
+EXP: The story was dictated and then edited by a secretary of the Anti-Slavery Society, so three hands shaped the text, and R is the reason for A. This is the general problem of the amanuensis in slave narratives.
+
+N: 8
+U: 4
+T: Douglass, Narrative
+Q: In Douglass's *Narrative* (1845), what is the sentence "You have seen how a man was made a slave; you shall see how a slave was made a man" a preparation for?
+a) His fight with the slave-breaker Edward Covey
+b) His first speech at an anti-slavery meeting
+c) His journey to England
+d) The death of his mother
+ANS: a
+EXP: Douglass stands up to Covey, wins, and calls it the turning point of his life as a slave. Option b is tempting because the book does end with his first speech, but there he has already been free for some years.
+
+N: 9
+U: 4
+T: Jacobs, Incidents
+Q: Which of these statements about *Incidents in the Life of a Slave Girl* are correct?
+A. The narrator calls herself Linda Brent.
+B. Lydia Maria Child edited it.
+C. Its author hid for nearly seven years in a tiny space under a roof.
+D. It ends with the heroine's marriage.
+E. It was first published in London in 1789.
+a) A, D and E only
+b) B, C and D only
+c) C, D and E only
+d) A, B and C only
+ANS: d
+EXP: Jacobs says plainly that her story ends with freedom and not in the usual way with marriage, so D is false, and with it a, b and c fall. The date in E belongs to Equiano.
+
+N: 10
+U: 4
+T: Baldwin, essays
+Q: In "Everybody's Protest Novel" James Baldwin criticises *Uncle Tom's Cabin* mainly because
+a) it was written by a Southern slave-owner
+b) it reduces human beings to types in the service of a cause
+c) it says nothing against slavery
+d) it is too short to be a novel
+ANS: b
+EXP: Baldwin says that the protest novel, out of good intentions, denies people their full and complicated life, and he makes the same charge against Wright's *Native Son*. Option c is plainly untrue of Stowe, who wrote to attack slavery.
+
+N: 11
+U: 4
+T: King, Letter from Birmingham Jail
+Q: To whom was Martin Luther King's "Letter from Birmingham Jail" written as an answer?
+a) President Kennedy
+b) The governor of Alabama
+c) Eight white clergymen of Alabama
+d) The editor of the *New York Times*
+ANS: c
+EXP: The clergymen had published a statement that called the demonstrations "unwise and untimely". King therefore writes as one minister to others, with examples from the Bible and the Church Fathers. Option b names an opponent of his, but not the person he answers.
+
+N: 12
+U: 4
+T: Didion, titles
+Q: From which poem does Joan Didion take the title *Slouching Towards Bethlehem*?
+a) T. S. Eliot's "Journey of the Magi"
+b) Robert Frost's "Mending Wall"
+c) Wallace Stevens's "Sunday Morning"
+d) W. B. Yeats's "The Second Coming"
+ANS: d
+EXP: Yeats's poem ends with a rough beast that slouches towards Bethlehem to be born, an image of a world that falls apart, which is how Didion saw California in 1967. Eliot's poem also goes to Bethlehem, in a way, but with three kings and no beast.

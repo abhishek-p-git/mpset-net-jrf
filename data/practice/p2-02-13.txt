@@ -1,0 +1,169 @@
+# id: pr-p2-02-13
+# title: Practice: American poetry
+# paper: 2
+# lesson: p2-02-13
+
+N: 1
+U: 2
+T: American books of poetry, order
+Q: Arrange these books in the order of their first publication.
+A. *Harmonium*
+B. *The Tenth Muse Lately Sprung Up in America*
+C. *North of Boston*
+D. *Poems on Various Subjects, Religious and Moral*
+E. *Leaves of Grass*
+a) D, B, E, C, A
+b) B, D, C, E, A
+c) B, D, E, C, A
+d) B, E, D, A, C
+ANS: c
+EXP: The years are 1650 (Bradstreet), 1773 (Wheatley), 1855 (Whitman), 1914 (Frost) and 1923 (Stevens). Fix the two ends first: the Puritan comes first and the modernist last, which leaves b and c, and Whitman is before Frost. Option a tempts because Wheatley's is the first book by an African American, but Bradstreet printed 123 years earlier.
+
+N: 2
+U: 2
+T: Whitman, When Lilacs Last
+Q: In Whitman's "When Lilacs Last in the Dooryard Bloom'd", which figure stands for Abraham Lincoln himself?
+a) The hermit thrush
+b) The lilac with heart-shaped leaves
+c) The ship that comes into port
+d) The great star that droops in the western sky
+ANS: d
+EXP: The star sinks early in the west, as Lincoln, a man of the West, died before his time. The lilac is the mourner's love and the thrush sings the carol of death. The ship belongs to "O Captain! My Captain!", the other Lincoln poem.
+
+N: 3
+U: 2
+T: Longfellow, metre
+Q: In which metre is Longfellow's *The Song of Hiawatha* written?
+a) Trochaic tetrameter
+b) Dactylic hexameter
+c) Iambic pentameter
+d) Iambic tetrameter
+ANS: a
+EXP: "BY the SHORES of GITche GUmee" has four feet, each stressed then unstressed. Dactylic hexameter is the tempting option because Longfellow used it in his other long poem, *Evangeline*.
+
+N: 4
+U: 2
+T: Dickinson, editions
+Q: Read the two statements.
+Assertion (A): The readers of 1890 did not meet Emily Dickinson's poems as she had written them.
+Reason (R): Her first editors, Mabel Loomis Todd and T. W. Higginson, changed rhymes, punctuation and some words.
+a) Both A and R are true, but R does not explain A
+b) Both A and R are true, and R explains A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: b
+EXP: The editors made the verse look regular, and this is exactly why the first readers saw another Dickinson. The text close to her manuscripts came only with Thomas H. Johnson's edition of 1955. To choose between a and b, ask "why?" after A: R gives the answer.
+
+N: 5
+U: 2
+T: Poe, poetry and theory
+Q: Which statements about Edgar Allan Poe are correct?
+A. He explained the making of "The Raven" in "The Philosophy of Composition".
+B. He held that a poem should be short enough to be read at one sitting.
+C. He thought that the chief aim of a poem is to teach a moral truth.
+D. Baudelaire translated his tales into French.
+E. In "The Raven" the bird settles on a bust of Apollo.
+a) A, B and D only
+b) A, C and E only
+c) B, D and E only
+d) A, B, C and D only
+ANS: a
+EXP: C is the opposite of his view: he attacked what he called the heresy of the didactic and wanted beauty alone. E is wrong in one word, since the bust is of Pallas Athena. With C and E out, only option a is clean.
+
+N: 6
+U: 2
+T: Stevens, Anecdote of the Jar
+Q: In Wallace Stevens's "Anecdote of the Jar", where does the speaker place the jar, and what follows?
+a) On a beach at Key West, and the sea falls silent
+b) On a table at Hartford, and the room grows dark
+c) On a hill in Tennessee, and the wilderness loses its wildness
+d) On a wall in New England, and the neighbour objects
+ANS: c
+EXP: A plain man-made thing gives the "slovenly wilderness" a centre, and nature arranges itself around it: Stevens's theme of imagination ordering reality. Option a borrows from his other poem, "The Idea of Order at Key West", and d from Frost's "Mending Wall".
+
+N: 7
+U: 2
+T: Confessional poets and books
+Q: Match the books in List I with the poets in List II.
+| A. *Heart's Needle* | I. Anne Sexton |
+| B. *77 Dream Songs* | II. Robert Lowell |
+| C. *Transformations* | III. W. D. Snodgrass |
+| D. *Lord Weary's Castle* | IV. John Berryman |
+a) A-I, B-IV, C-III, D-II
+b) A-III, B-IV, C-I, D-II
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-III, C-I, D-II
+ANS: b
+EXP: Berryman's *Dream Songs*, with their hero Henry, are the surest pair, and *Transformations* is Sexton's retelling of Grimm's tales. Those two leave only b. *Lord Weary's Castle* (1946) is early Lowell, before he turned confessional.
+
+N: 8
+U: 2
+T: Rich, order of books
+Q: Arrange these books by Adrienne Rich in the order of publication.
+A. *The Dream of a Common Language*
+B. *Diving into the Wreck*
+C. *A Change of World*
+D. *Snapshots of a Daughter-in-Law*
+a) C, B, D, A
+b) D, C, B, A
+c) C, D, A, B
+d) C, D, B, A
+ANS: d
+EXP: The years are 1951, 1963, 1973 and 1978. The titles themselves tell the story of her growth: the obedient first book, the angry daughter-in-law, the search in the wreck, and at last a language that women share. Option c exchanges the last two.
+
+N: 9
+U: 2
+T: Harlem Renaissance
+Q: Which of these writers does NOT belong to the Harlem Renaissance of the 1920s?
+a) Claude McKay
+b) Countee Cullen
+c) Jean Toomer
+d) Gwendolyn Brooks
+ANS: d
+EXP: Brooks was born in 1917 and published her first book, *A Street in Bronzeville*, in 1945; her city is Chicago, not New York. McKay, Cullen and Toomer all published in the 1920s. She tempts because she too writes of Black city life and won the first Pulitzer Prize given to a Black writer.
+
+N: 10
+U: 2
+T: Bishop, life and work
+Q: Which statements about Elizabeth Bishop are correct?
+A. "One Art" is a villanelle.
+B. She was a founder of confessional poetry.
+C. At the end of "The Fish" the speaker lets the fish go.
+D. Robert Lowell dedicated "Skunk Hour" to her.
+a) A, C and D only
+b) A and B only
+c) B, C and D only
+d) B and D only
+ANS: a
+EXP: Bishop kept her private life out of her verse and disliked the confessional manner, so B is false, and every option with B falls. Her friendship with Lowell is what makes B tempting.
+
+N: 11
+U: 2
+T: Whitman, groups of poems
+Q: Match the poem or group by Whitman with its subject.
+| A. "Calamus" | I. The opening of the Suez Canal and the meeting of East and West |
+| B. *Drum-Taps* | II. The love of comrades |
+| C. "Passage to India" | III. The ferry crowd that joins past and future readers |
+| D. "Crossing Brooklyn Ferry" | IV. The American Civil War |
+a) A-IV, B-II, C-III, D-I
+b) A-II, B-I, C-IV, D-III
+c) A-II, B-IV, C-I, D-III
+d) A-III, B-IV, C-I, D-II
+ANS: c
+EXP: The drum is the sign of war, so B-IV, and the Suez Canal (1869) leads to India, so C-I. Both stand in c and d, and "Calamus" on comrades decides for c. In the ferry poem Whitman speaks to people who will cross the river long after him.
+
+N: 12
+U: 2
+T: Inaugural poems
+Q: Which pairs of poet and presidential inauguration are correct?
+A. Robert Frost: John F. Kennedy, 1961
+B. Maya Angelou: Bill Clinton, 1993
+C. Langston Hughes: Franklin D. Roosevelt, 1933
+D. Amanda Gorman: Joe Biden, 2021
+E. Allen Ginsberg: Jimmy Carter, 1977
+a) A, B and C only
+b) A, B and D only
+c) B, D and E only
+d) A, D and E only
+ANS: b
+EXP: Frost said "The Gift Outright" from memory, Angelou read "On the Pulse of Morning" and Gorman "The Hill We Climb". Frost was the first poet to take part in an inauguration, so C, with a date before 1961, has to be false.

@@ -1,0 +1,151 @@
+# id: pr-p2-07-02
+# title: Practice: Stuart Hall: encoding, representation, identity
+# paper: 2
+# lesson: p2-07-02
+
+N: 1
+U: 7
+T: Hall, oppositional reading
+Q: A viewer follows a news report on a strike perfectly well, but each time the speaker says "the national interest" she hears "the interest of the owners". Which of Stuart Hall's positions does she take?
+a) Dominant-hegemonic
+b) Oppositional
+c) Negotiated
+d) Professional
+ANS: b
+EXP: She understands the offered meaning and puts it into a different frame, which is the oppositional code. A negotiated reader would accept "the national interest" in general and claim an exception for her own case.
+
+N: 2
+U: 7
+T: Circuit of culture
+Q: Which of these is NOT one of the five moments in the "circuit of culture" used in *Doing Cultural Studies: The Story of the Sony Walkman*?
+a) Regulation
+b) Identity
+c) Representation
+d) Reproduction
+ANS: d
+EXP: The five moments are representation, identity, production, consumption and regulation. Reproduction closes the older chain of "Encoding/Decoding", and it is there to catch readers who mix the two lists.
+
+N: 3
+U: 7
+T: Audience studies, scholars and material
+Q: Match the scholar with the material whose audience the scholar studied.
+| A. Ien Ang | I. *Nationwide* |
+| B. David Morley | II. *Crossroads* |
+| C. Dorothy Hobson | III. Popular romance novels |
+| D. Janice Radway | IV. *Dallas* |
+a) A-IV, B-I, C-II, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-II, B-I, C-IV, D-III
+ANS: a
+EXP: Ang wrote *Watching Dallas* and Radway *Reading the Romance*, which leaves a and b. *Nationwide* was the BBC programme in the title of Morley's book, and *Crossroads* was the soap opera that Hobson studied.
+
+N: 4
+U: 7
+T: Two paradigms, culturalism
+Q: In "Cultural Studies: Two Paradigms", which idea does Hall connect with the culturalist paradigm?
+a) Men and women are bearers of structures that speak through them.
+b) Meaning arises from differences within a system of signs.
+c) Lived experience is the ground on which people make their culture.
+d) Ideology works unconsciously through its categories.
+ANS: c
+EXP: *Experience* is the key term of Hoggart, Williams and Thompson. The other three options are structuralist: a and d come from Althusser's line and b from Saussure and Lévi-Strauss.
+
+N: 5
+U: 7
+T: Policing the Crisis
+Q: According to *Policing the Crisis*, what did the public alarm about "mugging" in the 1970s mainly help to produce?
+a) Popular consent to a more coercive state
+b) A fall in the circulation of newspapers
+c) A new alliance of black and white workers
+d) The abolition of stop and search by the police
+ANS: a
+EXP: Hall and his co-authors read the alarm as a moral panic in a time when consent was failing: frightened citizens accepted stronger policing. The point is hegemony in crisis, not the crime figures.
+
+N: 6
+U: 7
+T: Approaches to representation
+Q: "Things do not mean. We make them mean, with the help of systems of signs." Which approach to representation does this sentence express?
+a) Reflective
+b) Mimetic
+c) Intentional
+d) Constructionist
+ANS: d
+EXP: The constructionist approach says that meaning is made in and through shared systems. The reflective or mimetic view finds meaning already in the world, and the intentional view finds it in the speaker's wish, so "we make them" may tempt you to c; but "systems of signs" rules that out, because no single speaker owns them.
+
+N: 7
+U: 7
+T: Hall, works in order
+Q: Arrange these works connected with Stuart Hall in the order of publication.
+A. *Policing the Crisis*
+B. "New Ethnicities"
+C. *The Popular Arts*
+D. "Cultural Studies: Two Paradigms"
+E. *Representation: Cultural Representations and Signifying Practices*
+a) A, C, D, B, E
+b) C, A, D, E, B
+c) C, A, D, B, E
+d) C, D, A, B, E
+ANS: c
+EXP: *The Popular Arts* 1964, *Policing the Crisis* 1978, "Two Paradigms" 1980, "New Ethnicities" 1988, *Representation* 1997. The Birmingham work comes before the essays on identity, and the Open University textbook comes last.
+
+N: 8
+U: 7
+T: Hall, cultural identity
+Q: Read the assertion and the reason.
+Assertion (A): For Stuart Hall, a diasporic identity can be recovered whole by returning to the African past.
+Reason (R): In "Cultural Identity and Diaspora" he says that cultural identity is a matter of becoming as well as of being.
+a) Both A and R are true, and R is the correct explanation of A
+b) A is false, but R is true
+c) Both A and R are true, but R is not the correct explanation of A
+d) A is true, but R is false
+ANS: b
+EXP: Hall respects the search for one shared past but does not accept it as the full truth, because identities change with history. R states his own view, and it speaks against A.
+
+N: 9
+U: 7
+T: Morley, findings
+Q: What did David Morley's study of the *Nationwide* audience suggest about Hall's model?
+a) Viewers always accept the preferred meaning.
+b) Television has no influence on its viewers.
+c) Only middle-class viewers can make oppositional readings.
+d) Social class by itself does not predict how a group will decode a programme.
+ANS: d
+EXP: Morley found groups of very different class position, such as bank managers and apprentices, close to each other in their readings. He kept the three positions but saw that occupation, politics and other ties also shape decoding, so options a and b go too far.
+
+N: 10
+U: 7
+T: Radway, two levels
+Q: Which two statements describe Janice Radway's conclusion in *Reading the Romance*?
+A. The act of reading lets women claim time for themselves.
+B. Romance novels turn their readers into active feminists.
+C. The plots of the novels largely support patriarchal marriage.
+D. Romance readers cannot tell one novel from another.
+a) A and C only
+b) A and B only
+c) B and C only
+d) C and D only
+ANS: a
+EXP: Radway separates the act from the text: reading is a small protest, while the story reconciles the reader to patriarchy. B claims a result that she hopes for but does not find, and the readers she met were very choosy, so D is false.
+
+N: 11
+U: 7
+T: Hall, Thatcherism
+Q: Which phrase did Stuart Hall use for the politics of Margaret Thatcher, which joined strong state control with an appeal to ordinary common sense?
+a) Repressive desublimation
+b) Passive revolution
+c) Authoritarian populism
+d) Banal nationalism
+ANS: c
+EXP: "Authoritarian populism" is Hall's own phrase, worked out in the years around 1979. Passive revolution is Gramsci's term and so the nearest trap. Repressive desublimation is Marcuse's and banal nationalism Michael Billig's.
+
+N: 12
+U: 7
+T: Articulation
+Q: Hall explains "articulation" with the picture of a lorry whose cab and trailer are joined. What is the picture meant to show?
+a) That economic forces pull culture behind them by necessity
+b) That links between ideas and social groups can be made and also unmade
+c) That language is a vehicle carrying ready-made meanings
+d) That every ideology belongs by nature to one class
+ANS: b
+EXP: Cab and trailer are connected but need not stay connected, and so no idea belongs to one group for ever. Options a and d say the opposite, a fixed and necessary link, which is the older Marxism that Hall wanted to leave.

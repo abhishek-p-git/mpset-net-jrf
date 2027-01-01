@@ -1,0 +1,160 @@
+# id: pr-p2-02-05
+# title: Practice: Milton
+# paper: 2
+# lesson: p2-02-05
+
+N: 1
+U: 2
+T: Milton, Comus
+Q: In Milton's *Comus*, who finally frees the Lady from the enchanted chair?
+a) Her two brothers, with their swords
+b) The goddess Diana
+c) Sabrina, the nymph of the river Severn
+d) Circe, the mother of Comus
+ANS: c
+EXP: The brothers rush in and drive Comus away, but they let him escape with his wand, so the spell holds. The Attendant Spirit then calls Sabrina, who breaks it with her pure water. Option a tempts because the brothers do come to the rescue, but they fail in this one point.
+
+N: 2
+U: 2
+T: Milton, characters and works
+Q: Match the character in List I with the work by Milton in List II.
+|! List I | List II |
+| A. Manoa | I. "Lycidas" |
+| B. Abdiel | II. *Comus* |
+| C. The Attendant Spirit | III. *Samson Agonistes* |
+| D. The Pilot of the Galilean Lake | IV. *Paradise Lost* |
+a) A-III, B-IV, C-II, D-I
+b) A-IV, B-III, C-II, D-I
+c) A-III, B-IV, C-I, D-II
+d) A-I, B-IV, C-II, D-III
+ANS: a
+EXP: Manoa is Samson's father, Abdiel the loyal angel of Book 5, the Attendant Spirit the guide in the masque, and the Pilot is St Peter in "Lycidas". Option b tempts because Manoa and Abdiel both sound biblical; the Book of Judges gives Samson's father that name.
+
+N: 3
+U: 2
+T: Milton, Paradise Lost, order of books
+Q: Arrange these events in the order in which the reader meets them in *Paradise Lost*.
+A. Satan deceives Uriel, the angel of the sun
+B. Sin and Death build a bridge from Hell to Earth
+C. The Son drives the rebel angels out of Heaven
+D. Beelzebub proposes an attempt on the new world
+a) C, D, A, B
+b) D, A, C, B
+c) D, C, A, B
+d) A, D, C, B
+ANS: b
+EXP: Beelzebub speaks in Book 2, Uriel is deceived in Book 3, Raphael tells of the Son's victory in Book 6, and the bridge comes in Book 10. Option a gives the order in time, in which the war is first, but the question asks for the order of the poem.
+
+N: 4
+U: 2
+T: Milton, Paradise Lost, epic structure
+Q: Read the assertion and the reason.
+Assertion (A): *Paradise Lost* does not open with the war in Heaven, although that war happens before the scenes in Hell.
+Reason (R): Milton follows the epic custom of beginning in the middle of the action and letting a character tell the earlier events later.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: The poem opens with Satan already in Hell, and Raphael tells of the war in Books 5 and 6, just as Aeneas tells of the fall of Troy in Virgil. The custom is exactly the cause of the opening, so b is wrong.
+
+N: 5
+U: 2
+T: Milton, Paradise Lost, the council in Hell
+Q: In the council of *Paradise Lost*, Book 2, one speaker is against open war and also against begging for pardon. He wants the devils to dig up the gold and gems of Hell and build an empire of their own there. Who is he?
+a) Moloch
+b) Belial
+c) Beelzebub
+d) Mammon
+ANS: d
+EXP: Mammon, whose eyes were on Heaven's golden floor even before the revolt, trusts in riches and hard work. Belial also speaks against war, but he only wants ease and hopes that God's anger will cool. That makes b the trap.
+
+N: 6
+U: 2
+T: Titles taken from Milton
+Q: Match the later title in List I with the work by Milton from which it is taken in List II.
+|! List I | List II |
+| A. *Look Homeward, Angel* (Thomas Wolfe) | I. *Samson Agonistes* |
+| B. *Eyeless in Gaza* (Aldous Huxley) | II. *Paradise Lost* |
+| C. *His Dark Materials* (Philip Pullman) | III. "Il Penseroso" |
+| D. *The Cricket on the Hearth* (Charles Dickens) | IV. "Lycidas" |
+a) A-II, B-I, C-III, D-IV
+b) A-IV, B-II, C-I, D-III
+c) A-IV, B-I, C-II, D-III
+d) A-III, B-I, C-II, D-IV
+ANS: c
+EXP: "Look homeward, Angel, now" is near the end of "Lycidas", Samson calls himself "Eyeless in Gaza", "His dark materials to create more worlds" is from Book 2 of *Paradise Lost*, and the thoughtful man hears only "the cricket on the hearth". The angel in A suggests *Paradise Lost*, which is the trap in option a.
+
+N: 7
+U: 2
+T: Milton, Lycidas
+Q: Which of these statements about "Lycidas" are correct?
+A. It was first printed in a book of verses in memory of Edward King.
+B. It contains an attack on corrupt clergymen, spoken by St Peter.
+C. It is written throughout in heroic couplets.
+D. It ends with the shepherd turning to "fresh woods, and pastures new".
+a) A and C only
+b) A, B and D only
+c) B, C and D only
+d) A, B, C and D
+ANS: b
+EXP: The poem has lines of different length, rhymed irregularly, and a few that do not rhyme at all, so C is false. The other three are right: the memorial book came out in 1638, St Peter speaks of "Blind mouths", and the last line looks forward.
+
+N: 8
+U: 2
+T: Milton, Paradise Lost, Book 4
+Q: "Which way I fly is Hell; myself am Hell." In which book of *Paradise Lost* does Satan say this?
+a) Book 4
+b) Book 1
+c) Book 2
+d) Book 9
+ANS: a
+EXP: He says it in Book 4, when he first looks at Eden and the sun and remembers what he has lost. Book 1 tempts because Satan speaks there of Hell too, but in a proud voice: "Better to reign in Hell than serve in Heaven".
+
+N: 9
+U: 2
+T: Milton, Paradise Regained
+Q: Which statement about *Paradise Regained* is correct?
+a) It has twelve books and tells of the crucifixion and the resurrection
+b) It is written in rhyme, because Milton had changed his mind about blank verse
+c) It shows Adam and Eve returning to Eden after the Flood
+d) It has four books and tells how the Son resists Satan in the wilderness
+ANS: d
+EXP: The short epic of 1671 uses the temptation story from the Gospels: what Adam lost by giving in, the Son wins by refusing. Option a is what most readers expect from the title, but the cross is not its subject. The poem is in blank verse.
+
+N: 10
+U: 2
+T: Milton, note on The Verse
+Q: In the note on "The Verse" added to *Paradise Lost*, how does Milton defend writing without rhyme?
+a) Rhyme is suitable only for sacred subjects
+b) Rhyme was the invention of a barbarous age, and the best ancient epics did without it
+c) Rhyme is impossible in English because the language has too few vowels
+d) Rhyme had been forbidden by the Puritan government
+ANS: b
+EXP: Milton points to Homer and Virgil and says that dropping rhyme recovers an "ancient liberty". Option c sounds scholarly, but Milton rhymed well himself in "L'Allegro", "Lycidas" and the sonnets and never made this claim.
+
+N: 11
+U: 2
+T: Milton, sonnets
+Q: The sonnet that begins "Avenge, O Lord, thy slaughtered saints, whose bones / Lie scattered on the Alpine mountains cold" was written on
+a) the execution of Charles I in 1649
+b) the death of Edward King in 1637
+c) the massacre of the Waldensians in Piedmont in 1655
+d) the Great Plague of London in 1665
+ANS: c
+EXP: The Waldensians were a Protestant people of the Alps, killed by the troops of the Duke of Savoy. Milton also wrote official letters of protest for Cromwell. The Alps in line 2 rule out the other three, which belong to London and the Irish Sea.
+
+N: 12
+U: 2
+T: Milton, Samson Agonistes
+Q: In what order do these visitors come to the blind Samson in *Samson Agonistes*?
+A. Harapha, the giant of Gath
+B. Manoa, his father
+C. Dalila
+D. The Public Officer of the Philistines
+a) C, B, A, D
+b) B, A, C, D
+c) D, B, C, A
+d) B, C, A, D
+ANS: d
+EXP: First Manoa comes with the hope of a ransom, then Dalila with excuses, then Harapha with insults, and last the Officer, who calls him to the temple. Each visit gives Samson back a little strength, and the Officer must be last, because after him comes the catastrophe. That removes option c.

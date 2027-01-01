@@ -1,0 +1,160 @@
+# id: pr-p2-04-06
+# title: Practice: The twentieth century, and the forms of life-writing
+# paper: 2
+# lesson: p2-04-06
+
+N: 1
+U: 4
+T: Chesterton, A Piece of Chalk
+Q: In "A Piece of Chalk" G. K. Chesterton runs out of one colour while he is drawing. What does he learn from it?
+a) That brown paper is better than white paper for an artist
+b) That white is a real colour, as virtue is a real thing and not just the absence of vice
+c) That an artist should never leave home without his tools
+d) That nature can be painted only in the studio
+ANS: b
+EXP: He lacks white chalk, finds that he is sitting on a hill of it, and says that white is something positive, like virtue. Option a is tempting because he does praise brown paper at the start, but that is the setting and not the lesson.
+
+N: 2
+U: 4
+T: Essayists and pen names
+Q: Match the pen name with the writer.
+| A. Alpha of the Plough | I. Robert Lynd |
+| B. Y.Y. | II. Charles Lamb |
+| C. Elia | III. Eric Arthur Blair |
+| D. George Orwell | IV. A. G. Gardiner |
+a) A-I, B-IV, C-II, D-III
+b) A-IV, B-I, C-III, D-II
+c) A-IV, B-I, C-II, D-III
+d) A-II, B-IV, C-I, D-III
+ANS: c
+EXP: Gardiner signed his newspaper essays as a star in the Plough, and Lynd signed "Y.Y." in the *New Statesman*. Option a only exchanges these two, who wrote in the same years and in the same manner, so fix one of them firmly.
+
+N: 3
+U: 4
+T: Strachey, preface to Eminent Victorians
+Q: Why, according to Lytton Strachey's preface to *Eminent Victorians*, can the history of the Victorian age never be written?
+a) Because its papers were burnt in the First World War
+b) Because we know too much about it
+c) Because the families of the great refuse to speak
+d) Because the age had no great men
+ANS: b
+EXP: Strachey says that ignorance is the first need of the historian, and that on the Victorians there is far too much material. That is why he lowers a small bucket here and there and does not try to tell everything. Option d is a joke one might expect from him, but he does not say it.
+
+N: 4
+U: 4
+T: Woolf, prose works in order
+Q: Arrange these works by Virginia Woolf in the order of publication.
+A. *Three Guineas*
+B. *The Common Reader* (first series)
+C. *Moments of Being*
+D. *A Room of One's Own*
+E. *The Death of the Moth and Other Essays*
+a) B, D, A, E, C
+b) D, B, A, C, E
+c) B, A, D, E, C
+d) D, B, E, A, C
+ANS: a
+EXP: The years are 1925, 1929, 1938, 1942 and 1976. E and C both came out after her death in 1941, and *Moments of Being* is the later one by more than thirty years. Options b and d put the lectures of 1929 before the first *Common Reader*.
+
+N: 5
+U: 4
+T: Orwell, Why I Write
+Q: Which of these are among the four motives for writing that Orwell lists in "Why I Write"?
+A. Sheer egoism
+B. Love of money
+C. Aesthetic enthusiasm
+D. Historical impulse
+E. Religious duty
+a) A, B and C only
+b) B, D and E only
+c) C, D and E only
+d) A, C and D only
+ANS: d
+EXP: The four are sheer egoism, aesthetic enthusiasm, historical impulse and political purpose. Money is the tempting extra: Orwell says that serious writers are more vain than journalists but less interested in money, so it is not one of the four.
+
+N: 6
+U: 4
+T: Forster, Two Cheers for Democracy
+Q: In "What I Believe" E. M. Forster gives democracy two cheers. What are they for?
+a) It admits variety and it permits criticism
+b) It brings equality and it ends poverty
+c) It protects religion and it honours the family
+d) It elects great men and it obeys them
+ANS: a
+EXP: Forster gives one cheer for variety and one for criticism, and keeps the third for love. Option d is the opposite of his view, since he distrusts hero worship and great men.
+
+N: 7
+U: 4
+T: War memoirs
+Q: Assertion (A): Vera Brittain's *Testament of Youth* stands apart from the war memoirs of Graves, Blunden and Sassoon.
+Reason (R): It tells of the First World War from the experience of a woman who nursed the wounded and lost the men closest to her.
+a) Both A and R are true, and R explains A
+b) Both A and R are true, but R does not explain A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: Graves, Blunden and Sassoon wrote as infantry officers. Brittain left Oxford to nurse as a volunteer and lost her fiancé and her brother, and this other point of view is exactly what sets her book of 1933 apart, so R explains A.
+
+N: 8
+U: 4
+T: Autobiographical pact
+Q: According to Philippe Lejeune's "autobiographical pact", what marks an autobiography off from an autobiographical novel?
+a) The book must be written in old age
+b) The book must be proved true by other witnesses
+c) The author, the narrator and the main character are one and the same person by name
+d) The book must be written in the first person and the past tense
+ANS: c
+EXP: The pact is the identity of name between author, narrator and main character, offered to the reader in good faith. Option d is tempting, but *David Copperfield* is in the first person and the past tense and is still a novel.
+
+N: 9
+U: 4
+T: Testimonio
+Q: Which of these statements about the testimonio are correct?
+A. The narrator speaks as a witness for a group and not only for the self.
+B. It is often told aloud to another person who records and edits it.
+C. The term comes from Latin American writing.
+D. It is another name for the life of a saint.
+E. *I, Rigoberta Menchú* is its best-known example.
+a) A, B and D only
+b) B, C and D only
+c) C, D and E only
+d) A, B, C and E only
+ANS: d
+EXP: D describes hagiography, and it stands in options a, b and c, so this one false statement gives the answer. A, B, C and E are the usual marks of the form: witness, recorder, Latin American origin, and Menchú's book of 1983.
+
+N: 10
+U: 4
+T: Biographers and subjects
+Q: Match the biographer with the subject.
+| A. Richard Ellmann | I. D. G. Rossetti |
+| B. Evelyn Waugh | II. Patrick White |
+| C. David Marr | III. Virginia Woolf |
+| D. Hermione Lee | IV. James Joyce |
+a) A-IV, B-I, C-II, D-III
+b) A-IV, B-II, C-I, D-III
+c) A-III, B-I, C-II, D-IV
+d) A-I, B-IV, C-III, D-II
+ANS: a
+EXP: Ellmann's *James Joyce* (1959) is the standard life, Waugh's *Rossetti* (1928) his first book of prose, and Marr's life of White came out in 1991. Option b has both sure pairs, Joyce and Woolf, and changes the two in the middle.
+
+N: 11
+U: 4
+T: Magazines and editors
+Q: Which pair of magazine and founder or editor is wrong?
+a) *The Criterion*: T. S. Eliot
+b) *Scrutiny*: Ford Madox Ford
+c) *Blast*: Wyndham Lewis
+d) *Poetry*: Harriet Monroe
+ANS: b
+EXP: *Scrutiny* (1932) is the Cambridge journal linked with F. R. Leavis. Ford Madox Ford founded *The English Review* in 1908. The other three pairs are right and were all made between 1912 and 1922.
+
+N: 12
+U: 4
+T: Apology as a form
+Q: In the title *Apologia Pro Vita Sua*, as in Plato's *Apology*, the word "apology" means
+a) an expression of regret for a fault
+b) a praise of a dead friend
+c) a prayer for forgiveness
+d) a defence of one's conduct or beliefs
+ANS: d
+EXP: The Greek word *apologia* is a speech for the defence in court. Newman defends the honesty of his change of Church, and Socrates defends his way of life; neither says sorry. Option a is the everyday sense of the word and the usual trap.

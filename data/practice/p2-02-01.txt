@@ -1,0 +1,162 @@
+# id: pr-p2-02-01
+# title: Practice: Old and Middle English poetry, and Chaucer
+# paper: 2
+# lesson: p2-02-01
+
+N: 1
+U: 2
+T: Old English manuscripts
+Q: Match the Old English poems with the manuscripts that preserve them.
+| A. *Deor* | I. Vercelli Book |
+| B. *The Dream of the Rood* | II. Nowell Codex (Cotton Vitellius A.xv) |
+| C. *Exodus* | III. Exeter Book |
+| D. *Judith* | IV. Junius Manuscript |
+a) A-III, B-I, C-IV, D-II
+b) A-I, B-III, C-IV, D-II
+c) A-III, B-IV, C-I, D-II
+d) A-II, B-I, C-III, D-IV
+ANS: a
+EXP: *Deor* is one of the elegies, and these are all in the Exeter Book, so b and d go. *The Dream of the Rood* is in the Vercelli Book, which leaves a. *Judith* shares its manuscript with *Beowulf*, and the Junius Manuscript holds Bible stories such as *Exodus*.
+
+N: 2
+U: 2
+T: Cynewulf, signed poems
+Q: Which of these poems does NOT carry the runic signature of Cynewulf?
+a) *Juliana*
+b) *Elene*
+c) *The Dream of the Rood*
+d) *The Fates of the Apostles*
+ANS: c
+EXP: Cynewulf wove the runes of his name into *Juliana*, *Elene*, *Christ II* and *The Fates of the Apostles*. *The Dream of the Rood* tempts because it lies in the Vercelli Book beside two of them and was once credited to him, but it has no signature.
+
+N: 3
+U: 2
+T: Beowulf, order of events
+Q: Arrange these events of *Beowulf* in the order in which they happen in the poem.
+A. Wiglaf alone stays to help his lord
+B. Unferth mocks the swimming match with Breca
+C. Beowulf finds an old giant sword in an underwater cave
+D. Grendel loses an arm in Heorot
+a) D, B, C, A
+b) B, C, D, A
+c) B, D, A, C
+d) B, D, C, A
+ANS: d
+EXP: Unferth speaks at the feast before the first fight, so B is first and a is out. Grendel is fought in the hall, then his mother in her cave, and the dragon comes fifty years later. The giant sword kills the mother, because Hrunting, lent by Unferth, had failed.
+
+N: 4
+U: 2
+T: Sir Gawain and the Green Knight, form
+Q: In *Sir Gawain and the Green Knight*, what are the "bob and wheel"?
+a) The two halves of each alliterative line
+b) One very short line and four short rhymed lines that close each stanza
+c) The symbols on Gawain's shield
+d) The refrain that links one stanza of the poem with the next
+ANS: b
+EXP: Each stanza runs in long alliterative lines and ends with the bob (a line of about two syllables) and the wheel (four short lines), and these five rhyme. Option d tempts because *Pearl*, by the same poet, does link its stanzas by repeated words. The sign on the shield is the pentangle.
+
+N: 5
+U: 2
+T: Langland, Piers Plowman
+Q: Which statements about *Piers Plowman* are correct?
+A. It survives in three main versions, called the A, B and C texts.
+B. It is written in rhymed octosyllabic couplets.
+C. Its dreamer looks for Dowel, Dobet and Dobest.
+D. Lady Meed stands for reward and bribery.
+E. Its chapters are called fitts.
+a) A, B and C only
+b) B, D and E only
+c) A, C and D only
+d) A, C and E only
+ANS: c
+EXP: Langland writes the unrhymed alliterative line, so B is false, and his sections are called *passus*, so E is false. That leaves A, C and D. "Fitts" is the word used for the parts of *Sir Gawain* and of some ballads.
+
+N: 6
+U: 2
+T: Chaucer's sources
+Q: Match the works of Chaucer with the sources behind them.
+| A. *Troilus and Criseyde* | I. Boccaccio's *Teseida* |
+| B. The Knight's Tale | II. Petrarch's Latin story of Griselda |
+| C. The Clerk's Tale | III. Boccaccio's *Il Filostrato* |
+| D. *The Romaunt of the Rose* | IV. Guillaume de Lorris and Jean de Meun |
+a) A-I, B-III, C-II, D-IV
+b) A-III, B-I, C-II, D-IV
+c) A-III, B-II, C-I, D-IV
+d) A-IV, B-I, C-II, D-III
+ANS: b
+EXP: The name Troilus is hidden in *Filostrato*, a poem on the same hero, and the *Teseida* is the book of Theseus, who rules in the Knight's Tale. Option a exchanges these two works of Boccaccio, which is the usual mistake. The Clerk himself says that he learned his tale from Petrarch at Padua.
+
+N: 7
+U: 2
+T: The Canterbury Tales, kinds of tale
+Q: Match the tales with their kinds.
+| A. The Franklin's Tale | I. Saint's life |
+| B. The Merchant's Tale | II. Breton lay |
+| C. The Second Nun's Tale | III. Exemplum |
+| D. The Pardoner's Tale | IV. Fabliau |
+a) A-II, B-IV, C-III, D-I
+b) A-IV, B-II, C-I, D-III
+c) A-II, B-I, C-IV, D-III
+d) A-II, B-IV, C-I, D-III
+ANS: d
+EXP: The Franklin calls his story a lay of the old Britons, so A-II is fixed and b is out. A nun tells a saint's life (St Cecilia), which leaves only d. The Merchant's January and May are figures of a fabliau, and the Pardoner's three rioters illustrate the text on greed.
+
+N: 8
+U: 2
+T: Chaucer, the Marriage Group
+Q: Which set of tales did G. L. Kittredge call the "Marriage Group"?
+a) Wife of Bath, Clerk, Merchant, Franklin
+b) Knight, Miller, Reeve, Cook
+c) Wife of Bath, Friar, Summoner, Pardoner
+d) Clerk, Merchant, Shipman, Second Nun
+ANS: a
+EXP: These four answer one another on who should rule in marriage: the wife (Wife of Bath), the husband (Clerk), nobody happily (Merchant), or both in turn (Franklin). Option c is tempting because the Friar and the Summoner do interrupt the Wife, but their tales attack each other and not marriage.
+
+N: 9
+U: 2
+T: Chaucer, Troilus and Criseyde
+Q: Assertion (A): Henryson's *The Testament of Cresseid* is usually read as a harsh sequel to Chaucer's *Troilus and Criseyde*.
+Reason (R): In Henryson's poem Cresseid is punished by the gods with leprosy after Diomede has left her.
+a) Both are true but (R) does not explain (A)
+b) (A) is true but (R) is false
+c) Both are true and (R) explains (A)
+d) (A) is false but (R) is true
+ANS: c
+EXP: Henryson says that he took up Chaucer's book and then asks what became of her afterwards, so A is true. R states what happens: Diomede casts her off, she blames Venus and Cupid, and the planets judge her. This punishment is exactly what makes the sequel harsh, so R explains A and a is wrong.
+
+N: 10
+U: 2
+T: Chaucer's stanza forms
+Q: Which of these works by Chaucer is NOT in rhyme royal?
+a) *Troilus and Criseyde*
+b) *The Book of the Duchess*
+c) *The Parliament of Fowls*
+d) The Prioress's Tale
+ANS: b
+EXP: *The Book of the Duchess* is an early work in octosyllabic couplets on the French model. Rhyme royal (ababbcc) is the stanza of *Troilus*, of *The Parliament of Fowls*, and of a few serious tales such as those of the Prioress, the Clerk, the Man of Law and the Second Nun. Option d tempts because most of the *Tales* are in couplets.
+
+N: 11
+U: 2
+T: Scottish Chaucerians, works
+Q: Match the Scottish poets with their works.
+| A. James I | I. *The Thrissil and the Rois* |
+| B. Robert Henryson | II. *Eneados* |
+| C. William Dunbar | III. *The Kingis Quair* |
+| D. Gavin Douglas | IV. *The Morall Fabillis* |
+a) A-I, B-IV, C-III, D-II
+b) A-III, B-II, C-I, D-IV
+c) A-III, B-IV, C-I, D-II
+d) A-IV, B-III, C-I, D-II
+ANS: c
+EXP: *The Kingis Quair* means the king's book, so it must go with James I, and a and d are out. *Eneados* is the *Aeneid* in Scots, by Gavin Douglas, which removes b. Dunbar joined the thistle and the rose for the royal wedding of 1503.
+
+N: 12
+U: 2
+T: The popular ballad
+Q: Which statement about the traditional popular ballad is NOT correct?
+a) It often begins in the middle of the action
+b) It repeats lines with small changes that carry the story forward
+c) It usually rhymes abcb in lines of four and three stresses
+d) Its narrator explains at length what each character feels
+ANS: d
+EXP: The ballad narrator is impersonal and tells by action and dialogue, without comment on feelings, so d is false. Option b describes incremental repetition, as in "Lord Randal". Option a tempts some readers because it sounds like a rule of epic, but it is true of ballads as well.

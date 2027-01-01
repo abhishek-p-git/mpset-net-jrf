@@ -1,0 +1,102 @@
+N: 1
+T: Literary research के प्रकार
+Q: List I के project को List II में दिए research के प्रकार से मिलाइए।
+| A. *Hamlet* के 1603 और 1604-05 के texts की पंक्ति-दर-पंक्ति तुलना | I. Source study |
+| B. Keats के odes को समझने के लिए उनके पत्र पढ़ना | II. Textual criticism |
+| C. *Macbeth* को Holinshed की *Chronicles* के साथ रखकर देखना | III. Comparative |
+| D. Valmiki की *Ramayana* को Kamban की *Ramayana* के साथ रखकर देखना | IV. Biographical |
+EXP: एक ही नाटक के दो शुरुआती texts textual criticism का मामला हैं, और पत्र हमें biographical study की ओर ले जाते हैं। Holinshed *Macbeth* का source हैं, इसलिए C source study है, जबकि दो भाषाओं के दो कवि comparative study माँगते हैं। विकल्प b इसलिए ललचाता है कि texts की तुलना "comparative" सुनाई देती है, पर यह शब्द अलग-अलग साहित्यों के लिए है, एक ही नाटक की दो छपाइयों के लिए नहीं।
+
+N: 2
+T: Null hypothesis
+Q: एक researcher जाँचना चाहता है कि क्या 1930 के दशक की महिला उपन्यासकार पुरुषों से ज़्यादा first-person narrators का इस्तेमाल करती हैं। इनमें से null hypothesis कौन-सी है?
+a) 1930 के दशक के महिला और पुरुष उपन्यासकारों में first-person narrators के इस्तेमाल में कोई फ़र्क नहीं है
+b) 1930 के दशक की महिला उपन्यासकार पुरुषों से ज़्यादा first-person narrators का इस्तेमाल करती हैं
+c) 1930 के दशक के पुरुष उपन्यासकार महिलाओं से ज़्यादा first-person narrators का इस्तेमाल करते हैं
+d) 1930 के दशक के महिला और पुरुष उपन्यासकारों में first-person narrators के इस्तेमाल में फ़र्क है
+EXP: Null hypothesis हमेशा फ़र्क या संबंध से इनकार करती है, और जाँच इसी को खारिज करने की कोशिश करती है। विकल्प b और c directional research hypotheses हैं, और d non-directional है। c को null मत समझिए: उल्टा दावा भी दावा ही है।
+
+N: 3
+T: Research के चरण, क्रम
+Q: इन चरणों को सही क्रम में रखिए।
+A. तय करना कि केवल झूठा नाम या भेस ही "झूठी पहचान" माना जाएगा
+B. Fiction में रेलवे पर critics ने जो लिखा है उसे पढ़ना
+C. नतीजों को उपन्यासों के दूसरे समूह पर परखना
+D. यह देखना कि किसी ने पूछा ही नहीं कि पात्र स्टेशनों पर पहचान क्यों बदलते हैं
+E. तीस उपन्यासों में स्टेशन के हर दृश्य पर निशान लगाना
+EXP: Review (B) से gap (D) दिखता है, फिर concept को काम लायक बनाया जाता है (A, operationalisation), फिर data जुटाया जाता है (E) और नतीजे की validation होती है (C)। विकल्प d पहले data जुटाता है और परिभाषा बाद में देता है, यानी तीसों उपन्यास दो बार पढ़ने पड़ेंगे। विकल्प a कुछ भी पढ़ने से पहले ही gap बता देता है।
+
+N: 4
+T: Abduction
+Q: किसी चौंकाने वाले तथ्य की best explanation तक पहुँचने वाले तर्क के लिए "abduction" शब्द का इस्तेमाल करने वाले logician कौन थे?
+EXP: अमेरिकी pragmatist Charles Sanders Peirce ने abduction को deduction और induction के साथ रखा। Bacon का नाम induction (*Novum Organum*, 1620) से जुड़ा है और Popper का falsifiability से, इसलिए दोनों पड़ोस के सवालों के सही जवाब हैं, इसके नहीं।
+
+N: 5
+T: Literature review
+Q: Assertion (A): Research question को अंतिम रूप देने से पहले literature review लिख लेना चाहिए।
+Reason (R): Review दिखाता है कि किन सवालों के जवाब मिल चुके हैं और कौन-से खुले रह गए हैं।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R गलत है
+d) A गलत है, पर R सही है
+EXP: "A, क्योंकि R" पढ़िए: review पहले, क्योंकि review दिखाता है कि क्या अब भी खुला है। जोड़ बैठता है, इसलिए R, A को समझाता है। Research के स्वभाव वाले कई सवालों में जवाब b होता है, पर वहाँ दोनों कथन अलग चीज़ों की बात करते हैं, यहाँ नहीं।
+
+N: 6
+T: Interdisciplinary और multidisciplinary
+Q: कौन-से कथन सही हैं?
+A. Multidisciplinary काम में कई disciplines एक topic का साथ-साथ अध्ययन करती हैं, और हर एक अपना तरीका बनाए रखती है।
+B. Interdisciplinary काम दो या ज़्यादा disciplines के तरीकों या विचारों को जोड़ता है।
+C. Roland Barthes मानते थे कि interdisciplinary काम पुरानी disciplines को ठीक वैसा ही छोड़ देता है जैसी वे थीं।
+D. Medical humanities और ecocriticism interdisciplinary अध्ययन के उदाहरण हैं।
+EXP: "From Work to Text" में Barthes C का उल्टा कहते हैं: असली interdisciplinary काम तब शुरू होता है जब पुरानी disciplines की एकजुटता टूटती है। C हटाने पर a और d बचते हैं। D भी सही है, इसलिए a अधूरा है।
+
+N: 7
+T: Altick
+Q: Richard D. Altick की इनमें से कौन-सी किताब साहित्य की जासूसी के सच्चे किस्से सुनाती है?
+EXP: *The Scholar Adventurers* 1950 में आई, *The Art of Literary Research* से तेरह साल पहले। *The English Common Reader* भी Altick की है, पर वह पाठक वर्ग का इतिहास है। *The Scholar-Critic* F. W. Bateson की है, और *The Craft of Research* Booth, Colomb और Williams की।
+
+N: 8
+T: Wellek और Warren, extrinsic approach
+Q: Wellek और Warren की *Theory of Literature* के शब्दों में इनमें से कौन-सा अध्ययन extrinsic है?
+a) Tennyson के *In Memoriam* का metre
+b) *King Lear* में imagery के pattern
+c) Lawrence के बचपन के सबूत के रूप में *Sons and Lovers*
+d) *The Turn of the Screw* में point of view का इस्तेमाल
+EXP: Extrinsic अध्ययन रचना तक बाहर से पहुँचता है: जीवनी, मनोविज्ञान, समाज या विचारों के रास्ते। Metre, imagery और कहानी कहने का ढंग रचना के अपने हिस्से हैं, इसलिए a, b और d intrinsic हैं। *Point of view* मनोविज्ञान जैसा लग सकता है, पर वह कहानी कहने की तकनीक है।
+
+N: 9
+T: Deduction, उदाहरण
+Q: "हर Petrarchan sonnet आठवीं पंक्ति के बाद मुड़ता है। यह कविता Petrarchan sonnet है। इसलिए यह आठवीं पंक्ति के बाद मुड़ेगी।" यह तर्क कैसा है?
+a) deductive, और अगर premises सच हैं तो निष्कर्ष पक्का है
+b) inductive, और निष्कर्ष केवल संभावित है
+c) inductive, और निष्कर्ष पक्का है
+d) deductive, पर निष्कर्ष केवल संभावित है
+EXP: यह सामान्य नियम से शुरू होकर एक मामले पर आता है, इसलिए deduction है। सही deduction में premises सच हों तो निष्कर्ष सच होगा ही। पहला premise हर sonnet के लिए सचमुच सही है या नहीं, यह अलग सवाल है: गलत premise नतीजे को बिगाड़ता है, तर्क के रूप को नहीं।
+
+N: 10
+T: Research question
+Q: Dissertation के लिए इनमें सबसे अच्छा research question कौन-सा है?
+a) क्या Girish Karnad का *Tughlaq* अच्छा नाटक है?
+b) Indian drama क्या है?
+c) *Tughlaq* पहली बार कब प्रकाशित हुआ?
+d) Karnad का *Tughlaq* राजधानी बदलने की नाकाम कोशिश के ज़रिए 1960 के दशक की राजनीति पर सवाल कैसे उठाता है?
+EXP: अच्छा सवाल open और सँकरा होता है और सबूत से उसका जवाब दिया जा सकता है। विकल्प a का जवाब हाँ या नहीं में हो सकता है और वह पसंद पर टिका है, b की कोई सीमा नहीं, और c एक तारीख देख लेने से निपट जाता है। केवल d को argument चाहिए।
+
+N: 11
+T: Falsifiability
+Q: Karl Popper के साथ यह कहना कि hypothesis "falsifiable" होनी चाहिए, इसका मतलब है:
+a) वह अंत में गलत निकलनी ही चाहिए
+b) वह null hypothesis की उल्टी होनी चाहिए
+c) कोई ऐसा सबूत संभव हो जो उसे गलत दिखा सके
+d) उसके पक्ष में बहुत सारे उदाहरण होने चाहिए
+EXP: Falsifiable का मतलब है गलत साबित किए जाने के लिए खुला होना, सचमुच गलत साबित हो जाना नहीं; a का जाल यही है। विकल्प d induction से मिलने वाले समर्थन की बात करता है, और Popper का कहना यही था कि कितने भी उदाहरण किसी सामान्य दावे को साबित नहीं कर सकते। विकल्प b philosophy और statistics को मिला देता है।
+
+N: 12
+T: Research proposal
+Q: इनमें से क्या research proposal (synopsis) में नहीं आता?
+A. Chapters की योजना
+B. Findings
+C. Working bibliography
+D. नतीजों पर आधारित सिफ़ारिशें
+E. Objectives
+EXP: Proposal काम से पहले लिखा जाता है, इसलिए उसमें न findings हो सकती हैं, न उनसे निकली सिफ़ारिशें। Objectives, chapters की योजना और working bibliography उसके सामान्य हिस्से हैं। विकल्प d गलत है, क्योंकि objectives के बिना मंज़ूर करने को कुछ होगा ही नहीं।

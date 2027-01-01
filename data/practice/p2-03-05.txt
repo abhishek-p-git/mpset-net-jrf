@@ -1,0 +1,164 @@
+# id: pr-p2-03-05
+# title: Practice: Hardy and the end of the century
+# paper: 2
+# lesson: p2-03-05
+
+N: 1
+U: 3
+T: Hardy, place names of Wessex
+Q: Match Hardy's Wessex names with the real places.
+| A. Casterbridge | I. Oxford |
+| B. Christminster | II. Salisbury |
+| C. Wintoncester | III. Dorchester |
+| D. Melchester | IV. Winchester |
+a) A-III, B-II, C-IV, D-I
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-I, C-III, D-II
+d) A-II, B-I, C-IV, D-III
+ANS: b
+EXP: Christminster is the university town that shuts out Jude, so it is Oxford, and Casterbridge is Hardy's own county town, Dorchester. Wintoncester keeps the sound of Winchester, where Tess is hanged. Option a is tempting only if you take "minster" for the cathedral city of Salisbury.
+
+N: 2
+U: 3
+T: Hardy, Far from the Madding Crowd
+Q: Which novel by Hardy takes its title from Gray's "Elegy Written in a Country Churchyard"?
+a) *Under the Greenwood Tree*
+b) *Life's Little Ironies*
+c) *Far from the Madding Crowd*
+d) *The Return of the Native*
+ANS: c
+EXP: Gray writes of villagers who lived "far from the madding crowd's ignoble strife". *Under the Greenwood Tree* is the near miss: it is also a quotation, but from a song in *As You Like It*. *Life's Little Ironies* is a collection of stories.
+
+N: 3
+U: 3
+T: Hardy, groups of novels
+Q: In his general preface of 1912 Hardy arranged his fiction in groups. Which of these is NOT among the "Novels of Character and Environment"?
+a) *The Woodlanders*
+b) *Under the Greenwood Tree*
+c) *Two on a Tower*
+d) *The Mayor of Casterbridge*
+ANS: c
+EXP: *Two on a Tower*, about a young astronomer and an older lady, stands with the "Romances and Fantasies". The first group holds the best-known Wessex novels. *Under the Greenwood Tree* tempts because it is light and early, but Hardy did place it in the first group.
+
+N: 4
+U: 3
+T: Hardy, Tess of the d'Urbervilles
+Q: Arrange these events of *Tess of the d'Urbervilles* in the order in which they happen.
+A. The horse Prince is killed on the road.
+B. Tess works as a dairymaid at Talbothays.
+C. The baby Sorrow is buried.
+D. Tess labours in the fields at Flintcomb-Ash.
+E. Tess is arrested at Stonehenge.
+a) A, C, B, D, E
+b) A, B, C, D, E
+c) C, A, B, D, E
+d) A, C, D, B, E
+ANS: a
+EXP: The death of Prince sends Tess to the d'Urbervilles for help, and Sorrow is the child of what follows. Talbothays is her new start with Angel, and Flintcomb-Ash comes after he has left her. Option b puts the dairy before the baby, which would make Angel's shock meaningless.
+
+N: 5
+U: 3
+T: Hardy, The Return of the Native
+Q: Read the assertion and the reason, both on *The Return of the Native*.
+Assertion (A): Mrs Yeobright goes back across the heath believing that her son has turned her away.
+Reason (R): Eustacia, who has Wildeve in the house, sees her from the window but does not open the door.
+a) Both (A) and (R) are true, and (R) is the correct explanation of (A)
+b) Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+c) (A) is true, but (R) is false
+d) (A) is false, but (R) is true
+ANS: a
+EXP: Clym is asleep, and Eustacia thinks that he has woken and will go to the door, so nobody opens it. The closed door is why the mother leaves heartbroken, and she dies on the heath. Ask "why does she believe it?" and R answers, so b is ruled out.
+
+N: 6
+U: 3
+T: Meredith, The Egoist
+Q: Sir Willoughby Patterne, Clara Middleton and Laetitia Dale are characters in
+a) *Diana of the Crossways*
+b) *The Egoist*
+c) *Evan Harrington*
+d) *The Way of All Flesh*
+ANS: b
+EXP: Sir Willoughby is the egoist of Meredith's title (1879), and Clara spends most of the book trying to get out of her engagement to him. *Diana of the Crossways* is also by Meredith and also about a woman who wants freedom, but Diana is already married. *The Way of All Flesh* is Butler's.
+
+N: 7
+U: 3
+T: Gissing, New Grub Street
+Q: Which statements about Gissing's *New Grub Street* are correct?
+A. Edwin Reardon is a serious novelist who is broken by poverty and the market.
+B. Jasper Milvain treats writing as a trade and does well out of it.
+C. It is set among the factory workers of Manchester.
+D. The title recalls an old London street known for hack writers.
+a) A and C only
+b) B, C and D only
+c) A, B and C only
+d) A, B and D only
+ANS: d
+EXP: The novel (1891) is about literary London, and it contrasts the man who fails honestly with the man who succeeds cleverly. C describes Gaskell's *Mary Barton*. Once C is out, only option d is left.
+
+N: 8
+U: 3
+T: Late Victorian romance, characters
+Q: Match the characters with the works.
+| A. Ayesha | I. *The Picture of Dorian Gray* |
+| B. Alan Breck | II. *Dracula* |
+| C. Sibyl Vane | III. *She* |
+| D. Renfield | IV. *Kidnapped* |
+a) A-I, B-IV, C-III, D-II
+b) A-III, B-II, C-I, D-IV
+c) A-IV, B-III, C-I, D-II
+d) A-III, B-IV, C-I, D-II
+ANS: d
+EXP: Ayesha is Haggard's "She-who-must-be-obeyed", Breck the Jacobite in Stevenson, Sibyl Vane the actress whom Dorian drops, and Renfield the asylum patient who eats flies in Stoker. C-I and D-II alone leave c and d, and Ayesha then settles it.
+
+N: 9
+U: 3
+T: New Woman fiction
+Q: Match the writers of New Woman fiction with their books.
+| A. Olive Schreiner | I. *The Woman Who Did* |
+| B. Sarah Grand | II. *Keynotes* |
+| C. Grant Allen | III. *The Story of an African Farm* |
+| D. George Egerton | IV. *The Heavenly Twins* |
+a) A-III, B-IV, C-I, D-II
+b) A-III, B-I, C-IV, D-II
+c) A-IV, B-III, C-I, D-II
+d) A-II, B-IV, C-I, D-III
+ANS: a
+EXP: Schreiner was South African, so the farm is hers. Allen, the one man in the list, wrote the scandal of 1895 about a woman who refuses to marry the man she loves. Option b swaps Grand and Allen, which is the usual slip, because both books are about marriage.
+
+N: 10
+U: 3
+T: Butler, Erewhon
+Q: In Samuel Butler's *Erewhon*, how does the country treat a person who falls ill?
+a) As a saint
+b) As a guest of the state
+c) As someone who must work harder
+d) As a criminal
+ANS: d
+EXP: Butler turns Victorian morals upside down: illness is tried in court, while a thief is pitied and sent to a "straightener" for treatment. The title is "nowhere" with its letters moved. Option b describes what happens to wrongdoers more than to the sick.
+
+N: 11
+U: 3
+T: Late nineteenth-century fiction, chronology
+Q: Arrange these works in the order of their publication as books.
+A. *King Solomon's Mines*
+B. *Dracula*
+C. *Erewhon*
+D. *The Picture of Dorian Gray*
+E. *Treasure Island*
+a) C, A, E, D, B
+b) C, E, A, D, B
+c) E, C, A, B, D
+d) C, E, D, A, B
+ANS: b
+EXP: The years are 1872, 1883, 1885, 1891 and 1897. Haggard wrote *King Solomon's Mines* in answer to the success of *Treasure Island*, so E comes before A, and that rules out option a. Wilde's book came out six years before Stoker's.
+
+N: 12
+U: 3
+T: Moore, Esther Waters
+Q: Which novel, marked by the naturalism of Zola, is about a servant girl who is deserted when she is pregnant but keeps her son and brings him up?
+a) Hardy's *Tess of the d'Urbervilles*
+b) Gaskell's *Ruth*
+c) George Moore's *Esther Waters*
+d) Gissing's *The Odd Women*
+ANS: c
+EXP: Moore had lived in Paris and knew Zola's work, and his heroine of 1894 struggles through and wins. Tess is the tempting answer, but her baby dies and she herself is hanged. Gaskell's *Ruth* (1853) is earlier than Zola's novels.

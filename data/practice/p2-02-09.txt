@@ -1,0 +1,161 @@
+# id: pr-p2-02-09
+# title: Practice: Byron, Shelley, Keats
+# paper: 2
+# lesson: p2-02-09
+
+N: 1
+U: 2
+T: Shelley, Ozymandias
+Q: In Shelley's "Ozymandias", who describes the "two vast and trunkless legs of stone"?
+a) The sculptor who carved the statue
+b) The "I" who speaks the first words of the poem
+c) A traveller from an antique land
+d) Ozymandias himself
+ANS: c
+EXP: The "I" only says that he met a traveller. From the second line the traveller reports what he saw, and inside his report stand the king's own boastful words. Option b is the trap: the first speaker never saw the desert.
+
+N: 2
+U: 2
+T: Romantic characters
+Q: Match the characters with the poems.
+| A. Haidée | I. *Prometheus Unbound* |
+| B. Asia | II. *Don Juan* |
+| C. Lycius | III. *Isabella* |
+| D. Lorenzo | IV. *Lamia* |
+a) A-II, B-I, C-III, D-IV
+b) A-I, B-II, C-IV, D-III
+c) A-II, B-IV, C-I, D-III
+d) A-II, B-I, C-IV, D-III
+ANS: d
+EXP: Haidée loves Juan on the Greek island and Asia is the bride of Prometheus, which leaves a and d. Lycius is the young man whom the snake-woman Lamia enchants, and Lorenzo's head is hidden in Isabella's pot of basil. Option a swaps the two Keats stories.
+
+N: 3
+U: 2
+T: Shelley, order of works
+Q: Arrange these works by Shelley in the order in which they were first published.
+A. *Adonais*
+B. *The Mask of Anarchy*
+C. *Queen Mab*
+D. *Prometheus Unbound*
+E. *Alastor*
+a) C, E, D, A, B
+b) C, E, B, D, A
+c) E, C, D, A, B
+d) C, D, E, B, A
+ANS: a
+EXP: The years are 1813, 1816, 1820, 1821 and 1832. *The Mask of Anarchy* was written in 1819, just after Peterloo, and that is why b is tempting. Leigh Hunt thought it unsafe to print, and it came out ten years after Shelley's death.
+
+N: 4
+U: 2
+T: Shelley, Ode to the West Wind
+Q: Which statements about "Ode to the West Wind" are correct?
+A. It has five sections.
+B. Each section closes with a couplet.
+C. The second section shows the power of the wind over the sea.
+D. In the last section the poet asks the wind to make him its lyre.
+E. It is written in ottava rima.
+a) A, B and C only
+b) B, D and E only
+c) A, B and D only
+d) A, C and D only
+ANS: c
+EXP: Leaves, clouds and waves come in that order, so the sea belongs to the third section and C is wrong. The stanza is terza rima with a couplet, so E is wrong as well. Striking out C removes a and d, and striking out E removes b.
+
+N: 5
+U: 2
+T: Keats, Hyperion
+Q: Assertion (A): Keats left *Hyperion* unfinished and began the story again in a new form.
+Reason (R): He felt that the style of the poem was too close to Milton's.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: a
+EXP: In a letter of September 1819 Keats says that he has given up *Hyperion* because there were too many Miltonic inversions in it. So R is his own reason for A. *The Fall of Hyperion* recasts the story as a dream with Moneta.
+
+N: 6
+U: 2
+T: Clare, I Am
+Q: Where was John Clare living when he wrote "I Am"?
+a) In London, as the guest of his publisher
+b) In an asylum
+c) In the militia
+d) In a cottage by the sea
+ANS: b
+EXP: Clare was in the asylum at Northampton from 1841 until he died in 1864, and "I Am" belongs to the 1840s. The opening, "I am - yet what I am none cares or knows", speaks of being forgotten by friends. The London visits of option a belong to the 1820s, when he was a fashionable "peasant poet".
+
+N: 7
+U: 2
+T: Keats, stanza forms
+Q: Which poem by Keats is written in the same stanza as Byron's *Don Juan*?
+a) *Lamia*
+b) *Isabella*
+c) *The Eve of St Agnes*
+d) *Endymion*
+ANS: b
+EXP: *Isabella; or, The Pot of Basil* uses ottava rima, abababcc, an Italian stanza for a story from Boccaccio. *The Eve of St Agnes* is the tempting option because it also has a rich Renaissance stanza, but that is the nine-line Spenserian. *Lamia* and *Endymion* are in couplets.
+
+N: 8
+U: 2
+T: Shelley, Adonais
+Q: Among the mourners in *Adonais* comes "the Pilgrim of Eternity". Who is he?
+a) Lord Byron
+b) William Wordsworth
+c) John Milton
+d) Shelley himself
+ANS: a
+EXP: "Pilgrim" points to the author of *Childe Harold's Pilgrimage*. Shelley puts himself into the procession too, but as "one frail Form, / A phantom among men". Milton is named earlier, as a great poet of the past, and is not a mourner.
+
+N: 9
+U: 2
+T: Byron, Don Juan
+Q: Which statements about Byron's *Don Juan* are correct?
+A. It was unfinished when Byron died.
+B. Its hero is a cold seducer who plans every conquest.
+C. "The Isles of Greece" is a song inside it.
+D. Its Dedication makes fun of Robert Southey.
+E. It is in Spenserian stanzas.
+a) A, B and C only
+b) B, C and E only
+c) A, D and E only
+d) A, C and D only
+ANS: d
+EXP: Byron turns the legend round: his Juan is young and rather passive, and women pursue him, so B is wrong. The stanza is ottava rima, and the Spenserian stanza belongs to *Childe Harold*, so E is wrong. Without B and E only d is left.
+
+N: 10
+U: 2
+T: Byron, The Destruction of Sennacherib
+Q: Assertion (A): "The Assyrian came down like the wolf on the fold" is a good example of anapaestic metre.
+Reason (R): The poem was published in *Hebrew Melodies*.
+a) Both A and R are true, and R is the correct explanation of A
+b) Both A and R are true, but R is not the correct explanation of A
+c) A is true, but R is false
+d) A is false, but R is true
+ANS: b
+EXP: The line has four feet of two light syllables and a heavy one: the As-SYR, ian came DOWN, like the WOLF, on the FOLD. It did appear in *Hebrew Melodies* (1815). But the book in which a poem is printed cannot explain its metre, so a is wrong.
+
+N: 11
+U: 2
+T: Women poets of the Romantic period
+Q: Which of these works is NOT by Felicia Hemans?
+a) *Records of Woman*
+b) "Casabianca"
+c) "The Homes of England"
+d) *The Improvisatrice*
+ANS: d
+EXP: *The Improvisatrice* (1824) is by Letitia Elizabeth Landon, who signed herself "L. E. L.". It is the tempting one, because both women wrote about the woman artist and were sold to the same readers. "Casabianca" is the poem of the boy on the burning deck.
+
+N: 12
+U: 2
+T: Keats, Ode to a Nightingale
+Q: Arrange these moments of "Ode to a Nightingale" in the order in which they come.
+A. The word "forlorn" calls the speaker back to himself.
+B. The speaker longs for a draught of cool wine.
+C. He says he has been "half in love with easeful Death".
+D. He chooses to fly to the bird on "the viewless wings of Poesy".
+a) D, B, C, A
+b) B, C, D, A
+c) B, D, C, A
+d) B, D, A, C
+ANS: c
+EXP: First he wants wine, then he turns from Bacchus to poetry, then in the scented dark he thinks of an easy death, and at last "forlorn" breaks the spell. The return must close the poem, which removes d. Death comes only after the flight, because it is in the dark with the bird that dying seems rich.
