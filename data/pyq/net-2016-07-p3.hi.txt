@@ -1,0 +1,314 @@
+N: 1
+T: Thackeray, Vanity Fair
+Q: Thackeray का कौन-सा उपन्यास इस प्रश्न के साथ समाप्त होता है कि हममें से कौन इस संसार में सुखी है?
+EXP: अंतिम अनुच्छेद इस तरह शुरू होता है: "Ah! Vanitas Vanitatum! Which of us is happy in this world?" इसके बाद कठपुतलियाँ वापस डिब्बे में बंद कर दी जाती हैं। Latin वाक्यांश का अर्थ है "vanity of vanities", और वह सीधे शीर्षक की ओर इशारा करता है।
+
+N: 2
+T: Jonson, The Alchemist
+Q: Jonson के *The Alchemist* में Lovewit अपना घर क्यों छोड़कर जाता है, जिससे Face और Subtle को वहाँ अपनी ठगी चलाने का मौक़ा मिलता है?
+a) उस पिता से मिलने, जिन्हें उसने लंबे समय से नहीं देखा
+b) पैसा कमाने के नए रास्ते ढूँढने
+c) plague फैल जाने के कारण
+d) तीर्थयात्रा पर जाने के लिए
+EXP: शुरू में छंद में लिखा Argument कहता है: "The sickness hot, a master quit, for fear, / His house in town"। पैसा पीछे रह गए ठगों का लक्ष्य है, Lovewit का नहीं।
+
+N: 3
+T: Kitchen sink drama
+Q: कठोर और सीधे realism के बारे में 1954 का लेख "The Kitchen Sink" किसने लिखा?
+EXP: Sylvester कला-आलोचक थे, और *Encounter* में छपा उनका लेख John Bratby जैसे चित्रकारों के बारे में था। बाद में यह नाम Osborne के *Look Back in Anger* और Wesker के *Roots* जैसे नाटकों को भी दिया जाने लगा।
+
+N: 4
+T: Everyman
+Q: इनमें से कौन *Everyman* का allegorical पात्र नहीं है?
+EXP: Christian, Bunyan की *The Pilgrim's Progress* का नायक है, जो लगभग दो सदी बाद लिखी गई। *Everyman* में Kindred नायक के साथ जाने से तुरंत मना कर देता है, जबकि Strength और Discretion उसे क़ब्र के पास छोड़ देते हैं।
+
+N: 5
+T: Wilkins, Bhagavad Gita
+Q: *Bhagavad Gita* का अंग्रेज़ी में पहला अनुवाद किसने किया?
+EXP: Wilkins की *Bhagvat-Geeta*, Warren Hastings के समर्थन से 1785 में London में छपी। Jones लुभाने वाला विकल्प है, पर उनके प्रसिद्ध अनुवाद *Sacontala* और मनु के नियम हैं, और Halhed *A Code of Gentoo Laws* के लिए जाने जाते हैं।
+
+N: 6
+T: Coleridge, Biographia Literaria
+Q: *Biographia Literaria* में Coleridge के लिए imagination वह शक्ति है जिससे
+a) आत्मा संसार के अनेक अलग-अलग रूपों को देखती है
+b) आत्मा संसार की आध्यात्मिक एकता को देखती है
+c) मन association की शक्ति से images इकट्ठी करता है
+d) मन भेद करने की शक्ति से images को अलग करता है
+EXP: Coleridge के लिए imagination एक करने वाली शक्ति है: secondary imagination चीज़ों को घोलती है, ताकि उन्हें एक पूर्ण रूप में फिर से रच सके। विकल्प c fancy का वर्णन है, जो केवल बनी-बनाई images को association से इकट्ठा करती है। विकल्प b के शब्द परीक्षक के अपने हैं, पुस्तक का उद्धरण नहीं।
+
+N: 7
+T: Swift, Gulliver's Travels
+Q: *Gulliver's Travels* में Houyhnhnms के पास इतने कम शब्द क्यों हैं?
+a) उनकी ज़रूरतें और भावावेश मनुष्यों से कम हैं
+b) वे मानते हैं कि भाषा नैतिक रूप से भ्रष्ट है
+c) घोड़े होने के कारण उनके लिए बोलना कठिन है
+d) वे शब्दों से अधिक काम को पसंद करते हैं
+EXP: Gulliver बताता है कि उनकी भाषा में शब्द अधिक नहीं हैं, क्योंकि उनकी ज़रूरतें और भावावेश हमसे कम हैं। उनके पास झूठ बोलने के लिए भी कोई शब्द नहीं, और उन्हें इसे "the thing which was not" कहना पड़ता है। पर यह उनके ईमानदार जीवन का परिणाम है, बोलने के प्रति अविश्वास नहीं।
+
+N: 8
+T: A. D. Hope, The Wandering Islands
+Q: A. D. Hope की कविताओं की पहली प्रकाशित पुस्तक कौन-सी थी?
+EXP: *The Wandering Islands* 1955 में आई, जब यह Australian कवि 48 वर्ष के हो चुके थे। बाक़ी तीन उनकी आलोचना की पुस्तकें हैं, इसलिए केवल यह पूछकर भी उत्तर मिल सकता है कि कविता की पुस्तक का शीर्षक कौन-सा है।
+
+N: 9
+T: भाषा-शिक्षण की मान्यताएँ
+Q: भाषा-शिक्षण के बारे में इनमें से कौन-सी मान्यता ग़लत है?
+a) सीखने वाले वास्तविक स्थितियों में उपयोग करके भाषा सीखते हैं
+b) सीखने वाले की पहली भाषा की महत्वपूर्ण भूमिका होती है
+c) शिक्षण के केंद्र में communicative गतिविधियाँ होनी चाहिए
+d) शिक्षण में लिखने को बोलने से पहले रखना चाहिए
+EXP: Direct Method के समय से अधिकतर approaches ने बोलने को मूल माना है और लिखने को उसके ऊपर बनने वाली चीज़। विकल्प d पुरानी Grammar-Translation पद्धति की आदत बताता है। बाक़ी तीन communicative teaching में मान्य हैं।
+
+N: 10
+T: Narayan, The Man-Eater of Malgudi
+Q: R. K. Narayan के किस उपन्यास में भस्मासुर (Bhasmasura) की कथा का उपयोग हुआ है?
+EXP: भस्मासुर वह राक्षस था जिसने अपने ही सिर को छूकर अपना नाश कर लिया। Nataraj को सताने वाला taxidermist Vasu भी इसी तरह मरता है: मच्छर मारने के लिए वह अपने ही माथे पर वार करता है।
+
+N: 11
+T: Middle English, loan words
+Q: Middle English ने इनमें से किन दो भाषाओं से बड़ी संख्या में शब्द लिए?
+I. Celtic
+II. Latin
+III. French
+IV. Old Norse
+EXP: 1066 के बाद French से क़ानून, भोजन, पद और कला के शब्द आए, और Latin से विद्या और church के शब्द। Old Norse लुभाने वाला विकल्प है, पर उससे अधिकतर शब्द Conquest से पहले Vikings के संपर्क से आए थे। Celtic से किसी भी समय बहुत कम शब्द आए।
+
+N: 12
+T: Bible के अनुवाद
+Q: Bible के इन अंग्रेज़ी अनुवादों का सही कालक्रम कौन-सा है (KJV = King James Version, RSV = Revised Standard Version, HCSB = Holman Christian Standard Bible)?
+EXP: Tyndale का New Testament 1526 में छपा, King James Version 1611 में, पूरी Revised Standard Version 1952 में और Holman Bible 2004 में। इतना जानना काफ़ी है कि Tyndale सबसे पहले आए, क्योंकि केवल विकल्प c उनसे शुरू होता है।
+
+N: 13
+T: Joyce, Finnegans Wake
+Q: Joyce के *Finnegans Wake* का अंतिम शब्द क्या है?
+EXP: पुस्तक एक वाक्य के बीच में "the" पर रुक जाती है, और वह वाक्य आगे पुस्तक के पहले शब्द "riverrun" से जुड़ता है, इसलिए पूरी पुस्तक एक चक्र बनाती है। *Ulysses* का अंतिम शब्द "Yes" है।
+
+N: 14
+T: Kolodny, reading and paradigms
+Q: अभिकथन और कारण पढ़िए।
+अभिकथन (A): जहाँ तक हमें पढ़ना सिखाया जाता है, हमारा सामना texts से नहीं, paradigms से होता है।
+कारण (R): हम किसी text से अर्थ अपनी ज़रूरत या इच्छा के अनुसार लेते हैं, यानी उन आलोचनात्मक मान्यताओं के अनुसार जो हम उसके पास लेकर आते हैं।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R ग़लत है
+d) A ग़लत है, पर R सही है
+EXP: दोनों कथन Annette Kolodny के feminist निबंध "Dancing Through the Minefield" (1980) के तर्क से हैं। हमारा प्रशिक्षण हमें कुछ मान्यताएँ देता है, और फिर हमें वही मिलता है जो ये मान्यताएँ देखने देती हैं। इसलिए R बताता है कि हमारा सामना कोरे texts से नहीं, paradigms से क्यों होता है।
+
+N: 15
+T: Foucault, discourse
+Q: Foucault के लेखन में "discourse" का सबसे सही अर्थ क्या है?
+a) हर बोली और लिखी बात में मिलने वाली मनाने की शक्ति
+b) वह चुनी हुई भाषा जो शक्तिशाली लोग बोलते हैं
+c) विचारों के ऐसे ढाँचे जो कुछ तरह की सोच को संभव बनाते हैं और दूसरी को सीमित करते हैं
+d) किसी transcendental अर्थ का संकेत देने की क्षमता
+EXP: कोई discourse, जैसे चिकित्सा का discourse, तय करता है कि क्या कहा जा सकता है, कौन कह सकता है और क्या सच माना जाएगा। power से जुड़ाव के कारण विकल्प b लुभाता है, पर Foucault के लिए discourse सबको गढ़ता है और किसी शासक समूह की संपत्ति नहीं है।
+
+N: 16
+T: Behn, Oroonoko
+Q: *Oroonoko* के narrator पर कौन-सी दो बातें ठीक बैठती हैं?
+I. एक स्त्री
+II. Oroonoko
+III. ऐसा व्यक्ति जो आँखों देखा हाल बताने का दावा करता है
+IV. Trefry
+EXP: narrator एक स्त्री लेखिका है, जो कहती है कि वह Surinam में थी और उसने कहानी का बहुत-सा भाग स्वयं देखा। वह बताती है कि Africa वाला भाग उसे Oroonoko ने सुनाया, पर कथा Oroonoko नहीं कहता। Trefry वह overseer है जो उससे मित्रता करता है।
+
+N: 17
+T: Ibsen, An Enemy of the People
+Q: Ibsen का कौन-सा पात्र कहता है कि कोई साधारण सत्य केवल सत्रह या अठारह वर्ष ही जीता है?
+a) *A Doll's House* की Nora
+b) *An Enemy of the People* के Dr Thomas Stockmann
+c) *Rosmersholm* का John Rosmer
+d) *Ghosts* का Oswald
+EXP: Stockmann यह Act IV की सार्वजनिक सभा में कहते हैं, जहाँ वे "compact majority" पर हमला करते हैं कि वह घिसे-पिटे सत्यों से चिपकी हुई है। यह पंक्ति जनमत पर दिए गए भाषण का हिस्सा है, जो बाक़ी तीन में से किसी पर नहीं बैठता।
+
+N: 18
+T: Structuralism
+Q: साहित्य के अध्ययन में structuralism किस बात को बढ़ावा देता है?
+a) एक-एक साहित्यिक रचना की नई व्याख्याओं को
+b) इस दृष्टि को कि साहित्य कई signifying practices में से एक है
+c) साहित्यिक archetypes के व्यवस्थित विवरण को
+d) signification की प्रणालियों में अस्थिर structures को
+EXP: Barthes जैसे structuralists साहित्य को उन्हीं औज़ारों से पढ़ते हैं जिनसे fashion, भोजन या myth को, यानी signs की एक प्रणाली के रूप में। वे पूछते हैं कि अर्थ संभव कैसे होता है, यह नहीं कि किसी एक रचना का अर्थ क्या है। इससे विकल्प a हट जाता है। विकल्प c Frye का काम है, और विकल्प d deconstruction जैसा लगता है।
+
+N: 19
+T: Shelley, Julian and Maddalo
+Q: Shelley की *Julian and Maddalo* में ये दोनों पात्र किन लोगों के प्रतीक हैं?
+a) Julian, Keats हैं और Maddalo, Byron
+b) Julian, Shelley हैं और Maddalo, Byron
+c) Julian, Shelley हैं और Maddalo, William Godwin
+d) Julian, Mary Shelley हैं और Maddalo, Godwin
+EXP: यह कविता 1818 में Venice में Byron के साथ Shelley की घुड़सवारी और बातचीत से निकली। Julian मनुष्य की प्रगति में आशा से भरा विश्वास रखता है, और Count Maddalo स्वाभिमानी, प्रतिभाशाली निराशावादी है।
+
+N: 20
+T: Richards, Practical Criticism
+Q: practical criticism क्या है?
+a) texts का राजनीतिक अर्थ सामने लाने के लिए उनका बारीक विश्लेषण
+b) आलोचना को अधिक प्रासंगिक बनाने का आंदोलन
+c) बाहर की किसी जानकारी के बिना कविताओं का बारीक विश्लेषण
+d) ambiguity का अध्ययन
+EXP: Cambridge में I. A. Richards विद्यार्थियों को कवि के नाम और तारीख़ के बिना कविताएँ देते थे, और उनकी प्रतिक्रियाओं का अध्ययन उन्होंने *Practical Criticism* (1929) में किया। विकल्प d उनके शिष्य William Empson की ओर इशारा करता है, जिनकी पुस्तक *Seven Types of Ambiguity* है।
+
+N: 21
+T: Feminist criticism
+Q: इनमें से कौन-सा कथन feminist literary criticism का वर्णन नहीं है?
+a) यह उन लेखिकाओं को वापस लाती है जिन्हें canon ने अनदेखा किया
+b) यह आलोचनात्मक ढंग से जाँचती है कि gender कैसे गढ़ा जाता है
+c) यह तर्क देती है कि पारंपरिक canon उचित है
+d) यह "male" और "female" के स्थिर, essential विचारों को अधिकतर नहीं मानती
+EXP: Feminist आलोचक canon पर प्रश्न उठाते हैं, क्योंकि उसे मुख्य रूप से पुरुषों ने गढ़ा था। विकल्प a और c एक-दूसरे के विरोधी हैं, इसलिए उत्तर इनमें से ही एक होगा, और भूली हुई लेखिकाओं को सामने लाना feminist आलोचना का केंद्रीय काम है।
+
+N: 22
+T: Kafka, Amerika
+Q: Kafka की कौन-सी रचना *The Man Who Disappeared* नाम से भी जानी जाती है?
+EXP: इस अधूरे उपन्यास का Kafka का अपना शीर्षक *Der Verschollene* था। Max Brod ने इसे 1927 में *Amerika* नाम से छपवाया। यह युवा Karl Rossmann की कहानी है, जिसे United States भेज दिया जाता है।
+
+N: 23
+T: Waugh, A Handful of Dust
+Q: Waugh के *A Handful of Dust* में Mr Todd, Tony से एक ही लेखक की रचनाएँ ज़ोर से पढ़वाता है। वह लेखक कौन है, और Waugh की कौन-सी short story यही कथा कहती है?
+EXP: short story पहले आई, और फिर Waugh ने उसे उपन्यास (1934) के अंत के लिए इस्तेमाल किया, जहाँ Tony Last जंगल में फँसकर हमेशा के लिए Dickens पढ़ता रहता है। Kipling और Conrad को जंगल की पृष्ठभूमि के कारण लुभाने के लिए रखा गया है।
+
+N: 24
+T: Restoration, इतिहास
+Q: Restoration के समय हुए बदलाव का सबसे अच्छा वर्णन कौन-सा कथन करता है?
+a) कुलीन Catholic राजतंत्र से संसदीय लोकतंत्र की ओर
+b) नास्तिक oligarchy से squires के deistic शासन की ओर
+c) Puritan Commonwealth से कुलीन Anglican राजतंत्र की ओर
+d) संसदीय लोकतंत्र से कुलीन Catholic तानाशाही की ओर
+EXP: 1660 में Charles II लौटे, Church of England फिर से स्थापित हुआ, और 1642 से बंद theatres फिर खुल गए। विकल्प d लुभाता है, क्योंकि James II Catholic थे, पर वे 1685 में जाकर ही राजा बने।
+
+N: 25
+T: Grammar-Translation Method
+Q: Grammar-Translation Method किस पर ज़ोर देता है?
+a) Fluency (धाराप्रवाह बोलना)
+b) Accuracy (शुद्धता)
+c) Appropriateness (अवसर के अनुकूल होना)
+d) Listening skills (सुनने के कौशल)
+EXP: यह पद्धति नियमों, शब्द-सूचियों और लिखित अनुवाद से चलती है, इसलिए शुद्ध रूप सबसे अधिक महत्व रखते हैं। Fluency और appropriateness Communicative Language Teaching के लक्ष्य हैं, और सुनना Direct और Audio-Lingual methods में आगे आता है।
+
+N: 26
+T: Beowulf, Old English metre
+Q: प्रश्नपत्र में Beowulf के प्रस्थान के बारे में एक पंक्ति दी गई है। ऐसी पंक्ति Old English verse की पहचान क्यों है?
+I. इसमें alliteration है
+II. इसमें rhyme है
+III. इसमें onomatopoeia है
+IV. इसमें चार प्रबल stresses हैं
+EXP: Old English की पंक्ति के दो हिस्से होते हैं, हर एक में दो प्रबल beats, और बीच के विराम के आर-पार alliteration उन्हें जोड़ता है। End rhyme French और Latin के नमूनों के साथ आई, इसलिए II वाला हर विकल्प काटा जा सकता है।
+
+N: 27
+T: P. Lal, Writers Workshop
+Q: Writers Workshop की स्थापना किसने की? यह press 1950 के दशक में Indian writing in English के लिए शुरू हुई थी।
+EXP: Lal ने इसे 1958 में Calcutta में शुरू किया, और इसकी हाथ से जिल्द बाँधी गई पुस्तकों में अंग्रेज़ी के कई भारतीय कवि पहली बार छपे। Mehrotra का नाम भी छोटी presses से जुड़ा है, पर वे Ezra-Fakir Press और Clearing House थीं, जो बाद में आईं।
+
+N: 28
+T: Byron, Don Juan
+Q: Byron किस रचना की preface में "The Thorn" पर Wordsworth की टिप्पणी पर हमला करते हैं?
+EXP: *Don Juan* के पहले cantos की prose preface में "The Thorn" के वक्ता के बारे में Wordsworth के लंबे विवरण का मज़ाक उड़ाया गया है। यह Byron के जीवनकाल में नहीं छपी। *The Vision of Judgement* की preface भी तीखी है, पर उसका निशाना Southey हैं।
+
+N: 29
+T: Russian Formalism
+Q: किस आंदोलन का दावा था कि "the device is the only hero of literature"?
+EXP: यह विचार Roman Jakobson का है, और "device" (*priem*) Shklovsky के निबंध "Art as Device" का मुख्य शब्द है। New Criticism भी form को बारीकी से देखता है, पर उसके अपने terms irony, paradox और tension हैं।
+
+N: 30
+T: Lyotard, language games
+Q: Lyotard के लिए "language games" (बाद में "phrase regimens") किसके प्रतीक हैं?
+I. अर्थ के अनेक समुदाय
+II. अर्थ के समुदायों का टूटना
+III. अर्थ बनाने वाली अनगिनत अलग-अलग प्रणालियाँ, जिन्हें एक-दूसरे के पैमाने पर नहीं नापा जा सकता
+IV. एक ही प्रणाली, जिसमें अर्थ फैले हुए हैं
+EXP: Lyotard "language games" Wittgenstein से लेते हैं और कहते हैं कि नियमों के अनेक समूह हैं, और उनके ऊपर कोई सर्वोपरि समूह नहीं। "अनेक" और "एक ही प्रणाली" दोनों सही नहीं हो सकते, इसलिए IV हट जाता है। और games का मतलब अर्थ की अनेकता है, उसका ढह जाना नहीं।
+
+N: 31
+T: Munro, setting
+Q: Alice Munro, Canada के किस भाग के बारे में लिखने के लिए सबसे प्रसिद्ध हैं?
+EXP: उनकी अधिकतर कहानियाँ दक्षिण-पश्चिमी Ontario के छोटे क़स्बों और खेतों की हैं, Huron County के आसपास, जहाँ वे बड़ी हुईं। वे कुछ वर्ष Vancouver में रहीं और कुछ कहानियाँ वहाँ की भी हैं, पर वह उनका मुख्य क्षेत्र नहीं है।
+
+N: 32
+T: Gay, The Beggar's Opera
+Q: *The Beggar's Opera* में Peachum जीविका के लिए क्या करता है?
+I. वह दलाल (pimp) है
+II. वह वकील है
+III. वह चोरी का माल ख़रीदता है (fence) और चोरों के गिरोह का मुखिया है
+IV. वह अपने से कम शक्ति वाले अपराधियों की मुख़बिरी करता है
+EXP: Peachum अपने चोरों से चुराया माल ख़रीदता है, और जब वे काम के नहीं रहते तो इनाम के लिए उन्हें पकड़वा देता है। उसके नाम का अर्थ ही है "to inform against" (मुख़बिरी करना)। शुरू के गीत में वह अपनी तुलना वकील से करता है, जिससे II लुभाता है, पर वह satire है।
+
+N: 62
+T: Larkin, Aubade
+Q: Philip Larkin की कौन-सी कविता अपने ही लिए लिखी elegy है, यानी कवि की अपनी मृत्यु के बारे में?
+EXP: "Aubade" (1977) में वक्ता सूर्योदय से पहले जागता है और अपने अंत की निश्चितता का सामना करता है। "The Old Fools" और "Ambulances" भी बुढ़ापे और मृत्यु के बारे में हैं, पर वे पहले दूसरे लोगों को देखती हैं।
+
+N: 63
+T: Bunyan, The Pilgrim's Progress
+Q: Bunyan की *The Pilgrim's Progress* में Christian के सामने पहली बाधा कौन-सी आती है?
+EXP: City of Destruction छोड़ने के थोड़ी ही देर बाद Christian और Pliable, Slough में गिर जाते हैं। Pliable लौट जाता है, और Help, Christian को बाहर खींचता है। विकल्प d सुनने में मिलता-जुलता है, पर वह गढ़ा हुआ नाम है। वह Giant Despair के पास का लगता है, जो बहुत बाद में Doubting Castle में आता है।
+
+N: 64
+T: T. S. Eliot, Four Quartets
+Q: Eliot की *Four Quartets* के चार भाग किस क्रम में प्रकाशित हुए?
+EXP: तारीख़ें 1936, 1940, 1941 और 1942 हैं। "Little Gidding" सबसे अंत में आई, इससे केवल विकल्प a और c बचते हैं। फिर बीच की दो कविताओं का क्रम तय करना है: "East Coker" पहले की है।
+
+N: 65
+T: Dickens, उपन्यास
+Q: Dickens के उपन्यासों के बारे में कौन-सा कथन सही नहीं है?
+a) वे शहरी जीवन के असंतोष को दिखाते हैं
+b) उनके plots बहुत कसे हुए हैं
+c) उन सब में मज़े और आशावाद का भाव है
+d) उनमें लोकप्रिय संस्कृति के तत्व आते हैं
+EXP: Dickens साप्ताहिक या मासिक क़िस्तों में लिखते थे, और उनके उपन्यास side plots, संयोगों और छोटे पात्रों की भीड़ के लिए जाने जाते हैं। यह कुछ हद तक राय की बात है, क्योंकि *Great Expectations* जैसे बाद के उपन्यास सावधानी से बुने गए हैं, पर बाक़ी तीन कथन ज़्यादा सुरक्षित हैं।
+
+N: 66
+T: Dictionaries, Cawdrey
+Q: 1604 में प्रकाशित कौन-सी रचना पहली ऐसी English dictionary थी जो केवल अंग्रेज़ी में थी?
+EXP: Cawdrey ने लगभग 2,500 कठिन शब्द सरल अंग्रेज़ी में समझाए। Blount 1656 में आए, Bailey 1721 में और Johnson 1755 में, इसलिए केवल तारीख़ से ही उत्तर तय हो जाता है।
+
+N: 67
+T: More, Utopia
+Q: कौन-से दो कथन बताते हैं कि Thomas More की *Utopia* किस ढंग से कही गई है?
+I. Raphael Hythloday का first-person narration
+II. Thomas More नाम के narrator का third-person narration
+III. Thomas More नाम के narrator का first-person narration
+IV. Raphael Hythloday का third-person narration
+EXP: More नाम का एक पात्र first person में बताता है कि Antwerp में उसकी भेंट Hythloday से कैसे हुई, और इसी frame के भीतर Hythloday अपनी आवाज़ में द्वीप का वर्णन करता है। दोनों बोलने वाले "I" कहते हैं, इसलिए II और IV हट जाते हैं।
+
+N: 68
+T: Mann, The Magic Mountain
+Q: Thomas Mann की किस रचना में यह पंक्ति है कि समय की तरह space भी हमें भुला देता है?
+EXP: यह विचार पहले अध्याय में आता है, जब Hans Castorp की रेलगाड़ी उसे ऊपर Davos के sanatorium की ओर ले जा रही होती है। समय और उसका हमारा अनुभव इस उपन्यास (1924) का बड़ा theme है, और यही संकेत है।
+
+N: 69
+T: Ted Hughes, जानवरों पर कविताएँ
+Q: हर वाक्यांश का Ted Hughes की उस कविता से मिलान कीजिए जिससे वह लिया गया है।
+[table]
+EXP: "Hawk Roosting" में स्वयं hawk बोलता है, इससे II-D तय होता है। "Relic" समुद्र-तट पर मिली जबड़े की हड्डी के बारे में है, इससे IV-C तय होता है। चिड़ियाघर के पिंजरे वाला साँप "The Jaguar" का है। विकल्प a में A दो बार आया है, प्रश्नपत्र में ऐसा ही छपा था।
+
+N: 70
+T: Conrad, अकेलेपन का passage
+Q: प्रश्नपत्र में Conrad का एक passage दिया गया है, जो हर मनुष्य की आत्मा को घेरे रहने वाले अकेलेपन के बारे में है, और पूछा गया है कि वह किस उपन्यास से है।
+EXP: स्रोत पृष्ठ इस प्रश्न के अंक नहीं गिनता, क्योंकि चारों में से कोई विकल्प सही नहीं है। यह passage Conrad के दूसरे उपन्यास *An Outcast of the Islands* (1896) से है और Aissa के बारे में है।
+
+N: 71
+T: Dryden, धार्मिक कविताएँ
+Q: इनमें से कौन-सी दो Dryden की दार्शनिक और धार्मिक कविताएँ हैं?
+I. *Absalom and Achitophel*
+II. *Religio Laici, or A Layman's Faith*
+III. *Annus Mirabilis*
+IV. *The Hind and the Panther*
+EXP: *Religio Laici* (1682) Church of England का पक्ष लेती है, और *The Hind and the Panther* (1687) Dryden के धर्म-परिवर्तन के बाद Catholic Church का। *Absalom and Achitophel* में Bible की कथा है, पर वह राजनीतिक satire है।
+
+N: 72
+T: Unseen poem, Stray Cats
+Q: कविता stray cats (आवारा बिल्लियों) का चित्र किन बिल्लियों से अंतर दिखाकर बनाती है?
+a) जंगली बिल्लियाँ
+b) अशुभ बिल्लियाँ
+c) पालतू बिल्लियाँ
+d) रहस्यमय बिल्लियाँ
+EXP: आवारा बिल्लियों की पहचान उन चीज़ों से बनती है जिन्हें उन्होंने ठुकरा दिया है, यानी घर के आराम। इसलिए इस अंतर का दूसरा, अनकहा पक्ष पालतू बिल्ली है। "Ominous" और "mysterious" बताते हैं कि लोग स्वयं आवारा बिल्लियों को किस रूप में देखते हैं।
+
+N: 73
+T: Unseen poem, Stray Cats
+Q: कविता में सजे हुए कमरे, सुबह की सैर, cake और छुरी-काँटे किसके प्रतीक हैं?
+a) साधारण जीवन
+b) "Domestic fictions" (घर की गढ़ी हुई कहानियाँ)
+c) "A giant shadow of doubt" (संदेह की विशाल छाया)
+d) शारीरिक सुख-सुविधाएँ
+EXP: इन चीज़ों के लिए कविता का अपना वाक्यांश "domestic fictions" है: घर का आराम एक कहानी है जो लोग अपने आप को सुनाते हैं। सीधे शब्दों में ये चीज़ें विकल्प d ही हैं, पर प्रश्न पूछता है कि कविता के तर्क में वे किसका प्रतीक हैं।

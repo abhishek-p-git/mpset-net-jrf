@@ -1,0 +1,342 @@
+N: 1
+T: Keats, Ode to a Nightingale
+Q: Keats की ode के आख़िरी stanza में कौन-सा शब्द घंटी की तरह बजता है और कवि को आदर्श दुनिया से वापस उसके अपने आप में बुला लेता है?
+EXP: यह stanza इस तरह खुलता है: "Forlorn! the very word is like a bell / To toll me back from thee to my sole self!" इससे ठीक पहले वाला stanza इसी शब्द पर ख़त्म हुआ था ("faery lands forlorn")। "Fancy" थोड़ा बाद में आता है, उस छलने वाले elf के रूप में जो उतनी अच्छी तरह धोखा नहीं दे पाता।
+
+N: 2
+T: Herbert, pattern poems
+Q: "The Altar" और "Easter Wings" इस बात के अच्छे उदाहरण हैं कि कवि किसी ख़ास युक्ति का प्रयोग कैसे करता है। कवि और युक्ति का नाम बताइए।
+EXP: दोनों कविताएँ Herbert की *The Temple* (1633) से हैं। ये pattern poems हैं: पंक्तियाँ पन्ने पर इस तरह सजाई गई हैं कि एक कविता वेदी जैसी दिखती है और दूसरी पंखों के जोड़े जैसी। Hopkins sprung rhythm का प्रयोग ज़रूर करते हैं, पर ये कविताएँ उनकी नहीं हैं।
+
+N: 3
+T: Arnold, The Scholar Gipsy
+Q: एक कवि ऐसे पात्र से, जो साधारण जीवन को पीछे छोड़ चुका है, कहता है कि उसने "not felt the lapse of hours", यानी समय का बीतना महसूस नहीं किया। यह बात किससे कही जा रही है?
+EXP: ये शब्द Arnold की "The Scholar-Gipsy" (1853) से हैं। Oxford का जो छात्र gipsies के साथ चला गया, वह कभी बूढ़ा नहीं होता क्योंकि उसका लक्ष्य एक ही है, जबकि आधुनिक लोग बँटे हुए जीवन से थक चुके हैं। Nightingale वाला विकल्प इसलिए लुभाता है कि Keats भी अपने पक्षी को अमर कहते हैं, पर समय के बीतने वाली पंक्ति Arnold की है।
+
+N: 4
+T: Huxley, Point Counter Point
+Q: Aldous Huxley ने *Point Counter Point* का पात्र Mark Rampion किस लेखक को सामने रखकर गढ़ा था?
+EXP: Rampion सिखाता है कि शरीर और मन दोनों को साथ लेकर पूरा जीवन जिया जाए। यही Lawrence का अपना संदेश था, और Huxley Lawrence के मित्र थे। यह उपन्यास (1928) एक *roman à clef* है, यानी ऐसी कहानी जिसके पात्रों के पीछे असली लोग होते हैं: Philip Quarles कुछ हद तक ख़ुद Huxley हैं।
+
+N: 5
+T: Chaucer, The Wife of Bath
+Q: Prologue में Chaucer ने Wife of Bath को कैसा दिखाया है?
+I. अनगढ़ और फूहड़
+II. मुँहफट और अपनी कामुकता की डींग हाँकने वाली
+III. पुरुषों के अत्याचार की साक्षी
+IV. ज़िंदादिली से छलकती हुई
+इनमें से कौन-से सही हैं?
+a) I, II और III सही हैं
+b) I, II और IV सही हैं
+c) I, III और IV सही हैं
+d) II, III और IV सही हैं
+EXP: यह चित्र हमें ऊँची आवाज़ वाली, जोशीली औरत दिखाता है, जो पाँच पति देख चुकी है और जिसे प्रेम की बातें करना पसंद है। इसलिए I, II और IV ठीक बैठते हैं। उत्तर कुंजी III को आधुनिक पाठ मानती है, ऐसी बात नहीं जो चित्र ख़ुद कहता हो। जाँच: III का बचाव उसके अपने Prologue से किया जा सकता है, जहाँ उसका पाँचवाँ पति Jankyn उसे दुष्ट पत्नियों की एक किताब पढ़कर सुनाता है और उसे मारता है।
+
+N: 6
+T: White, The Solid Mandala
+Q: कौन-सा उपन्यास जुड़वाँ भाइयों Waldo और Arthur के बारे में है, जिनमें Waldo तर्क और बुद्धि वाला आदमी है और Arthur भोला और मंदबुद्धि?
+EXP: Patrick White के *The Solid Mandala* (1966) के केंद्र में Brown जुड़वाँ भाई हैं; mandalas Arthur के सँभालकर रखे हुए काँच के कंचे हैं। चारों विकल्प White के ही उपन्यास हैं, इसलिए कथानक पता होने चाहिए: *Voss* एक खोजी यात्री के बारे में है और *The Vivisector* एक चित्रकार के बारे में।
+
+N: 7
+T: Scriblerus Club
+Q: Scriblerus Club का सदस्य कौन नहीं था?
+EXP: यह club लगभग 1714 में झूठी विद्वत्ता का मज़ाक़ उड़ाने के लिए बना था। इसके मुख्य सदस्य Swift, Pope, Gay, Arbuthnot और Parnell थे। Addison Whig थे और Button's Coffee House में उनकी अपनी अलग मंडली थी; बाद में Pope ने Atticus के नाम से उन पर चोट की।
+
+N: 8
+T: Joyce, epiphany
+Q: एक आधुनिक लेखक धर्मशास्त्र (theology) का एक शब्द साहित्यिक आलोचना में लाया। किस जोड़े में वह शब्द और वह लेखक हैं?
+EXP: Epiphany वह ईसाई पर्व है जो Magi के सामने Christ के प्रकट होने की याद में मनाया जाता है। *Stephen Hero* में Joyce ने इस शब्द का प्रयोग उस अचानक आए क्षण के लिए किया जिसमें किसी चीज़ का सत्य चमक उठता है। ambiguity को मशहूर Empson ने ही किया, पर वह शब्द धर्मशास्त्र से नहीं आया।
+
+N: 9
+T: Milton, Paradise Lost Book I
+Q: *Paradise Lost*, Book I की इन पंक्तियों में ख़ाली जगह पर कौन-सा शब्द आएगा?
+"_____ the Almighty Power
+Hurled headlong flaming from th' ethereal sky"
+EXP: "Him" क्रिया "hurled" का object है, और Milton ज़ोर देने के लिए उसे सबसे पहले रखते हैं, जैसा Latin में हो सकता है। "He" ग़लत है क्योंकि वाक्य का subject "the Almighty Power" है। object को पहले रखने का यह क्रम Milton की Latinate शैली की ख़ास पहचान है।
+
+N: 10
+T: Gilbert और Gubar, The Madwoman in the Attic
+Q: इनमें से किस कृति में कोई पागल स्त्री पात्र नहीं है?
+EXP: यहाँ शीर्षक ही जाल है। *The Madwoman in the Attic* (1979) उन्नीसवीं सदी की लेखिकाओं पर Sandra Gilbert और Susan Gubar का आलोचनात्मक अध्ययन है, इसलिए उसमें पात्र हैं ही नहीं। उसका शीर्षक Bertha Mason से आया है, जो *Jane Eyre* में आती है और Antoinette के रूप में *Wide Sargasso Sea* में भी।
+
+N: 11
+T: Romantic quest poems
+Q: इनमें से कौन-सी कविता quest narrative (किसी खोज पर निकलने की कथा) नहीं है?
+EXP: *Christabel* एक अधूरी Gothic कथा है जो एक महल के आसपास चलती है और जिसमें नायिका रहस्यमयी Geraldine को घर ले आती है। बाक़ी कविताएँ नायक को किसी खोज पर भेजती हैं: *Alastor* का कवि अपने सपने की युवती को खोजता है, Endymion चंद्रमा की देवी को, और Manfred विस्मृति को।
+
+N: 12
+T: Ellison, Invisible Man
+Q: किस उपन्यास में अफ़्रीकी-अमेरिकी युवा छात्रों को बिजली के करंट वाले क़ालीन पर पड़े सोने के सिक्कों के लिए छीना-झपटी करने पर मजबूर किया जाता है?
+EXP: यह *Invisible Man* (1952) के पहले अध्याय का "Battle Royal" है। कथावाचक को शहर के गोरे लोगों के सामने अपना भाषण देने से पहले आँखों पर पट्टी बाँधकर लड़ना पड़ता है और सिक्कों पर झपटना पड़ता है। बाद में पता चलता है कि सिक्के पीतल के हैं, जिनका कोई मोल नहीं।
+
+N: 13
+T: Hopkins, The Windhover
+Q: G. M. Hopkins ने "The Windhover" किसे और किन शब्दों में समर्पित की है?
+a) "To Christ, our Lord"
+b) "To Christ our lord"
+c) किसी को नहीं
+d) "To Christ, the Lord"
+EXP: शीर्षक के नीचे की पंक्ति है "To Christ our Lord"। विकल्प a और b में फ़र्क़ सिर्फ़ एक comma और एक बड़े अक्षर का है, और UGC की अंतिम उत्तर कुंजी दोनों को मानती है। यह समर्पण इसलिए मायने रखता है कि बाज़ की उड़ान Christ की छवि बन जाती है, "my chevalier"।
+
+N: 14
+T: पशु-पक्षियों पर कविताएँ
+Q: कवियों का उनकी कविताओं से मिलान कीजिए।
+[table]
+EXP: सबसे पक्के जोड़े से शुरू कीजिए: "Snake" Lawrence की है, और iv-2 सिर्फ़ विकल्प c में है। चौथी चीज़ Auden की "Funeral Blues" की एक पंक्ति है, शीर्षक नहीं। "The Otter" आपको Hughes की तरफ़ खींचती है, जिन्होंने "An Otter" लिखी थी, पर यह वाली Heaney की है, *Field Work* से।
+
+N: 15
+T: Dryden, Absalom and Achitophel
+Q: किसकी कंजूसी कहावत बन गई थी?
+"His cooks, with long disuse, their trade forgot;
+Cool was his kitchen, though his brains were hot."
+EXP: Dryden की *Absalom and Achitophel* (1681) में Shimei असल में Slingsby Bethel है, London का एक Whig sheriff, जो मेहमाननवाज़ी पर कुछ भी ख़र्च न करने के लिए जाना जाता था। बाक़ी भी याद रखिए: Corah यानी Titus Oates, Zimri यानी Buckingham और Achitophel यानी Shaftesbury।
+
+N: 16
+T: Henry James, The Art of Fiction
+Q: एक आलोचक कहते हैं कि कथा-साहित्य में विचार और रूप (form) सुई और धागे जैसे हैं: कोई दर्ज़ी यह सलाह नहीं देता कि एक को दूसरे के बिना काम में लिया जाए। यह बात कहाँ से है?
+EXP: James ने "The Art of Fiction" (1884) Walter Besant के एक व्याख्यान के जवाब में लिखा था। उनका तर्क है कि कहानी और उसके निरूपण को अलग नहीं किया जा सकता। Coleridge भी organic form की बात करते हैं, पर वे कविता के बारे में लिखते हैं, और यह अंश उपन्यास के बारे में है।
+
+N: 17
+T: अंग्रेज़ी भाषा के इतिहास की तिथियाँ
+Q: किस समूह में पाँचों घटनाओं के साथ सही तिथियाँ दी गई हैं?
+EXP: दो पक्की तिथियों से काम लीजिए: 1066 से c और d हट जाते हैं, और Caxton पंद्रहवीं सदी के हैं, इससे a हट जाता है। ठीक-ठीक कहें तो Caxton ने Westminster में अपना press 1476 में लगाया था, इसलिए 1475 बस क़रीब की तिथि है।
+
+N: 18
+T: Joyce, Ulysses
+Q: James Joyce के *Ulysses* में Leopold Bloom कौन है?
+a) Great War का एक पूर्व सैनिक
+b) Dublin के एक bar का मालिक
+c) एक यहूदी विज्ञापन एजेंट
+d) एक Irish राष्ट्रवादी
+EXP: Bloom Dublin के एक अख़बार के लिए विज्ञापन की जगह बेचता है, और उसके पिता Hungary से आए यहूदी थे। राष्ट्रवादी तो Citizen है, जो Cyclops वाले प्रसंग में Bloom से झगड़ता है। विकल्प a तिथि के कारण कट जाता है, क्योंकि उपन्यास 16 जून 1904 के दिन का है।
+
+N: 19
+T: Mandel, late capitalism
+Q: "late capitalism" शब्द को सबसे पहले किसने लोकप्रिय बनाया?
+EXP: Marxist अर्थशास्त्री Ernst Mandel ने *Late Capitalism* लिखी (1972, अंग्रेज़ी में 1975)। Fredric Jameson ने *Postmodernism, or, The Cultural Logic of Late Capitalism* में उन्हीं की बात को आगे बढ़ाया। सूची में Jameson नहीं हैं, इसलिए उसे खोजिए जिससे उन्होंने यह विचार लिया।
+
+N: 20
+T: African American उपन्यास, क्रम
+Q: इन उपन्यासों को प्रकाशन के क्रम में रखिए।
+EXP: Hurston का *Their Eyes Were Watching God* 1937 का है, Wright का *Native Son* 1940 का, Ellison का *Invisible Man* 1952 का और Baldwin का *Another Country* 1962 का। Hurston को सबसे पहले और Baldwin को सबसे आख़िर में रखते ही एक ही विकल्प बचता है।
+
+N: 21
+T: Metaphor
+Q: एक वाक्य समझाता है कि metaphor अक्सर दूसरे figures of speech, जैसे metonymy, के लिए umbrella term की तरह इस्तेमाल होता है, जबकि अपने सीमित अर्थ (narrower usage) में उसे उनसे तकनीकी तौर पर अलग किया जा सकता है। उस वाक्य का कौन-सा पद ख़ुद एक metaphor है?
+EXP: "Umbrella term" साफ़ उदाहरण है: एक शब्द दूसरों को वैसे ही ढकता है जैसे छाता लोगों को। UGC की अंतिम उत्तर कुंजी "figures of speech" को भी मानती है, क्योंकि "figure" का मतलब आकृति है, इसलिए यह बोलने के ढंग के लिए एक घिस चुका metaphor है।
+
+N: 22
+T: T. S. Eliot, The Waste Land
+Q: Spenser की टेक "Sweet Thames, run softly, till I end my song" बाद के एक कवि के यहाँ व्यंग्य (irony) के स्वर में लौटती है। किस कविता में?
+EXP: Eliot ने Spenser की "Prothalamion" (1596) की यह पंक्ति "The Fire Sermon" में ली है, जहाँ विवाह-गीत वाली Thames को आधुनिक नदी और उसके कचरे के सामने रखा गया है। Moore के शीर्षक में Spenser का नाम है, यही जाल है; पर उनकी कविता Ireland के बारे में है।
+
+N: 23
+T: Pinter, The Caretaker
+Q: Pinter के *The Caretaker* में वह बेघर घुमक्कड़ (tramp) एक बदले हुए नाम से रहता है। वह नाम क्या है?
+EXP: वह कहता है कि उसका असली नाम Mac Davies है और वह Bernard Jenkins नाम से काम चलाता रहा है। वह बार-बार कहता है कि उसे Sidcup जाकर वे काग़ज़ लाने हैं जो साबित करेंगे कि वह कौन है। इसलिए पहचान की अनिश्चितता इस नाटक (1960) का एक विषय है।
+
+N: 24
+T: शुरुआती अंग्रेज़ी नाटक और classical आदर्श
+Q: कुछ शुरुआती अंग्रेज़ी नाटक Greek या Latin आदर्शों पर चले। इस सूची में कौन-सा नाटक बाक़ियों से अलग है?
+EXP: Marlowe का *Tamburlaine* (लगभग 1587) अपनी दूर-दूर तक फैली घटनाओं और blank verse के साथ classical नियमों से अलग हो गया। *Gorboduc* Seneca के रास्ते पर चलता है, *Ralph Roister Doister* Plautus और Terence के, और *Gammer Gurton's Needle* गाँव के जीवन को Latin comedy के पाँच अंकों में रखता है।
+
+N: 25
+T: Congreve, The Way of the World
+Q: Congreve के *The Way of the World* का Act I, Scene 1 कहाँ घटता है?
+a) एक chocolate-house में
+b) एक pub में
+c) एक carrefour (चौराहे) पर
+d) Sir Willfull की हवेली की बैठक में
+EXP: यह नाटक (1700) एक chocolate-house में खुलता है, जहाँ Mirabell और Fainall ताश खेलकर उठ रहे हैं। ऐसी जगहें रईस सज्जनों के मिलने-जुलने का चलन वाला ठिकाना थीं। Act II St James's Park में चला जाता है और आख़िरी तीन acts Lady Wishfort के घर में।
+
+N: 26
+T: Malapropism और spoonerism
+Q: "a well-oiled bicycle" की जगह "a well-boiled icicle" कहना spoonerism है। "continental food" की जगह "congenital food" कहना क्या है?
+EXP: Malapropism में सही शब्द की जगह उससे मिलती-जुलती ध्वनि वाला ग़लत शब्द आ जाता है; यह नाम Sheridan के *The Rivals* (1775) की Mrs Malaprop से आया है। Spoonerism में दो शब्दों की शुरुआती ध्वनियाँ आपस में बदल जाती हैं। Pleonasm का मतलब है ज़रूरत से ज़्यादा शब्द, और neologism का मतलब है नया शब्द।
+
+N: 27
+T: वर्ष 1900
+Q: ये सारी बातें किस वर्ष में हुईं?
+1. Crete में Arthur Evans की खुदाई से ऐसी संस्कृति सामने आई जो Attic Greece या प्राचीन Rome से भी पुरानी थी।
+2. Sir Arthur Quiller-Couch ने *The Oxford Book of English Verse* प्रकाशित की।
+3. Pablo Picasso Barcelona से आई ट्रेन से Paris के Gare d'Orsay पर उतरे।
+4. Max Planck ने Quantum Theory की घोषणा की।
+5. Hugo de Vries ने उस चीज़ को पहचाना जिसे बाद में genes कहा गया।
+6. Sigmund Freud ने *The Interpretation of Dreams* प्रकाशित की।
+7. Coca-Cola Britain पहुँची।
+EXP: एक पक्की तिथि काफ़ी है: Planck की quantum theory और Quiller-Couch का संकलन, दोनों 1900 के हैं। जाल 1899 है, क्योंकि Freud की किताब असल में नवंबर 1899 में आ गई थी, पर प्रकाशक ने शीर्षक पृष्ठ पर 1900 छापा।
+
+N: 28
+T: Kipling, The Man Who Would Be King
+Q: किस कृति की शुरुआत इस epigraph से होती है: "Brother to a Prince and fellow to a beggar if he be found worthy"?
+EXP: यह पंक्ति Freemasons के भाईचारे की गूँज है। Kipling की कहानी (1888) में यह बात मायने रखती है, क्योंकि उसमें दो दुस्साहसी आदमी Kafiristan पर राज करने निकलते हैं। Forster का epigraph "Only connect" है, और "The Hollow Men" *Heart of Darkness* की एक पंक्ति से शुरू होती है।
+
+N: 29
+T: Chiasmus
+Q: Robert Graves की "In Broken Images" के अंत में वक्ता और उसके विरोधी को दो clauses में आमने-सामने रखा गया है। दोनों में वही दो संज्ञाएँ, "confusion" और "understanding", उल्टे क्रम में आती हैं। इस figure को क्या कहते हैं?
+EXP: Chiasmus में शब्द या संरचनाएँ उलटे क्रम में दोहराई जाती हैं, पहले A-B फिर B-A। Inversion सिर्फ़ एक clause के भीतर शब्दों का सामान्य क्रम बदलता है। Zeugma में एक ही क्रिया दो अलग तरह की चीज़ों पर लागू होती है, जैसे Pope की पंक्ति "stain her honour, or her new brocade" में।
+
+N: 30
+T: Pathetic fallacy
+Q: "leaves dancing" पद किसका उदाहरण है?
+EXP: Ruskin ने *Modern Painters*, खंड III (1856) में "pathetic fallacy" शब्द गढ़ा। इसका मतलब है प्रकृति को मनुष्य की भावनाएँ या क्रियाएँ दे देना। उनके अपने उदाहरणों में से एक Coleridge की *Christabel* का वह लाल पत्ता है जो नाचता है। Conceit दूर की कौड़ी जैसी तुलना है जिसे विस्तार से निभाया जाता है।
+
+N: 31
+T: Fitzgerald, The Great Gatsby
+Q: F. Scott Fitzgerald के *The Great Gatsby* के आख़िरी अध्यायों में Nick "careless people" की बात करता है। उसका मतलब किनसे है?
+a) Tom और Daisy
+b) Wilson दंपति
+c) Gatsby और उसके दोस्त
+d) East Egg के लोग
+EXP: Nick कहता है कि Tom और Daisy चीज़ों को तोड़-फोड़ देते हैं, फिर अपने पैसे की ओट में लौट जाते हैं और सफ़ाई दूसरों पर छोड़ देते हैं। Myrtle, Gatsby और George Wilson तीनों की मौत उन्हीं के कारण होती है। विकल्प d ज़रूरत से ज़्यादा फैला हुआ है, क्योंकि Nick इस दंपति का नाम लेता है।
+
+N: 32
+T: Wordsworth, Preface to Lyrical Ballads
+Q: Wordsworth का कथन पूरा कीजिए: उन्होंने साधारण जीवन से घटनाएँ और परिस्थितियाँ चुनीं और उन्हें इस तरह सुनाने या वर्णन करने की कोशिश की, "throughout, as far as was possible, _____"।
+a) in a selection of language really used by men (लोगों की सचमुच बोली जाने वाली भाषा से चुनी हुई भाषा में)
+b) in a relation to language really used by men (लोगों की सचमुच बोली जाने वाली भाषा से संबंध में)
+c) in a selection of language really used by common man (आम आदमी की सचमुच बोली जाने वाली भाषा से चुनी हुई भाषा में)
+d) in deference to language actually used by men (लोगों की असल में बोली जाने वाली भाषा के सम्मान में)
+EXP: याद रखने वाला शब्द "selection" है: कवि असली बोलचाल लेता है, पर उसे शुद्ध करता है। Coleridge ने *Biographia Literaria* के अध्याय 17 में इस दावे पर हमला किया। विकल्प c "men" को "common man" कर देता है, जो Wordsworth ने नहीं लिखा।
+
+N: 33
+T: आधुनिक उपन्यासों के अंत
+Q: उपन्यासों का उनके अंत से मिलान कीजिए।
+| I. *Lord Jim* | 1. Lily Briscoe अपना चित्र पूरा करती है और कहती है कि उसे अपनी vision मिल गई |
+| II. *To the Lighthouse* | 2. "Old father, old artificer, stand me now and ever in good stead" |
+| III. *A Passage to India* | 3. Stein उदास होकर अपनी तितलियों की ओर हाथ हिलाता है और कहता है कि वह जाने की तैयारी कर रहा है |
+| IV. *A Portrait of the Artist as a Young Man* | 4. आकाश कहता है "No, not there" |
+EXP: नाम ही उत्तर बता देते हैं। Lily Briscoe *To the Lighthouse* में चित्र बनाती है, इसलिए II-1, और इतने से ही सिर्फ़ विकल्प c बचता है। "artificer" Daedalus है, जिससे Stephen Dedalus का उपनाम आया, और Stein Conrad के उपन्यास में तितलियाँ जमा करने वाला आदमी है।
+
+N: 34
+T: Hopkins, sprung rhythm
+Q: sprung rhythm का कौन-सा वर्णन या कौन-से वर्णन ग़लत हैं?
+1. यह ऐसी लय है जिससे विचार हमारे मन में "spring" करते हैं, यानी उछलकर आते हैं।
+2. इसके feet बराबर लंबाई के होते हैं।
+3. एक foot में एक से चार syllables हो सकते हैं।
+4. इसका metre Anglo-Saxon कविता से आता है, जो accent पर टिकी होती है और alliteration से जुड़ी होती है।
+a) केवल 4
+b) 1 और 4
+c) केवल 3
+d) केवल 1
+EXP: "Sprung" का संबंध उन stresses से है जो एक-दूसरे के ठीक बग़ल में आ सकते हैं, विचारों के उछलने से नहीं; इसलिए 1 मज़ाक़ वाली परिभाषा है। Hopkins stresses गिनते थे, syllables नहीं: हर foot में एक stress और ज़्यादा से ज़्यादा तीन slack syllables होते हैं, और सभी feet बराबर समय लेते महसूस होते हैं।
+
+N: 35
+T: Lacan, unconscious
+Q: कौन कहता है कि unconscious केवल भाषा में ही अस्तित्व में आता है?
+EXP: Lacan का सबसे मशहूर वाक्य है कि unconscious की संरचना भाषा जैसी है। उन्होंने Freud को Saussure के सहारे दोबारा पढ़ा और condensation को metaphor तथा displacement को metonymy माना। इस क्षेत्र की खोज Freud ने की थी, पर वे unconscious को इच्छाओं का भंडार मानते थे, भाषा की उपज नहीं।
+
+N: 36
+T: Elizabethan Settlement
+Q: Elizabethan Settlement के बारे में कौन-से कथन सही हैं?
+I. इसने Church of England की सर्वोच्चता पक्की की।
+II. इसने ईसाइयों को Pope की सत्ता मानने की छूट दी।
+III. इसने कट्टर Protestants को Anglican church का हिस्सा बने रहने दिया।
+IV. इसने Roundheads नाम का समूह पैदा किया।
+a) I और III
+b) I और II
+c) II और III
+d) III और IV
+EXP: Acts of Supremacy and Uniformity (1559) ने रानी को एक व्यापक राष्ट्रीय church का प्रमुख बनाया, इसलिए Pope की आज्ञा मानने की गुंजाइश नहीं रही। Roundheads 1640 के दशक के Civil War में Parliament के समर्थक थे, यानी लगभग अस्सी साल बाद।
+
+N: 37
+T: Tennyson
+Q: Tennyson की इन कविताओं में से कौन-सी बुढ़ापे और मृत्यु के बारे में नहीं है?
+EXP: "The Beggar Maid" राजा Cophetua के बारे में एक छोटी कविता है, जो एक ग़रीब लड़की को देखते ही उससे प्रेम कर बैठता है। Ulysses अपने अंत के क़रीब पहुँचा बूढ़ा राजा है, Tithonus को बिना जवानी के अनंत आयु मिली है, और Lotos-eaters आराम और "dark death" के लिए तरसते हैं।
+
+N: 38
+T: Wordsworth, London, 1802
+Q: "Thy soul was like a Star, and dwelt apart." यह किसने लिखा, और किसके लिए?
+a) Auden ने Yeats के लिए
+b) Shelley ने Blake के लिए
+c) Wordsworth ने Milton के लिए
+d) Jonson ने Shakespeare के लिए
+EXP: यह पंक्ति Wordsworth के sonnet "London, 1802" की है, जो "Milton! thou shouldst be living at this hour" से शुरू होता है। Jonson भी First Folio वाली कविता में Shakespeare को तारा कहते हैं, "Star of poets", इसलिए विकल्प d जाल है।
+
+N: 39
+T: Johnson, Lives of the Poets
+Q: अंग्रेज़ी कवियों पर Samuel Johnson की भूमिकाएँ किस शीर्षक से इकट्ठी छपीं?
+EXP: यह काम पुस्तक-विक्रेताओं के निकाले कवियों के एक संस्करण की भूमिकाओं के रूप में शुरू हुआ था, इसीलिए पहले शीर्षक (1779-81) में "Prefaces" है। जल्दी ही यह *The Lives of the Poets* के नाम से जाना जाने लगा, और इसी जाने-पहचाने नाम के कारण a और d सही लगते हैं।
+
+N: 40
+T: Frye, generic plots
+Q: इनमें से कौन-सा Northrop Frye के चार generic plots में से एक नहीं है?
+EXP: *Anatomy of Criticism* (1957) में चार *mythoi* हैं: comedy (वसंत), romance (ग्रीष्म), tragedy (शरद) और irony या satire (शीत)। Lyric कविता का एक प्रकार है, कथानक का प्रकार नहीं।
+
+N: 41
+T: T. S. Eliot, The Waste Land
+Q: *The Waste Land* के खंडों को उसी क्रम में रखिए जिसमें वे आते हैं।
+1. The Fire Sermon
+2. Death by Water
+3. A Game of Chess
+4. What the Thunder Said
+5. The Burial of the Dead
+EXP: क्रम है Burial, Chess, Fire, Water, Thunder। याद रखने के लिए: हम दफ़नाते हैं, खेलते हैं, जलते हैं, डूबते हैं, और फिर बादल गरजता है। "Death by Water" बहुत छोटा चौथा खंड है।
+
+N: 42
+T: Pope, The Rape of the Lock
+Q: Sir Plume किस कृति का पात्र है?
+EXP: Sir Plume वह मूर्ख सज्जन है, "of amber snuff-box justly vain", जिसे Thalestris Baron से बालों की लट वापस माँगने भेजती है। वह Sir George Browne पर आधारित था। यह नाम मंच के किसी छैला जैसा सुनाई देता है, इसीलिए दोनों comedies लुभाती हैं।
+
+N: 43
+T: Shakespeare, Macbeth
+Q: Lady Macbeth कहती है "unsex me here" (*Macbeth*, I.v)। वह ऐसा करने के लिए किसे पुकारती है?
+a) ईश्वर को
+b) नरक की आत्माओं को
+c) स्वर्ग के देवदूतों को
+d) ख़ास तौर पर किसी को नहीं
+EXP: वह "Come, you spirits / That tend on mortal thoughts, unsex me here" से शुरू करती है और आगे रात को "the dunnest smoke of hell" में लिपटकर आने के लिए पुकारती है। वह स्त्री वाली दया खो देना चाहती है ताकि हत्या में साथ दे सके।
+
+N: 44
+T: Marvell, To His Coy Mistress
+Q: "Thou by the Indian Ganges' side
+Shouldst rubies find; I by the tide
+Of Humber would complain."
+ये पंक्तियाँ किसने लिखीं, और किस कविता में?
+EXP: Humber से उत्तर मिलता है: Marvell Hull में बड़े हुए, जो इसी नदी पर बसा है। ये पंक्तियाँ पहले हिस्से में आती हैं, जहाँ वक्ता प्रेम-निवेदन के लिए अनंत समय और स्थान की कल्पना करता है। Ganges सिर्फ़ इसलिए लुभाती है कि आप विकल्प c के भारतीय नाम की ओर चले जाएँ।
+
+N: 45
+T: Shelley, To a Skylark
+Q: "Teach me half the gladness
+That thy brain must know,
+Such harmonious madness
+From my lips would flow"
+ये पंक्तियाँ किसने लिखीं, और वे किससे या किस चीज़ से कही गई हैं?
+EXP: यह Shelley की "To a Skylark" (1820) का आख़िरी stanza है, और इसका अंत है "The world should listen then, as I am listening now"। Keats का पक्षी मृत्यु के उदास विचार लाता है, जबकि Shelley का पक्षी शुद्ध आनंद है।
+
+N: 46
+T: Victorian उपन्यास और उनके प्रतीक
+Q: हर उपन्यास का उस चीज़ से मिलान कीजिए जो उसमें शुरू से अंत तक प्रतीक बनकर चलती है।
+| I. *Dombey and Son* | 1. Fog (कोहरा) |
+| II. *The Return of the Native* | 2. Train (रेलगाड़ी) |
+| III. *Bleak House* | 3. Heath (झाड़ियों वाला उजाड़ मैदान) |
+| IV. *Tess* | 4. Mist (धुंध) |
+EXP: *Bleak House* Court of Chancery के चारों ओर छाए मशहूर कोहरे से खुलता है, इसलिए III-1, जो सिर्फ़ विकल्प a में है। *Dombey and Son* में रेल Carker की जान लेती है, और Hardy के *The Return of the Native* में Egdon Heath लगभग एक पात्र ही है।
+
+N: 47
+T: Winterson, Written on the Body
+Q: किस postmodernist उपन्यास में मुख्य पात्र का gender कभी नहीं बताया जाता?
+EXP: Jeanette Winterson के *Written on the Body* (1992) का बेनाम कथावाचक Louise नाम की एक विवाहित स्त्री से प्रेम करता है, और उपन्यास हमें कभी नहीं बताता कि कथावाचक पुरुष है या स्त्री। बाक़ी उपन्यास John Fowles, Peter Ackroyd और Ian McEwan के हैं।
+
+N: 48
+T: Greene, उपन्यासों के अंत
+Q: Graham Greene का कौन-सा उपन्यास मुख्य पात्र की किसी-न-किसी रूप में आत्महत्या पर ख़त्म नहीं होता?
+EXP: *England Made Me* में Anthony Farrant को पानी में धकेलकर मार दिया जाता है। *The Heart of the Matter* में Scobie दवा की ज़्यादा मात्रा ले लेता है, और *Brighton Rock* में Pinkie चट्टान से नीचे जा गिरता है। जाँच: विकल्प d भी ठीक बैठता है, क्योंकि whisky priest को मृत्युदंड दिया जाता है; उत्तर कुंजी यह मानती है कि पकड़े जाने का पक्का पता होते हुए भी उसका लौटना एक तरह की आत्महत्या है।
+
+N: 49
+T: Tate, King Lear का बदला हुआ रूप
+Q: *King Lear* का सुखांत (happy ending वाला) रूप किसने लिखा?
+EXP: Tate के रूप (1681) में Lear को उसका सिंहासन वापस मिल जाता है और Cordelia Edgar से विवाह करती है; Fool को हटा दिया गया है। यह लगभग 150 साल तक मंच पर चलता रहा, और Dr Johnson को इसी का अंत ज़्यादा पसंद था। बाक़ी तीन नाम अठारहवीं सदी के अभिनेताओं के हैं।
+
+N: 50
+T: Austen, Pride and Prejudice
+Q: *Pride and Prejudice* का पहला वाक्य कहता है कि एक धनी अविवाहित पुरुष को "life" की ज़रूरत होनी ही चाहिए (पेपर में यही छपा है)। यह बात किसके दृष्टिकोण से कही गई है?
+I. आसपास के परिवार
+II. Mrs Bennet
+III. Mr Bennet
+IV. Austen के युग और समाज की स्त्रियाँ
+a) I, II और III
+b) I, II और IV
+c) II, III और IV
+d) I, III और IV
+EXP: UGC ने अंतिम उत्तर कुंजी में यह प्रश्न हटा दिया और सबको अंक दिए; पेपर में Austen का "wife" ग़लती से "life" छप गया था। पहले वाली कुंजी में b था। यह वाक्य पड़ोस की और Mrs Bennet की आवाज़ में बोलता है, जबकि Mr Bennet ऐसे विचारों पर बस हँसते हैं।

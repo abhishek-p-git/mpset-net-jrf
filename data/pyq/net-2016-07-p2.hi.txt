@@ -1,0 +1,315 @@
+N: 1
+T: Wordsworth, The Prelude
+Q: Wordsworth की *The Prelude* में ब्रिटेन का कौन-सा विश्वविद्यालय आता है?
+EXP: Wordsworth ने St John's College में पढ़ाई की थी, और इस कविता की Book III का नाम "Residence at Cambridge" है। Oxford लुभाने वाला विकल्प है, पर उसका संबंध Arnold की "The Scholar-Gipsy" और "Thyrsis" से है।
+
+N: 2
+T: Thomas Heywood, A Woman Killed with Kindness
+Q: *A Woman Killed with Kindness* किसने लिखा?
+EXP: Heywood का यह नाटक 1603 में खेला गया और अपने समय की सबसे जानी-मानी domestic tragedy है: Frankford अपनी बेवफ़ा पत्नी Anne को हिंसा से नहीं, दयालुता से सज़ा देता है। Middleton ने *Women Beware Women* लिखा, और शीर्षक के कारण दोनों में आसानी से भ्रम हो जाता है।
+
+N: 3
+T: Congreve, The Way of the World
+Q: Congreve के *The Way of the World* में यह कौन कहता है: "One's cruelty is one's power, and when one parts with one's cruelty, one parts with one's power"?
+EXP: Act II में Millamant, Mirabell को छेड़ते हुए यह कहती है। वह सुंदर स्त्री के इस अधिकार का पक्ष लेती है कि वह अपने प्रेमियों को सताए। बोलने वाली ऐसी स्त्री होनी चाहिए जिसके पीछे प्रेमी लगे हों। इससे दोनों पुरुष हट जाते हैं, और Mincing तो केवल उसकी नौकरानी है।
+
+N: 4
+T: T. S. Eliot, धर्म
+Q: T. S. Eliot को किस धर्म में आध्यात्मिक सहारा मिला?
+a) ईसाई धर्म
+b) हिंदू धर्म
+c) बौद्ध धर्म
+d) यहूदी धर्म
+EXP: Eliot ने 1927 में Church of England में baptism लिया, और *Ash-Wednesday* तथा *Four Quartets* इसी आस्था से निकली हैं। उन्होंने हिंदू और बौद्ध ग्रंथ पढ़े और *The Waste Land* में उनका उपयोग किया, पर इन दोनों में से कोई धर्म अपनाया नहीं।
+
+N: 5
+T: Swift, Gulliver's Travels
+Q: Brobdingnag में Gulliver को क्या नाम दिया जाता है?
+EXP: किसान की बेटी उसे Grildrig कहती है, और Gulliver बताता है कि इस शब्द का अर्थ बहुत छोटा आदमी है। Glumdalclitch वह नाम है जो Gulliver उस लड़की को, अपनी "little nurse" को, देता है। splacknuck उस देश का एक छोटा जानवर है जिससे उसकी तुलना की जाती है।
+
+N: 6
+T: Durrell, जीवन
+Q: इनमें से किस लेखक का जन्म भारत में हुआ था?
+EXP: Durrell का जन्म 1912 में जालंधर में हुआ और बचपन में ही उन्हें पढ़ने के लिए इंग्लैंड भेज दिया गया। Scott और Forster ने भारत पर प्रसिद्ध उपन्यास लिखे, पर उनका जन्म लंदन में हुआ था। Naipaul का जन्म Trinidad में हुआ।
+
+N: 7
+T: Spenser, The Faerie Queene
+Q: *The Faerie Queene*, Book I, Canto 12 में Spenser अपनी कथा को बाँधने और पाठकों से उसका संबंध दिखाने के लिए किस metaphor का उपयोग करते हैं?
+a) रेगिस्तान पार करता भटकी आत्माओं का कारवाँ
+b) एक stagecoach, जो रास्ते में अलग-अलग यात्रियों को बिठाती चलती है
+c) ख़ुशमिज़ाज नाविकों से भरा जहाज़
+d) बिना सवार का घोड़ा, जो अपनी ही दिशा में चलता है
+EXP: Canto के आरंभ में कविता बंदरगाह के पास पहुँचता एक जहाज़ है, और अंत में "Now strike your sailes ye jolly Mariners" आता है। यानी अगली यात्रा से पहले कवि और पाठक साथ में विश्राम करते हैं। stagecoach को तुरंत हटाया जा सकता है, क्योंकि Spenser के समय इंग्लैंड में वह थी ही नहीं।
+
+N: 8
+T: Russian Formalism
+Q: इनमें से किसका संबंध Russian Formalism से नहीं है?
+EXP: Poulet बेल्जियम के आलोचक थे और Geneva School से जुड़े थे, जो साहित्य पढ़ने को लेखक की चेतना से मिलना मानता था। Jakobson ने Moscow Linguistic Circle में काम किया, और Shklovsky तथा Eichenbaum ने Petrograd के OPOJAZ समूह में।
+
+N: 9
+T: Dickens, David Copperfield
+Q: Dickens का कौन-सा पात्र हमेशा यह आशा रखता है कि "something will turn up"?
+EXP: *David Copperfield* के Mr Micawber क़र्ज़ और जेल के बीच भी यह आशा बनाए रखते हैं। Dickens ने उन्हें कुछ हद तक अपने पिता के आधार पर गढ़ा। Barkis और Uriah Heep भी इसी उपन्यास में हैं, पर उनकी पहचान के शब्द "Barkis is willin'" और "umble" हैं।
+
+N: 10
+T: Melville, Moby-Dick
+Q: Melville के *Moby-Dick* में कौन-सा जहाज़ Ishmael को बचाता है?
+EXP: *Rachel* अपने कप्तान के खोए हुए बेटे को ढूँढ रहा होता है, तभी उसे Queequeg के ताबूत पर तैरता Ishmael मिलता है। *Pequod* तो Ahab का अपना जहाज़ है, जिसे whale ने अभी-अभी डुबोया है।
+
+N: 11
+T: Austen, Northanger Abbey
+Q: *Northanger Abbey* ______ romance की parody है।
+EXP: Catherine Morland ने Ann Radcliffe को बहुत ज़्यादा पढ़ लिया है और वह Abbey में रहस्यों और अपराधों की उम्मीद करती है, जबकि वहाँ उसे केवल कपड़ों की धुलाई की सूची मिलती है। "Popular" ऐसे उपन्यासों के लिए आम तौर पर सही है, पर यहाँ मज़ाक Gothic प्रकार का उड़ाया गया है।
+
+N: 12
+T: Carlyle, प्रभाव
+Q: इनमें से किन दो लेखकों पर Thomas Carlyle का गहरा प्रभाव था?
+I. Charles Dickens
+II. Elizabeth Gaskell
+III. Emily Bronte
+IV. Oscar Wilde
+EXP: Dickens ने *Hard Times* Carlyle को समर्पित किया और *A Tale of Two Cities* के लिए *The French Revolution* का सहारा लिया। Gaskell ने *Mary Barton* का epigraph उन्हीं से लिया। दोनों ने "condition of England" पर लिखा। यह प्रश्न Carlyle ने ही उठाया था, इसलिए इस जोड़ी का यह अच्छा संकेत है।
+
+N: 13
+T: Aestheticism
+Q: "art for art's sake" का दूसरा नाम इनमें से कौन-सा है?
+EXP: Aestheticism, यानी Pater और Wilde का आंदोलन, मानता है कि कला को किसी नैतिक या व्यावहारिक उद्देश्य की ज़रूरत नहीं। Didacticism इसका उलटा मत है, जिसके अनुसार कला को शिक्षा देनी चाहिए।
+
+N: 14
+T: Figures of speech, paradox
+Q: "none so credulous as infidels" (नास्तिकों जैसा जल्दी विश्वास कर लेने वाला कोई नहीं), यह कथन किस figure of speech का उदाहरण है?
+EXP: यह कथन अपना ही विरोध करता लगता है, क्योंकि जो विश्वास नहीं करते उन्हें तो सबसे अंत में आसानी से विश्वास करना चाहिए। फिर भी दोबारा सोचने पर इसका अर्थ बनता है। oxymoron में टकराव पास-पास के दो शब्दों में होता है, जैसे "living death", इसलिए वह पूरे कथन पर ठीक नहीं बैठता।
+
+N: 15
+T: Conrad, Heart of Darkness
+Q: *Heart of Darkness* का narrator कौन है?
+a) Marlow
+b) The Director of Companies
+c) Kurtz
+d) एक narrator, जिसका नाम नहीं दिया गया
+EXP: *Nellie* नाव पर बैठा एक श्रोता, जिसका नाम नहीं बताया गया, पुस्तक को शुरू और समाप्त करता है और Marlow की कही बातें सुनाता है। इसलिए वही बाहरी या frame narrator है। जाँच: लगभग पूरी कहानी Marlow सुनाता है, इसलिए विकल्प a के पक्ष में भी तर्क दिया जा सकता है, और स्रोत पृष्ठ दोनों को मानता है।
+
+N: 16
+T: Goldsmith, She Stoops to Conquer
+Q: *The Mistakes of a Night* किस नाटक का उपशीर्षक है?
+EXP: Goldsmith की इस comedy (1773) की सारी ग़लतियाँ एक ही रात में होती हैं, जब Marlow, Mr Hardcastle के घर को सराय समझ बैठता है। *The Good-Natur'd Man* भी Goldsmith का है, पर वह उनका पहले का, 1768 का नाटक है।
+
+N: 17
+T: Patrick White, पहला उपन्यास
+Q: Patrick White का पहला उपन्यास कौन-सा था?
+EXP: *Happy Valley* 1939 में आया, उसके बाद *The Living and the Dead* (1941), *The Aunt's Story* (1948) और *The Tree of Man* (1955)। White ने बाद में अपने पहले उपन्यास को दोबारा छपने नहीं दिया, इसलिए वह कम जाना जाता है।
+
+N: 18
+T: Shakespeare, King Lear
+Q: *King Lear* में Kent भेस क्यों बदलता है?
+a) Lear की सेवा करते रहने के लिए, जबकि Lear ने उसे देश से निकाल दिया है
+b) Edmund की जासूसी करने के लिए
+c) Goneril और Regan को भड़काने के लिए
+d) देश से निकाले जाने का Lear से बदला लेने के लिए
+EXP: Cordelia का पक्ष लेने पर Kent को निकाल दिया जाता है, और वह राजा की देखभाल के लिए Caius नाम के साफ़-साफ़ बोलने वाले नौकर के रूप में लौटता है। Goneril के steward Oswald से उसका झगड़ा होता है, पर वह उसकी वफ़ादारी का परिणाम है, भेस बदलने का कारण नहीं।
+
+N: 19
+T: Metre, feminine rhyme
+Q: feminine rhyme क्या है?
+a) दो syllables की rhyme, जिसमें अंतिम syllable unstressed हो
+b) दो syllables की rhyme
+c) तीन syllables की rhyme
+d) ऐसी कविता जिसमें हर तीसरा syllable rhyme करे
+EXP: feminine rhyme में stressed syllable के बाद unstressed syllable आता है, जैसे "pleasure" और "treasure" में। विकल्प b ग़लत नहीं है, पर उसमें stress का क्रम छूट गया है, और इस term की परिभाषा उसी से बनती है।
+
+N: 20
+T: Fry, verse plays
+Q: इनमें से कौन-से दो नाटक Christopher Fry के हैं?
+I. *French Without Tears*
+II. *The Lady's Not for Burning*
+III. *Venus Observed*
+IV. *The Deep Blue Sea*
+EXP: दोनों 1950 के आसपास के वर्षों की Fry की verse comedies हैं, जब verse drama थोड़े समय के लिए फिर से चल पड़ा था। बाक़ी दो Terence Rattigan के prose plays हैं।
+
+N: 21
+T: T. S. Eliot, Tradition and the Individual Talent
+Q: "Tradition and the Individual Talent" में T. S. Eliot के अनुसार "traditional" शब्द से आम तौर पर क्या संकेत मिलता है?
+a) कुछ सकारात्मक
+b) कुछ नकारात्मक
+c) कुछ ऐतिहासिक
+d) कुछ पुराना
+EXP: Eliot शुरू में ही कहते हैं कि अंग्रेज़ इस शब्द का उपयोग दोष निकालने के अलावा शायद ही करते हैं, जैसे जब वे किसी कवि को "too traditional" कहते हैं। इसके बाद Eliot इस शब्द को उबारने में लगते हैं। इसलिए विकल्प a का सकारात्मक अर्थ उनका अपना है, प्रचलित अर्थ नहीं।
+
+N: 22
+T: Herrick, Cavalier poets
+Q: इनमें से Cavalier poet कौन है?
+EXP: *Hesperides* के लेखक Herrick को Carew, Lovelace और Suckling के साथ रखा जाता है, जो हल्के, सँवारे हुए lyrics लिखते थे और राजा के पक्ष में थे। बाक़ी तीन को आम तौर पर Metaphysical poets कहा जाता है।
+
+N: 23
+T: Derrida, रचनाएँ
+Q: इनमें से कौन-सी रचना Jacques Derrida की नहीं है?
+EXP: *The Transcendence of the Ego* Jean-Paul Sartre का आरंभिक निबंध है, जिसमें वे Husserl से बहस करते हैं। *Of Spirit* पर Heidegger के नाम के कारण संदेह हो सकता है, पर वह Heidegger पर Derrida की ही पुस्तक है।
+
+N: 24
+T: Milton, Paradise Lost
+Q: *Paradise Lost* में यह कहानी कौन सुनाता है कि Eve, Adam की पसली से कैसे बनाई गई?
+EXP: Book VIII में Adam, Raphael को बताता है कि उसे अपनी रचना और Eve की रचना के बारे में क्या याद है; Eve की रचना उसने एक trance में देखी थी। Raphael लुभाने वाला विकल्प है, क्योंकि Books V से VII में स्वर्ग का युद्ध और संसार की रचना वही सुनाता है।
+
+N: 25
+T: Byatt, Possession
+Q: A. S. Byatt का *Possession* दो Victorian कवियों की रचनाओं की नक़ल करता है। वे मोटे तौर पर किन दो पर आधारित हैं?
+I. Alfred Tennyson
+II. Robert Browning
+III. Christina Rossetti
+IV. William Morris
+EXP: Randolph Henry Ash, Browning के ढंग के dramatic monologues लिखता है, और Christabel LaMotte, Christina Rossetti की याद दिलाती है (Emily Dickinson की भी कुछ झलक है)। दो में से एक कवि स्त्री है, इसलिए केवल III वाले विकल्प सही हो सकते हैं।
+
+N: 26
+T: Shaw, The Dark Lady of the Sonnets
+Q: छोटी comedy *The Dark Lady of the Sonnets* (1910) किस नाटककार ने लिखी?
+EXP: Shaw के इस one-act play में Shakespeare की भेंट ग़लती से Queen Elizabeth से हो जाती है और वे उनसे national theatre बनाने की विनती करते हैं। Synge की मृत्यु 1909 में हो गई थी और Osborne का जन्म 1929 में हुआ, इसलिए केवल तारीख़ से ही दो विकल्प हट जाते हैं।
+
+N: 27
+T: Figures of speech, oxymoron
+Q: *Paradise Lost* में Milton का "precious bane" इनमें से किसका उदाहरण है?
+EXP: "Precious" (क़ीमती) और "bane" (ज़हर, विनाश) साथ-साथ रहकर एक-दूसरे का विरोध करते हैं, और oxymoron यही करता है। Milton का मतलब Hell में खोदकर निकाले गए सोने से है। प्रश्नपत्र ने इसे Book II का बताया था, पर यह Book I से है।
+
+N: 28
+T: Marlowe, The Jew of Malta
+Q: Marlowe के किस नाटक के Prologue में Machiavel अपनी ही मृत्यु की ख़बर के बारे में बोलता है?
+EXP: Prologue इस पंक्ति से शुरू होता है: "Albeit the world think Machiavel is dead"। फिर Machiavel, Barabas का परिचय ऐसे आदमी के रूप में देता है जो उसकी शिक्षा पर चलता है। *Doctor Faustus* का Prologue Chorus बोलता है।
+
+N: 29
+T: Johnson, Preface to Shakespeare
+Q: Johnson neoclassical नियमों के सामने Shakespeare का बचाव करते हैं। उनके विचार में Shakespeare किस Aristotelian unity को सबसे सफलता से निभाते हैं?
+a) Time
+b) Place
+c) Action
+d) Johnson के लिए unities का कोई महत्व नहीं है
+EXP: *Preface to Shakespeare* (1765) में Johnson कहते हैं कि नाटकों में आरंभ, मध्य और अंत है, इसलिए unity of action काफ़ी ठीक निभाई गई है। वे time और place की unities को नहीं मानते, क्योंकि दर्शक हमेशा जानते हैं कि वे theatre में बैठे हैं। पर यह तीनों unities को ठुकराना नहीं है।
+
+N: 30
+T: Burns
+Q: किस कवि को "Ploughman Poet" कहकर सराहा भी गया और उस पर बड़प्पन भी जताया गया?
+EXP: Burns ने Ayrshire में अपने परिवार के खेतों में काम किया, और Henry Mackenzie ने 1786 में उन्हें "Heaven-taught ploughman" कहा। Clare भी खेत-मज़दूर थे, पर वे "Northamptonshire Peasant Poet" के नाम से जाने गए।
+
+N: 31
+T: Lessing, Children of Violence
+Q: Doris Lessing का कौन-सा उपन्यास एक महाविनाश के बाद के भविष्य में छलाँग लगाकर समाप्त होता है?
+EXP: *The Four-Gated City* (1969) से *Children of Violence* series पूरी होती है। इसके अंत में एक appendix है, जो Britain को बर्बाद कर देने वाली विपत्ति के बाद के समय का है। *A Proper Marriage* भी इसी series का है, पर वह पाँच उपन्यासों में दूसरा है।
+
+N: 32
+T: Gray, Elegy
+Q: Gray की "Elegy" में "The curfew tolls the knell of parting day" से शुरू होने वाले quatrain का मुख्य metre क्या है?
+EXP: पंक्ति को scan कीजिए: the CUR-few TOLLS the KNELL of PAR-ting DAY में unstressed और stressed के पाँच जोड़े मिलते हैं। Terza rima एक rhyme scheme (aba bcb) है, metre नहीं, और Gray के stanza की rhyme abab है।
+
+N: 33
+T: Emecheta, London के उपन्यास
+Q: Buchi Emecheta के कौन-से दो उपन्यास London में बच्चे पालती ग़रीब Nigerian स्त्रियों को दिखाते हैं?
+I. *The Slave Girl*
+II. *The Joys of Motherhood*
+III. *Second Class Citizen*
+IV. *In the Ditch*
+EXP: *In the Ditch* (1972) और *Second Class Citizen* (1974) London में Adah की कहानी कहते हैं और लेखिका के अपने जीवन पर आधारित हैं। *The Joys of Motherhood* भी बच्चे पालने के बारे में है, पर उसकी कहानी Nigeria की है।
+
+N: 34
+T: Bunyan, The Pilgrim's Progress
+Q: Bunyan की *The Pilgrim's Progress* में River of Death में Christian का सिर पानी से ऊपर कौन रखता है?
+EXP: Hopeful अंत तक Christian के साथ चलता है और उसे बताता है कि उसके पैर नदी के तल को छू रहे हैं। Faithful पहले का साथी था, पर उसे Vanity Fair में मार डाला गया।
+
+N: 35
+T: Byron, Childe Harold's Pilgrimage
+Q: Byron की *Childe Harold's Pilgrimage* किस प्रकार की रचना है?
+a) धार्मिक allegory
+b) परी-कथा (fairy tale)
+c) लंबी कविता
+d) Utopian उपन्यास
+EXP: यह चार cantos (1812 से 1818) की लंबी यात्रा-कविता है, जो Spenserian stanzas में लिखी गई है, और इसके पहले भाग ने Byron को प्रसिद्ध कर दिया। "pilgrimage" शब्द से धार्मिक allegory का भ्रम होता है, पर Harold यूरोप में घूमता एक ऊबा हुआ युवा कुलीन है।
+
+N: 36
+T: More, Utopia
+Q: More की *Utopia* में इनमें से कौन-सा Utopians का पसंदीदा मनोरंजन नहीं है?
+a) संगीत
+b) सार्वजनिक व्याख्यान
+c) बातचीत
+d) पासे और ताश
+EXP: Hythloday कहता है कि Utopians पासे और ऐसे दूसरे हानिकारक खेलों को जानते तक नहीं। वे ख़ाली समय में सूर्योदय से पहले व्याख्यान सुनते हैं, और रात के भोजन के बाद संगीत और बातचीत में लगते हैं।
+
+N: 37
+T: Foucault, power and sexuality
+Q: कौन-सा कथन Michel Foucault का मत नहीं बताता?
+a) Sexuality शाब्दिक अर्थ में शरीर पर लिखी होती है
+b) Power, discourse के माध्यम से काम करती है
+c) Power और knowledge आपस में जुड़े हैं
+d) जहाँ power है, वहाँ resistance है
+EXP: Foucault के लिए sexuality discourse से पैदा होने वाली चीज़ है, शरीर पर छपा कोई प्राकृतिक तथ्य नहीं। बाक़ी तीन उनके जाने-माने कथन हैं, और विकल्प d *The History of Sexuality*, volume 1 के एक वाक्य के बहुत पास है।
+
+N: 38
+T: Victorian age, Great Exhibition
+Q: Great Exhibition किस वर्ष हुई थी?
+EXP: यह London के Hyde Park में Joseph Paxton के Crystal Palace में हुई थी, और इसे अक्सर Victorian युग के मध्य के आत्मविश्वास का प्रतीक माना जाता है। तारीख़ याद रखने के लिए सोचिए कि यह Tennyson की *In Memoriam* (1850) के एक साल बाद हुई।
+
+N: 39
+T: Spenser, The Faerie Queene
+Q: *The Faerie Queene*, Book I, Canto 5 में Fidessa कहती है: "O but I feare the fickle freakes"। इस पंक्ति में कौन-सा device है?
+EXP: "feare", "fickle" और "freakes" तीनों f ध्वनि से शुरू होते हैं, और शुरू के consonants के दोहराव से alliteration बनता है। assonance में vowel ध्वनियाँ दोहराई जाती हैं। पूरी कविता एक allegory है, पर प्रश्न एक पंक्ति की ध्वनि के बारे में है।
+
+N: 40
+T: Romantic कवि और उनकी रचनाएँ
+Q: हर रचना का उसके लेखक से मिलान कीजिए।
+[table]
+EXP: *The Excursion* (1814) Wordsworth की है और *Christabel* Coleridge की, इसलिए विकल्प a और b बचते हैं। *Milton* Blake की prophetic book है, और *Queen Mab* (1813) युवा Shelley की radical कविता है।
+
+N: 41
+T: Gray, Elegy
+Q: इनमें से कौन-सा वाक्यांश Gray की "Elegy Written in a Country Churchyard" में नहीं है?
+EXP: यह पंक्ति Pope की *An Essay on Man* के Epistle I से है। विकल्प a जाल लग सकता है, क्योंकि वह Hardy के उपन्यास का शीर्षक है, पर Hardy ने उसे Gray से ही लिया था।
+
+N: 42
+T: Robert Browning, Rabbi Ben Ezra
+Q: "Rabbi Ben Ezra" में Browning किसका पक्ष लेते हैं?
+a) बुढ़ापे के सामने जवानी का
+b) जवानी के सामने बुढ़ापे का
+c) ज्ञान के सामने शक्ति का
+d) शक्ति के सामने ज्ञान का
+EXP: कविता "Grow old along with me! / The best is yet to be" से शुरू होती है, और Rabbi का तर्क है कि जो काम जवानी केवल शुरू करती है, उसे बुढ़ापा पूरा करता है। इसे अक्सर FitzGerald की *Rubaiyat* के सुख-भोग का उत्तर माना जाता है।
+
+N: 43
+T: Chaucer, The Canterbury Tales
+Q: Chaucer की *The Canterbury Tales* में दिखने वाले मध्यकालीन समाज के तीन estates कौन-से हैं?
+a) कुलीन वर्ग, church और आम लोग
+b) राजपरिवार, कुलीन वर्ग और किसान
+c) राजा के समर्थक, गणतंत्र के समर्थक और किसान
+d) गाँव, शहर और आम जनता
+EXP: मध्यकाल के लेखक लोगों को तीन भागों में बाँटते थे: लड़ने वाले, प्रार्थना करने वाले और काम करने वाले। Chaucer में Knight, Parson और Plowman इन तीनों के आदर्श रूप हैं। विकल्प b में church छूट गया है, जो अपने आप में एक estate था।
+
+N: 44
+T: Morrison, Beloved
+Q: Toni Morrison का कौन-सा उपन्यास, जो मोटे तौर पर Margaret Garner के जीवन पर आधारित है, ऐसी माँ को दिखाता है जो अपनी संतान को slavery से बचाने के लिए उसे मार डालती है?
+EXP: *Beloved* (1987) में slave catchers के आने पर Sethe अपनी नन्ही बेटी को मार डालती है, और बाद में वह मरी हुई बच्ची उसके पास लौटती-सी लगती है। *Sula* में भी एक माँ अपनी संतान को मारती है, पर वहाँ Eva अपने बड़े हो चुके बेटे Plum को जलाती है।
+
+N: 45
+T: Pope, Homer का अनुवाद
+Q: इनमें से किसने Homer का अनुवाद किया?
+EXP: heroic couplets में Pope के *Iliad* (1715 से 1720) और *Odyssey* (1725 से 1726) ने उन्हें आर्थिक रूप से स्वतंत्र बना दिया। Johnson ने अपनी लिखी Pope की जीवनी में *Iliad* की खुलकर प्रशंसा की, पर Homer का कोई अनुवाद स्वयं प्रकाशित नहीं किया।
+
+N: 46
+T: Selvadurai, Funny Boy
+Q: Shyam Selvadurai का *Funny Boy* किस प्रकार का उपन्यास है?
+EXP: यह उपन्यास (1994) Colombo के तमिल लड़के Arjie की कहानी है, जो 1983 के दंगों से पहले के वर्षों में जान पाता है कि वह gay है। अंतिम भाग journal के रूप में लिखा गया है, इसलिए विकल्प c लुभाता है, पर पूरी पुस्तक बड़े होने (coming-of-age) की कहानी है।
+
+N: 47
+T: Joyce, Ulysses
+Q: England में Joyce की *Ulysses* पर लगा प्रतिबंध किस वर्ष हटा?
+EXP: Bodley Head ने 1936 में England में छपा पहला संस्करण निकाला। America का प्रतिबंध इससे पहले, December 1933 में, Judge Woolsey के फ़ैसले से हट चुका था, इसलिए दोनों तारीख़ों को न मिलाइए।
+
+N: 48
+T: Imagism
+Q: इनमें से कौन Imagist नहीं है?
+EXP: Hulme ने आंदोलन को उसके विचार दिए, Pound ने उसे नाम दिया और *Des Imagistes* (1914) का संपादन किया, और बाद में Lowell ने उसका नेतृत्व किया। Yeats, Pound के मित्र थे, पर वे अपनी तरह की अधिक formal और symbolic कविता लिखते थे।
+
+N: 49
+T: Carew
+Q: Thomas Carew अपनी *Poems* (1640) में अपनी प्रेमिका को किस नाम से पुकारते हैं?
+EXP: Carew "A Rapture" और "Ingrateful Beauty Threatened" जैसी कविताओं में Celia को संबोधित करते हैं। Julia, Herrick की कविताओं की प्रेमिका है, और भ्रम अक्सर यहीं होता है।
+
+N: 50
+T: British उपन्यासकार और उनकी रचनाएँ
+Q: हर उपन्यासकार का उसके उपन्यास से मिलान कीजिए।
+[table]
+EXP: *Waterland* (1983) Fens के इलाक़े पर Swift का उपन्यास है, और केवल विकल्प b इसे उनसे जोड़ता है। *Grimus* (1975) Rushdie का पहला उपन्यास था, *Darkness Visible* (1979) Golding का है, और *Hawksmoor* (1985) Ackroyd का।

@@ -1,0 +1,551 @@
+N: 1
+T: Epithet
+Q: "epithet" की सही परिभाषा कौन-सा कथन देता है?
+a) ऐसा विशेषण या वाक्यांश जो किसी कहानी या उपन्यास के मुख्य पात्र की निंदा करे
+b) ऐसा विशेषण या वाक्यांश जो किसी व्यक्ति या वस्तु का ख़ास गुण बताए
+c) ऐसा विशेषण या वाक्यांश जो किसी क़ब्र या स्मारक पर खुदवाने लायक़ हो
+d) ऐसा अलंकार जिसमें लगातार आने वाली पंक्तियों के अंत में वही शब्द दोहराया जाए
+EXP: Homer का "wine-dark sea" इसका मशहूर उदाहरण है। विकल्प c epitaph का वर्णन है और विकल्प d epistrophe का। ये दोनों शब्द epithet से आसानी से गड्डमड्ड हो जाते हैं।
+N: 2
+T: Hopkins, inscape और instress
+Q: "inscape" और "instress" शब्द किसने गढ़े?
+EXP: Inscape किसी चीज़ का अपना अनोखा भीतरी ढाँचा है। Instress वह शक्ति है जो उस ढाँचे को बाँधे रखती है और देखने वाले पर असर करती है। Hopkins को इस विचार का सहारा मध्यकालीन विचारक Duns Scotus से मिला।
+N: 3
+T: Palindrome
+Q: "palindrome" क्या है?
+a) गीत या कविता में अपनी पहले कही बात वापस लेना
+b) अक्षर बदलकर किया गया शब्दों का खेल
+c) ऐसा शब्द या वाक्य जो उलटा और सीधा एक जैसा पढ़ा जाए
+d) एक जैसी, संतुलित बनावट वाले उपवाक्यों का क्रम
+EXP: "Madam" और "level" palindrome हैं। विकल्प a palinode है, जो सुनने में मिलता-जुलता है और यही यहाँ का जाल है।
+N: 4
+T: Lyotard, *The Postmodern Condition*
+Q: *The Postmodern Condition* में Lyotard ने सभी grand narratives के अंत की घोषणा की। वे सबसे बढ़कर किसकी मृत्यु घोषित करना चाहते थे?
+EXP: Lyotard ने postmodern की परिभाषा "incredulity toward metanarratives" दी, यानी बड़ी कथाओं पर अविश्वास। वे ख़ुद पहले Marxist कार्यकर्ता रह चुके थे। उनका सबसे बड़ा निशाना वह कथा थी जो समाजवाद के रास्ते मुक्ति का वादा करती है।
+N: 5
+T: गिरमिटिया मज़दूरी, Fatel Razack
+Q: 1845 में भारत से Trinidad and Tobago गिरमिटिया मज़दूरों (indentured labourers) को ले जाने वाला पहला जहाज़ कौन-सा था?
+EXP: यह जहाज़, जिसका नाम अब आम तौर पर *Fatel Razack* लिखा जाता है, 30 May 1845 को Trinidad पहुँचा। वहाँ यह तारीख़ Indian Arrival Day के रूप में मनाई जाती है। Indo-Caribbean diaspora के लेखन के पीछे यही इतिहास है।
+N: 6
+T: Milton का जीवन
+Q: Cambridge में कॉलेज के दिनों में "The Lady of Christ's" किसे कहा जाता था?
+EXP: Milton Christ's College में पढ़े थे। गोरे, सुंदर चेहरे और कड़े नैतिक आचरण के कारण उन्हें यह नाम मिला। Pope, Roman Catholic होने के कारण, किसी विश्वविद्यालय में पढ़ ही नहीं सकते थे।
+N: 7
+T: Browne, *Vulgar Errors*
+Q: Sir Thomas Browne की सबसे लंबी रचना *Vulgar Errors* किस बारे में है?
+a) कम पढ़े-लिखे लोगों की ग़लत धारणाएँ
+b) कुलीन वर्ग में फैला भोंडापन
+c) उस समय के भोंडे विश्वास और रिवाज
+d) साहित्यिक रचनाओं में भोंडी भाषा का प्रयोग
+EXP: *Pseudodoxia Epidemica* (1646) लोगों में फैली झूठी धारणाओं की जाँच करती है, जैसे जानवरों के बारे में। यहाँ "vulgar" का अर्थ "आम, प्रचलित" है, "भद्दा" नहीं। जाँच: Browne ऐसी भूलों के लिए विद्वान माने जाने वालों को भी दोषी ठहराते हैं, इसलिए "कम पढ़े-लिखे" कहना किताब के असली दायरे से छोटा है।
+N: 8
+T: *Gorboduc*
+Q: *Gorboduc* के पहले तीन अंक Thomas Norton ने लिखे। बाक़ी दो किसने लिखे?
+EXP: Norton और Sackville का *Gorboduc* (मंचन 1561) पहली नियमबद्ध अंग्रेज़ी tragedy है और blank verse में लिखा पहला अंग्रेज़ी नाटक भी। Udall ने शुरुआती comedy *Ralph Roister Doister* लिखी।
+N: 9
+T: Tyndale, Bible का अनुवाद
+Q: Bible के किस अंग्रेज़ी अनुवादक को उनके विश्वासों के कारण जलाकर मार दिया गया, पर वे अपने अनुवाद के लिए याद किए जाते हैं?
+EXP: Tyndale को 1536 में मृत्युदंड दिया गया। उनके बहुत-से शब्द 1611 के Authorized Version में जीवित हैं। Wycliffe यहाँ का जाल है: उनकी मृत्यु स्वाभाविक थी, बाद में केवल उनकी हड्डियाँ जलाई गईं।
+N: 10
+T: Spenser, *The Faerie Queene*
+Q: Spenser की *The Faerie Queene* में कितने knights आते हैं?
+EXP: Spenser की योजना बारह पुस्तकों और बारह knights की थी, और हर knight एक सद्गुण का प्रतीक होता। वे केवल छह पूरी कर पाए: Holiness, Temperance, Chastity, Friendship, Justice और Courtesy।
+N: 11
+T: Pope, *An Essay on Criticism*
+Q: "A little knowledge is a dangerous thing" पंक्ति Alexander Pope की किस रचना में आती है?
+EXP: Pope के असली शब्द हैं: "A little learning is a dangerous thing; / Drink deep, or taste not the Pierian spring." इसी कविता (1711) में "To err is human, to forgive, divine" भी है।
+N: 12
+T: *Everyman*
+Q: जब Everyman मृत्यु का सामना करने के लिए दुनिया छोड़ता है, तब उसका कौन-सा मित्र उसके साथ रहता है?
+EXP: Beauty, Strength और बाक़ी साथी क़ब्र पर साथ छोड़ देते हैं। Knowledge लगभग अंत तक साथ जाती है, इसलिए वह विकल्प लुभाता है, पर क़ब्र के भीतर उसके साथ केवल Good Deeds जाती है।
+N: 13
+T: MLA शैली, journal का लेख
+Q: journal के लेख का कौन-सा उद्धरण *MLA Handbook* के 9वें संस्करण के अनुसार है?
+EXP: MLA का क्रम है: लेखक, "लेख का शीर्षक," *journal का नाम*, volume, number, वर्ष, पृष्ठ। ग़लत विकल्पों में वर्ष सबसे पहले है, या लेखक का नाम छूट गया है, या journal का नाम लेख से पहले आ गया है।
+N: 14
+T: MLA शैली, block quotation
+Q: गद्य में block quotation कब लगाया जाता है?
+a) जब उद्धरण चार पंक्तियों से ज़्यादा का हो
+b) जब उद्धरण पाँच पंक्तियों से ज़्यादा का हो
+c) जब उद्धरण तीन पंक्तियों से ज़्यादा का हो
+d) जब उद्धरण दो पंक्तियों से ज़्यादा का हो
+EXP: MLA शैली में चार पंक्तियों से लंबा गद्य उद्धरण हाशिये से हटाकर अलग block में रखा जाता है और उस पर उद्धरण चिह्न नहीं लगते। तीन पंक्तियों की सीमा कविता का नियम है, इसलिए प्रश्न में "गद्य" (prose) शब्द ध्यान से पढ़िए।
+N: 15
+T: MLA शैली, दूसरी भाषा के शब्द
+Q: शोध-पत्र में अंग्रेज़ी से अलग किसी भाषा के शब्द कैसे लिखे जाते हैं?
+a) मोटे (bold) अक्षरों में
+b) तिरछे (italics) अक्षरों में
+c) रेखांकित करके
+d) बड़े (capital) अक्षरों में
+EXP: अंग्रेज़ी पाठ में दूसरी भाषा के शब्द italics में लिखे जाते हैं, जब तक वे अंग्रेज़ी के आम शब्द न बन चुके हों। रेखांकित करना typewriter के ज़माने का काम चलाने वाला तरीक़ा था।
+N: 16
+T: *MLA Handbook*, mechanics of prose
+Q: *MLA Handbook* के अनुसार mechanics of prose में क्या-क्या आता है?
+a) वर्तनी, विराम चिह्न, व्याकरण, capitalization
+b) वर्तनी, विराम चिह्न, capitalization, संख्याएँ लिखने की शैली
+c) वर्तनी, विराम चिह्न, capitalization, विषय-वस्तु
+d) वर्तनी, capitalization, संख्याएँ लिखने की शैली, भाषाविज्ञान
+EXP: mechanics वाला अध्याय बताता है कि चीज़ें लिखी कैसे जाती हैं, संख्याएँ भी। व्याकरण, विषय-वस्तु और भाषाविज्ञान उसके बाहर हैं, इसलिए बाक़ी तीनों विकल्प हट जाते हैं।
+N: 17
+T: Ransom, *The New Criticism*
+Q: *The New Criticism* शीर्षक से निबंधों की शृंखला किसने प्रकाशित की?
+EXP: इस आंदोलन को नाम Ransom की 1941 की किताब से मिला। Wimsatt और Beardsley ने मिलकर intentional fallacy और affective fallacy पर लिखा, और "tension" शब्द Tate ने दिया।
+N: 18
+T: Wilde, "The Critic as Artist"
+Q: "the artistic critic, like the mystic, is an antinomian always" किसने कहा?
+EXP: यह पंक्ति *Intentions* में शामिल Wilde के संवाद "The Critic as Artist" की है। Antinomian वह है जो तय नैतिक नियमों को नहीं मानता। Pater aestheticism में Wilde के गुरु थे, इसलिए वे सबसे नज़दीकी ग़लत विकल्प हैं।
+N: 19
+T: Lake Poets
+Q: Lake School of Poetry से कौन नहीं जुड़ा था?
+EXP: तीनों Lake Poets Lake District में रहते थे। यह नाम *Edinburgh Review* के Francis Jeffrey ने प्रचलित किया। Blake London के थे और उनसे पुरानी पीढ़ी के थे।
+N: 20
+T: Angry Young Men
+Q: "Angry Young Men" की पीढ़ी में कौन नहीं था?
+EXP: यह नाम 1950 के दशक का है, Osborne के *Look Back in Anger* (1956) के बाद का। Priestley 1930 के दशक तक ही स्थापित लेखक बन चुके थे।
+N: 21
+T: Stream of consciousness
+Q: साहित्य के संदर्भ में "stream of consciousness" शब्द किसने चलाया?
+EXP: May Sinclair ने 1918 में Dorothy Richardson के उपन्यासों की समीक्षा करते हुए इसका प्रयोग किया। यह पद पहले से मनोवैज्ञानिक William James के यहाँ मौजूद था। Woolf और Joyce ने यह तकनीक अपनाई, पर इसे नाम नहीं दिया।
+N: 22
+T: Rhys के उपन्यास
+Q: इनमें से कौन-सा उपन्यास Jean Rhys का नहीं है?
+EXP: Rhys के दूसरे उपन्यास *After Leaving Mr Mackenzie* और *Wide Sargasso Sea* हैं। *Golden Child* बहुत बाद का उपन्यास है, जिसे Trinidad की लेखिका Claire Adam ने लिखा है।
+N: 23
+T: Mary Wollstonecraft
+Q: Mary Wollstonecraft के आत्मकथात्मक उपन्यास का शीर्षक क्या है?
+EXP: *Mary: A Fiction* (1788) Wollstonecraft की अपनी मित्रताओं और शुरुआती जीवन से सामग्री लेता है। *Maria* भी उन्हीं का है, पर वह अधूरा रह गया और उनकी मृत्यु के बाद छपा।
+N: 24
+T: Alcott, *Little Women*
+Q: Louisa May Alcott के *Little Women* की अगली कड़ी (sequel) कौन-सी रचना है?
+EXP: NTA की अंतिम key a और c दोनों को सही मानती है, क्योंकि *Little Men* (1871) और *Jo's Boys* (1886) दोनों कहानी को आगे बढ़ाते हैं। *Good Wives* ख़ुद *Little Women* के दूसरे भाग का ब्रिटिश शीर्षक है।
+N: 25
+T: Angelou की आत्मकथा
+Q: *I Know Why the Caged Bird Sings* किसकी रचना है?
+EXP: यह Angelou की आत्मकथा के सात खंडों में पहला है (1969)। शीर्षक Paul Laurence Dunbar की एक कविता से आया है।
+N: 26
+T: Iser, reader-response
+Q: *The Implied Reader* और *The Act of Reading* किसने लिखीं?
+EXP: Iser मानते हैं कि पाठ में ख़ाली जगहें (gaps) होती हैं जिन्हें पाठक भरता है। Constance में उनके सहकर्मी Jauss "horizon of expectations" के लिए जाने जाते हैं, और Fish "interpretive communities" के लिए।
+N: 27
+T: Lacan के तीन orders
+Q: इनमें से कौन-सा Lacan के बताए मानव मन के orders या अवस्थाओं में नहीं है?
+EXP: Lacan के तीन orders हैं: Imaginary (छवियाँ, mirror stage), Symbolic (भाषा और नियम) और Real (जिसे शब्दों में नहीं कहा जा सकता)।
+N: 28
+T: George Eliot, *Adam Bede*
+Q: किस उपन्यासकार ने कहा कि झूठ आसान है और सच कठिन?
+EXP: "Falsehood is so easy, truth so difficult" *Adam Bede* (1859) के अध्याय 17 से है, जहाँ Eliot कहानी रोककर realism का पक्ष रखती हैं।
+N: 29
+T: Emerson, *Nature*
+Q: किसने लिखा कि "the true philosopher and the true poet are one", और सुंदरता तथा सत्य दोनों का लक्ष्य हैं?
+EXP: यह वाक्य Emerson की *Nature* (1836) से है। "Beauty is truth, truth beauty" के कारण Keats लुभाते हैं, पर उन्होंने तो कविता को "cold philosophy" के विरोध में रखा था।
+N: 30
+T: Addison और Steele की पत्रिकाएँ
+Q: 1712 में *The Spectator* बंद होने के बाद Addison और Steele ने कौन-सी पत्रिका शुरू की?
+EXP: Steele ने 1713 में *The Guardian* शुरू किया और Addison ने उसमें लिखा। *The Tatler* (1709) *The Spectator* (1711) से पहले आया था, इसलिए क्रम है: Tatler, Spectator, Guardian।
+N: 31
+T: Dryden पर Johnson
+Q: किसने Dryden को "the father of English criticism" कहा और माना कि आधुनिक अंग्रेज़ी गद्य उनके *Essay of Dramatic Poesy* से शुरू हुआ?
+EXP: यह मशहूर उपाधि *Lives of the Poets* में Johnson की लिखी Dryden की जीवनी से आती है। Johnson ने उनकी प्रशंसा की कि सबसे पहले उन्होंने ही अंग्रेज़ों को रचना को सिद्धांतों से परखना सिखाया।
+N: 32
+T: Bloomsbury Group
+Q: Bloomsbury Group से कौन नहीं जुड़ा था?
+EXP: Husserl phenomenology के जर्मन संस्थापक थे। अर्थशास्त्री Keynes सचमुच इस समूह के सदस्य थे, हालाँकि साहित्यकार न होने के कारण लोग अक्सर ग़लती से उन्हें चुन लेते हैं।
+N: 33
+T: Jakobson, literariness
+Q: किसने कहा कि साहित्य-विज्ञान का विषय साहित्य नहीं, "literariness" है?
+EXP: Jakobson का मतलब था वह गुण जो किसी रचना को साहित्यिक रचना बनाता है। उनके साथी Russian Formalist Shklovsky defamiliarization (*ostranenie*) के लिए याद किए जाते हैं।
+N: 34
+T: Sidney, *An Apology for Poetry*
+Q: Sir Philip Sidney को *Apologie for Poetrie* लिखने के लिए तुरंत किस बात ने प्रेरित किया?
+a) Holinshed की *Chronicles* में इतिहास पर दिए गए ज़ोर ने
+b) Thomas More की *Utopia* में उठाए गए दार्शनिक प्रश्नों ने
+c) Stephen Gosson की *The School of Abuse* में कविता पर किए गए हमले ने
+d) Erasmus की *In Praise of Folly* में मनुष्य की मूर्खताओं की पोल खुलने ने
+EXP: Gosson एक Puritan थे। उन्होंने 1579 का अपना यह हमला Sidney से पूछे बिना उन्हीं को समर्पित कर दिया। Sidney का जवाब उनकी मृत्यु के बाद, 1595 में जाकर छपा।
+N: 35
+T: Coleridge, "France: An Ode"
+Q: "France: An Ode" किसने लिखी?
+EXP: Coleridge ने इसे 1798 में लिखा, जब France ने Switzerland पर हमला किया और French Revolution पर से उनका विश्वास उठ गया। France पर Wordsworth की प्रतिक्रिया *The Prelude* में है।
+N: 36
+T: Addison, taste
+Q: taste की यह परिभाषा किसने दी: "that faculty of the soul, which discerns the beauties of an author with pleasure, and the imperfections with dislike"?
+EXP: Addison यह परिभाषा *The Spectator* (no. 409) में देते हैं, "The Pleasures of the Imagination" वाले अपने लेखों से ठीक पहले। अर्थ: taste आत्मा की वह क्षमता है जो लेखक की ख़ूबियों को आनंद से और कमियों को अरुचि से पहचानती है।
+N: 37
+T: Wordsworth, *The Prelude*
+Q: ये पंक्तियाँ किस रचना में आती हैं: "There is / One great society alone on earth: / The noble Living and the noble Dead"?
+EXP: ये पंक्तियाँ *The Prelude* की बाद की, France वाली पुस्तकों से हैं, जहाँ Wordsworth को महान व्यक्तियों की संगति में सांत्वना मिलती है। *The Excursion* blank verse में उनकी दूसरी लंबी कविता है, इसलिए वही मुख्य जाल है।
+N: 38
+T: Eponymous character
+Q: "an eponymous character" का क्या अर्थ है?
+a) ऐसा पात्र जो स्वभाव से ही शैतानी हो
+b) ऐसा पात्र जिसके नाम पर रचना का शीर्षक हो
+c) ऐसा पात्र जो स्वभाव से रहस्यमय और दिलचस्प हो
+d) ऐसा पात्र जिसकी कथानक में ज़रूरत न हो
+EXP: Jane Eyre, Hamlet और Emma eponymous characters हैं। शब्द Greek से आया है: *epi* (ऊपर, पर) और *onoma* (नाम)।
+N: 39
+T: O'Neill के नाटक
+Q: इनमें से कौन-सा नाटक Eugene O'Neill का नहीं है?
+EXP: *The Plough and the Stars* (1926) आयरिश नाटककार Sean O'Casey का है और Easter Rising के बारे में है।
+N: 40
+T: Invective
+Q: "an invective" की सही परिभाषा कौन-सा कथन देता है?
+a) निंदा, गाली या कटु वचनों से भरा भाषण या लेखन
+b) किसी व्यक्ति का गुणगान करने वाला भाषण या लेखन
+c) ईश्वर में विश्वास जमाने वाला भाषण या लेखन
+d) ऐसा भाषण या लेखन जो मूल रूप से किसी व्यक्ति की सराहना करे
+EXP: Invective शब्दों से किया गया सीधा हमला है। Satire भी हमला करता है, पर wit और परोक्ष तरीक़े से। विकल्प b और d encomium या eulogy का वर्णन करते हैं, जो इसका उलटा है।
+N: 41
+T: Williams, कालक्रम
+Q: Raymond Williams की इन रचनाओं को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: *Culture and Society* 1958, *The Long Revolution* 1961, *Modern Tragedy* 1966, *The Country and the City* 1973, *Keywords* 1976।
+N: 42
+T: Ambedkar, कालक्रम
+Q: B. R. Ambedkar की इन रचनाओं को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: सबसे पहले अर्थशास्त्र वाला शोध-प्रबंध आया (1923), फिर *Annihilation of Caste* (1936), *Federation versus Freedom* (1939) और Gandhi पर किताब (1943)। *The Buddha and His Dhamma* (1957) उनकी मृत्यु के बाद छपी।
+N: 43
+T: सिद्धांतकार, जन्म के क्रम में
+Q: इन सिद्धांतकारों को जन्म के क्रम में लगाइए।
+[list]
+EXP: Benjamin 1892, Bakhtin 1895, Beauvoir 1908, Barthes 1915, Baudrillard 1929। Benjamin को सबसे पहले और Baudrillard को सबसे आख़िर में रखना ही काफ़ी है।
+N: 44
+T: भारतीय अंग्रेज़ी लेखक, जन्म के क्रम में
+Q: इन भारतीय लेखकों को जन्म के क्रम में लगाइए।
+[list]
+EXP: Aurobindo 1872, Naidu 1879, Venkataramani 1891, Narayan 1906, Raja Rao 1908। Anand (1905), Narayan और Raja Rao का जन्म लगभग तीन साल के भीतर हुआ।
+N: 45
+T: भारतीय अंग्रेज़ी उपन्यास, कालक्रम
+Q: इन उपन्यासों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: *Kanthapura* 1938, *So Many Hungers!* 1947, *All About H. Hatterr* 1948, *Music for Mohini* 1952, *Waiting for the Mahatma* 1955।
+N: 46
+T: Shaw, कालक्रम
+Q: G. B. Shaw के इन नाटकों को कालक्रम में लगाइए।
+[list]
+EXP: *Arms and the Man* 1890 के दशक का है, *Man and Superman* 1903 का, *Pygmalion* पहले विश्वयुद्ध से ठीक पहले का, *Saint Joan* 1923 का और *Too True to Be Good* 1930 के दशक की शुरुआत का।
+N: 47
+T: Christie, कालक्रम
+Q: Agatha Christie के इन उपन्यासों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: *Styles* (1920) Christie का पहला उपन्यास था और इसी से Poirot का परिचय हुआ। फिर आते हैं *Roger Ackroyd* (1926), *Orient Express* (1934), *Death on the Nile* (1937) और *Sparkling Cyanide* (1945)।
+N: 48
+T: बच्चों की किताबें, कालक्रम
+Q: बच्चों और किशोरों की इन किताबों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: NTA ने इस पेपर के चार प्रश्न हटाए। उसकी key में उत्तरों की गिनती देखकर हम इसे उन्हीं में से एक मानते हैं। तारीख़ों से क्रम a ही बनता है: 1937, 1950, 1954, 1995, 2000।
+N: 49
+T: Dhananjaya, *Dasarupaka*, पाँच sandhis
+Q: पाँच *sandhis* (कथानक के जोड़) को उस क्रम में लगाइए जो Dhananjaya के *Dasarupaka* में दिया है।
+[list]
+EXP: कथानक खुलता है (*mukha*, यानी "मुख"), आगे बढ़ता है (*pratimukha*), गर्भ में विकसित होता है (*garbha*), संशय में ठहरता है (*avamarsa*) और समाप्त होता है (*upasamhriti*, जिसे *nirvahana* भी कहते हैं)।
+N: 50
+T: अंग्रेज़ी की कालजयी रचनाएँ, कालक्रम
+Q: इन रचनाओं को कालक्रम में लगाइए।
+[list]
+EXP: *Beowulf* Old English की रचना है, *The Faerie Queene* 1590 के दशक की, *Paradise Lost* 1667 की, *The Pilgrim's Progress* 1678 की और Keats की *Endymion* 1818 की। पास-पास की जोड़ी Milton और Bunyan की है।
+N: 51
+T: दक्षिण एशियाई कथा-साहित्य, कालक्रम
+Q: दक्षिण एशियाई कथा-साहित्य की इन रचनाओं को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: Kamila Shamsie की *Kartography* और Bharati Mukherjee की *Desirable Daughters* दोनों 2002 की हैं, Jhumpa Lahiri की *The Namesake* 2003 की, Kiran Desai का उपन्यास 2006 का और Chitra Banerjee Divakaruni की *The Last Queen* 2021 की।
+N: 52
+T: Campus novel, कालक्रम
+Q: इन campus novels को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: Waugh 1945, McCarthy 1952, Bradbury 1975, Coetzee 1999, Roth 2000। *Brideshead* यहाँ अपने Oxford वाले अध्यायों के कारण गिना गया है।
+N: 53
+T: French theory, कालक्रम
+Q: सिद्धांत की इन रचनाओं को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: मूल French संस्करणों के हिसाब से: Barthes 1957, Lacan 1966, Derrida 1967, Foucault 1969, Lyotard 1979।
+N: 54
+T: भारतीय उपन्यास, कालक्रम
+Q: इन रचनाओं को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: NTA ने इस पेपर के चार प्रश्न हटाए। उसकी key में उत्तरों की गिनती देखकर हम इसे उन्हीं में से एक मानते हैं। याद रखने लायक़ तारीख़ें: *Untouchable* (Anand) 1935, *Twilight in Delhi* (Ahmed Ali) 1940, *Azadi* (Chaman Nahal) 1975।
+N: 57
+T: Beaumont और Fletcher
+Q: इनमें से कौन-से नाटक John Fletcher ने Francis Beaumont के साथ मिलकर लिखे?
+[list]
+EXP: बाक़ी तीन अकेले Fletcher के हैं। इनमें *The Faithful Shepherdess* सबसे महत्वपूर्ण है, क्योंकि उसकी भूमिका में tragicomedy की उनकी मशहूर परिभाषा है।
+N: 58
+T: Utopia और dystopia
+Q: utopia और dystopia के बारे में इनमें से कौन-से कथन सही हैं?
+A. More की *Utopia* (1516) चार पुस्तकों में लिखा एक निबंध है।
+B. More ने सबसे पहले "utopia" शब्द को एक साहित्यिक विधा से जोड़ा, जब उन्होंने अपने काल्पनिक गणराज्य को यह नाम दिया।
+C. *Utopia* मूल रूप से अंग्रेज़ी में लिखी गई थी।
+D. *Nineteen Eighty-Four* और *Brave New World* dystopian रचनाएँ हैं।
+E. Ralph Robinson ने *Utopia* का French, German और Spanish में अनुवाद किया।
+EXP: More ने *Utopia* Latin में और दो पुस्तकों में लिखी। Ralph Robinson ने इसका पहला अंग्रेज़ी अनुवाद (1551) किया। इसलिए A, C और E तीनों ग़लत हैं।
+N: 59
+T: Science fiction
+Q: इनमें से कौन-सी रचनाएँ science fiction मानी जाती हैं?
+[list]
+EXP: NTA ने इस पेपर के चार प्रश्न हटाए। उसकी key और यहाँ के दोषपूर्ण विकल्प देखकर हम इसे उन्हीं में से एक मानते हैं। यहाँ science fiction *The Swarm* और *Never Let Me Go* हैं, पर कोई विकल्प D को E के साथ नहीं रखता। Eco की किताब निबंधों का संग्रह है।
+N: 60
+T: Chaucer, *The Canterbury Tales*
+Q: *The Canterbury Tales* के बारे में इनमें से कौन-से कथन सही हैं?
+A. General Prologue में उनतीस तीर्थयात्रियों का वर्णन है जो Tabard Inn में मिलते हैं।
+B. Parson's Tale शुरुआती कथा है और सात सद्गुणों पर है।
+C. रचना गद्य में और कई तरह के metre वाले पद्य में लिखी गई है।
+D. केवल तेईस तीर्थयात्री कहानियाँ सुनाते हैं, और कुल चौबीस कहानियाँ हैं।
+E. Prioress's Tale एक ऐसे बच्चे की कहानी है जो अपनी माँ की हत्या करता है।
+EXP: Parson's Tale रचना के अंत में आती है और गद्य में लिखा प्रबंध है, जिसका विषय पश्चाताप और घातक पाप (deadly sins) हैं। Prioress's Tale में हत्या बच्चे की होती है।
+N: 61
+T: उन्नीसवीं सदी के उपन्यास में विकलांगता
+Q: उन्नीसवीं सदी की इनमें से कौन-सी रचनाओं में विकलांग पात्र दिखाए गए हैं?
+[list]
+EXP: Flaubert के यहाँ टेढ़े पैर (club foot) वाले Hippolyte को, Dickens के यहाँ बैसाखी वाले Tiny Tim को और Melville के यहाँ whale की हड्डी की टाँग वाले Captain Ahab को याद कीजिए।
+N: 62
+T: Nirad C. Chaudhuri की आत्मकथा
+Q: *The Autobiography of an Unknown Indian* के बारे में इनमें से कौन-से कथन सही हैं?
+A. इसे Nirad C. Chaudhuri ने लिखा।
+B. यह Partition literature की रचना है।
+C. England के प्रति लेखक के प्रेम ने इसे विवादित बनाया।
+D. यह 1951 में प्रकाशित हुई।
+E. यह मुख्य रूप से सांप्रदायिक संघर्ष के सवाल उठाती है।
+EXP: किताब Chaudhuri के पूर्वी बंगाल में बीते बचपन और Calcutta में बीती जवानी के बारे में है। इसका समर्पण भारत में British Empire की स्मृति को है, जिससे आज़ादी के तुरंत बाद बहुत-से पाठक नाराज़ हुए।
+N: 63
+T: Shakespeare के history plays
+Q: इनमें से कौन-से ऐतिहासिक नाटक Shakespeare ने नहीं लिखे? (जैसा हमने पढ़ा, सूची में *Richard the Second* दो बार आता है।)
+[list]
+EXP: Shakespeare ने Henry III पर कोई नाटक नहीं लिखा, और England में Richard V नाम का कोई राजा कभी हुआ ही नहीं। उनके history plays King John, Richard II, Henry IV, V और VI, Richard III और Henry VIII पर हैं।
+N: 64
+T: साहित्य का Nobel Prize
+Q: इनमें से किन्हें साहित्य का Nobel Prize मिला है?
+[list]
+EXP: Pinter को 2005 में, Pamuk को 2006 में और Müller को 2009 में मिला। Atwood को Booker Prize दो बार मिला है, पर Nobel नहीं। Canada के विजेता Alice Munro (2013) और Anne Carson (2026) हैं।
+N: 65
+T: Graphic narratives
+Q: इनमें से कौन-सी रचनाएँ graphic narratives हैं?
+[list]
+EXP: *Bhimayana* Gond कला में Ambedkar का जीवन बताती है, *Munnu* Malik Sajad की है, और *This Side, That Side* Partition की चित्रकथाओं का संग्रह है। *A Fine Balance* Rohinton Mistry का गद्य उपन्यास है।
+N: 66
+T: *Panchatantra*
+Q: *Panchatantra* के बारे में इनमें से कौन-से कथन सही हैं?
+A. यह *Hitopadesha* से निकला है।
+B. यह एक राजा के बेटों को समझदारी का आचरण सिखाता है।
+C. पहली पुस्तक में एक कछुआ, एक हिरन और एक गाय हैं।
+D. *Tantrakhyayika* इसके सबसे पुराने रूपों में से है।
+E. इसके पाँच भाग हैं।
+EXP: *Pancha* का अर्थ है पाँच। *Hitopadesha* बाद की रचना है और वह *Panchatantra* से सामग्री लेती है, इसका उलटा नहीं। पहली पुस्तक एक शेर, एक बैल और दो सियारों के बारे में है।
+N: 67
+T: Aboriginal लेखन, Australia
+Q: इनमें से किन लेखकों ने Australia के Aboriginal आंदोलनों में महत्वपूर्ण भूमिका निभाई?
+[list]
+EXP: ये तीनों Aboriginal लेखक और कार्यकर्ता हैं। Oodgeroo Noonuccal पहले Kath Walker के नाम से जानी जाती थीं। Judith Wright लुभाती हैं, क्योंकि उन्होंने Aboriginal अधिकारों का समर्थन किया, पर वे Australia की एक श्वेत कवयित्री थीं।
+N: 68
+T: Bhavabhuti, *Uttararamacharita*
+Q: Bhavabhuti के *Uttararamacharita* के बारे में इनमें से कौन-से कथन सही हैं?
+A. इसके दो बड़े खंड हैं।
+B. Act I में केवल Rama का जन्म और बचपन है।
+C. यह *Ramayana* पर आधारित है।
+D. इसका विषय *Ramayana* के अंतिम कांड से लिया गया है।
+E. Act II में Sita ऋषि Visvamitra के यहाँ शरण लेती हैं।
+EXP: *Uttara* का अर्थ है "बाद का": नाटक Rama के बाद के जीवन के बारे में है और *Uttarakanda* से लिया गया है, जहाँ वे Sita को दूर भेज देते हैं। परंपरा में Sita को शरण Valmiki के यहाँ मिलती है, Visvamitra के यहाँ नहीं।
+N: 69
+T: शब्द और उन्हें गढ़ने वाले
+Q: इनमें से कौन-से कथन सही हैं?
+A. "Performativity" शब्द Derrida ने गढ़ा।
+B. "Meme" शब्द Richard Dawkins ने गढ़ा।
+C. "Culture industry" शब्द Adorno और Horkheimer ने गढ़ा।
+D. "Ideological State Apparatus" शब्द Bakhtin ने गढ़ा।
+E. "Womanism" शब्द Alice Walker ने गढ़ा।
+EXP: "Ideological State Apparatus" Althusser का शब्द है। Performative की जड़ J. L. Austin की speech-act theory में है, और Judith Butler ने performativity को gender studies के केंद्र में रखा।
+N: 70
+T: Partition की कहानियाँ
+Q: इनमें से कौन-सी कहानियाँ भारत के Partition के बारे में हैं?
+[list]
+EXP: ये कहानियाँ Saadat Hasan Manto, Qurratulain Hyder और Rajinder Singh Bedi की हैं। "Gharwali" Ismat Chughtai की है और "Rudali" Mahasweta Devi की, और इन दोनों में से कोई भी Partition के बारे में नहीं है।
+N: 71
+T: आलोचना के शब्द, सही कथन
+Q: इनमें से कौन-से कथन सही हैं?
+A. "Nation language" शब्द Derek Walcott ने गढ़ा।
+B. "Poetic justice" शब्द Thomas Rymer ने गढ़ा।
+C. "Neo-colonialism" शब्द Ngugi wa Thiong'o ने गढ़ा।
+D. "Nihilism" शब्द Turgenev ने *Fathers and Sons* में बनाया।
+E. Caxton ने Malory की *Le Morte d'Arthur* की भूमिका में उत्तर-मध्यकालीन साहित्य के नौ नायकों की सूची दी।
+EXP: "Nation language" Caribbean English के लिए Kamau Brathwaite का शब्द है। "Neo-colonialism" सबसे बढ़कर Kwame Nkrumah से जुड़ा है। Turgenev ने "nihilism" को मशहूर किया, हालाँकि शब्द ख़ुद उनके उपन्यास से पुराना है।
+N: 72
+T: Harlem Renaissance
+Q: इनमें से कौन-से लेखक Harlem Renaissance से जुड़े थे?
+[list]
+EXP: Locke ने *The New Negro* (1925) का संपादन किया, Hughes इस आंदोलन के सबसे प्रमुख कवि थे, और Hurston ने *Their Eyes Were Watching God* (1937) लिखा। Jamison और King आज के लेखक हैं।
+N: 74
+T: *MLA Handbook*, inclusive language
+Q: *MLA Handbook* के 9वें संस्करण का अध्याय "Principles of Inclusive Language" किन सिद्धांतों पर ज़ोर देता है?
+A. दूसरों के अनुभवों को नकारात्मक ढंग से आँकने से बचिए।
+B. कोई शब्द अपमानजनक तो नहीं, यह शब्दकोश में जाँचिए।
+C. सर्वनामों का ख़ूब प्रयोग कीजिए।
+D. capitalization और styling के लिए कोई भी format अपना लीजिए।
+E. किसी व्यक्ति की पहचान तब बताइए जब वह प्रासंगिक हो।
+EXP: यह अध्याय 9वें संस्करण (2021) में नया जुड़ा था। यह लेखकों से कहता है कि सर्वनाम सोच-समझकर चुनें और styling एक जैसी रखें। इसलिए "ख़ूब प्रयोग" और "कोई भी format" दोनों ग़लत हैं।
+N: 75
+T: आलोचना के शब्द, सही कथन
+Q: इनमें से कौन-से कथन सही हैं?
+A. Plato ने "diegesis" का प्रयोग कथन (statement) के अर्थ में किया और Aristotle ने वर्णन (narration) के अर्थ में।
+B. Foucault का "biopolitics" सरकारों की उन कोशिशों को बताता है जिनसे वे जनसंख्या और जीवन की समस्याओं को तर्कसंगत व्यवस्था में लाना चाहती हैं।
+C. hypertext दूसरे दर्जे का (second degree) साहित्य है, जो किसी hypotext से निकलता है।
+D. "Desiring machines" की धारणा Antonio Gramsci ने दी।
+E. dream work सपने की कच्ची सामग्री को उसके manifest content में बदलता है।
+EXP: "Desiring machines" Deleuze और Guattari की *Anti-Oedipus* से आता है, इसलिए D वाला हर विकल्प हट जाता है। hypertext और hypotext की जोड़ी Gérard Genette की है, और dream work Freud का।
+N: 76
+T: Restoration comedy
+Q: comedies का उनके नाटककारों से मिलान कीजिए।
+[table]
+EXP: Etherege के नाटक (1676) में rake Dorimant है और Wycherley के नाटक (1675) में Horner। *The Old Bachelor* (1693) Congreve की पहली सफलता थी। Vanbrugh वास्तुकार भी थे।
+N: 77
+T: भारतीय मिथकों की नई प्रस्तुतियाँ
+Q: मिथकों की इन आधुनिक प्रस्तुतियों का उनके लेखकों से मिलान कीजिए।
+[table]
+EXP: *War of Lanka* Amish की Ram Chandra शृंखला का हिस्सा है। Neelakantan महाकाव्यों को हारने वाले पक्ष की ओर से सुनाते हैं, और Kané उपेक्षित स्त्रियों की ओर से।
+N: 78
+T: Victorian कवि
+Q: रचनाओं का कवियों से मिलान कीजिए।
+[table]
+EXP: *Dramatic Lyrics* (1842) में "My Last Duchess" है। *Sonnets from the Portuguese* अनुवाद नहीं हैं: वे Browning के लिए लिखी Elizabeth Barrett की प्रेम कविताएँ हैं।
+N: 79
+T: महिला उपन्यासकार
+Q: महिला उपन्यासकारों का उनके उपन्यासों से मिलान कीजिए।
+[table]
+EXP: *Evelina* (1778) पत्रों में लिखा उपन्यास है, *Agnes Grey* (1847) governess के रूप में Anne Brontë के अपने काम पर आधारित है, और *The Good Earth* (1931) ग्रामीण China की कहानी है। Buck और Gordimer दोनों को Nobel मिला है।
+N: 80
+T: साहित्यिक पुरस्कार, शुरुआत के वर्ष
+Q: पुरस्कारों और पदों का उस वर्ष से मिलान कीजिए जिसमें वे शुरू हुए।
+[table]
+EXP: 1668 में Dryden पहले आधिकारिक Poet Laureate बने। Booker Prize की स्थापना 1968 में हुई और वह पहली बार 1969 में दिया गया। यह बारीकी अक्सर भ्रम पैदा करती है।
+N: 81
+T: Aboriginal महिला लेखक, Australia
+Q: Australia के Aboriginal लेखकों का उनकी रचनाओं से मिलान कीजिए।
+[table]
+EXP: *My Place* (1987) Sally Morgan का मशहूर पारिवारिक इतिहास है। Doris Pilkington Garimara ने *Follow the Rabbit-Proof Fence* भी लिखी, और Alexis Wright ने बाद में *Carpentaria* लिखी।
+N: 82
+T: African और Caribbean गद्य
+Q: लेखकों का उनकी रचनाओं से मिलान कीजिए।
+[table]
+EXP: *There Was a Country* (2012) Biafra युद्ध के बारे में Achebe का संस्मरण है। *Discourse on Colonialism* (1950) Césaire की है, जो Martinique में Fanon के शिक्षक थे।
+N: 83
+T: उपन्यासकार और उनके कथन
+Q: कथनों का उपन्यासकारों से मिलान कीजिए।
+| A. "Happiness is but the occasional episode in a general drama of pain." | I. D. H. Lawrence |
+| B. "Be still when you have nothing to say..." | II. Charles Dickens |
+| C. कहा जाता है कि eternity समय का अभाव है, समय का विस्तार नहीं। | III. Thomas Hardy |
+| D. "Vices are sometimes only virtues carried to excess." | IV. Graham Greene |
+EXP: पहली उदास पंक्ति Hardy की *The Mayor of Casterbridge* के अंत के पास आती है, और इसी से विकल्प c तुरंत तय हो जाता है। eternity वाला विचार Greene की *The End of the Affair* से है।
+N: 84
+T: दलित लेखक और उनकी भाषाएँ
+Q: दलित लेखकों का उन भाषाओं से मिलान कीजिए जिनमें वे लिखते हैं।
+| A. Lal Singh Dil | I. हिंदी |
+| B. Urmila Pawar | II. कन्नड़ |
+| C. Tulsi Ram | III. पंजाबी |
+| D. Devanur Mahadeva | IV. मराठी |
+EXP: Urmila Pawar ने *Aaydan* (*The Weave of My Life*) मराठी में लिखी, Tulsi Ram ने *Murdahiya* हिंदी में और Devanur Mahadeva ने *Kusumabale* कन्नड़ में।
+N: 85
+T: सांस्कृतिक आलोचक और उनकी रचनाएँ
+Q: विचारकों का उनकी रचनाओं से मिलान कीजिए।
+[table]
+EXP: Williams ने "structure of feeling" का प्रयोग सबसे पहले *Preface to Film* (1954, Michael Orrom के साथ) में किया। Marcuse Frankfurt School के थे, और Hoggart ने Birmingham Centre की स्थापना की।
+N: 86
+T: Diaspora लेखक
+Q: लेखकों का उनकी रचनाओं से मिलान कीजिए।
+[table]
+EXP: *Knife* (2024) में Rushdie ने 2022 में अपने ऊपर हुए हमले का वर्णन किया है। *From Heaven Lake* Seth की यात्रा-पुस्तक है, जिसमें वे China से Tibet होते हुए, रास्ते में lift लेकर, घर लौटते हैं।
+N: 87
+T: साहित्य और भाषा के शब्द
+Q: शब्दों का उनकी परिभाषाओं से मिलान कीजिए।
+| A. Epigram | I. ऐसा अनुयायी जो किसी ज़्यादा प्रतिष्ठित लेखक से कमतर हो |
+| B. Epigone | II. किसी स्वर ध्वनि या syllable को दबाकर बोलना या छोड़ देना |
+| C. Diegesis | III. छोटी, चतुराई भरी कविता या गद्य में कसा हुआ चतुर कथन |
+| D. Elision | IV. आधुनिक narratology में वर्णित घटनाओं का स्तर, जो वर्णन करने की क्रिया से अलग है |
+EXP: "over" की जगह "o'er" elision है। epigram (चतुर कथन) को epigraph (रचना के आरंभ में दिया उद्धरण) या epitaph (क़ब्र पर लिखे शब्द) से मत मिलाइए।
+N: 88
+T: Theatres और theatre आंदोलन
+Q: theatres या आंदोलनों का उनसे जुड़े व्यक्ति से मिलान कीजिए।
+[table]
+EXP: Yeats और Lady Gregory ने Dublin में Abbey की स्थापना की (1904)। Esslin ने कोई theatre नहीं बनाया: उन्होंने अपनी किताब *The Theatre of the Absurd* (1961) में इस आंदोलन को नाम दिया। Henslowe Elizabethan दौर के theatre मालिक थे।
+N: 89
+T: आलोचना के शब्द और उनके रचयिता
+Q: शब्दों का विचारकों से मिलान कीजिए।
+[table]
+EXP: Bloom की *The Anxiety of Influence* (1973) मानती है कि सशक्त कवि अपने पूर्ववर्तियों से संघर्ष करते हैं। Williams ने "cultural materialism" का प्रयोग संस्कृति के प्रति अपने Marxist दृष्टिकोण के लिए किया।
+N: 90
+T: शब्द और भाषा के पारिभाषिक शब्द
+Q: शब्दों का उनके अर्थों से मिलान कीजिए।
+| A. Portmanteau word | I. समय के साथ भाषाओं के विकास का अध्ययन |
+| B. Philology | II. ऐसी भाषा जो विचार नहीं, बल्कि माहौल बनाने और भाव जताने के काम आए |
+| C. Phatic language | III. दो या ज़्यादा शब्दों को जोड़कर बना शब्द |
+| D. Phantom word | IV. ऐसा शब्द जो किसी लिपिक, मुद्रक या कोशकार की भूल से अस्तित्व में आया |
+EXP: "Brunch" एक portmanteau word है, और इस शब्द का यह अर्थ Lewis Carroll की देन है। "Nice day, isn't it?" जैसी हल्की-फुल्की बातचीत phatic है। यह शब्द मानवविज्ञानी Malinowski का है।
+N: 91
+T: Kamala Das, "Words"
+Q: कविता के एक मुख्य विषय का सबसे अच्छा सार क्या है?
+a) शब्द मनुष्य के अस्तित्व से अलग, स्वतंत्र रूप से भी हो सकते हैं
+b) शब्दों की बढ़त या प्रवाह को रोका नहीं जा सकता
+c) शब्द पेड़ों पर उग सकते हैं
+d) शब्द प्रकृति से जन्म लेते हैं
+EXP: कविता जैसे शुरू होती है वैसे ही ख़त्म होती है: शब्द आते ही रहते हैं, हालाँकि वक्ता उन्हें मुसीबत कहती है। विकल्प c एक simile को शाब्दिक अर्थ में ले लेता है।
+N: 92
+T: Kamala Das, "Words"
+Q: कविता का कौन-सा बिंब (image) शब्दों का विनाशकारी रूप दिखाता है?
+a) शब्दों का बढ़ना कभी रुकता ही नहीं लगता
+b) शब्द "blast of burning air" हैं, यानी जलती हवा का झोंका
+c) शब्द वक्ता पर वैसे उगते हैं जैसे पेड़ पर पत्ते
+d) शब्द भीतर गहरे बसे मौन से आते हैं
+EXP: जलती हवा चोट पहुँचाती है, जैसे उसी सूची के समुद्र और चाकू। बाक़ी तीन बिंब बढ़ने और उत्पत्ति के बारे में हैं।
+N: 93
+T: Kamala Das, "Words"
+Q: इनमें से किसका प्रयोग कविता में शब्दों के metaphor के रूप में नहीं हुआ है?
+a) चाकू
+b) समुद्र
+c) पेड़
+d) गला
+EXP: गला वह है जिसे चाकू काट सकता है, इसलिए वह शिकार का प्रतीक है, शब्दों का नहीं। चाकू, समुद्र और पेड़ तीनों उन बिंबों में आते हैं जिनसे शब्दों का वर्णन होता है।
+N: 94
+T: Kamala Das, "Words"
+Q: कविता की पहली पंक्ति में, जहाँ "words" शब्द दोहराया गया है, कौन-सी काव्य-युक्ति (poetic device) है?
+EXP: असर दोहराव से पैदा होता है, और सूची में दोहराव की युक्ति केवल anaphora है। जाँच: कड़े अर्थ में anaphora लगातार आने वाली पंक्तियों या उपवाक्यों के आरंभ में किसी शब्द को दोहराना है, इसलिए इस पंक्ति के लिए सीधा "repetition" कहना बेहतर होता।
+N: 95
+T: Kamala Das, "Words"
+Q: शैली और रूप में यह कविता सबसे ज़्यादा किससे मिलती है?
+EXP: Open या free verse में कोई तय metre या rhyme नहीं होती, जैसा इस कविता में है। Sonnet में तय ढाँचे की चौदह पंक्तियाँ होती हैं, और ode औपचारिक और विस्तृत होता है।
+N: 96
+T: Gandhi, बच्चे और शांति
+Q: "a real war against war" में "a real war" का क्या अर्थ है?
+a) अपने बड़ों और माता-पिता से युद्ध
+b) सामाजिक-सांस्कृतिक युद्ध
+c) राजनीतिक युद्ध
+d) अपने अहंकार और पूर्वाग्रहों के विरुद्ध युद्ध
+EXP: Gandhi लोगों के भीतर बदलाव चाहते हैं, उनके बीच एक और लड़ाई नहीं। बच्चों के सामने विनम्र होने का अर्थ है अहंकार छोड़ना, इसलिए d सबसे ठीक बैठता है।
+N: 97
+T: Gandhi, बच्चे और शांति
+Q: कौन-सा वाक्य गद्यांश के मुख्य संदेश का सबसे अच्छा सार है?
+a) अपनी ग़लतियों से केवल मूर्ख सीखता है; बुद्धिमान दूसरों की ग़लतियों से सीखता है
+b) सबसे बुद्धिमान व्यक्ति भी बच्चों से बेहिसाब सीख सकता है
+c) अपने पिता को पहचानने वाला बच्चा समझदार होता है
+d) जला हुआ बच्चा आग से डरता है
+EXP: गद्यांश आम भूमिकाओं को उलट देता है: बड़े छात्र हैं और बच्चे शिक्षक। विकल्प c और d में बच्चों का नाम आता है, पर वे दूसरे विषयों की कहावतें हैं।
+N: 98
+T: Gandhi, बच्चे और शांति
+Q: लेखक जब कहते हैं कि वे ईश्वर की इच्छा मानने की कोशिश करते हैं, तो "will of God" से उनका क्या अर्थ है?
+a) बड़ों के सामने झुकना और उनसे सीखना
+b) ईश्वर में आस्था रखना और आँख मूँदकर शास्त्रों को मानना
+c) प्रार्थना में समय लगाना और अनुष्ठान ठीक से करना
+d) ज्ञान सीखने के लिए विनम्रता और निश्छलता के साथ बच्चों की ओर मुड़ना
+EXP: गद्यांश में ईश्वर की इच्छा बच्चों से सीखने से जुड़ी है। अनुष्ठान और शास्त्रों के अंधे पालन की बात कहीं नहीं आती, और विकल्प a ग़लत शिक्षक बताता है।
+N: 99
+T: Gandhi, बच्चे और शांति
+Q: गद्यांश के अनुसार दुनिया में शांति और प्रेम फैलाने के लिए क्या चाहिए?
+a) समाज में सामाजिक अनुशासन हो
+b) स्वाभाविक निश्छलता (natural innocence) को बचाए रखना
+c) शांति और प्रेम पर बहुपक्षीय सम्मेलन और संगोष्ठियाँ
+d) स्कूल और कॉलेज में शांति और प्रेम की पढ़ाई
+EXP: गद्यांश कहता है कि बच्चे अपनी स्वाभाविक निश्छलता में बड़े हों तो शांति अपने आप आएगी। वह प्रस्तावों (resolutions) को निष्फल कहता है, इसलिए सम्मेलन वाला विकल्प हट जाता है।
+N: 100
+T: Gandhi, बच्चे और शांति
+Q: यह किस तरह का गद्यांश है?
+a) Expository (जानकारी समझाने वाला)
+b) Persuasive (मनाने वाला)
+c) Descriptive (वर्णन करने वाला)
+d) Analytical (विश्लेषण करने वाला)
+EXP: लेखक अपना विश्वास बताते हैं और पाठक से भी उसे अपनाने का आग्रह करते हैं, इसलिए गद्यांश persuasive है। Expository लेखन किसी का पक्ष लिए बिना विषय समझाता।

@@ -1,0 +1,202 @@
+N: 1
+T: Dickens का A Tale of Two Cities
+Q: Dickens का *A Tale of Two Cities* किन दो शहरों में घटित होता है?
+EXP: यह उपन्यास (1859) French Revolution से पहले और उसके दौरान London और Paris के बीच चलता है। Dickens ने Carlyle के इतिहास *The French Revolution* से सामग्री ली।
+
+N: 2
+T: Poe का short story का सिद्धांत
+Q: Edgar Allan Poe ने "the prose tale" की क्या परिभाषा दी?
+a) ऐसा narrative जो एक ही बैठक में, आधे घंटे से दो घंटे में, पढ़ा जा सके
+b) ऐसा narrative जो पाँच मिनट या उससे कम में पढ़ा जा सके
+c) ऐसा narrative जो एक ही बैठक में, एक से चार घंटे में, पढ़ा जा सके
+d) ऐसा narrative जो आधे घंटे से कम में पूरा हो जाए
+EXP: Poe ने यह पैमाना Hawthorne की *Twice-Told Tales* की अपनी 1842 की समीक्षा में दिया। एक ही बैठक इसलिए ज़रूरी है कि बीच में रुकने से वह "unity of effect" बिगड़ जाएगी जिसकी वे कहानी से माँग करते हैं।
+
+N: 3
+T: Bakhtin का Discourse in the Novel
+Q: "Discourse in the Novel" निबंध किसने लिखा?
+EXP: यह निबंध 1930 के दशक में लिखा गया और English पाठकों तक *The Dialogic Imagination* (1981) में पहुँचा। यह heteroglossia को समझाता है, यानी उपन्यास के भीतर की अनेक सामाजिक आवाज़ों को। Dostoevsky Bakhtin का बड़ा उदाहरण हैं, लेखक नहीं।
+
+N: 4
+T: Austen का Persuasion
+Q: इनमें से कौन Jane Austen के *Persuasion* का character नहीं है?
+EXP: Mary Crawford *Mansfield Park* की character है। *Persuasion* में Lady Russell, Sir Walter Elliot की बेटी Anne को Wentworth का साथ छोड़ने के लिए मना लेती हैं, और दोनों आठ साल बाद फिर मिलते हैं।
+
+N: 5
+T: Behn का Oroonoko
+Q: इनमें से कौन-सी रचनाएँ prose romances हैं?
+a) *The Pilgrim's Progress* और *The Spectator*
+b) *Oroonoko* और *The Fair Jilt*
+c) *Pamela* और *Clarissa*
+d) *Amelia* और *Ferdinand Count Fathom*
+EXP: दोनों Aphra Behn की छोटी गद्य रचनाएँ हैं, जो 1688 में प्रकाशित हुईं और जिनमें दूर-देश के परिवेश और उग्र भावनाएँ हैं। *Pamela* और *Clarissa* पत्रों में लिखे Richardson के उपन्यास हैं, और *The Spectator* एक पत्रिका है।
+
+N: 6
+T: Kamala Das की An Introduction
+Q: Kamala Das की "An Introduction" किस तरह की रचना है?
+a) लोगों के अधिकारों और स्वतंत्रता के बारे में एक कहानी
+b) उनकी आत्मकथा *My Story* की भूमिका
+c) प्रतिरोध और विरोध की कविता
+d) gender rights पर एक निबंध
+EXP: *Summer in Calcutta* (1965) की यह कविता अंग्रेज़ी में लिखने के उनके अधिकार का बचाव करती है और स्त्रियों के लिए तय भूमिकाओं को ठुकराती है। शीर्षक भ्रम पैदा करता है: यह किसी किताब का नहीं, ख़ुद कवयित्री का परिचय है।
+
+N: 7
+T: Emerson की Nature
+Q: किस रचना को Transcendentalism पर एक छोटा ग्रंथ माना जाता है?
+EXP: अंतिम key *Nature* और *Walden* दोनों को सही मानती है। Emerson की *Nature* (1836) इस आंदोलन का छोटा संस्थापक वक्तव्य है, जबकि *Walden* (1854) उससे बहुत लंबी है और Transcendentalist विचारों को जीवन में उतारने का विवरण है।
+
+N: 8
+T: Gramsci की Prison Notebooks
+Q: Antonio Gramsci की *Prison Notebooks* का मुख्य विषय क्या है?
+a) औपनिवेशिक शासन में एक क़ैदी की पीड़ा
+b) प्रेम और romance की यादें
+c) दर्शन, संस्कृति, साहित्य और बुद्धिजीवियों की भूमिका
+d) उपनिवेशवाद में Black लोगों का शोषण
+EXP: Gramsci ने ये notebooks Italy की एक Fascist जेल में लिखीं। इनमें hegemony और "organic intellectual" के उनके विचार हैं, जो cultural studies के केंद्र में आ गए।
+
+N: 9
+T: Foucault और panopticism
+Q: "panopticism" शब्द किसने गढ़ा?
+EXP: Foucault ने *Discipline and Punish* (1975) में इसका प्रयोग ऐसे समाज के लिए किया जिसमें लोग ख़ुद पर नज़र रखते हैं, क्योंकि हो सकता है कि उन पर नज़र रखी जा रही हो। स्वयं Panopticon, यानी एक आदर्श जेल का नक़्शा, Jeremy Bentham ने बनाया था।
+
+N: 10
+T: Thoreau की Walden
+Q: किसने लिखा कि "the unquestionable ability of man to elevate his life by a conscious endeavor" से ज़्यादा उत्साह देने वाला कोई तथ्य नहीं है, यानी सचेत प्रयास से अपने जीवन को ऊँचा उठाने की मनुष्य की असंदिग्ध क्षमता से?
+EXP: यह वाक्य *Walden* (1854) के अध्याय "Where I Lived, and What I Lived For" से है। Emerson, जो Thoreau के मित्र और गुरु थे, स्वाभाविक ग़लत विकल्प हैं।
+
+N: 11
+T: Bacon का Novum Organum
+Q: Francis Bacon की कौन-सी रचना नए तर्कशास्त्र, यानी inductive method (आगमन पद्धति), को सामने रखती है?
+EXP: *Novum Organum* (1620) का अर्थ है "नया साधन", और इसे Aristotle के तर्कशास्त्र *Organon* की जगह लेनी थी। *De Augmentis*, *The Advancement of Learning* का बढ़ाया हुआ Latin रूप है।
+
+N: 12
+T: Tolstoy का Anna Karenina
+Q: कौन-सा उपन्यास इस पंक्ति से शुरू होता है: "All happy families are alike; every unhappy family is unhappy in its own way"?
+EXP: यह पंक्ति Tolstoy के *Anna Karenina* की शुरुआत है और सीधे Oblonsky परिवार की परेशानियों में ले जाती है। *War and Peace* St Petersburg की एक दावत से शुरू होता है, जहाँ Napoleon की चर्चा चल रही है।
+
+N: 13
+T: Hardy का Jude the Obscure
+Q: Thomas Hardy का कौन-सा उपन्यास पहले संक्षिप्त रूप में *Hearts Insurgent* नाम से प्रकाशित हुआ था?
+EXP: इसका काटा-छाँटा रूप Harper's में 1894-95 में धारावाहिक छपा, और पूरा उपन्यास 1895 में आया। इस पर हुए हमलों ने Hardy को उपन्यास से कविता की ओर मोड़ने में भूमिका निभाई।
+
+N: 14
+T: Tolstoy का Anna Karenina
+Q: *Anna Karenina* के बारे में कौन-सा कथन सत्य नहीं है?
+a) यह 1872 में प्रकाशित हुआ।
+b) यह आठ भागों में लिखा गया है।
+c) यह दो प्रमुख characters, Anna और Konstantin Levin, की कथा कहता है।
+d) स्त्रियों के चित्रण में यह क्रांतिकारी है।
+EXP: यह उपन्यास 1875 से 1877 तक धारावाहिक छपा और 1878 में किताब के रूप में आया। Levin की कथा Anna की कथा के साथ-साथ चलती है, और आठवाँ भाग Anna की मृत्यु के बाद का है।
+
+N: 15
+T: Dostoevsky की Notes from Underground
+Q: कौन-सी रचना इन शब्दों से शुरू होती है: "I am a sick man... I am a spiteful man"?
+a) Gabriel García Márquez का *Love in the Time of Cholera*
+b) Dostoevsky की *Notes from Underground*
+c) Albert Camus का *The Plague*
+d) Daniel Defoe का *A Journal of the Plague Year*
+EXP: 1864 के इस novella में बेनाम Underground Man इसी तरह अपना परिचय देता है। इसे अक्सर existentialism का पूर्वगामी माना जाता है। बाक़ी तीनों शीर्षक इसलिए दिए गए हैं कि उनमें बीमारी का ज़िक्र है।
+
+N: 16
+T: शब्द-निर्माण: blending
+Q: Portmanteau word क्या होता है?
+a) ऐसा शब्द जो सुनने में दूसरे शब्द जैसा हो पर जिसका अर्थ अलग हो
+b) दो या अधिक शब्दों या उनके टुकड़ों को मिलाकर बना शब्द
+c) ऐसा नया शब्द जो किसी मौजूदा शब्द के टुकड़ों के बिना बना हो
+d) एक भाषा से दूसरी भाषा में लिया गया शब्द
+EXP: "Brunch" (breakfast और lunch) और "smog" (smoke और fog) इसके उदाहरण हैं। इस शब्द को यह अर्थ Lewis Carroll के Humpty Dumpty ने दिया। विकल्प (a) homophone है और (d) loan word।
+
+N: 17
+T: Bharata का Natyasastra
+Q: Bharata ने नाट्यकला के अपने ग्रंथ में drama के कितने प्रमुख रूप बताए हैं?
+a) सात
+b) तीन
+c) चार
+d) दस
+EXP: *Natyasastra* नाटक के दस प्रकार गिनाता है, जिन्हें *dasarupaka* कहते हैं, और उनमें *nataka* और *prakarana* मुख्य हैं। Dhananjaya के बाद के ग्रंथ *Dasarupa* का नाम इसी संख्या से आया है।
+
+N: 18
+T: Bhasa
+Q: इनमें से सबसे प्राचीन भारतीय नाटककार कौन है?
+EXP: ख़ुद Kalidasa ने Bhasa का नाम एक प्रतिष्ठित नाटककार के रूप में लिया है, इसलिए Bhasa उनसे पहले के ही होंगे। उनके माने जाने वाले नाटकों में *Svapnavasavadattam* सबसे प्रसिद्ध है।
+
+N: 19
+T: Interlude
+Q: England में विधिवत drama से ठीक पहले कौन-सा रूप आया?
+EXP: विकास का सामान्य क्रम यह है: liturgical play, miracle play, morality play और interlude, और फिर नियमित comedy और tragedy। Interludes छोटी और अक्सर हास्य रचनाएँ थीं; इनमें मुख्य नाम John Heywood का है।
+
+N: 20
+T: University Wits
+Q: University Wits के नाटकों में मिलने वाले heroic treatment के लिए इनमें से किसकी ज़रूरत नहीं थी?
+a) भव्य वर्णन
+b) लंबे, उमड़ते हुए भाषण
+c) हिंसक घटनाओं और उग्र भावनाओं का चित्रण
+d) साधारण लोगों का जीवन
+EXP: Marlowe, Kyd, Greene और Peele जैसे University Wits को महान नायक, ऊँची भाषा और हिंसक घटनाएँ पसंद थीं। *Tamburlaine* इसका आदर्श नमूना है: वह एक विजेता है, साधारण आदमी नहीं।
+
+N: 21
+T: Goldsmith का She Stoops to Conquer
+Q: *She Stoops to Conquer* के बारे में कौन-सा कथन सही नहीं है?
+a) इसका plot चतुराई से बना और जीवंत है।
+b) इसमें उत्कृष्ट characters नहीं हैं।
+c) इसकी शैली चुलबुली और आनंद देने वाली है।
+d) इसमें Restoration comedy वाली अश्लीलता नहीं है।
+EXP: Tony Lumpkin, Mr Hardcastle और Kate English comedy के सबसे प्रिय characters में हैं। Goldsmith का यह नाटक (1773) sentimental comedy के मुक़ाबले "laughing comedy" को वापस लाया, और वह भी Restoration के भद्देपन के बिना।
+
+N: 22
+T: Said की Orientalism
+Q: Edward Said की चर्चा में "being a White Man" वाक्यांश किसका सूचक है?
+a) दूसरों पर हावी रहने वाला आदमी
+b) ख़ुद को महान समझने की सनक वाला आदमी (megalomaniac)
+c) double consciousness वाला आदमी
+d) औपनिवेशिक सत्ता का एक रूप
+EXP: *Orientalism* में Said, Kipling के समय के "White Man" को एक विचार और एक भूमिका मानते हैं, यानी बोलने और व्यवहार करने का ऐसा ढंग जिसमें दूसरों पर सत्ता निहित थी। "Double consciousness" W. E. B. Du Bois का शब्द है, जो Black Americans के अनुभव के लिए है।
+
+N: 23
+T: Shairp की Aspects of Poetry
+Q: किस किताब में यह प्रश्न आता है: "Did not Shakespeare hate and despise Iago and Edmund?"
+EXP: *Aspects of Poetry* (1881) में J. C. Shairp के Oxford में दिए व्याख्यान संकलित हैं। Sidney की *Apology* Shakespeare के महान नाटकों से पहले लिखी गई थी, *Kings of Norway* Carlyle की है और *The Fool of Quality* Henry Brooke का उपन्यास है।
+
+N: 24
+T: Showalter और gynocriticism
+Q: Gynocriticism का आशय क्या है?
+a) feminist चेतना
+b) स्त्रियों पर पुरुषों का लिखा साहित्य
+c) पुरुषों के लिखे ग्रंथों का विश्लेषण
+d) स्त्रियों के बारे में स्त्रियों के लेखन की रचना और उसका विश्लेषण
+EXP: Elaine Showalter ने यह शब्द उस आलोचना के लिए प्रयोग किया जो स्त्रियों का लेखक के रूप में अध्ययन करती है: उनका इतिहास, विषय और रूप। पुरुषों के लेखन में स्त्री की छवि पढ़ना, यानी विकल्प (c), वह है जिसे वे "feminist critique" कहती हैं।
+
+N: 25
+T: Amitav Ghosh का The Calcutta Chromosome
+Q: *The Calcutta Chromosome* (1995) किसने लिखा?
+EXP: Ghosh का यह उपन्यास science fiction, रहस्य और Ronald Ross के malaria पर शोध के इतिहास को मिलाता है। इसे Arthur C. Clarke Award मिला।
+
+N: 26
+T: Deleuze और Guattari: minor literature
+Q: Gilles Deleuze के अनुसार minor literature की पहचान किससे होती है?
+a) भौतिक यथार्थ का deconstruction
+b) भाषा का deterritorialisation
+c) Heteroglossia
+d) Metanarrative
+EXP: Deleuze और Guattari *Kafka: Toward a Minor Literature* (1975) में Kafka को अपना आदर्श बनाते हैं, जो Prague के यहूदी थे और German में लिखते थे। कोई अल्पसंख्यक समूह एक बड़ी भाषा का प्रयोग करता है और उसे उसकी अपनी ज़मीन से खींचकर दूर ले जाता है। Heteroglossia Bakhtin का शब्द है।
+
+N: 27
+T: Woolf का The Leaning Tower
+Q: Virginia Woolf किस रचना में तर्क देती हैं कि Chaucer के बाद के सभी लेखक मध्यवर्ग से आए हैं और उन्हें अच्छी, या कम से कम महँगी, शिक्षा मिली है?
+EXP: "The Leaning Tower" (1940) लेखक को वर्ग और शिक्षा की एक मीनार पर बैठा दिखाता है, जो 1914 के बाद झुकने लगी। *A Room of One's Own* लुभाता है, पर उसका तर्क स्त्रियों, पैसे और एक अपने कमरे के बारे में है।
+
+N: 28
+T: Cultural materialism
+Q: इनमें से कौन उससे जुड़ा नहीं है जिसे प्रश्नपत्र "Cultural Imperialism" कहता है?
+EXP: लगता है कि प्रश्न का आशय cultural materialism से है: Dollimore और Sinfield ने *Political Shakespeare* का संपादन किया, और यह शब्द Raymond Williams से आया है। Stanley Fish अपनी "interpretive communities" के साथ reader-response criticism में आते हैं।
+
+N: 29
+T: British Cultural Studies
+Q: इनमें से कौन-सा लेखक British Cultural Studies से जुड़ा नहीं है?
+EXP: Richards *Practical Criticism* वाले Cambridge के आलोचक हैं। Hoggart ने 1964 में Birmingham Centre for Contemporary Cultural Studies की स्थापना की, उनके बाद Hall ने उसका नेतृत्व किया, और Williams ने *Culture and Society* लिखी।
+
+N: 30
+T: Boulton की The Anatomy of Drama
+Q: किसने सच्चे नाटक को three-dimensional कहा, यानी "literature that walks and talks before our eyes"?
+EXP: यह वाक्यांश Marjorie Boulton की *The Anatomy of Drama* से है। उनका कहना है कि नाटक मंचन के लिए लिखा जाता है, केवल पढ़ने के लिए नहीं। उन्होंने *The Anatomy of Poetry* और *The Anatomy of Prose* भी लिखीं।
+

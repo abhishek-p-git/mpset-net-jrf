@@ -1,0 +1,329 @@
+N: 1
+T: Derrida, aporia
+Q: किसी पाठ (text) में जो न सुलझने वाली कठिनाइयाँ खुल सकती हैं, उनके लिए Derrida किस पद का प्रयोग करते हैं?
+EXP: *Aporia* ग्रीक में ऐसे रास्ते को कहते हैं जो आगे नहीं जाता। Deconstruction में यह वह बिंदु है जहाँ पाठ के अर्थ एक-दूसरे को रोक देते हैं और कोई फ़ैसला नहीं हो पाता। Erasure और supplement भी Derrida के शब्द हैं, लेकिन erasure का अर्थ है किसी पद को काटते हुए भी उसका प्रयोग करना, और supplement वह है जो जोड़ता भी है और जगह भी ले लेता है।
+
+N: 2
+T: Stoppard, Shakespeare in Love
+Q: इनमें से किस अंग्रेज़ नाटककार ने फ़िल्म *Shakespeare in Love* की पटकथा लिखी?
+EXP: Stoppard ने 1998 की यह फ़िल्म Marc Norman के साथ लिखी, और दोनों को original screenplay का Oscar साझा मिला। इसे उनके पहले के नाटक *Rosencrantz and Guildenstern Are Dead* से जोड़िए, जो इसी तरह Shakespeare के परदे के पीछे जाता है। Pinter ने भी *The French Lieutenant's Woman* जैसी कई पटकथाएँ लिखीं, पर यह नहीं।
+
+N: 3
+T: Romantic period, कालक्रम
+Q: इन्हें समय के क्रम में रखिए।
+1. Mary Wollstonecraft की *Vindication of the Rights of Woman*
+2. *Lyrical Ballads*
+3. फ़्रांसीसी क्रांति (The French Revolution)
+4. Percy की *Reliques of Ancient English Poetry*
+EXP: Percy की *Reliques* 1765 में आई, क्रांति 1789 में शुरू हुई, Wollstonecraft ने 1792 में लिखा और *Lyrical Ballads* 1798 में आई। Percy के ballad-संग्रह ने Romantic रुचि तैयार करने में मदद की, इसलिए वह सबसे पहले आएगा, और केवल विकल्प a, 4 से शुरू होता है।
+
+N: 4
+T: Conrad, Heart of Darkness
+Q: इनमें से किसमें मुख्य घटनाक्रम किसी और के मुँह से (second hand) सुनाया जाता है, एक ऐसी frame story के भीतर जो उसे घेरे रहती है?
+EXP: *Nellie* नाम की नौका पर एक अनाम narrator वह कथा हम तक पहुँचाता है जो Marlow वहाँ सुनाता है, इसलिए Kurtz के बारे में हम दो सुनाने वालों के ज़रिए जानते हैं। बाक़ी तीन उपन्यासों में ऐसा कोई बाहरी कथावाचक नहीं है।
+
+N: 5
+T: Irish Dramatic Movement
+Q: Irish Dramatic Movement का सूत्रपात किन लोगों ने किया?
+a) W. B. Yeats, Lady Gregory और Edward Martyn
+b) Jonathan Swift और उनके समकालीन
+c) H. Drummond, Edward Irving और John Ervine
+d) Oscar Wilde और उनके समकालीन
+EXP: Yeats, Lady Gregory और Martyn ने Irish Literary Theatre की योजना बनाई, जो 1899 में Dublin में खुला और जिससे 1904 में Abbey Theatre बना। Wilde Irish थे, लेकिन वे London के मंच के लिए लिखते थे और इस आंदोलन में उनकी कोई भूमिका नहीं थी।
+
+N: 6
+T: Chaucer, The Book of the Duchess
+Q: John of Gaunt की पत्नी Blanche की मृत्यु पर Chaucer ने कौन-सी कविता लिखी?
+EXP: Duchess of Lancaster, Blanche की मृत्यु 1368 में हुई। यह कविता एक dream vision है जिसमें काले वस्त्रों वाला एक knight अपनी प्रिया का शोक करता है, जिसका नाम White है। शीर्षक स्वयं duchess की ओर संकेत करता है।
+
+N: 7
+T: Gorboduc
+Q: *The Tragedy of Ferrex and Porrex* किस नाटक का दूसरा शीर्षक है?
+EXP: Ferrex और Porrex वे दो बेटे हैं जिनमें King Gorboduc अपना राज्य बाँट देता है। Thomas Norton और Thomas Sackville का यह नाटक 1561-62 की सर्दियों में Inner Temple में खेला गया और यह blank verse में पहली अंग्रेज़ी tragedy है। *Ralph Roister Doister* Udall की comedy है।
+
+N: 8
+T: Wright (Judith), ऑस्ट्रेलियाई कवयित्री
+Q: इनमें से कौन ऑस्ट्रेलिया का कवि है?
+EXP: *The Moving Image* और "Woman to Man" की रचयिता Judith Wright का जन्म New South Wales में हुआ था। Clarke Irish थे, Muir Scotland के Orkney से और Walcott Caribbean के St Lucia से थे।
+
+N: 9
+T: Johnson, Life of Dryden
+Q: एक महान लेखक ने दूसरे के बारे में कहा, "He found it [English] brick and left it marble"। किसने किसके बारे में कहा?
+a) Milton ने Shakespeare के बारे में
+b) Dryden ने Milton के बारे में
+c) Johnson ने Dryden के बारे में
+d) Jonson ने Shakespeare के बारे में
+EXP: Johnson अपनी "Life of Dryden" को इसी श्रद्धांजलि पर समाप्त करते हैं, उस काम के लिए जो Dryden ने अंग्रेज़ी कविता के लिए किया। यह बात मूल रूप से सम्राट Augustus और Rome नगर के बारे में कही गई थी। Ben Jonson ने Shakespeare की प्रशंसा दूसरी पंक्ति में की है: "not of an age, but for all time"।
+
+N: 10
+T: साहित्य का Nobel Prize
+Q: इनमें से कौन-सा लेखक Nobel पुरस्कार विजेता है?
+EXP: Seamus Heaney को 1995 में साहित्य का Nobel Prize मिला। Hughes, Poet Laureate थे, जो राजदरबार का पद है, Nobel Prize नहीं। जाँच: Toni Morrison को 1993 में Nobel मिला था, इसलिए विकल्प a भी सही है।
+
+N: 11
+T: अमेरिकी कवि, प्रसिद्ध पंक्तियाँ
+Q: हर पंक्ति का उसके कवि से मिलान कीजिए।
+[table]
+EXP: Whitman की "O Captain!" में Lincoln का शोक है और Frost की दो राहें "The Road Not Taken" से हैं। केवल ये दो जोड़े ही उत्तर तय कर देते हैं। Williams की पंक्ति "The Red Wheelbarrow" की शुरुआत है, और Death के साथ बग्घी की सवारी Dickinson की है।
+
+N: 12
+T: Swift, A Modest Proposal
+Q: Jonathan Swift के "A Modest Proposal" का मुख्य स्वर और रुख़ क्या है?
+a) comic (हास्यपूर्ण)
+b) solemn (गंभीर)
+c) hortatory (उपदेशात्मक, प्रेरित करने वाला)
+d) irony (व्यंग्यार्थ)
+EXP: 1729 के इस pamphlet में एक शांत, समझदार लगने वाली आवाज़ सुझाव देती है कि Ireland के ग़रीब अपने शिशुओं को भोजन के रूप में बेच दें, और Swift का आशय उस आवाज़ की बात से ठीक उल्टा है। ऊपर से ढंग solemn है, लेकिन वह गंभीर चेहरा भी irony का ही हिस्सा है।
+
+N: 13
+T: Auden, September 1, 1939
+Q: Auden की "September 1, 1939" में आरंभ में वक्ता New York की Fifty-Second Street के एक "dive" में बैठा है। यहाँ "dive" का अर्थ क्या है?
+a) bench (बेंच)
+b) night club (नाइट क्लब)
+c) house (घर)
+d) park (पार्क)
+EXP: "Dive" अमेरिकी slang में सस्ते और कुछ बदनाम-से bar या club को कहते हैं, और 1930 के दशक में Fifty-Second Street पर इनकी क़तार थी। यूरोप में युद्ध शुरू हो रहा है और वक्ता वहाँ बेचैन बैठा है।
+
+N: 14
+T: Ogden and Richards, Basic English
+Q: C. K. Ogden और I. A. Richards 1930 के दशक में क्या शुरू करने के लिए जाने जाते थे?
+EXP: दोनों ने 850 शब्दों की एक छोटी की हुई अंग्रेज़ी का प्रचार किया, जो Ogden की *Basic English* (1930) में दी गई है। उद्देश्य था संसार को एक आसान दूसरी भाषा देना। Practical criticism केवल Richards का है। जाँच: इस योजना का प्रचलित नाम Basic English है, इसलिए मानक स्रोत विकल्प d का समर्थन करते हैं।
+
+N: 15
+T: Sheridan, The Rivals
+Q: Mrs Malaprop इनमें से किस रचना में आती है?
+EXP: Mrs Malaprop, Sheridan की 1775 की comedy में Lydia Languish की aunt है, और भारी-भरकम शब्दों को ग़लत जगह बोलने की उसकी आदत से "malapropism" शब्द बना। उसे Goldsmith के *She Stoops to Conquer* की मूर्ख अधेड़ महिला Mrs Hardcastle से मत मिलाइए।
+
+N: 16
+T: Marlowe, जीवन और नाटक
+Q: Christopher Marlowe के बारे में इनमें से कौन-से कथन सत्य हैं?
+I. *Edward II* उनके जीवन के अंतिम वर्ष में लिखा गया।
+II. कई आलोचक *Doctor Faustus* को उनका सर्वश्रेष्ठ नाटक मानते हैं।
+III. उनका *Spanish Tragedy* इसके बहुत क़रीब दूसरे स्थान पर है।
+IV. Marlowe, Shakespeare से कम शिक्षित थे।
+a) I और II सत्य हैं।
+b) II और III सत्य हैं।
+c) II और IV सत्य हैं।
+d) III और IV सत्य हैं।
+EXP: कथन III सबसे तेज़ रास्ता है: *The Spanish Tragedy* Thomas Kyd का है। IV भी असत्य है, क्योंकि Marlowe ने Cambridge से degrees लीं और Shakespeare कभी विश्वविद्यालय नहीं गए। III और IV के हटते ही केवल विकल्प a बचता है।
+
+N: 17
+T: Aestheticism
+Q: "Art for Art's Sake" (कला कला के लिए) किसका नारा था?
+EXP: यह वाक्यांश फ़्रेंच *l'art pour l'art* का अनुवाद है, जो Gautier से जुड़ा है, और इंग्लैंड में इसे Swinburne, Pater और Wilde ने अपनाया। इसका कहना है कि कला को किसी नैतिक या उपयोगी उद्देश्य की ज़रूरत नहीं। Symbolists का मिज़ाज कुछ हद तक ऐसा ही था, लेकिन उनका लक्ष्य प्रतीकों के ज़रिए संकेत करना था।
+
+N: 18
+T: De Quincey, Confessions
+Q: *Confessions of an English Opium-Eater* किसने लिखी?
+EXP: अपनी लत और अपने सपनों का De Quincey का यह विवरण 1821 में *London Magazine* में और 1822 में पुस्तक के रूप में आया। Coleridge यहाँ जाल हैं, क्योंकि वे भी अफ़ीम लेते थे और उन्होंने "Kubla Khan" को इससे जोड़ा था।
+
+N: 19
+T: Chaucer, The Canterbury Tales
+Q: *The Canterbury Tales* के बारे में कौन-सा कथन सत्य है?
+a) "The General Prologue" *The Canterbury Tales* के साथ जोड़ा गया है।
+b) इस रचना में Chaucer कुल तीस कथाएँ कहते हैं।
+c) अपने लेखक की मृत्यु के समय *The Canterbury Tales* अधूरी रह गई थी।
+d) Wife of Bath, Clerk, Sir Gawain और Franklin इस रचना के पात्र और कथा सुनाने वाले हैं।
+EXP: General Prologue तीर्थयात्रियों का परिचय देता है और कथाओं के साथ चलता है। कथाएँ 24 हैं, तीस नहीं, और Sir Gawain तीर्थयात्री नहीं है, इसलिए b और d हट जाते हैं। जाँच: विकल्प c भी सत्य है, क्योंकि 1400 में Chaucer की मृत्यु के समय योजना अधूरी थी, और बहुत-से लोग इसे बेहतर उत्तर कहेंगे।
+
+N: 20
+T: Greene, जीवन
+Q: वह कौन था जो Catholic उपन्यासकार, ख़ुफ़िया अधिकारी और फ़िल्म समीक्षक था, और जिसका कथा-साहित्य राजनीतिक संघर्ष से तबाह दूर-दराज़ के स्थानों में घटता है?
+EXP: Greene ने *The Spectator* के लिए फ़िल्मों की समीक्षा की, दूसरे विश्वयुद्ध में Sierra Leone में ब्रिटिश intelligence के लिए काम किया, और उनके उपन्यास Mexico, Vietnam, Haiti और Congo में घटते हैं। Waugh ने भी Catholic मत अपनाया था, लेकिन फ़िल्म समीक्षा और "Greeneland" Greene की ओर संकेत करते हैं।
+
+N: 21
+T: आलोचक और उनके कथन
+Q: हर कथन का उसके स्रोत से मिलान कीजिए।
+| 1. सद्बुद्धि काव्य-प्रतिभा का शरीर है (Good sense is the body of poetic genius) | I. Brooks, "The Formalist Critics" |
+| 2. कविता समस्त ज्ञान की साँस और सूक्ष्मतर आत्मा है (the breath and finer spirit of all knowledge) | II. Sidney, *An Apology for Poetry* |
+| 3. साहित्यिक आलोचना अपनी वस्तु का वर्णन और मूल्यांकन है | III. Wordsworth, Preface to *Lyrical Ballads* |
+| 4. प्रकृति ने पृथ्वी को कभी उतनी समृद्ध tapestry में नहीं सजाया जितना विभिन्न कवियों ने | IV. Coleridge, *Biographia Literaria* |
+EXP: Coleridge आगे fancy को काव्य-प्रतिभा का वस्त्र (drapery), motion को उसका जीवन और imagination को उसकी आत्मा कहते हैं। विकल्प a और d दोनों IV से शुरू होते हैं, इसलिए कथन 2 फ़ैसला करता है: "finer spirit of all knowledge" Wordsworth का है। Sidney की tapestry उनके इस दावे तक ले जाती है कि प्रकृति का संसार पीतल का है और कवियों का सोने का।
+
+N: 22
+T: Twain, Following the Equator
+Q: Mark Twain अपनी भारत-यात्रा का वर्णन किस यात्रा-पुस्तक में करते हैं?
+EXP: *Following the Equator* (1897) दुनिया भर की एक व्याख्यान-यात्रा का विवरण है, जिसमें Bombay, Benares और Calcutta भी शामिल थे। *The Innocents Abroad* यूरोप और Holy Land के बारे में है, *A Tramp Abroad* यूरोप के और *Roughing It* American West के बारे में।
+
+N: 23
+T: Blake, Songs of Experience
+Q: William Blake की "London", "The Sick Rose" और "The Tyger" किस पुस्तक में हैं?
+EXP: तीनों *Songs of Experience* (1794) के पतित, अन्यायी संसार की कविताएँ हैं। "The Tyger" की जोड़ीदार "The Lamb" वह कविता है जो *Songs of Innocence* में है।
+
+N: 24
+T: Dickens, चित्रकार
+Q: इनमें से किस अंग्रेज़ कलाकार ने Dickens और Scott के उपन्यासों के चित्र बनाए?
+EXP: Cruikshank ने *Sketches by Boz* और *Oliver Twist* के चित्र बनाए, और Scott के Waverley उपन्यासों के दृश्य भी चित्रित किए। Tenniel *Alice* पुस्तकों के लिए जाने जाते हैं, जबकि Hogarth और Reynolds अठारहवीं शताब्दी के हैं, यानी दोनों उपन्यासकारों से पहले के।
+
+N: 25
+T: Swift, Gulliver's Travels
+Q: अपनी यात्राओं में Gulliver सबसे अंत में कहाँ जाता है?
+EXP: चार यात्राएँ इन जगहों की हैं: Lilliput, Brobdingnag, Laputa तथा अन्य स्थान, और अंत में Houyhnhnms का देश, जो तर्कशील घोड़े हैं और पशु जैसे Yahoos को रखते हैं। बाक़ी तीनों स्थान पुस्तक में हैं ही नहीं।
+
+N: 26
+T: James, The Portrait of a Lady
+Q: Madame Merle किस उपन्यास की पात्र है?
+EXP: Henry James के 1881 के उपन्यास में वही Isabel Archer और Gilbert Osmond को मिलवाती है, और अंत में पता चलता है कि वह Osmond की बेटी Pansy की माँ है। नाम का सुसंस्कृत यूरोपीय अंदाज़ James से मेल खाता है, बाक़ी तीनों के अमेरिकी परिवेश से नहीं।
+
+N: 27
+T: T. S. Eliot, The Waste Land
+Q: *The Waste Land* का कौन-सा दृश्य Standard English से हट जाता है?
+a) typist वाला दृश्य
+b) pub वाला दृश्य
+c) hyacinth garden वाला दृश्य
+d) Chapel Perilous वाला दृश्य
+EXP: "A Game of Chess" के अंत में London के एक pub में एक स्त्री Lil और Albert के बारे में Cockney बोली में गपशप करती है, जिसे बंद होने के समय barman की पुकार बार-बार तोड़ती है। Typist वाला दृश्य भी निम्नवर्गीय जीवन दिखाता है, लेकिन उसे Tiresias औपचारिक, तुकांत कविता में सुनाता है।
+
+N: 28
+T: Shakespeare, Macbeth
+Q: "If it were done when 'tis done, then 'twere well / It were done quickly" ये शब्द कौन कहता है?
+EXP: Act 1, scene 7 में Duncan की हत्या पर विचार करते हुए Macbeth अपना soliloquy इन्हीं पंक्तियों से शुरू करता है। जो काम "done" होना है, वह हत्या है। Hamlet भी एक हत्या को लेकर सोच-विचार करता है, लेकिन ये शब्द उसके नहीं हैं।
+
+N: 29
+T: Dryden, Absalom and Achitophel
+Q: John Dryden की *Absalom and Achitophel* किस प्रकार की रचना है?
+a) धार्मिक पुस्तिका (Religious tract)
+b) राजनीतिक रूपक (Political allegory)
+c) हास्य पद्य-महाकाव्य (Comic verse epic)
+d) Comedy
+EXP: यह कविता (1681) Exclusion Crisis के लिए King David और उनके विद्रोही बेटे की Bible की कथा का सहारा लेती है: David, Charles II हैं, Absalom, Monmouth है और Achitophel, Shaftesbury है। Bible से केवल आवरण लिया गया है, इसलिए "religious tract" जाल है।
+
+N: 30
+T: Pinter, comedy of menace
+Q: "comedy of menace" पद किसके आरंभिक नाटकों से जुड़ा है?
+EXP: आलोचक Irving Wardle ने 1958 में Pinter के लिए इस पद का प्रयोग किया। उसी वर्ष *The Birthday Party* आया था, जिसमें हँसी-भरी मामूली बातचीत के पीछे एक धमकी छिपी है। Wesker का नाम इसके बजाय kitchen sink drama से जुड़ा है।
+
+N: 31
+T: Kipling, जीवन
+Q: इनमें से कौन-सा कथन सत्य नहीं है?
+a) Rudyard Kipling की मृत्यु 1936 में हुई।
+b) उनका जन्म भारत में हुआ, लेकिन स्कूल की पढ़ाई इंग्लैंड में हुई।
+c) वे Burma में पुलिस constable बनकर भारत लौटे।
+d) वे *The Jungle Book* और *Barrack-Room Ballads* के लेखक हैं।
+EXP: Kipling 1882 में Lahore में पत्रकार के रूप में काम करने भारत लौटे थे। Burma की पुलिस में काम करने वाले लेखक George Orwell थे, और यह प्रश्न दोनों की जीवनियों को आपस में बदल देता है।
+
+N: 32
+T: भारतीय अंग्रेज़ी उपन्यास और लेखक
+Q: हर उपन्यासकार का सही उपन्यास से मिलान कीजिए।
+[table]
+EXP: Narayan का *The Dark Room* (1938) और Markandaya का *The Coffer Dams* (1969) पक्के जोड़े हैं, और दोनों केवल विकल्प a में हैं। प्रश्नपत्र में विकल्प a का अंत ग़लत छपा है: Romen Basu का मिलान *The Tamarind Tree* से है, इसलिए वहाँ IV-a होना चाहिए।
+
+N: 33
+T: Dryden, Mac Flecknoe
+Q: एक प्रसिद्ध कविता में Dryden दो लोगों पर व्यंग्य करते हैं: एक कवि जो अपना उत्तराधिकारी चुनता है, और वह कवि जिसे चुना जाता है। ये दोनों कौन हैं?
+a) James Shirley और Chris Shirley
+b) Henry Treece और Charles Triesten
+c) Richard Flecknoe और Thomas Shadwell
+d) Thomas Percy और Samuel Pepys
+EXP: *Mac Flecknoe* में Nonsense का बूढ़ा होता राजा Flecknoe अपनी गद्दी Shadwell को सौंपता है, जो मूढ़ता में सबसे अधिक उसी जैसा बेटा है। "Mac" का अर्थ है "का पुत्र", और शीर्षक इसी तरह पूरी कहानी कह देता है।
+
+N: 34
+T: Shelley, Ode to the West Wind
+Q: Shelley की "Ode to the West Wind" की अंतिम पंक्ति के रिक्त स्थान भरिए: "If ______ comes, can ______ be far behind?"
+EXP: कविता पतझड़ के सूखे पत्तों से पुनर्जन्म की आशा की ओर बढ़ती है, इसलिए वह spring पर समाप्त होती है। विकल्प d आशा को निराशा में बदल देता है, जो ode की पूरी दिशा के विरुद्ध है।
+
+N: 35
+T: आरंभिक पंक्तियाँ
+Q: हर आरंभिक पंक्ति का उसकी रचना से मिलान कीजिए।
+[table]
+EXP: *Moby-Dick* की "Call me Ishmael" और *Macbeth* की witches से शुरू कीजिए: ये दोनों केवल विकल्प a में हैं। Auden की elegy याद दिलाती है कि Yeats की मृत्यु जनवरी 1939 में हुई, और Tristram Shandy अपनी जीवन-कथा उस क्षण से शुरू करता है जब वह गर्भ में आया।
+
+N: 36
+T: Revenge tragedy
+Q: इनमें से कौन-सी revenge tragedy नहीं है?
+EXP: *Volpone* लालच पर Ben Jonson की satirical comedy है। *Gorboduc* इतना पुराना होने के कारण अलग लग सकता है, लेकिन उसमें एक माँ एक बेटे का बदला लेने के लिए दूसरे बेटे को मार देती है, और यह revenge plot ही है।
+
+N: 37
+T: Neologism
+Q: Neologism क्या है?
+a) ऐसा शब्द जिसकी जड़ें किसी देशी भाषा में हों
+b) ऐसा शब्द जिसका अर्थ हर प्रयोग में बदल जाए
+c) नया गढ़ा गया शब्द, या नए अर्थ में प्रयुक्त शब्द
+d) नए शब्दों और वाक्यांशों का जुनून
+EXP: ग्रीक के हिस्से ही अर्थ बता देते हैं: *neos* यानी नया और *logos* यानी शब्द। ध्यान दीजिए कि नए अर्थ वाला पुराना शब्द भी इसमें गिना जाता है, जैसे कंप्यूटर के उपकरण के लिए "mouse"। विकल्प d किसी व्यक्ति की आदत बताता है, शब्द नहीं।
+
+N: 38
+T: Said, Orientalism
+Q: Edward Said की *Orientalism* के बारे में इनमें से क्या सत्य नहीं है?
+a) इसमें Foucault की discursive formation की अवधारणा का प्रयोग है
+b) यह postcolonial theory के आधारभूत ग्रंथों में से एक है
+c) इसमें Barthes की writerly text की अवधारणा का प्रयोग है
+d) इसमें Gramsci के hegemony के विचार का प्रयोग है
+EXP: Said (1978) discourse का विचार Foucault से और hegemony का Gramsci से लेते हैं, और अपनी भूमिका में यह बात कहते भी हैं। Writerly text, Barthes की *S/Z* से है और Said के तर्क में उसकी कोई भूमिका नहीं है।
+
+N: 39
+T: Peacock, The Four Ages of Poetry
+Q: Thomas Love Peacock ने कविता को किन चार युगों में बाँटा?
+a) carbon, gold, silver और brass
+b) brass, silver, gold और diamond
+c) iron, gold, silver और brass
+d) gold, platinum, silver और diamond
+EXP: "The Four Ages of Poetry" (1820) iron, gold, silver और brass (लोहा, सोना, चाँदी, पीतल) के क्रम में चलता है और Romantic कवियों को brass के युग में रखता है। Shelley ने उत्तर में "A Defence of Poetry" लिखी। यह क्रम असामान्य है, क्योंकि iron अंत में नहीं, सबसे पहले आता है।
+
+N: 40
+T: Fowles, The French Lieutenant's Woman
+Q: इनमें से किस उपन्यास के एक से अधिक अंत हैं?
+EXP: John Fowles (1969) कहानी के बीच में ही एक नक़ली Victorian अंत देते हैं और फिर समाप्ति पर दो परस्पर विरोधी अंत। *A Clockwork Orange* इसलिए लुभाता है कि उसके अमेरिकी संस्करण में अंतिम अध्याय हटा दिया गया था, लेकिन वे दो संस्करण हैं, कई अंतों वाली एक पुस्तक नहीं।
+
+N: 41
+T: अलंकार, chiasmus
+Q: "You have seen how a man was made a slave; you shall see how a slave was made a man." यह कौन-सा अलंकार है?
+EXP: man, slave का क्रम उलटकर slave, man हो जाता है, और इसी से chiasmus का ABBA ढाँचा बनता है। यह वाक्य Frederick Douglass की *Narrative* (1845) से है। Epistrophe हर उपवाक्य के अंत में एक ही शब्द दोहराता है, और यहाँ अंतिम शब्द अलग-अलग हैं।
+
+N: 42
+T: Chaucer, रचनाएँ
+Q: इनमें से कौन-सा कथन सही नहीं है?
+a) Chaucer ने अपनी कुछ प्रमुख कविताओं में rhyme royal नामक stanza का प्रयोग किया।
+b) Chaucer ने *The Legend of Good Women* लिखी।
+c) Chaucer ने अंग्रेज़ी में तब लिखा जब उनके समय की दरबारी कविता Anglo-Norman और Latin में थी।
+d) Chaucer ने *The Book Named the Governor* लिखी।
+EXP: *The Book Named the Governor* (1531) Sir Thomas Elyot की रचना है, जो शासक वर्ग की शिक्षा के बारे में है और Chaucer के सौ से अधिक वर्ष बाद आई। Rhyme royal *Troilus and Criseyde* का stanza है, इसलिए विकल्प a सत्य है।
+
+N: 43
+T: Material feminism
+Q: Material feminism असमानता का अध्ययन किस आधार पर करता है?
+a) केवल gender
+b) केवल वर्ग (class)
+c) वर्ग और gender दोनों
+d) केवल पितृसत्ता (patriarchy)
+EXP: Material feminism, Marxist चिंतन से निकलता है, इसलिए यह काम, संपत्ति और वर्ग को gender के साथ देखता है। तीन विकल्पों में "केवल" शब्द है, और दो दृष्टियों को जोड़ने वाले मत के लिए यह चेतावनी का संकेत है।
+
+N: 44
+T: Irish लेखक
+Q: इनमें से कौन Irish लेखक नहीं है?
+EXP: "Elegy Written in a Country Churchyard" के Thomas Gray का जन्म London में हुआ और जीवन का अधिकांश Cambridge में बीता। Burke और Wilde का जन्म Dublin में हुआ, और Goldsmith Ireland के मध्य भाग में बड़े हुए।
+
+N: 45
+T: Pepys, Diary
+Q: *The Diary of Samuel Pepys* की प्रविष्टियाँ किस घटना के बाद शुरू होती हैं?
+EXP: Pepys ने 1660 से 1669 तक, यानी Charles II के पहले दशक में, diary लिखी और उसमें plague तथा Great Fire का विवरण दिया। ठीक-ठीक कहें तो उन्होंने 1 जनवरी 1660 को शुरू किया, मई में राजा के लौटने से कुछ महीने पहले, लेकिन यहाँ दी गई घटनाओं में केवल Restoration ही ठीक बैठती है। Glorious Revolution 1688 में हुई, जब diary समाप्त हो चुकी थी।
+
+N: 46
+T: छंद, end-stopped और run-on पंक्तियाँ
+Q: कविता में कोई पंक्ति या तो end-stopped हो सकती है या
+EXP: End-stopped पंक्ति अर्थ के ठहराव पर समाप्त होती है, जबकि run-on पंक्ति अपना वाक्य बिना रुके अगली पंक्ति में ले जाती है। दूसरी का फ़्रेंच नाम enjambment है। तुकांत पंक्ति दोनों में से किसी भी प्रकार की हो सकती है।
+
+N: 47
+T: Ezekiel, Naipaul's India and Mine
+Q: "Naipaul's India and Mine" निबंध किस कवि ने लिखा?
+EXP: Ezekiel, V. S. Naipaul की कठोर यात्रा-पुस्तक *An Area of Darkness* (1964) का उत्तर दे रहे थे। वे आलोचना के कुछ हिस्सों से सहमत हैं, लेकिन उसके स्वर पर आपत्ति करते हैं, क्योंकि वे भारत के अपने व्यक्ति के रूप में बोलते हैं। Ramanujan का सबसे प्रसिद्ध निबंध "Is There an Indian Way of Thinking?" है।
+
+N: 48
+T: साहित्यिक जीवनियाँ
+Q: हर जीवनी या उसके विषय का जीवनीकार से मिलान कीजिए।
+[table]
+EXP: Boswell ने Johnson की जीवनी लिखी (1791) और Johnson ने कवियों की जीवनियाँ, इसलिए III-2 और IV-3 उत्तर तय कर देते हैं। Ellmann की *James Joyce* 1959 में और Ackroyd की *T. S. Eliot* 1984 में आई।
+
+N: 49
+T: अलंकार, metonymy
+Q: "The pen is mightier than the sword" किसका उदाहरण है?
+EXP: Pen लेखन के लिए और sword सशस्त्र बल के लिए आया है, यानी हर चीज़ का नाम उससे गहराई से जुड़ी किसी वस्तु के ज़रिए लिया गया है। यही metonymy है। Simile में "like" या "as" चाहिए, और conceit एक लंबी, दूर की कौड़ी जैसी तुलना होती है।
+
+N: 50
+T: Epilogue
+Q: Epilogue क्या है?
+a) यह पाठ से पहले रखा जाता है और उसका परिचय देता है।
+b) यह पाठ के बाद रखा जाता है और उसका सार देता है या उसे आगे बढ़ाता है।
+c) यह वह लेखन या भाषण है जिससे किसी पुस्तक का औपचारिक आरंभ होता है।
+d) यह वह लेखन या भाषण है जिसका सामने के पाठ से कोई संबंध नहीं होता।
+EXP: ग्रीक *epi* का अर्थ यहाँ "इसके अतिरिक्त" है, और epilogue अंत में जोड़ा गया भाषण या खंड होता है, जैसे *The Tempest* में Prospero का। विकल्प a और c दोनों prologue का वर्णन करते हैं।

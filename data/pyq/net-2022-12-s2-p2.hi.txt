@@ -1,0 +1,322 @@
+N: 1
+T: Milton, On Shakespeare
+Q: ये पंक्तियाँ किसने लिखीं?
+"What needs my Shakespeare for his honoured bones
+The labour of an age in piled stones?"
+EXP: ये Milton की "On Shakespeare" की आरंभिक पंक्तियाँ हैं, जो 1632 के Second Folio में छपी थी। Ben Jonson सही लग सकते हैं, क्योंकि 1623 के First Folio की प्रसिद्ध श्रद्धांजलि उन्होंने लिखी थी।
+
+N: 2
+T: Chaucer, The Romaunt of the Rose
+Q: *Roman de la Rose* के Chaucer के अनुवाद की प्रशंसा किसने की?
+EXP: फ़्रांसीसी कवि Deschamps ने Chaucer को संबोधित एक ballade लिखा, जिसमें उन्हें महान अनुवादक कहा गया है। Guillaume de Lorris और Jean de Meun ख़ुद *Roman* के दो लेखक हैं, और दोनों Chaucer से पहले के हैं।
+
+N: 3
+T: Hill, For the Unfallen
+Q: *For the Unfallen* किसका कविता-संग्रह है?
+EXP: *For the Unfallen* (1959) Geoffrey Hill का पहला पूरा संग्रह था। Ted Hughes की पहली किताब इसी दशक की *The Hawk in the Rain* (1957) थी।
+
+N: 4
+T: Tennyson, The Princess
+Q: Tennyson की "The Princess: A Medley" क्या है?
+a) एक lyric (गीति-कविता)
+b) एक elegy (शोकगीत)
+c) एक narrative poem (कथात्मक कविता)
+d) एक dramatic monologue
+EXP: *The Princess* (1847) blank verse में लिखी एक लंबी कहानी है, जो Princess Ida और स्त्रियों के लिए उनके विश्वविद्यालय के बारे में है। इसमें "Tears, Idle Tears" जैसे प्रसिद्ध गीत हैं, इसलिए "lyric" सही लग सकता है, पर पूरी रचना कथात्मक है।
+
+N: 5
+T: Shelley की रचनाएँ
+Q: इनमें से कौन-सी रचना P. B. Shelley ने नहीं लिखी?
+EXP: *The Vision of Judgment* (1822) Byron का व्यंग्य है। यह George III पर लिखी Robert Southey की लगभग इसी नाम की कविता पर है। बाक़ी तीनों रचनाएँ Shelley की हैं।
+
+N: 6
+T: Rich, Aunt Jennifer's Tigers
+Q: Aunt Jennifer के tigers हमें किसकी कविता में मिलते हैं?
+EXP: "Aunt Jennifer's Tigers" Adrienne Rich की पहली किताब *A Change of World* (1951) में है। Aunt Jennifer जिन निडर बाघों की कढ़ाई करती हैं, वे विवाह के बोझ तले दबे उनके अपने जीवन से बिलकुल अलग हैं।
+
+N: 7
+T: Gurcharan Das, Larins Sahib
+Q: *Larins Sahib* नाटक किसने लिखा?
+EXP: Gurcharan Das का *Larins Sahib* एक ऐतिहासिक नाटक है, जो 1840 के दशक में Lahore के ब्रिटिश Resident रहे Henry Lawrence के बारे में है। "Larins" Lawrence का स्थानीय उच्चारण है।
+
+N: 8
+T: Shelley, Hellas
+Q: Lyrical drama *Hellas* की रचना किसने की?
+EXP: Shelley ने *Hellas* 1822 में प्रकाशित किया। इसकी प्रेरणा Greek War of Independence से मिली और इसका नमूना Aeschylus का *The Persians* था। Byron सही लग सकते हैं, क्योंकि उनकी मृत्यु उसी युद्ध के दौरान Greece में हुई थी।
+
+N: 9
+T: Heywood, A Woman Killed with Kindness
+Q: *A Woman Killed with Kindness* किसने लिखा?
+a) Francis Beaumont
+b) Beaumont और Fletcher
+c) Thomas Kyd
+d) Thomas Heywood
+EXP: 1603 में खेला गया Thomas Heywood का यह नाटक domestic tragedy का सबसे प्रसिद्ध उदाहरण है। Frankford अपनी बेवफ़ा पत्नी Anne को बदले से नहीं, दयालुता से दंड देता है।
+
+N: 10
+T: Osborne, The Entertainer
+Q: John Osborne के *The Entertainer* (1957) की पहली प्रस्तुति में मुख्य भूमिका किस प्रसिद्ध अभिनेता ने निभाई?
+EXP: Laurence Olivier ने 1957 में Royal Court Theatre में Archie Rice की भूमिका निभाई, जो music hall का एक असफल होता हास्य कलाकार है। Peter Brook निर्देशक थे, इस नाटक के मुख्य अभिनेता नहीं।
+
+N: 11
+T: Sentimental comedy
+Q: "Sentimental comedy" के बारे में कौन-सा कथन सही है?
+a) यह किसी वर्ग के तौर-तरीक़ों और दिखावे पर व्यंग्य करती है।
+b) यह ऐसे पात्रों पर केंद्रित होती है जिनमें से हर एक व्यक्तित्व के एक प्रकार का प्रतिनिधि होता है।
+c) यह दिखाती है कि युवा लोग प्रेम को कितनी गंभीरता से लेते हैं और प्रेम में कितनी मूर्खता करते हैं।
+d) यह दोषों को उजागर करने के बजाय निजी जीवन के सद्गुण दिखाती है, और इसमें हमारी रुचि मनुष्यों के दोषों में नहीं, उनके दुखों में रहती है।
+EXP: ये शब्द "Essay on the Theatre" (1773) में दिए Goldsmith के वर्णन के निकट हैं, जहाँ वे इसके बदले laughing comedy का पक्ष लेते हैं। विकल्प a) comedy of manners का और विकल्प b) comedy of humours का वर्णन है।
+
+N: 12
+T: Austen, Mansfield Park
+Q: Somerset Maugham ने लिखा: "I recognize that its heroine is a little prig and its hero a pompous ass, but I do not care." उनका आशय Jane Austen के किस उपन्यास से था?
+EXP: यहाँ नायिका और नायक *Mansfield Park* (1814) के Fanny Price और Edmund Bertram हैं, जो पाठकों को अक्सर ज़रूरत से ज़्यादा गंभीर लगते हैं। *Pride and Prejudice* की ज़िंदादिल Elizabeth Bennet पर "prig" शब्द नहीं बैठता।
+
+N: 13
+T: Stevenson, Treasure Island
+Q: R. L. Stevenson का *Treasure Island* किस वर्ष प्रकाशित हुआ?
+EXP: *Treasure Island* पहले *Young Folks* में धारावाहिक रूप में छपा और फिर 1883 में किताब के रूप में आया। 1886 *Dr Jekyll and Mr Hyde* और *Kidnapped* का वर्ष है।
+
+N: 14
+T: Ghosh के उपन्यास
+Q: कौन-सा उपन्यास Amitav Ghosh ने नहीं लिखा?
+EXP: *English, August* (1988) Upamanyu Chatterjee का है। *Sea of Poppies* और *Flood of Fire* Ghosh की Ibis trilogy के पहले और अंतिम भाग हैं, और *Gun Island* 2019 में आया।
+
+N: 15
+T: Slave narratives
+Q: इनमें से कौन-सी रचना American slave narrative नहीं है?
+EXP: *Songs of Enchantment* (1993) नाइजीरियाई लेखक Ben Okri का उपन्यास है, जो *The Famished Road* की अगली कड़ी है। बाक़ी तीनों उन पुरुषों के आत्म-वृत्तांत हैं जो ग़ुलाम रहे थे। Northup की किताब *Twelve Years a Slave* नाम से अधिक प्रसिद्ध है।
+
+N: 16
+T: Ahmed, affective economies
+Q: इनमें से किस सिद्धांतकार ने affective economies पर लिखा है?
+EXP: Sara Ahmed का निबंध "Affective Economies" (2004) कहता है कि भावनाएँ शरीरों और संकेतों के बीच घूमती रहती हैं और समुदायों को बाँधती हैं। इस विचार को वे *The Cultural Politics of Emotion* में आगे बढ़ाती हैं। Moretti का नाम distant reading से और Latour का नाम actor-network theory से जुड़ा है।
+
+N: 17
+T: Yale critics
+Q: इनमें से कौन Yale critic नहीं हैं?
+EXP: Yale critics थे Paul de Man, J. Hillis Miller, Geoffrey Hartman और Harold Bloom। Barthes Paris में काम करते थे और उनका संबंध फ़्रांसीसी structuralism और post-structuralism से है।
+
+N: 18
+T: Bultmann, demythologizing
+Q: "Demythologizing" पद किसकी रचनाओं से जुड़ा है?
+EXP: धर्मशास्त्री Rudolf Bultmann ने यह शब्द New Testament के मिथकों की व्याख्या मनुष्य के अस्तित्व के संदर्भ में करने की अपनी योजना के लिए प्रयोग किया। Lévi-Strauss सही लग सकते हैं, क्योंकि उन्होंने मिथकों की संरचना का विश्लेषण किया, पर उनका उद्देश्य उन्हें demythologize करना नहीं था।
+
+N: 19
+T: Laclau, post-Marxism
+Q: Post-Marxist चिंतक के रूप में कौन जाने जाते हैं?
+EXP: Laclau और Chantal Mouffe ने *Hegemony and Socialist Strategy* (1985) में post-Marxism को प्रस्तुत किया। उन्होंने Gramsci के hegemony के विचार को आगे बढ़ाया, लेकिन Gramsci ख़ुद Marxist थे, और अपने-अपने ढंग से Adorno और Benjamin भी।
+
+N: 20
+T: Bate, The Song of the Earth
+Q: Jonathan Bate की *The Song of the Earth* किस वर्ष प्रकाशित हुई?
+EXP: *The Song of the Earth* (2000) ब्रिटिश ecocriticism की एक प्रमुख किताब है। 1991 Bate की इससे पहले की किताब *Romantic Ecology* का वर्ष है।
+
+N: 21
+T: Frankfurt School
+Q: Frankfurt School के सदस्य कौन नहीं थे?
+EXP: Althusser फ़्रांसीसी structural Marxist थे, जो ideological state apparatuses और interpellation के लिए जाने जाते हैं। Horkheimer, Adorno और Marcuse Frankfurt के Institute for Social Research के प्रमुख व्यक्ति थे।
+
+N: 22
+T: Grammar Translation Method
+Q: इनमें से कौन-सी शिक्षण विधि सबसे पुरानी है?
+EXP: Grammar Translation Latin और Greek पढ़ाने की परंपरा से निकली और उन्नीसवीं सदी में छाई रही। Direct Method इसकी प्रतिक्रिया में आई, और बाक़ी दोनों विधियाँ बीसवीं सदी की हैं।
+
+N: 23
+T: Second language acquisition, कक्षा पर शोध
+Q: Second language acquisition के शोध में कक्षा को क्या माना जाता है?
+a) शोध का आदर्श नमूना
+b) ऐसी जगह जिसका कोई उपयोग नहीं
+c) ऐसी जगह जो हमेशा भाषा सीखने में रुकावट डालती है
+d) एक प्रायोगिक प्रयोगशाला (experimental laboratory)
+EXP: Michael Breen ने बताया कि SLA शोध कक्षा को एक प्रायोगिक प्रयोगशाला की तरह देखता है, जहाँ input और परिणामों को देखा और मापा जा सकता है। उन्होंने इस दृष्टि के सामने दो और दृष्टियाँ रखीं: कक्षा discourse के रूप में, और कक्षा अपनी अलग संस्कृति के रूप में।
+
+N: 24
+T: Corpus linguistics
+Q: Corpus linguistics के आने से किसमें नई जान आई है?
+a) प्रेक्षण (observation) पर आधारित व्याकरण-लेखन में
+b) ऐसे लेखन में जो व्याकरण की परवाह नहीं करता
+c) अख़बारी रिपोर्टिंग में लंबे वाक्यों के प्रयोग में
+d) अख़बारी रिपोर्टिंग की गुणवत्ता में
+EXP: वास्तविक पाठों के बड़े कंप्यूटर संग्रहों की मदद से व्याकरण लिखने वाले यह बता सकते हैं कि बोलने और लिखने वाले असल में क्या करते हैं। *Longman Grammar of Spoken and Written English* इसका एक प्रसिद्ध परिणाम है।
+
+N: 25
+T: Thesis लेखन
+Q: इनमें से कौन-सी बात dissertation या thesis लिखते समय नहीं करनी चाहिए (DON'Ts)?
+a) काम शुरू होते ही ग्रंथसूची (bibliography) बनाना
+b) जहाँ तक हो सके, jargon से बचना
+c) ऐसा तर्क खड़ा करना जिसमें लेखक पाठक को अपनी बात से सहमत करने की कोशिश करे
+d) शुरुआत से ही विद्वत्तापूर्ण लेखन के उचित नियमों की परवाह न करना
+EXP: संदर्भ देने की शैली, उद्धरण और पृष्ठ का ढाँचा पहले मसौदे से ही सही होने चाहिए, क्योंकि अंत में इन्हें सुधारने में समय लगता है और ग़लतियाँ होती हैं। बाक़ी तीनों अच्छी आदतें हैं।
+
+N: 26
+T: Kothari Commission
+Q: Kothari Commission ने अपनी रिपोर्ट किस वर्ष दी?
+EXP: D. S. Kothari की अध्यक्षता में Education Commission 1964 में बना और उसने 1966 में *Education and National Development* शीर्षक से रिपोर्ट दी। 1986 बाद की National Policy on Education का वर्ष है।
+
+N: 27
+T: Radhakrishnan Commission
+Q: 1948 के University Education Commission के अध्यक्ष कौन थे?
+EXP: 1948-49 के इस आयोग को आमतौर पर इसके अध्यक्ष के नाम पर Radhakrishnan Commission कहा जाता है। Azad उस समय शिक्षा मंत्री थे, और Kothari 1964-66 के आयोग के अध्यक्ष थे।
+
+N: 28
+T: Hicky's Bengal Gazette
+Q: भारत का पहला अख़बार कौन-सा था?
+EXP: James Augustus Hicky ने 1780 में Calcutta में अपना साप्ताहिक *Bengal Gazette* शुरू किया। Warren Hastings और दूसरों पर हमलों के कारण दो साल बाद इसे बंद कर दिया गया।
+
+N: 29
+T: Bentinck, Resolution of 1835
+Q: यह कथन किसका है? "The great object of the British Government ought to be the promotion of European literature and science among the natives of India", और शिक्षा का सारा धन "would be best employed on English education alone."
+EXP: यह Governor-General Bentinck का 7 March 1835 का Resolution है। यहाँ Macaulay से धोखा हो सकता है: उनके 2 February 1835 के Minute ने इसके पक्ष में तर्क दिया, और Bentinck के Resolution ने उसे नीति बना दिया।
+
+N: 30
+T: Kachru, World Englishes
+Q: "Three Circles of English" में Kachru (प्रश्नपत्र में "Todd Kachru" छपा है) कहते हैं कि English बोलने वाले देश तीन समूहों में आते हैं। नामों का सही समूह चुनिए।
+a) Central Circle, Middle Circle और Peripheral Circle
+b) Primary Circle, Secondary Circle और Tertiary Circle
+c) Inner Circle, Outer Circle और Expanding Circle
+d) Inner Circle, Middle Circle और Outer Circle
+EXP: Braj Kachru के मॉडल में Inner Circle में English पहली भाषा है (UK, USA), Outer Circle में वह संस्थाओं में चलने वाली second language है (India, Nigeria), और Expanding Circle उसे foreign language के रूप में सीखता है (China, Japan)।
+
+N: 31
+T: Naipaul, जीवन और पुरस्कार
+Q: V. S. Naipaul के बारे में कौन-सा कथन ग़लत है?
+a) उन्हें 2001 में साहित्य का Nobel Prize मिला।
+b) उन्हें अपने उपन्यास *A House for Mr Biswas* के लिए Booker Prize मिला।
+c) उन्होंने अपनी कहानियाँ *Trinidad Guardian* में छपने के लिए दीं।
+d) उन्हें *Miguel Street* के लिए Somerset Maugham Award मिला।
+EXP: Naipaul को Booker Prize (1971) *In a Free State* के लिए मिला था। *A House for Mr Biswas* 1961 में आया, जब यह पुरस्कार था ही नहीं। जाँच: विकल्प c) भी संदिग्ध है, क्योंकि परिवार में *Trinidad Guardian* के लिए लिखने वाले उनके पिता Seepersad Naipaul थे।
+
+N: 32
+T: साहित्यिक शोध, आदर्श शोधकर्ता
+Q: कौन-सा कथन ग़लत है?
+a) आदर्श साहित्यिक शोधकर्ता को ऐसा पाठक होना चाहिए जिसकी पढ़ने की भूख कभी न मिटे।
+b) आदर्श साहित्यिक शोधकर्ता को ख़ुद को किसी दूसरे युग में नहीं ले जाना चाहिए।
+c) आदर्श साहित्यिक शोधकर्ता को उस समय के प्रचलित दृष्टिकोणों या कलात्मक मान्यताओं को समझना चाहिए।
+d) आदर्श साहित्यिक शोधकर्ता में इतिहास का सजीव बोध होना चाहिए।
+EXP: Richard Altick की *The Art of Literary Research* ठीक इसका उलटा माँगती है: इतिहास का इतना मज़बूत बोध कि विद्वान सोच में किसी दूसरे युग में लौट सके। इसीलिए d) सही है और b) ग़लत।
+
+N: 33
+T: New Criticism
+Q: New Criticism के बारे में कौन-सा कथन सही है?
+a) यह Historical Criticism की परंपरा पर चलता है।
+b) इसका मुख्य नियम है कि विश्लेषण व्यक्तिपरक (subjective) होना चाहिए।
+c) New Critic की विशिष्ट पद्धति explication है।
+d) साहित्यिक विधाओं (genres) के बीच का अंतर इसमें अनिवार्य भूमिका निभाता है।
+EXP: Explication, यानी close reading, यह देखता है कि पाठ के शब्द, बिंब और अनेकार्थताएँ मिलकर कैसे काम करते हैं। New Critics ने इतिहास, जीवनी और पाठक की भावनाओं को अलग रखा और genre को कम महत्व दिया।
+
+N: 34
+T: Walwyn, The Power of Love
+Q: भाईचारे को आमूल सामाजिक परिवर्तन के साधन के रूप में पेश करने वाला pamphlet *The Power of Love* (1643) किसने लिखा?
+EXP: William Walwyn एक प्रमुख Leveller थे। Winstanley भी इन्हीं वर्षों के हैं, इसलिए सही लग सकते हैं, पर वे Diggers के नेता थे और *The Law of Freedom* (1652) के लिए जाने जाते हैं।
+
+N: 35
+T: Bacon, The Advancement of Learning
+Q: *The Advancement of Learning* में Francis Bacon दो प्रकार के सत्य में अंतर करते हैं। वे कौन-से हैं?
+a) Theological Truth (धर्मशास्त्रीय सत्य) और Scientific Truth (वैज्ञानिक सत्य)
+b) Theological Truth और Aesthetic Truth (सौंदर्यात्मक सत्य)
+c) Aesthetic Truth और Objective Truth (वस्तुनिष्ठ सत्य)
+d) Metaphysical Truth (तत्वमीमांसीय सत्य) और Aesthetic Truth
+EXP: Bacon ईश्वरीय प्रकाशना (revelation) के सत्य को, जो आस्था पर टिका है, प्रकृति के सत्य से अलग रखते हैं, जो प्रेक्षण और तर्क पर टिका है। इस अलगाव से विज्ञान अपना काम करने के लिए स्वतंत्र हो गया।
+
+N: 36
+T: Addison, The Spectator
+Q: यह किसने कहा? "I shall be ambitious to have it said of me, that I have brought Philosophy out of Closets and Libraries, Schools and Colleges, to dwell in Clubs and Assemblies, at Tea-Tables, and in Coffee-Houses."
+EXP: Addison यह उद्देश्य *The Spectator* No. 10 (1711) में बताते हैं। इससे ठीक पहले वे याद दिलाते हैं कि Socrates के बारे में कहा जाता था कि वे दर्शन को स्वर्ग से धरती पर लाए। इसमें periodical essay की यह इच्छा साफ़ दिखती है कि आम पाठकों को शिक्षित किया जाए।
+
+N: 37
+T: Johnson, Dictionary
+Q: Dr Johnson की *Dictionary of the English Language* किस वर्ष प्रकाशित हुई?
+EXP: *Dictionary* 1755 में आई। इसी वर्ष Johnson ने Lord Chesterfield को वह पत्र लिखा जिसमें उन्होंने उनके देर से आए संरक्षण को ठुकरा दिया।
+
+N: 38
+T: Hazlitt, Principles of Human Action
+Q: *An Essay on the Principles of Human Action* किसने लिखी?
+EXP: यह Hazlitt की पहली किताब (1805) थी। इसका तर्क है कि मनुष्य का मन स्वभाव से निःस्वार्थ है, केवल स्वार्थी नहीं। Godwin की प्रमुख दार्शनिक रचना *Political Justice* (1793) है।
+
+N: 39
+T: Douglass
+Q: Frederick Douglass के बारे में कौन-सा कथन ग़लत है?
+a) उनकी आत्मकथा fugitive-slave narrative (भागे हुए ग़ुलामों के वृत्तांत) की परंपरा में आती है, जो Civil War से पहले North में लोकप्रिय थी।
+b) वे ग़ुलामी में बीते अपने जीवन का वर्णन प्रथम पुरुष (first person) में करते हैं।
+c) वे वक्ता के रूप में प्रसिद्ध थे और अश्वेत मुक्ति आंदोलन के प्रति समर्पित थे।
+d) उन्होंने *Up from Slavery* लिखी।
+EXP: *Up from Slavery* (1901) Booker T. Washington की आत्मकथा है। Douglass ने *Narrative of the Life of Frederick Douglass* (1845) और *My Bondage and My Freedom* (1855) लिखीं।
+
+N: 40
+T: Raymond Williams, structure of feeling
+Q: "Structure of feeling" पद का श्रेय किसे दिया जाता है?
+EXP: Williams ने यह पद किसी युग के जिए हुए, अधबने अनुभव के लिए प्रयोग किया और *The Long Revolution* तथा *Marxism and Literature* में इसे विकसित किया। Eagleton उनके विद्यार्थी थे, इसलिए यह ग़लत विकल्प सही लग सकता है।
+
+N: 41
+T: Donne, A Valediction: Forbidding Mourning
+Q: इनमें से किन कवियों ने "A Valediction Forbidding Mourning" शीर्षक की कविता लिखी?
+[list]
+EXP: Donne की कविता बिछड़े प्रेमियों की तुलना compass (परकार) की दो टाँगों से करती है। Adrienne Rich ने 1970 में अपनी एक कविता के लिए यही शीर्षक लिया और उसे विरासत में मिली भाषा से एक स्त्री की विदाई बना दिया।
+
+N: 42
+T: Country house poem
+Q: रूप (form) की दृष्टि से कौन-सी दो कविताएँ आपस में जुड़ी हैं?
+[list]
+EXP: Marvell की "Upon Appleton House" और Jonson की "To Penshurst" दोनों country house poems हैं, जो संरक्षक की प्रशंसा उसकी जागीर के ज़रिए करती हैं। जाँच: b) का भी बचाव किया जा सकता है, क्योंकि Browning की "The Last Ride Together" और Tennyson की "Ulysses" दोनों dramatic monologues हैं।
+
+N: 43
+T: Pope की रचनाएँ
+Q: इनमें से कौन-सी कविताएँ Alexander Pope ने लिखीं?
+[list]
+EXP: *Grongar Hill* John Dyer की, *Cooper's Hill* John Denham की और *Absalom and Achitophel* Dryden की है।
+
+N: 44
+T: Tendulkar के नाटक
+Q: इनमें से कौन-से नाटक मूल रूप से Vijay Tendulkar ने लिखे?
+A. *The Cyclist and His Fifth Woman*
+B. *Scandal in Fairyland*
+C. *The Vultures* और *Encounter in Umbugland*
+D. *Sakharam Binder*
+E. *The Fire and the Rain*
+EXP: *Scandal in Fairyland* Badal Sircar का और *The Fire and the Rain* Girish Karnad का है। B और E को हटाने पर केवल एक विकल्प बचता है।
+
+N: 45
+T: Currimbhoy के नाटक
+Q: इनमें से कौन-से नाटक Asif Currimbhoy ने लिखे?
+[list]
+EXP: *Dance Like a Man* Mahesh Dattani का है, और *Princes* Gieve Patel का है (इसे Manohar Malgonkar के उपन्यास *The Princes* से न मिलाइए)। Currimbhoy ने सार्वजनिक घटनाओं पर बहुत-से नाटक लिखे, जिनमें Gandhi पर *An Experiment with Truth* भी है।
+
+N: 46
+T: Robert Greene के नाटक
+Q: इनमें से कौन-से नाटक Robert Greene ने लिखे?
+[list]
+EXP: A और D George Peele के हैं और C Eugene O'Neill का है। जाँच: B और E असल में एक ही शीर्षक के दो टुकड़े हैं, Greene का *Alphonsus, King of Aragon*। इसलिए उत्तर तक पहुँचा तो जा सकता है, पर प्रश्न दोषपूर्ण है।
+
+N: 47
+T: Yeats के नाटक
+Q: इनमें से कौन-से दो नाटक W. B. Yeats ने लिखे?
+[list]
+EXP: *The Silver Tassie* और *The Plough and the Stars* Sean O'Casey के हैं, जिनके नाटक भी Irish dramatic movement का हिस्सा हैं। *Time and the Conways* J. B. Priestley का है।
+
+N: 48
+T: Achebe
+Q: Chinua Achebe के बारे में कौन-से कथन सही हैं?
+A. उन्होंने *Arrow of God* और *Things Fall Apart* लिखे।
+B. उनका "The Novelist as Teacher" अफ़्रीकी साहित्य पर एक बुनियादी निबंध है।
+C. *Things Fall Apart* में वे जिन लोगों का चित्रण करते हैं, वे Igbo हैं।
+D. वे Kenya में जन्मे अमेरिकी लेखक हैं।
+E. उन्होंने "On the Abolition of the English Department" निबंध लिखा।
+EXP: Achebe नाइजीरियाई थे, इसलिए D ग़लत है। English department को समाप्त करने वाला निबंध केन्याई लेखक Ngũgĩ wa Thiong'o और University of Nairobi के उनके दो सहकर्मियों का है, इसलिए E भी ग़लत है।
+
+N: 49
+T: Sidney, An Apology for Poetry
+Q: इनमें से कौन-से कथन सही हैं?
+A. *An Apologie for Poetrie* Sir Philip Sidney ने लिखी।
+B. Sidney ने इसे Stephen Gosson की *The School of Abuse* के जवाबी हमले के रूप में लिखा।
+C. Gosson ने *The School of Abuse* euphuistic शैली में लिखी।
+D. Sidney की शैली की पहचान neoclassical संयम थी।
+E. Sidney और Gosson ने अपने ग्रंथ अठारहवीं सदी में लिखे।
+EXP: Gosson का हमला 1579 में छपा और Sidney को ही समर्पित था। Sidney का जवाब उसके कुछ ही समय बाद लिखा गया और 1595 में छपा। दोनों Elizabethan हैं, इसलिए E ग़लत है। Neoclassical संयम बहुत बाद में आया, इसलिए D भी ग़लत है।
+
+N: 50
+T: Carlyle की रचनाएँ
+Q: इनमें से कौन-सी रचनाएँ Thomas Carlyle ने नहीं लिखीं?
+[list]
+EXP: NTA ने यह प्रश्न हटा दिया, क्योंकि हर विकल्प में A है, और A Carlyle की ही रचना है। जो रचनाएँ उनकी नहीं हैं वे हैं C (Somerset Maugham), D (Harriet Martineau) और E (Samuel Butler)।
+

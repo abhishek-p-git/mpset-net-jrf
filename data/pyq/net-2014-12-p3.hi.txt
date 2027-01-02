@@ -1,0 +1,521 @@
+N: 1
+T: Byron, The Vision of Judgment
+Q: ottava rima में लिखी कौन-सी कविता George III और Robert Southey पर व्यंग्य (satire) है?
+EXP: Poet Laureate Southey ने *A Vision of Judgement* (1821) में दिवंगत राजा की प्रशंसा की थी। Byron ने 1822 में इस parody से उसका जवाब दिया। Byron ने *Don Juan* में भी ottava rima (abababcc) का प्रयोग किया, जबकि *Childe Harold* Spenserian stanza में है।
+
+N: 2
+T: Doyle, Silver Blaze
+Q: Arthur Conan Doyle की "Silver Blaze" में जब Holmes से कहा जाता है "The dog did nothing in the night-time", तो वे क्या जवाब देते हैं?
+EXP: कुत्ता इसलिए नहीं भौंका कि वह रात में आने वाले को पहचानता था। यानी चुप्पी ही सुराग है। Mark Haddon ने *The Curious Incident of the Dog in the Night-Time* (2003) का शीर्षक इसी बातचीत से लिया। इससे शब्द आसानी से याद रहते हैं।
+
+N: 3
+T: Owen, Anthem for Doomed Youth
+Q: Wilfred Owen की किस कविता में ये पंक्तियाँ हैं: "The shrill, demented choirs of wailing shells; / And bugles calling for them from sad shires"?
+EXP: यह sonnet अंतिम संस्कार के हर हिस्से की जगह युद्ध की एक आवाज़ रखता है: घंटियों की जगह बंदूकें, choir की जगह गोले। "choirs" शब्द शीर्षक के "Anthem" से मेल खाता है। "Dulce et Decorum Est" में तो गैस के हमले का वर्णन है।
+
+N: 4
+T: Behn, Oroonoko
+Q: Aphra Behn की *Oroonoko* के नायक की मृत्यु कैसे होती है?
+a) वह अपना ही पेट चीर लेता है
+b) उसे कोड़े मार-मारकर मार डाला जाता है
+c) उसे सार्वजनिक चौक में फाँसी दी जाती है
+d) जल्लाद उसे धीरे-धीरे टुकड़ों में काट डालता है
+EXP: Oroonoko को एक खंभे से बाँधकर उसका एक-एक अंग काटा जाता है, और वह शांति से pipe पीता रहता है। इससे पहले वह अपने पेट में घाव कर चुका था, और दासों के विद्रोह के बाद उसे कोड़े भी मारे गए थे। इसलिए a और b सच्ची घटनाएँ हैं, पर उसकी मृत्यु इनसे नहीं होती।
+
+N: 5
+T: Spark, The Driver's Seat
+Q: कौन-सा उपन्यास, वर्तमान काल (present tense) में, मरने की इच्छा रखने वाली एक स्त्री का बारीक वर्णन है, जो अपनी ही हिंसक हत्या की योजना बनाती है?
+a) Iris Murdoch का *A Fairly Honourable Defeat*
+b) Muriel Spark का *The Driver's Seat*
+c) Doris Lessing का *Children of Violence*
+d) Angela Carter का *The Passion of New Eve*
+EXP: Spark के 1970 के इस छोटे उपन्यास में Lise उस आदमी की तलाश में दक्षिण की ओर जाती है जो उसे मारेगा। कथावाचक शुरू में ही बता देता है कि वह मृत पाई जाएगी। *Children of Violence* Martha Quest पर पाँच पुस्तकों की शृंखला है, जो यहाँ केवल अपने शीर्षक के कारण जाल बनकर आई है।
+
+N: 6
+T: Swift, The Battle of the Books
+Q: Swift की "Battle of the Books" किस पुस्तकालय में घटित होती है?
+EXP: प्राचीन और आधुनिक पुस्तकों की लड़ाई राजकीय पुस्तकालय में होती है। उसके प्रभारी Richard Bentley थे, जो Swift के निशाने पर थे। जाँच: Swift के अपने पूरे शीर्षक में लड़ाई "in St James's Library" बताई गई है, जहाँ राजा की पुस्तकें रखी थीं। इसलिए विकल्प a भी कम से कम उतना ही सही है।
+
+N: 7
+T: Sophocles, Oedipus Rex
+Q: Sophocles के *Oedipus Rex* के पहले दृश्य में Oedipus क्या कर रहा है?
+a) एक पुजारी से बात कर रहा है
+b) एक सेनापति से सलाह ले रहा है
+c) एक राजदूत का स्वागत कर रहा है
+d) एक मंत्री से सलाह ले रहा है
+EXP: Zeus का पुजारी फ़रियादियों की भीड़ लेकर महल आता है और Oedipus से Thebes को महामारी से बचाने की विनती करता है। Creon, जो Delphi से oracle का उत्तर लेकर लौटा है, इस बातचीत के बाद ही प्रवेश करता है।
+
+N: 8
+T: Lyly
+Q: Shakespeare के इन समकालीनों में से किसने tragedies नहीं लिखीं?
+EXP: Lyly ने *Endymion*, *Campaspe* और *Gallathea* जैसी सुरुचिपूर्ण दरबारी comedies लिखीं। Jonson की ओर मन जाता है, क्योंकि वे comedy के लिए प्रसिद्ध हैं, पर उन्होंने दो Roman tragedies लिखीं: *Sejanus* और *Catiline*।
+
+N: 9
+T: Hosseini, The Kite Runner
+Q: Khaled Hosseini *The Kite Runner* में किसकी कहानी कहते हैं?
+EXP: Amir काबुल के एक अमीर आदमी का बेटा है। वह अपने दोस्त Hassan को धोखा देता है और बरसों बाद Hassan के बेटे Sohrab को बचाकर उसकी भरपाई करने लौटता है। कथावाचक भी Amir ही है।
+
+N: 10
+T: Rushdie, The Moor's Last Sigh
+Q: Salman Rushdie के किस उपन्यास में 1835 के Minute के लेखक Thomas Babington Macaulay का ज़िक्र है?
+EXP: *The Moor's Last Sigh* (1995) में चित्रकार Vasco Miranda अंग्रेज़ी बोलने वाले भारतीयों का मज़ाक़ उड़ाते हुए उन्हें Macaulay के "minutemen" कहता है, जो Minute शब्द पर pun है। Minute ऐसा वर्ग चाहता था जो "Indian in blood and colour, but English in taste" हो, यानी ख़ून और रंग से भारतीय, पर रुचि से अंग्रेज़।
+
+N: 11
+T: Plato, Phaedrus
+Q: Plato किस कृति में लेखन की तुलना में वाणी (speech) की श्रेष्ठता पर चर्चा करते हैं?
+EXP: *Phaedrus* में Socrates Theuth का मिथक सुनाते हैं। Theuth का दिया लेखन का उपहार ठुकरा दिया जाता है, क्योंकि उससे स्मृति कमज़ोर होगी। Derrida ने "Plato's Pharmacy" में इसी अंश का अध्ययन किया है। *Ion* का विषय प्रेरणा (inspiration) है, और *Republic* Book X का विषय कवियों का निष्कासन।
+
+N: 12
+T: McLuhan
+Q: "the medium is the message" का विचार हमें किसने दिया?
+EXP: यह वाक्य McLuhan की *Understanding Media* (1964) से है। उनका आशय है कि print या television जैसा माध्यम समाज को अपनी कही किसी भी बात से ज़्यादा बदलता है। "global village" और "hot" तथा "cool" media भी उन्हीं की देन हैं।
+
+N: 13
+T: Heaney, Digging
+Q: Seamus Heaney की "Digging" किस संग्रह में है?
+EXP: "Digging" Heaney की पहली बड़ी पुस्तक *Death of a Naturalist* (1966) की पहली कविता है और उनकी क़लम को उनके पिता के फावड़े के साथ रखती है। उनकी शुरुआती पुस्तकों का क्रम याद करने लायक़ है: यह पुस्तक, फिर *Door into the Dark* (1969), *Wintering Out* (1972), *North* (1975) और *Field Work* (1979)।
+
+N: 14
+T: Newbolt Report
+Q: England में अंग्रेज़ी के शिक्षण पर 1921 की रिपोर्ट का नाम क्या है, और वह किस अध्यक्ष के नाम पर है?
+EXP: Newbolt Report, यानी *The Teaching of English in England*, ने पहले विश्वयुद्ध के बाद अंग्रेज़ी साहित्य को राष्ट्रीय शिक्षा के केंद्र में रखा। Wood's Despatch भी असली दस्तावेज़ है, पर वह 1854 का है और भारत के बारे में है।
+
+N: 15
+T: Chomsky, competence
+Q: भाषा के अध्ययन में "competence" की धारणा सबसे पहले किसने विकसित की?
+EXP: Chomsky ने *Aspects of the Theory of Syntax* (1965) में competence (वक्ता क्या जानता है) को performance (वक्ता क्या करता है) से अलग किया। Hymes यहाँ जाल हैं: उन्होंने communicative competence के अधिक व्यापक विचार से Chomsky को जवाब दिया।
+
+N: 16
+T: Participles
+Q: दो वाक्य देखिए: "The fruit was eaten." "The fruit is ripening." कौन-से कथन सही हैं?
+1. अंग्रेज़ी में participle दो प्रकार के होते हैं: present और past।
+2. अंग्रेज़ी में participle तीन प्रकार के होते हैं: present, past और future।
+3. पहले वाक्य में क्रिया past participle में है।
+4. पहले वाक्य में क्रिया perfect tense में है।
+5. दूसरे वाक्य में क्रिया present participle में है।
+6. दूसरे वाक्य में क्रिया continuous tense में है।
+a) 2, 4 और 6
+b) 1, 5 और 6
+c) 1, 3 और 5
+d) 3, 4 और 5
+EXP: "Eaten" past participle है और "ripening" present participle, और अंग्रेज़ी में यही दो होते हैं। कथन 4 ग़लत है, क्योंकि "was eaten" simple past passive है, perfect नहीं। जाँच: कथन 6 भी सही है, क्योंकि "is ripening" present continuous है, इसलिए b के पक्ष में भी तर्क दिया जा सकता है।
+
+N: 17
+T: Swift, The Drapier's Letters
+Q: *The Drapier's Letters* में Swift ने 1722 में दिए गए उस patent पर हमला किया जो Ireland के लिए ताँबे के सिक्के बनाने का था। वह patent किसके पास था?
+EXP: ये सिक्के "Wood's halfpence" कहलाते थे। Swift ने Dublin के एक कपड़ा-व्यापारी M. B. बनकर लिखा और तर्क दिया कि ये सिक्के Ireland को बरबाद कर देंगे। 1725 में patent वापस ले लिया गया। Isaac Bickerstaff वह मुखौटा है जिसका प्रयोग Swift ने पंचांग (almanac) बनाने वाले Partridge के विरुद्ध किया था।
+
+N: 18
+T: T. S. Eliot, Burnt Norton
+Q: किस कविता में वे पंक्तियाँ हैं जिनमें दुनिया time past और time future के रास्तों पर "in appetency, on its metalled ways" चलती है?
+EXP: "Burnt Norton" *Four Quartets* की पहली कविता है और time present तथा time past से ही शुरू होती है। इसलिए time past और future वाली पंक्ति उसी की ओर इशारा करती है। metalled ways से London Underground की पटरियों का संकेत मिलता है, जहाँ इसका तीसरा खंड घटित होता है।
+
+N: 19
+T: Pinter, The Dumb Waiter
+Q: एक stage direction में तहख़ाने के एक कमरे का वर्णन है: दो बिस्तर, उनके बीच खाना पहुँचाने की एक बंद खिड़की (serving hatch), और रसोई तथा गलियारे की ओर खुलते दरवाज़े। यह कौन-सा नाटक है?
+EXP: सुराग serving hatch है, क्योंकि "dumb waiter" खाना ऊपर-नीचे ले जाने वाली छोटी लिफ़्ट होती है। Pinter के इस एकांकी में भाड़े के दो हत्यारे, Ben और Gus, आदेश का इंतज़ार करते हैं और लिफ़्ट से खाने की अजीब फ़रमाइशें आती रहती हैं। *Look Back in Anger* सबसे ऊपर की मंज़िल के flat (attic) में घटित होता है।
+
+N: 20
+T: Homonyms
+Q: homonyms क्या होते हैं?
+a) ऐसे शब्द जिनका उच्चारण अलग हो पर अर्थ एक हो
+b) ऐसे शब्द जो मनुष्य जाति के पुरुष और स्त्री दोनों के लिए आते हैं
+c) ऐसे शब्द जिनकी वर्तनी एक हो पर अर्थ अलग हों
+d) एक जैसी बनावट वाले घरों में रहने वाले लोगों के लिए शब्द
+EXP: homonym के जोड़े का रूप एक होता है पर अर्थ नहीं, जैसे *bank* (नदी का किनारा) और *bank* (पैसे वाला बैंक)। जो शब्द केवल सुनने में एक जैसे हों, जैसे *sea* और *see*, वे homophones हैं। विकल्प a synonyms का वर्णन है।
+
+N: 21
+T: Shakespeare के अभिनेता
+Q: Shakespeare के नाटकों के अभिनेताओं का उनके काल से मिलान कीजिए।
+| I. David Garrick | 1. 19वीं सदी |
+| II. John Gielgud | 2. 18वीं सदी |
+| III. Henry Irving | 3. Restoration |
+| IV. Thomas Betterton | 4. 20वीं सदी |
+EXP: Garrick Johnson के शिष्य और मित्र थे, इसलिए वे 18वीं सदी के हैं। Betterton वे सितारे थे जिनकी Pepys ने 1660 के बाद प्रशंसा की। Irving knight की उपाधि पाने वाले पहले अभिनेता थे (1895), और Gielgud का निधन 2000 में हुआ।
+
+N: 22
+T: Derrida, Structure, Sign and Play
+Q: Derrida के "Structure, Sign, and Play" में Lévi-Strauss के bricoleur को किसके विपरीत रखा गया है?
+a) वनस्पतिशास्त्री (botanist)
+b) मानवशास्त्री (anthropologist)
+c) इंजीनियर (engineer)
+d) संकेतविज्ञानी (semiotician)
+EXP: bricoleur हाथ में जो औज़ार हों उन्हीं से काम चलाता है, जबकि engineer से यह माना जाता है कि वह सब कुछ शुरू से बनाता है। Derrida इससे आगे जाकर कहते हैं कि engineer bricoleur का ही गढ़ा हुआ मिथक है, क्योंकि पूरी भाषा कोई अपने आप नहीं गढ़ता।
+
+N: 23
+T: Enright, Heinrich Böll पर
+Q: प्रश्नपत्र में दिए एक अंश में D. J. Enright कहते हैं कि Heinrich Böll के पास कहने को कुछ है, और केवल जर्मनों के बारे में नहीं। पर Böll में भी उन लेखकों वाली आदत है जो मानते हैं कि कोई बात चार बार कहने से चार गुना असरदार हो जाती है। Enright आगे कहते हैं कि कहने को कुछ होना दुर्लभ है। कौन-से दो कथन इससे मेल खाते हैं?
+I. Böll केवल जर्मनों के बारे में ही नहीं कहते, इस बात को Enright हल्का-सा नापसंद करते हैं।
+II. Enright निराश हैं कि Böll के पास जर्मनों के अलावा दूसरे लोगों के बारे में कहने को लगभग कुछ नहीं है।
+III. Enright मानते हैं कि Böll में भी उन लेखकों वाली कमज़ोरी है जो कोई बात एक बार के बजाय चार बार कहना पसंद करते हैं।
+IV. Enright नहीं मानते कि कोई बात चार बार कहने से वह ज़रूर उतने ही गुना असरदार हो जाएगी।
+a) I और II
+b) II और III
+c) III और IV
+d) I और IV
+EXP: Enright Böll की इसलिए प्रशंसा करते हैं कि उनका विषय जर्मनी से बड़ा है, इसलिए I और II दोनों उनकी बात को उलट देते हैं। उनकी एकमात्र शिकायत दोहराव की है, और III तथा IV यही बताते हैं। I और II हटते ही केवल c बचता है।
+
+N: 24
+T: Foucault, The Birth of the Clinic
+Q: इनमें से Foucault का पहले वाला "archaeological" अध्ययन कौन-सा है?
+EXP: *The Birth of the Clinic* (1963) का उपशीर्षक "An Archaeology of Medical Perception" है। *Power/Knowledge* में उनके बाद के, genealogical दौर के साक्षात्कार और निबंध हैं। आख़िरी शीर्षक Foucault पर Dreyfus और Rabinow का अध्ययन है।
+
+N: 25
+T: Ellison, Invisible Man
+Q: Ralph Ellison का *Invisible Man* किस प्रकार के उपन्यास के बेहतरीन उदाहरणों में से एक है?
+a) विज्ञान कथा (science fiction)
+b) Picaresque novel
+c) Coming-of-age novel
+d) अपराध thriller
+EXP: अनाम कथावाचक दक्षिण के एक स्कूल से Harlem पहुँचता है और उसके भ्रम एक-एक करके टूटते हैं। यही coming-of-age novel का ढाँचा है (1952)। घटनाओं की कड़ी होने से b सही लग सकता है, पर वह समझ में बढ़ता है, जबकि picaro आम तौर पर नहीं बढ़ता। इसे Wells के *The Invisible Man* से न मिलाएँ।
+
+N: 26
+T: भारतीय लेखक और उनकी कृतियाँ
+Q: लेखकों का उनकी कृतियों से मिलान कीजिए।
+[table]
+EXP: Anand का *Coolie* (1936) और Karnad का नाटक *Nagamandala* (1988) उत्तर तय कर देते हैं, क्योंकि ये दोनों जोड़े केवल c में हैं। *Premashram* (1922) किसानों और ज़मींदारों पर हिंदी उपन्यास है, और *The Cat and Shakespeare* (1965) Kerala में घटित Raja Rao की हास्य-कथा है।
+
+N: 27
+T: Sheridan, The School for Scandal
+Q: प्रश्नपत्र में दिए एक अंश में Lady Sneerwell और Snake, Mrs Clackitt और अफ़वाह फैलाने के उनके हुनर की बात करते हैं। यह Sheridan के किस नाटक से है?
+EXP: यह *The School for Scandal* (1777) का पहला दृश्य है। सुराग नामों में है: Sneerwell, Snake और Clackitt सब उस मंडली के हैं जो दूसरों की बदनामी पर जीती है। *The Rivals* में तो Mrs Malaprop और Lydia Languish हैं।
+
+N: 28
+T: Beauvoir, The Second Sex
+Q: *The Second Sex* के "The Myth of Woman in Five Authors" में Simone de Beauvoir जिन पाँच लेखकों पर चर्चा करती हैं, उनमें कौन-सा लेखक नहीं है?
+EXP: ये पाँच हैं: Montherlant, D. H. Lawrence, Claudel, Breton और Stendhal। Beauvoir सबसे ज़्यादा सहानुभूति Stendhal के प्रति दिखाती हैं, क्योंकि उनकी स्त्रियाँ मिथक नहीं, स्वतंत्र व्यक्ति हैं।
+
+N: 29
+T: Pamuk, Other Colors
+Q: Orhan Pamuk की कौन-सी पुस्तक ऐसा निबंध-संग्रह है जिसमें उपन्यास लिखने के उनके तरीक़े, उनकी बेटी, अकेलेपन और ख़ुशी की बात है?
+EXP: *Other Colors* (अंग्रेज़ी अनुवाद 2007) में निबंध, शब्दचित्र और उनका Nobel व्याख्यान "My Father's Suitcase" हैं। बाक़ी तीन उपन्यास हैं, इसलिए "निबंध" शब्द ही उत्तर तक पहुँचा देता है।
+
+N: 30
+T: Sultan Padamsee Prize
+Q: अंग्रेज़ी में लिखे भारतीय नाटकों के लिए दिया जाने वाला Sultan Padamsee Prize इनमें से किन दो नाटकों को मिला?
+I. *Princes*
+II. *Where There's a Will*
+III. *Larins Sahib*
+IV. *Doongaji House*
+a) III और IV
+b) I और III
+c) II और III
+d) I और IV
+EXP: *Larins Sahib*, जो Punjab में Henry Lawrence के बारे में है, Gurcharan Das का है। *Doongaji House*, जो एक ढहते हुए Parsi परिवार के बारे में है, Cyrus Mistry का है। *Where There's a Will* Mahesh Dattani का और *Princes* Gieve Patel का नाटक है। जाँच: स्रोत पृष्ठ के अनुसार चार में से तीन नाटकों के विजेता होने का रिकॉर्ड है, इसलिए प्रश्न पूरी तरह सटीक नहीं है।
+
+N: 31
+T: Australia के लेखक
+Q: इनमें से कौन Australia का लेखक नहीं है?
+EXP: Bill Pearson New Zealand के थे और उपन्यास *Coal Flat* तथा निबंध "Fretful Sleepers" के लिए जाने जाते हैं। White को 1973 में Nobel Prize मिला, Keneally ने *Schindler's Ark* लिखा और West ने *The Shoes of the Fisherman*।
+
+N: 32
+T: Anand, आत्मकथात्मक उपन्यास
+Q: स्वतंत्रता के बाद Mulk Raj Anand ने एक कल्पित पात्र के ज़रिए अर्ध-आत्मकथात्मक कृतियाँ लिखीं। इस पात्र का नाम क्या है?
+EXP: Krishan Chander *Seven Summers*, *Morning Face*, *Confession of a Lover* और *The Bubble* का नायक है। Lal Singh भी Anand का ही पात्र है, पर वह पहले की उस trilogy का किसान नायक है जो *The Village* से शुरू होती है।
+
+N: 33
+T: Wordsworth, The Prelude
+Q: *The Prelude* के एक अंश में कवि कहता है "What a mockery this / Of history, the past and that to come!" और यह कि राष्ट्रों और उनके कामों के बारे में पढ़ने वाले लोग धोखे में रहते हैं। यह किस Book से है?
+EXP: Wordsworth फ़्रांसीसी क्रांति (French Revolution) के बीच जी रहे हैं और पाते हैं कि इतिहास की पुस्तकों ने कभी नहीं बताया कि ऐसी घड़ी कैसी महसूस होती है। राष्ट्र और बनता हुआ इतिहास, यह विषय France की ओर इशारा करता है। Book 7 London की भीड़ और तमाशों के बारे में है।
+
+N: 34
+T: Woolf, A Room of One's Own
+Q: *A Room of One's Own* में Virginia Woolf एक *History of England* को उद्धृत करके दिखाती हैं कि इतिहास में स्त्रियों की जगह कितनी कम है। वह पुस्तक किसकी है?
+a) Campbell की
+b) Trevelyan की
+c) Sander की
+d) Carter की
+EXP: वे G. M. Trevelyan की *History of England* (1926) उठाती हैं और पाती हैं कि स्त्रियों का ज़िक्र मुख्यतः तय की गई शादियों और पत्नी की पिटाई के सिलसिले में है। वे इसके सामने साहित्य की भव्य स्त्रियों को रखती हैं और फिर Judith Shakespeare की कल्पना करती हैं।
+
+N: 35
+T: Wilde, Salomé
+Q: Oscar Wilde ने अपना नाटक *Salomé* किस भाषा में लिखा?
+a) अंग्रेज़ी
+b) आयरिश
+c) फ़्रांसीसी
+d) इतालवी
+EXP: CBSE ने अंतिम उत्तर-कुंजी में यह प्रश्न हटा दिया और सबको अंक दिया; प्रश्नपत्र में शीर्षक ग़लती से "Salonie" छपा था। फिर भी तथ्य जानने लायक़ है: Wilde ने यह नाटक फ़्रांसीसी में लिखा, यह 1893 में छपा, और 1894 में Beardsley के चित्रों के साथ अंग्रेज़ी रूप आया।
+
+N: 36
+T: More, Utopia
+Q: Thomas More की *Utopia* के यात्री का नाम Raphael Hythloday है। ग्रीक में उसके उपनाम का क्या अर्थ है?
+a) न्याय बाँटने वाला
+b) बकवास बाँटने वाला
+c) कृपा बाँटने वाला
+d) दया बाँटने वाला
+EXP: यह नाम "बकवास" और "बाँटना" के ग्रीक शब्दों को जोड़कर बना है। यानी More इशारा करते हैं कि इस वक्ता पर पूरा भरोसा न करें। पुस्तक ऐसे मज़ाक़ों से भरी है: ख़ुद *Utopia* का अर्थ "कोई जगह नहीं" (no place) है।
+
+N: 37
+T: Hill, Lachrimae
+Q: Geoffrey Hill की "Lachrimae" के एक अंश में वक्ता किसी से कहता है कि वह उसके नाम का कितना भी आदर करे, न वह (जिससे बात हो रही है) वक्ता में बसता है और न वक्ता उसमें। यह किसे संबोधित है?
+a) Christ को
+b) शैतान (the Devil) को
+c) कवि की प्रेमिका को
+d) कवि के शत्रु को
+EXP: "Lachrimae" *Tenebrae* (1978) के सात sonnets का समूह है। इसमें एक ऐसा व्यक्ति, जो पूरी तरह विश्वास नहीं कर पाता, सूली पर चढ़े Christ को संबोधित करता है। ये शब्द Bible के उस वादे को उलट देते हैं कि Christ विश्वास करने वाले में बसते हैं। प्रेम-कविता जैसी भाषा के कारण c सही लग सकता है।
+
+N: 38
+T: Fanon, Black Skin, White Masks
+Q: *Black Skin, White Masks* किसने लिखी?
+EXP: Martinique के मनोचिकित्सक Fanon ने इसे 1952 में फ़्रांसीसी में छपवाया। यह पुस्तक दिखाती है कि औपनिवेशिक शासन में अश्वेत व्यक्ति ख़ुद को गोरों की नज़र से देखने लगता है। उनकी दूसरी प्रमुख पुस्तक *The Wretched of the Earth* (1961) है।
+
+N: 39
+T: कवि और पक्षी
+Q: कवियों का उनकी कविताओं के पक्षियों से मिलान कीजिए।
+| I. Keats | 1. Hawk (बाज़) |
+| II. Shelley | 2. Falcon (शाहीन) |
+| III. Hopkins | 3. Skylark (भरत पक्षी) |
+| IV. Hughes | 4. Nightingale (बुलबुल) |
+EXP: ये कविताएँ हैं "Ode to a Nightingale", "To a Skylark", "The Windhover" और "Hawk Roosting"। असली चुनाव केवल a और b के बीच है: windhover दरअसल kestrel होता है, और Hopkins उसे "dapple-dawn-drawn Falcon" कहते हैं।
+
+N: 40
+T: Maniam, The Return
+Q: उपन्यास *The Return* किसने लिखा?
+EXP: Maniam तमिल मूल के Malaysian लेखक थे। *The Return* (1981) एक प्रवासी भारतीय परिवार के लड़के की कहानी है जो अंग्रेज़ी शिक्षा पाता है। "The Return of Eva Perón" और निर्वासन के अपने विषयों के कारण Naipaul की ओर मन जा सकता है।
+
+N: 41
+T: Chicago critics
+Q: इनमें से कौन जाना-माना Neo-Aristotelian आलोचक है?
+EXP: Crane Chicago School के अगुआ थे, जो Aristotle की ओर लौटा और जिसने plot, genre और कृति के पूरे रूप का अध्ययन किया। उन्होंने *Critics and Criticism* (1952) का संपादन किया। Ransom और Blackmur New Criticism से जुड़े हैं, जिसे Chicago के आलोचकों ने बहुत संकीर्ण कहकर उस पर हमला किया।
+
+N: 42
+T: Iser, पढ़ने की क्रिया
+Q: अभिकथन और कारण पर विचार कीजिए।
+अभिकथन (A): किसी text को पढ़ना निश्चित (determinate) भी है और अनिश्चित (indeterminate) भी।
+कारण (R): पढ़ते समय हमें कथा की एकता का बोध होता है, जिसे उसका अंत तय करता है, और साथ ही वे बहुत-सी इच्छाएँ और अनुमान भी होते हैं जो हम रास्ते में बनाते जाते हैं।
+a) (A) और (R) दोनों सत्य हैं, और (R), (A) की सही व्याख्या है
+b) (A) और (R) दोनों सत्य हैं, पर (R), (A) की सही व्याख्या नहीं है
+c) (A) सत्य है, पर (R) असत्य है
+d) (A) असत्य है, पर (R) सत्य है
+EXP: तय अंत निश्चित पक्ष देता है और पाठक के बदलते अनुमान अनिश्चित पक्ष, इसलिए R ठीक A के दोनों हिस्सों को समझाता है। यह Wolfgang Iser के इस विचार के क़रीब है कि text के रिक्त स्थान (gaps) पाठक भरता है। ऐसे प्रश्नों में A के बाद "क्यों?" पूछिए और देखिए कि R उसका उत्तर देता है या नहीं।
+
+N: 43
+T: Karnad, Hayavadana
+Q: Girish Karnad के कन्नड़ नाटक *Hayavadana* का अंग्रेज़ी अनुवाद किसने किया?
+a) U. R. Ananthamurthy
+b) स्वयं नाटककार ने
+c) G. S. Amur
+d) A. K. Ramanujan
+EXP: Karnad ने अपने अधिकतर नाटकों का अनुवाद ख़ुद किया, जिनमें *Tughlaq* और *Nagamandala* भी हैं। Ramanujan जाल हैं, क्योंकि उन्होंने Ananthamurthy की *Samskara* का अनुवाद किया था और Karnad को वे लोककथाएँ दी थीं जिन पर *Nagamandala* बना।
+
+N: 44
+T: Said, Orientalism
+Q: Edward Said की *Orientalism* किस वर्ष प्रकाशित हुई?
+EXP: *Orientalism* (1978) को आम तौर पर postcolonial studies की शुरुआत माना जाता है। यह Foucault के discourse के विचार से दिखाती है कि पश्चिम ने "the Orient" को कैसे गढ़ा। इसके बाद 1993 में *Culture and Imperialism* आई।
+
+N: 45
+T: Jonson, To the Memory of Shakespeare
+Q: "To the Memory of My Beloved, the Author Mr William Shakespeare" नामक ode किसने लिखी?
+EXP: Jonson की यह कविता First Folio (1623) के आरंभ में है। इसी में "He was not of an age, but for all time!" और "small Latin and less Greek" हैं। Milton की सोलह पंक्तियों की कविता "On Shakespeare" 1632 के Second Folio में आई।
+
+N: 46
+T: Agha Shahid Ali
+Q: *Call Me Ishmael Tonight* किसने लिखी?
+EXP: यह अंग्रेज़ी ghazals की पुस्तक है, जो इस Kashmiri-American कवि की मृत्यु के बाद 2003 में छपी। उनका आग्रह था कि ग़ज़ल के क़ाफ़िए और रदीफ़ का कड़ाई से पालन हो। शीर्षक *Moby-Dick* के पहले शब्दों से खेलता है।
+
+N: 47
+T: Wilson (Angus), कथा-साहित्य पर
+Q: किस लेखक ने कहा कि उनके लिए सारा कथा-साहित्य एक तरह का जादू और चालबाज़ी है, एक confidence trick?
+EXP: *Anglo-Saxon Attitudes* के लेखक Angus Wilson ने यह बात *The Paris Review* के एक साक्षात्कार में कही थी। मन पहले Fowles की ओर जाता है, क्योंकि *The Magus* एक जादूगर के बारे में है और उनके उपन्यास अपनी चालें ख़ुद दिखाते हैं, पर यह कथन Wilson का है।
+
+N: 48
+T: अमेरिकी शब्द-निर्माता
+Q: इन अमेरिकी शब्द-निर्माताओं का उन शब्दों से मिलान कीजिए जिनका श्रेय उन्हें दिया जाता है (शब्द वैसे ही हैं जैसे प्रश्नपत्र में छपे थे)।
+[table]
+EXP: CBSE ने यह प्रश्न हटा दिया और सबको अंक दिया। सूची में छपाई की ग़लतियाँ थीं: Wylie का शब्द "momism" है, monism नहीं, और Lewis का "Babbitt" है, जो उनके 1922 के उपन्यास से आया। अपेक्षित मिलान शायद c था, जिसमें "Bible belt" Mencken का है।
+
+N: 49
+T: Derrida, Structure, Sign and Play
+Q: Derrida का "Structure, Sign and Play in the Discourse of the Human Sciences" किस epigraph से शुरू होता है?
+a) Hélène Cixous, जो कहती हैं कि अधिक शरीर का अर्थ है अधिक लेखन
+b) Montaigne, जो कहते हैं कि वस्तुओं की व्याख्या से ज़्यादा ज़रूरत व्याख्याओं की व्याख्या करने की है
+c) Claude Lévi-Strauss, उन किरणों पर जिनका एकमात्र स्रोत काल्पनिक (hypothetical) है
+d) Blaise Pascal, जो कहते हैं कि Cleopatra की नाक छोटी होती तो दुनिया का इतिहास बदल जाता
+EXP: Montaigne का कथन इस निबंध पर ठीक बैठता है, जिसका तर्क है कि हम कभी किसी स्थिर केंद्र या मूल तक नहीं पहुँचते, केवल आगे की व्याख्याओं तक पहुँचते हैं। Lévi-Strauss जाल हैं, क्योंकि निबंध में उनके काम पर लंबी चर्चा है। यह पहली बार 1966 में Johns Hopkins University में पढ़ा गया था।
+
+N: 50
+T: Mann, Death in Venice
+Q: Thomas Mann की *Death in Venice* के नायक की मृत्यु कहाँ होती है?
+a) एक bar में
+b) समुद्र-तट पर
+c) एक गिरजाघर में
+d) एक राजमार्ग पर
+EXP: प्रसिद्ध लेखक Gustav von Aschenbach Lido के समुद्र-तट पर अपनी कुर्सी में ही गिर जाता है, जब वह पानी के किनारे खड़े लड़के Tadzio को देख रहा होता है। हैज़े की बात जानते हुए भी वह शहर में रुका रहा था।
+
+N: 51
+T: Goldsmith और Crabbe, गाँव की कविताएँ
+Q: ग्रामीण ग़रीबी पर "Village" कविताएँ किन दो कवियों ने लिखीं? (नाम वैसे ही हैं जैसे प्रश्नपत्र में छपे थे।)
+I. Oliver Goldsmith
+II. William Collins
+III. Samuel Johnson
+IV. George Gabbe
+a) I और III
+b) II और III
+c) I और IV
+d) I और II
+EXP: CBSE ने यह प्रश्न हटा दिया और सबको अंक दिया; "Gabbe" दरअसल George Crabbe की जगह छपाई की ग़लती है। अपेक्षित जोड़ा c था: Goldsmith की *The Deserted Village* (1770) एक खोए हुए सुखी गाँव का शोक मनाती है, और Crabbe की *The Village* (1783) जवाब देती है कि गाँव का जीवन हमेशा से कठिन था।
+
+N: 52
+T: Yeats, A Vision
+Q: Yeats ने "gyres" का अपना सिद्धांत किस कृति में विकसित किया?
+EXP: *A Vision* (1925, संशोधित 1937) इतिहास को दो शंकुओं (cones), यानी gyres, के रूप में दिखाती है, जो एक-दूसरे के भीतर लगभग दो हज़ार वर्ष के चक्रों में घूमते हैं। "The Second Coming" में भी यही विचार है। बाक़ी तीन 1890 के दशक की कहानियों और लोककथाओं की शुरुआती पुस्तकें हैं।
+
+N: 53
+T: Mystery और miracle plays
+Q: अंग्रेज़ी के mystery और miracle plays किस पर आधारित थे?
+a) अंग्रेज़ी लोककथाओं पर
+b) अंग्रेज़ी दंतकथाओं (legends) पर
+c) Bible की कहानियों पर
+d) Anglo-Saxon मिथकों पर
+EXP: York, Chester और Wakefield जैसे नगरों में व्यापारिक संघ (trade guilds) Creation से Last Judgement तक के नाटकों की शृंखलाएँ खेलते थे। ठीक-ठीक कहें तो miracle plays संतों के जीवन दिखाते हैं, पर England में दोनों नाम अक्सर एक ही चीज़ के लिए चलते थे।
+
+N: 54
+T: Translation studies
+Q: किसी text को एक लिपि (script) से दूसरी लिपि में लिखना क्या कहलाता है?
+EXP: "लिपि" शब्द उत्तर तय कर देता है: हिंदी शब्दों को Roman अक्षरों में लिखना transliteration है। translation अर्थ को दूसरी भाषा में ले जाता है, और transcreation, जो शब्द P. Lal से जुड़ा है, स्वतंत्र रचनात्मक रूपांतर है।
+
+N: 55
+T: Unseen passage
+Q: इस प्रश्न में "No wonder then" शब्दों का अर्थ पूछा गया है, जो प्रश्नपत्र के एक passage से बताए गए हैं।
+a) आश्चर्य नहीं कि यहाँ शब्द अर्थ देने लगते हैं
+b) आश्चर्य नहीं कि अब आपको ये शब्द डरावने लगते हैं
+c) आश्चर्य नहीं कि इन शब्दों को आप डरावने लगते हैं
+d) आश्चर्य नहीं कि शब्द अब भी अर्थ देते हैं और वश में हैं
+EXP: CBSE ने यह प्रश्न हटा दिया और सबको अंक दिया। स्रोत पृष्ठ बताता है कि ये शब्द प्रश्नपत्र में छपे किसी passage में नहीं हैं, इसलिए इसका उत्तर दिया ही नहीं जा सकता। परीक्षा में ऐसा प्रश्न छोड़ दीजिए और समय बचे तभी उस पर लौटिए।
+
+N: 56
+T: Walker, womanism
+Q: "womanism" शब्द का प्रयोग सबसे पहले किसने किया?
+EXP: Walker ने *In Search of Our Mothers' Gardens* (1983) में "womanist" की परिभाषा दी। यह ऐसा feminism है जिसकी जड़ें अश्वेत स्त्रियों के जीवन में हैं: "Womanist is to feminist as purple is to lavender." Cixous *écriture féminine* के लिए और Millett *Sexual Politics* के लिए जानी जाती हैं।
+
+N: 57
+T: Chodorow और Gilligan
+Q: feminist theory में मातृत्व के पुनरुत्पादन (reproduction of motherhood) पर किन दो आलोचकों ने काम किया?
+I. Nancy Chodorow
+II. Judith Fetterley
+III. Catharine R. Stimpson
+IV. Carol Gilligan
+a) I और II
+b) II और IV
+c) I और IV
+d) III और IV
+EXP: Chodorow ने *The Reproduction of Mothering* (1978) लिखी, और Gilligan ने ethics of care पर अपनी *In a Different Voice* (1982) में उनके काम का सहारा लिया। Fetterley *The Resisting Reader* के लिए जानी जाती हैं, जो इस बारे में है कि स्त्रियाँ पुरुषों की पुस्तकें कैसे पढ़ती हैं।
+
+N: 58
+T: Karnad, Flowers
+Q: छोटा नाटक *Flowers* किसने लिखा?
+EXP: *Flowers* Karnad का monologue है। यह Karnataka की एक दंतकथा पर आधारित है, जिसमें एक पुजारी अपने देवता और एक गणिका के बीच बँटा हुआ है। यह उनके एक-पात्रीय दूसरे नाटक *Broken Images* के साथ छपा था।
+
+N: 59
+T: 19वीं सदी के उपन्यास, पात्र
+Q: पात्रों का उनके उपन्यासों से मिलान कीजिए।
+[table]
+EXP: गुप्त अतीत वाली Lady Dedlock Dickens के *Bleak House* की है, और sofa पर ऊँघती Lady Bertram Austen के *Mansfield Park* की। c तक पहुँचने के लिए ये दो काफ़ी हैं। Lady Harriet Gaskell की पात्र है, और Thackeray के यहाँ Lady Jane की शादी Pitt Crawley से होती है।
+
+N: 60
+T: Calvino, If on a Winter's Night a Traveller
+Q: प्रश्नपत्र के एक अंश में उन पुस्तकों की सूची है जो दुकान में आपके सामने आती हैं: वे जिन्हें पढ़ना ज़रूरी नहीं, वे जो पढ़ने के अलावा किसी और काम के लिए बनी हैं, और वे जो खोलने से पहले ही पढ़ी जा चुकी हैं। यह किस कृति से है?
+a) Jorge Luis Borges की "The Library of Babel"
+b) Italo Calvino का *If on a Winter's Night a Traveller*
+c) Umberto Eco का *The Name of the Rose*
+d) Francis Bacon का "Of Studies"
+EXP: Calvino के उपन्यास (1979) का पहला अध्याय "you", यानी पाठक, से बात करता है, जो वही पुस्तक ख़रीद रहा है जो आपके हाथ में है। Borges और Eco ने भी पुस्तकालयों पर लिखा है, पर यह चुलबुला second person Calvino की पहचान है।
+
+N: 61
+T: क्लासिक कृतियों को फिर से लिखने वाले उपन्यास
+Q: हर उपन्यास का उस पुरानी कृति से मिलान कीजिए जिसका वह जवाब है।
+| I. Peter Carey का *Jack Maggs* | 1. Daniel Defoe का *Robinson Crusoe* |
+| II. J. M. Coetzee का *Foe* | 2. Charlotte Brontë का *Jane Eyre* |
+| III. Jean Rhys का *Wide Sargasso Sea* | 3. R. M. Ballantyne का *The Coral Island* |
+| IV. William Golding का *Lord of the Flies* | 4. Charles Dickens का *Great Expectations* |
+EXP: *Jack Maggs* सज़ायाफ़्ता Magwitch की कहानी फिर से कहता है, पर यह जोड़ा चारों विकल्पों में है, इसलिए दूसरा जोड़ा देखिए। Rhys *Jane Eyre* की Bertha Mason के शुरुआती जीवन की कहानी कहती हैं, और III-2 केवल c में है। Golding के यहाँ तो लड़के *The Coral Island* का नाम भी लेते हैं।
+
+N: 62
+T: Jacobean और Caroline drama, कालक्रम
+Q: किस विकल्प में ये नाटक अपनी तिथियों के क्रम में हैं?
+EXP: तिथियाँ हैं: *Volpone* लगभग 1606 (Jonson), *The Duchess of Malfi* लगभग 1613 (Webster), *A Game at Chess* 1624 (Middleton) और *The City Madam* 1632 (Massinger)। चारों लेखकों में Massinger सबसे बाद के हैं, इसलिए उनका नाटक अंत में आना चाहिए।
+
+N: 63
+T: अंग्रेज़ी के उच्चारण (accents)
+Q: अंग्रेज़ी के किस रूप की पहचान "nasal tone" (नाक से निकलता स्वर) है?
+EXP: पाठ्यपुस्तकें अक्सर अमेरिकी उच्चारण की दो पहचान बताती हैं: उसका नासिक्य गुण (the "twang") और स्वर के बाद *r* का उच्चारण, जैसे *car* में। यह पहचान मोटे तौर पर ही है, क्योंकि यह अमेरिका के कुछ इलाक़ों पर दूसरों से बेहतर बैठती है।
+
+N: 64
+T: साहित्य का Nobel Prize
+Q: किस लेखक को साहित्य का Nobel Prize नहीं मिला?
+EXP: Achebe को 2007 में Man Booker International Prize मिला, पर Nobel कभी नहीं। Soyinka को 1986 में, Gordimer को 1991 में और Coetzee को 2003 में मिला।
+
+N: 65
+T: Gibbon, Decline and Fall
+Q: Edward Gibbon की *The Decline and Fall of the Roman Empire* कितने खंडों (volumes) में है?
+EXP: पहला खंड 1776 में, अगले दो 1781 में और आख़िरी तीन 1788 में आए, यानी कुल छह। 1776 को Adam Smith की *The Wealth of Nations* के वर्ष के रूप में भी याद रखिए।
+
+N: 66
+T: Greene, The Man Within
+Q: Graham Greene का पहला उपन्यास कौन-सा था?
+EXP: *The Man Within* (1929) तस्करों की कहानी है और इसका शीर्षक Sir Thomas Browne से लिया गया है। *Stamboul Train* (1932) उनकी पहली लोकप्रिय सफलता थी, इसीलिए a सही लग सकता है।
+
+N: 67
+T: Chaucer, The General Prologue
+Q: Canterbury के तीर्थयात्रियों का कौन-सा समूह "upper class" (उच्च वर्ग) में गिना जाता है?
+EXP: Knight और उसका बेटा Squire गृहस्थ (lay) तीर्थयात्रियों में सबसे ऊँचे हैं, और Prioress दरबारी तौर-तरीक़ों वाली महिला है। Chaucer ने Prologue में इन्हें सबसे पहले रखा है। Franklin अमीर ज़मींदार है, पर यहाँ उसे एक ग़रीब parson और एक कपड़ा बनाने वाली के साथ रखा गया है।
+
+N: 68
+T: Plagiarism शब्द की उत्पत्ति
+Q: Latin शब्द *plagiarius* का क्या अर्थ था?
+a) छलिया, धोखेबाज़
+b) नीम-हकीम, ठग
+c) निठल्ला, गँवार
+d) यातना देने वाला, लुटेरा
+EXP: CBSE ने यह प्रश्न हटा दिया और सबको अंक दिया, क्योंकि कोई भी विकल्प सही नहीं है। इस शब्द का अर्थ था अपहरण करने वाला, यानी बच्चों या दासों को चुराने वाला। Roman कवि Martial ने इसे उस आदमी के लिए प्रयोग किया जो Martial की कविताओं को अपनी बताता था।
+
+N: 69
+T: Keats, The Eve of St Agnes
+Q: St Agnes' Eve से जुड़ा कौन-सा अंधविश्वास Keats की कविता के केंद्र में है?
+a) कोई कुँवारी कन्या सही विधि करे तो सपने में अपने होने वाले पति को देखेगी
+b) कोई कुँवारी कन्या सही विधि करे तो उसकी शादी अपने प्रेमी से होगी
+c) कोई विवाहित स्त्री सही विधि करे तो वह अपने पति से फिर मिल जाएगी
+d) कोई स्त्री सही विधि करे तो सपने में अपने होने वाले प्रेमी को देखेगी
+EXP: Madeline बिना खाना खाए और बिना पीछे देखे सोने जाती है, इस उम्मीद में कि सपने में होने वाले पति को देखेगी, और Porphyro उसी सपने में क़दम रखता है। St Agnes कुँवारी कन्याओं की संरक्षक संत हैं, इसलिए यह विधि उन्हीं के लिए है, और इसमें वादा सपने का है, शादी का नहीं।
+
+N: 70
+T: Beaumont, The Knight of the Burning Pestle
+Q: *The Knight of the Burning Pestle* में तलवार की जगह मूसल (pestle) लेकर कौन knight बन जाता है?
+EXP: Ralph (Rafe) पंसारी का शागिर्द है, जिसे Citizen और उसकी Wife मंच पर "Grocer Errant" की भूमिका करने के लिए धकेल देते हैं। Tim और George वे लड़के हैं जो उसके squire और बौने (dwarf) बनते हैं। नाटक chivalric romance और दर्शकों की रुचि, दोनों का मज़ाक़ उड़ाता है।
+
+N: 71
+T: Pre-Raphaelites
+Q: *The Earthly Paradise*, *Dante and His Circle*, *Goblin Market and Other Poems* और पत्रिका *The Germ* किस आंदोलन से जुड़े हैं?
+EXP: ये William Morris, D. G. Rossetti और Christina Rossetti की कृतियाँ हैं, और *The Germ* (1850) इस समूह की थोड़े समय चली पत्रिका थी। आंदोलन 1848 में उन चित्रकारों से शुरू हुआ जो Raphael से पहले की इतालवी कला के प्रशंसक थे।
+
+N: 72
+T: Dickinson, A Bird came down the Walk
+Q: क्या "a convenient grass" transferred epithet का उदाहरण है?
+a) हाँ। "convenience" (सुविधा) पक्षी से कवि पर चली गई है, जिसे घास आसानी से मिल जाती है
+b) हाँ। घास अपने आप में "convenient" नहीं है; यह गुण पक्षी से घास पर आया है, जिसे घास आसानी से मिल जाती है
+c) नहीं। यह साधारण epithet है
+d) नहीं। कड़े अर्थ में यह epithet है ही नहीं
+EXP: transferred epithet में विशेषण उसे महसूस करने वाले से हटकर पास की किसी चीज़ पर लग जाता है, जैसे "sleepless night" में। यहाँ पीने की सुविधा पक्षी को है, पर शब्द घास के साथ लगा है। विकल्प a में अलंकार सही है, पर गुण का स्वामी ग़लत है।
+
+N: 73
+T: Dickinson, A Bird came down the Walk
+Q: कविता का कौन-सा वाक्यांश kinetic imagery का उदाहरण नहीं है?
+EXP: kinetic images गति दिखाती हैं, और unrolled, hopped तथा rowed सब गति की क्रियाएँ हैं। "Velvet head" में कोई क्रिया नहीं है; वह देखने और छूने की इंद्रियों को जगाता है।
+
+N: 74
+T: Dickinson, A Bird came down the Walk
+Q: कविता किनके बीच का सामना दिखाती है?
+a) मानव और अ-मानव (non-human)
+b) वह अविश्वास जो अ-मानव के मन में मनुष्यों के प्रति है
+c) दो पुराने दोस्त
+d) दो पुराने दुश्मन
+EXP: एक मनुष्य जंगली पक्षी को देख रहा है और दोनों का सामना होता है, इसलिए सीधा उत्तर a है। पक्षी की डरी हुई आँखें और रोटी का टुकड़ा बढ़ाने पर उसका उड़ जाना उसका अविश्वास दिखाते हैं, इसलिए b भी माना गया। कविता में ऐसा कुछ नहीं जिससे लगे कि वे पहले मिल चुके हैं।
+
+N: 75
+T: Dickinson, A Bird came down the Walk
+Q: "Like one in danger" वाक्यांश में ख़तरे में कौन है?
+a) पक्षी
+b) कवि
+c) केंचुआ (angle-worm)
+d) डरे हुए मनके (beads)
+EXP: यह वाक्यांश "He stirred his velvet head" को पूरा करता है, और "he" पक्षी है। इसके बाद आने वाला "cautious" शब्द पक्षी के साथ भी पढ़ा जा सकता है और वक्ता के साथ भी; हिचकने का कारण बस यही है। मनके तो केवल उसकी आँखों की उपमा हैं।

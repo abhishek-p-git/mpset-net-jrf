@@ -1,0 +1,333 @@
+N: 1
+T: Pinter, The Birthday Party
+Q: Pinter के *The Birthday Party* में Stanley को जन्मदिन का कौन-सा उपहार मिलता है?
+a) एक खिलौना
+b) एक piano
+c) एक drum
+d) एक violin
+EXP: मकान-मालकिन Meg, Stanley को खिलौने वाला drum देती है, क्योंकि घर में piano नहीं है, और Act I के अंत में वह उसे और, और बेक़ाबू होकर पीटता जाता है। Piano यहाँ जाल है: Stanley कहता है कि वह कभी pianist था, पर उसे piano कोई नहीं देता। लड़के के drum के लिए विकल्प a भी मोटे तौर पर सही है, इसलिए ज़्यादा सटीक शब्द चुनिए।
+
+N: 2
+T: Conrad, Lord Jim
+Q: Conrad का *Lord Jim* कैसे ख़त्म होता है?
+a) Doramin, Jim की छाती में गोली मार देता है।
+b) Jim एक आख़िरी अडिग नज़र के साथ अपनी जान ले लेता है।
+c) Jim "the call of exalted egoism" की सुनता है और Jewel को धोखा देता है।
+d) Jim ख़ुद को Doramin के हवाले कर देता है।
+EXP: Dain Waris की मौत का दोष Jim अपने ऊपर लेता है और निहत्था Doramin के पास जाता है, जो मरने वाले का पिता है। Doramin उसकी छाती में गोली मार देता है। विकल्प d अंत से ठीक पहले का क़दम भर है। "Unflinching glance" उसी दृश्य की है, पर Jim अपने हाथ से अपनी जान नहीं लेता।
+
+N: 3
+T: Orwell, Why I Write
+Q: किस लेखक ने माना कि जहाँ उनमें राजनीतिक उद्देश्य नहीं था, वहाँ उन्होंने बेजान किताबें लिखीं?
+EXP: यह बात Orwell के निबंध "Why I Write" (1946) के अंत में आती है, जहाँ वे लिखने के चार कारण गिनाते हैं और राजनीतिक उद्देश्य को उनमें रखते हैं। Greene और Waugh उसी पीढ़ी के Catholic उपन्यासकार थे, पर राजनीति और अच्छे गद्य का खुला रिश्ता Orwell की पहचान है।
+
+N: 4
+T: Trilling, आधुनिक साहित्य
+Q: किस आलोचक ने कहा कि modernism का सरोकार "disenchantment of our culture with culture itself" से है, यानी हमारी संस्कृति का संस्कृति से ही मोहभंग?
+EXP: Trilling यह बात "On the Modern Element in Modern Literature" में कहते हैं, जो बाद में *Beyond Culture* में संकलित हुआ। "Culture" शब्द पर यह खेल उनके जैसे समाज और आत्म (self) के आलोचक की ख़ास पहचान है। Joseph Frank "spatial form" के लिए याद किए जाते हैं, और Bradbury *Modernism* नाम के सर्वेक्षण के सह-संपादन के लिए।
+
+N: 5
+T: Coleridge, Frost at Midnight
+Q: "Only that film, which fluttered on the grate, / Still flutters there, the sole unquiet thing." ये पंक्तियाँ किस कविता की हैं?
+EXP: Coleridge अपने सोते हुए शिशु के पास धीमी आग के सामने जागते बैठे हैं, और grate पर कालिख की झिल्ली ही अकेली चीज़ है जो हिल रही है। आग से पता चलता है कि कविता सर्दी की रात में घर के अंदर की है। "This Lime-Tree Bower" भी Coleridge की conversation poem है, पर वह एक बाग़ में घटती है।
+
+N: 6
+T: Ottava rima
+Q: इनमें से कौन-सी आधुनिक कविता ottava rima में लिखी गई है?
+EXP: Ottava rima आठ पंक्तियों का stanza है जिसकी तुक abababcc होती है। Yeats इसका उपयोग "Among School Children" में करते हैं, जैसे "Sailing to Byzantium" में भी। "The Wild Swans at Coole" भी Yeats की है, पर उसके stanza छह पंक्तियों के हैं। बाक़ी दो Auden की हैं।
+
+N: 7
+T: Dryden, All for Love
+Q: Dryden की heroic tragedy *All for Love* की कहानी Shakespeare के किस नाटक से ली गई है?
+EXP: *All for Love, or The World Well Lost* (1677) Antony और Cleopatra के आख़िरी दिन को blank verse में फिर से कहता है और समय तथा स्थान की unities निभाता है। Dryden ने 1679 में *Troilus and Cressida* को भी नए सिरे से लिखा, पर उसके अपने ही शीर्षक से।
+
+N: 8
+T: Achebe, उपन्यास, कालक्रम
+Q: इन उपन्यासों को प्रकाशन के क्रम में लगाइए।
+I. *No Longer at Ease*
+II. *Things Fall Apart*
+III. *A Man of the People*
+IV. *Arrow of God*
+EXP: तारीख़ें हैं *Things Fall Apart* 1958, *No Longer at Ease* 1960, *Arrow of God* 1964 और *A Man of the People* 1966। Achebe का पहला उपन्यास सबसे पहले आना चाहिए, और केवल विकल्प c, II से शुरू होता है।
+
+N: 9
+T: Pepys, Diary
+Q: Samuel Pepys ने अपनी diary किन वर्षों में लिखी?
+a) 1660 से 1669
+b) 1649 से 1660
+c) 1662 से 1689
+d) 1660 से 1689
+EXP: Pepys ने 1 जनवरी 1660 को, Restoration के वर्ष में, शुरू किया और मई 1669 में लिखना छोड़ दिया, क्योंकि उन्हें अपनी आँखों की रोशनी का डर था। इसलिए diary में 1665 का Plague और 1666 की Great Fire हैं, पर 1688 की Revolution नहीं, और इससे c और d कट जाते हैं।
+
+N: 10
+T: Sidney, An Apology for Poetry
+Q: *Defence of Poetry* में Sidney कविता को कौन-सी शक्ति देते हैं?
+a) एक जादुई शक्ति, जिससे कविता पाठक के साथ चालें चलती है
+b) एक दैवी शक्ति, जिससे कविता ईश्वर का संदेश पाठक तक पहुँचाती है
+c) एक नैतिक शक्ति, जिससे कविता पाठक को सदाचारी आदर्शों को परखने की ओर ले जाती है
+d) एक यथार्थवादी शक्ति, जिसे केवल भ्रम और छल जैसा नहीं दिखाया जा सकता
+EXP: Sidney के लिए कविता सिखाती है और आनंद देती है, और Cyrus या Aeneas जैसे आदर्श उदाहरण दिखाकर लोगों को अच्छे कर्म की ओर ले जाती है। विकल्प b इसलिए लुभाता है कि वे Roman *vates*, यानी भविष्यद्रष्टा, का ज़िक्र करते हैं। पर वे धार्मिक कविता को एक अलग प्रकार मानते हैं और "right poets" का बचाव नैतिक आधार पर करते हैं।
+
+N: 11
+T: Pope, An Epistle to Dr Arbuthnot
+Q: Pope की *An Epistle to Dr. Arbuthnot* में उनके किन समकालीनों के चित्र हैं?
+a) Addison और Lord Hervey
+b) Dryden और Rochester
+c) Swift और Steele
+d) Smollett और Defoe
+EXP: Addison का चित्र Atticus के रूप में है, जो हल्की प्रशंसा करके निंदा करता है, और Lord Hervey का Sporus के रूप में, जो "painted child of dirt" है। Dryden और Rochester 1735 में कविता के आने से बहुत पहले मर चुके थे, इसलिए इस अर्थ में वे समकालीन नहीं थे।
+
+N: 12
+T: African American उपन्यासकार
+Q: लेखकों का उनकी रचनाओं से मिलान कीजिए।
+[table]
+EXP: UGC ने यह प्रश्न हटा दिया और सबको अंक दिए, क्योंकि सही जोड़ों का सेट किसी विकल्प में नहीं है। सही जोड़े हैं Walker 2, Ellison 1, Wright 4 और Hurston 3। इन्हें यहीं से याद कर लीजिए: *Their Eyes Were Watching God* (1937), *Native Son* (1940), *Invisible Man* (1952), *The Color Purple* (1982)।
+
+N: 13
+T: Shakespeare, cross-dressing
+Q: Shakespeare के इनमें से किस नाटक में cross-dressing (दूसरे लिंग का भेस धरने) की युक्ति नहीं है?
+EXP: *As You Like It* में Rosalind, Ganymede बनती है, *Cymbeline* में Imogen, Fidele बनती है, और *Two Gentlemen of Verona* में Julia, page Sebastian का भेस धरती है। यह युक्ति comedy और romance की है, इसलिए Roman tragedy को ही चुनना है।
+
+N: 14
+T: Postcolonial theory, प्रमुख रचनाएँ
+Q: इनमें से किस रचना को postcolonial theory में नहीं रखा जा सकता?
+EXP: *Discipline and Punish* (1975) जेल और आधुनिक अनुशासन का Foucault का लिखा इतिहास है। बाक़ी तीनों postcolonial हैं: *Nation and Narration* का संपादन Homi Bhabha ने किया, *Orientalism* Said की है और *White Mythologies* Robert Young की। Said ने discourse का विचार Foucault से लिया है, इसीलिए यह शीर्षक भटका सकता है।
+
+N: 15
+T: Locke, Essay Concerning Human Understanding
+Q: Locke की *Essay Concerning Human Understanding* किस दर्शन की classic प्रस्तुति है?
+a) Aesthetic (सौंदर्यवादी)
+b) Empiricist (अनुभववादी)
+c) Nationalist (राष्ट्रवादी)
+d) Realist (यथार्थवादी)
+EXP: Locke का तर्क है कि मन में कोई जन्मजात विचार नहीं होते। वह कोरे काग़ज़ जैसा है जिस पर अनुभव लिखता है, और यही empiricism की बुनियाद है। उनके अनुसार सारे विचार sensation (इंद्रिय-बोध) या reflection (मनन) से आते हैं। विरोधी धारा rationalism है, जो Descartes से जुड़ी है।
+
+N: 16
+T: Foucault, power
+Q: किसने कहा कि power सभी दिशाओं में, सभी सामाजिक स्तरों से और सभी स्तरों तक, हर समय घूमती रहती है?
+EXP: Foucault power को संबंधों का एक जाल मानते हैं जो पूरे समाज में फैला है, न कि ऐसी चीज़ जो किसी राजा या वर्ग की निजी संपत्ति हो। Said इस विचार को *Orientalism* में पूर्व पर लागू करते हैं, इसलिए Foucault चुनने के लिए ख़ुद power के बारे में सामान्य कथन देखिए।
+
+N: 17
+T: Australian Aboriginal लेखक
+Q: इनमें से कौन Australian Aboriginal लेखक नहीं है?
+EXP: *Oscar and Lucinda* के लेखक Carey श्वेत Australian उपन्यासकार हैं, जिन्हें दो बार Booker Prize मिला। Kath Walker, जो बाद में Oodgeroo Noonuccal नाम से जानी गईं, कवि थीं, Jack Davis नाटककार और कवि थे, और Robert Bropho कार्यकर्ता और लेखक थे।
+
+N: 18
+T: Surrey, Tottel's Miscellany
+Q: Renaissance काल में Sir Thomas Wyatt और Earl of Surrey की कविताएँ *Tottel's Miscellany* में साथ छपीं। Earl of Surrey का नाम क्या था?
+EXP: Henry Howard, Earl of Surrey ने अंग्रेज़ी को उसका blank verse दिया और sonnet का Shakespearean तुक-क्रम भी। मुद्रक Richard Tottel ने यह किताब 1557 में निकाली, जब दोनों कवि मर चुके थे। Sackville *Gorboduc* के सह-लेखक हैं।
+
+N: 19
+T: Canadian उपन्यासकार
+Q: Canadian लेखकों का उनकी रचनाओं से मिलान कीजिए।
+[table]
+EXP: Atwood और *Surfacing* (1972) से शुरू कीजिए, जो सबसे जाना-माना जोड़ा है: II-1 केवल विकल्प d में है। Laurence का *The Stone Angel* Hagar Shipley की कहानी है, Ross का उपन्यास Depression के दौर में prairie पर घटता है, और King First Nations के जीवन के बारे में लिखते हैं।
+
+N: 20
+T: Restoration comedy
+Q: Restoration comedy की नाट्य-संरचना में किन थिएटरों की विशेषताएँ मिलती हैं?
+I. Elizabethan थिएटर
+II. Italy और France का neoclassical थिएटर
+III. Irish थिएटर
+IV. Greek थिएटर
+a) I और IV सही हैं।
+b) III और IV सही हैं।
+c) II और III सही हैं।
+d) I और II सही हैं।
+EXP: Restoration के लेखकों ने पुराने अंग्रेज़ी रंगमंच के double plot और humours वाले पात्र बनाए रखे। उनमें उन्होंने French comedy की, सबसे बढ़कर Molière की, हाज़िरजवाबी और कसी हुई बनावट जोड़ी, उस दरबार के लिए जिसने निर्वासन में French रुचि सीख ली थी। अलग Irish थिएटर लगभग 1900 में जाकर ही एक ताक़त बना, इसलिए III वाला हर विकल्प कट जाता है।
+
+N: 21
+T: Whitman, Song of Myself
+Q: "I sound my barbaric yawp over the roofs of the world", यह किस अमेरिकी कवि ने लिखा?
+EXP: यह पंक्ति *Leaves of Grass* की "Song of Myself" के अंतिम खंड, 52, की है। लंबी मुक्त पंक्ति, ऊँची आवाज़ वाला "I" और मंच के रूप में पूरी दुनिया, ये Whitman की पहचान हैं। Hughes ने उन्हें "I, Too" में जवाब दिया।
+
+N: 22
+T: Trope
+Q: "trope" शब्द का व्युत्पत्तिगत (etymological) अर्थ क्या है?
+a) Gesture (हाव-भाव)
+b) Turning (मोड़ना)
+c) Mirror (दर्पण)
+d) Desire (इच्छा)
+EXP: यह Greek शब्द *tropos* से आया है, जिसका अर्थ है मोड़, क्योंकि trope किसी शब्द को उसके सामान्य अर्थ से मोड़ देता है, जैसे metaphor और irony करते हैं। इसके विपरीत scheme शब्दों का क्रम या ढाँचा बदलता है, उनका अर्थ नहीं।
+
+N: 23
+T: Coleridge, Biographia Literaria
+Q: किस अंग्रेज़ी कवि ने imagination की परिभाषा "a repetition in the finite mind of the eternal act of creation in the infinite I AM" दी?
+EXP: यह *Biographia Literaria* (1817) के अध्याय 13 की primary imagination है। Secondary imagination उसकी गूँज है, जो "dissolves, diffuses, dissipates, in order to recreate", जबकि fancy केवल स्थिर और निश्चित चीज़ों से खेलती है। Blake भी imagination को ईश्वर से जोड़ते हैं, पर इन दार्शनिक शब्दों में नहीं।
+
+N: 24
+T: Dickens, The Old Curiosity Shop
+Q: Little Nell, Dickens के किस उपन्यास की पात्र है?
+EXP: Nell Trent अपने जुआरी नाना के साथ देश भर में भटकती है, और बौना Quilp उनका पीछा करता है। उसकी मृत्यु पर Atlantic के दोनों ओर के पाठक रो पड़े थे। तुलना के लिए, *Bleak House* में Esther Summerson है और *Great Expectations* में Estella।
+
+N: 25
+T: आलोचना की धाराएँ और आलोचक
+Q: आलोचना की धाराओं या अवधारणाओं का आलोचकों से मिलान कीजिए।
+| I. Formalism | 1. John Crowe Ransom |
+| II. New Critics | 2. Jung के अनुयायी (the Jungians) |
+| III. साहित्य के मूल्य का मनोवैज्ञानिक सिद्धांत | 3. Viktor Shklovsky |
+| IV. archetypal image के रूप में साहित्यिक कला | 4. I. A. Richards |
+EXP: Archetypes का विचार Jung से आता है, इसलिए IV-2, और अकेले इसी से विकल्प a बचता है। Shklovsky ने Russian Formalism को defamiliarisation का विचार दिया, Ransom की किताब *The New Criticism* से उस आंदोलन को नाम मिला, और Richards ने *Principles of Literary Criticism* में तर्क दिया कि कविता का मूल्य इसलिए है कि वह हमारे आवेगों में संतुलन लाती है।
+
+N: 26
+T: Swift, The Battle of the Books
+Q: सत्रहवीं सदी के अंतिम दौर में "Battle of the Books" किन दो समूहों के बीच छिड़ी?
+a) Cavaliers और Roundheads
+b) दास-प्रथा के विरोधी और उसके उत्साही समर्थक
+c) प्राचीन विद्या के और आधुनिक विद्या के पक्षधर
+d) Welsh और Scots
+EXP: Sir William Temple ने प्राचीनों का पक्ष लिया और William Wotton ने आधुनिकों की ओर से जवाब दिया। Swift ने, जो Temple के सचिव थे, इस झगड़े को St James's Library की किताबों के बीच mock-heroic लड़ाई बना दिया, जो 1704 में *A Tale of a Tub* के साथ छपी।
+
+N: 27
+T: Yeats, Two Songs from a Play
+Q: "Everything that man esteems / Endures a moment or a day. / Love's pleasure drives his love away..." यहाँ अंतिम पंक्ति किसका उदाहरण है?
+EXP: प्रेम का सुख ही प्रेम को भगा दे, यह बात अपने आप को काटती लगती है, फिर भी अनुभव में सच है, और यही paradox है। Pleonasm में बेज़रूरत अतिरिक्त शब्द होते हैं, और zeugma में एक ही क्रिया दो बेमेल चीज़ों पर लगती है। ये पंक्तियाँ Yeats की हैं।
+
+N: 28
+T: युद्ध के बाद के ब्रिटिश उपन्यासकार
+Q: लेखकों का उनकी रचनाओं से मिलान कीजिए।
+[table]
+EXP: Amis और *Lucky Jim* (1954) पक्का जोड़ा है, और I-4 केवल विकल्प b में है। Sillitoe की किताब Nottingham के कारख़ाने के जीवन का उपन्यास है, *The Golden Notebook* 1962 का है, और *The Left Bank* (1927) Rhys का शुरुआती कहानी-संग्रह है।
+
+N: 29
+T: Hardy, The Mayor of Casterbridge
+Q: Hardy के किस उपन्यास में Abel Whittle आता है?
+EXP: Whittle वह मज़दूर है जिसे काम पर देर से आने के लिए Henchard शर्मिंदा करता है, और यहीं से Farfrae से झगड़ा शुरू होता है। अंत में बर्बाद हो चुके Henchard के पीछे जाने और उसकी देखभाल करने वाला भी वही है, क्योंकि Henchard ने कभी उसकी माँ पर दया की थी।
+
+N: 30
+T: Blake, Milton
+Q: "dark Satanic Mills" पद किसने इस्तेमाल किया, जिसे अब Industrial Revolution के केंद्र में बैठी ताक़त का बिंब माना जाता है?
+EXP: यह Blake की *Milton* की भूमिका के गीत "And did those feet in ancient time" से है, जो अब "Jerusalem" नाम से गाया जाता है। Carlyle और Ruskin ने भी मशीनी युग पर हमला किया, पर गद्य में और सदी में आगे चलकर।
+
+N: 31
+T: Coleridge, Kubla Khan
+Q: "Five miles meandering with a mazy motion / Through wood and dale the sacred river ran". नदी सीधे कहाँ जाती है?
+a) एक निर्जीव सागर (a lifeless ocean) में
+b) अथाह गुफाओं (the caverns measureless) में
+c) एक फव्वारे (a fountain) में
+d) लहरों (the waves) में
+EXP: अगली पंक्तियाँ कहती हैं कि नदी "reached the caverns measureless to man, / And sank in tumult to a lifeless ocean"। गुफाएँ पहले आती हैं और सागर अंत में, इसलिए UGC की संशोधित उत्तर-कुंजी ने a और b दोनों माने। Fountain वह जगह है जहाँ से नदी निकलती है, जहाँ वह जाती है वह नहीं।
+
+N: 32
+T: Heaney, An Open Letter
+Q: बीसवीं सदी के किस Nobel Prize विजेता ने "British" कहलाने से इनकार किया, हालाँकि वे अपनी क्षेत्रीय भाषा में नहीं, अंग्रेज़ी में लिखते थे?
+EXP: जब Penguin के ब्रिटिश कविता के एक संकलन में Heaney को शामिल किया गया, तो उन्होंने "An Open Letter" (1983) में पद्य में जवाब दिया कि उनका passport हरा है, यानी Irish है। उन्हें 1995 में Nobel Prize मिला और बाक़ी तीनों में से किसी को नहीं मिला, इसलिए केवल पुरस्कार से ही उत्तर मिल जाता है।
+
+N: 33
+T: Browne, Religio Medici
+Q: Sir Thomas Browne की *Religio Medici* का सबसे अच्छा वर्णन कौन-सा कथन करता है?
+a) यह धर्म-परिवर्तन या दैवी कृपा के अनुभवों की कहानी है।
+b) यह रहस्य और विस्मय के प्रति Browne के प्रेम पर ज़ोर देती है।
+c) यह बेचैनी, उदासी और मृत्यु के भय से भरी है।
+d) यह Browne के जीवन के तथ्य बताती है।
+EXP: UGC की संशोधित उत्तर-कुंजी a और b दोनों मानती है। Browne, जो चिकित्सक थे, शांत भाव से अपनी आस्था सामने रखते हैं और कहते हैं कि उन्हें रहस्य में खो जाना प्रिय है, इसलिए b किताब पर सबसे अच्छा बैठता है। विकल्प d कट जाता है, क्योंकि वे अपने जीवन की घटनाओं के बारे में कम ही कहते हैं। किताब का मिज़ाज जिज्ञासु और उदार है, भय से भरा नहीं। जाँच: ज़्यादातर विवरण केवल b का समर्थन करते हैं, क्योंकि यह किताब धर्म-परिवर्तन की कहानी नहीं है।
+
+N: 34
+T: T. S. Eliot, The Waste Land
+Q: T. S. Eliot की *The Waste Land* के किस पात्र का नाम यहाँ ग़लत दिया गया है?
+EXP: Eliot का पात्र "Mr. Eugenides, the Smyrna merchant" है: Eugenides उसका नाम है और Smyrna उसका शहर। Typist और young man carbuncular "The Fire Sermon" में मिलते हैं, और Madame Sosostris "The Burial of the Dead" में ताश के पत्ते पढ़ती है।
+
+N: 35
+T: Fin de siècle
+Q: Victorian युग के अंतिम दशक के साहित्य की सामान्य भावना का सबसे अच्छा वर्णन कौन-सा पद करता है?
+a) ओढ़ी हुई उदासी और aestheticism
+b) विज्ञान की विजय और रुग्णता (morbidity)
+c) सच्ची गंभीरता और Protestant जोश
+d) शोर-शराबे वाला जश्न और उसके साथ शक से भरी व्याख्या
+EXP: 1890 का दशक Wilde, Dowson, Lionel Johnson, Beardsley और *The Yellow Book* का था, जिसमें थकान की मुद्रा और सौंदर्य की पूजा थी। गंभीरता और Protestant जोश उन पहले के Victorians का वर्णन है जिनके ख़िलाफ़ इन लेखकों की प्रतिक्रिया थी।
+
+N: 36
+T: Shelley, Alastor
+Q: Shelley की किस कविता का दूसरा शीर्षक "The Spirit of Solitude" है?
+EXP: *Alastor; or, The Spirit of Solitude* (1816) एक युवा कवि की कथा है जो असली प्रेम से मुँह मोड़कर एक सपने के पीछे भागता है और अकेला मरता है। *Adonais* Keats पर लिखी elegy है, और बाक़ी दोनों कविताएँ 1816 की गर्मियों में लिखी गईं।
+
+N: 37
+T: Chaucer, The Canterbury Tales
+Q: *The Canterbury Tales* की कौन-सी कहानी beast fable (पशु-कथा) की परंपरा का उपयोग करती है?
+EXP: Nun's Priest मुर्गे Chauntecleer, मुर्गी Pertelote और लोमड़ी की कहानी mock-heroic शैली में सुनाते हैं। प्रकार के हिसाब से Knight's Tale एक romance है, Monk की कथा tragedies की एक लड़ी है और Miller की fabliau।
+
+N: 38
+T: Lawrence, Sons and Lovers
+Q: *Sons and Lovers* के अंत में Paul Morel क्या करता है?
+a) वह अपनी माँ से दूर, जीवन की खोज में निकल पड़ता है
+b) वह आत्महत्या के विकल्प पर विचार करता है
+c) वह London में अपने बड़े भाई William के पास चला जाता है
+d) वह Schopenhauer जैसा nihilism अपना लेता है
+EXP: Mrs Morel की मृत्यु के बाद Paul अँधेरे की ओर खिंचाव महसूस करता है, पर वह हार नहीं मानता और तेज़ क़दमों से जगमगाते शहर की ओर चल देता है। William उत्तर नहीं हो सकता, क्योंकि वह उपन्यास में बहुत पहले मर चुका है।
+
+N: 39
+T: Enumeration
+Q: "I love her eyes, her hair, her nose, her cheeks, her lips." यह कौन-सा अलंकार (rhetorical device) है?
+EXP: Enumeration किसी पूरी चीज़ के हिस्सों को एक-एक करके गिनाता है, और यहाँ पूरी चीज़ उसकी सुंदरता है। Parataxis और hypotaxis उपवाक्यों को बिना subordination के या उसके साथ जोड़ने के बारे में हैं, और यहाँ उपवाक्य एक ही है। Antanagoge किसी बुरी बात को हल्का करने के लिए उसके बग़ल में एक अच्छी बात रख देता है।
+
+N: 40
+T: Jacobean नाटक और पात्र
+Q: नाटकों का उनके पात्रों से मिलान कीजिए।
+[table]
+EXP: Bianca Middleton के *Women Beware Women* में है, Malevole Marston के *The Malcontent* का भेस बदला हुआ duke है, और Beatrice-Joanna Middleton और Rowley के *The Changeling* में है। ये तीन जोड़े विकल्प a देते हैं। जाँच: Doll Tearsheet Shakespeare के *Henry IV, Part 2* की पात्र है, Massinger के *The City Madam* की नहीं, इसलिए प्रश्न में ही एक जोड़ा ग़लत है।
+
+N: 41
+T: Bacon, Essays
+Q: Bacon के हाथों में essay है
+a) एक अंतरंग, निजी आत्म-स्वीकृति
+b) चुटीला और साहसी बिंबों वाला
+c) संचित सार्वजनिक ज्ञान की सूत्रात्मक (aphoristic) अभिव्यक्ति
+d) घरेलू और अशिष्ट
+EXP: Bacon सार्वजनिक जीवन के लिए सलाह के छोटे, वज़नदार वाक्य लिखते हैं, जैसे "Reading maketh a full man"। विकल्प a का अंतरंग और निजी essay वह प्रकार है जिसे Montaigne ने शुरू किया और बाद में Lamb ने अपना बना लिया।
+
+N: 42
+T: Waugh, Sword of Honour
+Q: Evelyn Waugh की trilogy *Sword of Honour* किसके बारे में है?
+a) युद्ध में अंग्रेज़
+b) अंग्रेज़ी कुलीन वर्ग
+c) Irish प्रश्न
+d) Scottish राष्ट्रवाद
+EXP: *Men at Arms*, *Officers and Gentlemen* और *Unconditional Surrender* में Catholic सज्जन Guy Crouchback के साथ हम Second World War से गुज़रते हैं, और उसके आदर्श टूटते जाते हैं। कुलीन वर्ग *Brideshead Revisited* के ज़्यादा पास है।
+
+N: 43
+T: Disraeli, Sybil
+Q: Britain में अमीर और ग़रीब के बीच की खाई के लिए "The Two Nations" पद किसने गढ़ा?
+EXP: Disraeli के उपन्यास *Sybil* (1845) का उपशीर्षक *The Two Nations* है, यानी अमीर और ग़रीब। इसी समस्या के लिए Carlyle का प्रसिद्ध पद "Condition of England" question है, और Engels ने *The Condition of the Working Class in England* लिखी।
+
+N: 44
+T: Milton, Paradise Lost
+Q: Milton *Paradise Lost* के Book I में Satan और गिराए गए फ़रिश्तों (fallen angels) का परिचय देते हैं। इनमें से कौन-से दो प्रमुख शैतान Book II में फिर आते हैं?
+I. Moloch
+II. Chemos
+III. Belial
+IV. Thammuz
+a) I और IV
+b) I और III
+c) I और II
+d) II और III
+EXP: Book II की सभा में Moloch खुले युद्ध के पक्ष में बोलता है और Belial शांति और आराम के पक्ष में, जिसके बाद Mammon और Beelzebub की बारी आती है। Chemos और Thammuz, Book I में झूठे देवताओं की गिनती में आए नाम भर हैं।
+
+N: 45
+T: Chaucer, General Prologue
+Q: Chaucer Friar को उनके पंथ का "noble pillar" कहते हैं। वे यहाँ क्या इस्तेमाल कर रहे हैं?
+EXP: Friar पैसे माँगता है, औरतों को रिझाता है और ग़रीबों से बचता है, इसलिए इस प्रशंसा का अर्थ उलटा है। "Pillar" metaphor है, simile नहीं, क्योंकि इसमें "like" या "as" नहीं है। ऐसी प्रशंसा, जिसे तथ्य ही काट दें, *General Prologue* का मुख्य तरीक़ा है।
+
+N: 46
+T: Osborne, Look Back in Anger
+Q: John Osborne का *Look Back in Anger* किसका उदाहरण है?
+EXP: यह नाटक 1956 में Royal Court में खुला। इसने Coward और Rattigan के सजे-धजे drawing rooms की जगह मंच पर Midlands का एक ख़स्ताहाल अटारी वाला flat और एक ironing board रख दिया। Jimmy Porter, Angry Young Man का नमूना बन गया।
+
+N: 47
+T: Charlotte Brontë, Jane Eyre
+Q: *Jane Eyre* का कौन-सा पात्र क्रूरता को सही ठहराने के लिए धर्म का सहारा लेता है?
+EXP: Brocklehurst ईसाई विनम्रता के नाम पर Lowood school की लड़कियों को भूखा रखता है और शर्मिंदा करता है, जबकि उसका अपना परिवार रेशम पहनता है। St John Rivers लुभाने वाला विकल्प है: वह ठंडा है और Jane पर विवाह का दबाव डालने के लिए कर्तव्य की दुहाई देता है, पर वह सच्चा है और ख़ुद भी उसी कठोर नियम से जीता है।
+
+N: 48
+T: Coleridge, दास-प्रथा पर
+Q: किस Romantic कवि ने slave की परिभाषा "a person perverted into a thing" दी, यानी ऐसा व्यक्ति जिसे बिगाड़कर वस्तु बना दिया गया हो?
+EXP: व्यक्ति और वस्तु के बीच यह सावधान भेद Coleridge का दार्शनिक ढंग है, जिस पर Kant की छाप है। उन्होंने 1795 में Bristol में दास-व्यापार के ख़िलाफ़ भाषण भी दिया था। Blake भी दास-प्रथा के विरोधी हैं, पर कविताओं और बिंबों के ज़रिए, जैसे "The Little Black Boy" में।
+
+N: 49
+T: Suckling, Cavalier poets
+Q: John Suckling किस समूह के हैं?
+EXP: Suckling, Lovelace, Carew और Herrick प्रमुख Cavaliers हैं। उन्होंने Charles I का साथ दिया और Ben Jonson के प्रभाव में हल्के, सुंदर lyrics लिखे। Suckling का सबसे प्रसिद्ध गीत "Why so pale and wan, fond lover?" है।
+
+N: 50
+T: More, Utopia
+Q: Sir Thomas More की किताब में Utopia की कहानी सुनाने वाले यात्री का नाम क्या है?
+EXP: वे Raphael Hythloday हैं, एक नाविक-दार्शनिक, जिनके कुलनाम का Greek में अर्थ है बकवास सुनाने वाला। Thomas लुभाने वाला विकल्प है, क्योंकि More ने ख़ुद को किताब में श्रोता "Morus" के रूप में रखा है, जो सुनी हुई कुछ बातों पर संदेह करता है।

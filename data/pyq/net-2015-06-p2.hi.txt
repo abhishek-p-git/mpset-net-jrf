@@ -1,0 +1,348 @@
+N: 1
+T: Arnold, touchstones
+Q: Matthew Arnold के "touchstones" ऐसे छोटे अंश हैं जिनसे कविता की गुणवत्ता परखी जाती है। Arnold किस अंग्रेज़ कवि के बारे में कहते हैं कि वह "not one of the great classics" है?
+EXP: "The Study of Poetry" (1880) में Arnold Chaucer की व्यापकता, स्वच्छंदता और उदारता की प्रशंसा करते हैं, पर कहते हैं कि उनमें Homer, Dante और Shakespeare जैसे सच्चे classic कवियों वाली "high seriousness" नहीं है। यह बात पाठकों को चौंकाती है, इसीलिए यह इतनी बार पूछी जाती है।
+
+N: 2
+T: Pepys, Diary
+Q: Samuel Pepys ने अपनी डायरी कब शुरू की?
+a) 1660 के नववर्ष के दिन
+b) 1662 के All Saints' Day पर
+c) 1665 के Thanksgiving Day पर
+d) 1667 के नववर्ष के दिन
+EXP: Pepys ने 1 जनवरी 1660 को डायरी शुरू की और मई 1669 में बंद कर दी, क्योंकि उन्हें डर था कि उनकी आँखों की रोशनी जा रही है। इसलिए डायरी में Charles II की Restoration, 1665 की महामारी (plague) और 1666 की Great Fire, तीनों आते हैं। 1667 में शुरू होती तो ये सब छूट जाते।
+
+N: 3
+T: Ackroyd, जीवनियाँ
+Q: Peter Ackroyd ने इनमें से किस लेखक की जीवनी नहीं लिखी?
+EXP: Ackroyd की जीवनियों में *T. S. Eliot* (1984), *Dickens* (1990) और *Blake* (1995) हैं। वे London के लेखकों की ओर खिंचते हैं। इससे आयरिश कवि Yeats को छाँटने में मदद मिलती है, जिनकी मानक जीवनी R. F. Foster की है।
+
+N: 4
+T: Auden group
+Q: किन कवियों को Auden Group कहा गया, क्योंकि उनकी शैली और दृष्टि W. H. Auden जैसी थी?
+EXP: 1930 के दशक के इन कवियों में वामपंथी सहानुभूति और आधुनिक बिंब समान थे। MacNeice, Spender, Auden और Day Lewis के नामों को जोड़कर बना मज़ाक़िया नाम "MacSpaunday" इन्हें याद रखने का आसान तरीक़ा है।
+
+N: 5
+T: Metre, enjambment
+Q: जब कविता की एक पंक्ति बिना किसी विराम चिह्न के, यानी पाठक को रोके बिना, अगली पंक्ति में चली जाए, तो उसे क्या कहते हैं?
+EXP: Enjambment फ़्रांसीसी के उस शब्द से आया है जिसका अर्थ है लाँघ जाना। इससे run-on line बनती है, जो end-stopped line की उलटी है। caesura जाल है: वह पंक्ति के भीतर का विराम है।
+
+N: 6
+T: Victorian Age
+Q: इनमें से कौन-सी Victorian Age की विशेषता नहीं है?
+a) अत्यंत प्रतिस्पर्धी औद्योगिक तकनीक का उदय
+b) कड़े नियंत्रण वाले सामाजिक आचरण पर ज़ोर
+c) घर और परिवार पर रोमानी ध्यान
+d) ग्रामीण परंपराओं का बढ़ना और बड़े शहरों से दूर जाना
+EXP: बहाव इसका उलटा था: लोग गाँव छोड़कर कारख़ानों वाले नगरों में जा रहे थे, और 1851 तक लगभग आधी आबादी शहरी हो चुकी थी। Dickens का *Hard Times* और Gaskell का *North and South* जैसे उपन्यास इसी बदलाव से निकले।
+
+N: 7
+T: Scott, The Heart of Midlothian
+Q: Walter Scott के *The Heart of Midlothian* के पात्रों में कौन-सी रानी आती है?
+EXP: Jeanie Deans पैदल London जाती है और George II की पत्नी Queen Caroline से अपनी बहन Effie के लिए क्षमा माँगती है। कहानी 1736 के Porteous riots से शुरू होती है, जिससे शासनकाल तय हो जाता है। Elizabeth Scott के दूसरे उपन्यास *Kenilworth* में आती हैं।
+
+N: 8
+T: Chaucer, The Book of the Duchess
+Q: Chaucer की शुरुआती कृति *The Book of the Duchess* किसकी मृत्यु पर लिखी dream poem है?
+EXP: यह Blanche, Duchess of Lancaster, का शोक मनाती है, जो Chaucer के संरक्षक John of Gaunt की पहली पत्नी थीं। सपने में काले वस्त्रों वाला एक knight अपनी खोई हुई प्रिया का वर्णन करता है, जिसका नाम White है। यह Blanche नाम का ही अनुवाद है। Duchess of Malfi तो Webster के नाटक की नायिका है।
+
+N: 9
+T: Lamb, East India House
+Q: Charles Lamb का भारत से क्या संबंध था?
+a) वे London के भारतीय बाज़ीगरों और छोटे व्यापारियों पर मुग्ध थे और उन पर एक निबंध लिखा
+b) वे पूर्व के रहस्यवादी धर्मों पर, ख़ासकर बौद्ध धर्म पर, मुग्ध थे
+c) वे तैंतीस वर्ष East India Company में clerk थे
+d) वे South Sea House में clerk थे, जो भारत में British व्यापारिक कंपनियों के लिए patent और दस्तावेज़ तैयार करता था
+EXP: यह आधिकारिक उत्तर है। Lamb ने युवावस्था में कुछ समय South Sea House में clerk का काम किया था, जो उनके पहले Elia निबंध का विषय है, और फिर वे वहाँ से आगे बढ़ गए। जाँच: मानक स्रोत c का समर्थन करते हैं, क्योंकि उन्होंने तैंतीस वर्ष (1792 से 1825) East India House में बिताए, जबकि South Sea Company का व्यापार भारत से नहीं, Spanish America से था।
+
+N: 10
+T: Marxist आलोचक
+Q: इनमें से तीन Marxist आलोचक हैं। कौन-सा इनसे अलग है?
+EXP: Frye archetypal या myth आलोचक हैं और *Anatomy of Criticism* (1957) के लिए जाने जाते हैं। Lukács ने realism और ऐतिहासिक उपन्यास पर लिखा, Althusser ने ideology पर, और Williams ने cultural materialism विकसित किया।
+
+N: 11
+T: Pope, An Essay on Criticism
+Q: *Essay on Criticism* की इन पंक्तियों में Pope किस चीज़ को नकारते हैं?
+"With gold and jewels cover every part,
+And hide with ornaments their want of art"
+a) "Follow Nature" का तर्कदोष
+b) बनावटीपन
+c) सौंदर्य की व्यवस्था
+d) ख़राब रुचि
+EXP: Pope कमज़ोर कवियों की तुलना ऐसे चित्रकारों से करते हैं जो नग्न शरीर का चित्र नहीं बना पाते और इसलिए उसे गहनों से लाद देते हैं। वे झूठी सजावट पर हमला कर रहे हैं, और आगे true wit को "Nature to advantage dressed" कहते हैं। Nature का अनुसरण तो उनका अपना नियम है, इसलिए वे विकल्प a को नकार नहीं सकते।
+
+N: 12
+T: अलंकार, meiosis
+Q: hyperbole का विपरीत क्या है?
+EXP: hyperbole बात को बढ़ाकर कहता है, और meiosis जान-बूझकर घटाकर, जैसे किसी गंभीर घाव को खरोंच कहना। Anagnorisis plot में पहचान (recognition) के लिए Aristotle का शब्द है, और synecdoche में पूरे के लिए उसका एक अंश आता है।
+
+N: 13
+T: Native Canadian लेखन
+Q: Canada में *I Am an Indian* का प्रकाशन महत्त्वपूर्ण क्यों माना जाता है?
+a) इसका शीर्षक एक अज्ञात भारतीय लेखक की आत्मकथा की ओर संकेत करता है, जो South Asia के गाँव-देहात को याद करता है
+b) यह Canada के भीतर के जातीय संघर्षों का पहला विवरण था
+c) यह 1960 के दशक के Civil Rights Movement के बाद Native Canadian लेखन का पहला संकलन था
+d) यह 1970 के दशक के अंतिम वर्षों के Canada में वर्ग और gender के भेद से प्रभावित लेखकों का पहला संकलन था
+EXP: Kent Gooderham के संपादन में छपी इस पुस्तक (1969) में First Nations के लोगों का लेखन इकट्ठा किया गया। प्रश्न "Indian" शब्द से खेलता है, जिसका अर्थ यहाँ Canada का मूल निवासी है, South Asia का व्यक्ति नहीं। इससे विकल्प a हट जाता है।
+
+N: 14
+T: Chaucer, The Nun's Priest's Tale
+Q: "The Nun's Priest's Tale" की सीख क्या है?
+a) धीमे और लगातार चलने वाला ही जीतता है
+b) लालच सब बुराइयों की जड़ है
+c) सुंदरता भीतर होती है
+d) चापलूस पर कभी भरोसा न करें
+EXP: लोमड़ी मुर्ग़े Chauntecleer के गाने की तारीफ़ करती है, मुर्ग़ा बाँग देने के लिए आँखें बंद करता है और लोमड़ी उसे दबोच लेती है। विकल्प b जाल है: "greed is the root of all evil" (*radix malorum est cupiditas*) तो Pardoner के उपदेश का मूल वाक्य है।
+
+N: 15
+T: George Eliot, निबंध
+Q: "Silly Novels by Lady Novelists" निबंध किसने लिखा?
+EXP: Marian Evans ने इसे 1856 में *Westminster Review* में छपवाया, George Eliot नाम से कथा-साहित्य शुरू करने से कुछ ही पहले। वे फ़ैशनेबल उपन्यासों की अवास्तविक नायिकाओं का मज़ाक़ उड़ाती हैं, क्योंकि ऐसी पुस्तकें स्त्रियों की बौद्धिक क्षमता के पक्ष को नुक़सान पहुँचाती हैं।
+
+N: 16
+T: Defoe, Robinson Crusoe
+Q: सुनसान द्वीप पर आराम से रहने के संघर्ष में Robinson Crusoe की अटूट हिम्मत किसे दर्शाती है?
+a) प्रकृति की ओर लौटने की मनुष्य की इच्छा
+b) उपनिवेशीकरण की लेखक द्वारा आलोचना
+c) उभरते हुए bourgeoisie (मध्यवर्ग) का आदर्श
+d) कठोर सामाजिक यथार्थ के प्रति अभिजात व्यक्ति का तिरस्कार
+EXP: Crusoe काम करता है, बचाता है, हिसाब रखता है और संपत्ति जोड़ता है, और ये मध्यवर्ग के गुण हैं। Ian Watt ने *The Rise of the Novel* में उसे इसी तरह पढ़ा है। विकल्प a सही लग सकता है, पर Crusoe प्रकृति की ओर नहीं लौटता, वह द्वीप को जागीर बना देता है।
+
+N: 17
+T: Yeats, The Celtic Twilight
+Q: *The Celtic Twilight* संग्रह के लेखक कौन हैं?
+EXP: Yeats ने आयरिश लोक-विश्वास की ये कथाएँ और शब्दचित्र 1893 में छपवाए, और यह शीर्षक Irish Revival के पूरे शुरुआती माहौल का नाम बन गया। Lady Gregory ने भी लोककथाएँ इकट्ठी कीं, पर उनकी पुस्तकों में *Cuchulain of Muirthemne* है।
+
+N: 18
+T: मध्यकालीन पेशे
+Q: मध्यकालीन England में उस प्रशिक्षित कारीगर को क्या कहते थे जो व्यवसाय के मालिक (master) के अधीन काम करता था?
+EXP: यह शब्द फ़्रांसीसी *journée*, यानी दिन, से आया है, क्योंकि उसे दिन के हिसाब से मज़दूरी मिलती थी। उसका स्थान apprentice और master के बीच था। बाक़ी तीन Canterbury के तीर्थयात्री हैं: pardoner indulgences (पाप-क्षमा पत्र) बेचता था, summoner लोगों को चर्च की अदालत में बुलाता था, और manciple किसी college या inn of court के लिए खाने का सामान ख़रीदता था।
+
+N: 19
+T: Marlowe, Tamburlaine
+Q: Marlowe के नायक जीवन से बड़े होते हैं और हर चीज़ को चरम तक चाहते हैं। किस नाटक में नायक पूरी दुनिया जीतना चाहता है?
+EXP: Marlowe के हर नायक की एक विराट इच्छा है: Tamburlaine पृथ्वी पर सत्ता चाहता है, Faustus ज्ञान और Barabas धन। Tamburlaine एक Scythian चरवाहे के रूप में शुरू करता है और अंत में हारे हुए राजा उसका रथ खींचते हैं।
+
+N: 20
+T: Keats, Ode to a Nightingale
+Q: "Ode to a Nightingale" में वक्ता कहता है कि वह किस चीज़ से आधा प्रेम करता रहा है?
+a) nightingale की मन में बस जाने वाली धुन से
+b) शुरुआती गर्मियों की सुगंध से
+c) रात के आकाश और सारे तारों से
+d) मृत्यु के साथ आने वाली शांति से
+EXP: पंक्ति है "I have been half in love with easeful Death", जिसमें "easeful" से शांति का भाव आता है। उस क्षण पक्षी के गीत के कारण ही मरना भरा-पूरा लगता है, पर वक्ता यह नहीं कहता कि वह उस गीत से प्रेम करता है।
+
+N: 21
+T: Aristotle, Poetics
+Q: *Poetics* के किस अध्याय में Aristotle tragedy की परिभाषा में "catharsis" शब्द का प्रयोग करते हैं?
+EXP: Chapter VI में tragedy की परिभाषा है: एक गंभीर और पूर्ण कार्य का अनुकरण (imitation), जो करुणा और भय के द्वारा ऐसे भावों का catharsis करता है। इसके बाद उसके छह अंग गिनाए गए हैं। Chapter IV कविता की उत्पत्ति पर है और Chapter V comedy तथा epic पर।
+
+N: 22
+T: आलोचनात्मक निबंध, The Function of Criticism
+Q: शीर्षकों का उनके लेखकों से मिलान कीजिए।
+[table]
+EXP: Arnold ने 1860 के दशक में "...at the Present Time" लिखा, और Eliot ने 1923 में उससे छोटे शीर्षक से जवाब दिया। "Poststructuralism" शब्द केवल Eagleton (1984) पर बैठता है, और तब अंग्रेज़ी वाला निबंध Ohmann के लिए बचता है। विकल्प a और c में अंतर केवल Arnold और Eliot के क्रम का है।
+
+N: 23
+T: More, Utopia
+Q: Thomas More की *Utopia* के बारे में कौन-सा कथन सही है?
+a) इसके चार भाग हैं, और हर भाग Antwerp के चार उपनगरों में Raphael Hythloday के कारनामों के बारे में है
+b) इसके दो भाग हैं: पहले में Thomas More और Raphael Hythloday की बातचीत दर्ज है, और दूसरा Utopia की संस्थाओं और रीतियों पर Hythloday का व्याख्यान है
+c) इसके दो भाग हैं: पहला Utopia की संस्थाओं और रीतियों पर Thomas More का व्याख्यान है, और दूसरा More और Hythloday की बातचीत है
+d) इसके चार भाग हैं, और हर भाग Antwerp के नगरों और शहरों के व्यवस्थित ढाँचे के बारे में है
+EXP: Latin में लिखी इस कृति (1516) की Book I Antwerp में हुई एक बातचीत है, जो Europe की बुराइयों पर है, जैसे enclosures और चोरों को फाँसी। Book II द्वीप के बारे में Hythloday का विवरण है। विकल्प c क्रम उलट देता है और व्याख्यान ग़लत आदमी को दे देता है।
+
+N: 24
+T: Coleridge, The Rime of the Ancient Mariner
+Q: "The Rime of the Ancient Mariner" में जहाज़ और उसके नाविकों पर कौन-सी विपत्ति आती है?
+a) जहाज़ बर्फ़ में फँसता है और टुकड़े-टुकड़े हो जाता है
+b) एक भयंकर तूफ़ान जहाज़ को तोड़ता है और नाविकों को डुबो देता है
+c) "Slimy things with legs" जहाज़ पर हमला करती हैं और कई नाविकों को मार डालती हैं
+d) हवा थमने से जहाज़ रुक जाता है और नाविक प्यास से मर जाते हैं
+EXP: Mariner के albatross को मारने के बाद हवा बंद हो जाती है और "Water, water, every where, / Nor any drop to drink" की हालत हो जाती है। बर्फ़ और तूफ़ान पहले आते हैं और जहाज़ उनसे बच निकलता है, और slimy things तो केवल समुद्र पर रेंगती हैं।
+
+N: 25
+T: Shakespeare, Falstaff
+Q: इनमें से किन नाटकों में Falstaff एक पात्र है?
+a. *Henry IV* Part I
+b. *The Merry Wives of Windsor*
+c. *The Comedy of Errors*
+d. *Titus Andronicus*
+a) (a) और (b)
+b) (a) और (c)
+c) (c) और (d)
+d) (a) और (d)
+EXP: Falstaff *Henry IV* के दोनों भागों में और *The Merry Wives of Windsor* में आता है। परंपरा के अनुसार यह दूसरा नाटक Queen Elizabeth के कहने पर लिखा गया, क्योंकि वे उसे प्रेम में पड़ा देखना चाहती थीं। *Henry V* में केवल उसकी मृत्यु की ख़बर मिलती है।
+
+N: 26
+T: Woolf, Professions for Women
+Q: "Professions for Women" में Virginia Woolf लेखन की तुलना किस काम से करती हैं?
+a) मोटर गाड़ी चलाना
+b) घुड़सवारी
+c) मछली पकड़ना
+d) बाग़वानी
+EXP: वे स्त्री उपन्यासकार को गहरी झील के किनारे बैठे मछुआरे के रूप में दिखाती हैं। वह अपनी कल्पना को डोर की तरह छोड़ती जाती है, जब तक वह किसी कड़ी चीज़ से न टकरा जाए, यानी शरीर के बारे में वे बातें जो स्त्री से कहने की अपेक्षा नहीं थी। इसी निबंध में वे बताती हैं कि उन्हें "Angel in the House" को कैसे मारना पड़ा।
+
+N: 27
+T: Jacobean age
+Q: Jacobean age की शुरुआत King James I के गद्दी पर बैठने से हुई। वह कौन-सा वर्ष था?
+EXP: 1603 में Elizabeth I की मृत्यु हुई और Scotland के James VI England के James I बने। यह युग 1625 में उनकी मृत्यु तक चलता है। "Jacobean" शब्द *Jacobus* से बना है, जो James का Latin रूप है।
+
+N: 28
+T: Byron, Byronic hero
+Q: इनमें से कौन-सी बात Byronic hero के बारे में सही नहीं है?
+a) उदास और बदलते मिज़ाज वाला (moody)
+b) तीव्र भावनाओं वाला (passionate)
+c) पश्चात्ताप करने वाला (repentant)
+d) ग्लानि से टूटा हुआ (remorse-torn)
+EXP: Byronic hero, जैसे Manfred, अभिमानी होता है और कोई काला अतीत उसका पीछा करता है। उसे ग्लानि होती है, पर वह पश्चात्ताप (repent) करने से इनकार करता है, क्योंकि पश्चात्ताप का अर्थ है अपने से बाहर के किसी नियम के आगे झुकना। विकल्प c और d एक जैसे दिखते हैं, और प्रश्न इसी अंतर पर टिका है।
+
+N: 29
+T: Hardy, dialect
+Q: कई उपन्यासकारों की तरह Hardy भी dialect (बोली) और standard English का प्रयोग एक उद्देश्य से करते हैं। इस बारे में कौन-सा कथन सही है?
+a) Tess और Jude जैसे मुख्य पात्र अपनी सामाजिक स्थिति के अनुसार हमेशा स्थानीय dialect में बोलते हैं
+b) Tess और Jude जैसे मुख्य पात्र अपनी सामाजिक स्थिति के बावजूद स्थानीय dialect में कम ही बोलते हैं
+c) Tess और Jude जैसे मुख्य पात्र अपनी सामाजिक स्थिति के बावजूद standard English में कम ही बोलते हैं
+d) Tess और Jude जैसे मुख्य पात्र dialect और standard English को मिलाकर कम ही बोलते हैं
+EXP: Hardy गाढ़ी बोली ज़्यादातर गाँव के छोटे पात्रों के लिए रखते हैं और अपने tragic पात्रों को standard English के क़रीब बोलने देते हैं, जिससे उन्हें गरिमा मिलती है। हमें बताया जाता है कि Tess "spoke two languages", यानी घर में बोली और बाहर सामान्य अंग्रेज़ी। इसलिए विकल्प a का "हमेशा" ग़लत है।
+
+N: 30
+T: Martin Amis, Experience
+Q: एक प्रसिद्ध अंग्रेज़ लेखक कहते हैं कि पहले लोग मानते थे कि हर किसी के भीतर एक उपन्यास है, पर 1999 में उनके भीतर एक memoir है। यह कहाँ से है?
+EXP: *Experience* (2000) Amis का अपना memoir है, जिसका बड़ा हिस्सा उनके पिता Kingsley Amis के बारे में है। प्रश्न में दी तिथि ही फ़ैसले के लिए काफ़ी है: बाक़ी तीन पुस्तकें 1950 से 1980 के दशकों के बीच आईं।
+
+N: 31
+T: Milton, Paradise Lost
+Q: *Paradise Lost* की पहली सोलह पंक्तियों में कितने वाक्य हैं?
+a) एक वाक्य
+b) दो वाक्य
+c) तीन वाक्य
+d) चार वाक्य
+EXP: "Of Man's first disobedience" से "Things unattempted yet in prose or rhyme" तक Milton एक ही लंबा वाक्य लिखते हैं, और उसकी मुख्य क्रिया "Sing" पंक्ति 6 में जाकर आती है। क्रिया को इस तरह टालना उनकी Latin जैसी शैली का हिस्सा है।
+
+N: 32
+T: Donne, Twicknam Garden
+Q: किस कवि ने मनुष्य के आँसुओं की तुलना "love's wine" से की?
+EXP: "Twicknam Garden" में Donne प्रेमियों को काँच की शीशियाँ लेकर आने और "take my tears, which are love's wine" के लिए बुलाते हैं, ताकि वे अपनी प्रेमिकाओं के आँसू उनके आँसुओं से मिलाकर परखें। आँसुओं को चखने और तुलना करने की चीज़ बना देना एक विशिष्ट metaphysical conceit है।
+
+N: 33
+T: Butler, The Way of All Flesh
+Q: Ernest Pontifex किस उपन्यास का पात्र है?
+EXP: Ernest उस उपन्यास का नायक है जिसमें Samuel Butler ने Victorian परिवार और उसके धर्म पर हमला किया। यह Butler की मृत्यु के बाद 1903 में छपा। *Tono-Bungay* Wells का, *The Man of Property* Galsworthy का और *Nostromo* Conrad का है।
+
+N: 34
+T: Kipling, The Man Who Would Be King
+Q: Kipling की किस कहानी में एक अख़बार का संपादक दो "loafers" (आवारा लोगों) से अपने व्यवहार की बात बताता है?
+EXP: कथावाचक पत्रकार Peachey Carnehan और Daniel Dravot से मिलता है, जो Kafiristan के राजा बनने निकलते हैं, और केवल Peachey लौटता है। बाक़ी तीन कहानियाँ *Plain Tales from the Hills* से हैं; "Lispeth" एक पहाड़ी लड़की के बारे में है जिसे मिशनरियों ने धोखा दिया।
+
+N: 35
+T: Gunn, 1960 के दशक की संस्कृति
+Q: 1964-65 के ख़ुशनुमा माहौल का वर्णन करते हुए Thom Gunn ने कहा कि "they" एक बड़ी आशावादिता के प्रतीक थे। "they" कौन थे?
+a) The Beatles
+b) The Rolling Stones
+c) The New Left
+d) Arts Council के लोग
+EXP: इन्हीं वर्षों में Beatles दुनिया भर में प्रसिद्ध हुए, और Gunn उनके संगीत को उस समय की उम्मीद भरी भावना से जोड़ते हैं। Rolling Stones की ओर मन जा सकता है, पर वे ज़्यादा खुरदरी और विद्रोही छवि के लिए जाने जाते थे।
+
+N: 36
+T: Milton, Paradise Lost
+Q: *Paradise Lost* में Milton मनुष्य का पतन (Fall of Man) दो चरणों में दिखाते हैं। किन Books में?
+a) IV और IX
+b) IV और VIII
+c) III और IX
+d) V और X
+EXP: Book IV में Satan Eden में घुसता है और सोती हुई Eve के कान के पास "squat like a toad" पकड़ा जाता है, जहाँ वह उसे सपने में ललचा रहा है। Book IX में वह उसे जागते हुए ललचाता है और वह फल खा लेती है। उत्तर में Book IX होनी ही चाहिए, इसलिए केवल a और c संभव हैं। Book III, जिसमें स्वर्ग की सभा है, Satan के Eve से मिलने से पहले ही समाप्त हो जाती है।
+
+N: 37
+T: Swift, Gulliver's Travels
+Q: *Gulliver's Travels* में Struldbruggs कौन हैं?
+a) अमूर्त विद्या से भरे लोग
+b) स्वाभाविक मृत्यु से मुक्त लोग
+c) पालतू जानवरों और नौकरों के सताए लोग
+d) किसी नए आदर्श से ललचाए लोग
+EXP: Gulliver उनसे Part III में Luggnagg में मिलता है। वे कभी नहीं मरते, पर बूढ़े और कमज़ोर होते जाते हैं, इसलिए अंतहीन जीवन का उसका सपना भय में बदल जाता है। विकल्प a Laputa के लोगों का वर्णन है।
+
+N: 38
+T: Atwood, Gertrude Talks Back
+Q: Margaret Atwood का revisionist monologue "Gertrude Talks Back" उस व्यक्ति के नाम पर टिप्पणी से शुरू होता है जिससे बात की जा रही है। यह निहित श्रोता कौन है?
+EXP: Gertrude अपने बेटे से कहती है कि उसे वह नाम देना ग़लती थी, और फिर closet scene में उसके लगाए आरोपों का जवाब देती है, जिनमें उसके पिता की हत्या वाला आरोप भी है। यह रचना *Good Bones* (1992) में है।
+
+N: 39
+T: Johnson, London
+Q: *London* में Samuel Johnson किसकी रचना का अनुकरण (imitation) करते हैं?
+EXP: *London* (1738) Rome के भ्रष्टाचार पर लिखी Juvenal की Third Satire का imitation है, और *The Vanity of Human Wishes* (1749) उनकी Tenth Satire का। Horace की ओर मन जा सकता है, पर वे *Imitations of Horace* में Pope के आदर्श थे।
+
+N: 40
+T: Emecheta, उपन्यास
+Q: इनमें से कौन-सी कृति Buchi Emecheta ने नहीं लिखी?
+EXP: *A Question of Power* (1973) Bessie Head की है, जो South Africa में जन्मीं और Botswana में रहीं; इसमें एक स्त्री के मानसिक रूप से टूटने की कहानी है। बाक़ी तीन Emecheta ने लिखीं, जो Nigeria की थीं और London में बस गईं।
+
+N: 41
+T: Johnson, metaphysical poets
+Q: Samuel Johnson ने अपनी आलोचना में "metaphysical" शब्द का प्रयोग किस भाव से किया?
+a) प्रशंसा के भाव से
+b) नापसंदगी के भाव से
+c) सकारात्मक भाव से
+d) संयोगवश
+EXP: "Life of Cowley" में Johnson की शिकायत है कि ये कवि केवल अपनी विद्वत्ता दिखाना चाहते थे और उनमें "the most heterogeneous ideas are yoked by violence together", यानी एकदम बेमेल विचार ज़बरदस्ती एक साथ जोत दिए जाते हैं। यह शब्द प्रशंसा का तब बना जब Grierson का संकलन और T. S. Eliot का 1921 का निबंध आया।
+
+N: 42
+T: Charlotte Brontë, Jane Eyre
+Q: कौन-सा पात्र कहता है कि वह angel नहीं है, मरने तक वैसी नहीं बनेगी, और वह ख़ुद जैसी है वैसी ही रहेगी?
+a) *The Mill on the Floss* की Maggie Tulliver
+b) अपने नाम वाली कविता की Aurora Leigh
+c) अपने नाम वाले उपन्यास की Jane Eyre
+d) *Our Mutual Friend* की Betty Higden
+EXP: Jane यह बात Rochester से सगाई के दिनों में कहती है, जब वह उस पर गहनों और तारीफ़ों की बौछार करता है। वह स्त्री की angel वाली Victorian छवि को नकारती है और बराबरी पर अड़ी रहती है।
+
+N: 43
+T: Orton, जीवन
+Q: कौन-सा नाटककार एक माली का बेटा था?
+EXP: Orton का जन्म Leicester के एक मज़दूर परिवार में हुआ, जहाँ उनके पिता माली का काम करते थे। वे *Entertaining Mr Sloane* और *Loot* जैसी black farces के लिए प्रसिद्ध हुए। Pinter के पिता दर्ज़ी थे, और Stoppard के पिता एक कंपनी के डॉक्टर।
+
+N: 44
+T: Sheridan, The Rivals
+Q: "He is the very pineapple of politeness!" किसका उदाहरण है?
+EXP: *The Rivals* (1775) में Mrs Malaprop कहना "pinnacle" चाहती हैं और कह जाती हैं "pineapple", यानी मिलती-जुलती ध्वनि वाला ग़लत शब्द। spoonerism में दो शब्दों की पहली ध्वनियाँ आपस में बदल जाती हैं, और paronomasia जान-बूझकर किया गया pun है।
+
+N: 45
+T: Saussure, difference
+Q: Ferdinand de Saussure के अनुसार अर्थ कैसे बनता है?
+a) भाषा में संरचित भेदों (structured differences) की व्यवस्था से
+b) भाषा में बेतरतीब भेदों (random differences) की व्यवस्था से
+c) भाषा में संरचित निर्देशों (structured references) की व्यवस्था से
+d) भाषा में बेतरतीब निर्देशों (random references) की व्यवस्था से
+EXP: Saussure के लिए किसी sign का मूल्य केवल दूसरे signs से उसके भेद में है। "cat" का अर्थ इसलिए है कि वह "bat" या "cap" नहीं है। ये भेद एक व्यवस्था बनाते हैं, इसलिए वे बेतरतीब नहीं हैं। और signs को अर्थ केवल वस्तुओं का नाम लेने से नहीं मिलता, इसलिए "references" ग़लत है।
+
+N: 46
+T: Wesker, trilogy
+Q: "The Wesker Trilogy" किन तीन नाटकों से बनती है?
+EXP: ये नाटक (1958 से 1960) यहूदी समाजवादी Kahn परिवार और उसके क़रीबी लोगों की कहानी 1930 के दशक से 1950 के दशक तक कहते हैं। *Roots* की Beatie Bryant सबसे प्रसिद्ध पात्र है। *Chips with Everything* और *The Four Seasons* भी Wesker के हैं, पर trilogy से बाहर हैं।
+
+N: 47
+T: Walcott, Dream on Monkey Mountain
+Q: Derek Walcott के *Dream on Monkey Mountain* का केंद्रीय पात्र कौन है?
+a) Diana Guinness, Mitford Sisters में से एक
+b) Jordan, कल्पनाओं में जीने वाला व्यक्ति
+c) Makak, कोयला बनाने वाला (charcoal burner)
+d) Eva Smith, दर्ज़िन
+EXP: Makak का नाम "monkey" (macaque) वाली गाली की याद दिलाता है। सपने में उसे Africa का राजा बनने के लिए पुकारा जाता है, और घर लौटने से पहले उसे अपने मन में बैठी श्वेत छवि से मुक्त होना पड़ता है। Eva Smith Priestley के *An Inspector Calls* से है।
+
+N: 48
+T: Milton, darkness visible
+Q: "darkness visible" (*Paradise Lost*, Book I, पंक्ति 63) किसका उदाहरण है?
+EXP: oxymoron में एक-दूसरे का खंडन करने वाले दो शब्द साथ आते हैं। Milton इसका प्रयोग Hell की लपटों के लिए करते हैं, जो रोशनी नहीं देतीं, केवल दुख के दृश्य दिखाती हैं। periphrasis का अर्थ है बात को घुमा-फिराकर कहना।
+
+N: 49
+T: Diaspora के लेखक
+Q: Sam Selvon (*The Lonely Londoners*), Timothy Mo (*Sour Sweet*) और Hanif Kureishi (*The Black Album*) में क्या समानता है?
+a) तीनों कुशल आत्मकथाकार हैं जो कविता भी लिखते हैं
+b) वे standard English का प्रयोग Caribbean Creole के कुछ रंग के साथ करते हैं
+c) वे diasporic लेखक हैं जिनका postcolonial London अपने औपनिवेशिक चित्रणों से बहुत अलग है
+d) वे "First Nations" के लोगों को अपने देशों की स्थानीय आबादी के सामने खड़ा करते हैं
+EXP: वे London को वहाँ आए प्रवासियों की ओर से दिखाते हैं: Selvon में Caribbean मज़दूर, Mo में एक चीनी परिवार और Kureishi में British Asians। विकल्प b केवल Selvon पर सही बैठता है, इसलिए वह तीनों की समानता नहीं हो सकता।
+
+N: 50
+T: Leavis, Scrutiny
+Q: F. R. Leavis और Q. D. Leavis ने अंग्रेज़ी अध्ययन के नैतिक महत्त्व को समर्पित एक आलोचनात्मक पत्रिका शुरू की। उसका नाम क्या था?
+EXP: *Scrutiny* Cambridge से 1932 से 1953 तक निकली और उसने close reading तथा गंभीर साहित्य के एक छोटे canon का पक्ष लिया। *The Criterion* जाल है: वह T. S. Eliot की पत्रिका थी, जो 1922 से 1939 तक चली।

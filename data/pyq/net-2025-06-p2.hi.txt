@@ -1,0 +1,632 @@
+N: 1
+T: Feminism के मुख्य विचार
+Q: Feminism और gender studies के बारे में इनमें से कौन-सी बातें सही हैं?
+A. Feminism का सरोकार पितृसत्तात्मक संस्कृति में स्त्रियों को हाशिए पर रखे जाने से है।
+B. Feminist आलोचक यह देखते हैं कि साहित्यिक रचनाएँ अलग-अलग नस्लों, वर्गों और संस्कृतियों में स्त्रियों की अधीनता को कैसे दिखाती हैं या उसे कैसे चुनौती देती हैं।
+C. Mary Wollstonecraft ने sexual difference के चार models बताए।
+D. Feminist आलोचक पितृसत्तात्मक मान्यताओं को उजागर करना, स्त्रियों के लेखन का फिर से मूल्यांकन करना, और सामाजिक तथा psychosexual संदर्भों की जाँच करना चाहते हैं।
+E. Simone de Beauvoir को "feminism" की जगह "womanism" शब्द पसंद था।
+EXP: Difference के चार models (biological, linguistic, psychoanalytic, cultural) Elaine Showalter के हैं, Wollstonecraft के नहीं। "Womanism" शब्द Alice Walker का है, Beauvoir का नहीं।
+N: 2
+T: Dryden, Essay of Dramatic Poesy
+Q: यह किसने कहा: "Shakespeare was the Homer, or father of our dramatic poets; Johnson was the Vergil, the pattern of elaborate writing"?
+EXP: यह तुलना Dryden के *Essay of Dramatic Poesy* (1668) में है, जहाँ आगे लिखा है: "I admire him, but I love Shakespeare"। उद्धरण का "Johnson" नाटककार Ben Jonson है, Samuel Johnson नहीं।
+N: 3
+T: आधुनिक उपन्यास, सही कथन
+Q: इनमें से कौन-से कथन सही हैं?
+A. Patrick White, Christina Stead और Robertson Davies ऑस्ट्रेलियाई उपन्यासकार हैं।
+B. "Civilized barbarity" का विचार Haggard के *Allan Quatermain* (1887) में पहले ही आ चुका था।
+C. *The French Lieutenant's Woman*, *Midnight's Children* और *Waterland* इतिहास और subjectivity की परंपरागत धारणाओं को डगमगा देते हैं।
+D. O'Brien की *Country Girls* trilogy और McGahern का *The Dark*, जिन दोनों पर आयरलैंड में रोक लगी, 1950 के दशक में छपे।
+E. बीसवीं सदी के मध्य के आघात (trauma) से *A Clockwork Orange*, *Lanark* और *The Handmaid's Tale* के dystopian तत्वों को समझने में मदद मिलती है।
+EXP: A गलत है, क्योंकि Robertson Davies कनाडा के हैं। D गलत है, क्योंकि *Country Girls* की किताबें और *The Dark* 1960 के दशक में आईं, 1950 के दशक में नहीं।
+N: 4
+T: Levinas, trace
+Q: Jacques Lacan ने "Trace" शब्द, जिसका अर्थ दूसरे (the other) का निशान है, किससे लिया?
+EXP: "Trace of the Other" Emmanuel Levinas का विचार है (प्रश्नपत्र में नाम "Immanuel" छपा है)। उनके अनुसार दूसरे व्यक्ति को कभी पूरी तरह उपस्थित नहीं किया जा सकता। जाँच: मानक विवरणों के अनुसार यह शब्द Levinas से Derrida ने लिया था, Lacan ने नहीं।
+N: 5
+T: Neo-Platonists
+Q: Plato और Aristotle जैसे क्लासिकी लेखकों के बीच के, और दर्शन तथा कविता के बीच के मतभेदों को मिटाकर मेल बैठाने की कोशिश किसने की?
+EXP: Plotinus और उनके अनुयायियों जैसे Neo-Platonists, Plato और Aristotle को एक-दूसरे से मेल खाता हुआ पढ़ते थे, और उन्होंने कला को Plato से ऊँचा स्थान दिया। Sidney ने ऐसे विचारों का सहारा लिया, पर बहुत बाद में।
+N: 6
+T: Phonetics, glides और diphthongs
+Q: यदि कोई glide इतना स्पष्ट हो कि सुनाई दे, तो उस glide से पहले आने वाले vowel और उस glide को मिलाकर क्या माना जाता है?
+a) एक diphthong
+b) एक monophthong
+c) दो vowels का क्रम
+d) दो consonants का क्रम
+EXP: Diphthong में एक ध्वनि-गुण से दूसरे तक का सरकना एक ही syllable के भीतर एक ही vowel जैसा लगता है। जब दूसरा अंश साफ़ अलग सुनाई देता है, तो दोनों को क्रम से आए अलग-अलग vowels गिना जाता है।
+N: 7
+T: Prose पर पुस्तकें और उनके लेखक
+Q: लेखकों या संपादकों का उनकी कृतियों से मिलान कीजिए।
+[table]
+EXP: Prosody के इतिहासकार Saintsbury ने prose rhythm का इतिहास (1912) लिखा, और rhetoric के विद्वान Lanham ने *Analyzing Prose* लिखी। John Gross ने निबंधों के Oxford संकलन का संपादन किया।
+N: 8
+T: Reader-response criticism की मुख्य पुस्तकें
+Q: आलोचना की पुस्तकों का आलोचकों से मिलान कीजिए।
+[table]
+EXP: चारों reader-response की पुस्तकें हैं। Fish ने Milton के पाठक पर लिखा (1967), Holland ने पाँच वास्तविक पाठकों का मनोविज्ञान के सहारे अध्ययन किया, और Rosenblatt ने पढ़ने का transactional theory विकसित किया।
+N: 9
+T: भारतीय अंग्रेज़ी उपन्यास, कालक्रम
+Q: इन उपन्यासों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: *Two Leaves and a Bud* (Anand, 1937), *So Many Hungers!* (Bhattacharya, 1947), *Waiting for the Mahatma* (Narayan, 1955), *The Serpent and the Rope* (Raja Rao, 1960), *A Bend in the Ganges* (Malgonkar, 1964)।
+N: 10
+T: आलोचना के terms और उनके विचारक
+Q: Terms का विचारकों से मिलान कीजिए।
+[table]
+EXP: Geertz ने "thick description" को anthropology में प्रसिद्ध किया; यह पद उन्होंने Gilbert Ryle से लिया था। Richards ने metaphor को tenor (जिसके बारे में बात है) और vehicle (जिस बिंब से बात कही गई है) में बाँटा।
+N: 11
+T: कनाडा का नाटक
+Q: कनाडा के नाटककारों का उनके नाटकों से मिलान कीजिए।
+[table]
+EXP: *Red Emma*, जो anarchist Emma Goldman पर है, Carol Bolt का है, और prairie की tragedy *Dark Harvest* Ringwood की है। ये दो मिलान तय होते ही केवल विकल्प a बचता है।
+N: 12
+T: प्रसिद्ध पंक्तियाँ और उनके कवि
+Q: पंक्तियों का उनके रचनाकारों से मिलान कीजिए।
+| A. "One day I wrote her name upon the strand" | I. Thomas Gray |
+| B. "Under the greenwood tree" | II. William Shakespeare |
+| C. "The curfew tolls the knell of parting day" | III. Ted Hughes |
+| D. एक पंक्ति जो याद करती है कि कैसे "we picked the daffodils" | IV. Edmund Spenser |
+EXP: ये पंक्तियाँ Spenser के *Amoretti* 75, *As You Like It* के गीत, Gray की *Elegy*, और *Birthday Letters* में Hughes की "Daffodils" से हैं।
+N: 13
+T: भारत में अंग्रेज़ी, आयोग
+Q: भारत की भाषा-नीति के इतिहास की इन घटनाओं को कालक्रम में लगाइए।
+A. Gokak Committee की रिपोर्ट
+B. Acharya Ramamurti Commission
+C. All India Language Conference
+D. Kothari Commission
+E. Official Languages Act
+EXP: Official Languages Act 1963 का है, Kothari Commission 1964 से 1966 तक चला, कन्नड़ पर Gokak रिपोर्ट 1980 के दशक के शुरू में आई, और Ramamurti committee ने 1990 में रिपोर्ट दी। Conference इन सबसे पहले हुई थी।
+N: 14
+T: T. S. Eliot, The Frontiers of Criticism
+Q: किसने अपनी आलोचना को अपनी "private poetry-workshop" का "by-product" और "a prolongation of the thinking that went into the formation of my own verse" कहा?
+EXP: Eliot ने यह बात अपने शुरुआती निबंधों को याद करते हुए "The Frontiers of Criticism" (1956) में कही। वे खुद को ऐसा कवि-आलोचक मानते थे जिसके निबंध उसी तरह की कविता के काम आते थे जो वह लिख रहा था।
+N: 15
+T: I. A. Richards, Principles of Literary Criticism
+Q: यह किसने लिखा कि "the two pillars upon which a theory of criticism must rest are an account of value and an account of communication"?
+EXP: यह वाक्य Richards की *Principles of Literary Criticism* (1924) से है, जहाँ value का अर्थ है हमारे आवेगों (impulses) का व्यवस्थित होना। Empson उनके शिष्य थे, इसलिए वही लुभाने वाला गलत विकल्प हैं।
+N: 16
+T: Formalism और उसके विरोधी
+Q: Formalism मानता है कि साधारण भाषा और साहित्यिक भाषा के बीच तीखा भेद है। आलोचना के किन schools ने इस मत का ज़ोरदार विरोध किया?
+[list]
+EXP: Speech-act theory साहित्य को साधारण भाषा का ही एक और प्रयोग मानती है, reader-response आलोचक अंतर को हमारे पढ़ने के ढंग में देखते हैं, और New Historicists साहित्यिक और गैर-साहित्यिक पाठों को साथ-साथ रखकर पढ़ते हैं।
+N: 17
+T: Discourse analysis की परंपराएँ
+Q: Margaret Wetherell और अन्य लेखकों ने discourse analysis की जो अलग-अलग शोध-परंपराएँ गिनाई हैं, उनमें इनमें से कौन-सी नहीं है?
+EXP: Discourse analysis भाषा के वास्तविक प्रयोग का अध्ययन करता है, जबकि Saussure का भाषाविज्ञान अमूर्त व्यवस्था (langue) का। Discursive psychology, Bakhtinian research और Foucauldian research तीनों Wetherell की सूची में हैं।
+N: 18
+T: Barbara Johnson, The Critical Difference
+Q: इनमें से कौन-से कथन Barbara Johnson के हैं?
+A. "Deconstruction is not synonymous with destruction."
+B. Deconstruction बेतरतीब संदेह या मनमाने उलट-फेर से आगे नहीं बढ़ता।
+C. Deconstruction दिखाता है कि पाठ पहले ही खुद को खोलकर बिखेर चुका है।
+D. Deconstructive पठन में जो नष्ट होता है, वह है signifying के एक ढंग का दूसरे ढंग पर एकछत्र प्रभुत्व का दावा।
+E. Deconstruction हर पाठ की भूलभुलैया में सावधानी और सतर्कता से प्रवेश करके काम करता है।
+EXP: A, B और D Johnson की *The Critical Difference* (1980) से हैं। C और E deconstruction के बारे में J. Hillis Miller के प्रसिद्ध कथन हैं, जिन्हें Johnson का समझ लेना आसान है।
+N: 19
+T: Feminism की क्लासिक पुस्तकें और उनकी लेखिकाएँ
+Q: कृतियों का उनकी लेखिकाओं से मिलान कीजिए।
+[table]
+EXP: Friedan की पुस्तक (1963) से second-wave feminism की शुरुआत हुई। इसके बाद 1968 में Ellmann की पुस्तक आई, और Greer तथा Firestone दोनों की पुस्तकें 1970 में छपीं।
+N: 20
+T: Deleuze और Guattari, territorialization
+Q: "Territorialization" शब्द हमें किसने दिया?
+a) Gayatri C. Spivak
+b) Edward Said
+c) John Macleod
+d) Gilles Deleuze और Félix Guattari
+EXP: Territorialization, deterritorialization और reterritorialization *Anti-Oedipus* (1972) और *A Thousand Plateaus* (1980) से आए हैं। Postcolonial आलोचकों ने ये शब्द बाद में अपनाए।
+N: 21
+T: Bentham, Panopticon
+Q: "Panopticon" की योजना किसने बनाई और उसे "a new mode of obtaining power of mind over mind" कहा?
+EXP: Bentham ने Panopticon को ऐसी जेल के रूप में सोचा था जिसमें कैदियों पर हर समय नज़र रखी जा सके। Foucault ने *Discipline and Punish* में इसे आधुनिक सत्ता का model बनाया; इस पुस्तक का अनुवाद Alan Sheridan ने किया।
+N: 22
+T: Victorian गद्यकार
+Q: उन्नीसवीं सदी के गद्यकारों के बारे में इनमें से कौन-से कथन सही हैं? (विकल्पों में कथन E भी आता है, जो प्रश्नपत्र में छपा ही नहीं है।)
+A. Macaulay कामकाजी दुनिया के व्यावहारिक आदमी थे।
+B. Ruskin एक Hebrew prophet जैसे थे, जो पुकारता है "Woe to them that are at ease in Zion!"
+C. Arnold एक सुसंस्कृत यूनानी जैसे थे, जिनके शिष्ट व्यवहार से आपको लगता है कि आप में ही संस्कृति की कमी है।
+D. Newman का गद्य सबसे अच्छे फ़्रांसीसी गद्य जितना सहज था, इसलिए उनकी शैली पर ध्यान ही नहीं जाता।
+EXP: "Woe" पुकारने वाले Hebrew prophet की छवि आम तौर पर Carlyle के लिए दी जाती है, Ruskin के लिए नहीं, इसलिए B गलत है। बाकी तीनों पाठ्यपुस्तकों के परिचित चित्र हैं।
+N: 23
+T: Raja Rammohun Roy
+Q: Raja Rammohun Roy को "the inaugurator of the modern age in India" किसने कहा?
+EXP: Tagore ने इन शब्दों में Roy का सम्मान किया। Boriah विकल्पों में इसलिए हैं कि किसी भारतीय के लिखे सबसे शुरुआती अंग्रेज़ी गद्य में से एक उनका है।
+N: 24
+T: Frankfurt School
+Q: इनमें से कौन-से आलोचक Frankfurt School से जुड़े हैं?
+[list]
+EXP: Horkheimer, Institute for Social Research के निदेशक थे, Lowenthal उसके मुख्य सदस्य थे, और Benjamin उससे निकट से जुड़े थे। Mulvey feminist film theorist हैं, जिन्होंने "male gaze" की बात की।
+N: 25
+T: अंग्रेज़ी निबंध और उनके लेखक
+Q: रचनाओं का उनके लेखकों से मिलान कीजिए।
+[table]
+EXP: Milton *Areopagitica* में प्रेस की स्वतंत्रता के पक्ष में तर्क देते हैं, Addison की "Vision of Mirza" *Spectator* का एक लेख है, और Ruskin *The Stones of Venice* में कारखाने की मज़दूरी पर प्रहार करते हैं।
+N: 26
+T: Coleridge, Frost at Midnight
+Q: "My babe so beautiful! it thrills my heart / With tender gladness, thus to look at thee" पंक्तियाँ किस कविता में हैं?
+EXP: 1798 की इस conversation poem में Coleridge अपने सोते हुए शिशु पुत्र Hartley से बात करते हैं। Yeats की "A Prayer for My Daughter" में भी सोता हुआ बच्चा है, पर वहाँ भाव चिंता और तूफ़ान का है।
+N: 27
+T: भारतीय अंग्रेज़ी नाटक
+Q: किन नाटकों का उनके नाटककारों से सही मिलान किया गया है?
+[list]
+EXP: *Hali* G. V. Desani का गद्य-काव्य नाटक है, Tagore का नहीं। Gurcharan Das *Larins Sahib* और *Mira* के लिए जाने जाते हैं, इसलिए D भी गलत है।
+N: 28
+T: Bentinck और अंग्रेज़ी शिक्षा
+Q: अंग्रेज़ी को सरकार और शिक्षा की राजभाषा बनाने के बारे में Committee of Public Instruction को किसने लिखा?
+EXP: Governor-General Lord William Bentinck ने 1835 में अंग्रेज़ी के पक्ष का साथ दिया। जाल Zachary Macaulay के नाम में है: 1835 का Minute उनके बेटे Thomas Babington Macaulay ने लिखा था।
+N: 29
+T: Sir William Jones, संस्कृत
+Q: किसने संस्कृत की प्रशंसा में कहा कि वह Greek से अधिक पूर्ण, Latin से अधिक समृद्ध और दोनों से अधिक परिष्कृत है?
+EXP: Jones ने यह बात 1786 में कलकत्ता की Asiatic Society में कही। उनका यह दावा कि तीनों भाषाओं का स्रोत एक ही है, comparative philology की शुरुआत माना जाता है।
+N: 30
+T: भाषा से वंचित बच्चे, अकबर
+Q: किस मुग़ल शासक ने नवजात शिशुओं को मौन में पलवाया, जिसका नतीजा यह हुआ कि वे बोले ही नहीं?
+a) अकबर
+b) बहादुर शाह ज़फ़र
+c) औरंगज़ेब
+d) बाबर
+EXP: भाषाविज्ञान में अकबर के इस प्रयोग को इस बात के शुरुआती प्रमाण के रूप में दिया जाता है कि भाषा सीखने के लिए बच्चों का भाषा सुनना ज़रूरी है।
+N: 31
+T: Curzon और शिक्षा
+Q: Lord Curzon ने 1902 के Indian Universities Commission की रिपोर्ट का उपयोग किस काम के लिए किया?
+a) स्कूली शिक्षा का विकेंद्रीकरण करने के लिए
+b) नीति-निर्माण में भारतीयों को प्रतिनिधित्व देने के लिए
+c) 1904 का Indian Universities Act वापस लेने के लिए
+d) स्कूली शिक्षा को एक Director-General of Education के अधीन केंद्रीकृत करने के लिए
+EXP: Curzon की शिक्षा नीति ने सरकारी नियंत्रण और कस दिया। 1904 का Indian Universities Act इसी रिपोर्ट के फलस्वरूप पारित हुआ, वापस नहीं लिया गया।
+N: 32
+T: Feminist criticism, कालक्रम
+Q: इन कृतियों को कालक्रम में लगाइए।
+[list]
+EXP: Kristeva 1974, Spacks (*The Female Imagination*) 1975, Showalter 1977, Gilbert और Gubar 1979, Michèle Barrett 1980।
+N: 33
+T: Sociolinguistics के terms
+Q: Terms का उनके अर्थों से मिलान कीजिए।
+| A. Pidgin | I. एक व्यक्ति की अपनी निजी बोली |
+| B. Creole | II. सामाजिक प्रयोग से पहचानी जाने वाली भाषा, जैसे वैज्ञानिक, औपचारिक या धार्मिक |
+| C. Idiolect | III. दो या अधिक भाषाओं से बनी संपर्क-भाषा |
+| D. Register | IV. पूर्व औपनिवेशिक उष्णकटिबंधीय क्षेत्रों के लोगों और भाषाओं के लिए प्रयुक्त शब्द |
+EXP: Idiolect एक व्यक्ति की अपनी भाषा है और register प्रयोग के अनुसार बदलने वाला रूप; इतने से मिलान तय हो जाता है। जब किसी pidgin के मातृभाषी वक्ता हो जाते हैं, तो वह creole बन जाती है।
+N: 34
+T: English studies का संस्थागत इतिहास
+Q: English studies के इतिहास के बारे में इनमें से कौन-से कथन सही हैं?
+A. King's College, London में अंग्रेज़ी साहित्य 1831 से पढ़ाया जाता था।
+B. इंग्लैंड में अंग्रेज़ी विषय पहली बार 1828 में Oxford और Cambridge में शुरू हुआ।
+C. भारत में अंग्रेज़ी साहित्य 1850 के दशक से पढ़ाया जाता था, पर Oxford और Cambridge में उन्नीसवीं सदी के अंतिम दौर तक इसकी अनुमति नहीं थी।
+D. 1931 में Oxford और Cambridge में अंग्रेज़ी ने Greek और Latin की जगह ले ली।
+E. उन्नीसवीं सदी के अंतिम दौर तक इन विश्वविद्यालयों में साहित्य का अर्थ था क्लासिकी भाषाओं के महान ग्रंथ।
+EXP: 1828 की शुरुआत नए University of London में हुई थी, Oxford या Cambridge में नहीं। यानी अंग्रेज़ी पुराने अंग्रेज़ विश्वविद्यालयों से पहले उपनिवेश में एक स्थापित विषय बन चुकी थी।
+N: 35
+T: D. H. Lawrence के उपन्यासों के जोड़े
+Q: इन जोड़ों का D. H. Lawrence के उपन्यासों से मिलान कीजिए।
+| A. Ursula और Skrebensky | I. *Women in Love* |
+| B. Gudrun और Gerald | II. *Lady Chatterley's Lover* |
+| C. Connie और Mellors | III. *Sons and Lovers* |
+| D. Miriam और Paul | IV. *The Rainbow* |
+EXP: Ursula दोनों Brangwen उपन्यासों में है: *The Rainbow* में वह Skrebensky से प्रेम करती है और *Women in Love* में Birkin से विवाह करती है, जहाँ उसकी बहन Gudrun, Gerald Crich के साथ है।
+N: 36
+T: Lévi-Strauss, bricolage
+Q: आलोचना की अवधारणा के रूप में "bricolage" शब्द किसने गढ़ा?
+EXP: *The Savage Mind* (1962) में Lévi-Strauss bricoleur की तुलना engineer से करते हैं; bricoleur जो कुछ हाथ में हो उसी से काम चला लेता है। Derrida ने "Structure, Sign and Play" में इस विचार की चर्चा की है।
+N: 37
+T: Yeats की कविताओं के शीर्षक
+Q: किस समूह में सारी कविताएँ W. B. Yeats की हैं?
+EXP: हर गलत समूह में एक बाहरी नाम छिपा है। Sohrab की मृत्यु Arnold की *Sohrab and Rustum* का प्रसंग है, और *The House of Life* D. G. Rossetti का sonnet sequence है।
+N: 38
+T: William Cooper
+Q: इनमें से कौन-सी कृति William Cooper की नहीं है?
+EXP: *The Field-Marshal's Memoirs* John Masters का उपन्यास है। William Cooper, H. S. Hoff का pen name है; वे *Scenes* शृंखला के लिए सबसे अधिक जाने जाते हैं, जो 1950 में शुरू हुई।
+N: 39
+T: भारत की अनुसूचित भाषाएँ
+Q: 1991 की जनगणना के अनुसार भारत में कितनी अनुसूचित भाषाएँ हैं?
+EXP: 1992 में कोंकणी, मणिपुरी और नेपाली जोड़ी गईं, जिससे संख्या 18 हुई। 22 आज की संख्या है, जो 2000 के दशक के शुरू में बोडो, डोगरी, मैथिली और संथाली जुड़ने के बाद बनी।
+N: 40
+T: Kipling, Mrs Bathurst
+Q: Kipling की कहानी "Mrs Bathurst" कहाँ घटती है?
+a) भारत
+b) दक्षिण अफ़्रीका
+c) कनाडा
+d) ऑस्ट्रेलिया
+EXP: यह कहानी *Traffics and Discoveries* (1904) में संकलित है और Cape के पास एक रेल के डिब्बे में बैठे लोगों की बातचीत में कही गई है। Kipling के नाम पर भारत सहज अनुमान है, पर गलत है।
+N: 41
+T: Turner, cultural studies में ideology
+Q: कौन मानता है कि ideology cultural studies की सबसे महत्वपूर्ण वैचारिक श्रेणी है?
+EXP: Graeme Turner यह बात *British Cultural Studies: An Introduction* में कहते हैं। Raymond Williams लुभाने वाला विकल्प हैं, पर उनकी मुख्य श्रेणी culture है, जिसे वे "a whole way of life" कहते हैं।
+N: 42
+T: Aristotle, Poetics, विचारों का क्रम
+Q: इन कथनों को उस क्रम में लगाइए जिसमें वे Aristotle की *Poetics* में आते हैं।
+A. Plot वह लक्ष्य है जिसकी ओर tragedy बढ़ती है।
+B. पूर्ण वह है जिसका आरंभ, मध्य और अंत हो।
+C. यदि कोई एक घटना भी हटा दी जाए या इधर-उधर की जाए, तो पूरी रचना बिगड़ जाती है।
+D. Tragedy का पात्र सद्गुण और दुर्गुण की दो अतियों के बीच का होता है।
+E. कवि वह बताता है जो संभाव्यता या अनिवार्यता के अनुसार हो सकता है।
+EXP: अध्यायों के क्रम से चलिए: tragedy के लक्ष्य के रूप में plot (6), आरंभ, मध्य और अंत (7), unity of action (8), इतिहास के सामने कविता (9), और tragic hero (13)।
+N: 43
+T: Foucault, What Is an Author?
+Q: कौन-सा निबंध कहता है कि "notion of author" विचारों के इतिहास में individualization का विशेष क्षण है?
+EXP: Foucault का 1969 का निबंध author को discourse का एक function मानता है, जिसका अपना इतिहास है। "The Death of the Author" Barthes का निबंध है, जो तर्क देता है कि अर्थ पाठक के पास है।
+N: 44
+T: Charles Lamb
+Q: Charles Lamb के बारे में इनमें से कौन-से कथन सही हैं?
+A. वे जीवन भर Coleridge के मित्र रहे और Wordsworth के काव्य-सिद्धांत के समर्थक थे।
+B. लंदन की भीड़ और उसके मनोरंजन ने उन्हें कभी आकर्षित नहीं किया।
+C. उन्होंने Coleridge, Hazlitt, Landor और Hood के सबसे अच्छे शब्द-चित्र दिए।
+D. उन्होंने *Essays of Elia*, *Tales from Shakespeare* और *The Revolt of the Tartars* लिखीं।
+E. उन्हें पुराने लेखक प्रिय थे और वे नए विचारों को उनके पुराने, अनोखे मुहावरे में कहते थे।
+EXP: Lamb को लंदन से प्रेम था, इसलिए B गलत है। *The Revolt of the Tartars* De Quincey की रचना है, इसलिए D गलत है।
+N: 45
+T: Storey, कृतियों का कालक्रम
+Q: John Storey की इन कृतियों को कालक्रम में लगाइए।
+[list]
+EXP: प्रसिद्ध पाठ्यपुस्तक *Cultural Theory and Popular Culture* सबसे पहले आई (1993), फिर 1996, 1999, 2003, और 2010 में *Culture and Power*।
+N: 46
+T: Figures of speech और terms
+Q: साहित्यिक terms के बारे में इनमें से कौन-से कथन सही हैं?
+A. Mixed metaphor दो या अधिक साफ़ तौर पर अलग metaphoric vehicles को जोड़ता है।
+B. Metonymy में पूरे को बताने के लिए उसके एक भाग का प्रयोग होता है।
+C. कविता को scan करने का अर्थ है उसके विषय, भाव और शब्द-चयन का पंक्ति-दर-पंक्ति विश्लेषण करना।
+D. Kenning पुरानी Germanic कविता में किसी साधारण नाम की जगह आने वाला वर्णनात्मक पद है।
+E. Figurative language को अक्सर tropes और schemes में बाँटा जाता है।
+EXP: पूरे के लिए भाग का प्रयोग synecdoche है; metonymy किसी चीज़ को उससे जुड़ी दूसरी चीज़ के नाम से पुकारती है। Scansion metre को चिह्नित करता है, अर्थ को नहीं।
+N: 47
+T: MLA style, तिथि और समय
+Q: *MLA Handbook* के 9वें संस्करण के अनुसार thesis के पाठ में तिथि और समय लिखने के इनमें से कौन-से नियम सही हैं?
+A. Month-day-year शैली में वर्ष के बाद comma आता है, जब तक वहाँ कोई दूसरा विराम चिह्न न हो।
+B. महीने और वर्ष के बीच, या ऋतु और वर्ष के बीच comma लगाया जाता है।
+C. दशकों को शब्दों में या अंकों में लिखा जा सकता है।
+D. शताब्दियों को uppercase अक्षरों में, शब्दों में लिखा जाता है।
+E. दिन के अधिकतर समय अंकों में लिखे जाते हैं, और गद्य में आम तौर पर बारह घंटे वाली घड़ी चलती है।
+EXP: MLA में "May 2024" बिना comma के लिखा जाता है, इसलिए B गलत है। शताब्दियाँ lowercase में शब्दों में लिखी जाती हैं, जैसे "the twentieth century", इसलिए D गलत है।
+N: 48
+T: Derrida, remainder
+Q: "Remainder" शब्द का प्रयोग सबसे पहले किसने किया?
+EXP: Derrida के यहाँ remainder वह है जो बचा रह जाता है और अर्थ की किसी पूरी व्यवस्था में समाने से इनकार करता है। Agamben लुभाते हैं, क्योंकि वे "remnant" के बारे में लिखते हैं।
+N: 49
+T: Pringle, दक्षिण अफ़्रीकी कविता
+Q: "दक्षिण अफ़्रीकी अंग्रेज़ी कविता का जनक" किसे माना जाता है?
+EXP: Pringle स्कॉटलैंड के कवि थे, जो 1820 में Cape में बसे और जिन्होंने "Afar in the Desert" लिखी। बाकी तीनों गद्य-कथा के लिए जाने जाते हैं।
+N: 50
+T: Erziehungsroman
+Q: *Erziehungsroman* का अर्थ क्या है?
+a) "Novel of manners" के लिए फ़्रांसीसी शब्द
+b) "Novel of love" के लिए यूनानी शब्द
+c) "Novel of sentiments" के लिए रोमन शब्द
+d) "Novel of education" के लिए जर्मन शब्द
+EXP: जर्मन में *Erziehung* का अर्थ शिक्षा या पालन-पोषण है। यह शब्द *Bildungsroman*, यानी व्यक्तित्व के बनने के उपन्यास (novel of formation), के करीब है।
+N: 51
+T: Auden, Thomas, Betjeman, Larkin
+Q: विवरणों का कवियों से मिलान कीजिए।
+| A. "Two decades of hypocrisy" से मुँह मोड़ लिया | I. Dylan Thomas |
+| B. बोले हुए शब्द की Welsh परंपराओं को अपनी कविता में लाए | II. John Betjeman |
+| C. अतीत से तालमेल बैठाती एक प्रतिनिधि middle-brow आवाज़ | III. Philip Larkin |
+| D. ऐसी कविता जो Romantic परंपरा के साथ भी खेलती है और उसके विरुद्ध भी | IV. W. H. Auden |
+EXP: पक्के मिलान से शुरू कीजिए: Welsh आवाज़ Dylan Thomas की है (B-I)। Auden 1930 के दशक की राजनीति से मुँह मोड़कर 1939 में इंग्लैंड छोड़कर अमेरिका चले गए। अब C के लिए Betjeman और D के लिए Larkin बचते हैं।
+N: 52
+T: उपन्यास के सिद्धांत
+Q: उपन्यास के बारे में इनमें से कौन-से कथन सही हैं?
+A. Bakhtin उपन्यास की जड़ें रोमन साम्राज्य और Hellenistic romances में खोजते हैं।
+B. Henry James उपन्यास को गद्यमय आधुनिक संसार का महाकाव्य कहते हैं।
+C. Margaret Anne Doody उपन्यास का जन्म प्राचीन भूमध्यसागरीय संस्कृतियों में मानती हैं।
+D. F. R. Leavis उपन्यास को "the one bright book of life" कहते हैं।
+E. Lukács उपन्यास को "the epic of a world abandoned by God" कहते हैं।
+EXP: "The one bright book of life" D. H. Lawrence का पद है; Leavis केवल Lawrence के प्रशंसक थे। उपन्यास को गद्यमय आधुनिक संसार का महाकाव्य मानने का विचार Hegel का है, Henry James का नहीं।
+N: 53
+T: Jacobean और Elizabethan नाटक
+Q: नाटकों का नाटककारों से मिलान कीजिए।
+| A. *Cynthia's Revels* | I. Thomas Middleton |
+| B. *The Maid's Tragedy* | II. Ben Jonson |
+| C. *Women Beware Women* | III. Thomas Dekker |
+| D. *The Shoemaker's Holiday* | IV. Beaumont और Fletcher |
+EXP: *Cynthia's Revels* Jonson की शुरुआती व्यंग्य-comedies में से एक है, और *The Shoemaker's Holiday* (1599) Dekker की हँसमुख London comedy है। *The Maid's Tragedy* Beaumont और Fletcher की संयुक्त रचना है।
+N: 54
+T: शुरुआती भारतीय अंग्रेज़ी लेखन
+Q: कृतियों का उनके लेखकों से मिलान कीजिए।
+[table]
+EXP: Naoroji की पुस्तक "drain of wealth" का तर्क सामने रखती है। R. C. Dutt ने भी आर्थिक इतिहास लिखा, पर यहाँ वे उपन्यासकार के रूप में हैं।
+N: 55
+T: भारत में अंग्रेज़ी, तिथियाँ
+Q: इनमें से किन घटनाओं का सही वर्ष से मिलान किया गया है?
+A. Official Languages Commission की रिपोर्ट: 1936
+B. पहला English Language Teaching Institute, इलाहाबाद: 1954
+C. Central Institute of English and Foreign Languages, हैदराबाद: 1958
+D. National Policy on Education: 1960
+E. New Education Policy और Programme of Action: 1986
+EXP: Official Language Commission ने स्वतंत्रता के बाद 1956 में रिपोर्ट दी, और पहली National Policy on Education 1968 में आई। हैदराबाद का संस्थान 1958 में Central Institute of English के नाम से शुरू हुआ और अब EFLU है।
+N: 56
+T: व्याकरण और भाषाविज्ञान के terms
+Q: Terms का उनकी परिभाषाओं से मिलान कीजिए।
+| A. Collocation | I. गणित से Chomsky का लिया हुआ शब्द |
+| B. Inflected | II. सकारात्मक और नकारात्मक का विरोध |
+| C. Polarity | III. खास शब्दों का आदतन साथ-साथ आना |
+| D. Generative | IV. शब्द के बारे में: व्याकरणिक भूमिका दिखाने के लिए अलग-अलग रूप लेना |
+EXP: "Heavy rain" एक collocation है, "goes" और "went" "go" के inflected रूप हैं, और "is" तथा "is not" में polarity का अंतर है। Generative grammar नियमों का ऐसा समूह है जो किसी भाषा के सारे वाक्य बना सकता है।
+N: 57
+T: Metaphor और metre, कालक्रम
+Q: आलोचना की इन कृतियों को कालक्रम में लगाइए।
+[list]
+EXP: Ricoeur की *The Rule of Metaphor* (अंग्रेज़ी अनुवाद 1977) सबसे पहले और *Meter in English* (1996) सबसे बाद में आती है, और केवल विकल्प d में दोनों सिरे सही हैं। जाँच: Turner की *Death Is the Mother of Beauty* (1987), Lakoff और Turner की *More than Cool Reason* (1989) से पहले आई, इसलिए छपे हुए क्रमों में से कोई भी बिल्कुल ठीक नहीं है।
+N: 58
+T: कवि और उनकी कृतियाँ
+Q: कृतियों की इनमें से कौन-सी सूचियाँ दिए गए लेखक के लिए सही हैं?
+[list]
+EXP: हर गलत सूची को एक शीर्षक बिगाड़ता है: *Astrophel and Stella* Sidney का sonnet sequence है, और *The Curse of Kehama* Southey की लंबी कविता है।
+N: 59
+T: साहित्यिक शोध, सामग्री खोजना
+Q: सामग्री जुटाने के इन कदमों को उस क्रम में लगाइए जो Correa और Owens ने *The Handbook to Literary Research* में दिया है।
+A. अपने सबसे नज़दीकी बड़े शोध-पुस्तकालय का पता लगाइए
+B. अपने विश्वविद्यालय के पुस्तकालय में जाइए
+C. देखिए कि क्या online उपलब्ध है
+D. अपने सबसे नज़दीकी बड़े शोध-पुस्तकालय में जाइए
+EXP: अंकित क्रम कदमों को सबसे समृद्ध स्रोत, यानी बड़े शोध-पुस्तकालय, से लेकर सबसे पास के स्रोत, यानी आपके अपने विश्वविद्यालय के पुस्तकालय, तक रखता है। जाँच: काम की योजना के रूप में आप उलटे चलेंगे, पहले online खोज और अपना पुस्तकालय (विकल्प d); और किसी पुस्तकालय का पता लगाए बिना आप वहाँ जा भी नहीं सकते।
+N: 60
+T: Arnold, culture का विचार
+Q: Matthew Arnold के लिए culture क्या है?
+A. जो सर्वश्रेष्ठ है उसे जानने की क्षमता
+B. जो सबसे बुरा है उसे जानने की क्षमता
+C. जो सर्वश्रेष्ठ है उसका मानसिक और आत्मिक प्रयोग
+D. जो सर्वश्रेष्ठ है उसकी खोज
+E. जो सबसे बुरा है उसकी खोज
+EXP: *Culture and Anarchy* (1869) में culture पूर्णता का अध्ययन और "the best which has been thought and said" है। कथन B और E इसी को उलट देते हैं।
+N: 61
+T: Postcolonial theory, कालक्रम
+Q: Postcolonial criticism की इन कृतियों को कालक्रम में लगाइए।
+[list]
+EXP: Spivak 1987, Bhabha (संपादक के रूप में) 1990, Appadurai 1996, Rey Chow 2002। "First thirty years" का सर्वेक्षण सबसे बाद में ही आएगा, क्योंकि postcolonial studies की शुरुआत आम तौर पर Said की *Orientalism* (1978) से मानी जाती है।
+N: 62
+T: Saussure, linguistics का दायरा
+Q: इनमें से कौन-से कथन linguistics का दायरा बताते हैं?
+A. देखी जा सकने वाली सभी भाषाओं का वर्णन करना और उनका इतिहास खोजना
+B. उन शक्तियों का पता लगाना जो सभी भाषाओं में स्थायी और सार्वभौमिक रूप से काम करती हैं
+C. केवल सभ्य लोगों की वाणी के रूपों का अध्ययन करना
+D. केवल शुद्ध वाणी और अलंकृत भाषा पर विचार करना
+E. अपनी सीमा और परिभाषा स्वयं तय करना
+EXP: ये वे तीन काम हैं जो Saussure *Course in General Linguistics* में linguistics के लिए तय करते हैं। "केवल" (only) शब्द से C और D पकड़ में आ जाते हैं: linguistics वाणी के हर रूप का अध्ययन करता है, केवल सँवरे हुए रूप का नहीं।
+N: 63
+T: Derrida, Archive Fever
+Q: Jacques Derrida की *Archive Fever: A Freudian Impression* किस शोध-विधि से जुड़ी है?
+EXP: Derrida पूछते हैं कि archive को रखने, व्यवस्थित करने और खोलने की सत्ता किसके पास है, इसलिए archival method से काम करने वाले शोधकर्ता इस पुस्तक का हवाला अक्सर देते हैं। "Freudian" शब्द आपको biography की ओर ललचा सकता है।
+N: 64
+T: Saussure, speaking-circuit
+Q: Ferdinand de Saussure के अनुसार speaking-circuit पूरा होने के लिए कम से कम कितने लोग चाहिए?
+a) एक
+b) दो
+c) तीन
+d) चार
+EXP: Saussure का circuit A के मन में किसी concept और sound-image से शुरू होकर, बोलने और सुनने से गुज़रता हुआ, B के मन तक जाता है और फिर लौटता है। इसलिए इसमें कम से कम दो लोग चाहिए।
+N: 65
+T: Ode पर आलोचनात्मक अध्ययन
+Q: Ode और oral tradition पर इन अध्ययनों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: Shuster 1940, Maddison 1960, Heath-Stubbs 1969, Fry 1980, Foley 1981। इतना जान लेने से ही दो विकल्प हट जाते हैं कि Shuster का अध्ययन सबसे पुराना है।
+N: 66
+T: Conrad, Tales of Unrest
+Q: इनमें से कौन-सी कृति Joseph Conrad ने लिखी?
+EXP: *Tales of Unrest* (1898) Conrad का पहला कहानी-संग्रह था। बाकी तीनों Henry James की हैं; *The Two Magics* में "The Turn of the Screw" है।
+N: 67
+T: Johnson, नाटक की unities
+Q: Samuel Johnson के "Preface to Shakespeare" (1765) के बाद से अंग्रेज़ी नाटककार किन unities को नाटकीय सघनता के वैकल्पिक साधन मानते आए हैं?
+a) Unities of Time and Action
+b) Unities of Place and Action
+c) Unities of Place and Time
+d) केवल Unity of Place
+EXP: Johnson का तर्क था कि दर्शक हमेशा जानते हैं कि वे थिएटर में बैठे हैं, इसलिए समय और स्थान खुलकर बदल सकते हैं। उन्होंने केवल unity of action को ज़रूरी माना।
+N: 68
+T: Miller और Albee
+Q: इनमें से कौन-से कथन सही हैं?
+A. Miller का *The Crucible* पहले verse में लिखा गया था।
+B. Albee का *The American Dream* बेतुकी स्थितियों और सामने की वास्तविकताओं का नाटक है।
+C. *The American Dream* एक अधेड़ पेशेवर व्यक्ति के बारे में Ionesco का उपन्यास है।
+D. Miller का *The Price* पूर्वी यूरोप के एक baroque महल में घटता है।
+E. *The Price* यह टटोलता है कि पीछे मुड़कर देखते समय हम अपना इतिहास कैसे गढ़ लेते हैं।
+EXP: *The Price* (1968) New York के एक घर में घटता है, जहाँ दो भाई परिवार का फ़र्नीचर बेचने के लिए मिलते हैं। *The American Dream* (1961) Albee का one-act play है, Ionesco का उपन्यास नहीं।
+N: 69
+T: Georgian poets
+Q: कवियों का कौन-सा समूह Georgian Poets कहलाता है?
+EXP: इनका नाम George V और *Georgian Poetry* नाम के संकलनों पर पड़ा, जिनका संपादन Edward Marsh ने 1912 से 1922 तक किया। हर गलत सूची में एक ऐसा कवि है जो इस समूह में कभी नहीं था, जैसे Yeats या Dylan Thomas।
+N: 70
+T: Actor-Network Theory
+Q: कौन-सा सिद्धांत मानता है कि culture, nature से अलग नहीं है, और actants के बीच ऐसी कोई ऊँच-नीच नहीं जो मनुष्य को विशेष अधिकार दे?
+EXP: संकेत "actant" शब्द में है। Bruno Latour और दूसरों के काम में लोग, वस्तुएँ और विचार सभी एक network के actants गिने जाते हैं। Posthumanism भी मनुष्य के विशेष अधिकार पर संदेह करता है, पर उसका आधार यह शब्दावली नहीं है।
+N: 71
+T: Derrida, onto-theology
+Q: "Onto-Theology" शब्द किसने गढ़ा?
+EXP: Derrida यह शब्द पश्चिम की उस आदत के लिए प्रयोग करते हैं जिसमें सारे अस्तित्व का आधार एक परम उपस्थिति, जैसे ईश्वर, को बनाया जाता है। जाँच: यह शब्द Derrida से पुराना है; यह Kant तक जाता है और इसे केंद्रीय स्थान Heidegger ने दिया, जो विकल्पों में नहीं हैं।
+N: 72
+T: Goldsmith, The Traveller
+Q: Oliver Goldsmith की अर्ध-आत्मकथात्मक कविता *The Traveller* का उपशीर्षक क्या है?
+EXP: *The Traveller; or, A Prospect of Society* (1764) वह पहली कृति थी जिस पर Goldsmith का नाम छपा। *The Citizen of the World* भी उन्हीं की है, पर वह एक काल्पनिक चीनी यात्री के गद्य-पत्रों का संग्रह है।
+N: 73
+T: Radhakrishnan, कालक्रम
+Q: S. Radhakrishnan की इन कृतियों को कालक्रम में लगाइए।
+A. *The Heart of Hindustan*
+B. *Occasional Speeches and Writings*
+C. *Eastern Religions and Western Thought*
+D. *The Dhammapada* (प्रश्नपत्र में "Dhamnutpada" छपा है)
+E. *The Principal Upanishads*
+EXP: *Eastern Religions and Western Thought* 1939 की है, *Dhammapada* का उनका संस्करण 1950 का और *The Principal Upanishads* 1953 की। *The Heart of Hindustan* शुरुआती कृति है, और भाषणों का संग्रह सबसे बाद में आया।
+N: 74
+T: Citation में Latin abbreviations
+Q: Terms का उनके अर्थों से मिलान कीजिए।
+| A. et seq. | I. वही |
+| B. idem | II. उद्धृत स्थान पर |
+| C. loc. cit. | III. हर जगह, पूरी पुस्तक में |
+| D. passim | IV. और उसके बाद वाला |
+EXP: पूरे Latin रूप मदद करते हैं: *et sequens* (और उसके बाद वाला) और *loco citato* (उद्धृत स्थान पर)। *Passim* तब लिखते हैं जब कोई विषय पुस्तक में कई जगह आता हो।
+N: 75
+T: पहली भाषा सीखने के चरण
+Q: पहली भाषा सीखने (first-language acquisition) के इन चरणों को क्रम में लगाइए।
+[list]
+EXP: शब्दों से पहले ध्वनियाँ आती हैं: पहले cooing, फिर babbling। फिर शब्द एक से दो होते हैं, और उसके बाद grammatical words के बिना छोटे वाक्य बनते हैं, जैसे "Daddy go work"; यही telegraphic speech है।
+N: 76
+T: भारतीय अंग्रेज़ी कविता, संस्थाएँ
+Q: भारतीय अंग्रेज़ी लेखन के इतिहास की इन घटनाओं को क्रम में लगाइए।
+A. Nissim Ezekiel ने *Quest* की स्थापना की
+B. *The Illustrated Weekly of India* ने कहानी-प्रतियोगिता करवाई और भारतीय अंग्रेज़ी कविता छापी
+C. Writers Workshop ने कविता की पुस्तकें छापना शुरू किया
+D. C. R. Mandy *The Illustrated Weekly* के संपादक बने
+EXP: पत्रिका नए कवियों का साथ दे सके, इससे पहले Mandy का संपादक बनना ज़रूरी था, इसलिए D, B से पहले आता है। *Quest* 1950 के दशक के मध्य का है, और कलकत्ता में P. Lal का Writers Workshop 1958 में स्थापित हुआ।
+N: 77
+T: J. S. Mill, The Subjection of Women
+Q: इनमें से कौन-से कथन J. S. Mill की *The Subjection of Women* से हैं?
+A. पति को पत्नी का स्वामी (lord) कहा जाता था।
+B. स्त्री उस हर लड़के की दासी है जिसके माता-पिता उसकी उँगली में ज़बरदस्ती अँगूठी पहना दें।
+C. आम तौर पर पत्नियों के साथ दासों से बेहतर व्यवहार नहीं होता।
+D. पत्नी वास्तव में अपने पति की बँधुआ सेविका है।
+E. भले सभी स्त्रियाँ बलात्कार की शिकार न हों, पर उसके भय की शिकार सभी हैं।
+EXP: Mill की पुस्तक (1869) विवाह के कानून की तुलना दासता से करती है। B Virginia Woolf की *A Room of One's Own* के एक वाक्य के करीब है, और E बीसवीं सदी के feminism का कथन है। जाँच: C Mill के वाक्य का केवल आधा हिस्सा है; पूरे वाक्य में वे कहते हैं कि वे यह दावा करने से "far from pretending" हैं कि पत्नियों के साथ आम तौर पर दासों से बेहतर व्यवहार नहीं होता। फिर भी विकल्प b ठीक बैठता है, क्योंकि केवल उसी में न B है, न E।
+N: 78
+T: Bakhtin, chronotope
+Q: साहित्यिक आलोचना के लिए "chronotope" शब्द किसने गढ़ा?
+EXP: Chronotope का अर्थ है "time-space": किसी प्रकार का उपन्यास समय और स्थान को जिस ढंग से जोड़ता है, जैसे साहसिक कथाओं की सड़क। Dialogism, heteroglossia और carnivalesque भी हमें Bakhtin ने ही दिए।
+N: 79
+T: MLA style, core elements
+Q: Works Cited की प्रविष्टि के इन core elements को *MLA Handbook* के 9वें संस्करण में दिए क्रम में लगाइए।
+[list]
+EXP: पूरी सूची यह है: author, title of source, title of container, contributor, version, number, publisher, publication date, location। याद रखिए कि publisher, date से ठीक पहले आता है।
+N: 80
+T: गद्य कृतियाँ, कालक्रम
+Q: इन कृतियों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: Bacon 1605, Shaftesbury 1711, Francis Hutcheson 1725, Samuel Johnson 1747। केवल विकल्प d, Bacon से शुरू होता है।
+N: 81
+T: Woolf, A Room of One's Own
+Q: इनमें से कौन-से कथन Virginia Woolf के हैं?
+A. स्त्री मूर्ख पैदा होती है और केवल मूर्खता ही पैदा कर सकती है।
+B. कथा-साहित्य में स्त्री राजाओं और विजेताओं के जीवन पर छाई रहती है।
+C. कविता में स्त्री हर जगह है, पर इतिहास से लगभग गायब है।
+D. अपने स्त्री पात्रों के प्रति कठोरता के लिए Shakespeare की आलोचना होनी चाहिए।
+E. वास्तविक जीवन में स्त्री मुश्किल से पढ़ या वर्तनी लिख पाती थी और अपने पति की संपत्ति थी।
+EXP: *A Room of One's Own* (1929) में Woolf साहित्य की शानदार स्त्रियों को इतिहास की बेबस स्त्रियों के सामने रखती हैं। उन्होंने Shakespeare के मन की प्रशंसा की कि उसमें कोई शिकायत या कड़वाहट नहीं थी, इसलिए D गलत है।
+N: 82
+T: Charles Grant, 1792
+Q: भारत में अंग्रेज़ी शिक्षा की पहली रूपरेखा 1792 में किसने तैयार की?
+EXP: East India Company के अधिकारी Grant ने Company की एशियाई प्रजा के समाज की दशा पर अपनी *Observations* में यह योजना रखी। यह Macaulay के Minute से चालीस से भी अधिक वर्ष पहले की बात है।
+N: 83
+T: उपन्यास और उनके उपशीर्षक
+Q: उपन्यासों का उनके उपशीर्षकों से मिलान कीजिए।
+[table]
+EXP: Disraeli के *Sybil* (1845) के "two nations" अमीर और गरीब हैं। *Oliver Twist* का उपशीर्षक Bunyan की *The Pilgrim's Progress* की याद दिलाता है।
+N: 84
+T: Oral history, cultural circuit
+Q: "Cultural circuit" की अवधारणा किसने विकसित की, जो oral history के शोध में संस्कृति और स्मृति के आपसी असर को समझने के लिए महत्वपूर्ण है?
+a) Michael Holroyd और Roy Harrod
+b) Zygmunt Bauman और Robert Putnam
+c) Charles Taylor और Elizabeth Wilson
+d) Graham Dawson और Al Thomson
+EXP: Cultural circuit निजी स्मृतियों और अतीत की सार्वजनिक कहानियों के बीच दोनों दिशाओं में चलने वाली आवाजाही है। Alistair Thomson ने इसका प्रयोग ऑस्ट्रेलिया के Anzac सैनिकों की स्मृतियों पर अपने काम में किया।
+N: 85
+T: भाषा की परिभाषाएँ
+Q: हर कथन भाषा के बारे में एक विचार को linguistics की उपशाखाओं से जोड़ता है। कौन-से मिलान सही हैं?
+A. प्रतीक मुख्य रूप से वाचिक होते हैं, पर दृश्य भी हो सकते हैं: phonetics, phonology, writing systems, orthography, nonverbal communication।
+B. भाषा का प्रयोग संप्रेषण के लिए होता है: sentence processing, pragmatics, discourse analysis, conversation analysis।
+C. प्रतीकों के अर्थ रूढ़ि (convention) से तय होते हैं: universal grammar, innateness, emergentism, neurolinguistics, cross-cultural analysis।
+D. भाषा रूढ़ संकेतों, ध्वनियों, इशारों या चिह्नों के सहारे विचारों या भावों को पहुँचाने का व्यवस्थित साधन है।
+E. भाषा में क्षेत्र-विशेष के लक्षण होते हैं: phonetics, phonology, morphology, syntax, discourse analysis, lexical analysis।
+EXP: रूढ़ि से तय अर्थ semantics का विषय हैं; universal grammar और innateness इस विचार के साथ जाते हैं कि भाषा मनुष्य की एक क्षमता (human faculty) है। क्षेत्रीय लक्षणों के लिए dialectology या sociolinguistics चाहिए, इसलिए E का मिलान भी गलत है।
+N: 86
+T: Gender और queer theory, कालक्रम
+Q: इन कृतियों को कालक्रम में लगाइए।
+[list]
+EXP: Foucault ने 1976 में शुरुआत की, 1990 में Butler की *Gender Trouble* आई, 1992 में Sally Munt का संकलन, 1993 में Butler की *Bodies That Matter* और 1998 में Gregory Woods का इतिहास।
+N: 87
+T: Analytical bibliography
+Q: किस प्रकार की bibliography पुस्तक की अलग-अलग प्रतियों का बारीक विश्लेषण इस जानकारी के सहारे करती है कि पुस्तकें कैसे बनाई जाती थीं?
+EXP: Analytical bibliography पुस्तक को एक भौतिक वस्तु मानकर पता लगाती है कि वह कैसे छपी। Descriptive bibliography उन नतीजों के सहारे पुस्तक का पूरा विवरण दर्ज करती है, जबकि enumerative bibliography केवल पुस्तकों की सूची बनाती है।
+N: 88
+T: Psycholinguistics
+Q: मनुष्य भाषा कैसे सीखते हैं और बोलने तथा समझने में उसका प्रयोग कैसे करते हैं, इसके अध्ययन को क्या कहते हैं?
+EXP: Psycholinguistics, psychology और linguistics को जोड़ती है और भाषा के सीखने, बोलने तथा समझने को देखती है। Sociolinguistics समाज में भाषा को देखती है, और applied linguistics भाषा-शिक्षण जैसे व्यावहारिक उपयोगों को।
+N: 89
+T: George Eliot, Middlemarch
+Q: George Eliot का *Middlemarch* पहली बार कितने खंडों में छपा?
+a) पाँच अलग खंडों में
+b) आठ अलग खंडों में
+c) सात अलग खंडों में
+d) दस अलग खंडों में
+EXP: *Middlemarch* 1871 और 1872 में आठ भागों में आया, जो उपन्यास की आठ books से मेल खाते हैं। यह उस समय के आम तीन खंडों वाले उपन्यास से अलग था।
+N: 90
+T: साहित्यिक शोध के प्रकार
+Q: इनमें से कौन-सा साहित्यिक शोध का प्रकार नहीं है?
+EXP: Experimental research variables को नियंत्रित करके उनके असर को मापता है, जो विज्ञान और मनोविज्ञान के लिए ठीक है। साहित्यिक शोध पाठ को प्रामाणिक रूप में स्थापित करता है, उसे संदर्भ में रखता है और उसकी व्याख्या करता है।
+N: 91
+T: Shakespeare, Measure for Measure
+Q: वक्ता किस आंतरिक द्वंद्व को व्यक्त करता है?
+a) संन्यासी (monk) बनने की इच्छा
+b) किसी राजनीतिक निर्णय पर पछतावा
+c) उसके सद्गुण और उसकी वासना के बीच संघर्ष
+d) सत्ता खोने का डर
+EXP: Angelo खुद से पूछता है कि क्या वह Isabella को "foully for those things / That make her good" चाहता है। वह देखता है कि उसकी प्रसिद्ध कठोरता वासना के आगे झुक रही है।
+N: 92
+T: Shakespeare, Measure for Measure
+Q: वक्ता के अनुसार प्रलोभन किस रूप में अपने को छिपाता है?
+a) धन और सत्ता में
+b) गरीबी और विनम्रता के रूप में
+c) सद्गुण के रूप में
+d) सपनों में
+EXP: "Cunning enemy", यानी शैतान, संत को फँसाने के लिए संत को ही चारा बनाता है। "What is't I dream on?" केवल उसका आश्चर्य दिखाता है; यह नहीं कहता कि प्रलोभन सपनों में आता है।
+N: 93
+T: Shakespeare, Measure for Measure
+Q: "Thieves for their robbery have authority / When judges steal themselves" पंक्तियों का आशय क्या है?
+a) समाज न्यायपूर्ण है।
+b) चोरी हमेशा दंडनीय है।
+c) न्यायाधीशों का भ्रष्टाचार पाखंड है।
+d) न्यायाधीश कानून से ऊपर हैं।
+EXP: यदि न्यायाधीश वही अपराध करता है, तो वह उसे दंड देने का अधिकार खो देता है और चोर को एक बहाना भी दे देता है। Angelo खुद की निंदा कर रहा है, यह दावा नहीं कि वह कानून से ऊपर है।
+N: 94
+T: Shakespeare, Measure for Measure
+Q: अंश के अंत में वक्ता क्या महसूस करता है?
+a) गर्व और आनंद
+b) उदासीनता
+c) उलझन और शर्म
+d) केवल आनंद
+EXP: वह मानता है कि एक सद्गुणी स्त्री "subdues me quite", जबकि पहले वह प्रेम में पड़े पुरुषों पर मुस्कुराता था। इस स्वीकार में आश्चर्य और आत्म-ग्लानि भरी है।
+N: 95
+T: Shakespeare, Measure for Measure
+Q: वक्ता किस तरह के प्रलोभन को सबसे खतरनाक कहता है?
+a) जो सुख का वेश धरकर आता है
+b) जो सपनों में दिखता है
+c) जो सद्गुण से प्रेम करते हुए पाप की ओर धकेलता है
+d) जो शत्रुओं से आता है
+EXP: उत्तर भाषण में लगभग शब्दशः है: "that temptation that doth goad us on / To sin in loving virtue"। यह खतरनाक इसलिए है कि जिस चीज़ की चाह है, वह खुद अच्छी है।
+N: 96
+T: Ruskin, Modern Painters
+Q: "It is not by the mode of representing and saying, but by what is represented and said..." कथन का व्यापक दार्शनिक अर्थ क्या है?
+a) कलात्मक तकनीकों का कोई महत्व नहीं है।
+b) कला के मूल्य की अंतिम कसौटी नैतिक और विषय की गहराई है।
+c) Abstract art, representational art से श्रेष्ठ है।
+d) कृति का मूल्य दर्शक तय करते हैं।
+EXP: Ruskin "क्या कहा गया" को "कैसे कहा गया" से ऊपर रखते हैं, इसलिए महानता विचार की गहराई से तय होती है। विकल्प a हद से आगे चला जाता है: वे तकनीक को ज़रूरी कहते हैं, बस पर्याप्त नहीं।
+N: 97
+T: Ruskin, Modern Painters
+Q: लेखक के मुख्य तर्क के अनुसार चित्रकला में तकनीकी महारत क्या है?
+a) कलात्मक प्रतिभा को परिभाषित करने वाली अकेली चीज़
+b) कला में महानता का धोखा देने वाला भ्रम
+c) ज़रूरी नींव, पर सच्ची कला का सार नहीं
+d) चित्र में विषय-वस्तु से अधिक महत्वपूर्ण
+EXP: कौशल चित्रकार को एक भाषा देता है, जैसे व्याकरण लेखक को देता है। भाषा का होना और उसमें कहने को कुछ महान होना, दोनों एक बात नहीं हैं।
+N: 98
+T: Ruskin, Modern Painters
+Q: अंश चित्रकला और लेखन में महानता की सच्ची कसौटी किसे बताता है?
+a) प्रयोग की गई सामग्री
+b) शैली और शब्दावली
+c) अपनाई गई तकनीकें
+d) व्यक्त की गई विषय-वस्तु
+EXP: अंश का अंतिम वाक्य यह सीधे कहता है: महानता "by what is represented and said" तय होती है। शैली और तकनीक कहने के "mode" में आती हैं।
+N: 99
+T: Ruskin, Modern Painters
+Q: "possesses more power of delighting the sense, while it speaks to the intellect" पद दृश्य कला के बारे में क्या बताता है?
+a) वह मुख्य रूप से ऐंद्रिय है और उसमें गहराई नहीं है।
+b) वह ऐंद्रिय आनंद और बौद्धिक जुड़ाव को अनोखे ढंग से मिलाती है।
+c) वह अमूर्त विचारों को पहुँचा नहीं पाती।
+d) वह तकनीक और दिखावे पर बहुत अधिक निर्भर है।
+EXP: "While" शब्द दोनों प्रभावों को जोड़ता है: चित्र एक ही समय में आँख को सुख देता है और मन से बात करता है। विकल्प a, c और d प्रशंसा को निंदा बना देते हैं।
+N: 100
+T: Ruskin, Modern Painters
+Q: भाषा और अभिव्यक्ति के बारे में कौन-सी अनकही मान्यता इस अंश के तर्क के नीचे है?
+a) प्रभावी होने के लिए कला के सभी रूपों को लिखित भाषा का प्रयोग करना चाहिए।
+b) तकनीकी कौशल के बिना अभिव्यक्ति अधिक मूल्यवान है।
+c) अभिव्यक्ति का माध्यम उस संदेश से गौण है जो पहुँचाया जा रहा है।
+d) व्याकरण और लय का मूल्य उनकी सौंदर्य-शक्ति में है, संप्रेषण-शक्ति में नहीं।
+EXP: चित्रकला को "भाषा" कहना ही यह मान लेना है कि माध्यम विचार को ढोने के लिए है। Ruskin कहीं नहीं कहते कि कौशल बेकार है, इसलिए b गलत है।

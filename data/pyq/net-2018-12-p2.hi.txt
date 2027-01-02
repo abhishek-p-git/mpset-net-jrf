@@ -1,0 +1,679 @@
+N: 1
+T: Renaissance गद्य: लेखक और रचनाएँ
+Q: लेखकों का उनकी रचनाओं से मिलान कीजिए।
+[table]
+EXP: Puttenham ने Elizabethan काव्यशास्त्र की पुस्तक *The Arte of English Poesie* (1589) लिखी, Bayly ने बहुत बिकने वाली Puritan भक्ति-पुस्तिका, Hobbes ने *Leviathan* (1651), और Sprat ने *History of the Royal Society* (1667), जो सादी गद्य शैली की प्रशंसा करती है।
+
+N: 2
+T: Sealy, The Trotter-Nama
+Q: Allan Sealy का *The Trotter-Nama* Anglo-Indian Trotter परिवार का वृत्तांत है, जिसे सातवाँ Trotter सुनाता है। यह कथावाचक (narrator) कौन है?
+a) भारतीय लघुचित्रों (miniatures) की नकल बनाने वाला जालसाज़
+b) भारतीय सेना का एक लेखाकार
+c) भारत के दूर-दराज़ इलाके का एक नीम-हकीम
+d) दुर्लभ पांडुलिपियों का संग्राहक
+EXP: सातवाँ Trotter, Eugene, भारतीय लघुचित्रों की जाली नकलें बनाता है। यानी परिवार का इतिहास एक पेशेवर जालसाज़ से सुनने को मिलता है। इसी कारण 1988 का यह उपन्यास इस बात पर एक चुटीली टिप्पणी बन जाता है कि वृत्तांत कितने अविश्वसनीय हो सकते हैं।
+
+N: 3
+T: Swift (Graham), Waterland
+Q: किस postmodern उपन्यास में इतिहास-लेखन के सत्य के दावों को कमज़ोर किया गया है, जहाँ narrator कहता है कि "Reality is that nothing happens" और इतिहास को ऐसी मनगढ़ंत बात और ध्यान भटकाने वाली चीज़ बताता है जो वास्तविकता को छिपाती है?
+EXP: यह कथन Tom Crick का है, जो इतिहास का अध्यापक और *Waterland* (1983) का narrator है। वह अपनी कक्षा को पाठ्यक्रम के बदले कहानियाँ सुनाता है। चारों उपन्यास इतिहास पर सवाल उठाते हैं, पर केवल इसी में एक अध्यापक यह समझाता है कि इतिहास क्या है।
+
+N: 4
+T: Old English, बहुवचन के रूप
+Q: *oxen*, *children* और *brethren* जैसे शब्दों में *-en* वाला बहुवचन किस स्रोत से बचा हुआ है?
+a) बहुवचन के उच्चारण की Middle English की एक अजीब आदत
+b) बहुवचन संज्ञा बनाने का Anglo-Norman तरीका
+c) अंग्रेज़ी parishes में गाए जाने वाले Middle English भजन और मंत्र
+d) बहुवचन संज्ञा बनाने की Old English की रीति
+EXP: Old English की weak संज्ञाओं का बहुवचन *-an* से बनता था, जैसे *oxa*, *oxan*, और यही आगे चलकर *-en* हुआ। *Children* और *brethren* ने यह प्रत्यय बाद में सादृश्य (analogy) से लिया, जबकि अधिकतर संज्ञाएँ *-s* की ओर चली गईं।
+
+N: 5
+T: Pater, Style
+Q: Walter Pater ने किस प्रकार के लेखन को "the special and opportune art of the modern world" कहा?
+a) lyric
+b) हास्य नाटक (comic drama)
+c) nonfiction गद्य
+d) उपन्यास
+EXP: अपने निबंध "Style" (1888) में Pater यह बात "imaginative prose" के बारे में कहते हैं। उनके विचार से आधुनिक जीवन की विविधता और जटिलता के लिए गद्य पद्य से ज़्यादा उपयुक्त है। उनके शब्दों में कलात्मक nonfiction और उपन्यास दोनों आ जाते हैं, इसलिए स्रोत c को सही मानता है और d को भी स्वीकार करता है।
+
+N: 6
+T: Congreve, The Way of the World
+Q: *The Way of the World* के बारे में इनमें से कौन-सा कथन सही है?
+a) शुरू में यह मंच पर असफल रहा।
+b) Millamant और Mirabell को Millamant की मौसी/बुआ (aunt) की सहमति नहीं मिल पाती।
+c) यह 1702 में खेला और प्रकाशित किया गया।
+d) एक नायिका अपने से बड़ी उम्र के पुरुष से प्रेम का दिखावा करती है।
+EXP: 1700 में Congreve की इस comedy का ठंडा स्वागत हुआ और इसके बाद उन्होंने अपनी ओर से कोई और comedy नहीं लिखी। Lady Wishfort अंत में सहमति दे ही देती हैं। और प्रेम का दिखावा Mirabell ने Lady Wishfort से किया था, ताकि Millamant के प्रति अपना प्रेम छिपा सके।
+
+N: 7
+T: Godwin, Caleb Williams
+Q: किस रचना का वैकल्पिक शीर्षक *Things as They Are* था?
+EXP: Godwin का 1794 का उपन्यास *Things as They Are; or, The Adventures of Caleb Williams* नाम से आया। यह शीर्षक वर्ग-सत्ता और अन्यायपूर्ण क़ानून पर उपन्यास के प्रहार की ओर इशारा करता है। याद रखने लायक दूसरे उपशीर्षक: "The Modern Prometheus" (*Frankenstein*) और "'Tis Sixty Years Since" (*Waverley*)।
+
+N: 8
+T: Marlowe, Doctor Faustus
+Q: Marlowe के *Doctor Faustus* में Valdes जादू से आत्माएँ बुलाने (conjuring) के लिए Faustus को कौन-सी पुस्तकें सुझाता है?
+(i) Bacon और Albanus की रचनाएँ
+(ii) Hebrew Psalter और New Testament
+(iii) Ovid और Homer की रचनाएँ
+(iv) Baxter और Horst की रचनाएँ
+EXP: Valdes Faustus से कहता है कि वह "wise Bacon's and Albanus' works, The Hebrew Psalter, and New Testament" लेकर किसी सुनसान उपवन में जाए। जादू के अनुष्ठानों में पवित्र पुस्तकें इसलिए काम में ली जाती थीं कि उनमें आए पवित्र नामों को आत्माओं पर असर रखने वाला माना जाता था।
+
+N: 9
+T: Hughes (Langston), Harlem
+Q: Lorraine Hansberry के नाटक *A Raisin in the Sun* का epigraph किस कविता से लिया गया है?
+EXP: नाटक का शीर्षक Langston Hughes की "Harlem" से आया है, जो पूछती है कि क्या टाला हुआ सपना धूप में रखी किशमिश की तरह सूख जाता है। बाकी शीर्षक भी Hughes के ही हैं, और *The Big Sea* उनकी आत्मकथा है, कविता नहीं।
+
+N: 10
+T: Wycliffe और Lollards
+Q: चौदहवीं सदी के एक आंदोलन का संबंध जनभाषा में उपदेश, New Testament के अंग्रेज़ी अनुवाद और पादरियों के अधिकार को चुनौती देने से था। उसके अनुयायी क्या कहलाते थे?
+EXP: Lollards John Wycliffe के अनुयायी थे, जिनकी मंडली ने 1380 के दशक में पहली पूरी अंग्रेज़ी Bible तैयार की। Levellers 1640 के दशक के हैं, Deists सत्रहवीं और अठारहवीं सदी के, और "agnostic" शब्द Victorian काल में T. H. Huxley ने गढ़ा।
+
+N: 11
+T: Iser, implied reader
+Q: "implied reader" क्या है?
+a) ऐसा पाठक जिसमें वे सारी पूर्व-प्रवृत्तियाँ हों जो किसी साहित्यिक रचना को अपना प्रभाव डालने के लिए चाहिए
+b) वह आदर्श पाठक-वर्ग जो लेखक के मन में था
+c) एक आदर्श पाठक, जिसके पास वास्तविक पाठकों की पीढ़ियाँ समय के साथ पहुँचती जाती हैं
+d) एक आदर्श "औसत" पाठक, जो बिना किसी पूर्वधारणा के रचना के पास आता है
+EXP: Wolfgang Iser के अनुसार implied reader पाठ के भीतर ही बनी एक भूमिका है, यानी उन पूर्व-प्रवृत्तियों का समूह जो रचना को असर करने के लिए चाहिए। यह न कोई वास्तविक व्यक्ति है, न लेखक का सोचा हुआ पाठक-वर्ग, इसलिए विकल्प b ग़लत है।
+
+N: 12
+T: Larkin, A Study of Reading Habits
+Q: कौन-सा कवि अपनी एक कविता का अंत इस दावे से करता है कि "Books are a load of crap"?
+EXP: यह *The Whitsun Weddings* (1964) में संकलित Larkin की "A Study of Reading Habits" की अंतिम पंक्ति है। यह आवाज़ पलायनवादी कथा-साहित्य के एक निराश पाठक की है, स्वयं पुस्तकालयाध्यक्ष कवि Larkin की नहीं।
+
+N: 13
+T: Clare, peasant poet
+Q: इनमें से किन लेखकों को "peasant poet" (किसान कवि) की छवि का उदाहरण माना गया?
+[list]
+EXP: Clare को "Northamptonshire Peasant Poet" कहकर प्रचारित किया गया और Burns को "Heaven-taught ploughman" कहकर सराहा गया। Keats लंदन के थे और उन्होंने चिकित्सा की शिक्षा पाई थी। Cobbett *Rural Rides* जैसे गद्य के लिए जाने जाते हैं।
+
+N: 14
+T: Prince (Mary), slave narrative
+Q: इंग्लैंड में 1831 में किसी अश्वेत ग़ुलाम स्त्री के जीवन का पहला वृत्तांत छपा, जिसने ब्रिटेन के दास-प्रथा विरोधी आंदोलन पर असर डाला। उसकी लेखिका और शीर्षक बताइए।
+EXP: *The History of Mary Prince* (1831) Bermuda में ग़ुलामी में जन्मी एक स्त्री ने बोलकर लिखवाई और यह Anti-Slavery Society से जुड़े लोगों के ज़रिए प्रकाशित हुई। Jacobs की ज़्यादा प्रसिद्ध पुस्तक अमेरिकी है और 1861 में आई।
+
+N: 15
+T: Chaucer, iambic pentameter
+Q: रिक्त स्थान भरिए: ______ पाँच foot की एक लचीली पंक्ति है, जिसे Chaucer चौदहवीं सदी में अंग्रेज़ी में लाए और जो बाद में अंग्रेज़ी कविता की सबसे आम पंक्ति बन गई।
+EXP: "Penta" का अर्थ है पाँच, इसलिए पाँच foot की पंक्ति pentameter है। "Iambic" और "trochaic" foot का प्रकार बताते हैं, foot की संख्या नहीं, और hexameter में छह foot होते हैं।
+
+N: 16
+T: Spender, The Pylons
+Q: Auden की पीढ़ी के किस कवि ने, जो थोड़े समय Communist Party का सदस्य भी रहा, "The Pylons" लिखी, यानी वह कविता जिससे "Pylon Poets" को नाम मिला?
+EXP: Spender की "The Pylons" (1933) से 1930 के दशक के उन कवियों को यह उपनाम मिला जो उद्योग और तकनीक के बिंब काम में लेते थे। Day Lewis भी कुछ समय Party के सदस्य रहे, पर यह कविता Spender की है।
+
+N: 17
+T: Milton, Lycidas
+Q: Milton की "Lycidas" में आई Amaryllis और Neaera कौन हैं?
+a) Amaryllis Shakespeare की romantic comedies की एक चरवाहिन है, और Neaera *Love's Labour's Lost* की एक गौण पात्र है।
+b) दोनों कभी मृत चरवाहे Lycidas की प्रेमिकाएँ थीं।
+c) वे यूनानी pastoral कविता में प्रेम और युद्ध की देवियाँ थीं।
+d) Amaryllis प्राचीन pastoral कविता, ख़ासकर Virgil की *Eclogues*, की एक चरवाहिन है, और Neaera एक nymph है जो *Eclogues* में भी आती है।
+EXP: दोनों नाम classical pastoral के परंपरागत, बार-बार आने वाले नाम हैं। Milton इन्हें उन आसान सुखों ("To sport with Amaryllis in the shade") के लिए रखते हैं जिन्हें कवि कठिन अध्ययन और अनिश्चित यश के लिए छोड़ देता है।
+
+N: 18
+T: Burney, Evelina
+Q: 1778 में *Evelina* किस रूप में प्रकाशित हुई?
+a) लेखिका की मृत्यु के बाद (posthumously)
+b) छद्मनाम (pseudonym) से
+c) Fanny Burney नाम से
+d) बिना नाम के (anonymously)
+EXP: Burney ने *Evelina* बिना किसी नाम के छपवाई और शुरू में यह बात अपने पिता से भी छिपाकर रखी। Anonymous का मतलब है कि कोई नाम नहीं दिया गया, जबकि pseudonym एक झूठा नाम होता है।
+
+N: 19
+T: Scottish Chaucerians
+Q: इनमें से किन कवियों को "Scottish Chaucerians" कहा जाता है?
+[list]
+EXP: Henryson (*The Testament of Cresseid*) और Dunbar (*The Thrissil and the Rois*) प्रमुख Scottish Chaucerians हैं, इनके साथ James I और Gavin Douglas भी आते हैं। Hoccleve और Lydgate Chaucer के अंग्रेज़ अनुयायी हैं।
+
+N: 20
+T: Kafka, The Castle
+Q: Kafka के *The Castle* में K. जिस castle तक पहुँचने की असफल कोशिश करता है, वह किस Count का है?
+EXP: यह castle Count Westwest का है। यह नाम शुरू में आता है और फिर लगभग भुला दिया जाता है। "west" के दोहराव को अक्सर सूर्यास्त और पतन का संकेत माना जाता है।
+
+N: 21
+T: Coleridge, Dejection: An Ode
+Q: Coleridge की "Dejection: An Ode" का epigraph किस ballad से लिया गया है?
+EXP: epigraph वह stanza है जो "Late, late yestreen I saw the new Moon" से शुरू होता है और जिसमें चाँद का आकार तूफ़ान की चेतावनी देता है। "Goodly Fere" और "Gibbet" वाले ballad Ezra Pound के हैं, और आख़िरी शीर्षक Keats का है।
+
+N: 22
+T: Fireside poets
+Q: किस समूह में अमेरिका के Fireside poets के नाम हैं?
+EXP: Fireside (या Schoolroom) poets उन्नीसवीं सदी के New England के लोकप्रिय कवि थे, जिनकी नियमित छंद वाली कविता घर में ज़ोर से पढ़ी जाती थी: Bryant, Longfellow, Holmes, Whittier और James Russell Lowell। Amy Lowell एक Imagist हैं, उन्हें J. R. Lowell न समझें।
+
+N: 23
+T: Nashe, The Unfortunate Traveller
+Q: Thomas Nashe के *The Unfortunate Traveller* का narrator कौन है?
+a) Philip Foxe, एक अंग्रेज़ राहज़न (highwayman)
+b) Ben Lyte, एक अशिष्ट Papist
+c) Jack Wilton, एक अंग्रेज़ page (दरबारी सेवक)
+d) Peter Marston, एक कट्टर Calvinist
+EXP: पूरा शीर्षक है *The Unfortunate Traveller; or, The Life of Jack Wilton* (1594)। Jack, Henry VIII के समय का एक page है। उसकी चालाकियों और यूरोप की यात्राओं के कारण यह पुस्तक अंग्रेज़ी की एक आरंभिक picaresque कथा मानी जाती है।
+
+N: 24
+T: Wilde, The Importance of Being Earnest
+Q: यह सलाह Oscar Wilde के किस नाटक की है: "The chapter on the Fall of the Rupee you may omit. It is somewhat too sensational"?
+EXP: Act II में Miss Prism, Cecily को राजनीतिक अर्थशास्त्र पढ़ने के लिए छोड़कर जाते हुए यह कहती है। मज़ाक यह है कि मुद्रा का एक नीरस सवाल किसी कम उम्र की लड़की के लिए अनुचित चीज़ बना दिया जाता है।
+
+N: 25
+T: New Historicism
+Q: इनमें से किसका प्रयोग New Historicist आलोचना के किसी रूप को बताने के लिए नहीं होगा?
+a) Cultural materialism
+b) सामाजिक निर्मितियों का archaeology
+c) पितृसत्तात्मक discourse की genealogy
+d) लेखक के आशय की post-structural पुनर्प्राप्ति
+EXP: New Historicism ने archaeology और genealogy Foucault से ली हैं, और cultural materialism उसका ब्रिटिश सगोत्र है। लेखक का आशय खोज निकालना उसका उद्देश्य नहीं है, और "post-structural recovery of authorial intent" तो अपने आप में विरोधाभासी है।
+
+N: 26
+T: Lorca, Lament for Ignacio Sánchez Mejías
+Q: Federico García Lorca की elegy "Lament for Ignacio Sánchez Mejías" में जिस व्यक्ति का शोक मनाया गया है, वह कौन था?
+a) एक लोकप्रिय matador और लेखक
+b) एक जासूस जिसने Spanish Civil War में क्रांतिकारियों की मदद की
+c) एक लोकप्रिय पादरी और कवि
+d) Che Guevara से जुड़ा एक क्रांतिकारी
+EXP: Sánchez Mejías प्रसिद्ध bullfighter, नाटककार और Lorca की मित्र-मंडली के सदस्य थे। अगस्त 1934 में साँड़ के सींग से घायल होकर उनकी मृत्यु हुई। यह तारीख Civil War वाले विकल्प को ख़ारिज कर देती है, क्योंकि वह युद्ध 1936 में शुरू हुआ।
+
+N: 27
+T: Slave narratives, amanuensis
+Q: जो लोग आरंभिक African-American वृत्तांतों को उनके लेखकों के बोलने पर लिखते थे, उन्हें क्या कहा जाता है?
+a) Translators (अनुवादक)
+b) Slave-drivers (ग़ुलामों से काम लेने वाले)
+c) Abolitionists (दास-प्रथा के विरोधी)
+d) Amanuenses (बोला हुआ लिखने वाले)
+EXP: Amanuensis वह व्यक्ति है जो किसी के बोलने पर लिखता है। ऐसे कई लिखने वाले abolitionist भी थे, पर वह शब्द उनकी राजनीति बताता है, उनका काम नहीं।
+
+N: 28
+T: Chaucer, The Canterbury Tales
+Q: कौन-सा कथन *The Canterbury Tales* की ऐसी विशेषता बताता है जिस पर "कम ध्यान गया और जिसे कम स्वीकार किया गया"?
+a) यह मानती है कि कविता को ज्ञान से अलग नहीं किया जा सकता, क्योंकि कविता स्वयं ज्ञान का एक विषय है।
+b) यह Chaucer के सबसे अच्छे वर्णन के रूप में *auctor* शब्द को सामने लाती है, यानी वह जो आरंभ करता है या वृद्धि देता है।
+c) यह घरेलू को दिव्य से जोड़ती है, baker की रोटी को जीवन की रोटी (bread of life) से।
+d) यह इंग्लैंड के विभाजनों को उघाड़ने के बदले उसकी विविधता का उत्सव मनाती है।
+EXP: स्रोत इस प्रश्न का कोई उत्तर नहीं देता और इस पर अंक भी नहीं गिनता, क्योंकि ये चारों आलोचनात्मक मत Chaucer पर किसी प्रकाशित अध्ययन में नहीं मिले। दोहराव के लिए याद रखें कि *Tales* की प्रशंसा आम तौर पर उसके सामाजिक प्रकारों, genres और आवाज़ों की विविधता के लिए होती है।
+
+N: 29
+T: Butler English
+Q: Butler English का सबसे सही वर्णन कौन-सा है?
+a) "Kitchen English" नाम का एक pidgin, जिसे यूरोप में दक्षिण एशियाई लोग बोलते हैं
+b) औपनिवेशिक काल में Madras Presidency में पैदा हुआ एक न्यूनतम (minimal) pidgin
+c) Anglo-Indians के वंशजों की बोली (dialect)
+d) Commonwealth देशों में घरेलू नौकरों की कोई भी व्याकरण-विरुद्ध भाषा
+EXP: Butler English, Madras Presidency में अंग्रेज़ मालिकों और उनके नौकरों के बीच विकसित हुई। यह काम-धंधे से जुड़ा एक घटा हुआ pidgin है जिसमें क्रिया के प्रत्यय बहुत कम हैं, किसी समुदाय की पूरी बोली नहीं।
+
+N: 30
+T: Kazantzakis, Buddha
+Q: Nikos Kazantzakis 1941 में *Yangtze* नाम से जो रचना लिख रहे थे, उसे आज हम किस शीर्षक से जानते हैं?
+EXP: *Yangtze* नाम की यह योजना आगे चलकर उनका लंबा नाटक *Buddha* बनी, जो चीन में बाढ़ से उफनती नदी के किनारे घटता है। *Zorba the Greek* उसी दशक का एक अलग उपन्यास है और यहाँ भ्रम में डालने वाला ग़लत विकल्प है।
+
+N: 31
+T: Kipling, The White Man's Burden
+Q: गोरे लोगों के "सभ्य बनाने के मिशन" पर एक अंश में आया वाक्यांश "silent, sullen peoples" किस रचना की ओर संकेत करता है?
+EXP: Kipling की 1899 की कविता अमेरिका से Philippines में साम्राज्य का काम सँभालने का आग्रह करती है और कहती है कि "the silent, sullen peoples" उपनिवेशकों और उनके देवताओं को तौलेंगे। बाकी तीन शीर्षक भारत में अंग्रेज़ों के जीवन पर लिखा गद्य हैं।
+
+N: 32
+T: Dickens, The Old Curiosity Shop
+Q: Dickens का कौन-सा पात्र काली आँखों वाला बौना है, जिसके गिने-चुने बदरंग नुकीले दाँत उसे "the aspect of a panting dog" (हाँफते कुत्ते जैसा रूप) देते हैं?
+EXP: Quilp एक विकृत (grotesque) बौना और सूदखोर है, जो Little Nell और उसके नाना को सताता है। Krook पुराने कपड़ों और बोतलों का कबाड़ी है, जिसकी मृत्यु spontaneous combustion (अपने आप जल उठने) से होती है।
+
+N: 33
+T: Kureishi, Loose Tongues
+Q: "Loose Tongues" में Hanif Kureishi कहते हैं कि हम अपने शब्दों के अंतिम असर का हिसाब नहीं लगा सकते, जबकि मौन का अनुमान लगाया जा सकता है। कौन-से कथन उनके मत से मेल खाते हैं?
+(i) बोलने या लिखने में हमेशा कुछ जोखिम रहता है।
+(ii) ग़लत समझे जाने का जोखिम उठाने से शब्दों से बचना बेहतर है।
+(iii) शब्दों का अनुमान लगाया जा सकता है और उन्हें हमेशा ग़लत पढ़ा जा सकता है।
+(iv) शब्दों का अनुमान न लगा पाना ही उनकी ताक़त है।
+EXP: अगर शब्दों का असर पहले से नहीं जाना जा सकता, तो बोलना एक जोखिम है (i), और यही खुलापन उसकी शक्ति भी है (iv)। कथन (iii) अपने पहले हिस्से में ही ग़लत हो जाता है, क्योंकि Kureishi मौन को अनुमान-योग्य बताते हैं, शब्दों को नहीं।
+
+N: 34
+T: Wesker, trilogy
+Q: Arnold Wesker के कौन-से दो नाटक इस दृश्य से शुरू होते हैं कि कोई पात्र रसोई के sink पर बर्तन धो रहा है?
+[list]
+EXP: *Chicken Soup with Barley* की शुरुआत में Sarah Kahn बर्तन धो रही है और *Roots* की शुरुआत में Jenny Beales अपने sink पर है। यह शब्दशः "kitchen sink" drama है। *The Kitchen* एक व्यस्त रेस्तराँ में घटता है, इसलिए उसका शीर्षक एक जाल है।
+
+N: 35
+T: Barthes, The Death of the Author
+Q: कौन-सा निबंध यह तर्क देता है कि पाठ (text) बहुत-से लेखनों का बहुआयामी स्थान है और किसी "Author-God" का एकमात्र संदेश नहीं देता?
+EXP: Barthes कहते हैं कि पाठ उद्धरणों का ताना-बाना है, और एक अंतिम अर्थ तय करने से इनकार करना पाठक को मुक्त करता है। Foucault का निबंध एक तरह से इसका जवाब है और वह "author function" का अध्ययन करता है।
+
+N: 36
+T: Shakespeare, Macbeth
+Q: रिक्त स्थानों को क्रम से भरने वाले शब्द चुनिए:
+Tomorrow, and tomorrow, and tomorrow,
+______ in this petty pace from day to day,
+To the last ______ of recorded time;
+...
+Life's but a walking shadow, a poor player
+That ______ and frets his hour upon the stage,
+And then is ______ no more.
+EXP: Act V, Scene v में Lady Macbeth की मृत्यु की ख़बर सुनकर Macbeth ये पंक्तियाँ बोलता है। "Syllable" और "heard" इस भाषण में चल रहे शब्द और ध्वनि के बिंबों से मेल खाते हैं, जिनका अंत "a tale told by an idiot" पर होता है।
+
+N: 37
+T: Gender studies, अभिकथन और कारण
+Q: अभिकथन और कारण को पढ़िए।
+अभिकथन (A): Gender studies को इस बात की कोई तुरंत ज़रूरत नहीं दिखती कि छात्रों को उस racism, ethnocentrism, cultural relativism और अज्ञान से बचाया जाए जो "culture" को ही व्याख्या मान लेने से पैदा होते हैं।
+कारण (R): स्त्रियों के अधिकार, gender की भूमिकाएँ, sexuality और पारिवारिक कर्तव्य पश्चिम और इस्लाम के बीच कथित टकराव के केंद्र में हैं।
+a) R तर्क की दृष्टि से A से नहीं निकलता।
+b) R में A की बात केवल आंशिक रूप से आती है।
+c) R ही A है और A ही R है।
+d) A और R का आपस में सबसे अधिक तार्किक संबंध है।
+EXP: अगर "clash of civilisations" की बहस के केंद्र में gender है, तो यह gender studies के लिए इस ज़रूरत को तुरंत महसूस करने का कारण है, उसे अनदेखा करने का नहीं। इसलिए R, A के नकारात्मक दावे को सहारा नहीं दे सकता। स्रोत का पृष्ठ इस प्रश्न के अपने उत्तर को अनिश्चित बताता है।
+
+N: 38
+T: More (Thomas), Utopia
+Q: Thomas More की *Utopia* की Book II के अनुसार विवाह के लिए साथी चुनने में ग़लतियाँ इतनी कम क्यों होती हैं?
+a) विवाह से पहले लंबा प्रेम-परिचय (courtship) चलता है।
+b) विवाह से पहले कुल-देवताओं का आह्वान किया जाता है।
+c) बुज़ुर्गों की सहमति से एक सामुदायिक सभा विवाह की योजना की घोषणा करती है।
+d) हामी भरने से पहले होने वाले पति-पत्नी एक-दूसरे को निर्वस्त्र देखते हैं।
+EXP: Utopia के लोगों को यह बेतुका लगता है कि घोड़ा ख़रीदने से पहले तो उसे ध्यान से जाँचा जाए, पर विवाह केवल चेहरा देखकर कर लिया जाए। इसलिए कोई सम्मानित बुज़ुर्ग दोनों को एक-दूसरे के सामने निर्वस्त्र दिखाता है।
+
+N: 39
+T: Calvino, The Castle of Crossed Destinies
+Q: Italo Calvino की कौन-सी रचना tarot cards के सहारे Oedipus, Faust, Hamlet, Macbeth और King Lear की कहानियाँ फिर से कहती है?
+EXP: जिन यात्रियों की बोलने की शक्ति चली गई है, वे tarot cards बिछाकर अपनी कहानियाँ कहते हैं, इसलिए वही चित्र कई कहानियाँ देते हैं। *Invisible Cities* भी एक तय pattern पर बनी पुस्तक है, पर उसमें Marco Polo, Kublai Khan को शहरों का वर्णन सुनाता है।
+
+N: 40
+T: Johnson, The Vanity of Human Wishes
+Q: Samuel Johnson की *London* और *The Vanity of Human Wishes* किस कवि की imitations हैं?
+EXP: *London* (1738) Juvenal की Third Satire का और *The Vanity of Human Wishes* (1749) उसकी Tenth Satire का अनुकरण है। Pope की ज़्यादा नरम *Imitations* का आदर्श Horace है। इसलिए याद रखें: Pope के साथ Horace और Johnson के साथ Juvenal।
+
+N: 41
+T: Victorian युग, सामाजिक क़ानून
+Q: इनमें से कौन-सा क़ानून Victorian युग में पारित नहीं हुआ?
+EXP: ब्रिटिश स्त्रियों को संसदीय मताधिकार 1918 में ही मिला, और पुरुषों के बराबर शर्तों पर 1928 में। Custody of Infants Act (1839), Married Women's Property Acts (1870, 1882) और कई Factory Acts, ये सभी Victoria के शासनकाल (1837-1901) में आते हैं।
+
+N: 42
+T: Johnson, Life of Cowley
+Q: "Life of Cowley" में metaphysical कवियों वाले अंश में Johnson बताते हैं कि metaphor की शक्ति कैसे खो जाती है। वे असल में किस बात में दोष निकालते हैं?
+a) मन की यह प्रवृत्ति कि वह गौण अर्थ के बदले मूल अर्थ की ओर मुड़ जाता है
+b) metaphor की शक्ति, जो वर्णन को कुंद कर देती है
+c) सामान्य के ऊपर विशेष (particular) पर metaphysical कवियों का ज़ोर
+d) कवियों की इधर-उधर भटक जाने की प्रवृत्ति
+EXP: Johnson कहते हैं कि ये कवि किसी विचार का उसके छोटे से छोटे ब्योरे तक पीछा करते हैं और इस तरह "the grandeur of generality" खो देते हैं। मन का मूल अर्थ की ओर लौटना (विकल्प a) इस दोष का परिणाम है, स्वयं दोष नहीं।
+
+N: 43
+T: Keats, odes
+Q: odes का उनकी आरंभिक पंक्तियों से मिलान कीजिए।
+[table]
+EXP: जिस देवी को संबोधित किया गया है वह Psyche है, "unravish'd bride" urn है, दुखता हुआ हृदय nightingale को सुन रहा है, और Lethe से बचने की चेतावनी से melancholy वाली ode शुरू होती है। चारों odes 1819 के वसंत की हैं।
+
+N: 44
+T: Plato, Republic
+Q: Plato ने अपने आदर्श राज्य से कवि को क्यों निकाल दिया?
+a) कवि इंद्रियों से दिखने वाले रूपों का चित्रण करता है और उनके पीछे की transcendent वास्तविकता को चूक जाता है।
+b) कविता का सरोकार रूप (form) से है और वह विषय-वस्तु (content) की उपेक्षा करती है।
+c) कविता रूप को विषय-वस्तु से कृत्रिम ढंग से अलग कर देती है।
+d) कला वास्तविकता की पूरी नकल नहीं कर सकती, और उसका सही उद्देश्य वास्तविकता को बदलना है।
+EXP: *Republic* X में कवि उन चीज़ों की नकल करता है जो ख़ुद Forms की नकलें हैं, इसलिए उसकी रचना सत्य से तीसरे स्थान की दूरी पर है। Plato एक नैतिक आरोप भी जोड़ते हैं: कविता उन भावनाओं को पोसती है जिन पर विवेक का शासन होना चाहिए।
+
+N: 45
+T: Abrams, mimetic theory
+Q: "Beauty is truth, truth beauty" की कौन-सी व्याख्या कला के mimetic दृष्टिकोण को सबसे अच्छी तरह दिखाती है?
+a) यह पंक्ति ironic है, क्योंकि कला अपनी एक अलग aesthetic वास्तविकता रचती है।
+b) कोई रचना उतनी ही सुंदर है जितना वह अपने विषय को सही-सही, सच्चे पात्रों और सजीव वर्णन के साथ दिखाती है।
+c) लेखक अव्यवस्थित अनुभव पर जो व्यवस्था लादता है, वही एकमात्र सत्य है।
+d) कलाकार को विषय के रूप में वास्तविकता के केवल सुंदर या sublime हिस्से चुनने चाहिए।
+EXP: Mimetic सिद्धांत रचना को इस आधार पर परखते हैं कि वह दुनिया को कितनी सच्चाई से दिखाती है। यही M. H. Abrams की *The Mirror and the Lamp* का "mirror" है। विकल्प a एक objective दृष्टिकोण है और विकल्प c एक expressive दृष्टिकोण।
+
+N: 46
+T: Dickinson, After great pain
+Q: Emily Dickinson की कविता में "After great pain" क्या आता है?
+EXP: कविता "After great pain, a formal feeling comes" से शुरू होती है और किसी गहरे आघात के बाद की सुन्नता का वर्णन करती है। "The letting go" एक जाल है, क्योंकि यह कविता का अंतिम वाक्यांश है, यानी ठंड से जमते हुए व्यक्ति की आख़िरी अवस्था।
+
+N: 47
+T: Figures of speech, metonymy
+Q: किताबों की दुकान के बारे में एक अंश में "a few Chaucers, a few Shakespeares" आता है। कवियों के नामों के इस बहुवचन प्रयोग में ख़ास बात क्या है?
+a) यह एक synecdochic प्रयोग है जिसमें नाम कवियों की रचनाओं के लिए आए हैं।
+b) यह आम तौर पर कवियों की जीवनियों के लिए आता है।
+c) यह एक असामान्य, अटपटा metaphor है जो अब प्रयोग में नहीं है।
+d) यह एक ही लेखक की कई पुस्तकों की बात करने का मानक तरीका है।
+EXP: लेखक का नाम उसकी पुस्तकों की प्रतियों के लिए आया है, इसलिए विकल्प a अलंकार का नाम बताता है और विकल्प d सामान्य प्रयोग का वर्णन करता है। स्रोत a को सही मानता है और d को भी स्वीकार करता है। जाँच: मानक पुस्तकें "author for work" को metonymy का उदाहरण मानती हैं, synecdoche का नहीं।
+
+N: 48
+T: Plath, Lady Lazarus
+Q: Sylvia Plath की "Lady Lazarus" के अंत में बोलने वाली लाल बालों के साथ "out of the ash" उठती है। यह बिंब किसकी याद दिलाता है?
+a) परी-कथा में जंगल की किसी लड़की की
+b) ईसा मसीह के पुनरुत्थान (resurrection) की
+c) phoenix के मिथक की
+d) Lady of the Lake की दंतकथा की
+EXP: Phoenix जलकर अपनी ही राख से फिर जन्म लेता है, और लाल बाल उसके अग्नि जैसे पंखों का संकेत देते हैं। शीर्षक Lazarus की याद दिलाता है, जिसे ईसा ने जीवित किया था, पर राख और आग उस पक्षी की ओर इशारा करते हैं।
+
+N: 49
+T: Arnold, The Function of Criticism
+Q: "The Function of Criticism at the Present Time" (1864) में Matthew Arnold ने creative power और critical power के बारे में क्या कहा?
+a) Creative power का दर्जा critical power से ऊँचा है।
+b) Critical power का दर्जा creative power से ऊँचा है।
+c) दोनों की तुलना नहीं की जा सकती।
+d) दोनों का दर्जा बराबर है।
+EXP: Arnold मानते हैं कि critical power का दर्जा creative power से नीचे है। उनका कहना यह है कि आलोचना फिर भी महत्त्वपूर्ण है, क्योंकि वही ताज़े विचारों की वह धारा देती है जिसकी ज़रूरत महान सृजनशील युगों को होती है।
+
+N: 50
+T: Gothic novel
+Q: इनमें से कौन-सा उपन्यास Gothic genre का बिल्कुल ऋणी नहीं है?
+EXP: *Roderick Random* (1748) एक picaresque उपन्यास है, जो Walpole के *The Castle of Otranto* (1764) से Gothic की शुरुआत होने से पहले लिखा गया। बाकी तीन 1780 और 1790 के दशकों की जानी-मानी Gothic रचनाएँ हैं।
+
+N: 51
+T: Horace, Ars Poetica
+Q: किस प्राचीन लेखक ने कहा कि कविता को शिक्षा भी देनी चाहिए और आनंद भी?
+EXP: यह सूत्र Horace की *Ars Poetica* से है, जो उस कवि की प्रशंसा करती है जो उपयोगी को मधुर के साथ मिलाता है (*utile dulci*)। Aristotle का नाम mimesis और catharsis से जुड़ा है, और Longinus का sublime से।
+
+N: 52
+T: Shakespeare, Henry IV, Part 1
+Q: Shakespeare का कौन-सा पात्र पूछता है "What is honour? A word" और इस नतीजे पर पहुँचता है कि "Honour is a mere scutcheon"?
+EXP: Shrewsbury की लड़ाई से पहले (V.i) यह Falstaff का "catechism" है, जो honour को खोखली हवा बनाकर रख देता है। Hotspur उलटे विचार का प्रतिनिधि है, क्योंकि वह honour के लिए सब कुछ दाँव पर लगा देगा।
+
+N: 53
+T: Lexical semantics, मुख्य शब्द
+Q: अवधारणाओं का उनकी परिभाषाओं से मिलान कीजिए।
+| A. Collocation | i. एक से अनेक का अर्थ-संबंध |
+| B. Corpus | ii. शब्दों के विश्लेषण में काम आने वाली एक grid |
+| C. Hyponymy | iii. किसी व्याकरणिक pattern में दो शब्दों (lexical items) का मेल |
+| D. Matrix | iv. पाठों (texts) का एक बड़ा संग्रह |
+EXP: Collocation का मतलब है शब्दों की साथ-साथ आने की आदत ("heavy rain"), corpus पाठों का संग्रह है, और hyponymy एक सामान्य शब्द को कई विशिष्ट शब्दों से जोड़ती है (flower: rose, lily)। Matrix वह grid है जिसमें शब्दों को उनकी विशेषताओं के सामने रखा जाता है।
+
+N: 54
+T: Yeats, Sailing to Byzantium
+Q: Yeats एक बूढ़े आदमी के बारे में लिखते हैं:
+A tattered coat upon a stick, unless
+Soul clap its hands and sing, and louder sing
+For every tatter in its mortal dress
+रिक्त स्थान भरिए: यहाँ बूढ़ा आदमी ______ है और फटा कोट, यानी "mortal dress", ______ है।
+EXP: I. A. Richards की शब्दावली में tenor वह विषय है जिसकी बात हो रही है (बूढ़ा आदमी) और vehicle वह बिंब है जो उसे वहन करता है (लाठी पर टँगा कोट)। विकल्प b बस इन दोनों को उलट देता है।
+
+N: 55
+T: Collins (William), Thomson पर ode
+Q: William Collins ने एक साथी कवि का शोक उस ode में मनाया जो "In yonder grave a Druid lies" से शुरू होती है। यह शोक किसके लिए था?
+EXP: यह कविता "Ode Occasioned by the Death of Mr Thomson" (1749) है। *The Seasons* के कवि Thomson को Druid इसलिए कहा गया कि उन्हें प्रकृति का पुजारी माना जाता था। Gray और Cowper दोनों Collins के बाद तक जीवित रहे।
+
+N: 56
+T: Swift (Jonathan), Journal to Stella
+Q: Jonathan Swift 1710 में लंदन आए और नई Tory सरकार पर अपनी प्रतिक्रियाएँ *Journal to Stella* में दर्ज कीं। यह पत्रों की एक शृंखला है जो किन्हें संबोधित है?
+[list]
+EXP: Stella असल में Esther Johnson हैं, और Swift ने Dublin में रहने वाली Esther और उनकी साथी Rebecca Dingley, दोनों को एक साथ पत्र लिखे। Hester Vanhomrigh *Cadenus and Vanessa* की "Vanessa" हैं, और अक्सर भ्रम इन्हीं से होता है।
+
+N: 57
+T: Literary theory: शब्द और सिद्धांतकार
+Q: शब्द का सिद्धांतकार से मिलान कीजिए।
+[table]
+EXP: Césaire ने Senghor और Damas के साथ Negritude को विकसित किया, और Walker ने अश्वेत feminism के लिए "womanist" शब्द गढ़ा। Althusser का interpellation यह है कि ideology हमें subject के रूप में "पुकारती" है। Habermas ने public sphere की शुरुआत अठारहवीं सदी के coffee houses और पत्रिकाओं में खोजी।
+
+N: 58
+T: Greene, The Human Factor
+Q: Graham Greene के किस उपन्यास में एक double agent गुप्त सूचना को code में बदलने के लिए classic कथा-साहित्य का सहारा लेता है? पहला सुराग *Clarissa Harlowe* का bookcase में लौट आना है, और बाद में वह *War and Peace* और *The Way We Live Now* को काम में लेता है।
+EXP: *The Human Factor* (1978) में ब्रिटिश गुप्तचर सेवा का Maurice Castle सोवियत पक्ष को सूचनाएँ देता है, उस मदद की कृतज्ञता में जो उसकी पत्नी को मिली थी। *Our Man in Havana* में भी book code है (Lamb की *Tales from Shakespeare*), पर उसका agent अपनी रिपोर्टें मन से गढ़ता है।
+
+N: 59
+T: De Quincey, On the Knocking at the Gate
+Q: Romantic काल में नाटकों पर काफ़ी आलोचना लिखी गई। "On the Knocking at the Gate in *Macbeth*" किसने लिखा?
+EXP: De Quincey का निबंध (1823) तर्क देता है कि दरवाज़े पर दस्तक हत्या के बाद साधारण मानवीय जीवन की वापसी का चिह्न है। Hazlitt ने *Characters of Shakespear's Plays* लिखी, और Kean तथा Macready अभिनेता थे।
+
+N: 60
+T: Jeffrey (Francis), Lake poets पर
+Q: Wordsworth, Southey और Coleridge को किसने "sect of poets" माना, जो "dissenters from the established systems in poetry and criticism" थे और सही विवेक के विरुद्ध "the most formidable conspiracy" रच रहे थे?
+EXP: Jeffrey ने *Edinburgh Review* के पहले अंक (1802) में Southey की *Thalaba* की समीक्षा करते हुए इस समूह पर हमला किया। बाद में Wordsworth की *The Excursion* की अपनी समीक्षा उन्होंने "This will never do" से शुरू की।
+
+N: 61
+T: Restoration comedy: पात्र
+Q: पात्रों का नाटकों से मिलान कीजिए।
+[table]
+EXP: Dorimant Etherege के *The Man of Mode* का rake है, जबकि Lady Fidget और Vernish Wycherley के दो अलग नाटकों से हैं। Malevole Marston के Jacobean नाटक *The Malcontent* का वेश बदले हुए duke है, और उसका नाम शीर्षक से मिलता-जुलता है।
+
+N: 62
+T: Osborne, Look Back in Anger
+Q: किस नाटक में एक पात्र एक छोटे-से खेल का सुझाव देता है, जिसमें सब यह दिखावा करें कि "we're human beings" और हम सचमुच जीवित हैं?
+EXP: Jimmy Porter यह Act I में कहता है, जब वह अपने आसपास रविवार की उबाऊ शांति पर हमला कर रहा है। Beckett के tramps भी समय काटने के लिए खेल गढ़ते हैं, इसलिए विकल्प c लुभाता है, पर यह ग़ुस्से भरा व्यंग्य Jimmy का है।
+
+N: 63
+T: Dickens, Nicholas Nickleby
+Q: *Nicholas Nickleby* ने Dickens को अपने समय के अग्रणी उपन्यासकार के रूप में स्थापित किया। इसके पूरा होने के समारोह में किस चित्रकार ने कहा कि Samuel Richardson के दिनों के बाद से ऐसा कुछ नहीं हुआ?
+EXP: स्कॉटलैंड के चित्रकार Sir David Wilkie अक्टूबर 1839 के भोज में बोले और उन्होंने हर मासिक अंक को लेकर होने वाले उत्साह की तुलना Richardson के उपन्यासों को मिली प्रतिक्रिया से की। "John Cruickshank" एक भ्रामक विकल्प है, जो Dickens के चित्रकार George Cruikshank से मिलता-जुलता है।
+
+N: 64
+T: Yeats, Gitanjali की Introduction
+Q: इस अंश में Yeats भारतीय संस्कृति की प्रशंसा मुख्य रूप से इसलिए करते हैं कि वह:
+a) इतनी लचीली रही है कि आधुनिक दुनिया में बदलाव के दौर से गुज़रकर भी बची रही।
+b) ऐसे मूल्यों को साकार करती है, और ऐसी कला को जन्म देती है, जिन्हें हर वर्ग के लोग साझा कर सकते हैं।
+c) कई अलग-अलग संस्कृतियों से ग्रहण करने में अद्भुत eclecticism दिखाती है।
+d) एक अलग धार्मिक परंपरा में जड़ें होने पर भी पश्चिमी लोगों की पहुँच में है।
+EXP: मुख्य विचार "learned and unlearned", यानी विद्वान और भिखारी के बीच का आदान-प्रदान है, जो पूरी जनता को एक साझा मन देता है। Yeats एक पश्चिमी पाठक के रूप में भावुक होते हैं, पर वह उनका शुरुआती बिंदु है, प्रशंसा का कारण नहीं।
+
+N: 65
+T: Fielding, Tom Jones
+Q: Squire Allworthy की जागीर पर बड़े होते हुए Tom इनमें से एक पात्र को मुसीबत में डाल देता है। किसे?
+EXP: Tom और gamekeeper Black George एक तीतर का पीछा करते हुए पड़ोसी की ज़मीन पर चले जाते हैं, और सच सामने आने पर George की नौकरी चली जाती है। Nightingale केवल London वाले अध्यायों में आता है, और Blifil तो वह है जो Tom के लिए मुसीबत खड़ी करता है।
+
+N: 66
+T: Richards, Practical Criticism
+Q: *Practical Criticism* में I. A. Richards कहते हैं कि किसी कथन का "total meaning" चार प्रकार के अर्थों का मिश्रण है। वे कौन-से हैं?
+EXP: Sense वह है जो कहा गया, feeling विषय के प्रति दृष्टिकोण है, tone श्रोता के प्रति दृष्टिकोण, और intention वक्ता का उद्देश्य। विकल्प c में "Matter" ग़लत चीज़ है।
+
+N: 67
+T: Scott, Quentin Durward
+Q: Walter Scott का कौन-सा उपन्यास पंद्रहवीं सदी के फ़्रांस में घटता है?
+EXP: *Quentin Durward* (1823) Louis XI की सेवा में लगे एक Scottish तीरंदाज़ की कहानी है। प्रश्नपत्र में केवल "Quentin" छपा है। *Ivanhoe* बारहवीं सदी के इंग्लैंड में घटता है, और बाकी दो अठारहवीं सदी के Scotland और Borders में।
+
+N: 68
+T: Malouf, Ransom
+Q: David Malouf का उपन्यास *Ransom* किस पर आधारित है?
+a) Trojan War के एक प्रसंग पर
+b) Edmund Blunden के एक युद्ध-संस्मरण पर
+c) Yevgeny Yevtushenko की एक युद्ध-कविता पर
+d) *Mahabharata* के एक प्रसंग पर
+EXP: *Ransom* (2009) *Iliad* के अंत को फिर से कहता है, जहाँ राजा Priam अपने बेटे Hector का शव मूल्य देकर वापस लेने के लिए Achilles के पास जाता है। शीर्षक उसी मूल्य का नाम है।
+
+N: 69
+T: African fiction: लेखक और रचनाएँ
+Q: लेखक का शीर्षक से मिलान कीजिए।
+[table]
+EXP: Paton का उपन्यास (1948) apartheid की दहलीज़ पर खड़े South Africa के बारे में है, Ngũgĩ का (1967) Kenya की स्वतंत्रता के बारे में, और Cole का (2011) New York में पैदल घूमते एक Nigeria में जन्मे डॉक्टर के बारे में। *The Interpreters* (1965) Soyinka का पहला उपन्यास है। यह आसानी से छूट जाता है, क्योंकि वे नाटकों के लिए जाने जाते हैं।
+
+N: 70
+T: Kachru, hybridisation
+Q: Braj Kachru ने ध्यान दिलाया कि Indian English बोलने और लिखने वाले अक्सर hybridised (मिश्रित) शब्दों का प्रयोग करते हैं। इनमें से कौन-सा उसका उदाहरण है?
+EXP: Kachru के hybrid शब्द कम से कम एक भारतीय भाषा के शब्द को अंग्रेज़ी शब्द से जोड़ते हैं, जैसे *lathi* + *charge*। "Chaywallah" लुभाता है, पर उसके दोनों हिस्से भारतीय हैं।
+
+N: 71
+T: Shakespeare, The Tempest
+Q: जो भाषण "Full many a lady I have eyed with best regard" से शुरू होकर "Of every creature's best" पर समाप्त होता है, वह एक स्त्री के भीतरी और बाहरी सौंदर्य के पूर्ण मेल की प्रशंसा करता है। यह कहाँ से लिया गया है?
+EXP: Act III, Scene i में Prospero के लिए लकड़ियाँ ढोते हुए Ferdinand यह Miranda से कहता है। यह निर्दोष प्रशंसा romance के अनुकूल है, जबकि Middleton और Webster के नाटक दरबारी प्रेम को भ्रष्ट दिखाते हैं।
+
+N: 72
+T: Holliday, native-speakerism
+Q: ELT की परंपरागत विधियाँ और सामग्री native speaker को आदर्श बनाती हैं और उसे non-native speakers की रूढ़ छवि के सामने खड़ा करती हैं। Adrian Holliday इस प्रवृत्ति को क्या कहते हैं?
+EXP: Holliday यह शब्द उस मान्यता के लिए रखते हैं कि पश्चिम से आए शिक्षक भाषा का भी आदर्श हैं और उसे पढ़ाने के तरीके का भी। "fallacy" वाले विकल्प Robert Phillipson के वाक्यांश "the native speaker fallacy" की याद दिलाते हैं, जो *Linguistic Imperialism* (1992) से है।
+
+N: 73
+T: Bunyan, The Pilgrim's Progress
+Q: *The Pilgrim's Progress* में अपनी यात्रा पर Christian को मदद करने वाले लोग भी मिलते हैं और नुक़सान पहुँचाने वाले भी। इनमें से कौन मददगार नहीं है?
+EXP: Mr. Worldly Wiseman Christian को रास्ते से हटाकर Morality गाँव में Mr. Legality के पास भेज देता है, कि वहाँ बोझ उतारने का आसान तरीका मिलेगा। Evangelist उसे फिर सही रास्ते पर लाता है, Good Will उसके लिए Wicket Gate खोलता है, और Interpreter उसे शिक्षाप्रद चित्र दिखाता है।
+
+N: 74
+T: Du Bois, The Souls of Black Folk
+Q: W. E. B. Du Bois ने अमेरिका के अश्वेत लोगों के "twoness" का वर्णन जिस प्रसिद्ध वाक्य में किया, इनमें से कौन-सा विकल्प उसे सबसे सही शब्दों में देता है?
+EXP: यह वाक्य *The Souls of Black Folk* (1903) के पहले अध्याय "Of Our Spiritual Strivings" में है। विकल्प a का अर्थ वही है, पर प्रश्न ठीक-ठीक शब्द पूछता है, और वे "It is a peculiar sensation" से शुरू होते हैं।
+
+N: 75
+T: Winstanley और Diggers
+Q: "Digger" नाम उन कृषक साम्यवादियों (agrarian communists) के समूह का है जो 1649-50 में इंग्लैंड में सक्रिय थे। उनका नेता कौन था?
+EXP: Winstanley के समूह ने Surrey में St George's Hill की साझी ज़मीन खोदी और बोई, क्योंकि उनका मानना था कि धरती सबकी है। बाकी लोग दूसरे आंदोलनों के नेता या प्रवक्ता थे: Lilburne Levellers के, Fox Quakers के और Clarkson Ranters के।
+
+N: 76
+T: उन्नीसवीं सदी की कविता में मृत्यु
+Q: Tennyson की "Crossing the Bar", Whitman की "Death Carol" और Kipling की "L'Envoi" जैसी कविताओं में मृत्यु के प्रति कैसा दृष्टिकोण मिलता है?
+a) निराशा (Despair)
+b) आशा (Hope)
+c) मौन स्वीकृति (Resignation)
+d) विरोध (Protest)
+EXP: Tennyson को आशा है कि वे अपने "Pilot face to face" को देखेंगे, Whitman का पक्षी मृत्यु के स्वागत का गीत गाता है, और Kipling कल्पना करते हैं कि अगले जीवन में कलाकार ख़ुशी से अपना काम कर रहे हैं। कविताएँ शांत हैं, इसलिए Resignation लुभाता है, पर उनमें से हर एक आगे किसी चीज़ की राह देखती है।
+
+N: 77
+T: Blake, The Marriage of Heaven and Hell
+Q: William Blake किस रचना में कहते हैं कि Milton "a true Poet and of the Devil's party without knowing it" थे?
+EXP: यह टिप्पणी "The Voice of the Devil" पर एक note है। Blake का मतलब है कि Milton ने ईश्वर और देवदूतों की तुलना में Satan और Hell के बारे में ज़्यादा स्वतंत्रता से लिखा। इस विचार ने *Paradise Lost* के Romantic पाठ को आकार दिया।
+
+N: 78
+T: अंग्रेज़ी का इतिहास, Norman French
+Q: Norman Conquest अंग्रेज़ी के इतिहास का एक मील का पत्थर था। Normans किस प्रकार की French बोलते थे और उसे क्या कहा जाता था?
+a) वे Norman French (Anglo-Norman) बोलते थे। उनकी French निश्चय ही मानक French नहीं थी।
+b) वे मुख्य भूमि फ़्रांस की मानक French बोलते थे। उनकी French बहुत मीठी और संगीतमय थी।
+c) वे French की एक बोली बोलते थे, जिसे Anglo-Frisian भी कहा जाता था और जो Paris की French के कुछ ज़्यादा क़रीब थी।
+d) वे सामान्य French बोलते थे, जो एक दूसरी मानक भाषा Anglo-Norman से काफ़ी अलग थी।
+EXP: Anglo-Norman एक उत्तरी बोली से विकसित हुई। Chaucer इस अंतर पर मज़ाक करते हैं, जब उनकी Prioress Stratford की French बोलती है और Paris की French नहीं जानती। विकल्प c का Anglo-Frisian असल में Germanic भाषाओं के एक समूह का नाम है।
+
+N: 79
+T: Bankim Chandra Chatterjee, Rajmohan's Wife
+Q: *Rajmohan's Wife* के बारे में इनमें से कौन-सा कथन सही नहीं है?
+a) बंगाली घरों की दिनचर्या का लेखक का सजीव वर्णन उन्नीसवीं सदी के बारे में बहुत कुछ बताता है।
+b) Bankim Chandra ने धारावाहिक रूप में छपने के जल्द बाद इसे पुस्तक के रूप में प्रकाशित किया और पहली प्रति देखकर वे बहुत प्रसन्न हुए।
+c) सर्वसम्मति से यह किसी भारतीय का प्रकाशित किया हुआ अंग्रेज़ी का पहला उपन्यास है।
+d) यह 1864 में कलकत्ता की एक अल्पजीवी पत्रिका में धारावाहिक रूप में छपा।
+EXP: यह उपन्यास 1864 में *Indian Field* में क्रमशः छपा और लेखक के जीवनकाल में पुस्तक नहीं बना। पुस्तक रूप में यह 1935 में ही आया, और तब तक Bankim अपने बंगाली उपन्यासों के लिए प्रसिद्ध हो चुके थे।
+
+N: 80
+T: Deconstruction
+Q: Deconstructionist आलोचकों का तर्क है कि पाठ (texts) कभी भी ______ से मुक्त नहीं होते।
+a) उन भौतिक परिस्थितियों से जो उनके उत्पादन और ग्रहण को तय करती हैं
+b) लेखक की दुविधापूर्ण और ironic ढंग से अस्थिर विश्वदृष्टि से
+c) भाषा की rhetoricity में निहित विकृतियों से
+d) सब कुछ एक में समेटने वाले (totalizing) आलोचक की दी हुई व्याख्याओं से
+EXP: ख़ास तौर पर Paul de Man मानते हैं कि अलंकार पूरी भाषा का हिस्सा हैं, इसलिए पाठ हमेशा अपने सीधे कथन से कुछ अलग कहता है। विकल्प a Marxist आलोचकों और cultural materialists की स्थिति है।
+
+N: 81
+T: Rushdie और Taslima Nasrin
+Q: 1992 में अयोध्या के विवादित ढाँचे के गिराए जाने पर दो विवादास्पद साहित्यिक रचनाएँ प्रतिक्रिया के रूप में आईं। उन्हें पहचानिए।
+EXP: Taslima Nasrin की *Lajja* (1993) ढाँचा गिराए जाने के बाद बांग्लादेश में एक हिंदू परिवार पर हुए हमले दिखाती है, और Rushdie का उपन्यास (1995) उसके बाद बंबई में हुई हिंसा को लाता है। *Shame* एक जाल है: यह *Lajja* का अंग्रेज़ी अर्थ है, पर पाकिस्तान पर Rushdie के 1983 के उपन्यास का शीर्षक भी है।
+
+N: 82
+T: Camus, The Plague
+Q: Albert Camus ने *The Plague* का epigraph ______ से लिया। "It is as reasonable to represent one kind of imprisonment by another, as it is to represent anything that really exists by that which exists not."
+EXP: यह वाक्य Crusoe के तीसरे खंड *Serious Reflections* (1720) की Defoe की भूमिका से है, जहाँ वे अपनी कहानी को allegory बताकर उसका बचाव करते हैं। यह पाठक से कहता है कि बंद शहर Oran में दूसरा अर्थ खोजे, जिसे अक्सर फ़्रांस पर जर्मन क़ब्ज़े के रूप में पढ़ा जाता है।
+
+N: 83
+T: Byron, The Isles of Greece
+Q: Lord Byron की कविता "The Isles of Greece" में किस प्राचीन यूनानी रचनाकार का नाम सीधे आता है?
+EXP: नाम दूसरी पंक्ति में आता है: "Where burning Sappho loved and sung"। यह गीत *Don Juan* के Canto III का हिस्सा है और प्राचीन Greece के गौरव को तुर्की शासन में उसकी तत्कालीन दशा के सामने रखता है।
+
+N: 84
+T: Marvell, An Horatian Ode
+Q: Andrew Marvell की "Horatian Ode" किन दो बातों के बीच नाज़ुक संतुलन बनाती है?
+a) यह Cromwell की विजयों का उत्सव मनाती है और साथ ही मृत्युदंड पाए राजा के लिए सहानुभूति जगाती है।
+b) यह Restoration का उत्सव मनाती है और साथ ही नए शासन की छिछोरी प्रवृत्ति पर खेद करती है।
+c) यह रोमन गुणों की प्रशंसा करती है और साथ ही ईसाई विश्वासों का समर्थन करती है।
+d) यह स्त्रियों के गुणों की प्रशंसा करती है और साथ ही शुचिता के प्रति सनक का मज़ाक उड़ाती है।
+EXP: यह ode 1650 में आयरलैंड से Cromwell की वापसी पर है, फिर भी इसकी सबसे मार्मिक पंक्तियाँ फाँसी के तख़्ते पर खड़े Charles I का वर्णन करती हैं: "He nothing common did or mean / Upon that memorable scene"। तारीख विकल्प b को ख़ारिज कर देती है, क्योंकि Restoration 1660 में आई।
+
+N: 85
+T: Cavalier poets
+Q: Thomas Carew, Sir John Denham, Edmund Waller, Sir John Suckling, James Shirley, Richard Lovelace और Robert Herrick जैसे Cavalier कवियों के यहाँ इनमें से कौन-सा विषय आम नहीं था?
+a) अच्छे जीवन के दरबारी आदर्श
+b) Carpe diem
+c) धार्मिक सद्गुणों के प्रति श्रद्धापूर्ण समर्पण
+d) राजा के प्रति निष्ठा
+EXP: Cavalier कवियों ने प्रेम, आनंद, मित्रता और राजा के पक्ष पर सधी हुई सांसारिक lyrics लिखीं। धार्मिक भक्ति का संबंध Herbert, Vaughan और Crashaw जैसे समकालीनों से है, हालाँकि Herrick ने भी *Noble Numbers* में धार्मिक कविता लिखी।
+
+N: 86
+T: Donne, The Broken Heart
+Q: John Donne की ये पंक्तियाँ पढ़िए: "Ah, what a trifle is a heart, / If once into love's hands it come! / All other griefs allow a part / To other griefs, and ask themselves but some; / They come to us, but us love draws; / He swallows us and never chaws; / By him, as by chain'd shot, whole ranks do die; / He is the tyrant pike, our hearts the fry." कौन-सा वाक्य पंक्ति 5 का भाव सबसे अच्छी तरह कहता है?
+a) भावनाएँ हमें चोट पहुँचा सकती हैं, पर प्रेम जितनी गहरी चोट कोई नहीं देती।
+b) प्रेम हमें जकड़ लेता है और फिर कभी नहीं छोड़ता।
+c) दुख कई रूपों में आता है, पर दिल टूटने जितना लंबा कोई नहीं चलता।
+d) बिन बुलाया दर्द हम पर आ पड़ता है, पर प्रेम हमें अपनी ओर खींचता है।
+EXP: "They come to us, but us love draws" में "they" का अर्थ है दूसरे दुख, और "draws" का अर्थ है खींचना या आकर्षित करना। पंक्ति इस बारे में है कि कौन किसकी ओर जाता है। विकल्प a और c दर्द की तीव्रता या अवधि की तुलना करते हैं, जो यह पंक्ति नहीं करती।
+
+N: 87
+T: George Eliot, Adam Bede
+Q: ______ को *Adam Bede* इतना पसंद आया कि उन्होंने अपने रिश्तेदारों से इसकी ज़ोरदार सिफ़ारिश की और उपन्यास के दृश्यों पर दो चित्र भी बनवाए।
+EXP: महारानी ने Edward Henry Corbould से दो चित्र बनवाए: उपदेश देती Dinah Morris और मक्खन बनाती Hetty Sorrel। उपन्यास 1859 में आया, सत्रहवीं सदी की Duchess of Newcastle, Margaret Cavendish की मृत्यु के बहुत बाद।
+
+N: 88
+T: Orwell, Politics and the English Language
+Q: एक लेखक अख़बारों के उन "grammar bullies" की शिकायत करता है जो "hopefully, we will be going there on Thursday" जैसे प्रयोग को ग़लत बताते हैं। इस लेखक के लिए यह सामाजिक वर्ग का खेल है और इसका साफ़ लिखने, बोलने और सोचने की उस नैतिकता से कोई संबंध नहीं, जिसकी चर्चा George Orwell ने इतनी अच्छी तरह की। लेखक के मन में Orwell का कौन-सा प्रसिद्ध निबंध है?
+EXP: 1946 के इस निबंध में Orwell तर्क देते हैं कि धुँधले, बने-बनाए वाक्यांश बेईमान सोच को आसान बना देते हैं, और अंत में वे सादे गद्य के छह नियम देते हैं। उसी साल का "Why I Write" लेखक की प्रेरणाओं के बारे में है, साफ़ भाषा के बारे में नहीं।
+
+N: 89
+T: Beckett, नाटकों के setting
+Q: Samuel Beckett के नाटकों का उनके setting से मिलान कीजिए।
+| A. *Krapp's Last Tape* | I. देहात की एक सड़क। एक पेड़। |
+| B. *Happy Days* | II. ख़ाली कमरा; ऊँचाई पर दो छोटी खिड़कियाँ; धूसर रोशनी। |
+| C. *Waiting for Godot* | III. झुलसी घास का फैलाव, जो एक नीचा टीला बनाता है; चौंधियाती रोशनी। |
+| D. *Endgame* | IV. भविष्य की एक देर शाम; सफ़ेद रोशनी। |
+EXP: पहले *Waiting for Godot* की सड़क और पेड़ से शुरू कीजिए, फिर *Happy Days* का वह टीला लीजिए जिसमें Winnie धँसी है। दोनों केवल c और d में हैं। Hamm और Clov दो ऊँची खिड़कियों वाले कमरे में रहते हैं, इसलिए *Endgame* के साथ II आता है।
+
+N: 90
+T: Kipling, Epitaphs of the War
+Q: Rudyard Kipling ने 1914-18 के युद्ध पर यह epitaph, "Hindu Sepoy in France", लिखा: "This man in his own country prayed we know not to what Powers. / We pray Them to reward him for his bravery in ours." यहाँ "Powers" का संकेत ______ की ओर है, "Them" का ______ की ओर और "ours" का ______ की ओर।
+a) हिंदू, फ़्रांसीसी, ब्रिटिश
+b) सेना, हिंदू सिपाही, Powers
+c) दिव्य शक्तियाँ, Powers, हमारा देश
+d) अधिकारी, उसके देशवासी, हमारा देश
+EXP: "Powers" वे देवता हैं जिनसे सैनिक प्रार्थना करता था, और "Them" का बड़ा T उन्हीं देवताओं की ओर लौटता है। "Ours" "his own country" के सामने रखा गया है, इसलिए उसका अर्थ वह देश है जिसमें वह लड़ा और मरा।
+
+N: 91
+T: विदेश में रहने वाली भारतीय महिला उपन्यासकार
+Q: लेखिकाओं का उनके उपन्यासों से मिलान कीजिए।
+[table]
+EXP: चचेरी बहनों Anju और Sudha की कहानी *Sister of My Heart* (1999) चारों में सबसे प्रसिद्ध है, और केवल विकल्प a इसे Divakaruni को देता है। Canada में रहने वाली Badami *Tamarind Mem* की भी लेखिका हैं।
+
+N: 92
+T: Ransom और Tate, structure और texture
+Q: प्रश्नपत्र के अनुसार Allen Tate ने structure और texture में एक उपयोगी अंतर किया। ये दो शब्द किनके लिए हैं?
+a) क्रमशः, किसी वृत्तांत, तर्क आदि की मुख्य धारा; और rhetorical, stylistic, metaphorical तथा दूसरी युक्तियाँ
+b) क्रमशः, rhetorical, stylistic, metaphorical तथा दूसरी युक्तियाँ; और किसी वृत्तांत, तर्क आदि की मुख्य धारा
+c) क्रमशः, वृत्तांत में वस्तुओं और सामग्री पर प्रकाश डालने वाली युक्तियाँ; और स्वयं वे वस्तुएँ और सामग्री
+d) क्रमशः, वे वस्तुएँ और सामग्री जिन पर वृत्तांत प्रकाश डालता है; और उन पर प्रकाश डालने वाली युक्तियाँ
+EXP: Structure वह तर्क है जिसे दूसरे शब्दों में कहा जा सकता है, और texture वह स्थानीय ब्योरा है जिसे नहीं कहा जा सकता। प्रश्नपत्र ग़लत आलोचक का नाम देता है: यह जोड़ी John Crowe Ransom की है। Tate के अपने शब्द extension और intension हैं, जो मिलकर "tension" बनाते हैं।
+
+N: 93
+T: Lawrence, पात्र
+Q: पात्रों का D. H. Lawrence के उपन्यासों से मिलान कीजिए।
+[table]
+EXP: Miriam *Sons and Lovers* में Paul Morel का पहला प्रेम है, और अकेला यही जोड़ा उत्तर तय कर देता है। Lydia वह पोलिश विधवा है जो Tom Brangwen से विवाह करती है, और Somers वह अंग्रेज़ लेखक है जो *Kangaroo* में Australia जाता है।
+
+N: 94
+T: Yeats, The Coming of Wisdom with Time
+Q: इस कविता के लिए कौन-सा tone सबसे उपयुक्त है? "Though leaves are many, the root is one; / Through all the lying days of my youth / I swayed my leaves and flowers in the sun; / Now I may wither into the truth."
+a) उत्तेजना (Excitement)
+b) उल्लास (Exultation)
+c) घृणा (Revulsion)
+d) पछतावा (Regret)
+EXP: Yeats सत्य पाने को "wither" (मुरझाने) के साथ रखते हैं, यानी ज्ञान और हानि साथ आते हैं। tone एक राय का मामला है, क्योंकि कुछ पाठकों को यहाँ शांत स्वीकृति सुनाई देती है, पर वह विकल्पों में नहीं है। प्रश्नपत्र में शीर्षक "Time" की जगह "Age" के साथ छपा है।
+
+N: 95
+T: Webster, The Duchess of Malfi
+Q: "Search the heads of the greatest rivers in the world, you shall find them but bubbles of water." इस पंक्ति का लेखक कौन है?
+EXP: *The Duchess of Malfi* में यह Bosola कहता है, और आगे यह तर्क देता है कि राजकुमार भी उन्हीं कारणों से जन्म लेते हैं जिनसे साधारण लोग। Bacon का नाम लुभाता है, क्योंकि यह पंक्ति उनके किसी aphorism जैसी लगती है।
+
+N: 96
+T: Dylan Thomas, Deaths and Entrances
+Q: Dylan Thomas ने *Deaths and Entrances* का शीर्षक ______ से लिया।
+EXP: "Death's Duell" Donne का अंतिम sermon है, जिसमें एक मृत्यु से निकलना केवल दूसरी मृत्यु में प्रवेश है। 1946 के इस संग्रह में "Fern Hill" और "A Refusal to Mourn the Death, by Fire, of a Child in London" हैं।
+
+N: 97
+T: Dattani, On a Muggy Night in Mumbai
+Q: *Mango Souffle*, जिसे gay विषय पर भारत की पहली बड़ी फ़िल्म कहा जाता है, Mahesh Dattani के एक नाटक पर आधारित है। किस नाटक पर?
+EXP: 2002 में आई यह फ़िल्म स्वयं Dattani ने निर्देशित की। यह Kamlesh और उसकी मित्र-मंडली पर लिखे उनके नाटक से बनी है। *Dance Like a Man* पर भी फ़िल्म बनी, पर वह भरतनाट्यम नर्तक दंपति के बारे में है।
+
+N: 98
+T: Ibsen, A Doll's House
+Q: यह अंश किस नाटक से लिया गया है?
+EXP: Nora Helmer और Mrs. Linde Ibsen के 1879 के नाटक की नायिका और उसकी स्कूल की पुरानी सहेली हैं। Kristine, Nora की foil है: उसे रोज़ी के लिए काम करना पड़ा है, जबकि Nora दुनिया से बचाकर रखी गई लगती है।
+
+N: 99
+T: Ibsen, A Doll's House
+Q: Mrs. Linde के वाक्यांश "not even a sense of loss to feed on" का निहितार्थ क्या है?
+a) Mrs. Linde में किसी तरह की कोई भावना बची ही नहीं है।
+b) Mrs. Linde का ऐसे अतीत से भावुक लगाव है जो लौट नहीं सकता।
+c) अपने दुखद विवाह से Mrs. Linde का अलगाव पूरा हो चुका है।
+d) Mrs. Linde अपने दुख पर ही जीने लगी हैं।
+EXP: विवाह से उनके पास न पैसा बचा, न संतान, यहाँ तक कि शोक भी नहीं। यानी कुछ भी उन्हें उस विवाह से नहीं बाँधता। विकल्प a बहुत आगे चला जाता है, क्योंकि वे केवल पति के शोक से इनकार करती हैं। विकल्प c के शब्द हमने प्रश्नपत्र से ज़्यादा साफ़ कर दिए हैं।
+
+N: 100
+T: Ibsen, A Doll's House
+Q: कौन-सा वर्णन इस अंश पर सबसे ठीक बैठता है?
+a) पुराने दोस्तों की संयोग से हुई मुलाक़ात, जिसके बाद उनमें से एक दूसरे की समझ में न आने वाली हानियों पर उलझन में रह जाता है।
+b) बरसों बाद दो दोस्तों की मुलाक़ात, जिनमें से एक विवाहित है और दूसरा अविवाहित।
+c) समय बीतने के साथ आने वाला खोने का एहसास, और परंपरागत विवाह का चुपचाप बिखर जाना।
+d) अचानक और अनपेक्षित मुलाक़ात में दोस्तों का एक-दूसरे का हाल मिलाना और अपनी-अपनी हानियाँ गिनना।
+EXP: दृश्य के अंत में Nora समझ नहीं पाती कि कोई विवाह अपने पीछे कुछ भी न छोड़े, यह कैसे हो सकता है। विकल्प d क़रीब है, पर गिनने के लिए हानियाँ केवल Kristine के पास हैं, और विकल्प b यह चूक जाता है कि वह विधवा है।

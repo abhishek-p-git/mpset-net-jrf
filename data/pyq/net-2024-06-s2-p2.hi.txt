@@ -1,0 +1,568 @@
+N: 1
+T: Villiers, *The Rehearsal*
+Q: कौन-सा नाटक Dryden और Thomas Otway के Restoration drama का मज़ाक़ उड़ाता है?
+EXP: Duke of Buckingham, George Villiers का *The Rehearsal* (1671) heroic play का मज़ाक़ उड़ाता है। इसके लिए वह घमंडी नाटककार Bayes को लाता है, जो Dryden का रूप है। *The Critic* (1779) में भी rehearsal की यही युक्ति है, पर वह अगली सदी का नाटक है।
+N: 2
+T: Bacon, *The Advancement of Learning*
+Q: किस निबंधकार ने लिखा: "If a man will begin with certainties, he shall end in doubts; but if he will be content to begin with doubts, he shall end in certainties"?
+EXP: यह वाक्य Bacon की *The Advancement of Learning* (1605) से है। इसमें उनकी inductive पद्धति का सार है: पहले सवाल उठाइए, फिर धीरे-धीरे पक्के ज्ञान तक पहुँचिए।
+N: 3
+T: Milton, *Paradise Lost*
+Q: *Frankenstein* के epigraph में Adam ईश्वर से शिकायत करता है ("Did I request thee, Maker, from my clay / To mould me Man...")। ये पंक्तियाँ *Paradise Lost* की किस Book से हैं?
+EXP: Adam ये पंक्तियाँ Book X में, Fall के बाद, अपनी दशा पर रोते हुए बोलता है। Mary Shelley ने इन्हें इसलिए लिया कि Creature भी Victor Frankenstein से यही शिकायत करता है।
+N: 4
+T: Thackeray, *Men's Wives*
+Q: दुखी विवाह और शोषण पर W. M. Thackeray की तीन व्यंग्य कहानियों का शीर्षक क्या है?
+EXP: *Men's Wives* 1843 में Fraser's Magazine में छपी, उस *Vanity Fair* से कुछ साल पहले जिसने Thackeray को मशहूर किया। बाक़ी तीन शीर्षक गढ़े हुए हैं।
+N: 5
+T: Hazlitt, "On Poetry in General"
+Q: किसने लिखा कि कविता ही वह चीज़ है जिससे हमारा जीवन बना है?
+EXP: Hazlitt यह बात "On Poetry in General" में कहते हैं, जो उनके *Lectures on the English Poets* (1818) का पहला व्याख्यान है। वे कविता को मनुष्य की हर भावना का हिस्सा मानते हैं, केवल किताबों में लिखा पद्य नहीं।
+N: 6
+T: Austen, "Plan of a Novel"
+Q: "Plan of a Novel" किसने लिखा?
+EXP: Jane Austen ने यह छोटी हास्य रचना लगभग 1816 में लिखी। इसमें वे उन सलाहों का मज़ाक़ उड़ाती हैं जो लोग उन्हें देते थे कि क्या लिखें। *Aspects of the Novel* के कारण Forster का विकल्प लुभाता है।
+N: 7
+T: Dryden, *Of Dramatick Poesie*
+Q: Dryden की *Of Dramatick Poesie* में Neander किसका प्रतिनिधि है?
+EXP: Neander ("नया आदमी") ख़ुद Dryden की ओर से बोलता है और अंग्रेज़ी नाटक का पक्ष लेता है। Crites Sir Robert Howard हैं, Eugenius Charles Sackville हैं और Lisideius Sir Charles Sedley हैं।
+N: 8
+T: Oodgeroo Noonuccal, *We Are Going*
+Q: किसी Aboriginal लेखक की प्रकाशित पहली कविता-पुस्तक कौन-सी मानी जाती है?
+EXP: *We Are Going* (1964) Kath Walker नाम से छपी थी। बाद में कवयित्री ने अपना नाम बदलकर Oodgeroo Noonuccal रख लिया। Unaipon की *Native Legends* इससे पहले आई, पर वह गद्य है। *Night Cries* एक फ़िल्म है।
+N: 9
+T: Science fiction की पत्रिकाएँ
+Q: Hugo Gernsback की शुरू की हुई कौन-सी पत्रिका science fiction की पहली पत्रिका मानी जाती है?
+EXP: Gernsback ने 1926 में *Amazing Stories* शुरू की। *Time and the Conways* J. B. Priestley का नाटक है, *Henceforward...* Alan Ayckbourn का नाटक, और *New Worlds* बाद की ब्रिटिश पत्रिका।
+N: 10
+T: Clifton, "Poem in Praise of Menstruation"
+Q: "Poem in Praise of Menstruation" किसने लिखी?
+EXP: African American कवयित्री Lucille Clifton ने अक्सर स्त्री के शरीर का उत्सव मनाया, जैसे "homage to my hips" में। Gloria Steinem अपने निबंध "If Men Could Menstruate" के कारण लुभाती हैं।
+N: 11
+T: Tennessee Williams, *Cat on a Hot Tin Roof*
+Q: Big Daddy किस रचना का पात्र है?
+EXP: Big Daddy Pollitt *Cat on a Hot Tin Roof* (1955) में plantation का मालिक है, जो मृत्यु के क़रीब है। उसे *Nineteen Eighty-Four* के Big Brother से मत मिलाइए।
+N: 12
+T: Godwin, *Caleb Williams*
+Q: *Things as They Are; or, The Adventures of Caleb Williams* किस अत्याचार को ख़त्म करने की पुकार के रूप में लिखा गया था?
+a) उद्योगपतियों द्वारा मज़दूरों पर अत्याचार
+b) Church द्वारा आम जनता पर अत्याचार
+c) अत्याचारी सरकार द्वारा सत्ता का दुरुपयोग
+d) ज़मींदारों द्वारा काश्तकारों पर अत्याचार
+EXP: William Godwin का उपन्यास (1794) उनकी *Political Justice* के विचारों को कथा का रूप देता है: क़ानून और सरकार ताक़तवर को निर्दोष लोगों को कुचलने देते हैं। कथानक में एक क्रूर ज़मींदार ज़रूर आता है, पर वह बड़ी व्यवस्था का केवल एक उदाहरण है।
+N: 13
+T: Faulkner, *Absalom, Absalom!*
+Q: *Absalom, Absalom!* क्या है?
+a) William Faulkner का एक उपन्यास
+b) John Dryden की एक व्यंग्य कविता
+c) G. B. Shaw का एक नाटक
+d) P. B. Shelley की एक कविता
+EXP: *Absalom, Absalom!* (1936) Thomas Sutpen और American South के बारे में Faulkner का उपन्यास है। Dryden का satire *Absalom and Achitophel* (1681) है।
+N: 14
+T: Conan Doyle, *A Study in Scarlet*
+Q: Sherlock Holmes पहली बार Arthur Conan Doyle की किस रचना में आए?
+EXP: Holmes और Watson पहली बार उपन्यास *A Study in Scarlet* (1887) में आते हैं। *The Strand Magazine* में बाद की कहानियाँ 1891 से छपीं।
+N: 15
+T: Arnold, *Friendship's Garland*
+Q: *Friendship's Garland* (1871) Matthew Arnold की किस रचना की अगली कड़ी है?
+EXP: *Friendship's Garland* अंग्रेज़ मध्यवर्ग यानी "Philistines" पर वही व्यंग्य आगे बढ़ाती है जो *Culture and Anarchy* (1869) में था। इसका रूप हास्य-भरे पत्रों का है।
+N: 16
+T: Forster, *Maurice*
+Q: E. M. Forster का कौन-सा उपन्यास समलैंगिक प्रेम के बारे में है?
+EXP: Forster ने *Maurice* 1913-14 में लिखा, पर अपने जीवनकाल में प्रकाशित नहीं किया। यह उनकी मृत्यु के एक साल बाद, 1971 में आया।
+N: 17
+T: Ibsen, *Ghosts*
+Q: Ibsen के किस नाटक को "open sewer" (खुला नाला) कहकर कोसा गया?
+EXP: *Ghosts* ने विरासत में मिले यौन रोग और एक पाखंडी विवाह को दिखाकर समीक्षकों को झकझोर दिया। 1891 में London में इसके मंचन पर अख़बारों में गालियों की बाढ़ आ गई।
+N: 18
+T: Lawrence, *Women in Love*
+Q: *Women in Love* D. H. Lawrence के किस उपन्यास की अगली कड़ी है?
+EXP: *The Rainbow* (1915) Brangwen परिवार की तीन पीढ़ियों की कहानी है। *Women in Love* (1920) बहनों Ursula और Gudrun Brangwen की कहानी आगे बढ़ाता है।
+N: 19
+T: Postmodernism, शब्द का इतिहास
+Q: 1917 में जर्मन दार्शनिक Rudolf Pannwitz ने "postmodern" शब्द का प्रयोग किसका वर्णन करने के लिए किया?
+a) बीसवीं सदी की पश्चिमी संस्कृति का nihilism
+b) शासन-व्यवस्था के रूप में communism
+c) oligarchies का पतन
+d) Epistemic violence
+EXP: Nietzsche के प्रभाव में लिखते हुए Pannwitz ने यह शब्द आधुनिक पश्चिमी संस्कृति के nihilism के लिए प्रयोग किया। "Epistemic violence" बाद का शब्द है, जो Foucault और Spivak से जुड़ा है।
+N: 20
+T: Lyotard, grand narratives
+Q: Lyotard ने सभी grand narratives के अंत की घोषणा की। वे सबसे बढ़कर किसे मृत घोषित करना चाहते थे?
+EXP: Lyotard पहले Marxist कार्यकर्ता थे। *The Postmodern Condition* (1979) में उनका तर्क मुख्य रूप से मुक्ति की समाजवादी कथा पर निशाना साधता है। Hegelian Spirit भी उनके गिनाए grand narratives में है, पर मुख्य निशाना नहीं।
+N: 21
+T: Bankim Chandra Chatterjee, *Rajmohan's Wife*
+Q: अंग्रेज़ी का पहला भारतीय उपन्यास किसे माना जाता है?
+EXP: *Rajmohan's Wife* 1864 में धारावाहिक रूप से छपा। इसके बाद Bankim बांग्ला की ओर मुड़ गए और अपना बाक़ी कथा-साहित्य उसी में लिखा।
+N: 22
+T: Raymond Williams, *The Long Revolution*
+Q: *The Long Revolution* में Raymond Williams ने *Oxford Introduction to English Literature* से लिए लगभग 350 मान्य लेखकों का अध्ययन किया। वे किस काल के थे?
+EXP: अंग्रेज़ी लेखकों के सामाजिक इतिहास वाले अध्याय में Williams 1470 से 1920 के बीच जन्मे लेखकों की पारिवारिक पृष्ठभूमि और शिक्षा देखते हैं। किताब 1961 में आई।
+N: 23
+T: Bourdieu, cultural intermediaries
+Q: "cultural intermediaries" के बारे में कौन-सा कथन सही नहीं है?
+a) यह शब्द French सिद्धांतकार Pierre Bourdieu ने दिया।
+b) cultural intermediaries सांस्कृतिक आयोजनों के निर्माण और उनके उपभोक्ताओं के बीच कड़ी का काम करते हैं।
+c) प्रचार सामग्री cultural intermediaries में नहीं आती।
+d) fan clubs cultural intermediaries हैं।
+EXP: Cultural intermediaries बनाने वालों और दर्शकों के बीच काम करते हैं। इसलिए प्रचार सामग्री और fan clubs दोनों इनमें गिने जाते हैं, और (c) ग़लत ठहरता है। अंतिम key (a) को भी स्वीकार करती है। जाँच: मानक किताबें इस शब्द का श्रेय Bourdieu को ही देती हैं, *Distinction* (1979) में, इसलिए साफ़ उत्तर (c) है।
+N: 24
+T: Abhinavagupta, santa rasa
+Q: *santa rasa* का पक्ष लेते हुए किसने कहा कि आठ rasas आठ देवताओं जैसे हैं और *santa* उनके सर्वोच्च केंद्र Siva जैसा है?
+EXP: Abhinavagupta *Natyasastra* पर अपनी टीका में *santa* (शांति) को वह आधार मानते हैं जिससे बाक़ी rasas निकलते हैं। Bharata की अपनी सूची में आम तौर पर आठ rasas माने जाते हैं, जिनमें *santa* नहीं है।
+N: 25
+T: Shakespeare, *The Comedy of Errors*
+Q: इनमें से कौन-सा Shakespeare के *The Comedy of Errors* का फ़िल्मी रूपांतर नहीं है?
+EXP: *Love in a Wood* (1916) *As You Like It* पर आधारित मूक फ़िल्म है। *Angoor* (1982) और *Do Dooni Char* (1968) *The Comedy of Errors* के हिंदी रूप हैं, और *The Boys from Syracuse* उसका musical रूप है।
+N: 26
+T: Limbale, *Akkarmashi*
+Q: *Akkarmashi* (*The Outcaste*) किस दलित लेखक की आत्मकथा है?
+EXP: Limbale की मराठी आत्मकथा (1984) बताती है कि दलित माँ और सवर्ण पिता की संतान होकर बड़ा होना कैसा था। Baby Kamble की आत्मकथा *Jina Amucha* (*The Prisons We Broke*) है।
+N: 27
+T: Rita Dove
+Q: Library of Congress में Poet Laureate Consultant in Poetry बनने वाला पहला Black American व्यक्ति कौन था?
+EXP: Rita Dove 1993 से 1995 तक इस पद पर रहीं और उन्हें *Thomas and Beulah* के लिए Pulitzer Prize मिला। Robert Hayden और Gwendolyn Brooks इससे पहले यह काम कर चुके थे, पर तब पद का नाम केवल Consultant in Poetry था।
+N: 28
+T: Sahitya Akademi Award, English
+Q: अंग्रेज़ी के किस उपन्यास को 2023 का Sahitya Akademi Award मिला?
+EXP: Allahabad की गायिका Janki Bai पर लिखे *Requiem in Raga Janki* को 2023 का पुरस्कार मिला। बाक़ी भी विजेता हैं: Roy 2022 के, Salim 2018 के और Mistry 2015 के।
+N: 29
+T: Chetan Bhagat, फ़िल्मी रूपांतर
+Q: *Kai Po Che!* Chetan Bhagat के किस उपन्यास का फ़िल्मी रूपांतर है?
+EXP: Abhishek Kapoor के निर्देशन में बनी *Kai Po Che!* (2013) *The 3 Mistakes of My Life* पर आधारित है। *3 Idiots* का आधार *Five Point Someone* था।
+N: 30
+T: Perumal Murugan
+Q: इनमें से कौन-सी Perumal Murugan की Dalit narratives में नहीं है?
+EXP: *The Book of Desire* प्राचीन तमिल ग्रंथ *Tirukkural* के प्रेम वाले खंड का अनुवाद है, जो Meena Kandasamy ने किया है। बाक़ी तीनों Perumal Murugan के उपन्यास हैं।
+N: 31
+T: Shantabai Kamble
+Q: किसी दलित स्त्री की पहली आत्मकथा किसने लिखी?
+EXP: Shantabai Kamble की मराठी *Majya Jalmachi Chittarkatha* को आम तौर पर दलित स्त्री की पहली आत्मकथा कहा जाता है। Urmila Pawar की *Aaydan* (*The Weave of My Life*) बाद में आई। Sharmila Rege विदुषी हैं जिन्होंने ऐसी आत्मकथाओं पर लिखा।
+N: 32
+T: Saussure, synchronic अध्ययन
+Q: किसने कहा कि भाषा संकेतों (signs) की ऐसी व्यवस्था है जिसके हिस्सों को उनकी synchronic एकजुटता में देखा जा सकता है और देखा ही जाना चाहिए?
+EXP: *Course in General Linguistics* में Saussure का यही मत है: signs को अपना मूल्य उस व्यवस्था से मिलता है जो किसी एक समय पर मौजूद है। "synchronic" शब्द ही यहाँ का सुराग़ है।
+N: 33
+T: Hypothesis के प्रकार
+Q: जो परिकल्पना (hypothesis) शोध के दौरान या उसके बाद बनाई जाए, उसे क्या कहते हैं?
+EXP: key का उत्तर deductive hypothesis है। Null hypothesis अलग चीज़ है: वह कहती है कि चरों (variables) के बीच कोई संबंध नहीं है। जाँच: मानक किताबों के अनुसार deductive hypothesis परीक्षण से पहले सिद्धांत से निकाली जाती है, जबकि काम के दौरान या बाद में आँकड़ों से बनी hypothesis inductive होती है।
+N: 34
+T: Alexander Murray, *History of the European Languages*
+Q: *The History of European Languages* किसने लिखी?
+EXP: Alexander Murray (1775-1813) Scotland के भाषाविद थे। उनकी *History of the European Languages* उनकी मृत्यु के बाद, 1823 में छपी। William Jones इसलिए लुभाते हैं कि उन्होंने 1786 में Sanskrit, Greek और Latin की रिश्तेदारी की ओर ध्यान दिलाया था।
+N: 35
+T: Plagiarism, self-plagiarism
+Q: जब कोई पांडुलिपि उसी लेखक या उन्हीं लेखकों के पुराने papers से मिलती-जुलती हो, तो इसे क्या कहते हैं?
+EXP: अपना ही प्रकाशित काम बिना बताए दोबारा इस्तेमाल करना self-plagiarism है, जिसे text recycling भी कहते हैं। आम अर्थ में plagiarism का मतलब है किसी और का काम इस्तेमाल करना।
+N: 36
+T: Reliability और validity
+Q: शोध के उस गुण को क्या कहते हैं जिसके कारण वही तकनीक दोबारा अपनाने पर वही परिणाम फिर मिलते हैं?
+a) Validity (वैधता)
+b) Reliability (विश्वसनीयता)
+c) Relevance (प्रासंगिकता)
+d) Coherence (सुसंगति)
+EXP: Reliability का अर्थ है माप दोहराने पर एक जैसे परिणाम मिलना। Validity दूसरा सवाल पूछती है: क्या उपकरण वही मापता है जिसे मापने का वह दावा करता है?
+N: 37
+T: Pope, मौलिकता
+Q: किसने कहा कि लेखक मौलिक विचार का दावा नहीं कर सकता, वह केवल दूसरों के पहले से सोचे हुए को सही ढंग से प्रस्तुत करने का दावा कर सकता है?
+EXP: यह neoclassical दृष्टि है और *An Essay on Criticism* में Pope की पंक्ति "What oft was thought, but ne'er so well expressed" के क़रीब है। Pound का नारा इसका उलटा था: "Make it new"।
+N: 38
+T: Quantitative research
+Q: कौन-सा शोध भौतिक और सामाजिक दुनिया को वस्तुओं की तरह देखता है और मानकीकृत आँकड़ों पर निर्भर रहता है?
+a) Empirical (अनुभवजन्य)
+b) Action (क्रियात्मक)
+c) Quantitative (मात्रात्मक)
+d) Qualitative (गुणात्मक)
+EXP: Quantitative research चीज़ों को मानक रूप में, गिनी जा सकने वाली इकाइयों में मापता है। Qualitative research अर्थ और अनुभव के साथ काम करता है, और action research किसी काम का अध्ययन करते हुए उसी को सुधारने की कोशिश करता है।
+N: 39
+T: शोध विधियाँ
+Q: मापन, प्रतिचयन (sampling), case study, survey और प्रयोग से जुड़ी सामग्री में शोध-अभिकल्प (research design) के जो मुख्य सिद्धांत एक साथ रखे जाते हैं, उन्हें क्या कहते हैं?
+EXP: Survey, case study और प्रयोग methods हैं, यानी प्रमाण इकट्ठा करने और सँभालने के तरीक़े। Methodology इससे बड़ी चीज़ है: यह तर्क कि वे तरीक़े उस प्रश्न के लिए ठीक क्यों हैं।
+N: 40
+T: Booker Prize
+Q: Booker Prize के बारे में कौन-सा कथन सही नहीं है?
+a) यह एक प्रतिष्ठित ब्रिटिश पुरस्कार है जो हर साल किसी पूरे उपन्यास को दिया जाता है।
+b) पात्र लेखक का UK और Commonwealth का होना ज़रूरी है।
+c) इसकी स्थापना 1968 में बहुराष्ट्रीय कंपनी Booker McDonald ने की।
+d) इसकी स्थापना Prix Goncourt के समकक्ष पुरस्कार के रूप में हुई।
+EXP: दो कथन ग़लत हैं, और अंतिम key दोनों को स्वीकार करती है। स्थापना करने वाली कंपनी Booker McConnell थी, "Booker McDonald" नहीं। और 2014 से यह पुरस्कार किसी भी राष्ट्रीयता के उन लेखकों के लिए खुला है जो अंग्रेज़ी में लिखते हैं और UK या Ireland में प्रकाशित होते हैं।
+N: 41
+T: Shakespeare, नाटकों का कालक्रम
+Q: Shakespeare के इन नाटकों को उनके मंचन या प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: *The Taming of the Shrew* शुरुआती comedy है (लगभग 1590-92)। फिर आते हैं *Romeo and Juliet* (लगभग 1595), *Much Ado About Nothing* (लगभग 1598), *Twelfth Night* (लगभग 1601) और बाद के दौर का romance *The Winter's Tale* (लगभग 1610)।
+N: 42
+T: छपाई का शुरुआती इतिहास
+Q: इन घटनाओं को कालक्रम में लगाइए।
+A. Caxton ने Malory की *Morte Darthur* छापी
+B. Caxton ने अपना छापाख़ाना लगाया
+C. Gutenberg ने Germany के Mainz में Bible छापी
+D. Caxton की *History of Troy*, अंग्रेज़ी में छपी पहली किताब
+E. John Wycliffe का Bible का अंग्रेज़ी अनुवाद
+EXP: Wycliffite Bible 1380 के दशक की है, Gutenberg की Bible लगभग 1455 की, Caxton की Troy वाली किताब लगभग 1473-74 की, उनका Westminster का छापाख़ाना 1476 का और *Morte Darthur* 1485 की। जाल D का B से पहले होना है: Troy वाली किताब विदेश में छपी थी, Caxton के England में काम जमाने से पहले।
+N: 43
+T: African American लेखक, जन्म के क्रम में
+Q: इन Black American लेखकों को जन्म के क्रम में लगाइए।
+[list]
+EXP: Hughes का जन्म सदी की शुरुआत में हुआ (1901 या 1902), फिर Baldwin (1924), Angelou (1928), Morrison (1931) और Walker (1944) का।
+N: 44
+T: Dostoevsky, कालक्रम
+Q: Dostoevsky की इन रचनाओं को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: *Poor Folk* (1846) उनका पहला उपन्यास था। फिर आते हैं *Notes from Underground* (1864), *Crime and Punishment* (1866), *The Idiot* (1868-69) और *The Brothers Karamazov* (1879-80)।
+N: 45
+T: Atwood, कालक्रम
+Q: Margaret Atwood के इन उपन्यासों को कालक्रम में लगाइए।
+[list]
+EXP: तारीख़ें हैं: *The Edible Woman* 1969, *Lady Oracle* 1976, *The Handmaid's Tale* 1985, *The Robber Bride* 1993 और *The Blind Assassin* 2000, जिसे Booker Prize मिला।
+N: 46
+T: भारतीय अंग्रेज़ी कवि, जन्म के क्रम में
+Q: अंग्रेज़ी के इन भारतीय लेखकों को जन्म के क्रम में लगाइए।
+[list]
+EXP: जन्म के वर्ष हैं: Derozio 1809, Madhusudan Dutt 1824, Toru Dutt 1856, Manmohan Ghose 1869 और Sarojini Naidu 1879। Derozio सबसे पहले और Naidu सबसे आख़िर में हैं, और विकल्प चुनने के लिए इतना काफ़ी है।
+N: 47
+T: R. K. Narayan, कालक्रम
+Q: R. K. Narayan की इन कथा-रचनाओं को कालक्रम में लगाइए।
+[list]
+EXP: क्रम है: *The Bachelor of Arts* 1937, *The English Teacher* 1945, *The Financial Expert* 1952, *The Guide* 1958 और *The Vendor of Sweets* 1967।
+N: 48
+T: Renaissance और Reformation, कालक्रम
+Q: इन रचनाओं को कालक्रम में लगाइए।
+A. Ariosto की *Orlando Furioso*
+B. Wittenberg में Martin Luther की Ninety-five Theses
+C. Thomas Cranmer की पहली *Book of Common Prayer*
+D. Thomas More की *Utopia*
+E. Machiavelli की *The Prince*
+EXP: key *The Prince* को उसके लिखे जाने के वर्ष (1513) से गिनती है। फिर *Utopia* (1516), Luther की theses (1517), *Orlando Furioso* का अंतिम रूप (1532) और प्रार्थना-पुस्तक (1549)। ध्यान दीजिए कि *The Prince* छपी 1532 में ही, और *Orlando* पहली बार 1516 में आई थी। इसलिए यहाँ इस बात से फ़र्क़ पड़ता है कि कौन-सी तारीख़ ली गई।
+N: 49
+T: Achebe, कालक्रम
+Q: Chinua Achebe के इन उपन्यासों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: तारीख़ें हैं: *Things Fall Apart* 1958, *No Longer at Ease* 1960, *Arrow of God* 1964, *A Man of the People* 1966 और *Anthills of the Savannah* 1987।
+N: 50
+T: भारतीय अंग्रेज़ी नाटककार, जन्म के क्रम में
+Q: इन भारतीय नाटककारों को जन्म के क्रम में लगाइए।
+[list]
+EXP: Ezekiel (1924) और Currimbhoy (1928) पुरानी पीढ़ी के हैं। Gurcharan Das का जन्म 1943 में, Cyrus Mistry का 1956 में और Mahesh Dattani का 1958 में हुआ।
+N: 51
+T: Morrison, कालक्रम
+Q: Toni Morrison के इन उपन्यासों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: *The Bluest Eye* (1970) उनका पहला उपन्यास था, फिर *Song of Solomon* (1977), *Tar Baby* (1981), *Beloved* (1987) और *Jazz* (1992)।
+N: 52
+T: Rushdie, कालक्रम
+Q: Salman Rushdie के इन उपन्यासों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: *Grimus* (1975) उनका पहला उपन्यास था, *Midnight's Children* (1981) की प्रसिद्धि से पहले का। फिर आते हैं *The Moor's Last Sigh* (1995), *The Ground Beneath Her Feet* (1999) और *Fury* (2001)।
+N: 53
+T: Partition की फ़िल्में
+Q: Partition के बारे में बनी इन फ़िल्मों को उनके प्रदर्शन या निर्माण के क्रम में लगाइए।
+[list]
+EXP: *Chinnamul* (1950) सबसे पहली है। उसके बाद Ritwik Ghatak की *Subarnarekha* (1960 का दशक), M. S. Sathyu की *Garm Hawa* (1973), Govind Nihalani की *Tamas* (1988) और Sabiha Sumar की *Khamosh Pani* (2003) आती हैं।
+N: 54
+T: American drama, कालक्रम
+Q: इन नाटकों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: NTA ने यह प्रश्न हटा दिया। पहले मंचन के हिसाब से क्रम है: *The Glass Menagerie* (1944), *The Iceman Cometh* (1946), *Death of a Salesman* (1949), *Twelve Angry Men* (1954, television नाटक के रूप में) और *Who's Afraid of Virginia Woolf?* (1962)। कोई विकल्प यह क्रम नहीं देता।
+N: 55
+T: विश्व साहित्य, कालक्रम
+Q: इन रचनाओं को प्रकाशन वर्ष के बढ़ते क्रम में लगाइए।
+[list]
+EXP: Camus की कहानियाँ 1957 की हैं, Walcott का नाटक 1960 के दशक के आख़िर का और Soyinka का नाटक 1975 का। "Breast-Giver" अंग्रेज़ी में Gayatri Spivak के 1980 के दशक के अनुवाद से जानी जाती है, और *Diamond Dust* 2000 में आई।
+N: 56
+T: Plato, कविता पर दृष्टि
+Q: Plato कविता को क्या मानते थे?
+A. वास्तविकता की नक़ल (imitation)
+B. अपने आप में स्वतंत्र सत्ता
+C. वास्तविकता से दूर
+D. वास्तविकता की अभिव्यक्ति
+E. जीवन, जैसा वास्तविकता में अनुभव होता है
+EXP: Plato के लिए भौतिक दुनिया ख़ुद Ideas की नक़ल है, इसलिए कविता नक़ल की नक़ल है, सत्य से दो क़दम दूर (*Republic*, Book X)। इसलिए वह नक़ल भी है और वास्तविकता से दूर भी।
+N: 57
+T: Hellenistic दर्शन
+Q: इनमें से कौन-सी Hellenistic दर्शन की मुख्य धाराएँ हैं?
+[list]
+EXP: Cynics, Epicureans और Stoics Alexander the Great के समय और उसके बाद की Greek दुनिया के दार्शनिक संप्रदाय थे। Surrealism और Expressionism बीसवीं सदी के कला आंदोलन हैं।
+N: 58
+T: Abrams, *The Mirror and the Lamp*
+Q: M. H. Abrams की *The Mirror and the Lamp* के बारे में कौन-से कथन सही हैं?
+A. यह अठारहवीं सदी के अंग्रेज़ी साहित्य को "mirror" कहती है।
+B. यह उन्नीसवीं सदी के अंग्रेज़ी साहित्य को "lamp" कहती है।
+C. यह उन्नीसवीं सदी के अंग्रेज़ी साहित्य को "mirror" कहती है।
+D. mirror ऐसे साहित्य का प्रतीक है जो बाहरी वास्तविकता का ठंडा, बौद्धिक प्रतिबिंब हो।
+E. mirror ऐसे साहित्य का प्रतीक है जो वह रोशनी हो जिसे कलाकार अपनी भीतरी और बाहरी दुनिया पर डालते हैं।
+EXP: mirror पुराना mimetic विचार है: कला दुनिया को प्रतिबिंबित करती है। lamp Romantic, expressive विचार है: कवि का मन अपनी रोशनी ख़ुद डालता है। इसलिए कथन E lamp का वर्णन करता है, mirror का नहीं।
+N: 60
+T: Cultures of space
+Q: cultures of space के बारे में कौन-से कथन सही नहीं हैं?
+A. Space का संबंध इस शक्ति से है कि पहुँच, प्रस्तुति (representation) और उपयोग पर नियंत्रण किसका हो।
+B. Space केवल ज़मीन या निर्मित क्षेत्र है।
+C. Space सामाजिक संबंधों और समुदायों पर असर डालता है।
+D. Space सामाजिक संबंधों से, सामाजिक रूप से रचा जाता है।
+E. लोगों के रोज़ के कामों से space का कोई संबंध नहीं है।
+EXP: Cultural studies, Henri Lefebvre के रास्ते पर, space को सामाजिक जीवन और सत्ता की उपज मानता है। उसे "केवल ज़मीन" कहना या रोज़ के जीवन से काट देना इस बात को नकारता है, इसलिए B और E ग़लत हैं।
+N: 61
+T: Lesbian and gay studies
+Q: इनमें से कौन lesbian and gay studies से नहीं जुड़े हैं?
+[list]
+EXP: John Wain और Elizabeth Jennings 1950 के दशक के Movement के लेखक माने जाते हैं। Jane Rule ने *Lesbian Images* लिखी, Dollimore ने *Sexual Dissidence*, और Dyer फ़िल्मों में gay लोगों के चित्रण पर लिखते हैं।
+N: 62
+T: Standpoint theory
+Q: standpoint के सिद्धांत के बारे में कौन-सी मान्यताएँ सही नहीं हैं (पेपर इसे Lacan से जोड़ता है)?
+A. सामाजिक स्थिति से कुछ संबंधों और कुछ तरह के ज्ञान को देखने की विशेष सुविधा मिल सकती है।
+B. हाशिये के या शोषित समूहों के पास ऐसी समझ हो सकती है जो प्रभुत्वशाली समूह के पास नहीं है।
+C. यह ऐसी स्थिति को बताता है जिसमें शोषित वर्ग अपनी वर्ग-चेतना (class consciousness) ज़रूर खो देता है।
+D. हाशिये के लोगों की दृष्टि सामाजिक गतिशीलता को समझने में हमारी मदद नहीं कर सकती।
+E. सामाजिक अंतर्विरोध और राजनीतिक संघर्ष counter-hegemonic मानदंडों को गढ़ सकते हैं।
+EXP: Standpoint theory कहती है कि हाशिये का जीवन सत्ता को ज़्यादा साफ़ दिखा सकता है, इसलिए C और D उसके विरुद्ध हैं। असल में यह सिद्धांत Nancy Hartsock और Sandra Harding जैसी feminist विचारकों से जुड़ा है, Lacan से नहीं।
+N: 63
+T: Metaphysical Society
+Q: इनमें से कौन Metaphysical Society से जुड़े थे, जिसकी स्थापना 1869 में Sir James Knowles ने की?
+[list]
+EXP: यह संस्था आस्तिकों और संशयवादियों को आस्था और विज्ञान पर बहस के लिए साथ लाई। Huxley, Tennyson और Gladstone इसके सदस्य थे। कहा जाता है कि Huxley ने "agnostic" शब्द इसी माहौल में गढ़ा। Browning और Arnold इसमें शामिल नहीं हुए।
+N: 64
+T: Polis
+Q: Greek शब्द *polis* किसे बताता है?
+A. सामाजिक ढाँचा
+B. राजनीतिक ढाँचा
+C. क़ानूनी ढाँचा
+D. नगर-राज्य (city-state)
+E. Barbarians
+EXP: *Polis* Greek नगर-राज्य और उसका राजनीतिक समुदाय था। "politics" और "police" शब्द इसी से आए हैं। "Barbarians" वे बाहरी लोग थे जो Greek नहीं बोलते थे।
+N: 65
+T: Kit-Cat Club
+Q: इनमें से कौन Kit-Cat Club से नहीं जुड़े थे?
+[list]
+EXP: Kit-Cat सत्रहवीं सदी के आख़िर और अठारहवीं सदी की शुरुआत का Whig club था, और Steele, Addison तथा Congreve इसके सदस्य थे। Etherege इससे पहले के Restoration दरबार के हैं। Johnson का जन्म 1709 में हुआ और उनका अपना Literary Club बहुत बाद में बना।
+N: 66
+T: Bakhtin, *The Dialogic Imagination*
+Q: पेपर के अनुसार Mikhail Bakhtin की *The Dialogic Imagination* के बारे में कौन-से कथन सही हैं?
+A. यह polyphony का सिद्धांत विकसित करती है।
+B. यह मानती है कि भाषा काल्पनिक है।
+C. यह मानती है कि भाषा गतिशील रूप से विकसित होती रहती है।
+D. यह तर्क देती है कि भाषा पर उसे पैदा करने वाली संस्कृति का असर पड़ता है, और वह ख़ुद भी उस संस्कृति को गढ़ने में मदद करती है।
+E. यह कल्पनाशील भाषा का सिद्धांत विकसित करती है।
+EXP: Bakhtin भाषा को जीवित, सामाजिक और हमेशा बदलती चीज़ मानते हैं, इसलिए C और D ठीक बैठते हैं, और B तथा E हट जाते हैं। Polyphony, यानी एक उपन्यास में कई स्वतंत्र आवाज़ें, सबसे विस्तार से Dostoevsky पर उनकी किताब में है।
+N: 67
+T: Phonetics
+Q: phonetics किसका अध्ययन है?
+A. वाक् ध्वनियों का उत्पादन
+B. वाक् ध्वनियों का ग्रहण (सुनना)
+C. वाक् ध्वनियों का संचरण
+D. वाक् ध्वनियों का pattern
+E. शब्द-निर्माण
+EXP: Phonetics वाक् ध्वनियों को भौतिक घटना के रूप में पढ़ता है: वे कैसे बनती हैं, कैसे पहुँचती हैं और कैसे सुनी जाती हैं। किसी भाषा में ध्वनियों का pattern phonology है, और शब्द-निर्माण morphology है। ग्रहण (B) भी phonetics में आता है, पर कोई विकल्प उसे A और C के साथ नहीं रखता।
+N: 68
+T: Virgil, *Aeneid*
+Q: Virgil के Latin epic *Aeneid* के बारे में कौन-से कथन सही हैं?
+A. यह Aeneas की अलग-अलग दंतकथाओं को साथ लाता है और उसे Roman महानता का संस्थापक बनाता है।
+B. यह Rome की स्थापना की दंतकथा सुनाता है।
+C. यह Lavinium की स्थापना की दंतकथा सुनाता है।
+D. इसकी पहली छह पुस्तकें Aeneas की यात्रा बताती हैं और Homer की *Odyssey* के ढाँचे पर हैं।
+E. इसकी अंतिम छह पुस्तकें Aeneas की यात्रा बताती हैं और Homer की *Odyssey* के ढाँचे पर हैं।
+EXP: Aeneas Lavinium की स्थापना करता है। Rome की स्थापना कई पीढ़ियों बाद Romulus करता है, इसलिए B जाल है। Books 1-6 की भटकन *Odyssey* के ढंग की है और Books 7-12 के युद्ध *Iliad* के ढंग के।
+N: 69
+T: Jung, collective unconscious
+Q: "collective unconscious" के बारे में कौन-से कथन सही हैं?
+A. यह धारणा Sigmund Freud ने दी।
+B. यह धारणा Carl Jung ने दी।
+C. इसमें archetypes, यानी सबमें मिलने वाली आदिम छवियाँ और विचार होते हैं।
+D. इसमें अचेतन में जमा stereotypes और निजी अनुभव होते हैं।
+E. यह पूरी मानवता के साझे अचेतन को बताता है, जो मस्तिष्क की विरासत में मिली बनावट से आता है।
+EXP: Jung ने collective unconscious को, जो साझा है और archetypes से बना है, personal unconscious से अलग किया, जिसमें निजी अनुभव रहते हैं। कथन D निजी वाले का वर्णन है।
+N: 70
+T: Neo-Platonism
+Q: पेपर के अनुसार इनमें से किन्होंने Neo-Platonism की स्थापना की?
+[list]
+EXP: तीसरी सदी CE के Plotinus इसके संस्थापक हैं। उनके शिष्य Porphyry ने उनकी *Enneads* का संपादन किया और उनकी शिक्षा फैलाई। विचार सदियों पहले Plato से आए, पर यह संप्रदाय उन्होंने नहीं बनाया।
+N: 71
+T: Sitwell, abstract poem
+Q: "abstract poem" के बारे में कौन-से कथन सही हैं?
+A. यह शब्द Edith Sitwell ने गढ़ा।
+B. यह ऐसी कविता है जिसमें शब्द अपनी ध्वनि के लिए चुने जाते हैं।
+C. यह ऐसी कविता है जिसमें शब्द बिंब और प्रतीक के लिए चुने जाते हैं।
+D. यह शब्द W. H. Auden ने गढ़ा।
+E. यह ऐसी कविता है जिसमें शब्द मुख्य रूप से अपने अर्थ के लिए प्रयोग नहीं होते।
+EXP: Edith Sitwell ने यह शब्द ऐसी कविताओं के लिए प्रयोग किया जो ध्वनि के patterns से बनी हों, जैसे abstract painting रंग और आकार से बनती है। आम उदाहरण उनकी *Façade* है।
+N: 72
+T: Graphic narratives, बिना शब्दों के
+Q: इनमें से कौन बिना शब्दों वाली graphic narratives के रचनाकार हैं?
+[list]
+EXP: *River of Stories* के रचनाकार Orijit Sen और *Moonward* के रचनाकार Appupen भारतीय comics कलाकार हैं। Fuller और Hecht कवि हैं, और Monbiot पर्यावरण पर लिखने वाले पत्रकार।
+N: 73
+T: Saussure और Durkheim
+Q: भाषा के संदर्भ में "social fact" और "collective consciousness" शब्दों का प्रयोग किन्होंने किया?
+[list]
+EXP: "Social fact" और "collective consciousness" समाजशास्त्र में Durkheim के शब्द हैं। Saussure की *langue* ऐसी व्यवस्था है जो पूरे समुदाय की साझी है और किसी एक बोलने वाले की नहीं। इसलिए उसे अक्सर इसी अर्थ में social fact कहकर समझाया जाता है।
+N: 74
+T: Wollstonecraft
+Q: इनमें से कौन-सी रचनाएँ Mary Wollstonecraft ने नहीं लिखीं?
+[list]
+EXP: उनके असली शीर्षक हैं *Thoughts on the Education of Daughters* (1787), *A Vindication of the Rights of Men* (1790), *A Vindication of the Rights of Woman* (1792) और अधूरा उपन्यास *Maria: or, The Wrongs of Woman*। A और C इन्हीं के बदले हुए रूप हैं।
+N: 75
+T: Wittgenstein, भाषा की सीमाएँ
+Q: Wittgenstein का विचार है कि भाषा की सीमाएँ विचार की सीमाएँ तय करती हैं। इसका क्या अर्थ है?
+A. भाषा की संरचना उसका अर्थ तय करती है।
+B. अभिप्रेत अर्थ भाषा की संरचना तय करता है।
+C. जिसे सार्थक रूप से परिभाषित किया जा सके, उसे सोचा जा सकता है।
+D. संरचना और अर्थ एक-दूसरे से स्वतंत्र हैं।
+E. विचार भाषा से पहले आता है।
+EXP: *Tractatus* में Wittgenstein कहते हैं: "The limits of my language mean the limits of my world"। विचार उतना ही फैल सकता है जितना भाषा कह सकती है। इसलिए यह कहना कि विचार पहले आता है (E) या संरचना से फ़र्क़ नहीं पड़ता (D), उनके विरुद्ध है।
+N: 76
+T: Saussure, langue और parole
+Q: शब्दों का उनके अर्थों से मिलान कीजिए।
+| A. *Langue* | I. पहुँचाया गया अर्थ |
+| B. *Parole* | II. समाज की साझी भाषा |
+| C. Signifier | III. बोलना (speech) |
+| D. Signified | IV. शब्द |
+EXP: *Langue* साझी व्यवस्था है और *parole* किसी एक व्यक्ति का बोलना। Signifier ध्वनि या लिखित रूप है, और signified वह धारणा जो उससे मन में उठती है।
+N: 77
+T: अनुवाद के सिद्धांत
+Q: अनुवाद के हर सिद्धांत या धारणा का उसे विकसित करने वाले व्यक्ति से मिलान कीजिए।
+[table]
+EXP: Even-Zohar साहित्य को व्यवस्थाओं की व्यवस्था मानते हैं, और Vermeer अनुवाद को उसके उद्देश्य से परखते हैं (*skopos* Greek में लक्ष्य को कहते हैं)। Gutt ने Sperber और Wilson की relevance theory को अनुवाद पर लागू किया, और House overt और covert translation का अंतर दिखाती हैं।
+N: 78
+T: Australia के Aboriginal लेखक
+Q: Australia की Aboriginal रचनाओं का उनके लेखकों से मिलान कीजिए।
+[table]
+EXP: *My Place* (1987) Sally Morgan की जीवन-कथा है और *Plains of Promise* (1997) Alexis Wright का पहला उपन्यास। ये दो जोड़े ही विकल्प तय कर देते हैं। Wright ने बाद में *Carpentaria* लिखा।
+N: 79
+T: मूल निवासियों के अधिकार, Australia
+Q: घटनाओं का उनके वर्षों से मिलान कीजिए।
+| A. International Year of the World's Indigenous People (विश्व के मूल निवासियों का अंतरराष्ट्रीय वर्ष) | I. 1998 |
+| B. Australia की संसद ने Stolen Generations से औपचारिक माफ़ी माँगी | II. 1993 |
+| C. White Australia Policy का औपचारिक अंत | III. 1973 |
+| D. पहला National Sorry Day | IV. 2008 |
+EXP: प्रधानमंत्री Kevin Rudd ने फ़रवरी 2008 में माफ़ी माँगी। पहला Sorry Day मई 1998 में मनाया गया, Stolen Generations पर आई *Bringing Them Home* रिपोर्ट के एक साल बाद।
+N: 80
+T: साहित्य का Nobel Prize
+Q: लेखकों का उनके Nobel Prize के वर्ष से मिलान कीजिए, जैसा पेपर में दिया है।
+[table]
+EXP: Soyinka को 1986 में मिला, और वे पहले Black African विजेता थे। Gordimer को 1991 में और Coetzee को 2003 में मिला। इसलिए बचा हुआ वर्ष Walcott का है। जाँच: Walcott को पुरस्कार 1992 में मिला था; 1993 का पुरस्कार Toni Morrison को मिला।
+N: 81
+T: भारतीय अंग्रेज़ी कथा-साहित्य, लेखक
+Q: रचनाओं का उनके लेखकों से मिलान कीजिए।
+[table]
+EXP: *Tales from Firozsha Baag* (1987) Bombay की एक पारसी आवासीय इमारत के बारे में Mistry का कहानी-संग्रह है। *The Thousand Faces of Night* (1992) Hariharan का पहला उपन्यास है, जिसे Commonwealth Writers' Prize मिला।
+N: 82
+T: विकलांगता की कथाएँ
+Q: विकलांगता के बारे में लिखी इन कथाओं का उनके लेखकों से मिलान कीजिए।
+[table]
+EXP: *A Time to Dance* Bharatanatyam की एक नर्तकी की कहानी है जो एक पैर खो देती है, और *Almond* एक कोरियाई लड़के की, जो भावनाएँ महसूस नहीं कर पाता। Ryan की नायिका autistic है, और Zevin के game designers में से एक ख़राब पैर के साथ जीता है।
+N: 83
+T: Nursery rhymes
+Q: nursery rhymes का उनके लेखकों से मिलान कीजिए।
+[table]
+EXP: "Twinkle, Twinkle" Jane Taylor की कविता "The Star" (1806) से आती है, जो उन्होंने अपनी बहन Ann के साथ छपवाई। William Miller Scotland के कवि थे और Sarah Josepha Hale अमेरिकी संपादक थीं।
+N: 84
+T: साहित्यिक शब्द
+Q: शब्दों का उनके अर्थों से मिलान कीजिए।
+| A. Heteroglossia | I. असर पैदा करने के लिए जान-बूझकर की गई मूर्खता या बेतुकी बात |
+| B. Homosociality | II. epics में प्रयोग होने वाली भाषाओं की विविधता |
+| C. Mathnavi | III. एक ही लिंग के लोगों के संबंध, जो ज़रूरी नहीं कि यौन संबंध हों |
+| D. Morology | IV. तुकांत couplets में लिखी लंबी कथात्मक epic या वीर-कविता |
+EXP: शब्दों की जड़ें मदद करती हैं: *hetero* और *glossa* मिलकर "अलग-अलग ज़बानें" बनते हैं, और *moros* Greek में "मूर्ख" है। Bakhtin ने heteroglossia का प्रयोग मुख्य रूप से उपन्यास के लिए किया, और Eve Sedgwick ने *Between Men* में homosocial desire को एक मुख्य शब्द बनाया।
+N: 85
+T: भाषा, रचनाएँ और शब्द
+Q: भाषा से जुड़ी रचनाओं और विवरणों का सही नाम या शब्द से मिलान कीजिए।
+| A. *The Language Instinct* | I. Steven Pinker |
+| B. *Reflections on Language* | II. Noam Chomsky |
+| C. भाषा का ऐसा रूप जो बहुभाषी समुदाय में किसी ख़ास काम के लिए प्रयोग हो | III. Creole या creolisation |
+| D. भाषा का ऐसा साझा रूप जो अलग-अलग संस्कृतियों के लोगों के लिए हो | IV. Diglossia |
+EXP: Diglossia में एक समुदाय अलग-अलग कामों के लिए भाषा का "high" और "low" रूप इस्तेमाल करता है। Creole अलग-अलग भाषाएँ बोलने वालों के संपर्क से पनपती है और फिर मातृभाषा बन जाती है। असली चुनाव (a) और (c) के बीच है, जिनमें ये दोनों आपस में बदले हुए हैं।
+N: 86
+T: भारतीय अंग्रेज़ी लेखन, लेखक
+Q: रचनाओं का उनके लेखकों से मिलान कीजिए।
+[table]
+EXP: Dattani की रचना नाटक है, Seth की *The Golden Gate* (1986) पद्य में लिखा उपन्यास, R. Raj Rao की *The Boyfriend* (2003) Bombay की पृष्ठभूमि वाला gay उपन्यास और Chandra की किताब आपस में जुड़ी कहानियों का संग्रह।
+N: 87
+T: Postcolonial शब्द
+Q: postcolonial शब्दों का उन विचारकों से मिलान कीजिए जिन्होंने उन्हें गढ़ा या प्रयोग किया।
+[table]
+EXP: Crosby की *Ecological Imperialism* (1986) दिखाती है कि यूरोपीय पौधों, जानवरों और बीमारियों ने उपनिवेश बनाने में कैसे मदद की। Young की *Colonial Desire* (1995) hybridity और नस्ल का अध्ययन है। Third Space संस्कृति की बीच वाली जगह के लिए Bhabha का दिया नाम है।
+N: 88
+T: जर्मन दर्शन, लेखक और रचनाएँ
+Q: रचनाओं का उनके लेखकों से मिलान कीजिए।
+[table]
+EXP: Kant की तीसरी *Critique* (1790) सुंदरता और sublime के बारे में है, और Hegel की *Phenomenology* 1807 में आई। Heidegger की रचना 1933 की है, जब वे Freiburg University के प्रमुख के रूप में Nazi शासन का समर्थन कर रहे थे।
+N: 89
+T: नाटक के भाग
+Q: नाटक के शब्दों का उनके अर्थों से मिलान कीजिए।
+| A. Catastrophe | I. नाटक या कथात्मक कविता का परिचय देने वाला भाग |
+| B. Epitasis | II. अंतिम घटना जो कथानक का सुलझना पूरा करती है, ख़ासकर tragedy में |
+| C. Protasis | III. नाटक के climax से ठीक पहले की नाटकीय उलझन |
+| D. Catastasis | IV. वह भाग जो मुख्य घटनाक्रम को विकसित करता है और catastrophe तक ले जाता है |
+EXP: classical क्रम है: protasis (आरंभ), epitasis (उठता घटनाक्रम), catastasis (पतन से पहले की ऊँचाई) और catastrophe (अंत)। *Pro* का अर्थ "पहले" है, इससे C-I तय होता है और केवल (b) और (c) बचते हैं।
+N: 90
+T: भारतीय अंग्रेज़ी कविता, कवि
+Q: कविताओं का उन्हें लिखने वाले भारतीय कवियों से मिलान कीजिए।
+[table]
+EXP: इनमें Ezekiel की "Night of the Scorpion" सबसे मशहूर है, और A को IV से केवल विकल्प (c) जोड़ता है। "The Looking Glass" Kamala Das की बेबाक प्रेम कविता है।
+N: 91
+T: Neruda, "Leaning into the Afternoons"
+Q: कविता में किस तरह की imagery है?
+a) प्रकृति के बिंब (natural imagery)
+b) युद्ध के बिंब
+c) शहर के बिंब
+d) Metaphysical बिंब
+EXP: समुद्र, किनारा, पक्षी, तारे और रात सब प्रकृति से लिए गए हैं। संकेत (signals) युद्ध की याद दिला सकते हैं, पर कविता में वे समुद्र के पार पुकारते एक व्यक्ति के हैं।
+N: 92
+T: Neruda, "Leaning into the Afternoons"
+Q: कविता का केंद्रीय विषय क्या है?
+a) अपनी खोज
+b) प्रेम और तड़प
+c) आत्म-संतुष्टि
+d) भाग्य और नियति
+EXP: वक्ता जो कुछ करता है, वह दूर बनी हुई एक स्त्री तक पहुँचने की कोशिश है। कविता Neruda की *Twenty Love Poems and a Song of Despair* (1924) से है।
+N: 93
+T: Neruda, "Leaning into the Afternoons"
+Q: कविता का mood कैसा है?
+a) उदास और गंभीर (sombre)
+b) व्यंग्यपूर्ण (sarcastic)
+c) उल्लास भरा (exhilarating)
+d) पुरानी यादों में डूबा (nostalgic)
+EXP: उदास जाल, अकेलापन और उतरती रात mood को अँधेरा और भारी बनाते हैं। "Nostalgic" लुभाता है, पर वक्ता किसी के लिए इस समय तड़प रहा है, बीते दिनों को प्यार से याद नहीं कर रहा।
+N: 94
+T: Neruda, "Leaning into the Afternoons"
+Q: "oceanic eyes" और "absent eyes" किसके उदाहरण हैं?
+EXP: दोनों वाक्यांशों का व्याकरणिक ढाँचा एक ही है: एक विशेषण और फिर "eyes"। दोहराया गया यही ढाँचा parallelism है। Anaphora के लिए पंक्तियों या उपवाक्यों के आरंभ में वही शब्द दोहराए जाने चाहिए।
+N: 96
+T: Bacon, "Of Suspicion"
+Q: गद्यांश के संदर्भ में इनमें से कौन-सी बात सही है?
+a) Henry VII ने लंबे समय तक निर्दयता से राज किया।
+b) संदेह विश्वास तक पहुँचने की एक सीढ़ी है।
+c) संदेह मनुष्य की आत्मा को मार देता है।
+d) शासकों को हर तरह का संदेह दबा देना चाहिए।
+EXP: Bacon अंत में संदेह को विश्वास से जोड़ते हैं, और पेपर यही चाहता है। Henry VII का नाम ऐसे व्यक्ति के रूप में आता है जो शक्की भी था और साहसी भी, निर्दयी शासक के रूप में नहीं। इसलिए (a) ऐसी बात जोड़ता है जो गद्यांश नहीं कहता।
+N: 97
+T: Bacon, "Of Suspicion"
+Q: गद्यांश के अनुसार संदेह दूर करने में क्या मदद करता है?
+a) मज़बूत शरीर
+b) बातचीत और जानकारी
+c) अवलोकन
+d) हमेशा की मित्रता (eternal alliance)
+EXP: Bacon कहते हैं कि लोग ज़्यादा शक इसलिए करते हैं कि वे कम जानते हैं। इसलिए उन्हें ज़्यादा जानना चाहिए और जिस पर शक है उससे खुलकर बात करनी चाहिए। निबंध में "stout" का अर्थ साहसी है, मज़बूत शरीर वाला नहीं।
+N: 98
+T: Bacon, "Of Suspicion"
+Q: गद्यांश में "guarded" शब्द का क्या अर्थ है?
+a) रक्षा करना
+b) पास में रखना
+c) नियंत्रण में रखना
+d) एक सैनिक अभ्यास
+EXP: संदेह को "repressed, or at the least well guarded" होना चाहिए, यानी क़ाबू में रखा हुआ। आम अर्थ "रक्षा करना" यहाँ का जाल है: संदेह की रक्षा कोई नहीं करना चाहता।
+N: 99
+T: Bacon, "Of Suspicion"
+Q: गद्यांश का मुख्य विषय क्या है?
+a) वर्चस्व बनाए रखने की चुनौतियाँ
+b) निजी संबंधों का महत्व
+c) संदेह को सही परिप्रेक्ष्य में रखना
+d) डरपोक और साहसी लोगों का अंतर
+EXP: पूरा गद्यांश संदेह को तौलता है: वह क्या करता है, किसे नुक़सान पहुँचाता है और उससे कैसे निपटें। डरपोक और साहसी स्वभाव का अंतर उस तर्क का केवल एक क़दम है।
+N: 100
+T: Bacon, "Of Suspicion"
+Q: गद्यांश का tone मुख्य रूप से कैसा है?
+a) पुरानी यादों वाला और भावुक
+b) जल्दी और घबराहट वाला
+c) तटस्थ और चिंतनशील
+d) रहस्य भरा और नाटकीय
+EXP: Bacon ठंडे, संतुलित, सूक्ति जैसे वाक्य लिखते हैं और भावना दिखाए बिना सलाह देते हैं। उनके *Essays* का आम ढंग यही है।

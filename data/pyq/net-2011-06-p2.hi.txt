@@ -1,0 +1,283 @@
+N: 1
+T: Dickens, The Old Curiosity Shop
+Q: Little Nell, Dickens के किस उपन्यास की पात्र है?
+EXP: Nell Trent अपने नाना के साथ उसी दुकान में रहती है जिसके नाम पर उपन्यास का शीर्षक है, और दुष्ट बौने Quilp से बचने के लिए उनके साथ भाग निकलती है। धारावाहिक (1840-41) के अंतिम भाग में उसकी मृत्यु ने Atlantic के दोनों ओर के पाठकों को भावुक कर दिया था।
+
+N: 2
+T: R. K. Narayan, Malgudi
+Q: अंग्रेज़ी में लिखने वाले किस भारतीय लेखक ने ऐसा काल्पनिक स्थान रचा है जिसे पाठक पहचान सकते हैं?
+EXP: Narayan के अधिकतर उपन्यास और कहानियाँ Malgudi में घटती हैं। यह दक्षिण भारत का एक कस्बा है जो पहली बार *Swami and Friends* (1935) में आता है। Raja Rao का Kanthapura भी एक कल्पित गाँव है, लेकिन वह एक ही उपन्यास का है, पूरे रचना-संसार का नहीं।
+
+N: 3
+T: Fish, reader-response criticism
+Q: इनमें से कौन formalist आलोचक नहीं है?
+EXP: Fish एक reader-response आलोचक हैं। वे कहते हैं कि अर्थ पाठक और उनकी "interpretive communities" बनाती हैं। Tate और Brooks अमेरिकी New Critics हैं, और *Seven Types of Ambiguity* में शब्दों का बारीक पाठ (close reading) Empson को उनके निकट रखता है।
+
+N: 4
+T: Sonnet, तुक-योजनाएँ (rhyme schemes)
+Q: Spenserian sonnet की तुक-योजना (rhyme scheme) क्या है?
+EXP: Spenser के रूप में हर quatrain अपनी अंतिम तुक अगले quatrain को सौंप देता है (पहले b, फिर c), इसलिए couplet से पहले के तीनों quatrain ज़ंजीर की तरह जुड़े रहते हैं। विकल्प b Shakespearean रूप है, जिसमें हर quatrain की तुकें नई होती हैं, और d Petrarchan रूप है।
+
+N: 5
+T: Marlowe, The Jew of Malta
+Q: Marlowe का कौन-सा पात्र लालच में पूरी तरह डूबा हुआ है?
+EXP: *The Jew of Malta* का धनी व्यापारी Barabas नाटक के आरंभ में अपना सोना गिनता दिखता है, यानी "infinite riches in a little room"। Marlowe के हर नायक की अपनी भूख है: Tamburlaine को सत्ता की, Faustus को ज्ञान की और Barabas को धन की।
+
+N: 6
+T: Tennyson, Idylls of the King
+Q: Arthur की कथाओं की योजना ने Tennyson की किस कृति की रचना को प्रभावित किया है?
+EXP: *Idylls of the King* बारह कविताओं की शृंखला है, जो 1859 से 1885 तक कई चरणों में छपी। यह King Arthur के दरबार के उत्थान और पतन की कथा है और अधिकतर Malory पर आधारित है। *In Memoriam* में भी एक Arthur का शोक है, लेकिन वे Tennyson के मित्र Arthur Hallam हैं।
+
+N: 7
+T: लेखक और उनके देश
+Q: लेखकों का उनके देशों से मिलान कीजिए।
+[table]
+कूट में संख्याएँ इसी क्रम में I, II, III, IV के लिए दी गई हैं।
+EXP: White ऑस्ट्रेलियाई हैं, इससे c और d बचते हैं। Gordimer दक्षिण अफ़्रीकी हैं, इससे केवल c बचता है। Keri Hulme को 1985 में *The Bone People* के लिए Booker Prize मिला था, जो New Zealand और Maori जीवन का उपन्यास है।
+
+N: 8
+T: Sonnet, तुक-योजनाएँ (rhyme schemes)
+Q: Shakespearean sonnet की तुक-योजना (rhyme scheme) क्या है?
+EXP: तीन quatrain, जिनमें हर बार नई तुकें आती हैं, और अंत में एक couplet: इस तरह कुल सात तुकें बनती हैं, A से G तक। विकल्प a Petrarchan रूप है और b जुड़ी हुई तुकों वाला Spenserian रूप, जिसमें केवल पाँच तुकें होती हैं।
+
+N: 9
+T: Arnold, The Study of Poetry
+Q: किस निबंध का दावा है कि कविता का भविष्य विराट (immense) है, क्योंकि उसमें मानव जाति को दिनोंदिन अधिक पक्का सहारा (an ever surer stay) मिलेगा?
+EXP: ये Arnold के 1880 के निबंध के आरंभिक शब्द हैं। वे तर्क देते हैं कि जैसे-जैसे आस्था कमज़ोर होगी, धर्म का बहुत-सा काम कविता सँभाल लेगी। Shelley भी बड़े दावे करते हैं, लेकिन उनका प्रसिद्ध दावा यह है कि कवि संसार के unacknowledged legislators (ऐसे विधि-निर्माता जिन्हें कोई मानता नहीं) हैं।
+
+N: 10
+T: Dystopian कथा-साहित्य
+Q: इनमें से कौन-सी रचना dystopia के बारे में नहीं है?
+EXP: Ballantyne की Victorian साहसिक कथा में तीन हँसमुख ब्रिटिश लड़के Pacific के एक द्वीप पर मज़े से रह लेते हैं। Golding ने *Lord of the Flies* (1954) इसी के एक अंधकारमय उत्तर के रूप में लिखा और Ralph तथा Jack नाम भी वही रखे। इसीलिए दोनों पुस्तकों को अक्सर साथ रखकर देखा जाता है।
+
+N: 11
+T: Bible का अनुवाद
+Q: इनमें से किसका संबंध Bible के अनुवाद से नहीं है?
+EXP: Sir Thomas Browne, Norwich के एक चिकित्सक थे, जिन्होंने *Religio Medici* और *Urn Burial* लिखीं। Wycliffe का नाम 1380 के दशक की पहली अंग्रेज़ी Bible से जुड़ा है, Tyndale ने 1526 में अपना New Testament छापा, और Coverdale ने 1535 में पहली पूरी छपी हुई अंग्रेज़ी Bible तैयार की।
+
+N: 12
+T: Tragedy की संरचना
+Q: इन चरणों को उस क्रम में रखिए जिसमें Shakespeare की tragedies की रचना होती है।
+I. Denouement
+II. Conflict
+III. Exposition
+IV. Climax
+EXP: Exposition पात्रों और स्थिति का परिचय देता है, फिर conflict बढ़ता है, climax निर्णायक मोड़ होता है, और denouement (फ़्रेंच में "गाँठ खोलना") नाटक को समाप्त करता है। नाटक का आरंभ exposition से और अंत denouement से ही होगा, इसलिए चुनाव केवल a और b के बीच है, और conflict को climax से पहले आना होगा।
+
+N: 13
+T: Hopkins, curtal sonnet
+Q: "curtal sonnet" पद किसने गढ़ा?
+EXP: Hopkins ने यह नाम अपने छोटे किए गए sonnets, "Pied Beauty" और "Peace", को दिया। इनमें पूरे sonnet का अनुपात बना रहता है, केवल आकार छोटा हो जाता है। Milton ने भी sonnet को बदला, लेकिन अर्थ को आठवीं पंक्ति के आगे बहने देकर।
+
+N: 14
+T: Collier, A Short View
+Q: *A Short View of the Immorality and Profaneness of the English Stage* (1698) नामक pamphlet किसने लिखा?
+EXP: Collier एक पादरी थे। उन्होंने Restoration comedy पर गंदी भाषा, पादरियों का मज़ाक उड़ाने और बुराई को बिना दंड के छोड़ देने का आरोप लगाया। Vanbrugh और Wycherley उनके निशाने पर थे, और Vanbrugh तथा Congreve ने उत्तर लिखे।
+
+N: 15
+T: Wilde, नाटक
+Q: इनमें से कौन-सा नाटक Oscar Wilde का नहीं है?
+EXP: *Saints and Sinners* (1884) Henry Arthur Jones का है, जो गंभीर problem plays लिखते थे। Wilde की चार society comedies हैं: *Lady Windermere's Fan*, *A Woman of No Importance*, *An Ideal Husband* और *The Importance of Being Earnest*। ये सभी 1892 से 1895 के बीच मंचित हुईं।
+
+N: 16
+T: Dickens, कालक्रम
+Q: Dickens के इन उपन्यासों को समय के क्रम में रखिए।
+1. *Great Expectations*
+2. *Hard Times*
+3. *Bleak House*
+4. *A Tale of Two Cities*
+EXP: *Bleak House* (1852-53), *Hard Times* (1854), *A Tale of Two Cities* (1859), *Great Expectations* (1860-61)। याद रखिए कि लंबा *Bleak House*, छोटे *Hard Times* से ठीक पहले आया था, क्योंकि केवल विकल्प a इसी से शुरू होता है।
+
+N: 17
+T: Kyd, The Spanish Tragedy
+Q: Thomas Kyd के *The Spanish Tragedy* में किसका प्रभाव दिखता है?
+EXP: प्रेत, बदले की पुकार, लंबे भाषण और लाशों का ढेर, सब Seneca की रोमन tragedies से आते हैं। Plautus यहाँ जाल है: वे अंग्रेज़ी comedy के आदर्श थे, जैसे *Ralph Roister Doister* में।
+
+N: 18
+T: T. S. Eliot, The Waste Land
+Q: Eliot के *The Waste Land* के अंतिम प्रकाशित रूप में कितनी पंक्तियाँ हैं?
+a) 334 पंक्तियाँ
+b) 433 पंक्तियाँ
+c) 373 पंक्तियाँ
+d) 423 पंक्तियाँ
+EXP: छपे हुए संस्करणों में पंक्तियों की प्रचलित गिनती 433 है, पाँच खंडों में। इससे पहले Ezra Pound ने कहीं अधिक लंबे मसौदे को काटा था। विकल्प a में यही अंक दूसरे क्रम में हैं, इसलिए संख्या ध्यान से याद कीजिए।
+
+N: 19
+T: Rhys, Wide Sargasso Sea
+Q: Jean Rhys का *Wide Sargasso Sea* कहाँ घटित होता है?
+a) Congo क्षेत्र
+b) Niger Delta
+c) Caribbean
+d) अफ़्रीकी Savannah
+EXP: यह उपन्यास (1966) *Jane Eyre* की Bertha Mason का पहले का जीवन दिखाता है, जिसका नाम यहाँ Antoinette है, और यह Jamaica तथा West Indies के एक और द्वीप पर घटता है। केवल इसका छोटा-सा अंतिम भाग इंग्लैंड की अटारी में पहुँचता है। Rhys का अपना जन्म Dominica में हुआ था।
+
+N: 20
+T: अलंकार, prolepsis
+Q: घायल Hamlet, Horatio से कहता है, "I am dead." यह किसका उदाहरण है?
+EXP: Prolepsis भविष्य की घटना को ऐसे कहता है मानो वह हो चुकी हो, और यह कहते समय Hamlet अभी जीवित है। Protasis नाटक का आरंभिक भाग है, और anacrusis कविता की पंक्ति के आरंभ में आने वाला एक अतिरिक्त कमज़ोर (weak) syllable है।
+
+N: 21
+T: Walpole, The Castle of Otranto
+Q: *The Castle of Otranto* किसका उदाहरण है?
+EXP: Horace Walpole की 1764 की इस पुस्तक से Gothic novel की शुरुआत हुई, जिसमें भुतहा क़िला, विशाल helmet और वंश पर लगा अभिशाप है। इसके दूसरे संस्करण का उपशीर्षक था "A Gothic Story"। Walpole ने यह ज़रूर कहा था कि वे पुराने और नए romance को मिला रहे हैं, लेकिन सटीक नाम "Gothic" ही है।
+
+N: 22
+T: Thomson (James, B.V.), The City of Dreadful Night
+Q: Victorian युग के अंतिम दौर की निराशा की लंबी कविता *The City of Dreadful Night* किसने लिखी?
+EXP: यह कविता 1874 में आई और London को नींद-विहीन निराशा का शहर बना देती है। ये Victorian James Thomson हैं, जो "B.V." नाम से लिखते थे, न कि अठारहवीं शताब्दी के वे James Thomson जिन्होंने *The Seasons* लिखी।
+
+N: 23
+T: Naipaul, A Bend in the River
+Q: V. S. Naipaul का कौन-सा उपन्यास अफ़्रीका में घटता है और Joseph Conrad की याद दिलाता है?
+EXP: *A Bend in the River* (1979) का नायक Salim भारतीय मूल का व्यापारी है, जो एक नए स्वतंत्र अफ़्रीकी देश के बहुत भीतर बसे कस्बे में रहता है। नदी और परिवेश *Heart of Darkness* की याद दिलाते हैं। *The Mystic Masseur* और *A House for Mr Biswas* Trinidad के उपन्यास हैं, और *The Mimic Men* एक कल्पित Caribbean द्वीप और London का।
+
+N: 24
+T: Pope, The Rape of the Lock
+Q: *The Rape of the Lock* में Belinda के पालतू छोटे कुत्ते (lapdog) का नाम क्या है?
+EXP: Shock, Canto I में अपनी मालकिन को जीभ से चाटकर जगाता है, और Canto II में स्वयं Ariel को उसकी रखवाली सौंपी जाती है। लंबे, उलझे बालों वाले lapdog के लिए यह नाम आम था, और कुत्ते को इतना महत्व देना mock-heroic हास्य का हिस्सा है।
+
+N: 25
+T: Kingsley Amis, उपन्यास
+Q: *You Can't Do Both* उपन्यास किसने लिखा?
+EXP: Kingsley Amis का यह बाद का उपन्यास (1994) उनकी अपनी युवावस्था और पिता से उनके झगड़े पर आधारित है। वे *Lucky Jim* (1954) के लिए कहीं अधिक जाने जाते हैं, और यह सीधा, मज़ाकिया शीर्षक बाक़ी तीनों की तुलना में उन्हीं का लगता है।
+
+N: 26
+T: Roth, Nathan Zuckerman
+Q: Nathan Zuckerman नाम का पात्र किसके कथा-साहित्य में आता है?
+EXP: Zuckerman, Roth का उपन्यासकार नायक और उन्हीं का प्रतिरूप है। वह *The Ghost Writer* (1979) में दिखता है और बाद में *American Pastoral* का narrator बनता है। Jewish American कथा-साहित्य के अन्य बड़े नाम Bellow और Malamud हैं, और Bellow के सबसे प्रसिद्ध नायक Augie March और Herzog हैं।
+
+N: 27
+T: Plato, Republic
+Q: Plato ने कविता पर रोक की बात की, क्योंकि उनका विश्वास था कि कविता
+a) अहं (ego) को मिटा देती है।
+b) कामुकता को बढ़ावा देती है।
+c) यथार्थ को विकृत करती है।
+d) कल्पना को पंगु बना देती है।
+EXP: Plato के लिए असली वस्तु Idea है, भौतिक वस्तु उसकी नक़ल है, और कविता उस नक़ल की नक़ल है। इसलिए कविता सत्य से दो क़दम दूर है। विकल्प b में कुछ दम है, क्योंकि वे यह भी कहते हैं कि कविता भावावेगों को पोसती है, लेकिन *Republic* की Book 10 में मुख्य आरोप झूठे अनुकरण का है।
+
+N: 28
+T: Tennyson, Tithonus
+Q: Tennyson की इन कविताओं में से कौन-सी dramatic monologue है?
+EXP: "Tithonus" में वक्ता ग्रीक मिथक का एक पात्र है, जिसे अनंत जीवन तो मिला पर अनंत यौवन नहीं, और वह भोर की देवी से बात करता है। एक नामधारी वक्ता और एक मौन श्रोता से dramatic monologue बनता है, जैसे "Ulysses" में। "Crossing the Bar" में "I" स्वयं कवि है।
+
+N: 29
+T: Ford (John), 'Tis Pity She's a Whore
+Q: Giovanni नाम का पात्र इनमें से किस रचना में आता है?
+EXP: 1633 में छपी Ford की tragedy में Giovanni अपनी ही बहन Annabella से प्रेम करता है और अंत में अपने खंजर पर उसका हृदय लिए प्रवेश करता है। Parma में घटने वाले नाटक के लिए इतालवी नाम स्वाभाविक है। *Room at the Top* का नायक Joe Lampton है।
+
+N: 30
+T: Wordsworth, Tintern Abbey
+Q: "the still, sad music of humanity" वाक्यांश किस कविता में है?
+EXP: "Tintern Abbey" (1798) में Wordsworth कहते हैं कि प्रकृति में युवावस्था वाला उन्मुक्त आनंद उनसे छूट गया है, लेकिन उसकी जगह अब उन्हें प्रकृति में यह संगीत सुनाई देता है। "The Solitary Reaper" इसलिए लुभाता है कि वह भी उदास संगीत के बारे में है, पर वह खेत में एक लड़की का गीत है।
+
+N: 31
+T: Joyce, Ulysses
+Q: Molly Bloom, James Joyce की किस रचना की पात्र है?
+EXP: Molly, Leopold Bloom की गायिका पत्नी है, और उसका लंबा, लगभग बिना विराम-चिह्नों वाला interior monologue *Ulysses* (1922) को "Yes" शब्द पर समाप्त करता है। Homer से ली गई योजना में वह Penelope है।
+
+N: 32
+T: T. S. Eliot, Hamlet and His Problems
+Q: Eliot "objective correlative" पद का प्रयोग किस निबंध में करते हैं?
+EXP: *Hamlet* पर अपने निबंध (1919) में Eliot कहते हैं कि कला में भाव को ऐसी वस्तुओं का समूह, कोई स्थिति या घटनाओं की ऐसी शृंखला चाहिए जो उसे जगा दे, और उनके अनुसार इस नाटक में वही नहीं है। उनका दूसरा प्रसिद्ध पद "dissociation of sensibility", "The Metaphysical Poets" में आता है।
+
+N: 33
+T: Heaney, Nobel Prize
+Q: Seamus Heaney को साहित्य का Nobel Prize किस वर्ष मिला?
+EXP: Heaney को यह 1995 में मिला, और अगले तीन विजेता थे Wislawa Szymborska, Dario Fo और José Saramago। उनके Nobel व्याख्यान का नाम "Crediting Poetry" है।
+
+N: 34
+T: Shelley, An Address to the Irish People
+Q: Ireland की दशा पर *An Address to the Irish People* नामक pamphlet किसने लिखा?
+EXP: उन्नीस वर्ष के Shelley ने इसे 1812 में Dublin में छपवाया और प्रतियाँ ख़ुद बाँटीं। इसमें Catholic emancipation और शांतिपूर्ण सुधार की माँग थी। स्वाभाविक अनुमान Swift का होता है, लेकिन Ireland पर उनके pamphlets *Drapier's Letters* और "A Modest Proposal" हैं।
+
+N: 35
+T: अंग्रेज़ी उपन्यास, कालक्रम
+Q: उपन्यासों की कौन-सी सूची सही कालक्रम में है?
+EXP: *Kim* (1901), *Sons and Lovers* (1913), *A Passage to India* (1924), *Brave New World* (1932)। *Kim* को सबसे पहले आना होगा, इससे a और c बचते हैं। फिर प्रथम विश्वयुद्ध से पहले का Lawrence का उपन्यास, युद्ध के बाद के Forster के उपन्यास से पहले आता है।
+
+N: 36
+T: Swift, Verses on the Death of Dr. Swift
+Q: "Verses on the Death of Dr. Swift" किसने लिखी?
+EXP: Swift ने यह कविता अपने ही बारे में 1730 के दशक में लिखी, 1745 में अपनी मृत्यु से कई वर्ष पहले। वे कल्पना करते हैं कि उनके मित्र यह समाचार कैसे लेंगे: कंधे उचकाएँगे और ताश खेलते रहेंगे। जाल शीर्षक में है, क्योंकि सुनने में यह किसी और की लिखी elegy लगती है।
+
+N: 37
+T: Shaw, Widowers' Houses
+Q: *Widowers' Houses* किसने लिखा?
+EXP: झुग्गियों के मकान-मालिकों पर प्रहार करने वाला यह नाटक 1892 में मंचित होने वाला Shaw का पहला नाटक था। बाद में उन्होंने इसे *The Philanderer* और *Mrs Warren's Profession* के साथ *Plays Unpleasant* में छापा। Galsworthy ने भी social problem plays लिखे, लेकिन बाद में, 1906 से।
+
+N: 38
+T: Raymond Williams, base and superstructure
+Q: किस Marxist आलोचक ने साहित्य के संदर्भ में "base and superstructure" की पुरानी समस्या पर फिर से विचार किया?
+EXP: Williams का निबंध "Base and Superstructure in Marxist Cultural Theory" (1973) कहता है कि base एक जीवित प्रक्रिया है, कोई स्थिर वस्तु नहीं, और यह dominant, residual तथा emergent संस्कृतियों की बात सामने लाता है। Goldmann का मुख्य विचार किसी सामाजिक समूह की "world vision" है, जो *The Hidden God* में है।
+
+N: 39
+T: Bakhtin, heteroglossia
+Q: "heteroglossia" का अर्थ क्या है?
+a) किसी पाठ (text) के अनेक पठन।
+b) किसी पाठ में अनेक स्वरों का साथ-साथ रखा जाना।
+c) किसी पाठ के हाशियों पर लिखी टिप्पणियाँ।
+d) किसी पाठ से संबंधित gloss या टीका।
+EXP: यह शब्द "अन्य" और "जिह्वा" के ग्रीक शब्दों से बना है। Bakhtin इसे उन अनेक सामाजिक भाषाओं के लिए प्रयोग करते हैं, जैसे वर्ग, पेशे और क्षेत्र की भाषाएँ, जो उपन्यास में आकर मिलती हैं। विकल्प c और d, "gloss" के टिप्पणी वाले अर्थ से खेलते हैं, जो अलग अर्थ है।
+
+N: 40
+T: Drabble, उपन्यास
+Q: Margaret Drabble किस पुस्तक की लेखिका हैं?
+EXP: Drabble का यह उपन्यास (1996) एक संपन्न अंग्रेज़ परिवार पर और उस माँ पर व्यंग्य है जो समुद्र के किनारे सबसे कटकर रहने लगती है। *The Memoirs of a Survivor* Doris Lessing की है, *The Service of Clouds* Susan Hill की और *Godless in Eden* Fay Weldon की।
+
+N: 41
+T: Dryden, Mac Flecknoe
+Q: *Mac Flecknoe* में Dryden किस साहित्यिक प्रतिद्वंद्वी पर प्रहार करते हैं?
+EXP: Shadwell को, जिन्हें कविता में "Sh----" लिखा गया है, मूढ़ता (dullness) का नया राजा बनाया जाता है। Flecknoe लुभाने वाला विकल्प है, लेकिन वे एक छोटे कवि थे जो तब तक मर चुके थे, और कविता में वे केवल वह बूढ़ा राजा हैं जो मुकुट सौंपता है।
+
+N: 42
+T: Satire, अठारहवीं शताब्दी
+Q: अठारहवीं शताब्दी के लेखक satire का प्रयोग अक्सर किसलिए करते थे?
+a) मनुष्य के दुर्गुणों और मूर्खताओं पर प्रहार के लिए।
+b) पढ़ने वाली जनता को भड़काने के लिए।
+c) उच्च वर्गों की संस्कृति के महिमामंडन के लिए।
+d) अपनी महिला पाठकों को प्रसन्न करने के लिए।
+EXP: Pope, Swift और Johnson कहते थे कि satire को दुर्गुण और मूर्खता की हँसी उड़ाकर लोगों को सुधारना चाहिए। इसने उच्च वर्गों का महिमामंडन नहीं किया, क्योंकि *The Rape of the Lock* और *Gulliver's Travels* उन्हीं पर हँसते हैं।
+
+N: 43
+T: Byron, The Vision of Judgment
+Q: Byron का satire "The Vision of Judgment" किसके विरुद्ध लिखा गया है?
+EXP: Poet Laureate Southey ने *A Vision of Judgement* (1821) छपवाई थी, जिसमें King George III का स्वर्ग में स्वागत होता है, और उसकी भूमिका में कवियों के एक "Satanic school" पर हमला था। Byron ने 1822 में लगभग उसी शीर्षक की parody से उत्तर दिया।
+
+N: 44
+T: Paine, The Rights of Man
+Q: Tom Paine की *The Rights of Man* किस वर्ष प्रकाशित हुई?
+EXP: पहला भाग 1791 में Burke की *Reflections on the Revolution in France* (1790) के उत्तर में आया। दूसरा भाग 1792 में आया, इसलिए विकल्प c जाल है, लेकिन पुस्तक का वर्ष उसके पहले भाग से माना जाता है।
+
+N: 45
+T: Marvell, An Horatian Ode
+Q: Andrew Marvell ने "An Horatian Ode upon Cromwell's Return from Ireland" किस वर्ष लिखी?
+EXP: Cromwell मई 1650 में अपने Irish अभियान से लौटे और उसी जुलाई में Scotland के लिए निकल गए। कविता इन दोनों के बीच की है। 1649, Charles I को मृत्युदंड दिए जाने का वर्ष है, जिसका वर्णन कविता सम्मान के साथ करती है।
+
+N: 46
+T: Coleridge, The Ancient Mariner
+Q: "The Rime of the Ancient Mariner" किस बारे में है?
+a) समुद्र में एक जोखिम भरा साहसिक अभियान
+b) ग़लती से एक octopus का मारा जाना
+c) एक समुद्र-देवता का शाप
+d) Ancient Mariner का अपराध-बोध और प्रायश्चित
+EXP: Mariner बिना किसी कारण एक albatross को मार देता है, इसके लिए कष्ट भोगता है, जल-सर्पों को आशीर्वाद देने पर मुक्त होने लगता है, और प्रायश्चित के रूप में उसे अपनी कथा सुनाते रहना पड़ता है। विकल्प a की समुद्र-यात्रा केवल बाहरी कहानी है। वह पक्षी न तो octopus था, न ग़लती से मारा गया।
+
+N: 47
+T: Herrick, To Daffodils
+Q: "To Daffodils" कविता किसने लिखी?
+EXP: Herrick की कविता "Fair daffodils, we weep to see / You haste away so soon", *Hesperides* (1648) में है और फूलों के सहारे हमारे छोटे जीवन की बात करती है। Wordsworth की daffodils वाली कविता "I Wandered Lonely as a Cloud" है, और वहाँ फूल आनंद देते हैं।
+
+N: 48
+T: Farrell, The Siege of Krishnapur
+Q: कौन-सा उपन्यास Indian Mutiny (1857 के विद्रोह) की ऐतिहासिक घटनाओं को फिर से रचता है?
+EXP: J. G. Farrell का यह उपन्यास, जिसे 1973 में Booker Prize मिला, 1857 में घिरे हुए एक ब्रिटिश station को दिखाता है और Lucknow के विवरणों का सहारा लेता है। बाक़ी तीन Paul Scott के *Raj Quartet* के हैं, जो 1940 के दशक में ब्रिटिश शासन के अंतिम वर्षों में घटता है।
+
+N: 49
+T: Henley, England, My England
+Q: "England, My England" कविता किसने लिखी?
+EXP: Henley की देशभक्ति की कविता पूछती है, "What have I done for you, / England, my England?" वे "Invictus" के लिए अधिक जाने जाते हैं। Kipling इस भाव से मेल खाते हैं, पर इस पंक्ति से नहीं। बाद में D. H. Lawrence ने इस वाक्यांश को अपनी एक कहानी का शीर्षक बनाया।
+
+N: 50
+T: Shelley, The Necessity of Atheism
+Q: Shelley को कौन-सी रचना प्रकाशित करने के कारण Oxford से निकाला गया था?
+EXP: Shelley और उनके मित्र Thomas Jefferson Hogg ने यह pamphlet 1811 में निकाला, इसके बारे में पूछे गए सवालों के उत्तर नहीं दिए, और दोनों को निकाल दिया गया। बाक़ी तीन बाद के वर्षों की कविताएँ हैं, और 1822 में Shelley के डूबने पर *The Triumph of Life* अधूरी रह गई।

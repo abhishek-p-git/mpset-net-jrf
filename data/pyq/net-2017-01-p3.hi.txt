@@ -1,0 +1,559 @@
+N: 1
+T: Diaspora के लेखक
+Q: इनमें से कौन-सा लेखक diasporic नहीं (NOT) है?
+EXP: Bainbridge Liverpool के इलाक़े की novelist थीं, उनका परिवार कहीं बाहर से आकर नहीं बसा था। Mo की जड़ें Hong Kong में हैं, Kureishi के पिता पाकिस्तानी थे, और Selvon Trinidad से London आकर बसे।
+
+N: 2
+T: Barthes, The Death of the Author
+Q: Barthes कहते हैं कि text शब्दों की ऐसी क़तार नहीं है जिससे एक ही "theological" अर्थ निकले, वह ऐसी जगह है जहाँ कई writings मिलती हैं। कौन-सा कथन इसे सबसे अच्छी तरह कहता है?
+a) Text झूठों का ताना-बाना है, जिसकी बाहर की दुनिया से कोई प्रामाणिकता (referential validity) नहीं
+b) Text, Author-God का भेजा हुआ संदेश है, जिसके कई अर्थ हैं
+c) Text एक force field है, जहाँ विरोध के दबाव में अर्थ ढह जाते हैं
+d) Text भाषा से बनी रचना है, जिसमें अर्थ की एकता नहीं होती और जो भाषा और संस्कृति के कई स्रोतों से जुड़ी है
+EXP: "The Death of the Author" में Barthes text को संस्कृति के अनेक केंद्रों से आए quotations का ताना-बाना (tissue) कहते हैं। विकल्प b में Author-God बना रहता है, और Barthes ठीक इसी विचार को नकारते हैं।
+
+N: 3
+T: Congreve, The Way of the World
+Q: Congreve के *The Way of the World* में Fainall, Lady Wishfort का क्या लगता है?
+a) बेटा
+b) दामाद
+c) भतीजा या भानजा (nephew)
+d) नौकर
+EXP: Fainall की शादी Lady Wishfort की बेटी Mrs Fainall से हुई है। Nephew तो Sir Wilfull Witwoud है।
+
+N: 4
+T: Modernist पत्रिकाएँ
+Q: हर पत्रिका का मिलान उसके संस्थापक या संस्थापकों से कीजिए।
+[table]
+EXP: Ford ने 1908 में *The English Review* शुरू की, Monroe ने 1912 में Chicago में *Poetry*, और *Blast* (1914) Lewis और Pound की Vorticist पत्रिका थी। *The Egoist* Marsden की *The New Freewoman* से निकली।
+
+N: 5
+T: Coleridge, The Ancient Mariner
+Q: Coleridge की *The Rime of the Ancient Mariner* का theme क्या है?
+a) किसी जीव को मारना अनैतिक है
+b) लोगों को सभी जीवों का आदर और सम्मान करना चाहिए
+c) प्रार्थना चमत्कार कर सकती है
+d) सच्चा मेल सिर्फ़ मिलकर काम करने से आता है
+EXP: अंत में Mariner की सीख यह है: "He prayeth best, who loveth best / All things both great and small"। विकल्प a सिर्फ़ albatross की हत्या तक सीमित है, उस बड़े प्रेम तक नहीं पहुँचता जिस पर कविता ख़त्म होती है।
+
+N: 6
+T: Swain, Output Hypothesis
+Q: Comprehensible Output Hypothesis किसने रखी?
+EXP: Swain ने Canada की French immersion कक्षाओं के आधार पर कहा कि सीखने वालों को भाषा ख़ुद बोलनी-लिखनी भी चाहिए, तभी उन्हें दिखता है कि उनकी जानकारी में कमी कहाँ है। Krashen की hypothesis, comprehensible input के बारे में है।
+
+N: 7
+T: Sterne, Tristram Shandy
+Q: Laurence Sterne को वह चिट्ठी किसने लिखी थी जिससे *Tristram Shandy* में sausage-shop वाला प्रसंग आया?
+EXP: Sancho London में रहने वाले Black व्यक्ति थे, जिनका जन्म ग़ुलामी में हुआ था। उन्होंने 1766 में Sterne से कहा कि वे ग़ुलामों के दुख पर लिखें। Sterne ने जवाब में sausage की दुकान वाली दयालु Black लड़की का दृश्य लिखा। Wilberforce का अभियान बाद का है।
+
+N: 8
+T: Brecht, Mother Courage
+Q: Brecht के *Mother Courage and Her Children* में Yvette, Mother Courage और Kattrin को कौन-सा गीत सुनाती है?
+EXP: Yvette फ़ौजी पड़ाव की वेश्या है और दुश्मन के एक सैनिक से प्यार हो जाने का गीत गाती है। "The Song of the Great Capitulation" ख़ुद Mother Courage गाती है।
+
+N: 9
+T: Flaubert, Madame Bovary
+Q: *Madame Bovary* में Emma हर हफ़्ते Rouen में Léon से मिलने के लिए कौन-सा बहाना बनाती है?
+a) हर हफ़्ते का confession
+b) एक नेत्रहीन मित्र से मिलना
+c) हर हफ़्ते की ख़रीदारी
+d) Piano सीखना
+EXP: Emma Charles से कहती है कि वह Rouen में piano सीख रही है, और झूठ को सच दिखाने के लिए नक़ली रसीदें तक ले आती है।
+
+N: 10
+T: Ambai, अनुवाद में कहानियाँ
+Q: C. S. Lakshmi (Ambai) की कौन-सी दो किताबें English अनुवाद में मिलती हैं?
+I. *Astride the Wheel*
+II. *Going Home*
+III. *A Purple Sea*
+IV. *In a Forest, A Deer*
+EXP: दोनों कहानी-संग्रहों का Tamil से अनुवाद Lakshmi Holmström ने किया। *Astride the Wheel* Chandrasekhar Rath का Odia novel है।
+
+N: 11
+T: Elizabeth Barrett Browning, Sonnets from the Portuguese
+Q: Elizabeth Barrett Browning की *Sonnets from the Portuguese* क्या है?
+I. चौवालीस Petrarchan sonnets की एक sequence
+II. Pope की didactic कविता का पुनर्लेखन
+III. अपने समय के परिवेश और रोज़मर्रा की छोटी-छोटी घटनाओं का चित्र
+IV. British औपनिवेशिक कारोबार की तीखी आलोचना
+EXP: ये 44 sonnets Robert Browning के साथ उनके प्रेम की कहानी के साथ-साथ चलते हैं, यानी love sonnet का पुराना रूप चिट्ठियों, मुलाक़ातों और बीमारी वाले आधुनिक जीवन में रखा गया है। कथन II और IV का प्रेम की sonnet sequence से कोई लेना-देना नहीं, और इसी से जोड़ा तय हो जाता है।
+
+N: 12
+T: Gandhi, My Experiments with Truth
+Q: Gandhi की *The Story of My Experiments with Truth* बचपन से लेकर किस साल तक उनका जीवन बताती है?
+EXP: कहानी लगभग 1921 पर रुक जाती है, क्योंकि Gandhi को लगा कि उसके बाद का उनका जीवन पूरी तरह सार्वजनिक था। बाद के साल इसलिए भ्रम पैदा करते हैं कि किताब 1925 से 1929 के बीच क़िस्तों में लिखी और छापी गई।
+
+N: 13
+T: Grapheme
+Q: लिपि (writing system) की वह सबसे छोटी इकाई कौन-सी है जिससे अर्थ में फ़र्क़ पड़ सकता है?
+EXP: Phoneme जो काम बोलने में करता है, grapheme वही काम लिखने में करता है। Morpheme वह सबसे छोटी इकाई है जिसका अपना अर्थ होता है, वह नहीं जो सिर्फ़ शब्दों को एक-दूसरे से अलग करती है।
+
+N: 14
+T: Emecheta, The Joys of Motherhood
+Q: Nnu Ego किस रचना की पात्र है?
+a) Chinua Achebe की *Anthills of the Savannah*
+b) Chimamanda Ngozi Adichie की *Half of a Yellow Sun*
+c) Buchi Emecheta की *The Joys of Motherhood*
+d) Ben Okri की *The Famished Road*
+EXP: Nnu Ego एक Igbo माँ है। औपनिवेशिक Lagos में त्याग से भरा उसका जीवन novel के शीर्षक को ironic बना देता है।
+
+N: 15
+T: भाषा से जुड़े terms
+Q: हर term का मिलान उसकी परिभाषा से कीजिए।
+| A. Etymon | I. बातचीत में भाषा के एक रूप से दूसरे रूप पर जाना |
+| B. Code-switching | II. समाज में भाषा के प्रयोग को चलाने वाले नियम |
+| C. Cognate | III. वह मूल शब्द जिससे कोई दूसरा शब्द निकला हो |
+| D. Pragmatics | IV. वे शब्द जिनका पूर्वज एक ही हो |
+EXP: Etymon जनक शब्द है, जबकि cognates एक ही जनक से निकले बहन-शब्द हैं, जैसे English का "father" और Latin का "pater"। इन दोनों को आपस में मिला देने से विकल्प a सही लगने लगता है।
+
+N: 16
+T: Keats, To Autumn
+Q: कौन-सी विशेषता Keats की "To Autumn" को Romantic कविता के रूप में पहचानने में मदद करेगी?
+a) Images का तर्कपूर्ण क्रम
+b) कसे हुए, संक्षिप्त couplets
+c) प्रकृति की भरपूर imagery
+d) Iambic pentameter
+EXP: प्रकृति के समृद्ध, इंद्रियों को छूने वाले चित्र इस कविता को Romantic बनाते हैं। Iambic pentameter लगभग हर युग में मिलता है, इसलिए उससे कुछ साबित नहीं होता।
+
+N: 17
+T: Bakhtin, heteroglossia
+Q: Bakhtin के heteroglossia के विचार को कौन-सा कथन सबसे अच्छी तरह बताता है?
+a) यह विविधता जोड़कर novelist का काम आसान कर देता है
+b) यह novel की शैली के साथ मिलकर समाज की कई आवाज़ें और लेखक की ideological स्थिति सामने लाता है
+c) यह एक ही कलात्मक दृष्टि के भीतर ठोस अवधारणाएँ बनाता है
+d) यह कई आवाज़ों को घोलकर एक ही दृष्टि बना देता है
+EXP: Heteroglossia का अर्थ है किसी text में समाज की कई भाषाओं का होना, जिनमें से हर एक का अपना नज़रिया है, और लेखक का इरादा इन्हीं से होकर, मुड़कर, सामने आता है। विकल्प c और d उस अकेली आवाज़ की बात करते हैं जिसके मुक़ाबले Bakhtin novel को रखते हैं।
+
+N: 18
+T: Joyce, Ulysses
+Q: *Ulysses* में Leopold Bloom Dublin में कहाँ काम करता है?
+a) एक bar में
+b) एक park में
+c) एक अख़बार में
+d) एक bank में
+EXP: Bloom *Freeman's Journal* के लिए विज्ञापन की जगह बेचता है, और "Aeolus" अध्याय में वह अख़बार के दफ़्तर में दिखता है।
+
+N: 19
+T: Pinter, शुरुआती plays
+Q: नाटकों का कौन-सा जोड़ा Harold Pinter के शुरुआती दौर का है?
+I. *The Caretaker*
+II. *One for the Road*
+III. *Celebration*
+IV. *The Room*
+EXP: *The Room* (1957) उनका पहला play था और *The Caretaker* (1960) उनकी पहली बड़ी सफलता। *One for the Road* (1984) बाद के राजनीतिक plays में से है, और *Celebration* (2000) मंच के लिए उनका आख़िरी play था।
+
+N: 20
+T: Carew, Donne पर elegy
+Q: John Donne के किस समकालीन ने उनकी मृत्यु पर ये पंक्तियाँ लिखीं: "Here lies a king, that ruled as he thought fit / The universal monarchy of wit"?
+EXP: ये पंक्तियाँ Carew की "An Elegy upon the Death of the Dean of Paul's, Dr John Donne" के अंत में आती हैं, जो 1633 में Donne की कविताओं के साथ छपी थी। Donne के मित्र Henry King ने भी उन पर एक elegy लिखी थी, इसलिए विकल्प b सही लग सकता है।
+
+N: 21
+T: Hope, Australia
+Q: A. D. Hope की कविता "Australia" के बारे में कौन-से कथन सही हैं?
+I. कहा गया है कि इस देश के पास न गीत हैं, न architecture, न इतिहास
+II. इसके पाँच शहरों की तुलना पाँच सूखी नदियों से की गई है
+III. कवि इस उम्मीद में इसकी ओर लौटता है कि यहाँ "the Arabian desert of the human mind" मिलेगा
+IV. इसे सब देशों में पहला और सबसे गर्म कहा गया है
+EXP: Hope पाँच शहरों की तुलना sores (घावों) से करते हैं, सूखी नदियों से नहीं, और Australia को सब देशों में आख़िरी और सबसे ख़ाली कहते हैं। फिर कविता मुड़ती है, और उन्हें उम्मीद है कि इस रेगिस्तान से अब भी prophets निकल सकते हैं।
+
+N: 22
+T: Ogden और Richards, Basic English
+Q: Basic English किसने तैयार की?
+I. I. A. Richards
+II. Alastair Fowler
+III. William Empson
+IV. C. K. Ogden
+EXP: Ogden ने 850 शब्दों वाली यह प्रणाली 1930 में छापी, और Richards ने उनके साथ इसे आगे बढ़ाया और फैलाया; दोनों पहले मिलकर *The Meaning of Meaning* लिख चुके थे। Empson Basic English के समर्थक थे, पर उन्होंने इसे बनाया नहीं था।
+
+N: 23
+T: अठारहवीं सदी की कविताओं में slavery
+Q: किन British लेखकों ने अपनी कुछ कविताओं में slavery पर खुलकर लिखा?
+I. Hannah More
+II. Mary Collier
+III. Anna Seward
+IV. Anna Yearsley
+EXP: 1788 में More ने "Slavery, a Poem" छापी और Yearsley ने "A Poem on the Inhumanity of the Slave-Trade"। Mary Collier "The Woman's Labour" के लिए जानी जाती हैं, जो England की कामकाजी औरतों के बारे में है।
+
+N: 24
+T: Indian English novels
+Q: हर novelist का मिलान उसके novel से कीजिए।
+[table]
+EXP: *In Custody* एक उर्दू शायर के बारे में Desai का novel है, *Rich Like Us* Emergency पर Sahgal का novel है, *The Last Labyrinth* Joshi का है, और *The Nowhere Man* England में रहने वाले एक भारतीय की कहानी है, जिसे Markandaya ने लिखा।
+
+N: 25
+T: American novels, समय का क्रम
+Q: छपने का सही क्रम कौन-सा है?
+EXP: साल ये हैं: 1900 (Dreiser), 1925 (Fitzgerald), 1987 (Morrison) और 1997 (Philip Roth)।
+
+N: 26
+T: Marx और Engels, ideology
+Q: *The German Ideology* में Marx और Engels का "ideology" से पहला आशय क्या था?
+a) ऐसी चीज़ जो भौतिक परिस्थितियों को छिपाती है, एक तरह की false consciousness
+b) Bourgeois समाज के लंबे-चौड़े ढाँचे और संस्थाएँ
+c) Base और superstructure के वे विचार जो आर्थिक संबंधों को चलाते हैं
+d) Proletariat की वह बुनियादी class consciousness जिससे उसमें जागृति आती है
+EXP: उन्होंने ideology की तुलना camera obscura से की, जिसमें लोग और उनकी परिस्थितियाँ उल्टी दिखती हैं। "False consciousness" शब्द Engels की एक बाद की चिट्ठी से आया है, पर बिगड़ी हुई तस्वीर का विचार यहाँ पहले से मौजूद है।
+
+N: 27
+T: Coetzee, Life and Times of Michael K
+Q: Coetzee का कौन-सा novel एक ग़रीब, अश्वेत (man of colour) आदमी की कहानी है जो बिना किसी पक्ष में गए civil war से बच निकलता है?
+EXP: Michael K एक माली है जिसका होंठ जन्म से कटा है। वह अपनी माँ को गाँव ले जाने की कोशिश करता है और फिर दोनों ख़ेमों से बाहर रहकर ज़मीन के सहारे जीता है। *Waiting for the Barbarians* की कहानी एक बेनाम साम्राज्य का magistrate सुनाता है।
+
+N: 28
+T: Anita Desai, Baumgartner's Bombay
+Q: T. S. Eliot की कौन-सी पंक्ति Anita Desai के *Baumgartner's Bombay* का epigraph है?
+EXP: यह पंक्ति उस novel पर जँचती है जो Bombay में रह रहे German Jewish शरणार्थी Hugo Baumgartner की मृत्यु से शुरू होता है और फिर घूमकर Berlin में उसके बचपन तक लौटता है।
+
+N: 29
+T: Chaucer, General Prologue
+Q: *The Canterbury Tales* के General Prologue के कौन-से दो पात्र गहरी Christian अच्छाई के उदाहरण हैं?
+I. Summoner
+II. Parson
+III. Ploughman
+IV. Pardoner
+EXP: ग़रीब Parson जो उपदेश देता है, वही ख़ुद करता है, और उसका भाई Ploughman ईमानदारी से काम करता है और पड़ोसियों की मदद करता है। Church से जुड़े पात्रों में Summoner और Pardoner सबसे भ्रष्ट हैं।
+
+N: 30
+T: Shakespeare, Henry IV Part 1
+Q: *Henry IV, Part 1* में Falstaff के पहले शब्द क्या हैं?
+EXP: Falstaff राजकुमार को "Hal" कहता है, जो उसका शराबख़ाने वाला नाम है। Hal जवाब में पूछता है कि जो आदमी शराब (sack) और नींद के लिए जीता है, उसे दिन के समय से क्या लेना-देना।
+
+N: 31
+T: Romantic दौर की women poets
+Q: Anna Barbauld, Laetitia Elizabeth Landon, Charlotte Smith, Mary Robinson और Felicia Hemans कौन हैं?
+a) First-wave feminists
+b) Romantic period की women poets
+c) लोकप्रिय fiction की Victorian लेखिकाएँ
+d) उन्नीसवीं सदी की मंच-कलाकार
+EXP: इन पाँचों की कविताएँ 1770 के दशक से 1830 के दशक के बीच छपीं, और Romanticism के अध्ययन में इन्हें फिर से जगह मिली है। Smith की *Elegiac Sonnets* ने sonnet को फिर से चलन में लाने में मदद की।
+
+N: 32
+T: Yeats, The Song of Wandering Aengus
+Q: Ray Bradbury की *The Golden Apples of the Sun* का शीर्षक Yeats की किस कविता की आख़िरी पंक्ति से लिया गया है?
+EXP: *The Wind Among the Reeds* (1899) की यह कविता इन पंक्तियों पर ख़त्म होती है: "The silver apples of the moon, / The golden apples of the sun"।
+
+N: 33
+T: Stoppard, Travesties
+Q: Tom Stoppard का कौन-सा play पहले विश्वयुद्ध के समय के Zurich में चलता है और उसमें Joyce, Tristan Tzara और Lenin पात्र हैं?
+EXP: *Travesties* (1974) British consulate के कर्मचारी Henry Carr की याददाश्त से सुनाया जाता है, जिस पर भरोसा नहीं किया जा सकता, और इसका plot *The Importance of Being Earnest* से लिया गया है।
+
+N: 34
+T: Tennyson, Ulysses
+Q: "Ulysses" में वक्ता अपने बेटे Telemachus के बारे में कहता है: "Most blameless is he, centred in the sphere / Of common duties, decent not to fail / In offices of tenderness"। वह उसके बारे में क्या बताना चाहता है?
+a) उसमें वीरों वाले गुण हैं
+b) वह धैर्यवान और निःस्वार्थ है
+c) वह बहुत कुछ अपने पिता जैसा है
+d) वह शायद राजा होने के लिए ज़्यादा ही कोमल दिल का है
+EXP: Ulysses ऐसे बेटे की तारीफ़ करता है जो स्थिर है, कर्तव्य निभाता है और लोगों को धीरे-धीरे सभ्य बनाएगा। कुछ पाठकों को इसमें हल्का-सा तिरस्कार सुनाई देता है, और विकल्प d इसी पर टिका है, पर पंक्तियाँ ख़ुद उसे निर्दोष और राज करने के योग्य बताती हैं।
+
+N: 35
+T: Restoration comedy
+Q: Restoration comedy के बारे में कौन-सा कथन सही नहीं (NOT) है?
+a) यह मौज-मस्ती के पीछे भागने वाले नौजवानों का London का जीवन दिखाती है
+b) पात्रों के नाम ही उनका स्वभाव बता देते हैं
+c) बेवफ़ा औरतें, विधवाएँ और cuckolds (जिनकी पत्नियाँ बेवफ़ा हैं) मुश्किल से ही दिखते हैं
+d) नायिकाएँ अपना पति चुनने में अपनी बात रखना चाहती हैं
+EXP: बेवफ़ा पत्नियाँ, शादी को उत्सुक विधवाएँ और cuckolds तो इन नाटकों के बँधे-बँधाए पात्र हैं, जैसे Wycherley के *The Country Wife* में।
+
+N: 36
+T: Pirandello, Six Characters in Search of an Author
+Q: Pirandello के *Six Characters in Search of an Author* के अंत में Boy का क्या होता है?
+a) वह fountain में डूब जाता है
+b) Father उसे गोली मार देता है
+c) वह अकेला मंच से चला जाता है
+d) वह आत्महत्या कर लेता है
+EXP: Boy अपनी जान ख़ुद ले लेता है, और actors इस पर बहस करते हैं कि मौत असली है या दिखावटी। Fountain में छोटी लड़की, यानी Child, डूबती है।
+
+N: 37
+T: Thackeray, Vanity Fair
+Q: *Vanity Fair* की Becky Sharp पर कौन-सा विशेषण ठीक नहीं (NOT) बैठता?
+a) महत्त्वाकांक्षी (Ambitious)
+b) ऊर्जा से भरी (Energetic)
+c) ऊँचे कुल की (Wellborn)
+d) चालबाज़ (Scheming)
+EXP: Becky एक कलाकार और एक French opera girl की ग़रीब बेटी है, और मामूली घर में जन्म के कारण ही उसे अपनी चतुराई के बल पर ऊपर चढ़ना पड़ता है।
+
+N: 38
+T: Chekhov, The Cherry Orchard
+Q: Chekhov के *The Cherry Orchard* में बग़ीचे को बेच देने की बात सबसे पहले कौन सुझाता है?
+EXP: व्यापारी Lopakhin परिवार को सलाह देता है कि पेड़ कटवा दें और ज़मीन गर्मियों की cottages के लिए पट्टे पर दे दें। वे उसकी बात अनसुनी कर देते हैं, और अंत में वह ख़ुद जायदाद ख़रीद लेता है।
+
+N: 39
+T: अठारहवीं सदी की पत्रिकाएँ
+Q: इन English पत्रिकाओं को उनके शुरू होने के क्रम में रखिए: *The Tatler*, *The Spectator*, *The Gentleman's Magazine*, *The Rambler*.
+EXP: Steele ने 1709 में *The Tatler* शुरू की, 1711 में *The Spectator* आई, 1731 में Edward Cave की *Gentleman's Magazine* और 1750 में Johnson की *Rambler*।
+
+N: 40
+T: Frye, Canadian लेखन
+Q: Canadian लेखन के एक theme को "strangled articulateness" नाम किसने दिया?
+EXP: यह phrase Canadian साहित्य पर Frye की आलोचना से आया है, जिसने हमें "garrison mentality" term भी दिया; इनमें से कई निबंध *The Bush Garden* (1971) में हैं। Atwood की *Survival* में survival को Canada का केंद्रीय theme माना गया है।
+
+N: 41
+T: Showalter, gynocriticism
+Q: इनमें से कौन-सी दो critics, gynocritics हैं?
+I. Alice Jardine
+II. Elaine Showalter
+III. Sandra Gilbert
+IV. Kate Millett
+EXP: Gynocritics औरतों का अध्ययन लेखिका के रूप में करती हैं। यह term Showalter ने गढ़ा, और Gilbert ने Susan Gubar के साथ *The Madwoman in the Attic* लिखी। Millett की *Sexual Politics* यह देखती है कि पुरुष लेखक औरतों को कैसे दिखाते हैं, और Jardine ने French theory में "gynesis" पर काम किया।
+
+N: 42
+T: Karnad, Hayavadana
+Q: इनमें से कौन Girish Karnad के *Hayavadana* के तीन मुख्य पात्रों में से नहीं (NOT) है?
+EXP: मुख्य plot एक त्रिकोण है: Padmini, उसका विद्वान पति Devadatta और उसका बलवान मित्र Kapila, जिनके सिर आपस में बदल जाते हैं। Gautama इन तीनों में नहीं है।
+
+N: 43
+T: Sri Aurobindo, Baroda
+Q: *Savitri* के लेखक Aurobindo Ghosh ने 1893 में England से लौटने के बाद कुछ समय Baroda College में पढ़ाया। वे कौन-सा विषय पढ़ाते थे?
+EXP: Aurobindo ने Baroda College में पहले French पढ़ाई और बाद में वे English के professor बने, इसलिए स्रोत English को सही मानता है और French को भी स्वीकार करता है। Sanskrit और Bengali वे इन सालों में ख़ुद अपने लिए पढ़ते थे।
+
+N: 44
+T: Marlowe, Hero and Leander
+Q: Marlowe की *Hero and Leander* को किस वर्ग में रखा जा सकता है?
+EXP: Epyllion epic के ढंग की छोटी कथात्मक कविता है, जो आम तौर पर myth की किसी प्रेम-कहानी पर होती है। Shakespeare की *Venus and Adonis* Elizabethan दौर का दूसरा मशहूर उदाहरण है। Stichomythia बारी-बारी से बोली गई एक-एक पंक्ति वाला संवाद है।
+
+N: 45
+T: भाषा-परिवार
+Q: इनमें से कौन-सी भाषा Indo-European परिवार की नहीं (NOT) है?
+EXP: Finnish एक Uralic भाषा है; उसका रिश्ता Estonian से है और, कुछ दूर का, Hungarian से। बाक़ी तीनों Germanic हैं, जो Indo-European की एक शाखा है।
+
+N: 46
+T: Longinus, On the Sublime
+Q: Sublime तक पहुँचने के किस रास्ते को Longinus नकारते हैं?
+a) महान विचार
+b) हद से ज़्यादा भावावेग (immoderate emotion)
+c) उदात्त शब्द-चयन (noble diction)
+d) शब्दों की गरिमापूर्ण और ऊँची रचना
+EXP: प्रबल और सच्चा passion उनके sublime के पाँच स्रोतों में से एक है, पर जो भावावेग हद से ज़्यादा या बेमौक़ा हो, उसे वे दोषों में गिनते हैं। बाक़ी तीनों विकल्प सच्चे स्रोत हैं।
+
+N: 47
+T: Beat लेखक
+Q: इनमें से कौन Beat लेखक नहीं (NOT) है?
+EXP: Lowell *Life Studies* (1959) के कारण confessional poetry से जोड़े जाते हैं। बाक़ी तीनों ने Beat दौर की मूल किताबें लिखीं: *On the Road*, *Howl* और *Naked Lunch*।
+
+N: 48
+T: Jonson, masques
+Q: Twelfth Night पर खेला गया Ben Jonson का कौन-सा masque पहला था जिसमें Prince Charles ने भाग लिया?
+EXP: जनवरी 1618 में *Pleasure Reconciled to Virtue* में Charles नर्तकों के आगे थे। इसके पात्र Comus को अक्सर Milton के masque का एक स्रोत माना जाता है। *Blackness* और *Queens* Queen Anne के लिए लिखे गए थे।
+
+N: 49
+T: Bishop, शैली
+Q: Elizabeth Bishop की कविताएँ सबसे ज़्यादा किस बात के लिए याद की जाती हैं?
+a) बातचीत जैसी आत्मीयता (conversational intimacy)
+b) बौद्धिक स्वर (intellectual tenor)
+c) कड़वी, चुभने वाली satire
+d) शहर का भूगोल (urban topography)
+EXP: Bishop धीमी, सहज बोलचाल की आवाज़ में लिखती हैं, जो चीज़ों को पास से देखते हुए मानो सोचती और ख़ुद को सुधारती चलती है, जैसे "The Fish" और "At the Fishhouses" में। उनके यहाँ आम तौर पर समुद्र-तट और यात्राएँ मिलती हैं, शहर नहीं।
+
+N: 50
+T: Godwin, Caleb Williams
+Q: निगरानी और जाल में फँसने की कहानी वाले किस सिहराने वाले novel का दूसरा शीर्षक *Things as They Are* था?
+a) Horace Walpole का *The Castle of Otranto*
+b) Matthew Gregory Lewis का *The Monk*
+c) Thomas Love Peacock का *Nightmare Abbey*
+d) William Godwin का *Caleb Williams*
+EXP: Godwin के 1794 के novel का पहला नाम था *Things as They Are; or, The Adventures of Caleb Williams*। नायक को पता चल जाता है कि उसका मालिक Falkland हत्यारा है, और तब से Falkland उसका पीछा करता रहता है।
+
+N: 51
+T: Browning, My Last Duchess
+Q: "My Last Duchess" में Duke के हिसाब से इनमें से क्या Duchess का दोष नहीं (NOT) था?
+a) वह Fra Pandolf की तारीफ़ों से ख़ुश हो जाती थी
+b) उसे डूबते सूरज में उतना ही आनंद आता था जितना पति की कृपा में
+c) पति जब उसे सुधारने की कोशिश करता तो वह सुनती नहीं थी
+d) वह हर मेहरबानी के लिए बराबर आभार मानती थी, चाहे वह किसी की भी हो
+EXP: Duke ने उसे कभी सुधारने की कोशिश ही नहीं की: वह कहता है कि समझाना भी "some stooping; and I choose / Never to stoop" होता। बाक़ी तीनों शिकायतें उसकी बातों में मौजूद हैं।
+
+N: 52
+T: Barthes, From Work to Text
+Q: "From Work to Text" में Barthes text के बारे में क्या कहते हैं?
+I. Text एकवचन (singular) है
+II. Text को हाथ में पकड़ा जा सकता है
+III. Text भाषा में रहता है
+IV. Text एक methodological field है
+EXP: Barthes कहते हैं कि हाथ में तो work पकड़ा जाता है, जबकि text भाषा में रहता है और methodological field के रूप में होता है। Text plural भी है, इसलिए कथन I ग़लत है।
+
+N: 53
+T: Heaney, Digging
+Q: *Death of a Naturalist* की कविता "Digging" में Heaney की इनमें से एक को छोड़कर (EXCEPT) सब बातें दिखती हैं। वह एक कौन-सी है?
+a) अपनी जड़ों की चिंता
+b) Ireland की legends और लोककथाओं की धुन
+c) खेती करने वाले समाज की प्राकृतिक दुनिया और पुरखों की मेहनत के लिए आदर
+d) उनका बदला हुआ काम, यानी क़लम से खुदाई
+EXP: कविता उनके पिता और दादा के फावड़े वाले असली काम के बारे में है, और अंत में क़लम उनका अपना औज़ार बन जाती है। Myth उनकी कविता में बाद में आता है, *North* की bog poems में।
+
+N: 54
+T: भारतीय लेखक और उनकी मूल भाषाएँ
+Q: हर लेखक का मिलान उस भाषा से कीजिए जिसमें वे लिखते हैं।
+[table]
+EXP: Vijayan ने *The Legends of Khasak* Malayalam में लिखा, Sarang ने Marathi में लिखा, Vaid ने Hindi में और Karnad ने Kannada में। इनमें से कई ने अपनी रचनाओं का English अनुवाद भी ख़ुद किया।
+
+N: 55
+T: Milton, Paradise Lost
+Q: *Paradise Lost* की Book 8 में Adam, Raphael को अपनी मुख्य कमज़ोरी क्या बताता है?
+a) पेटूपन (gluttony)
+b) Eve से श्रेष्ठ होने का घमंड
+c) अपनी free will पर हद से ज़्यादा भरोसा
+d) Eve के लिए passion
+EXP: Adam मानता है कि Eve के साथ "here passion first I felt" और उसकी सुंदरता के आगे उसका विवेक हार जाता है। Raphael उसे चेताता है, और यही कमज़ोरी बताती है कि बाद में वह Eve के साथ गिरना क्यों चुनता है।
+
+N: 56
+T: शुरुआती English रचनाएँ, समय का क्रम
+Q: इन शुरुआती रचनाओं का सही क्रम कौन-सा है?
+EXP: *The Owl and the Nightingale* लगभग 1200 की है, Chaucer की *Troilus* 1380 के दशक की, Malory की *Morte d'Arthur* को Caxton ने 1485 में छापा और More की *Utopia* 1516 में आई।
+
+N: 57
+T: Sophocles, Oedipus the King
+Q: Sophocles के *Oedipus the King* में Laius कहाँ मारा गया?
+a) जंगल के किनारे, Delphi जाते हुए
+b) जंगल के किनारे, Delphi से लौटते हुए
+c) चौराहे पर (crossroads), Delphi से लौटते हुए
+d) चौराहे पर (crossroads), Delphi जाते हुए
+EXP: Laius Delphi के oracle से पूछने निकला था और वहाँ मारा गया जहाँ तीन रास्ते मिलते हैं। Delphi से आ तो Oedipus रहा था, और विकल्प c का जाल यही है।
+
+N: 58
+T: Calvino, If on a Winter's Night a Traveler
+Q: Calvino की *If on a Winter's Night a Traveler* के अध्यायों के सही शीर्षक इनमें से कौन-से हैं?
+I. Looks down in the gathering shadow
+II. In a network of lines that enlace
+III. In a network of lines that interface
+IV. What story there awaits its end?
+EXP: किताब में "network of lines" वाले दो शीर्षक हैं, एक "enlace" पर ख़त्म होता है और एक "intersect" पर, इसलिए "interface" ग़लत है। आख़िरी शीर्षक असल में "What story down there awaits its end?" होना चाहिए। एक साथ पढ़ने पर ये सारे शीर्षक मिलकर एक लंबा वाक्य बनाते हैं।
+
+N: 59
+T: Forster, Maurice
+Q: 1971 में छपे E. M. Forster के *Maurice* पर एक ऐसे socialist लेखक का असर था जो खुलकर homosexual के रूप में जीते थे। वे कौन थे?
+EXP: Forster ने लिखा है कि यह novel 1913 में Millthorpe में Carpenter और उनके साथी George Merrill से हुई मुलाक़ात का सीधा नतीजा था। यह Forster की मृत्यु के बाद ही छपा।
+
+N: 60
+T: Kachru, Indianization of English
+Q: English के "Indianisation" का विचार किसने विकसित किया?
+EXP: Braj B. Kachru ने *The Indianization of English* (1983) लिखी और World Englishes का three circles वाला model भी दिया। Kumaravadivelu postmethod pedagogy के लिए जाने जाते हैं।
+
+N: 61
+T: Formalism, साहित्य और इतिहास
+Q: साहित्य को इतिहास से जोड़ने का कौन-सा तरीक़ा formalism का है?
+a) साहित्यिक texts सार्वभौमिक हैं और इतिहास से ऊपर हैं; रचना अपने-आप में पूरी है, एक अलग दुनिया
+b) Text को समझने के लिए ऐतिहासिक संदर्भ ज़रूरी है, पर अपनी literariness में text उससे अलग रहता है
+c) साहित्यिक रचनाएँ हमें उस दौर को समझने में मदद करती हैं जिसे वे दिखाती हैं, realist texts सबसे ज़्यादा
+d) साहित्यिक texts दूसरे discourses से गुँथे हुए हैं और उस इतिहास का हिस्सा हैं जो अब भी लिखा जा रहा है
+EXP: Formalism रचना को उसके युग और लेखक से स्वतंत्र मानता है। विकल्प d New Historicism की बात है, और विकल्प b इतिहास को पृष्ठभूमि की तरह इस्तेमाल करने का पुराना तरीक़ा।
+
+N: 62
+T: Grass, The Tin Drum
+Q: Günter Grass की *The Tin Drum* की शुरुआत में Oskar Matzerath कहाँ है?
+a) मोर्चे पर, बौनों की टोली के साथ सैनिकों का मनोरंजन करते हुए
+b) मानसिक रोगियों के अस्पताल में, अपनी कहानी लिखते हुए
+c) Wine cellar में गिरने के बाद अस्पताल में
+d) एक ball में, जहाँ युवतियाँ उसकी ओर ध्यान नहीं देतीं
+EXP: Oskar पहले ही वाक्य में मान लेता है कि वह मानसिक रोगियों के अस्पताल में है, और यह हमें चेता देता है कि वह unreliable narrator है। बौनों की टोली और cellar में गिरना उस कहानी के हिस्से हैं जो वह आगे सुनाता है।
+
+N: 63
+T: Lawrence, The Plumed Serpent
+Q: D. H. Lawrence का 1926 का novel *The Plumed Serpent* कहाँ चलता है?
+EXP: Plumed serpent Aztec देवता Quetzalcoatl है, और novel के Mexico में उसी का पंथ फिर से जीवित किया जाता है।
+
+N: 64
+T: Scott, historical novel
+Q: इनमें से किन दो लेखकों को historical novels का लेखक कहा जा सकता है?
+I. Sir Walter Scott
+II. Charlotte Brontë
+III. Maria Edgeworth
+IV. Jane Austen
+EXP: Edgeworth की *Castle Rackrent* (1800) ने Ireland के बीते जीवन को देखा, और Scott ने कहा कि उनके Irish fiction से ही उन्हें *Waverley* (1814) लिखने का हौसला मिला। Brontë का *Shirley* भी बीते समय में चलता है, पर वे मुख्य रूप से historical fiction के लिए नहीं जानी जातीं।
+
+N: 65
+T: Ishiguro, Japan में चलने वाले novels
+Q: Kazuo Ishiguro के कौन-से novels ज़्यादातर Japan में चलते हैं?
+I. *The Unconsoled*
+II. *The Remains of the Day*
+III. *An Artist of the Floating World*
+IV. *A Pale View of Hills*
+EXP: उनके पहले दो novels युद्ध के ठीक बाद के Japan को देखते हैं: *A Pale View of Hills* में Nagasaki की याद है, और *An Artist of the Floating World* एक बूढ़े चित्रकार की कहानी है। *The Remains of the Day* England में चलता है, और *The Unconsoled* Europe के एक बेनाम शहर में।
+
+N: 66
+T: Bacon, The Advancement of Learning
+Q: *The Advancement of Learning* में Bacon किस तरह के ज्ञान का और अध्ययन चाहते हैं?
+I. Moral (नैतिक)
+II. Forbidden (वर्जित)
+III. Civil (नागरिक जीवन का)
+IV. Spiritual (आध्यात्मिक)
+EXP: Bacon मनुष्य के अध्ययन को कई हिस्सों में बाँटते हैं, जिनमें moral knowledge (इच्छाशक्ति और आचरण) और civil knowledge (मेलजोल, कारोबार और शासन) हैं, और उन्हें दोनों उपेक्षित लगते हैं। Divinity को वे अलग रखते हैं और God के रहस्यों में झाँकने से मना करते हैं।
+
+N: 67
+T: Carlyle, Sartor Resartus
+Q: कौन-सी रचना ख़ुद को एक पागल German दार्शनिक की जीवनी बताती है, जिसे एक काल्पनिक संपादक ने जोड़कर तैयार किया है?
+EXP: Carlyle का संपादक Professor Teufelsdröckh के काग़ज़ात और कपड़ों के उनके दर्शन (philosophy of clothes) को टुकड़ा-टुकड़ा जोड़ता है। शीर्षक का अर्थ है "the tailor re-tailored", यानी दर्ज़ी, जो दोबारा सिला गया।
+
+N: 68
+T: Sidney, An Apology for Poetry
+Q: Sidney की *A Defence of Poesy* में कौन ज़्यादा उपयोगी है, इतिहास या कविता?
+a) इतिहास कविता से ज़्यादा उपयोगी है
+b) कविता इतिहास से ज़्यादा उपयोगी है, क्योंकि वह अच्छाई को इनाम और बुराई को सज़ा मिलते दिखाती है
+c) इतिहास लोगों को बुरा बनने का बढ़ावा देता है
+d) दोनों का अर्थ एक ही है
+EXP: इतिहासकार उसी से बँधा है जो हुआ, और उसमें बुरे लोग अक्सर फलते-फूलते हैं, जबकि कवि वह दिखा सकता है जो होना चाहिए। Sidney यह ज़रूर कहते हैं कि इतिहास से बुराई को बढ़ावा मिल सकता है, इसलिए विकल्प c लुभाता है, पर वह तुलना का जवाब नहीं देता।
+
+N: 69
+T: Bunyan, The Pilgrim's Progress
+Q: Bunyan की *The Pilgrim's Progress* में Vanity Fair पर Christian और Faithful के बारे में कौन-सा कथन सही नहीं (NOT) है?
+a) उनके कपड़े मेले के लोगों से अलग हैं
+b) वे Bible की भाषा बोलते हैं
+c) वे हर मनोरंजन आज़माते हैं
+d) वे बिकने वाली चीज़ों की ओर देखने से इनकार करते हैं
+EXP: दोनों यात्री अपने कान बंद कर लेते हैं, ऊपर देखते हैं और कहते हैं कि वे सिर्फ़ सत्य ख़रीदते हैं। उनके अनोखे कपड़े, बोली और बेरुख़ी से हंगामा मचता है, जिसका अंत Faithful की मौत में होता है।
+
+N: 70
+T: Malory, Morte d'Arthur
+Q: *Morte d'Arthur* का अर्थ क्या है?
+a) Arthur का अपमान (Arthur mortified)
+b) Arthur की मृत्यु
+c) Arthur का क़िला
+d) Arthur का दफ़नाया जाना
+EXP: French शीर्षक का अर्थ है "the death of Arthur", हालाँकि Malory की किताब में राजा का पूरा शासन और Grail की खोज भी है।
+
+N: 71
+T: Forster, Aspects of the Novel
+Q: अभिकथन और कारण पढ़िए। दोनों novel के बारे में E. M. Forster के विचार पर हैं।
+अभिकथन (A): Novels के पात्रों का गुप्त जीवन हमें दिखता है, जबकि हमारा अपना गुप्त जीवन दिखाई नहीं देता।
+कारण (R): Novels, बुरे लोगों के बारे में हों तब भी, हमें तसल्ली दे सकते हैं और साफ़ देख पाने और शक्ति होने का भ्रम दे सकते हैं।
+a) A और R दोनों सही हैं, और R, A की व्याख्या करता है
+b) A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता
+c) A सही है, R ग़लत है
+d) A ग़लत है, R सही है
+EXP: दोनों विचार *Aspects of the Novel* में Forster के ही हैं। R वाली तसल्ली A वाली बात से निकलती है: हम पात्रों के भीतर देख पाते हैं, इसलिए ख़ुद को शक्तिशाली महसूस करते हैं। यानी R, A का नतीजा है, उसकी व्याख्या नहीं।
+
+N: 72
+T: Unseen poem
+Q: "Dead Fox" कविता में शुरू का "We" किसके लिए है?
+a) एक समूह
+b) दो लोग
+c) वक्ता और एक काल्पनिक श्रोता
+d) एक भीड़, जिसके बारे में कुछ बताया नहीं गया
+EXP: कविता आगे "neither of us" कहती है, और "neither" सिर्फ़ दो के लिए आ सकता है।
+
+N: 73
+T: Unseen poem
+Q: मरी हुई लोमड़ी कहाँ दिखी थी?
+a) पगडंडी के अंत में
+b) टीले (dune) की खड़ी चढ़ाई वाली ओर
+c) टीले (dune) की ढलान वाली ओर
+d) दलदली झाड़ियों में
+EXP: लोमड़ी सैर की शुरुआत के पास ढलान पर पड़ी है। खड़ी चढ़ाई वाला टीला वह है जिस पर दोनों लोग नज़ारा देखने के लिए चढ़ते हैं, यानी विकल्प b दो जगहों को मिला देता है।
+
+N: 74
+T: Unseen poem
+Q: मरी हुई लोमड़ी को देखकर हुई प्रतिक्रिया का सबसे अच्छा वर्णन क्या है?
+I. Evasive (बात को टालने वाली)
+II. Angry (ग़ुस्से भरी)
+III. Bizarre (अजीबोग़रीब)
+IV. Muted (दबी हुई)
+EXP: दोनों नज़र फेर लेते हैं और अनजान बनते हैं (evasive), और इस बारे में लगभग कुछ नहीं कहते (muted)। कविता में न ग़ुस्सा है, न कोई अजीब बरताव।
+
+N: 75
+T: Unseen poem
+Q: कविता के अंत में कौन-सी इंद्रिय का अनुभव दोनों पर हावी हो जाता है और उन्हें चुप कर देता है?
+a) देखना
+b) छूना
+c) सुनना
+d) सूँघना
+EXP: दोनों न देखना तो चुन सकते हैं, पर गंध को रोक नहीं सकते। कविता सुहावने नज़ारे से चलकर उस बदबू तक पहुँचती है जो उनकी बातचीत ख़त्म कर देती है।

@@ -1,0 +1,291 @@
+N: 1
+T: Burney, Evelina
+Q: Frances Burney की *Evelina* में नायिका किन दो जगहों पर पहली बार समाज के सामने आती है (come out in society)?
+[list]
+EXP: Evelina फ़ैशन वाली दुनिया से पहले London में मिलती है और बाद में Bristol Hotwells में, जो एक spa था जहाँ लोग वहाँ का पानी पीने जाते थे। Bath इसलिए लुभाता है कि Austen के novels में आम तौर पर वही spa आता है।
+
+N: 2
+T: Woolf, Mrs Dalloway
+Q: Virginia Woolf की *Mrs Dalloway* में Shakespeare की कौन-सी पंक्ति कई बार दोहराई जाती है?
+EXP: यह *Cymbeline* के शोकगीत (dirge) की पंक्ति है। Clarissa इसे एक दुकान की खिड़की में पढ़ती है, और बाद में यह Septimus के मन में भी आती है, जिससे दोनों पात्र जुड़ जाते हैं। "Those are pearls that were his eyes" Shakespeare की वह पंक्ति है जो *The Waste Land* में बार-बार आती है।
+
+N: 3
+T: Elizabethan theatres
+Q: इनमें से कौन-से Elizabethan दौर के महत्त्वपूर्ण theatres थे?
+[list]
+EXP: Globe (1599) और Swan (लगभग 1595) दोनों Bankside पर थे। Swan को हम एक यात्री के बनाए रेखाचित्र से जानते हैं, जो किसी Elizabethan सार्वजनिक playhouse के भीतर का बचा हुआ अकेला चित्र है।
+
+N: 4
+T: Arnold, Stanzas from the Grande Chartreuse
+Q: Matthew Arnold की किस कविता में वक्ता अपने बारे में कहता है: "Wandering between two worlds, one dead, / The other powerless to be born"?
+EXP: Arnold एक Carthusian मठ में जाते हैं और ख़ुद को पुरानी आस्था और उस नए युग के बीच फँसा पाते हैं जो अभी आया नहीं है। "Dover Beach" में भी आस्था का वही खोना है, पर वहाँ image पीछे हटते समुद्र की है।
+
+N: 5
+T: Hemingway, Huckleberry Finn पर
+Q: किसने कहा था कि सारा आधुनिक American साहित्य Mark Twain की एक किताब *Huckleberry Finn* से निकलता है?
+EXP: यह बात Hemingway ने *Green Hills of Africa* (1935) में कही, और उनके मन में Twain की बोलचाल की सीधी-सादी American भाषा थी। अपनी जटिल शैली के साथ Henry James American गद्य के दूसरे छोर पर हैं।
+
+N: 6
+T: Quarles, Emblems
+Q: अपनी *Emblems* (1635) से emblem poetry को लोकप्रिय किसने बनाया?
+EXP: Emblem में एक चित्र, एक motto और दोनों को समझाने वाली एक छोटी कविता साथ होती है, और Quarles की धार्मिक *Emblems* सत्रहवीं सदी में ख़ूब बिकी। Sylvester, Du Bartas के अनुवाद के लिए जाने जाते हैं।
+
+N: 7
+T: Byron, Don Juan
+Q: Byron की कौन-सी रचना "I want a hero: an uncommon want" से शुरू होती है?
+EXP: इस mock epic का पहला stanza अख़बारों के नायकों को ठुकराकर "our ancient friend Don Juan" को चुनता है। *Beppo* भी उसी ottava rima और मज़ाक़िया लहजे में है, पर वह Venice के Carnival से शुरू होती है।
+
+N: 8
+T: Browne (Thomas), Religio Medici
+Q: Sir Thomas Browne की *Religio Medici* के शीर्षक का अर्थ क्या है?
+a) एक Doctor का धर्म
+b) एक जादूगर का धर्म
+c) Divinity का धर्म
+d) Meditation (ध्यान) का धर्म
+EXP: Latin में *Medicus* का अर्थ चिकित्सक है, और Norwich के doctor Browne इसमें अपने विज्ञान के साथ-साथ अपनी निजी आस्था सामने रखते हैं। "Meditation" मिलती-जुलती ध्वनि का जाल है।
+
+N: 9
+T: Shamsie, Home Fire
+Q: हाल के किस novel में Sophocles की *Antigone* की कहानी फिर से कही गई है?
+EXP: *Home Fire* (2017) में Antigone की जगह Aneeka है, जो Home Secretary के फ़ैसले के ख़िलाफ़ अपने भाई का शव वापस माँगती है। बाक़ी novels भी उसी समय के आसपास के हैं, और *Exit West* में migration का theme तो है, पर Greek plot नहीं।
+
+N: 10
+T: De Man, Blindness and Insight
+Q: इनमें से कौन-सी दो Paul de Man की महत्त्वपूर्ण रचनाएँ हैं?
+[list]
+EXP: Yale के प्रमुख deconstructor de Man की ये किताबें 1971 और 1979 में छपीं। *Criticism and Ideology* (1976) Marxist critic Terry Eagleton की है।
+
+N: 11
+T: Johnson, Life of Cowley
+Q: *Lives of the Poets* में किस कवि की जीवनी में Johnson "a race of writers that may be termed the metaphysical poets" की बात करते हैं?
+EXP: "Life of Cowley" में wit पर Johnson का मशहूर हमला है, जिसमें बेमेल विचार "yoked by violence together" कहे गए हैं। Dryden ग़लत अनुमान बन सकते हैं, क्योंकि उन्होंने पहले कहा था कि Donne "affects the metaphysics"।
+
+N: 12
+T: Figures of speech, litotes
+Q: "The terms of the contract are not disagreeable to me" किस figure का उदाहरण है?
+EXP: Litotes उल्टी बात को नकारकर अपनी बात कहता है, इसलिए "not disagreeable" का अर्थ है काफ़ी अच्छा लगने वाला। यह understatement का एक रूप है और Old English कविता में बहुत मिलता है।
+
+N: 13
+T: Blake, Auguries of Innocence
+Q: "To see a World in a Grain of Sand" से शुरू होने वाली पंक्तियाँ किसने लिखीं?
+EXP: इन्हीं से Blake की "Auguries of Innocence" शुरू होती है, जो सबसे छोटी चीज़ों में अनंत को देखती है। बाक़ी तीनों अठारहवीं सदी के sensibility वाले कवि हैं, जिनकी कविता में ऐसा visionary paradox नहीं मिलता।
+
+N: 14
+T: Lawrence, Women in Love
+Q: D. H. Lawrence के *Women in Love* में Winifred के Pekinese कुत्ते का नाम क्या है?
+EXP: Winifred Crich अपनी कला-शिक्षिका Gudrun के साथ Looloo का चित्र बनाती है। Bismarck उसका बड़ा ख़रगोश है, जिसकी ज़ोरदार छटपटाहट Gudrun और Gerald को पास लाती है, इसलिए विकल्प a सबसे नज़दीकी जाल है।
+
+N: 15
+T: Brooks (Cleanth), The Well Wrought Urn
+Q: "Heresy of paraphrase", यानी कविता को उसके paraphrase हो सकने वाले अर्थ भर में समेट देने की ग़लती, का विचार किस New Critic ने दिया?
+EXP: यह *The Well Wrought Urn* (1947) के आख़िरी अध्याय का शीर्षक है, जहाँ Brooks कहते हैं कि कविता का अर्थ उसके भीतर के तनावों (tensions) की पूरी संरचना में है। Tate का अपना term "tension" है, और Wimsatt और Beardsley दो fallacies के लिए जाने जाते हैं।
+
+N: 16
+T: Spenser, Colin Clouts Come Home Againe
+Q: Edmund Spenser की *Colin Clouts Come Home Againe* (1595) किस form का अच्छा उदाहरण है?
+EXP: Colin, Spenser का अपने लिए रखा गड़रिए वाला नाम, साथी गड़रियों को Elizabeth के दरबार की अपनी यात्रा के बारे में बताता है। Georgic खेती के काम के बारे में होता है, जबकि pastoral eclogue आदर्श रूप में दिखाए गए गड़रियों का संवाद है। उनकी sonnet sequence *Amoretti* है।
+
+N: 17
+T: Dryden, An Essay of Dramatic Poesy
+Q: *An Essay of Dramatic Poesy* में Dryden किस नाटककार को वह सबसे विद्वान और विवेकशील लेखक कहते हैं जो किसी भी theatre को कभी मिला?
+EXP: ये शब्द Jonson के लिए हैं, जिनके *The Silent Woman* को Dryden आगे आदर्श नाटक मानकर जाँचते हैं। "The largest and most comprehensive soul" Shakespeare के लिए कहा गया है, और Dryden कहते हैं कि वे Jonson की प्रशंसा करते हैं, पर प्यार Shakespeare से करते हैं।
+
+N: 18
+T: Wright (Judith), The Moving Image
+Q: New South Wales में पली-बढ़ी किस Australian कवयित्री की पहली कविता-पुस्तक 1946 में छपी, और किसने 1962 में Wildlife Preservation Society of Queensland की स्थापना में मदद की?
+EXP: Wright की पहली किताब *The Moving Image* थी। उनकी कविता, पर्यावरण के लिए उनके अभियान और Aboriginal लोगों के ज़मीन के अधिकारों के लिए उनका समर्थन, ये सब एक-दूसरे से जुड़े हैं।
+
+N: 19
+T: Behn, Oroonoko
+Q: Aphra Behn की *Oroonoko* कहाँ चलती है?
+EXP: कहानी (1688) West Africa के Coramantien से South America के चीनी वाले उपनिवेश Surinam पहुँचती है, जहाँ राजकुमार Oroonoko को ग़ुलाम बनाया और मारा जाता है। Abyssinia से Johnson की *Rasselas* शुरू होती है।
+
+N: 20
+T: Hopkins, पहला संस्करण
+Q: Gerard Manley Hopkins की कविताओं का पहला collected edition 1918 में किसने छपवाया?
+EXP: Bridges Oxford के दिनों के मित्र थे और तब तक Poet Laureate बन चुके थे। 1889 में Hopkins की मृत्यु के लगभग तीस साल बाद उन्होंने ये कविताएँ निकालीं। Patmore की भी Hopkins से चिट्ठी-पत्री थी, पर उनकी मृत्यु 1896 में हो गई थी।
+
+N: 21
+T: Richardson, Pamela
+Q: Samuel Richardson ने अपनी नायिका का नाम Pamela किस रचना के पात्र से लिया?
+a) Spenser की *The Faerie Queene*
+b) Shakespeare की *Venus and Adonis*
+c) Sidney की *Arcadia*
+d) Chaucer की *Canterbury Tales*
+EXP: Sidney के romance में Pamela और Philoclea राजकुमारी बहनें हैं, और यह नाम शायद Sidney ने ही गढ़ा था। एक नौकरानी को यह नाम देना उसी सामाजिक चढ़ाई की ओर इशारा है जिसने *Pamela* (1740) को विवाद में डाला।
+
+N: 22
+T: Pinter, pause
+Q: Harold Pinter ने कहा था कि pause की नाटकीय ताक़त उन्हें पहली बार एक लोकप्रिय American comedian को देखकर समझ में आई। वह comedian कौन था?
+EXP: Benny अपनी punch line से पहले की लंबी चुप्पी के लिए मशहूर थे। Chaplin की कला मूक फ़िल्म की थी, इसलिए वह बोले गए शब्दों के बीच के pause पर नहीं टिकी। स्रोत वाला पेज ख़ुद कहता है कि इस उत्तर के लिए उसके पास प्रमाण कम हैं।
+
+N: 23
+T: Dickens, Bleak House
+Q: Dickens का *Bleak House* England की किस संस्था की सबसे तीखी आलोचना करता है?
+a) Privy Council
+b) Court of Appeal
+c) Court of Chancery
+d) फ़ौजी अदालतें
+EXP: Jarndyce and Jarndyce का कभी न ख़त्म होने वाला मुक़दमा उसी जायदाद को खा जाता है जिसका फ़ैसला उसे करना था, और शुरुआती पन्नों का कोहरा Lord Chancellor के चारों ओर जमा होता है। *Little Dorrit* में निशाना civil service है, Circumlocution Office के रूप में।
+
+N: 24
+T: More (Thomas), Utopia
+Q: Thomas More की *Utopia* के आदर्श राज्य के बारे में कौन-सा कथन सही नहीं (NOT) है?
+a) निजी संपत्ति, पैसा और बुराइयाँ लगभग पूरी तरह ख़त्म कर दी गई हैं।
+b) अपराध, महत्त्वाकांक्षा और राजनीतिक झगड़ों की जड़ें मिटा दी गई हैं।
+c) सिर्फ़ एक ही धर्म है, जिसे एक दयालु Supreme Being राह दिखाता है।
+d) पुरोहित, जिनमें कुछ औरतें भी हैं, गिनती में सीमित हैं।
+EXP: Utopia में कई धर्म हैं और सबकी छूट है, हालाँकि ज़्यादातर लोग एक सर्वोच्च शक्ति को मानते हैं। सार्वजनिक पदों से सिर्फ़ वे लोग बाहर रखे जाते हैं जो आत्मा की अमरता या divine providence (ईश्वर की देखरेख) को नहीं मानते।
+
+N: 25
+T: Coleridge, Christabel
+Q: Coleridge की *Christabel* में कौन-सा पात्र बताता है कि पाँच योद्धाओं ने उसे पकड़ा और एक सफ़ेद घोड़े (palfrey) पर उठा ले गए?
+a) Geraldine
+b) Christabel
+c) Christabel की माँ
+d) Christabel के सपने वाली युवती
+EXP: आधी रात को जब Christabel को Geraldine बलूत (oak) के नीचे मिलती है, तब वह यह कहानी सुनाती है, और कविता हमें इस पर शक करने देती है। दहलीज़ पार करने में उसकी मुश्किल उन कई संकेतों में से एक है कि वह कोई दुष्ट आत्मा है।
+
+N: 26
+T: Hardy, The Return of the Native
+Q: Hardy का कौन-सा novel Egdon Heath के उदास, गंभीर वर्णन से शुरू होता है?
+EXP: 1878 के इस novel का पूरा पहला अध्याय heath को दिया गया है, जो लगभग एक पात्र की तरह काम करता है। Eustacia Vye को उससे नफ़रत है, जबकि Clym Yeobright लौटकर उसी के पास आता है।
+
+N: 27
+T: Gower, Confessio Amantis
+Q: Gower की *Confessio Amantis* किस छंद (metrical form) में है?
+EXP: Gower आठ syllables वाले सहज rhyming couplets लिखते हैं, जैसे Chaucer *The Book of the Duchess* में। Iambic pentameter couplets *The Canterbury Tales* के ज़्यादातर हिस्से का छंद है।
+
+N: 28
+T: Pope, The Rape of the Lock
+Q: Pope की *The Rape of the Lock* के अंत में बालों की लट का क्या होता है?
+a) वह अपनी मालकिन को लौटा दी जाती है।
+b) वह एक स्मारक में सँभालकर रख दी जाती है।
+c) वह एक तारा बन जाती है।
+d) वह कवि को भेंट कर दी जाती है।
+EXP: लट एक नए तारे के रूप में आसमान में उठ जाती है, जिसे सिर्फ़ Muse की "quick, poetic eyes" देख पाती हैं। Pope ने यहाँ Berenice के बालों की classical कहानी ली है, जो एक तारामंडल बन गए थे।
+
+N: 29
+T: Figures of speech, antonomasia
+Q: "The Bard", "The Iron Lady" और "The King" किस figure के उदाहरण हैं?
+EXP: Antonomasia में असली नाम की जगह कोई विशेषण या उपाधि रखी जाती है, यहाँ Shakespeare, Margaret Thatcher और Elvis Presley के लिए। Aposiopesis वाक्य को बीच में ही तोड़ देना है, और asyndeton में जोड़ने वाले शब्द (conjunctions) छोड़ दिए जाते हैं।
+
+N: 30
+T: Atwood, Alias Grace
+Q: Margaret Atwood का कौन-सा novel Canada West में 1843 में हुई कुख्यात हत्याओं पर लिखी गई fiction है?
+EXP: नौकरानी Grace Marks को Thomas Kinnear की हत्या में दोषी ठहराया गया था, और उनकी housekeeper Nancy Montgomery भी उनके साथ मारी गई थी। 1996 का यह novel Grace के दोषी होने का सवाल खुला छोड़ देता है।
+
+N: 31
+T: Yeats, Sailing to Byzantium
+Q: किस कविता में Yeats इंद्रियों की दुनिया से मुँह मोड़कर "the artifice of eternity" की ओर जाते हैं?
+EXP: बूढ़ा वक्ता जवानों के देश को छोड़ता है और सोने की चिड़िया बनना चाहता है, यानी प्रकृति से बाहर की एक कलाकृति। "Among School Children" भी उम्र के बारे में है, पर वह dancer और dance की image पर ख़त्म होती है।
+
+N: 32
+T: Melville, Moby-Dick
+Q: *Moby-Dick* में कौन-सा पात्र whaleboat से कूद जाता है, समुद्र में अकेला छूट जाता है और बचाए जाने तक अपना मानसिक संतुलन खो चुका होता है?
+EXP: Pip जहाज़ का Black cabin boy है, जिसका पागलपन उसे Captain Ahab के लिए एक तरह का समझदार fool बना देता है। Harpooner Tashtego भी गिरता है, पर एक sperm whale के सिर के भीतर, और Queequeg उसे बचाता है।
+
+N: 33
+T: Heaney, Widgeon
+Q: Seamus Heaney की कौन-सी कविता Irish कवि Paul Muldoon को समर्पित है?
+EXP: "Widgeon" *Station Island* (1984) की एक बहुत छोटी कविता है। एक आदमी शिकार की गई बत्तख़ के पंख नोचते हुए उसके voice box में फूँक मारता है और चिड़िया की आवाज़ निकालता है। यह एक कवि की आवाज़ के दूसरे कवि से होकर गुज़रने की image है।
+
+N: 34
+T: Golding, Lord of the Flies
+Q: William Golding के *Lord of the Flies* में किस पात्र को मार डाला जाता है?
+EXP: Roger एक बड़ी चट्टान Piggy पर लुढ़का देता है, और यह जान-बूझकर की गई हत्या है, जबकि Simon को उन्माद में आए लड़के beast समझकर पीट-पीटकर मार डालते हैं। स्रोत a को सही मानता है और c को भी स्वीकार करता है। Naval officer के आने पर Ralph और Jack दोनों ज़िंदा हैं।
+
+N: 35
+T: Chaucer, General Prologue
+Q: Chaucer के किस तीर्थयात्री का चेहरा लाल और फोड़ों से भरा है?
+EXP: Summoner का चेहरा "fyr-reed cherubynnes face" है, जिसकी फुंसियाँ किसी मरहम से ठीक नहीं होतीं, और बच्चे उससे डरते हैं। उसकी रोगी त्वचा church courts के लिए किए जाने वाले उसके भ्रष्ट काम का आईना है।
+
+N: 36
+T: Phonetics, tempo
+Q: बोलने की रफ़्तार के लिए कौन-सा term है?
+EXP: Tempo वह गति है जिससे हम बोलते हैं। Pitch, loudness और rhythm के साथ यह speech की prosodic या suprasegmental विशेषताओं में आता है।
+
+N: 37
+T: Feminist criticism, किताबें और लेखिकाएँ
+Q: शीर्षकों का उनकी लेखिकाओं से मिलान कीजिए।
+[table]
+EXP: Ellmann (1968) और Millett (1970) पुरुषों की रचनाओं में औरतों की images को देखती हैं, जबकि Showalter (1977) लेखिकाओं की अपनी परंपरा की ओर मुड़ती हैं। Cixous का निबंध *écriture féminine* की माँग करता है, यानी स्त्री-देह से निकला लेखन।
+
+N: 38
+T: Tennyson, The Charge of the Light Brigade
+Q: Tennyson की "The Charge of the Light Brigade" के पीछे कौन-सी ऐतिहासिक घटना है?
+EXP: कविता 1854 में लिखी गई, जब कुछ ही समय पहले Balaclava में एक ग़लत आदेश ने घुड़सवार सेना को Russian तोपों के सामने भेज दिया था। Tennyson ने Poet Laureate के रूप में अख़बारों की ख़बरें पढ़कर इसे लिखा।
+
+N: 39
+T: Frye, Anatomy of Criticism
+Q: इनमें से कौन-सा Northrop Frye की *Anatomy of Criticism* के चार निबंधों में से नहीं (NOT) है?
+EXP: चार निबंध (1957) ये हैं: Historical (Modes), Ethical (Symbols), Archetypal (Myths) और Rhetorical (Genres)। यहाँ जो छूटा है वह "Rhetorical Criticism: Theory of Genres" है।
+
+N: 40
+T: Browning, Andrea del Sarto
+Q: Browning की "Andrea del Sarto" में Andrea किस चित्रकार से अपनी तुलना नहीं (NOT) करता?
+EXP: Andrea, जिसे "faultless painter" कहा गया, ख़ुद को "Rafael", "Agnolo" और "Leonard" के सामने तौलता है। Rembrandt एक Dutch चित्रकार थे जो 1606 में जन्मे, Andrea की मृत्यु के बहुत बाद।
+
+N: 41
+T: Swift (Jonathan), Gulliver's Travels
+Q: Gulliver खोजी यात्री William Dampier को अपना क्या बताता है?
+a) मालिक या गुरु (master)
+b) भाई
+c) रिश्ते का भाई (cousin)
+d) चाचा या मामा (uncle)
+EXP: *Travels* से पहले छपी "cousin Sympson" के नाम की चिट्ठी में Gulliver "my cousin Dampier" और उनकी किताब *A Voyage round the World* की बात करता है। Swift लोकप्रिय यात्रा-पुस्तकों के सच्चे होने के दावों का मज़ाक़ उड़ा रहे हैं।
+
+N: 42
+T: Austen, Pride and Prejudice
+Q: इनमें से कौन *Pride and Prejudice* का पात्र नहीं (NOT) है?
+EXP: Miss Bates *Emma* की बातूनी, ग़रीब, अविवाहित महिला है, जिसका Emma Box Hill पर अपमान करती है। उसका नाम "Miss Bingley" और "Bennet" जैसा लगता है, और यही जाल है।
+
+N: 43
+T: Shakespeare, As You Like It
+Q: "All the world's a stage" से शुरू होने वाली पंक्तियाँ कौन-सा पात्र बोलता है?
+EXP: उदास स्वभाव वाला Jaques, Act II, Scene vii में मनुष्य की सात अवस्थाओं का वर्णन करता है। Touchstone दरबार का fool है, जिसका हास्य हाज़िरजवाबी वाला है, उदासी वाला नहीं।
+
+N: 44
+T: Marvell, To His Coy Mistress
+Q: Marvell की "To His Coy Mistress" में किन दो नदियों का ज़िक्र है?
+a) Thames और Rhine
+b) Thames और Ganges
+c) Ganges और Humber
+d) Thames और Humber
+EXP: अगर समय की कमी न होती, तो प्रेमिका Ganges के किनारे माणिक (rubies) ढूँढ़ती और प्रेमी Humber के किनारे शिकायत करता रहता। Humber, Marvell के अपने शहर Hull के पास से बहती है।
+
+N: 45
+T: Figures of speech, ploce
+Q: "The truth, the whole truth, and nothing but the truth" किस figure of speech का उदाहरण है?
+EXP: Ploce में शब्द दोहराया जाता है, पर बीच में दूसरे शब्द होते हैं। Epizeuxis में वह बिना किसी शब्द के बीच में आए दोहराया जाता है, जैसे "Never, never, never", और इसी विकल्प से इसे अलग करना है।
+
+N: 46
+T: Auden, In Memory of W. B. Yeats
+Q: Auden की "In Memory of W. B. Yeats" में कौन-सी image नहीं (NOT) मिलती?
+a) मरते हुए दिन के मुँह में नीचे उतरता पारा
+b) सदाबहार जंगलों में दौड़ते भेड़िए
+c) उपनगरों (suburbs) पर छा जाती चुप्पी
+d) मनकों की तरह बिखरती याद
+EXP: Elegy का पहला हिस्सा कवि की मृत्यु को जमे हुए, बर्फ़ीले दृश्य में रखता है जहाँ प्रकृति अपने ढंग से चलती रहती है, और उसमें थर्मामीटर, भेड़िए और उपनगर हैं। मनके उसमें कहीं नहीं आते, हालाँकि "scattered among a hundred cities" के कारण "बिखरती" (scattering) शब्द सही लग सकता है।
+
+N: 47
+T: Crashaw, Steps to the Temple
+Q: *Steps to the Temple* किसने लिखी?
+EXP: Crashaw का शीर्षक (1646) Herbert की *The Temple* (1633) को श्रद्धांजलि है, इसलिए Herbert ही जाल हैं। Crashaw Roman Catholic बन गए थे, और metaphysical कवियों में उनकी शैली सबसे baroque है।
+
+N: 48
+T: Angry Young Men के पात्र
+Q: पात्रों का मिलान Angry Young Men की रचनाओं से कीजिए।
+[table]
+EXP: लेखक ये हैं: Kingsley Amis (*Lucky Jim*), John Osborne (*Look Back in Anger*), John Braine (*Room at the Top*) और John Wain (*Hurry on Down*)। दोनों Jim को न मिलाइए: Dixon Amis का युवा lecturer है, और Porter Osborne के नाटक का विद्रोही।
+
+N: 49
+T: Wordsworth, The Prelude
+Q: *The Prelude*, Book I में अपने बचपन के बारे में Wordsworth की इस पंक्ति को कौन-से दो शब्द पूरा करते हैं: "Fostered alike by ______ and by ______"?
+[list]
+EXP: "Fair seed-time had my soul, and I grew up / Fostered alike by beauty and by fear." इसके बाद आने वाला नाव चुराने का प्रसंग भय से मिली सीख का सबसे अच्छा उदाहरण है।
+
+N: 50
+T: Ngũgĩ, Petals of Blood
+Q: Ngũgĩ wa Thiong'o ने अपने novel *Petals of Blood* का शीर्षक Derek Walcott की किस कविता से लिया?
+EXP: आज़ाद Kenya में भ्रष्टाचार पर लिखे 1977 के इस novel में Ngũgĩ ने Walcott की "The Swamp" को epigraph के रूप में रखा है। "A Far Cry from Africa" इसलिए लुभाती है कि वह Kenya और Mau Mau के बारे में है।

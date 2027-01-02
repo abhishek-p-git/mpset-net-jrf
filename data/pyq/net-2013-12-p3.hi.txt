@@ -1,0 +1,399 @@
+N: 1
+T: Raja Rao, Kanthapura
+Q: कौन-सा उपन्यास राजनीतिक जागरूकता फैलाने के लिए Harikatha का प्रयोग करता है, जो धार्मिक कथा सुनाने का एक पारंपरिक रूप है?
+EXP: Raja Rao के *Kanthapura* (1938) में Harikatha सुनाने वाला Jayaramachar देवताओं की कथाओं में Gandhi की कहानी मिला देता है, और इसी के लिए गिरफ़्तार होता है। विकल्प a सूची का दूसरा Gandhi वाला उपन्यास है, R. K. Narayan का, पर उसमें इस रूप का प्रयोग नहीं है।
+
+N: 2
+T: Woolf, Orlando
+Q: कौन-सी रचना, और बातों के साथ-साथ, Elizabethan समय से 1928 तक के अंग्रेज़ी साहित्य का एक काल्पनिक सर्वेक्षण भी है?
+EXP: Orlando तीन सदियों से ज़्यादा जीता है, पुरुष से स्त्री बन जाता है, Pope जैसे लेखकों से मिलता है, और कथा 11 अक्टूबर 1928 को ख़त्म होती है, उसी दिन जब किताब छपकर आई। Graves और Jones दोनों First World War के बारे में लिखते हैं।
+
+N: 3
+T: Victorian गद्य, लेखक और कृतियाँ
+Q: लेखकों का उनकी कृतियों से मिलान कीजिए।
+[table]
+EXP: *The Golden Bough* Frazer ने लिखी। मिथकों का यह अध्ययन Eliot ने *The Waste Land* में काम में लिया, और iv-2 सिर्फ़ विकल्प d में है। भूवैज्ञानिक Lyell से यह पक्का हो जाता है। *Unto This Last* अपने समय के अर्थशास्त्र पर Ruskin का हमला है, जिसने बाद में Gandhi को गहराई से छुआ।
+
+N: 4
+T: Romantic कविताओं की शुरुआत
+Q: कौन-सी कविता first-person pronoun (I, my जैसे सर्वनाम) से शुरू नहीं होती?
+EXP: "Lamia" किसी परी-कथा की तरह शुरू होती है: "Upon a time, before the faery broods"। बाक़ी की शुरुआत है "I weep for Adonais", "I want a hero" और "My pensive Sara"। पहली पंक्तियाँ याद हों तभी उत्तर मिलता है, इसलिए बड़ी Romantic कविताओं की शुरुआती पंक्तियाँ याद कर लीजिए।
+
+N: 5
+T: Burton, The Anatomy of Melancholy
+Q: *The Anatomy of Melancholy* में Robert Burton melancholy के कौन-से दो मुख्य प्रकार बताते हैं?
+I. Love
+II. Death
+III. Spiritual
+IV. Religious
+a) I और II
+b) I और III
+c) I और IV
+d) II और IV
+EXP: Burton की किताब (1621) का तीसरा भाग love-melancholy और religious melancholy के बारे में है। "Spiritual" का अर्थ मिलता-जुलता है और वह भटकाने के लिए रखा गया है; Burton का अपना शब्द "religious" है।
+
+N: 6
+T: Critical Quarterly
+Q: किस पत्रिका की स्थापना C. B. Cox ने की, इस पेपर के समय जिसके संपादक Colin MacCabe थे, और जिसमें आलोचना के साथ फ़िल्म, संस्कृति और राजनीति पर भी लेख छपते हैं?
+EXP: C. B. Cox ने 1950 के दशक के अंत में A. E. Dyson के साथ *Critical Quarterly* शुरू की। *Screen* इसलिए लुभाती है कि MacCabe उस फ़िल्म पत्रिका के लिए लिखते थे, और *Wasafiri* अंतरराष्ट्रीय और प्रवासी लेखन की पत्रिका है जिसकी स्थापना Susheila Nasta ने की।
+
+N: 7
+T: Marvell, A Dialogue between the Soul and Body
+Q: Marvell की "A Dialogue between the Soul and Body" में आख़िरी बात कौन कहता है?
+EXP: सबसे आख़िर में Body बोलता है और उसे चार पंक्तियाँ ज़्यादा मिलती हैं। वह पूछता है कि soul के सिवा कौन उसे "build me up for sin so fit" कर सकता था, यानी पाप के लिए इतना उपयुक्त बना सकता था। पाठक इससे चौंकते हैं, क्योंकि Marvell के दूसरे संवाद में, जो Resolved Soul और Created Pleasure के बीच है, जीत Soul की होती है।
+
+N: 8
+T: Blake, A Poison Tree
+Q: William Blake की "A Poison Tree" में वक्ता का क्रोध बढ़ते-बढ़ते क्या बन जाता है?
+a) एक चेरी
+b) एक सेब
+c) एक संतरा
+d) एक गुलाब
+EXP: क्रोध को डर के पानी से सींचा जाता है और मुस्कानों की धूप दी जाती है, "Till it bore an apple bright", और जो शत्रु वह सेब चुराता है वह मर जाता है। सेब Eden के वर्जित फल की याद दिलाता है। गुलाब *Songs of Experience* की दूसरी कविता "The Sick Rose" का है।
+
+N: 9
+T: Deconstruction, संकेतों को पढ़ना
+Q: अभिकथन (A): deconstruction वाले आलोचकों के लिए, लोग संकेतों (signs) को कैसे पढ़ते और समझते हैं, चाहे वे साहित्यिक रचना में हों या बैंक के विवरण में, इसी से तय होता है कि वे कैसे जानते हैं और कैसे जीते हैं।
+कारण (R): लोग दुनिया में काम चलाने के लिए संकेतों का प्रयोग करते हैं और आगे भी हमेशा करते रहने की संभावना है।
+a) (A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है
+b) (A) और (R) दोनों सही हैं, पर (R), (A) की सही व्याख्या नहीं है
+c) (A) सही है, पर (R) ग़लत है
+d) (A) ग़लत है, पर (R) सही है
+EXP: Deconstruction सिर्फ़ किताबों को नहीं, पूरे जीवन को संकेतों से बना मानता है। "क्योंकि" वाली जाँच लगाइए: संकेतों को पढ़ना हमारे जीने का ढंग तय करता है क्योंकि हम संकेतों के बिना जी नहीं सकते। वाक्य ठीक बनता है, इसलिए R, A की व्याख्या करता है।
+
+N: 10
+T: McEwan, Saturday
+Q: Ian McEwan का *Saturday* किसके जीवन के एक दिन का वर्णन है?
+a) तलाक़ के मुक़दमे लड़ने वाले एक वकील के
+b) एक बूढ़े होते पियानो-वादक के
+c) London के एक neurosurgeon के
+d) एक मशहूर कवि के
+EXP: वह सर्जन Henry Perowne है, और दिन 15 फ़रवरी 2003 है, जब London में Iraq युद्ध के ख़िलाफ़ जुलूस निकला था। एक ही दिन की यह योजना *Mrs Dalloway* की याद दिलाती है। किताब में कवि उसकी बेटी और उसके ससुर हैं।
+
+N: 11
+T: Free verse और open form
+Q: कविता के संदर्भ में "Open Forum" (पेपर में यही छपा है) का वही अर्थ है जो _____ का है, यानी वह कविता जो पारंपरिक बँधे हुए ढाँचों में नहीं लिखी गई।
+EXP: UGC ने यह प्रश्न हटा दिया और सबको अंक दिए, क्योंकि पेपर में "open form" की जगह "open forum" छप गया था। इच्छित उत्तर d था, free verse, जिसमें न नियमित metre होता है न rhyme। Blank verse आम जाल है: उसमें rhyme नहीं होती, पर metre होता है, iambic pentameter।
+
+N: 12
+T: Strachey, Eminent Victorians
+Q: एक लेखक भूमिका में कहते हैं कि यह किताब जीवनी के सहारे कुछ Victorian visions को आधुनिक आँख के सामने रखने की कोशिश है। इसमें जिन चार लोगों की जीवनी है वे हैं Cardinal Manning, Florence Nightingale, Dr Arnold और General Gordon। लेखक कौन हैं?
+EXP: किताब *Eminent Victorians* (1918) है, जिसने जीवनी को छोटा, चुटीला और बेअदब बना दिया। "modern eye" जैसे शब्द बताते हैं कि लेखक Victorians को बाहर से, पीछे मुड़कर देख रहा है। Dr Arnold Matthew Arnold के पिता थे, इसलिए विकल्प a लुभाता है।
+
+N: 13
+T: Collier, A Short View
+Q: *A Short View of the Immorality and Profaneness of the English Stage* (1698) में Jeremy Collier ने ख़ास तौर पर _____ और _____ पर हमला किया।
+a) Congreve और Vanbrugh
+b) Farquhar और Vanbrugh
+c) Wycherley और Farquhar
+d) Congreve और Etherege
+EXP: Collier ने अपने समय के सबसे बड़े नाटककारों को निशाना बनाया, सबसे बढ़कर Vanbrugh के *The Relapse* और Congreve के नाटकों को, और दोनों ने जवाब भी लिखे। 1698 में Farquhar बस शुरुआत कर रहे थे, और Etherege की मृत्यु पहले ही हो चुकी थी।
+
+N: 14
+T: Richards, Practical Criticism
+Q: I. A. Richards की *Practical Criticism* (1929) का उपशीर्षक क्या है?
+EXP: शीर्षक पृष्ठ पर लिखा है *Practical Criticism: A Study of Literary Judgment*। Richards ने Cambridge के अपने छात्रों को बिना नाम और तिथि की कविताएँ दीं और यह देखा कि वे उन्हें कैसे परखते हैं। इसलिए खोजने वाला शब्द "judgement" है।
+
+N: 15
+T: Gothic उपन्यास, क्रम
+Q: कौन-सी सूची प्रकाशन के सही क्रम में है?
+EXP: Walpole का *Otranto* (1764) पहला Gothic उपन्यास है और Maturin का *Melmoth* (1820) बाद के दौर का, इसलिए पहले और आख़िरी नाम से ही उत्तर तय हो जाता है। इनके बीच Radcliffe का *Udolpho* (1794) और Lewis का *The Monk* (1796) आते हैं, जो कुछ हद तक उसी के असर में लिखा गया था।
+
+N: 16
+T: Dattani, Final Solutions
+Q: ये सारे कथन किस नाटक पर ठीक बैठते हैं?
+I. Alyque Padamsee ने इसके लेखक को इसे लिखने का न्योता दिया।
+II. इसका विषय सांप्रदायिकता है।
+III. संवेदनशील मुद्दे पर होने के कारण इसे Deccan Herald Theatre Festival में दिखाने पर रोक लगा दी गई।
+IV. Playpen ने जुलाई 1993 में Bangalore में इसका मंचन किया।
+EXP: सबसे जल्दी उत्तर विषय से मिलता है। Mahesh Dattani के *Final Solutions* में दंगे के समय एक हिंदू परिवार दो मुस्लिम लड़कों को शरण देता है। उनका *Dance Like a Man* भरतनाट्यम के नर्तक दंपति के बारे में है और *Where There's a Will* एक पिता के पैसे के बारे में।
+
+N: 17
+T: Graves, The Poet and his Public
+Q: "The Poet and his Public" में Robert Graves कवियों की तीन पीढ़ियों का मज़ाक़ उड़ाते हैं। इन सबका नाम "John Smith" है, और वे बारी-बारी से Swinburne, फिर Brooke, फिर Eliot की नक़ल करते हैं। इन कथनों पर विचार कीजिए।
+1. Graves सफल कवियों की अंधी तारीफ़ और नक़ल की आलोचना करते हैं।
+2. Graves Swinburne, Brooke और Eliot के बनाए मानकों को आँख मूँदकर मान लेने की आलोचना करते हैं।
+3. Swinburne, Brooke और Eliot क्रमशः Decadence, Georgians और Modernism के प्रतिनिधि हैं।
+4. यहाँ जिन कवियों की बात है वे Algernon Charles Swinburne, Stopford Brooke और T. S. Eliot हैं।
+a) केवल 1 और 2 सही हैं
+b) केवल 4 ग़लत है
+c) केवल 3 और 4 सही हैं
+d) केवल 3 ग़लत है
+EXP: यहाँ जिन Brooke की बात है वे Rupert Brooke हैं, "The Soldier" लिखने वाले Georgian कवि। Stopford Brooke एक Victorian पादरी और आलोचक थे। संकेत ख़ुद कथन 3 में है, क्योंकि वह Brooke को Georgian बताता है।
+
+N: 18
+T: Vernacular शब्द
+Q: बहुत-से भारतीय अपनी *भाषाओं* को "vernaculars" क्यों नहीं कहते, जैसा अंग्रेज़ कहते थे?
+I. हम English को भी उतना ही vernacular मानते हैं।
+II. *Verna* का शाब्दिक अर्थ है घर में पैदा हुआ ग़ुलाम।
+III. सभी भारतीय भाषाएँ Indo-European परिवार की नहीं हैं।
+IV. India के मूल निवासी कभी ग़ुलाम नहीं थे।
+a) IV
+b) II और IV
+c) III
+d) I और III
+EXP: Latin में *verna* घर में पैदा हुआ ग़ुलाम था, और *vernaculus* का मतलब था घर का या घरेलू। इसलिए आपत्ति शब्द में छिपे अपमान पर है, और II तथा IV मिलकर यही कहते हैं। कथन III तथ्य के रूप में सही है, पर उसका इस शब्द से कोई संबंध नहीं।
+
+N: 19
+T: More, Utopia
+Q: Thomas More की *Utopia* पर किनका गहरा असर दिखता है?
+I. Arthurian legends
+II. Plato की *Republic*
+III. Amerigo Vespucci का अपनी यात्राओं का विवरण
+IV. John Wycliffe की शिक्षाएँ
+a) I और III
+b) II और III
+c) II और IV
+d) I और IV
+EXP: आदर्श राज्य की योजना बनाने का विचार More को Plato से मिला, और यात्री Raphael Hythloday के बारे में कहा गया है कि उसने Vespucci के साथ समुद्री यात्रा की थी। Wycliffe ठीक नहीं बैठ सकते, क्योंकि More पक्के Catholic थे और उन्होंने heretics के ख़िलाफ़ लिखा।
+
+N: 20
+T: Language transfer
+Q: "language transfer" का क्या मतलब है?
+a) सीखने के एक क्षेत्र में मिला ज्ञान जो दूसरे क्षेत्रों में काम आता है
+b) मातृभाषा के syntax, phonology या अर्थ के नियमों को दूसरी भाषा में ले जाना
+c) दूसरी भाषा के नियमों को मातृभाषा में ले जाना
+d) किसी भी भाषा से बिना योजना के सीख लिए गए शब्द और वाक्य-ढाँचे
+EXP: Transfer आम तौर पर पहली भाषा से दूसरी भाषा की ओर चलता है। जब वह मदद करे तो positive transfer है; जब उससे ग़लतियाँ हों तो negative transfer, यानी interference। विकल्प a सामान्य transfer of learning है, जो psychology का एक बड़ा विचार है।
+
+N: 21
+T: Carey, True History of the Kelly Gang
+Q: Peter Carey के *True History of the Kelly Gang* के बारे में कौन-सा कथन सही नहीं है?
+a) यह एक epistolary novel है।
+b) इसमें Edward Kelly, उसकी माँ और उसकी पत्नी जैसे पात्र हैं।
+c) यह bush और frontier के बारे में भी है।
+d) यह Edward Kelly के पिता को समर्पित है।
+EXP: Ned Kelly अपनी कहानी अपनी बेटी के लिए लिखता है, जिसे उसने कभी नहीं देखा, अपने पिता के लिए नहीं। पूरी किताब उसके लिखे काग़ज़ों की गड्डियों (parcels) के रूप में सजाई गई है, इसलिए इसे epistolary माना जाता है। इसी पर 2001 में Carey को उनका दूसरा Booker Prize मिला।
+
+N: 22
+T: Yeats, Among School Children
+Q: कौन-सी कविता इन पंक्तियों से खुलती है?
+"I walk through the long schoolroom questioning;
+A kind old nun in a white hood replies"
+EXP: Yeats ने यह कविता senator के रूप में Waterford के एक स्कूल का दौरा करने के बाद लिखी; यह *The Tower* (1928) में है और dancer तथा dance पर ख़त्म होती है। यह प्रश्न शीर्षक के ठीक-ठीक शब्द जाँचता है: उसमें "the" नहीं है और "School Children" दो शब्द हैं।
+
+N: 23
+T: Foucault, The History of Sexuality
+Q: *The History of Sexuality* में जो विचार Foucault का है, उसे कौन-सा कथन नहीं बताता?
+a) आधुनिक sexuality discourse में और discourse के ज़रिए बनती है।
+b) Sexuality पर आधुनिक discourses का बढ़ना उनके दबाए जाने से ज़्यादा ध्यान खींचने वाली बात है।
+c) Sexuality का इतिहास लिखने का मतलब है किसी न बदलने वाले यौन सार (sexual essence) के सीधे ज्ञान के लगातार क़रीब आते जाना।
+d) आधुनिक sexuality ख़ास ऐतिहासिक संदर्भों और "knowledge" कहलाने वाली संरचनाओं से बँधी है।
+EXP: Foucault नहीं मानते कि कोई तय सार है जो खोजे जाने का इंतज़ार कर रहा है; उनके लिए sexuality इतिहास और discourse से बनती है। विकल्प b "repressive hypothesis" पर उनका हमला है, इसलिए वह उन्हीं का विचार है। "unchanging essence" शब्द ही चेतावनी का निशान हैं।
+
+N: 24
+T: Ibsen, A Doll's House
+Q: एक मशहूर नाटक पति और पत्नी के बीच तनाव भरी बातचीत पर ख़त्म होता है, जिसके बाद पत्नी hall से होकर बाहर चली जाती है। यह कौन-सा नाटक है, और वे दोनों कौन हैं?
+EXP: Nora Helmer से कहती है कि अब केवल "the most wonderful thing" ही उन्हें फिर से साथ ला सकती है, और चली जाती है; दरवाज़ा बंद होने की आवाज़ पर नाटक (1879) ख़त्म होता है। *Death of a Salesman* में अंत में बाहर जाने वाला पति है, और Desdemona मंच पर ही मरती है।
+
+N: 25
+T: अंग्रेज़ी का इतिहास, दूसरी भाषाओं से आए शब्द
+Q: अंग्रेज़ी भाषा के बारे में इनमें से कौन-से कथन ग़लत हैं?
+1. English ने *sky*, *give*, *law* और *leg* जैसे शब्द Norse से लिए।
+2. English ने *they*, *their* और *them* सर्वनाम Norse से लिए।
+3. Modern English में Old English से ज़्यादा inflections हैं।
+4. Norman Conquest के बाद French दरबार, सामंतों और साहित्य की भाषा बन गई।
+5. Norman Conquest के बाद French ने आम लोगों की भाषा के रूप में English की जगह लगभग पूरी तरह ले ली।
+6. French ने English को *study*, *logic*, *grammar* और *noun* जैसे शब्द दिए।
+EXP: Old English में बहुत-से case endings थे और Modern English उनमें से लगभग सारे खो चुकी है, इसलिए 3 उलटी बात कहता है। 1066 के बाद भी आम लोग English बोलते रहे, इसलिए 5 ग़लत है। उत्तर में 3 का होना ज़रूरी है, इसलिए सिर्फ़ a और b बचते हैं, और 1 तथा 2 दोनों सही हैं।
+
+N: 26
+T: Usage
+Q: किस शब्द का मतलब है भाषा का वह रूप जो असल में बोला या लिखा जाता है, ख़ासकर वहाँ जहाँ वह बताए गए (prescribed) व्याकरण से अलग हो?
+EXP: "Usage" बोलने वालों का प्रचलित व्यवहार है, जैसा Fowler की किताब के शीर्षक *Modern English Usage* में है। Utterance बोली हुई बात का एक ख़ास टुकड़ा है। Widdowson के मामले में सावधान रहिए: भाषा-शिक्षण में वे "use" और "usage" को एक अलग, तकनीकी अर्थ देते हैं।
+
+N: 27
+T: Kincaid, A Small Place
+Q: Jamaica Kincaid की *A Small Place* पर कौन-सा वर्णन ठीक बैठता है?
+a) यह Farsi सीखने और आधुनिक Iran के युवाओं से मिलने के बारे में है
+b) यह पर्यटन की राजनीति और बाहर से होने वाले neo-colonial दख़ल के दूसरे रूपों पर एक निबंध है
+c) यह gender संबंधों पर छोटी-छोटी कथाओं का समूह है, जिसमें Sumerian देवी Inanna की कहानियाँ भी हैं
+d) यह Antigua में विवाह की रस्मों और मातृत्व पर एक novella है
+EXP: *A Small Place* (1988) एक लंबा, ग़ुस्से से भरा निबंध है जो "you" से बात करता है, यानी उस पर्यटक से जो Antigua में उतरता है और सिर्फ़ समुद्र-तट देखता है। विकल्प d में द्वीप सही है पर विधा ग़लत: यह किताब कथा-साहित्य (fiction) नहीं है।
+
+N: 28
+T: भारतीय कवि और उनकी किताबें
+Q: किस विकल्प में चारों कवियों के साथ सही किताबें हैं?
+EXP: एक पक्का जोड़ा काफ़ी है: *The Striders* (1966) Ramanujan की पहली किताब है, और सिर्फ़ विकल्प a उसे उनके नाम करता है। *Rough Passage* (1977) Parthasarathy की लंबी कविता है, जिसके भाग हैं Exile, Trial और Homecoming।
+
+N: 29
+T: Wordsworth, Resolution and Independence
+Q: Hardy ने Wordsworth की किस कविता को निराशा का अपना सबसे अच्छा इलाज कहा था?
+EXP: "The Leech-Gatherer" असल में "Resolution and Independence" (रचना 1802) का प्रचलित नाम है। उदासी में डूबा कवि एक बहुत बूढ़े आदमी से मिलता है जो जोंक इकट्ठी करता रहता है और कभी शिकायत नहीं करता, और कवि को उससे ताक़त मिलती है। कहानी ख़ुद बता देती है कि यह निराशा का इलाज क्यों है।
+
+N: 30
+T: Henry James, The Ambassadors
+Q: Henry James के *The Ambassadors* में कौन-सा पात्र कभी सामने नहीं आता, पर दूसरों के ज़रिए हम उसे जानते हैं?
+EXP: Mrs Newsome Massachusetts के Woollett में अपने घर पर ही रहती हैं और अपने बेटे Chad को वापस लाने के लिए Strether को Paris भेजती हैं। हम उन्हें सिर्फ़ चिट्ठियों और बातचीत से जानते हैं। उनकी बेटी Sarah Pocock दूसरी "ambassador" बनकर Paris ज़रूर आती है।
+
+N: 31
+T: Scott, Waverley Novels
+Q: Walter Scott के उपन्यासों को "Waverley Novels" क्यों कहते हैं?
+a) सभी उपन्यास Waverley नाम की जगह पर घटते हैं
+b) उनमें Waverley Castle की अहम भूमिका है
+c) पहले उपन्यास का नायक Waverley बाद के नायकों का नमूना है
+d) Scott ने अपने 43वें वर्ष में *Waverley* से उपन्यास लिखना शुरू किया
+EXP: *Waverley* (1814) Scott के नाम के बिना छपा था, और बाद की किताबों पर "by the Author of Waverley" लिखा गया, इसलिए पहला शीर्षक ही पूरी शृंखला का नाम बन गया। Waverley युवा नायक Edward का उपनाम है, किसी जगह का नाम नहीं।
+
+N: 32
+T: Sidney, Renaissance man
+Q: "Renaissance Man" के विचार पर कौन-से कथन ठीक बैठते हैं?
+I. एक छैला और धूर्त आदमी जिसका दरबारों और कुलीन परिवारों में बड़ा दबदबा है
+II. लगभग मिथकीय व्यक्तित्व जो एक साथ knight, दरबारी, संगीतकार, कवि, विद्वान और राजनेता है
+III. ऐसा आदमी जो अपनी अकेली राह चलता है और राजनीति तथा बदनामी से दूर रहता है
+IV. Sir Philip Sidney जैसा कोई व्यक्ति
+a) I
+b) IV
+c) I और III
+d) II और IV
+EXP: यह आदर्श Castiglione की *The Courtier* से आता है: हर काम में कुशल आदमी जो अपने राजा की सेवा करता है। Sidney कवि, सैनिक, दरबारी और राजनयिक थे, इसलिए अंग्रेज़ी में उन्हीं का उदाहरण दिया जाता है। विकल्प b सही है पर अधूरा है, इसलिए हमेशा देख लीजिए कि कोई ज़्यादा पूरा विकल्प तो नहीं है।
+
+N: 33
+T: Gorky
+Q: Maxim Gorky का असली नाम क्या था?
+EXP: Aleksei Maksimovich Peshkov ने Gorky उपनाम चुना, जिसका Russian में मतलब है "कड़वा" (bitter)। उन्होंने *Mother* उपन्यास और *The Lower Depths* नाटक लिखा। बाक़ी नाम गढ़े हुए हैं, और सिर्फ़ d में असली Russian पहला नाम है।
+
+N: 34
+T: Sophocles, Oedipus the King
+Q: भविष्यवाणी के बाद Oedipus अपने पिता की हत्या से बच सकता था, अगर उसने
+I. Corinth में जिन्हें वह माता-पिता जानता था, उनसे दूर रहने का फ़ैसला कभी न किया होता
+II. असाधारण आत्म-संयम दिखाया होता
+III. भविष्यवाणी याद रखी होती और ज़्यादा सावधानी बरती होती, यह देखते हुए कि शायद Polybus उसका पिता न हो
+IV. ग़ुस्से में किसी बड़ी उम्र के आदमी पर कभी हाथ न उठाया होता
+a) I, II और III
+b) I, II और IV
+c) I, III और IV
+d) II, III और IV
+EXP: उत्तर कुंजी चौराहे वाली मुलाक़ात को देखती है: आत्म-संयम, सावधानी और हाथ रोक लेना, इनमें से हर एक से Laius बच जाता। जाँच: कथन I भी सही है, क्योंकि Oedipus की Laius से मुलाक़ात इसीलिए हुई कि वह Corinth लौटना नहीं चाहता था, और किसी विकल्प में चारों कथन नहीं हैं।
+
+N: 35
+T: Gordimer, The House Gun
+Q: इनमें से कौन-सा Nadine Gordimer का post-apartheid (apartheid के बाद का) उपन्यास है?
+a) *The Conservationist*
+b) *The House Gun* (पेपर में *The House of Gun* छपा है)
+c) *The Lying Days*
+d) *Burger's Daughter*
+EXP: *The House Gun* 1998 में आया, पहले स्वतंत्र चुनाव के चार साल बाद, और यह उन माता-पिता के बारे में है जिनके बेटे ने एक आदमी की हत्या कर दी है। *The Lying Days* (1953), *The Conservationist* (1974) और *Burger's Daughter* (1979) तीनों apartheid के वर्षों के हैं।
+
+N: 36
+T: Webster, The Duchess of Malfi
+Q: Elizabethan दर्शकों के लिए Webster की Duchess of Malfi का Antonio से विवाह तीन अपराधों के बराबर था। इनमें से कौन-सा उन तीन में नहीं है?
+a) वह विधवा होकर दोबारा विवाह कर रही थी
+b) उसने church की रस्म के बिना, अपने आप विवाह कर लिया
+c) उसने "degree" के विचार के ख़िलाफ़ अपने से नीचे दर्जे में विवाह किया
+d) उसने अपने भाइयों की इच्छा के ख़िलाफ़ विवाह किया, जो उसके अभिभावक बने हुए थे
+EXP: दोबारा विवाह, निजी तौर पर किया गया करार, और एक steward से विवाह: इनमें से हर एक धर्म या सामाजिक व्यवस्था का कोई नियम तोड़ता था। बालिग़ विधवा क़ानूनन अपने परिवार से आज़ाद थी, इसलिए भाइयों का ग़ुस्सा निजी मामला है। फिर भी कथानक उसी से चलता है, और इसीलिए d लुभाता है।
+
+N: 37
+T: Hazlitt, The Indian Jugglers
+Q: "The Indian Jugglers" निबंध किसने लिखा?
+EXP: यह निबंध Hazlitt की *Table-Talk* (1821-22) में है। वे बाज़ीगरों के बेदाग़ कौशल की तुलना अपने अधूरे लेखन से करते हैं, और fives के खिलाड़ी John Cavanagh को श्रद्धांजलि भी देते हैं। खेल और शारीरिक कौशल Hazlitt के जाने-पहचाने विषय हैं, जैसे "The Fight" में।
+
+N: 38
+T: Meredith, Modern Love
+Q: George Meredith की *Modern Love* (1862) का सबसे अच्छा वर्णन क्या है?
+EXP: इसमें पचास कविताएँ हैं जो एक विवाह के टूटने की कहानी कहती हैं, जैसे Meredith का अपना विवाह टूटा था। हर "sonnet" में चौदह की जगह सोलह पंक्तियाँ हैं, और यह बात परीक्षा में बहुत पूछी जाती है। Petrarch से चली आई प्रेम-sonnets की परंपरा यहाँ उलट दी गई है।
+
+N: 39
+T: Ibsen, Ghosts
+Q: 1881 में, जब लेखक Italy में था, लिखा गया कौन-सा नाटक ऐसे बेटे के बारे में है जिसका दिमाग़ पिता से विरासत में मिली बीमारी के कारण गलता जा रहा है?
+EXP: Oswald Alving को अपने पिता से, जिनका समाज में मान था पर चरित्र अच्छा नहीं था, syphilis विरासत में मिली है, और अतीत भूत की तरह लौटता है। Ibsen का *An Enemy of the People* इसके बाद 1882 में आया और दूषित स्नानघरों (baths) के बारे में है। Ionesco और Pirandello बीसवीं सदी के हैं।
+
+N: 40
+T: Sapir-Whorf hypothesis
+Q: भाषा पर लिखने वाला एक लेखक कहता है कि व्याकरण की कोटियों (grammatical categories) को अब भी ठीक से नहीं समझा गया है। ऐसी भाषा बोलने का क्या मतलब है जिसमें आपको घटनाओं को समय में रखना पड़े, यह बताना पड़े कि कोई बात आपको कैसे पता है, या चीज़ों के आकार का ज़िक्र करना पड़े? लेखक के अनुसार, इस तरह पूछने पर यह प्रश्न इस विचार का एक सीमित पाठ देता है कि अलग-अलग भाषाएँ अलग-अलग दुनियाओं को दर्शाती हैं। कौन-सा कथन इस अंश की सबसे अच्छी व्याख्या करता है?
+a) यह दिखाता है कि व्याकरण की कोटियाँ आम तौर पर भरोसे लायक़ नहीं हैं
+b) यह मानता है कि Sapir-Whorf hypothesis को पूरी तरह ख़ारिज नहीं किया जा सकता
+c) यह व्याकरण की कोटियों की सामान्य विश्वसनीयता का समर्थन करता है
+d) इसका इशारा है कि Sapir-Whorf hypothesis आज काफ़ी हद तक ग़लत ठहराई जा चुकी है
+EXP: "अलग भाषाएँ, अलग दुनियाएँ" Sapir-Whorf का विचार है कि भाषा सोच को गढ़ती है। लेखक उसे सीमित करता है, पर एक गंभीर प्रश्न के रूप में खुला रखता है। विकल्प d बहुत आगे चला जाता है, और a तथा c इस बारे में हैं कि कोटियाँ भरोसे लायक़ हैं या नहीं, जिसकी चर्चा अंश में है ही नहीं।
+
+N: 41
+T: Tolstoy, War and Peace
+Q: *War and Peace* में determinism और free will पर विस्तार से चर्चा कहाँ है?
+a) उसके prologue में
+b) Pierre और Natasha की बातचीत में
+c) Nikolai Rostov और Princess Bezukhova की बातचीत में
+d) उसके epilogue में
+EXP: Epilogue का दूसरा भाग कहानी को छोड़कर इतिहास, सत्ता और स्वतंत्रता पर एक निबंध बन जाता है। Tolstoy का तर्क है कि महान लोग इतिहास को उस तरह नहीं बनाते जैसा वे समझते हैं। उपन्यास में कोई prologue नहीं है; वह एक दावत के बीच से खुलता है।
+
+N: 42
+T: Karnad, Nagamandala
+Q: Girish Karnad के *Nagamandala* के बारे में कौन-सा कथन सही नहीं है?
+a) इसमें एक से ज़्यादा कथाएँ (multiple narratives) नहीं हैं
+b) इसका अंत खुला हुआ है (open-ended)
+c) यह परंपरागत और विद्रोही (subversive) ढंग को मिलाता है
+d) नाटक में Story एक व्यक्ति के रूप में आती है
+EXP: नाटक की कई परतें हैं: मंदिर में एक नाटककार, बोलती हुई लौ, ख़ुद Story, और फिर Rani और नाग की कथा। इसलिए a ग़लत है। ऐसे प्रश्नों में दोहरे नकार से सावधान रहिए: यहाँ "नहीं हैं" कहने वाला कथन ही ग़लत कथन है।
+
+N: 43
+T: साहित्यिक पत्रिकाएँ, क्रम
+Q: इन पत्रिकाओं को उस क्रम में रखिए जिसमें वे पहली बार निकलीं: *The London Magazine*, *The Quarterly Review*, *Blackwood's Magazine*, *The Saturday Review*, *The Tatler*।
+EXP: UGC ने यह प्रश्न हटा दिया, हालाँकि उसकी पहली कुंजी में d था। तिथियाँ हैं *Tatler* 1709, *Quarterly* 1809, *Blackwood's* 1817 और *Saturday Review* 1855। दिक़्क़त *The London Magazine* से है: पुरानी वाली 1732 में शुरू हुई थी, जिससे d सही होता है, पर जिसमें Lamb और De Quincey छपे वह 1820 में शुरू हुई।
+
+N: 44
+T: Churchill, Serious Money
+Q: Caryl Churchill के *Serious Money* (1987) का सही वर्णन कौन-से दो कथन करते हैं?
+1. यह British कुलीन स्त्रियों की शिक्षा के लिए एक मठ का प्रस्ताव रखता है।
+2. यह उन बच्चों के बारे में है जो "enforced idleness" (थोपे गए ख़ालीपन) से तंग आ चुके हैं।
+3. इसका उपशीर्षक "City Comedy" है।
+4. British अर्थव्यवस्था का प्रतीक एक अंतरराष्ट्रीय cartel की takeover bid है।
+5. यह एक Anglo-Indian अनाथ के कारनामों के बारे में है।
+6. शेयर बाज़ार के खिलाड़ियों के लिए सफलता का एकमात्र पैमाना पैसा है।
+a) 1 और 6
+b) 2 और 5
+c) 4 और 6
+d) 5 और 6
+EXP: नाटक 1980 के दशक के deregulation के बाद की London की वित्तीय दुनिया दिखाता है, जिसके केंद्र में एक कंपनी का takeover है। कथन 3 भी सच के क़रीब है, क्योंकि नाटक को "A City Comedy" कहा गया है, पर यह किसी विकल्प में नहीं है, इसलिए सही जोड़ा 4 और 6 है।
+
+N: 45
+T: Orwell, जीवन
+Q: George Orwell के बारे में कौन-सा समूह ग़लत कथन देता है?
+1. Eric Arthur Blair ही उपन्यासकार George Orwell बने।
+2. Orwell हिंदुस्तानी जानते थे और उन्हें भारतीय खाना पसंद था।
+3. युवा Eric Blair Burma के व्यापारिक शहर Katha में रहे।
+4. *Burmese Days* का Kyauktada Katha को सामने रखकर गढ़ा गया था।
+5. Orwell का जन्म 25 जून 1903 को Motihari, Bihar में हुआ।
+6. Motihari की Orwell Commemorative Committee चाहती है कि उनके जन्मस्थान को धरोहर स्थल के रूप में सँवारा जाए।
+7. Orwell अपने जन्मस्थान पर कभी नहीं लौटे।
+8. Katha और Motihari से Orwell के संबंधों के बारे में हम मुख्य रूप से Ian Jack के ज़रिए जानते हैं।
+a) 2, 4, 8
+b) 7 और 8
+c) 3, 6, 8
+d) सभी कथन सही हैं
+EXP: प्रश्न ग़लत कथन पूछता है, पर आख़िरी विकल्प आपको यह कहने देता है कि कोई ग़लत है ही नहीं। Blair Motihari में पैदा हुए, छोटे बच्चे थे तभी India छोड़ गए, और उन्होंने Burma पुलिस में नौकरी की, जहाँ उनकी आख़िरी तैनाती Katha में थी; Kyauktada उसी से लिया गया है। ग़लती खोजने से पहले हमेशा चारों विकल्प पढ़िए।
+
+N: 46
+T: Woolf, common reader
+Q: Virginia Woolf ने "common reader" का विचार Dr Johnson की एक रचना से लिया। वह कौन-सी है?
+a) *Lives of the Most Eminent English Poets*, Milton वाला निबंध
+b) *Lives of the Most Eminent English Poets*, Gray वाला निबंध
+c) The Preface to Shakespeare
+d) *The Patriot*
+EXP: Johnson Gray की ज़्यादातर कविताओं पर सख़्त हैं, पर "Elegy" के बारे में वे कहते हैं "I rejoice to concur with the common reader"। Woolf ने *The Common Reader* (1925) की शुरुआत में यही उद्धृत किया है। Preface to Shakespeare में लोगों के लंबे समय तक टिके सम्मान का मिलता-जुलता विचार है, पर यह पद नहीं।
+
+N: 47
+T: Coetzee, Booker Prize
+Q: J. M. Coetzee को किन दो किताबों के लिए Booker Prize मिला?
+EXP: उन्हें यह पुरस्कार 1983 और 1999 में मिला, और इसे दो बार जीतने वाले वे पहले लेखक थे; Nobel Prize इसके बाद 2003 में मिला। *Disgrace* तीन विकल्पों में है, इसलिए असली प्रश्न पहली किताब का है, *Life and Times of Michael K*।
+
+N: 48
+T: Norman England की भाषाएँ
+Q: Norman Conquest के बाद लगभग दो सदियों तक England में कौन-सी तीन भाषाएँ चलती रहीं?
+EXP: हर भाषा की अपनी जगह थी: दरबार और क़ानून में French, Church और विद्या में Latin, और आम लोगों के बीच English। इसीलिए English में अक्सर एक ही विचार के लिए तीन शब्द मिलते हैं, जैसे *ask*, *question* और *interrogate*।
+
+N: 49
+T: Albee, Who's Afraid of Virginia Woolf?
+Q: अभिकथन (A): Edward Albee के *Who's Afraid of Virginia Woolf?* में George और Martha का बेटा एक कल्पना (myth) है।
+कारण (R): दंपति ने अपने बाँझपन और ख़ालीपन की भावना से उसे गढ़ लिया है।
+a) (A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है
+b) (A) और (R) दोनों सही हैं, पर (R), (A) की सही व्याख्या नहीं है
+c) (A) सही है, पर (R) ग़लत है
+d) (A) ग़लत है, पर (R) सही है
+EXP: इस दंपति के बच्चे नहीं हो सकते, इसलिए उन्होंने एक बेटा गढ़ लिया है, और आख़िरी act में George उसे "मार" देता है। "वह कल्पना है क्योंकि उन्होंने एक ख़ाली जगह भरने के लिए उसे गढ़ा", यह वाक्य ठीक बनता है, इसलिए R, A की व्याख्या करता है।
+
+N: 50
+T: Free और bound morphemes
+Q: "rapidly" में "ly" एक adverbial suffix है। "Rapid" एक _____ है और "ly" एक _____ है।
+EXP: *rapid* जैसा free morpheme अकेला शब्द बनकर खड़ा हो सकता है; *-ly* जैसे bound morpheme को किसी दूसरे से जुड़ना पड़ता है। यहाँ *-ly* derivational है, क्योंकि वह adjective को adverb बना देता है। बाक़ी जोड़े असली पारिभाषिक शब्द नहीं हैं।
+

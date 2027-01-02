@@ -1,0 +1,299 @@
+N: 1
+T: Clare, Poems Descriptive of Rural Life
+Q: *Poems Descriptive of Rural Life and Scenery* किसने लिखी?
+EXP: यह Northamptonshire के खेत-मज़दूर John Clare की पहली पुस्तक (1820) थी, जिन्हें पाठकों के सामने "peasant poet" कहकर पेश किया गया। ग्रामीण विषय के कारण Wordsworth लुभाते हैं, लेकिन उनकी आरंभिक पुस्तक *Lyrical Ballads* है।
+
+N: 2
+T: Hemingway, A Farewell to Arms
+Q: Hemingway का *A Farewell to Arms* कितनी books (खंडों) में बँटा है?
+a) दो books
+b) तीन books
+c) चार books
+d) पाँच books
+EXP: इस उपन्यास (1929) में पाँच books हैं, और आलोचक अक्सर इनकी तुलना tragedy के पाँच अंकों से करते हैं। ये Frederic Henry को इटली के मोर्चे से Switzerland में Catherine की मृत्यु तक ले जाती हैं।
+
+N: 3
+T: Foucault, panopticism
+Q: "Panopticism" किसकी एक प्रसिद्ध पुस्तक के अध्याय का शीर्षक है?
+EXP: यह अध्याय *Discipline and Punish* (1975) में है। Foucault, Bentham की उस जेल की योजना को लेते हैं जिसमें क़ैदियों को कभी पता नहीं चलता कि उन पर नज़र रखी जा रही है या नहीं। वे इसे इस बात का चित्र मानते हैं कि आधुनिक सत्ता कैसे लोगों से स्वयं अपने ऊपर नियंत्रण करवाती है।
+
+N: 4
+T: Chaucer, heroic couplet
+Q: "She was a worthy womman al hir lyve: / Housbondes at chirche dore she hadde fyve." ये पंक्तियाँ किसका उदाहरण हैं?
+EXP: पाँच beats वाली दो पंक्तियाँ आपस में तुक मिलाती हैं (lyve, fyve)। यही heroic couplet है, जिसे Chaucer अंग्रेज़ी में लाए। ये पंक्तियाँ General Prologue में Wife of Bath का वर्णन करती हैं। Blank verse का छंद यही होता है, पर उसमें तुक नहीं होती।
+
+N: 5
+T: Woolf, A Room of One's Own
+Q: किस लेखिका ने Shakespeare की बहन की दुर्दशा की प्रसिद्ध कल्पना की?
+EXP: *A Room of One's Own* (1929) में Woolf, Judith Shakespeare की कल्पना करती हैं, जो अपने भाई जितनी ही प्रतिभाशाली है। उसे शिक्षा और रंगमंच से वंचित रखा जाता है और अंत में वह अपनी जान ले लेती है। यह कहानी दिखाती है कि स्त्रियों को लिखने से परिस्थितियों ने रोका, प्रतिभा की कमी ने नहीं।
+
+N: 6
+T: Dickens, Newgate novels
+Q: अभिकथन और कारण पढ़िए, फिर सही उत्तर चुनिए।
+अभिकथन (A): Dickens के उपन्यासों को "Newgate Novels" कहा जाता है।
+कारण (R): उन्हें ऐसा इसलिए कहा जाता है कि उनमें Dickens अपराधियों के जीवन और कारनामों का गुणगान करते हैं।
+a) A और R दोनों सत्य हैं, और R, A की व्याख्या करता है
+b) A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता
+c) A सत्य है, पर R असत्य है
+d) A असत्य है, पर R सत्य है
+EXP: कुछ समीक्षकों ने *Oliver Twist* को Newgate novels में गिना था, यानी 1830 के दशक की वे अपराध-कथाएँ जो Ainsworth और Bulwer-Lytton जैसे लेखक लिखते थे। Dickens का उत्तर था कि उन्होंने अपराध को कुरूप और दयनीय दिखाया है, इसलिए R असत्य है। जाँच: स्रोत का पृष्ठ इस प्रश्न को दोषपूर्ण कहता है, क्योंकि यह नाम *Oliver Twist* के लिए प्रयोग हुआ था, सामान्य रूप से Dickens के सभी उपन्यासों के लिए नहीं।
+
+N: 7
+T: University Wits
+Q: इनमें से कौन-सा लेखक University Wits में से नहीं था?
+EXP: Wits थे Lyly, Peele, Greene, Lodge, Nashe और Marlowe, सभी Oxford या Cambridge से। Kyd ने उन्हीं रंगशालाओं के लिए लिखा और उनका नाम अक्सर इनके पास ही लिया जाता है, लेकिन जहाँ तक हमें पता है, उन्होंने विश्वविद्यालय की शिक्षा नहीं पाई थी।
+
+N: 8
+T: Webster, The White Devil
+Q: Webster के *The White Devil* में कौन-सा पात्र कहता है, "Oft gay and honour'd robes those tortures try: / We think cag'd birds sing, when indeed they cry"?
+EXP: Flamineo, जो Vittoria का भाई और Bracciano का दलाल (pander) है, यह Act 5, scene 4 के अंत के पास कहता है, जब वह मानता है कि मुस्कुराते चेहरे के पीछे उसने कभी-कभी अपनी अंतरात्मा को महसूस किया है। यह तीखा, कड़वा couplet इस cynical टिप्पणीकार की पहचान है।
+
+N: 9
+T: Arnold, criticism of life
+Q: "All great literature is, at bottom, a criticism of life" कथन किसका माना जाता है?
+EXP: "Criticism of life" Arnold का पद है। Wordsworth पर अपने निबंध में वे कहते हैं कि कविता मूल में जीवन की आलोचना (criticism of life) है, और "Joubert" में यही बात साहित्य के बारे में कहते हैं। इससे उनका अर्थ है कि महान लेखन हमें यह परखने में मदद करता है कि जीना कैसे चाहिए।
+
+N: 10
+T: Jewish American उपन्यासकार
+Q: इनमें से कौन Jewish-American उपन्यासकार नहीं है?
+EXP: Henry Green (प्रश्नपत्र में वर्तनी Greene है) अंग्रेज़ उपन्यासकार थे, *Loving* के लेखक, इसलिए वे न अमेरिकी हैं, न यहूदी। Faulkner अमेरिकी थे पर यहूदी नहीं, इसलिए विकल्प c भी ठीक बैठता है, और स्रोत का पृष्ठ दोनों को मानता है। Salinger के पिता यहूदी थे, और Roth का कथा-साहित्य यहूदी Newark से भरा है।
+
+N: 11
+T: Marlowe, Tamburlaine
+Q: Christopher Marlowe की इन रचनाओं में से किसमें epic के गुण हैं?
+EXP: *Tamburlaine* का विस्तार epic जैसा है: एक गड़रिया जो विजेता बन जाता है, पूरे एशिया में फैले युद्ध, स्थानों की लंबी सूचियाँ और ऊँचे, गूँजते भाषण। *Hero and Leander* एक प्रेम कविता है, नाटक नहीं, और बाक़ी दोनों नाटक एक ही व्यक्ति के पतन तक सीमित रहते हैं।
+
+N: 12
+T: Etherege, The Man of Mode
+Q: Sir Fopling किस रचना का पात्र है?
+EXP: पूरा शीर्षक है *The Man of Mode, or, Sir Fopling Flutter* (1676)। वह Restoration के fop (छैला) का आदर्श नमूना है, जो अभी-अभी Paris से लौटा है और अपने कपड़ों पर इतराता है, जबकि नाटक का असली नायक Dorimant है।
+
+N: 13
+T: Austen, पत्र
+Q: यह किसने कहा: "Three or four families in a Country Village is the very thing to work on"?
+EXP: Austen ने यह सलाह 1814 के एक पत्र में अपनी भतीजी Anna को दी, जो उपन्यास लिखने की कोशिश कर रही थी। यह स्वयं Austen के छोटे-से रंगमंच का अच्छा वर्णन है। इसे उनकी कला के दूसरे बिंब से जोड़िए: "little bit (two inches wide) of ivory"।
+
+N: 14
+T: Achebe, Things Fall Apart
+Q: Ikemefuna किस उपन्यास का पात्र है?
+EXP: Ikemefuna वह लड़का है जिसे शांति-समझौते के रूप में Umuofia को सौंपा जाता है। वह Okonkwo के घर में बड़ा होता है और उसे पिता कहता है, और कमज़ोर दिखने के डर से Okonkwo ही उसे मार गिराता है। बाक़ी उपन्यास Bessie Head, V. S. Naipaul और Wole Soyinka के हैं।
+
+N: 15
+T: छंद, trochee
+Q: एक strong syllable और उसके बाद एक weak syllable से बने foot को क्या कहते हैं?
+EXP: Trochee strong से weak की ओर उतरता है, जैसे "TY-ger" में। Iamb इसका उल्टा है, पहले weak फिर strong, और spondee में दोनों syllables strong होते हैं। Terza rima एक तुक-योजना (aba bcb) है, foot है ही नहीं।
+
+N: 16
+T: Chaucer, The Wife of Bath
+Q: *The Canterbury Tales* में Wife of Bath के चित्रण में Chaucer किस बात पर ज़ोर देते हैं?
+a) Meekness (विनम्रता)
+b) Defiance (अवज्ञा, चुनौती देने का भाव)
+c) Chastity (शुचिता)
+d) Experience (अनुभव)
+EXP: उसके Prologue का पहला शब्द "Experience" है, जिसे वह पुरुषों की लिखी पुस्तकों के प्रमाण (authority) के सामने खड़ा करती है। वह इसी से पादरियों को चुनौती देती है, इसलिए विकल्प b भी ठीक बैठता है, और स्रोत का पृष्ठ दोनों को मानता है। Meekness और chastity तो वही गुण हैं जिन पर वह हँसती है।
+
+N: 17
+T: Pope, कालक्रम
+Q: Pope की इन रचनाओं को उनके प्रकाशन के क्रम में रखिए।
+[list]
+EXP: *An Essay on Criticism* युवा Pope की 1711 की रचना है। उसके बाद *The Rape of the Lock* (1712, 1714 में बढ़ाया गया), *The Dunciad* (1728) और *An Essay on Man* (1733-34) आए। केवल एक विकल्प (iv) से शुरू होता है, इसलिए यह पहला वर्ष ही काफ़ी है।
+
+N: 18
+T: George Eliot, Adam Bede
+Q: Dinah Morris, George Eliot के किस उपन्यास की पात्र है?
+EXP: Dinah, *Adam Bede* (1859) की Methodist प्रचारिका है। वह जेल में Hetty Sorrel के साथ रहती है और बाद में Adam से विवाह करती है। बाक़ी उपन्यासों के लिए Dorothea Brooke, Eppie और Gwendolen Harleth को याद कीजिए।
+
+N: 19
+T: Booker Prize
+Q: Booker Prize निर्णायकों के एक मंडल द्वारा सर्वश्रेष्ठ उपन्यास को दिया जाता है, जिसका लेखक नागरिक हो
+a) United Kingdom का
+b) British Commonwealth या Republic of Ireland का
+c) United Kingdom या British Commonwealth का
+d) United Kingdom या British Commonwealth या Republic of Ireland का
+EXP: जब यह प्रश्नपत्र बना, तब Commonwealth और Ireland के लेखक यह पुरस्कार जीत सकते थे। United Kingdom स्वयं Commonwealth में है, इसलिए b और d एक ही बात कहते हैं और स्रोत का पृष्ठ दोनों को मानता है। 2014 से यह पुरस्कार किसी भी राष्ट्रीयता के लेखक के लिए खुला है, बशर्ते उपन्यास अंग्रेज़ी में हो और UK में, और बाद में Ireland में भी, प्रकाशित हुआ हो।
+
+N: 20
+T: Hopkins, curtal sonnet
+Q: "curtal sonnet" में कितनी पंक्तियाँ होती हैं?
+a) 11 पंक्तियाँ
+b) 12 पंक्तियाँ
+c) 13 पंक्तियाँ
+d) 14 पंक्तियाँ
+EXP: "Curtal" का अर्थ है छोटा किया हुआ। Hopkins ने sonnet को घटाकर छह और साढ़े चार पंक्तियों का कर दिया, जैसे "Pied Beauty" में। अंतिम छोटी पंक्ति भी गिनी जाती है, इसलिए कुल संख्या 11 मानी जाती है। सामान्य sonnet में 14 पंक्तियाँ होती हैं।
+
+N: 21
+T: Nashe, The Unfortunate Traveller
+Q: *The Unfortunate Traveller* किसने लिखी?
+EXP: Nashe की 1594 की यह कथा page (सेवक) Jack Wilton के साथ पूरे यूरोप में घूमती है और इसे अक्सर अंग्रेज़ी का पहला picaresque novel कहा जाता है। Deloney ने *Jack of Newbury*, Greene ने *Pandosto* और Lodge ने *Rosalynde* लिखी।
+
+N: 22
+T: Jacobean tragedy
+Q: इनमें से किसने Jacobean tragedy नहीं लिखी?
+EXP: George Villiers, second Duke of Buckingham, Restoration काल के हैं। उनका नाटक *The Rehearsal* (1671), Dryden और अन्य लोगों के heroic drama की हँसी उड़ाता है। बाक़ी तीनों ने James I के समय में लिखा, और उनमें Webster *The Duchess of Malfi* के लिए सबसे प्रसिद्ध हैं।
+
+N: 23
+T: Bhabha, Nation and Narration
+Q: *Nation and Narration* के लेखक कौन हैं?
+EXP: Bhabha ने 1990 में निबंधों के इस संग्रह का संपादन किया और इसकी भूमिका तथा अंतिम निबंध "DissemiNation" लिखा। इसका विषय यह है कि राष्ट्र उन कहानियों से बनते हैं जो उनके बारे में सुनाई जाती हैं। उनके अपने निबंधों की पुस्तक *The Location of Culture* (1994) है।
+
+N: 24
+T: Sterne, Tristram Shandy
+Q: समकालीन कथा-साहित्य के रूपगत (formal) प्रयोगों पर इनमें से किस उपन्यास का बड़ा प्रभाव रहा है?
+EXP: Sterne (1759-67) समय का क्रम तोड़ते हैं, लगातार विषय से भटकते हैं और काले, ख़ाली तथा marbled पन्नों से खेलते हैं। इसलिए modern और postmodern उपन्यासकार उन्हें अपना पूर्वज मानते हैं। Shklovsky ने इसे विश्व साहित्य का सबसे typical उपन्यास कहा। Fielding भी पाठक से बात करते हैं, लेकिन उनका plot अपनी सुव्यवस्था के लिए प्रसिद्ध है।
+
+N: 25
+T: Forster, Howards End
+Q: "Only connect" वाक्यांश किससे जुड़ा है?
+EXP: "Only connect", Forster के *Howards End* (1910) का epigraph है। उपन्यास में Margaret Schlegel "prose" और "passion" को जोड़ना चाहती है, यानी Wilcox परिवार के व्यावहारिक जीवन को और Schlegel परिवार के आंतरिक जीवन को।
+
+N: 26
+T: Atwood, The Edible Woman
+Q: इनमें से कौन-सी पुस्तक Margaret Atwood की है?
+EXP: *The Edible Woman* (1969) Atwood का पहला उपन्यास था, एक ऐसी स्त्री के बारे में जो पाती है कि अब वह खा नहीं सकती। बाक़ी तीन भी Canada की लेखिकाओं की हैं: Margaret Laurence, Aritha van Herk और Maria Campbell। Laurence से भ्रम आसानी से होता है, क्योंकि उनका नाम भी Margaret है।
+
+N: 27
+T: अलंकार, oxymoron
+Q: "murderous innocence" किसका उदाहरण है?
+EXP: Oxymoron दो विरोधी शब्दों को साथ-साथ रखता है, और यहाँ हत्या का शब्द निर्दोषता के शब्द से मिलता है। Yeats ने "A Prayer for My Daughter" में यह वाक्यांश समुद्र के लिए प्रयोग किया है। Zeugma अलग है: उसमें एक ही क्रिया दो बेमेल objects पर लागू होती है।
+
+N: 28
+T: Shakespeare, Othello
+Q: अभिकथन और कारण पढ़िए, फिर सही उत्तर चुनिए।
+अभिकथन (A): Othello ने Desdemona की हत्या की।
+कारण (R): क्योंकि Desdemona उसके प्रति बेवफ़ा थी।
+a) A और R दोनों सत्य हैं, और R, A की व्याख्या करता है
+b) A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता
+c) A सत्य है, पर R असत्य है
+d) A असत्य है, पर R सत्य है
+EXP: Othello अंतिम अंक में अपनी पत्नी का दम घोंट देता है, लेकिन वह वफ़ादार थी। उसने केवल उस झूठ पर विश्वास किया जो Iago ने एक रूमाल के सहारे गढ़ा था। हर कथन को नाटक के तथ्यों से परखिए, किसी पात्र की सोच से नहीं।
+
+N: 29
+T: Enlightenment
+Q: Enlightenment का विश्वास किसकी सार्वभौमिक सत्ता (universal authority) में था?
+a) धर्म (Religion)
+b) परंपरा (Tradition)
+c) तर्क-बुद्धि (Reason)
+d) भावनाएँ (Sentiments)
+EXP: अठारहवीं शताब्दी के विचारक मानते थे कि प्रमाणों के सहारे चलने वाली मानव तर्क-बुद्धि हर दावे को परख सकती है, चर्च और रिवाज के दावों को भी। इससे a और b हट जाते हैं। भावना पर ज़ोर एक प्रतिक्रिया के रूप में आया, age of sensibility में और Romantics के साथ।
+
+N: 30
+T: Milton, Lycidas
+Q: John Milton की इन रचनाओं में से कौन-सी elegy है?
+EXP: *Lycidas* (1637 में लिखी गई) Edward King के लिए pastoral elegy है, जो Cambridge के मित्र थे और Irish Sea में डूब गए थे। *L'Allegro* प्रसन्न जीवन की प्रशंसा करती है, *Comus* एक masque है और *Paradise Lost* एक epic।
+
+N: 31
+T: Keats, The Eve of St. Agnes
+Q: Keats की कौन-सी कविता Spenserian stanza में है?
+EXP: Spenserian stanza में नौ पंक्तियाँ होती हैं, जिनकी तुकें ababbcbcc होती हैं और अंतिम पंक्ति लंबी होती है। इसकी धीमी समृद्धि इस मध्ययुगीन प्रेम-कथा पर जँचती है। *Endymion* और *Lamia* couplets में हैं, और *The Fall of Hyperion* blank verse में।
+
+N: 32
+T: अठारहवीं शताब्दी के लेखक और रचनाएँ
+Q: लेखकों का उनकी रचनाओं से मिलान कीजिए। (प्रश्नपत्र में item 3 दो शीर्षकों के साथ छपा है।)
+[table]
+कूट में संख्याएँ इसी क्रम में I, II, III, IV के लिए दी गई हैं।
+EXP: Gay ने *The Beggar's Opera* लिखा (II-4) और Johnson ने *The Vanity of Human Wishes* (III-1), और ये दोनों केवल विकल्प b में हैं। Item 3 को Sheridan का *The School for Scandal* पढ़ना होगा, क्योंकि *She Stoops to Conquer* Goldsmith का है और उनका मिलान पहले ही *The Vicar of Wakefield* से हो चुका है।
+
+N: 33
+T: Keats, पत्र
+Q: "egotistical sublime" पद किसने गढ़ा?
+EXP: Keats ने इसका प्रयोग अक्टूबर 1818 में Richard Woodhouse को लिखे एक पत्र में किया। उनका आशय Wordsworth से था, जिनकी कविता सदा अपने ही "स्व" से भरी रहती है, और इसके सामने उन्होंने वह कवि रखा जिसका कोई निश्चित "स्व" नहीं होता। विकल्प c वह व्यक्ति है जिसका वर्णन हुआ, वह नहीं जिसने पद गढ़ा।
+
+N: 34
+T: George Eliot, कालक्रम
+Q: George Eliot के इन उपन्यासों को प्रकाशन के क्रम में रखिए।
+[list]
+EXP: *Romola* (1862-63), *Felix Holt* (1866), *Middlemarch* (1871-72), *Daniel Deronda* (1876)। *Deronda* उनका अंतिम उपन्यास था, इसलिए b हट जाता है, और *Felix Holt*, *Middlemarch* से पहले आता है, जिससे c और d के बीच फ़ैसला हो जाता है।
+
+N: 35
+T: Wodehouse, हास्य कथा-साहित्य
+Q: इनमें से कौन-सा लेखक अपने अविस्मरणीय हास्य और comedy के लिए जाना जाता है?
+EXP: Wodehouse ने Bertie Wooster, उसके valet Jeeves और Blandings Castle की दुनिया रची। बाक़ी तीनों ने गंभीर कथा-साहित्य लिखा: Lawrence ने आवेग और वर्ग पर, Hardy ने नियति पर, और Galsworthy ने संपत्ति-प्रेमी Forsytes पर।
+
+N: 36
+T: Apocalyptic और dystopian उपन्यास
+Q: इनमें से कौन-सा apocalyptic उपन्यास नहीं है?
+EXP: Naipaul का उपन्यास (1961) Trinidad के एक आदमी की हास्य और उदासी भरी कहानी है, जो अपना एक घर चाहता है। बाक़ी तीन एक उजड़े हुए या दुःस्वप्न जैसे भविष्य को देखते हैं, Hartley का परमाणु युद्ध के बाद का और Burgess का अति-जनसंख्या वाले संसार का।
+
+N: 37
+T: Donne, The Good-Morrow
+Q: "Let sea-discoverers to new worlds have gone" से शुरू होने वाली पंक्तियाँ किसने लिखीं?
+EXP: यह पंक्ति "The Good-Morrow" की है, जहाँ प्रेमियों को नई भूमियों की ज़रूरत नहीं, क्योंकि दोनों एक-दूसरे के लिए पूरा संसार हैं। नक्शों और समुद्र-यात्राओं को प्रेम के तर्क में बदल देना Donne की पहचान है। Herbert और Vaughan ने मुख्यतः धार्मिक कविता लिखी।
+
+N: 38
+T: Addison, The Pleasures of the Imagination
+Q: 1712 की गर्मियों में *The Spectator* में "The Pleasures of the Imagination" पर निबंधों की एक शृंखला छपी। ये निबंध किसने लिखे?
+EXP: ये Addison के निबंध हैं, संख्या 411 से 421 तक। वे इन आनंदों का स्रोत दृष्टि में और उसमें देखते हैं जो विशाल (great), नया या सुंदर हो। Steele इस पत्र में उनके साझेदार थे, और Locke से कुछ विचार आए, पर उनकी मृत्यु 1704 में हो चुकी थी।
+
+N: 39
+T: Swift, Gulliver's Travels
+Q: अभिकथन और कारण पढ़िए, फिर सही उत्तर चुनिए।
+अभिकथन (A): *Gulliver's Travels* ने Jonathan Swift को misanthrope (मानव-द्वेषी) होने की बदनामी दिलाई।
+कारण (R): इस उपन्यास में Swift मनुष्य की छवि के प्रति तटस्थ थे।
+a) A और R दोनों सत्य हैं, और R, A की व्याख्या करता है
+b) A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता
+c) A सत्य है, पर R असत्य है
+d) A असत्य है, पर R सत्य है
+EXP: चौथी यात्रा के गंदे Yahoos से बहुत-से पाठकों को लगा कि Swift मानव जाति से घृणा करते थे। जो लेखक मनुष्यों को इस तरह चित्रित करे, वह तटस्थ तो बिलकुल नहीं है, इसलिए कारण असत्य है।
+
+N: 40
+T: Leavis, The Great Tradition
+Q: F. R. Leavis द्वारा वर्णित "great tradition" में कौन नहीं आता?
+EXP: *The Great Tradition* (1948) Jane Austen, George Eliot, Henry James और Conrad को महान अंग्रेज़ी उपन्यासकार बताती है और Lawrence को उनके उत्तराधिकारी के रूप में जोड़ती है। Leavis का मत था कि Joyce के *Ulysses* में इनका नैतिक केंद्र नहीं है, और उन्होंने उसे बंद गली (dead end) कहा।
+
+N: 41
+T: Singer, Jewish American कथा-साहित्य
+Q: Isaac Bashevis Singer किस वर्ग के लेखक हैं?
+EXP: Singer का जन्म Poland में हुआ। वे 1935 में New York आ गए और यहूदी जीवन के बारे में Yiddish में लिखते रहे। उन्हें 1978 में Nobel Prize मिला। "Gimpel the Fool" उनकी सबसे प्रसिद्ध कहानी है।
+
+N: 42
+T: Beckett, Waiting for Godot
+Q: Samuel Beckett के *Waiting for Godot* में कितने अंक (acts) हैं?
+a) तीन अंक
+b) पाँच अंक
+c) चार अंक
+d) दो अंक
+EXP: दूसरा अंक छोटे-छोटे बदलावों के साथ पहले को दोहराता है, जिससे प्रतीक्षा अंतहीन लगती है। आलोचक Vivian Mercier ने मज़ाक में कहा था कि यह ऐसा नाटक है जिसमें कुछ नहीं होता, और वह भी दो बार। यह मज़ाक याद रखेंगे तो संख्या याद रहेगी।
+
+N: 43
+T: Joyce, Exiles
+Q: James Joyce की *Exiles* क्या है?
+a) कहानी (short story)
+b) कविता
+c) नाटक
+d) उपन्यास
+EXP: *Exiles* (1918) Joyce का एकमात्र बचा हुआ नाटक है, Dublin लौटे एक लेखक और उसकी संगिनी को लेकर उठी ईर्ष्या के बारे में, और इसमें Ibsen का प्रभाव दिखता है। उनकी कहानियाँ *Dubliners* में और कविताएँ *Chamber Music* तथा *Pomes Penyeach* में हैं।
+
+N: 44
+T: Orwell, Nineteen Eighty-Four
+Q: "It was a bright cold day in April, and the clocks were striking thirteen." यह किस रचना का पहला वाक्य है?
+EXP: Orwell वसंत के एक साधारण दिन से शुरू करते हैं और फिर घड़ी के तेरह बजाने से हमें झटका देते हैं, जिससे तुरंत पता चल जाता है कि इस दुनिया में कुछ गड़बड़ है। *Ulysses* "Stately, plump Buck Mulligan" से शुरू होता है।
+
+N: 45
+T: Godwin, Caleb Williams
+Q: William Godwin के *Caleb Williams* का दूसरा शीर्षक क्या है?
+EXP: यह उपन्यास 1794 में *Things as They Are; or, The Adventures of Caleb Williams* नाम से आया, और शीर्षक ही अपने समय के अन्याय पर हमले की घोषणा करता है। विकल्प a और b, 1790 के दशक के एक और radical लेखक Robert Bage के उपन्यासों के हैं।
+
+N: 46
+T: Wittig, radical feminism
+Q: इनमें से कौन radical feminists के समूह में आती हैं?
+EXP: Wittig विषमलैंगिकता (heterosexuality) को एक राजनीतिक व्यवस्था मानती थीं और उनका तर्क था कि lesbians "woman" की श्रेणी से बाहर हैं। Cixous और Irigaray feminine writing और sexual difference की सिद्धांतकार हैं, जिसे Wittig ने अस्वीकार किया, और Beauvoir वह existentialist हैं जो इन सबसे पहले आईं।
+
+N: 47
+T: De Quincey, On the Knocking at the Gate
+Q: "On the Knocking at the Gate in *Macbeth*" निबंध किसने लिखा?
+EXP: De Quincey का निबंध (1823) समझाता है कि दरवाज़े की यह दस्तक Duncan की हत्या के बाद सामान्य मानव जीवन के लौटने का संकेत है, और इसी से हमें भयावहता महसूस होती है। Bradley ने भी *Shakespearean Tragedy* (1904) में *Macbeth* पर लिखा, इसलिए वे लुभाने वाला विकल्प हैं।
+
+N: 48
+T: अलंकार, transferred epithet
+Q: "dreaming house" किसका उदाहरण है?
+EXP: घर सपना नहीं देख सकता, पर उसमें रहने वाले लोग देख सकते हैं, इसलिए विशेषण को लोगों से हटाकर इमारत पर लगा दिया गया है। "Sleepless night" भी इसी तरह काम करता है। Apostrophe होता तो घर को संबोधित किया जाता।
+
+N: 49
+T: Richards, practical criticism
+Q: "practical criticism" पद किसने गढ़ा?
+EXP: Richards ने *Practical Criticism* (1929) में इसे एक पद्धति का नाम बना दिया, जिसमें विद्यार्थी बिना लेखक या तिथि बताए दी गई कविताओं पर लिखते थे। Coleridge ये दोनों शब्द पहले *Biographia Literaria* में लिख चुके थे, लेकिन वे विकल्पों में नहीं हैं। Empson, Richards के शिष्य थे।
+
+N: 50
+T: Shklovsky, Russian Formalism
+Q: Victor Shklovsky का नाम किस आंदोलन से जुड़ा है?
+EXP: Shklovsky, Petersburg के समूह OPOYAZ के एक अग्रणी थे। उनका निबंध "Art as Technique" (1917) कहता है कि कला परिचित चीज़ों को अपरिचित बना देती है। इसी को defamiliarisation या *ostranenie* कहते हैं।

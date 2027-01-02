@@ -1,0 +1,661 @@
+N: 1
+T: Montaigne, Of Solitude
+Q: इनमें से कौन-सा विकल्प गद्यांश का मुख्य विषय सबसे अच्छी तरह बताता है?
+a) दरबार और बाज़ार से छुटकारा पाना ज़रूरी है।
+b) चाहे जो कर लें, कोई भी कभी चैन से नहीं रह सकता।
+c) राज्य चलाना परिवार सँभालने से आसान है।
+d) एकांत अपने आप से शांति पाने की एक शर्त है।
+EXP: गद्यांश में बचने का हर रास्ता नाकाम रहता है, चाहे दरबार छोड़ें, बाज़ार छोड़ें या देश, क्योंकि हमारी चिंताएँ हमारे साथ चलती हैं। निबंध के शीर्षक के कारण विकल्प d लुभाता है, पर ये पंक्तियाँ दिखाती हैं कि केवल एकांत से शांति नहीं मिलती।
+
+N: 2
+T: Montaigne, Of Solitude
+Q: गद्यांश के अनुसार मनुष्य कौन-सी ग़लती करते हैं?
+a) जब एकांत अच्छा होता है, तब वे उसे त्याग देते हैं।
+b) वे फ़ुरसत के प्रेम से दूर रहते हैं।
+c) वे परिवार के महत्त्व को बढ़ा-चढ़ाकर देखते हैं।
+d) वे मन को वश में करने से बचते हैं।
+EXP: लोग जगह बदल लेते हैं और मन को वैसा ही छोड़ देते हैं, जबकि परेशानी मन में ही है। Montaigne केवल एक इलाज मानते हैं: विवेक से मन पर नियंत्रण।
+
+N: 3
+T: Montaigne, Of Solitude
+Q: "principal worries of our life" (जीवन की मुख्य चिंताएँ) इनमें से किन स्थितियों में हमारे पीछे आती हैं?
+A. जब हम पारिवारिक जीवन से अलग हो जाते हैं।
+B. जब हम ख़रीदने-बेचने में डूबे होते हैं।
+C. जब हम मन से भाग-दौड़ से दूर रहते हैं।
+D. जब हम दर्शन के विद्यालयों में होते हैं।
+EXP: गद्यांश बाज़ार और दर्शन के विद्यालयों का नाम लेता है, जहाँ चिंताएँ साथ बनी रहती हैं। मन से अलग होना (C) ही वह बात है जो हमें मुक्त करेगी, इसलिए C वाला हर विकल्प बाहर है।
+
+N: 4
+T: Yeats, A Prayer for Old Age
+Q: कविता के अनुसार कौन-से विचार हमेशा सच्चे बने रहते हैं?
+a) जो ईश्वर की देखभाल से जन्मे हों
+b) जो सब मनुष्यों के हृदय के लिए हों
+c) जिनमें मन का तर्क भरा हो
+d) जो अपने भीतर गहराई में महसूस किए गए हों
+EXP: टिकने वाला गीत हड्डी की मज्जा तक, यानी अपने पूरे अस्तित्व से सोचने से बनता है। विकल्प c ठीक वही बात है जिससे कवि बचाए जाने की प्रार्थना करता है।
+
+N: 5
+T: Yeats, A Prayer for Old Age
+Q: दूसरे stanza में कवि किस बारे में सोच रहा है?
+a) कौन-सी बात बूढ़े आदमी को बुद्धिमान बनाती है
+b) कौन-सी बात सबकी प्रशंसा दिलाती है
+c) वह कैसा नहीं दिखना चाहता
+d) वह अपने को क्या समझता है, यानी एक मूर्ख
+EXP: यह stanza किसी चीज़ *से* बचाए जाने की प्रार्थना को आगे बढ़ाता है। यहाँ वह चीज़ है ऐसे बुद्धिमान बूढ़े जैसा दिखना जिसकी सब प्रशंसा करते हैं। विकल्प a और b उस बात के केवल हिस्से हैं जिससे वह बचना चाहता है।
+
+N: 6
+T: Yeats, A Prayer for Old Age
+Q: कवि के बारे में हम जो अनुमान लगा सकते हैं, उसे इनमें से कौन-सा विकल्प सबसे अच्छी तरह बताता है?
+a) वह प्रार्थना के असर में विश्वास करता है।
+b) वह बूढ़ा है और उतना ही बुद्धिमान है जितने बूढ़े लोग होते हैं।
+c) वह बूढ़ा है, पर बुद्धिमान न होने में ख़ुश है।
+d) वह एक मूर्ख युवक है जो बुद्धिमानी से सोचता है।
+EXP: वह बुढ़ापे को स्वीकार करता है, पर बूढ़ों की सम्मानित बुद्धिमानी की जगह आवेग और मूर्खता चाहता है। यहाँ प्रार्थना एक काव्य-रूप है, और उसके फिर से चलन में आने की बात वह आधे मज़ाक़ में कहता है, इसलिए विकल्प a ज़रूरत से ज़्यादा दावा करता है।
+
+N: 7
+T: Dickens, Dombey and Son
+Q: इस गद्यांश का वर्णन इनमें से किसका उदाहरण है?
+EXP: Dickens ऐसे लिखते हैं मानो अपने बारे में Mr Dombey की राय से सहमत हों, और यह भारी अतिशयोक्ति उस राय का मज़ाक़ उड़ाती है। images यहाँ हैं, पर वे sarcasm (व्यंग्य) के काम आती हैं।
+
+N: 8
+T: Dickens, Dombey and Son
+Q: वह "system" क्या है जिसके केंद्र में Dombey and Son थे?
+a) ब्रिटेन की राजनीतिक व्यवस्था
+b) देश का व्यापार
+c) पारिवारिक व्यवसाय
+d) प्रकृति का कामकाज
+EXP: अपनी कक्षाओं में घूमते ग्रहों की तस्वीर के पीछे व्यापार की दुनिया है, जिसमें जहाज़, हवाएँ और कारोबार हैं, और यह फ़र्म अपने को उसका सूर्य समझती है। Dombey and Son ख़ुद *ही* पारिवारिक व्यवसाय है, इसलिए वह वह व्यवस्था नहीं हो सकता जो उसके चारों ओर घूमती है।
+
+N: 9
+T: Shakespeare, King Lear
+Q: "Is man no more than this?" का क्या अर्थ है?
+a) मनुष्य जितना दिखता है, उससे कहीं बढ़कर है।
+b) मनुष्य को उतना नहीं मिला जितना कुछ दूसरे जानवरों को मिला है।
+c) सुविधाओं वाला (accommodated) मनुष्य संपन्न है।
+d) जानवर के रूप में मनुष्य एक श्रेष्ठ जानवर है।
+EXP: Lear लगभग नंगे Edgar को देखता है, जो Poor Tom के भेस में है, और समझता है कि मनुष्य के पास अपना न रेशम है, न खाल, न ऊन, न इत्र। माँगी हुई चीज़ों के बिना वह पशुओं से भी ग़रीब है।
+
+N: 10
+T: Shakespeare, King Lear
+Q: इस अंश में Shakespeare का आशय इनमें से कौन-सा विकल्प सबसे अच्छी तरह बताता है?
+a) मनुष्य केवल वही काम में लाता है जो जानवरों के पास है।
+b) जानवरों के गुण बाहरी होते हैं।
+c) मनुष्य भी वही गुण अपना सकता है।
+d) मनुष्य के विपरीत, जानवर ज़्यादा जटिल होते हैं।
+EXP: उत्तर-कुंजी इसका आशय यह मानती है कि हर जानवर के पास देने के लिए अपना कुछ है, जबकि नंगे मनुष्य के पास कुछ नहीं। जाँच: पंक्तियाँ ज़्यादा सीधे यह कहती हैं कि मनुष्य रेशम, खाल और ऊन जानवरों से उधार लेता है, जो विकल्प a है, और स्रोत पृष्ठ उस उत्तर को भी मानता है।
+
+N: 11
+T: Plato, Republic
+Q: किसका मानना था कि कविता केवल नक़ल की नक़ल (imitation of an imitation) है, और इसलिए तुच्छ है?
+EXP: *Republic* की Book X में कवि इस संसार की चीज़ों की नक़ल करता है, जो ख़ुद Forms की नक़लें हैं, और इस तरह कविता सत्य से दो क़दम दूर है। Aristotle ने इसका जवाब imitation को सीखने का स्वाभाविक तरीक़ा मानकर दिया।
+
+N: 12
+T: Johnson, Life of Cowley
+Q: Samuel Johnson ने "Life of Cowley" में metaphysical poets की कौन-सी दो आलोचनाएँ कीं?
+A. उन्होंने wit और imagination को अनुचित ढंग से मिलाया।
+B. उन्होंने कविता लिखने के बजाय केवल verses लिखे।
+C. उन्होंने न प्रकृति की नक़ल की, न जीवन की।
+D. उन्होंने अपने विचारों में अनोखा होने की कभी कोशिश नहीं की।
+EXP: Johnson कहते हैं कि उन्होंने केवल verses लिखे और न प्रकृति की नक़ल की, न जीवन की। D उनके आरोप का उलटा है, क्योंकि वे कहते हैं कि इन कवियों ने अनोखा दिखने और अपनी विद्वत्ता दिखाने की बहुत कोशिश की।
+
+N: 13
+T: Arnold, The Function of Criticism at the Present Time
+Q: Matthew Arnold "The Function of Criticism at the Present Time" में criticism का सार क्या बताते हैं?
+EXP: Arnold के अनुसार criticism संसार में जो सबसे अच्छा जाना और सोचा गया है, उसे सीखने और फैलाने का disinterested प्रयास है। Disinterested का अर्थ है व्यावहारिक और दलगत उद्देश्यों से मुक्त, न कि रुचि न रखने वाला (uninterested)।
+
+N: 14
+T: T. S. Eliot, Andrew Marvell
+Q: T. S. Eliot, Marvell की कविता के गुण को, जैसा वह "Horatian Ode" में है, किन शब्दों में समेटते हैं?
+EXP: यह वाक्यांश Eliot के निबंध "Andrew Marvell" (1921) में wit का वर्णन है। विकल्प a और d उन बातों के क़रीब हैं जो उन्होंने "The Metaphysical Poets" में Donne और दूसरे कवियों के बारे में कही हैं।
+
+N: 15
+T: Leavis, New Bearings in English Poetry
+Q: F. R. Leavis ने *New Bearings in English Poetry* में कवियों की किस जोड़ी का दर्जा घटाया?
+EXP: उत्तर-कुंजी Milton और Shelley पर Leavis के मशहूर हमलों के अनुसार है। Pound और Hopkins उन कवियों में से दो हैं जिनकी *New Bearings* (1932) Eliot के साथ प्रशंसा करती है। जाँच: Milton और Shelley के विरुद्ध दलील *Revaluation* (1936) में दी गई है, जबकि *New Bearings* Victorian कवियों पर सख़्त है, इसलिए विकल्प b के पक्ष में भी आधार है।
+
+N: 16
+T: Homophones
+Q: जिन शब्दों का उच्चारण एक जैसा हो पर अर्थ अलग-अलग हों, उन्हें क्या कहते हैं?
+EXP: *Flour* और *flower* homophones हैं: सुनने में एक जैसे, पर अर्थ में अलग, और अक्सर वर्तनी में भी अलग। Homonyms की ध्वनि और वर्तनी दोनों एक जैसी होती हैं, जैसे नदी का *bank* और पैसे वाला *bank*।
+
+N: 17
+T: Saussure
+Q: Saussure के अनुसार भाषा का वर्णन कौन-से दो कथन करते हैं?
+A. यह आपस में गुँथी हुई संरचना है।
+B. यह लगातार बदलाव की व्यवस्था है।
+C. यह signs की व्यवस्था है।
+D. यह अपने आप में खड़ी एक रचना है।
+EXP: Saussure के लिए भाषा signs की ऐसी व्यवस्था है जिसमें हर sign का मूल्य केवल दूसरे signs से उसके संबंध से बनता है। उन्होंने भाषा का अध्ययन एक समय पर जैसी वह है, उसी रूप में किया, इसलिए "constant change" (लगातार बदलाव) उनकी परिभाषा नहीं है।
+
+N: 18
+T: Lexeme
+Q: एक ही शब्द के सभी inflected forms (रूप-भेद) के समूह को क्या कहते हैं?
+EXP: *Go, goes, went, gone* और *going* एक ही lexeme, GO, के रूप हैं। Morpheme अर्थ की सबसे छोटी इकाई है, और sememe, semantics में अर्थ की एक इकाई है।
+
+N: 19
+T: Austin और Searle, speech acts
+Q: "speech acts" से कौन-सी जोड़ी जुड़ी है?
+EXP: Austin की *How to Do Things with Words* (1962) से यह सिद्धांत शुरू हुआ और Searle की *Speech Acts* (1969) ने उसे आगे बढ़ाया। Grice भी भाषा के दार्शनिक हैं, पर उनका विषय implicature है।
+
+N: 20
+T: Spoonerism
+Q: "You have hissed the mystery lectures" में जो प्रयोग है, वह किसका उदाहरण है?
+a) शब्द चुनने की ग़लती
+b) अनजाने में हुई भूल
+c) spoonerism
+d) metathesis
+EXP: *missed* और *history* की पहली ध्वनियों ने जगह बदल ली है। इस चूक का नाम Oxford के अध्यापक W. A. Spooner पर पड़ा है। Metathesis एक ही शब्द के भीतर ध्वनियों का जगह बदलना है, जैसे *ask* की जगह *aks*।
+
+N: 21
+T: Achebe, The Voter
+Q: कहानी "The Voter" किसने लिखी?
+EXP: यह कहानी Achebe की *Girls at War and Other Stories* (1972) में है। Roof दोनों पक्षों से रिश्वत लेता है और दोनों को वोट देने के लिए अपना मतपत्र फाड़कर दो टुकड़े कर देता है।
+
+N: 22
+T: Shakespeare, Hamlet
+Q: *Hamlet* में "Something is rotten in the state of Denmark" कौन-सा पात्र कहता है?
+EXP: यह बात अधिकारी Marcellus, Act 1, Scene 4 में कहता है, जब Hamlet, Ghost के पीछे जा चुका है। Horatio उसके साथ है और जवाब देता है "Heaven will direct it", इसीलिए ग़लत उत्तर में अक्सर उसी को चुना जाता है।
+
+N: 23
+T: Hazlitt, My First Acquaintance with Poets
+Q: निबंध "My First Acquaintance with Poets" किसने लिखा?
+EXP: Hazlitt याद करते हैं कि 1798 में, यानी *Lyrical Ballads* के साल में, वे पहले Coleridge से और फिर Wordsworth से कैसे मिले। De Quincey ने भी अपनी *Recollections* में Lake poets पर लिखा है।
+
+N: 24
+T: Acker, Great Expectations
+Q: Dickens के *Great Expectations* को postmodern ढंग से फिर से किसने लिखा और मूल शीर्षक वही रखा?
+EXP: Kathy Acker का *Great Expectations* 1980 के दशक की शुरुआत में आया और वह Dickens तथा दूसरों से खुलेआम नक़ल करता है। Peter Carey ने भी इस उपन्यास को नए रूप में लिखा, पर उन्होंने अपनी रचना का नाम *Jack Maggs* (1997) रखा।
+
+N: 25
+T: Sontag, The World as India
+Q: "The World as India" में कौन यह तर्क देता है कि भारत की एकमात्र साझा "unifying language" (जोड़ने वाली भाषा) अंग्रेज़ी ही हो सकती है?
+EXP: "The World as India" साहित्यिक अनुवाद पर Sontag का St Jerome Lecture है, जो 2002 में दिया गया। C. K. Ogden का नाम अंग्रेज़ी की एक दूसरी योजना, Basic English, से जुड़ा है।
+
+N: 26
+T: Milton, Paradise Lost
+Q: Milton *Paradise Lost* की किस book में "Agra and Lahore of Great Mogul" का ज़िक्र करते हैं?
+EXP: Book XI में archangel Michael, Adam को एक ऊँची पहाड़ी पर ले जाता है, जहाँ से वह आने वाले महान साम्राज्यों की राजधानियाँ देख सकता है, और मुग़ल शहर उनमें शामिल हैं।
+
+N: 27
+T: Foucault, What is an Author
+Q: Michel Foucault "What is an Author?" में कहानियों की किस शृंखला का हवाला देते हैं?
+EXP: Foucault अरबी कहानियों से लिखने और मृत्यु का पुराना रिश्ता दिखाते हैं: Scheherazade अपनी मृत्यु को टालने के लिए हर रात कहानी सुनाती है।
+
+N: 28
+T: Todorov, The Typology of Detective Fiction
+Q: "The Typology of Detective Fiction" किसने लिखा?
+EXP: Todorov whodunit, thriller और suspense novel को अलग-अलग करते हैं। वे कहते हैं कि whodunit में दो कहानियाँ होती हैं, एक अपराध की और एक जाँच की। Propp का क्षेत्र लोककथा था।
+
+N: 29
+T: Althusser, ideology
+Q: कौन कहता है कि ideology "a representation of the imaginary relationship of individuals to their real conditions of existence" है, यानी अपने अस्तित्व की वास्तविक परिस्थितियों से व्यक्तियों के काल्पनिक संबंध का निरूपण?
+EXP: यह परिभाषा निबंध "Ideology and Ideological State Apparatuses" (1970) से है। यही निबंध interpellation का विचार देता है, जिसके द्वारा ideology व्यक्तियों को पुकारकर subjects बनाती है।
+
+N: 30
+T: Johnson और Walpole, दासप्रथा पर
+Q: 1771 में 50,000 दासों को England लाए जाने की निंदा किन दो ने की?
+[list]
+EXP: Johnson और Walpole दोनों दास-व्यापार के ख़िलाफ़ ज़ोर से बोले। Pope की मृत्यु 1744 में हो चुकी थी, इसलिए B वाला हर विकल्प बाहर है। जाँच: स्रोत पृष्ठ कहता है कि प्रश्न में दी गई संख्या, जगह और साल Walpole के 1750 के पत्र से मेल नहीं खाते, जिसमें हर साल plantations में भेजे जाने वाले 46,000 दासों की बात है।
+
+N: 31
+T: Hughes, कविता-संग्रह
+Q: Ted Hughes की दो रचनाएँ कौन-सी हैं?
+[list]
+EXP: *Lupercal* (1960) Hughes का दूसरा संग्रह था, और *Wodwo* (1967) में कविताएँ, कहानियाँ और एक नाटक साथ हैं। *Jack Straw's Castle* Thom Gunn की और *Wildtrack* John Wain की रचना है।
+
+N: 32
+T: Richards
+Q: I. A. Richards की दो रचनाएँ कौन-सी हैं?
+[list]
+EXP: *The Philosophy of Rhetoric* (1936) metaphor के दो हिस्सों के लिए tenor और vehicle शब्द देती है। *Concepts of Criticism* René Wellek की है और आख़िरी पुस्तक F. R. Leavis की।
+
+N: 33
+T: Bakhtin, The Dialogic Imagination
+Q: कौन-से दो निबंध Bakhtin की *The Dialogic Imagination: Four Essays* में हैं?
+[list]
+EXP: बाक़ी दो निबंध हैं "Epic and Novel" और "From the *Prehistory* of Novelistic Discourse"। विकल्प A और C दोनों शीर्षकों में एक-एक शब्द बदल देते हैं, इसलिए उन्हें ध्यान से पढ़िए।
+
+N: 34
+T: Judith Wright
+Q: Judith Wright की दो कविताएँ कौन-सी हैं?
+[list]
+EXP: "Woman to Man" Wright के 1949 के संग्रह की शीर्षक-कविता है। "Meditation on a Bone" और "Imperial Adam" एक दूसरे ऑस्ट्रेलियाई कवि, A. D. Hope, की हैं।
+
+N: 35
+T: Colonial libraries, प्रकाशक
+Q: भारत पर लागू होने वाली सबसे शुरुआती औपनिवेशिक प्रकाशन-पहलें कौन-सी दो हैं?
+[list]
+EXP: John Murray की Colonial and Home Library 1840 के दशक में और Macmillan की Colonial Library 1886 में शुरू हुई। दोनों ने भारत और दूसरे उपनिवेशों के पाठकों को अंग्रेज़ी किताबों के सस्ते संस्करण भेजे।
+
+N: 36
+T: MLA Handbook, 8वाँ संस्करण
+Q: कौन-सी दो प्रविष्टियाँ MLA Handbook के आठवें संस्करण की शैली में हैं?
+[list]
+EXP: पूरी किताब के शीर्षक के बाद full stop आता है, पर A और D वहाँ comma लगाते हैं। B में journal के शीर्षक के बाद commas सही हैं, क्योंकि journal लेख का container है।
+
+N: 37
+T: Arnold, The Study of Poetry
+Q: Matthew Arnold के "The Study of Poetry" के अनुसार कविता को परखने के कौन-से दो तरीक़े भ्रामक (fallacious) हैं?
+[list]
+EXP: Personal estimate उसे ज़्यादा आँकता है जो हमें संयोग से पसंद है, और historic estimate उसे ज़्यादा आँकता है जो अपने समय में महत्त्वपूर्ण था। Arnold "real estimate" चाहते हैं, जो महान कवियों की touchstones से परखा गया हो।
+
+N: 38
+T: Postcolonial नाटककार और नाटक
+Q: सूची I के नाटकों का सूची II के नाटककारों से मिलान कीजिए।
+[table]
+EXP: Ngũgĩ ने *The Trial of Dedan Kimathi* Micere Githae Mugo के साथ मिलकर Mau Mau नेता पर लिखा। Walcott का नाटक St Lucia के मछुआरों के बीच का है, और *An Echo in the Bone* Jamaica के Dennis Scott का है।
+
+N: 39
+T: 19वीं सदी की पत्रिकाएँ, कालक्रम
+Q: इन पत्रिकाओं को उनके शुरू होने के कालक्रम में लगाइए।
+[list]
+EXP: *Blackwood's* 1817 में शुरू हुई, *Bentley's Miscellany* 1837 में Dickens के संपादन में, *Cornhill* 1860 में Thackeray के साथ, और *Longman's* 1882 में।
+
+N: 40
+T: Yeats, कविताओं का कालक्रम
+Q: W. B. Yeats की इन कविताओं को प्रकाशन के कालक्रम में लगाइए।
+[list]
+EXP: "Adam's Curse" सदी के पहले वर्षों की है, "The Wild Swans at Coole" 1917 की, "The Second Coming" 1920 की और "Among School Children" 1920 के दशक के आख़िरी वर्षों की, जब Yeats साठ साल के senator थे।
+
+N: 41
+T: Iser, the implied reader
+Q: अभिकथन और कारण पढ़िए।
+अभिकथन A: implied reader ध्यान को वास्तविक पढ़ने वाले व्यक्ति से हटाकर reception (ग्रहण) के एक अमूर्त पक्ष की ओर ले जाता है, जो text में ही बुना हुआ है।
+कारण R: realist उपन्यासों का "Dear Reader" दूर बैठे पाठक का काल्पनिक निरूपण है।
+a) A और R दोनों सही हैं और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है
+c) A सही है, पर R सही नहीं है
+d) A सही नहीं है, पर R सही है
+EXP: Iser का implied reader text की संरचना में बनी हुई एक भूमिका है। जिस "Dear Reader" को narrator संबोधित करता है, वह narratee है, यानी कथा के भीतर की एक आकृति, और वह वास्तविक, दूर बैठे पाठक का प्रतिनिधि नहीं है।
+
+N: 42
+T: Beckett, Waiting for Godot
+Q: दोनों कथन पढ़िए।
+कथन I: *Waiting for Godot* की पहली और आख़िरी पंक्तियाँ Estragon बोलता है।
+कथन II: नाटक के अंत के पास Estragon, Pozzo के कथन "They give birth astride of a grave" को दोहराता है।
+a) कथन I और कथन II दोनों सत्य हैं
+b) कथन I और कथन II दोनों असत्य हैं
+c) कथन I सत्य है, पर कथन II असत्य है
+d) कथन I असत्य है, पर कथन II सत्य है
+EXP: Estragon "Nothing to be done" से शुरुआत करता है और Act II को "Yes, let's go" से समाप्त करता है। Pozzo की बात Vladimir दोहराता है, जब Estragon सो रहा होता है।
+
+N: 43
+T: Deconstruction
+Q: दोनों कथन पढ़िए।
+कथन I: Deconstruction कहता है कि भाषा संप्रेषण का भरोसेमंद साधन नहीं है, पर वह sign के ऐसे सिद्धांत का पक्ष लेता है जिसमें sign, signifier और signified की आत्मनिर्भर एकता है।
+कथन II: Deconstruction का दावा है कि भाषा non-referential है, क्योंकि वह न संसार की चीज़ों की ओर संकेत करती है, न चीज़ों की हमारी धारणाओं की ओर, बल्कि केवल signifiers के खेल (play) की ओर।
+a) कथन I और कथन II दोनों सही हैं
+b) कथन I और कथन II दोनों ग़लत हैं
+c) कथन I सही है, पर कथन II ग़लत है
+d) कथन I ग़लत है, पर कथन II सही है
+EXP: कथन I का दूसरा हिस्सा ग़लत है। Signifier और signified की एकता Saussure का विचार है, और Derrida यह दिखाकर उसे तोड़ते हैं कि हर signifier केवल और signifiers की ओर ले जाता है।
+
+N: 44
+T: Shakespeare, The Taming of the Shrew
+Q: Shakespeare की किस comedy की बनावट play within a play (नाटक के भीतर नाटक) की है?
+EXP: Katherina और Petruchio की पूरी कहानी एक नाटक है जो शराबी ठठेरे Christopher Sly के लिए खेला जाता है, और Sly का परिचय Induction में होता है। *A Midsummer Night's Dream* में केवल एक छोटा भीतरी नाटक, "Pyramus and Thisbe", है।
+
+N: 45
+T: मृत भाषाएँ
+Q: इनमें से कौन-सी एक मृत भाषा (dead language) है?
+EXP: Gothic, जो एक East Germanic भाषा है, अब कोई नहीं बोलता। उसे हम मुख्य रूप से Bishop Wulfila के चौथी सदी के Bible अनुवाद से जानते हैं। Frisian जीवित है और अंग्रेज़ी की सबसे नज़दीकी रिश्तेदार है।
+
+N: 46
+T: Stoker, Dracula
+Q: किस काल्पनिक पात्र का आधार Vlad the Impaler माना जाता है?
+EXP: Bram Stoker ने अपने 1897 के उपन्यास का नाम Wallachia के Vlad III से लिया, जिसे Dracula कहा जाता था। Prince Manfred, Walpole के *The Castle of Otranto* से है और Peter Quint, Henry James के *The Turn of the Screw* से।
+
+N: 47
+T: Silver-fork novel
+Q: फ़ैशनेबल ऊँचे समाज के जीवन पर लिखे उन्नीसवीं सदी के अंग्रेज़ी उपन्यास के लिए कौन-सा शब्द है?
+EXP: Silver-fork novels 1820 से 1840 के दशक तक लोकप्रिय रहे, और इन्हें Bulwer-Lytton, Disraeli और Catherine Gore ने लिखा। Hazlitt ने इस तरह के उपन्यास का मज़ाक़ उड़ाया कि इसे इसी बात में रुचि है कि बड़े लोग मछली कैसे खाते हैं।
+
+N: 48
+T: Brecht, Epic Theatre
+Q: पारंपरिक theatre से अलग दिखाने के लिए Bertolt Brecht ने अपने नाटक के लिए कौन-सा शब्द इस्तेमाल किया?
+EXP: Epic theatre चाहता है कि दर्शक सोचें और परखें, भावना में खो न जाएँ, और alienation effect इसी उद्देश्य के काम आता है। Kitchen-sink drama 1950 के दशक का ब्रिटिश realism है।
+
+N: 49
+T: Bloom, The Anxiety of Influence
+Q: महान लेखकों की परंपरा को कौन ऐसा मानता है जिससे बचा नहीं जा सकता, और जो वरदान भी है और शाप भी?
+EXP: Bloom के अनुसार strong poet को महान पूर्ववर्तियों की ज़रूरत होती है और अपने लिए जगह बनाने को उनसे लड़ना भी पड़ता है। Eliot परंपरा को ऐसा लाभ मानते हैं जिसके लिए कवि को मेहनत करनी पड़ती है, बोझ नहीं।
+
+N: 50
+T: Gramsci, philosophy of praxis
+Q: "philosophy of praxis" से कौन जुड़ा है?
+EXP: *Prison Notebooks* में Gramsci यह वाक्यांश Marxism के लिए इस्तेमाल करते हैं, कुछ तो censor से बचने के लिए और कुछ सिद्धांत और कर्म की एकता पर ज़ोर देने के लिए। उनके दूसरे मुख्य शब्द hegemony और organic intellectual हैं।
+
+N: 51
+T: Ballard, The Crystal World
+Q: J. G. Ballard का कौन-सा उपन्यास ऐसे virus के बारे में है जो जिसे छूता है उसे जमा देता है?
+EXP: *The Crystal World* (1966) में एक अजीब प्रक्रिया अफ़्रीकी जंगल और उसके जीवों को crystal में बदल देती है। *The Drowned World* (1962) पानी में डूबी और बहुत गरम हो चुकी पृथ्वी के बारे में है।
+
+N: 52
+T: Ghost words
+Q: नक़ल करने वालों, छापने वालों और संपादकों की ग़लतियों से बने नक़ली शब्दों को क्या कहते हैं?
+EXP: यह शब्द W. W. Skeat ने 1886 में दिया। इसका मशहूर उदाहरण *dord* है, जो ग़लती से Webster's dictionary के एक संस्करण में आ गया और कुछ साल वहीं रहा।
+
+N: 53
+T: Fanon, The Wretched of the Earth
+Q: Frantz Fanon का राजनीतिक मत कौन-सा कथन सबसे अच्छी तरह बताता है?
+a) हिंसक संघर्ष के बिना ही उपनिवेशवाद अपनी स्वाभाविक मौत मर जाएगा।
+b) तीसरी दुनिया में सामाजिक उत्पीड़न वर्ग से ज़्यादा नस्ल का मामला है।
+c) अफ़्रीकी bourgeoisie राष्ट्र-निर्माण में कभी सफल नहीं हो सकती।
+d) अफ़्रीका में किसानों और समाज से बहिष्कृत लोगों में क्रांति की क्षमता बहुत कम है।
+EXP: Fanon कहते हैं कि राष्ट्रीय मध्यवर्ग बस settler (उपनिवेशी बाशिंदे) की जगह ले लेता है और पश्चिम की bourgeoisie की नक़ल करता है। विकल्प a और d उनके विचारों को उलट देते हैं, क्योंकि वे हिंसा को अनिवार्य और किसानों को क्रांतिकारी वर्ग मानते थे।
+
+N: 54
+T: Chomsky, पुस्तकें
+Q: इनमें से कौन-सी पुस्तकें Noam Chomsky की हैं?
+[list]
+EXP: *Syntactic Structures* (1957) और *Aspects* (1965) generative grammar के दो मुख्य शुरुआती चरण दिखाती हैं। *The Pragmatics of Politeness* Geoffrey Leech की है, और B का नाम केवल Skinner की *Verbal Behavior* से मिलता-जुलता है, जिसकी समीक्षा Chomsky ने की थी।
+
+N: 55
+T: Künstlerroman
+Q: *Künstlerroman* के दो उदाहरण कौन-से हैं?
+[list]
+EXP: *Künstlerroman* किसी कलाकार के बनने की कहानी दिखाता है। David Copperfield उपन्यासकार बनता है और Stephen Dedalus लेखक बनने निकलता है। James के शीर्षक में "portrait" शब्द ही जाल है।
+
+N: 56
+T: Lodge, उपन्यास
+Q: इनमें से कौन-से उपन्यास David Lodge के हैं?
+[list]
+EXP: *Changing Places* और *Nice Work*, *Small World* के साथ, Lodge की Campus Trilogy बनाते हैं। *The Seven Sisters* Margaret Drabble का और *Empire of the Sun* J. G. Ballard का है।
+
+N: 57
+T: भारत में अंग्रेज़ी की स्थिति
+Q: भारत में अंग्रेज़ी के बारे में कौन-से दो कथन सत्य हैं?
+A. भारत दुनिया के सबसे बड़े अंग्रेज़ी बोलने वाले समुदायों में से है।
+B. कोई भी भारतीय समूह अंग्रेज़ी को अपनी मातृभाषा नहीं बताता।
+C. पचास प्रतिशत से ज़्यादा भारतीय धाराप्रवाह अंग्रेज़ी बोलते हैं।
+D. अंग्रेज़ी देश में व्यापार की मुख्य भाषा है।
+E. हिंदी के बढ़ते क़द ने केंद्र और राज्यों के बीच की संपर्क भाषा के रूप में अंग्रेज़ी की जगह ले ली है।
+EXP: भारत में अंग्रेज़ी बोलने वालों की संख्या बहुत बड़ी है, पर वे आबादी का छोटा हिस्सा हैं, इसलिए C असत्य है। B असत्य है, क्योंकि Anglo-Indians अंग्रेज़ी को अपनी मातृभाषा बताते हैं।
+
+N: 58
+T: नाटककार के रूप में कवि
+Q: सूची I के लेखकों का सूची II के नाटकों से मिलान कीजिए।
+[table]
+EXP: इनमें से चार नाटक ऐसे कवियों के हैं जो दूसरी रचनाओं के लिए जाने जाते हैं। Pinero अकेले पेशेवर नाटककार हैं, और *The Second Mrs Tanqueray* (1893) उनका problem play है, जो ऐसी स्त्री के बारे में है जिसका एक अतीत है।
+
+N: 59
+T: 17वीं सदी के कवि और पुस्तकें
+Q: सूची I की पुस्तकों का सूची II के कवियों से मिलान कीजिए।
+[table]
+EXP: Donne की *Anniversaries* में Elizabeth Drury की मृत्यु का शोक है, और Herbert की *The Temple* उनकी मृत्यु के ठीक बाद 1633 में आई। *The Rehearsal Transpros'd* धार्मिक सहिष्णुता के पक्ष में Marvell का गद्य satire है।
+
+N: 60
+T: 20वीं सदी के उपन्यास और लेखक
+Q: सूची I के उपन्यासों का सूची II के लेखकों से मिलान कीजिए।
+[table]
+EXP: Waugh ने अपना शीर्षक Eliot की *The Waste Land* से लिया और Huxley ने Wordsworth की "The Tables Turned" से। *The Plumed Serpent* (1926) Mexico पर Lawrence का उपन्यास है।
+
+N: 61
+T: First language acquisition के चरण
+Q: बच्चे के first language acquisition (पहली भाषा सीखने) के इन चरणों को सही क्रम में लगाइए।
+[list]
+EXP: पहले महीनों में cooing आता है, लगभग छह महीने से babbling, लगभग एक साल पर एक शब्द वाली (holophrastic) भाषा, फिर दो शब्दों वाली और telegraphic speech, जिसमें व्याकरण वाले शब्द छूट जाते हैं।
+
+N: 62
+T: भारतीय अंग्रेज़ी उपन्यास, कालक्रम
+Q: इन पुस्तकों को कालक्रम में लगाइए।
+[list]
+EXP: Shashi Deshpande का *That Long Silence* 1988 का है, Arundhati Roy का उपन्यास 1997 का, Jhumpa Lahiri का *The Namesake* 2003 का और Kiran Desai का *The Inheritance of Loss* 2006 का।
+
+N: 63
+T: Theory के शब्द, कालक्रम
+Q: इन शब्दों को उस क्रम में लगाइए जिसमें वे literary theory में आए।
+[list]
+EXP: Austin का locutionary act *How to Do Things with Words* (1962) से है और Althusser का interpellation 1970 से। Derrida का phallogocentrism और फिर Stanley Fish का interpretive community 1970 के दशक के हैं।
+
+N: 64
+T: Literature review
+Q: शोध पर दोनों कथन पढ़िए।
+कथन I: चूँकि हर शोध मौलिक होता है और किसी से प्रेरित नहीं होता, इसलिए ऐसा कम ही होता है कि शोधकर्ता पूर्ववर्तियों से विचार लेकर अपना काम शुरू करे।
+कथन II: किसी विषय पर पिछले काम का अध्ययन और लेखा-जोखा मानव ज्ञान की लगातार बढ़त को रोक देता है।
+a) कथन I और कथन II दोनों सही हैं
+b) कथन I और कथन II दोनों ग़लत हैं
+c) कथन I सही है, पर कथन II ग़लत है
+d) कथन I ग़लत है, पर कथन II सही है
+EXP: शोध लगभग हमेशा पहले के काम से शुरू होता है, और literature review वह कमी (gap) दिखाता है जिसे नया अध्ययन भर सकता है। नया ज्ञान पुराने से ही उगता है, उससे रुकता नहीं।
+
+N: 65
+T: Pidgin और creole
+Q: दोनों कथन पढ़िए।
+कथन I: Pidgin तब बनती है जब एक-दूसरे को न समझने वाले दो भाषा-समुदाय एक-दूसरे की भाषा की सबसे साफ़ दिखने वाली विशेषताओं से बात करने की कोशिश करते हैं।
+कथन II: Pidgin चाहे कितने भी साल बोली जाए, वह कभी किसी समुदाय की मातृभाषा नहीं बन सकती।
+a) कथन I और कथन II दोनों सही हैं
+b) कथन I और कथन II दोनों ग़लत हैं
+c) कथन I सही है, पर कथन II ग़लत है
+d) कथन I ग़लत है, पर कथन II सही है
+EXP: जब बच्चे pidgin को अपनी पहली भाषा के रूप में बोलते हुए बड़े होते हैं, तो वह फैलकर creole बन जाती है। इस प्रक्रिया को creolisation कहते हैं, और यही कथन II को ग़लत बनाती है।
+
+N: 66
+T: Jonson, comedy of humours
+Q: Ben Jonson की नाट्य-विरासत के बारे में कौन-से दो कथन सत्य हैं?
+A. चरित्र की उनकी शरीर-विज्ञान पर आधारित व्याख्या का पहले कोई उदाहरण नहीं था।
+B. Moralities और Interludes की तरह उन्होंने अपने पात्रों के नाम उनके स्वभाव के अनुसार (aptronymically) रखे।
+C. Chapman का *All Fools* और Middleton का *A Trick to Catch the Old One* Comedy of Humours के हैं, वह genre जिसे शुरू करने का श्रेय Jonson को दिया जाता है।
+D. John Marston और Thomas Dekker ने बाल-अभिनेताओं की एक मंडली के लिए लिखने में Jonson के साथ मिलकर काम किया।
+EXP: Aptronym वह नाम है जो अपने मालिक पर ठीक बैठे, जैसे Sir Epicure Mammon या लोमड़ी Volpone। A असत्य है, क्योंकि चार humours का सिद्धांत यूनानी चिकित्सा तक जाता है। D एक जाल है, क्योंकि बाल-अभिनेताओं की मंडली के लिए लिखे *Eastward Ho* (1605) में Jonson के साथी Chapman और Marston थे, Dekker नहीं।
+
+N: 67
+T: Revathi, The Truth about Me
+Q: *The Truth about Me: A Hijra Life Story* की लेखिका कौन हैं?
+EXP: A. Revathi ने यह आत्मकथा तमिल में लिखी और V. Geetha ने इसका अंग्रेज़ी अनुवाद किया (2010), इसीलिए अनुवादक का नाम लुभाता है। Bama *Karukku* की लेखिका हैं।
+
+N: 68
+T: Paz, The Labyrinth of Solitude
+Q: *The Labyrinth of Solitude* किसने लिखा?
+EXP: *The Labyrinth of Solitude* (1950) Mexico की पहचान पर Paz के निबंधों की पुस्तक है। García Márquez का नाम *One Hundred Years of Solitude* और "The Solitude of Latin America" के कारण लुभाता है।
+
+N: 69
+T: Birmingham Centre (CCCS)
+Q: University of Birmingham में संस्कृति के अध्ययन के केंद्र का नाम क्या था?
+EXP: CCCS नाम से मशहूर इस केंद्र की स्थापना Richard Hoggart ने 1964 में की। उनके बाद Stuart Hall निदेशक बने और उन्होंने इसे "Birmingham School" का घर बनाया।
+
+N: 70
+T: Stendhal, The Red and the Black
+Q: Julien Sorel नाम का पात्र किसने रचा?
+EXP: Julien Sorel *The Red and the Black* (1830) में बढ़ई का महत्त्वाकांक्षी बेटा है। Balzac का जो नायक उससे सबसे ज़्यादा मिलता है, वह *Old Goriot* का Rastignac है।
+
+N: 71
+T: Williams, Culture and Society
+Q: Raymond Williams की *Culture and Society* के बारे में कौन-से दो कथन सत्य हैं?
+A. यह high culture के विचार की आलोचना करती है।
+B. यह high culture के विचार को अनदेखा करती है।
+C. यह culture को जीवन जीने का ढंग (way of life) बताती है।
+D. यह culture को विज्ञान के बराबर मानती है।
+EXP: इस पुस्तक (1958) में Williams, Burke से Orwell तक culture के विचार का इतिहास देखते हैं और तर्क देते हैं कि इसका अर्थ जीवन का पूरा ढंग है, केवल अभिजात वर्ग की कलाएँ नहीं। High culture की आलोचना के लिए उन्हें उस पर चर्चा करनी ही पड़ती है, इसलिए B असत्य है।
+
+N: 72
+T: Butalia, The Other Side of Silence
+Q: Urvashi Butalia की *The Other Side of Silence* मुख्य रूप से कौन-से दो काम करना चाहती है?
+A. विभाजन (Partition) को राजनीतिक बँटवारे से बढ़कर समझना।
+B. विभाजन के निजी इतिहास को सामने लाना।
+C. विभाजन को Holocaust से भी ज़्यादा दुखद घटना के रूप में सामने लाना।
+D. विभाजन में बिछड़े परिवारों को ढूँढ़ना और मिलाना।
+EXP: Butalia की पुस्तक (1998) स्त्रियों, बच्चों और दलितों की आवाज़ों से मौखिक इतिहास बनाती है, और शुरुआत उनके अपने परिवार से होती है। यह इतिहास की पुस्तक है, बिछड़े रिश्तेदारों की खोज नहीं।
+
+N: 73
+T: दक्षिण एशियाई उपन्यास और लेखक
+Q: सूची I की पुस्तकों का सूची II के लेखकों से मिलान कीजिए।
+[table]
+EXP: *In Custody* (1984) Deven और बूढ़े होते उर्दू शायर Nur के बारे में है, और *Such a Long Journey* (1991) Bombay के एक पारसी बैंक क्लर्क के बारे में। *Funny Boy* की कहानी Sri Lanka की है।
+
+N: 74
+T: Popular culture की पत्रिका
+Q: Bowling Green University से 1969 में निकली पत्रिका में Spiderman comics, rock music और जासूसी फ़िल्मों पर निबंध छपे। उस पर कौन-से दो कथन लागू होते हैं?
+A. उसका उद्देश्य popular culture का महत्त्व सामने लाना था।
+B. उसका उद्देश्य elite culture का महत्त्व सामने लाना था।
+C. उसका उद्देश्य canon को और elitist बनाकर मज़बूत करना था।
+D. उसका उद्देश्य "high" culture का दबदबा तोड़ना था।
+EXP: यह पत्रिका *Journal of Popular Culture* है, जिसे Ray Browne ने 1967 में शुरू किया, यानी प्रश्न में दी गई तारीख़ से दो साल पहले। Comics और rock music जैसे इसके विषय दिखाते हैं कि यह विद्वानों के अध्ययन का दायरा बढ़ाने निकली थी।
+
+N: 75
+T: Culture, सिद्धांतकार और पुस्तकें
+Q: सूची I के लेखकों का सूची II की पुस्तकों से मिलान कीजिए।
+[table]
+EXP: Bhabha की पुस्तक (1994) hybridity, mimicry और third space शब्द देती है। *Image-Music-Text* वह अंग्रेज़ी संग्रह है जिसमें Barthes का "The Death of the Author" शामिल है।
+
+N: 76
+T: Nobel Prize, Tagore और Dylan
+Q: किन दो गीतकारों को साहित्य का Nobel Prize मिला है?
+[list]
+EXP: Tagore को यह 1913 में और Dylan को 2016 में मिला। Tagore ने लगभग दो हज़ार गीत लिखे, जिन्हें *Rabindrasangeet* कहते हैं, और उनमें भारत तथा बांग्लादेश के राष्ट्रगान भी हैं।
+
+N: 78
+T: Mass media
+Q: Mass media के बारे में कौन-सा कथन सत्य है?
+a) आम तौर पर इसका एक ही केंद्रीय स्रोत होता है।
+b) इसके audience अपने स्रोत के बहुत पास होते हैं।
+c) यह केवल एक सीमित इलाक़े की आबादी पर असर डाल सकता है।
+d) आम तौर पर इसके कई स्रोत होते हैं।
+EXP: Mass communication एक संगठित केंद्र, जैसे किसी station या अख़बार, से बड़े और बिखरे हुए audience तक जाता है। आमने-सामने की बातचीत से इसका यही मुख्य अंतर है, जहाँ स्रोत और audience पास-पास होते हैं।
+
+N: 79
+T: Baudelaire, The Flowers of Evil
+Q: Baudelaire की *Flowers of Evil* आम तौर पर किन दो आंदोलनों से जोड़ी जाती है?
+[list]
+EXP: इस पुस्तक (1857) ने फ़्रांस के Symbolists के लिए रास्ता बनाया, सबसे बढ़कर अपने sonnet "Correspondences" से। आधुनिक शहर पर इसकी कविताओं ने इसे Modernism का भी आरंभ-बिंदु बनाया, और Eliot ने *The Waste Land* में इसे उद्धृत किया है।
+
+N: 80
+T: Wood's Despatch, 1854
+Q: 1854 के Wood's Despatch ने विश्वविद्यालयों में कौन-से विभाग बनाने की सिफ़ारिश की?
+A. अरबी (Arabic)
+B. अंग्रेज़ी (English)
+C. फ़्रांसीसी (French)
+D. क़ानून (Law)
+EXP: Despatch चाहता था कि नए विश्वविद्यालयों में अंग्रेज़ी के साथ क़ानून को और भारत में इस्तेमाल होने वाली शास्त्रीय तथा बोलचाल की भाषाओं को जगह मिले। British India में फ़्रांसीसी का ऐसा कोई उपयोग नहीं था, और केवल विकल्प b उसे छोड़ता है।
+
+N: 81
+T: Cultural Studies का स्वरूप
+Q: Cultural Studies के बारे में आम तौर पर कौन-से दो कथन सत्य माने जाते हैं?
+A. यह राजनीतिक रूप से सक्रिय और प्रतिबद्ध है।
+B. यह text को context से ऊपर रखता है।
+C. Formalism से इसका सहजीवी (symbiotic) रिश्ता है।
+D. यह किसी text के उत्पादन के साधनों का अध्ययन करता है।
+EXP: Cultural Studies किसी text को उसके उत्पादन, सत्ता और उपयोग के संदर्भ में पढ़ता है। Formalism इसका उलटा करता है, क्योंकि वह केवल text को देखता है, और इसलिए B और C दोनों साथ गिर जाते हैं।
+
+N: 82
+T: Montaigne, Of Cannibals
+Q: Montaigne का निबंध "Of Cannibals" मुख्य रूप से किस देश पर केंद्रित है?
+EXP: Montaigne, Brazil के Tupinambá लोगों के बारे में लिखते हैं, जहाँ फ़्रांसीसियों ने उपनिवेश बसाने की कोशिश की थी। वे कहते हैं कि हर आदमी उसी को बर्बर कहता है जो उसका अपना रिवाज नहीं है। Shakespeare ने *The Tempest* के लिए इस निबंध का उपयोग किया।
+
+N: 83
+T: भारतीय साहित्य, पात्रों का क्रम
+Q: इन पात्रों को उस कालक्रम में लगाइए जिसमें वे भारतीय साहित्य में आए।
+[list]
+EXP: महाकाव्य के बाद Premchand का *Godan* (1936), Ruskin Bond का *The Room on the Roof* (1956) और U. R. Ananthamurthy का कन्नड़ उपन्यास *Samskara* (1965) आते हैं।
+
+N: 84
+T: Tendulkar, मुख्य विषय
+Q: Vijay Tendulkar के ज़्यादातर नाटकों की मुख्य चिंता को कौन-सा विषय सबसे अच्छी तरह समेटता है?
+a) media की गतिशीलता
+b) अपराध के पीछे के कारण
+c) सत्ता कैसे काम करती है
+d) प्रेम-त्रिकोण कैसे काम करते हैं
+EXP: *Ghashiram Kotwal*, *Silence! The Court is in Session* और *Sakharam Binder* सभी दिखाते हैं कि सत्ता का इस्तेमाल राज्य में, समूह में और स्त्री-पुरुष के बीच कैसे होता है। अपराध और media (जैसे *Kamala* में) इसी विषय के हिस्सों के रूप में आते हैं।
+
+N: 85
+T: Dorfman और Mattelart, How to Read Donald Duck
+Q: Ariel Dorfman और Armand Mattelart ने Walt Disney की comic books में साम्राज्यवादी ideology फैलाने का कौन-सा तरीक़ा पहचाना?
+a) Impoverishment (ग़रीब बनाना)
+b) Deification (देवता बनाना)
+c) Personification (मानवीकरण)
+d) Infantilisation (बच्चा बनाकर दिखाना)
+EXP: *How to Read Donald Duck* में वे तर्क देते हैं कि ये comics ग़रीब देशों के लोगों को ऐसे बच्चों की तरह दिखाते हैं जिन्हें पश्चिम के मार्गदर्शन की ज़रूरत है। Personification भी इनमें है, क्योंकि पात्र जानवर हैं, पर वे उस तरीक़े पर हमला नहीं करते।
+
+N: 86
+T: अमेरिकी महाद्वीपों की कविताएँ और कवि
+Q: सूची I की कविताओं का सूची II के कवियों से मिलान कीजिए।
+[table]
+EXP: Hughes की कविता Whitman की कविता का जवाब देती है और उसमें उस अश्वेत अमेरिकी को जोड़ती है जिसे मेहमान आने पर रसोई में खाने भेज दिया जाता है। Neruda की कविता *Twenty Love Poems and a Song of Despair* (1924) की सबसे मशहूर कविता है।
+
+N: 87
+T: Ngũgĩ wa Thiong'o, English Department को हटाने की माँग
+Q: 1968 में Owuor Anyumba, Taban Lo Liyong और Ngũgĩ wa Thiong'o ने किन दो बातों पर आपत्ति की?
+A. अंग्रेज़ी साहित्यों और संस्कृतियों की प्रधानता
+B. Department of English में अफ़्रीका का केंद्र में होना
+C. पाठ्यक्रम में orature (मौखिक साहित्य) की प्रधानता
+D. अंग्रेज़ी साहित्य की ऐतिहासिक निरंतरता पर ज़ोर
+EXP: University of Nairobi में उनके लेख "On the Abolition of the English Department" ने माँग की कि अफ़्रीकी साहित्य को केंद्र में रखा जाए। B और C वे बातें हैं जो वे चाहते थे, न कि जिनका उन्होंने विरोध किया।
+
+N: 88
+T: कविता, पुस्तकों का कालक्रम
+Q: इन रचनाओं को पहले प्रकाशन के वर्ष के अनुसार लगाइए।
+A. Edmund Spenser की *The Faerie Queene*
+B. Coleridge और Wordsworth की *Lyrical Ballads*
+C. Pablo Neruda की *Canto General*
+D. Charles Baudelaire की *The Flowers of Evil*
+EXP: *The Faerie Queene* की पहली books 1590 में आईं, *Lyrical Ballads* 1798 में, *The Flowers of Evil* 1857 में और *Canto General* 1950 में।
+
+N: 89
+T: Beckett, Waiting for Godot
+Q: Samuel Beckett के *Waiting for Godot* में कौन-से दो पात्र आते हैं?
+[list]
+EXP: इस नाटक में पाँच पात्र हैं: Estragon, Vladimir, Pozzo, Lucky और एक Boy। Murphy, Beckett के इसी नाम के उपन्यास का नायक है और Bassanio *The Merchant of Venice* से है।
+
+N: 90
+T: Dasgupta, The Otherness of English
+Q: *The Otherness of English: India's Auntie Tongue Syndrome* के लेखक कौन हैं?
+EXP: भाषाविज्ञानी Probal Dasgupta (1993) कहते हैं कि अंग्रेज़ी भारतीयों के लिए एक "auntie" है, यानी जिसके साथ सम्मान से पेश आते हैं, पर जो माँ नहीं है। Binoo K. John ने भारतीय अंग्रेज़ी पर एक हल्की-फुल्की पुस्तक, *Entry from Backside Only*, लिखी।
+
+N: 91
+T: भारत के पुस्तकालय और संस्थान
+Q: सूची I के पुस्तकालयों और संस्थानों का सूची II में दी गई उनकी जगहों से मिलान कीजिए।
+[table]
+EXP: C. D. Narasimhaiah ने Mysore में Dhvanyaloka की स्थापना की, और William Jones ने 1784 में Calcutta में Asiatic Society की। Pune का Bhandarkar संस्थान *Mahabharata* के critical edition (समीक्षित संस्करण) के लिए जाना जाता है।
+
+N: 92
+T: कवियों के समूह, कालक्रम
+Q: अंग्रेज़ी साहित्य के इतिहास में कवियों के इन समूहों को कालक्रम में लगाइए।
+[list]
+EXP: Cavaliers ने Charles I के समय लिखा, Lake poets ने 1800 के आसपास, Imagists ने 1910 के दशक में और Larkin जैसे Movement poets ने 1950 के दशक में।
+
+N: 93
+T: गद्य-लेखक और रचनाएँ
+Q: सूची I की रचनाओं का सूची II के लेखकों से मिलान कीजिए।
+[table]
+EXP: Carlyle की *Past and Present* (1843) मध्यकाल के एक मठ को औद्योगिक England के सामने रखती है। *English Traits* (1856) Emerson की England यात्राओं से निकली, जिनमें वे Carlyle से मिले।
+
+N: 94
+T: आलोचना के शब्द, कालक्रम
+Q: इन शब्दों को उस क्रम में लगाइए जिसमें वे पहली बार सामने आए।
+[list]
+EXP: Keats ने 1818 के एक पत्र में Wordsworth के लिए "egotistical sublime" कहा। T. S. Eliot का dissociation of sensibility 1921 का है, Artaud का theatre of cruelty 1930 के दशक का और Wayne Booth का unreliable narrator 1961 का।
+
+N: 95
+T: भारत में English studies, पुस्तकें
+Q: सूची I की पुस्तकों का सूची II के लेखकों या संपादकों से मिलान कीजिए।
+[table]
+EXP: Viswanathan की *Masks of Conquest* (1989) तर्क देती है कि भारत में अंग्रेज़ी साहित्य शासन के साधन के रूप में पढ़ाया गया। Sunder Rajan और Joshi की पुस्तकें 1990 के दशक की शुरुआत के निबंधों के संपादित संग्रह हैं।
+
+N: 96
+T: Documentation styles, MHRA
+Q: इनमें से कौन-सा संक्षिप्त नाम एक documentation style का है?
+EXP: MHRA वह शैली है जो Modern Humanities Research Association की *MHRA Style Guide* में दी गई है। बाक़ी तीन पत्रिकाएँ हैं: *PMLA*, *ARIEL* और *Modern Fiction Studies* (MFS)। हमने जो प्रति पढ़ी, उसमें (d) पर निशान है; मानक स्रोत इसी उत्तर का समर्थन करते हैं।
+
+N: 97
+T: MLA Style Sheet
+Q: MLA Style Sheet पहली बार किस साल प्रकाशित हुई?
+EXP: William Riley Parker ने 1951 में पहली MLA Style Sheet तैयार की। यही आगे बढ़कर *MLA Handbook* बनी, जो पहली बार 1977 में छपी।
+
+N: 98
+T: d'Eaubonne, ecofeminism
+Q: "ecofeminism" शब्द किसने गढ़ा?
+EXP: D'Eaubonne ने यह शब्द *Le féminisme ou la mort* (1974) में इस्तेमाल किया, जहाँ वे स्त्रियों पर नियंत्रण को प्रकृति पर नियंत्रण से जोड़ती हैं। Cixous *écriture féminine* के लिए जानी जाती हैं।
+
+N: 99
+T: McGann, Radiant Textuality
+Q: *Radiant Textuality* के लेखक कौन हैं?
+EXP: McGann की पुस्तक (2001) digital युग में साहित्य और विद्वत्तापूर्ण संपादन के बारे में है, और उन्होंने online Rossetti Archive भी बनाया। Altick *The Art of Literary Research* के लेखक हैं।
+
+N: 100
+T: भारत में अंग्रेज़ी शिक्षा, कालक्रम
+Q: इन घटनाओं को कालक्रम में लगाइए।
+A. Company की आधिकारिक भाषा के रूप में फ़ारसी की जगह अंग्रेज़ी का आना
+B. Charles Grant का भारत आना
+C. Calcutta, Bombay और Madras में विश्वविद्यालयों की स्थापना
+D. Calcutta में Fort William का निर्माण
+EXP: पहला Fort William 1690 के दशक में बनना शुरू हुआ और Charles Grant 1760 के दशक में भारत आए। 1830 के दशक में फ़ारसी की जगह अंग्रेज़ी आई, और तीनों विश्वविद्यालय 1857 में खुले।

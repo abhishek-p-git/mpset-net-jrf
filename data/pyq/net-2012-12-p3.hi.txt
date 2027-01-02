@@ -1,0 +1,491 @@
+N: 1
+T: Naipaul, The Middle Passage
+Q: V. S. Naipaul की किस किताब का उपशीर्षक "The Caribbean Revisited" है?
+EXP: *The Middle Passage* (1962) Naipaul की पहली यात्रा-पुस्तक थी, जो Trinidad और उसके पड़ोसी देशों में उनकी वापसी के बारे में है। यह शीर्षक Atlantic के पार जाने वाले दास-व्यापार के रास्ते का नाम है, और इसी से Caribbean का इशारा मिलता है। *An Area of Darkness* भारत पर उनकी यात्रा-पुस्तक है, और a तथा b उपन्यास हैं।
+
+N: 2
+T: Fluency और accuracy
+Q: किसी भाषा में "fluency" का अर्थ है
+a) बोलने या लिखने में अपनी बात आराम से कह पाना
+b) भाषा को अपने वश में रखना, ख़ुद भाषा के वश में न होना
+c) glibness, यानी चिकनी-चुपड़ी बातें
+d) accuracy, यानी शुद्धता
+EXP: Fluency का अर्थ है भाषा को सहजता से, बिना ज़ोर लगाए, इस तरह इस्तेमाल करना कि बात पहुँच जाए। Accuracy का अर्थ है सही रूपों का प्रयोग। शिक्षक इन दोनों को आमने-सामने रखते हैं, क्योंकि fluent बोलने वाला भी ग़लतियाँ कर सकता है। Glibness ऐसी चिकनी बात है जिसमें सच्चाई नहीं होती।
+
+N: 3
+T: Ruskin, pathetic fallacy
+Q: Pathetic fallacy के बारे में कौन-सा कथन सही नहीं है?
+a) यह उन वर्णनों के लिए कहा जाता है जो काल्पनिक और मनगढ़ंत हों
+b) यह प्रकृति को, जो मानव नहीं है, मानवीय गुण देता है
+c) इसका पहला प्रयोग निंदा के भाव से हुआ था, क्योंकि प्रकृति मानवीय भावनाओं में साझा नहीं कर सकती
+d) Alexander Pope ने सबसे पहले अपनी *Pastorals* (1709) में इस शब्द का प्रयोग किया
+EXP: यह शब्द John Ruskin ने *Modern Painters* के तीसरे खंड (1856) में गढ़ा, और इसे एक दोष माना, इसलिए विकल्प c सही कथन है। Pope अपनी *Pastorals* में पेड़ों और हवाओं को भावनाएँ ज़रूर देते हैं, यानी वे इस आदत का उदाहरण हैं, इस नाम का स्रोत नहीं।
+
+N: 4
+T: Milton, रचनाएँ और विधाएँ
+Q: Milton की रचनाओं का उनकी विधा से मिलान कीजिए।
+[table]
+EXP: *Areopagitica* गद्य है, इसलिए v-4, और यह केवल विकल्प b में है। "Lycidas" में pastoral ढंग से Edward King का शोक है, और *Comus* 1634 में Ludlow Castle में खेला गया था।
+
+N: 5
+T: साहित्यिक समूह, कालक्रम
+Q: इन समूहों का सही कालक्रम कौन-सा है: Pre-Raphaelite Brotherhood, University Wits, Rhymers' Club, Transitional Poets और Scottish Chaucerians?
+EXP: पहचान के खूँटे ये हैं: Henryson और Dunbar के लिए पंद्रहवीं सदी, Lyly और Marlowe के लिए 1580 का दशक, Gray और Collins के लिए अठारहवीं सदी का उत्तरार्ध, Brotherhood के लिए 1848, और Rhymers' Club में Yeats और उनके मित्रों के लिए 1890 का दशक। केवल विकल्प a Scottish Chaucerians से शुरू होता है।
+
+N: 6
+T: Kshemendra, auchitya
+Q: भारतीय काव्यशास्त्र में *auchitya* (औचित्य) का अर्थ है
+I. decorum (शिष्ट मर्यादा)
+II. propriety (उचित होना)
+III. proportion (अनुपात)
+IV. accuracy (शुद्धता)
+a) I और IV
+b) I और III
+c) केवल II
+d) II और IV
+EXP: Kshemendra की *Auchitya Vichara Charcha* (ग्यारहवीं सदी) रस के साथ *auchitya* को, यानी propriety या उपयुक्तता को, काव्य का प्राण मानती है। पश्चिमी आलोचना में इसके सबसे पास का विचार "decorum" है, इसलिए वह आपको लुभा सकता है। पर अंग्रेज़ी में मान्य शब्द propriety है, और किसी विकल्प में I और II साथ नहीं हैं।
+
+N: 7
+T: Kafka, The Trial
+Q: Kafka के *The Trial* के अंतिम अनुच्छेदों में दो आदमी Joseph K. को मारने के लिए कहाँ ले जाते हैं?
+a) एक सार्वजनिक पार्क में
+b) एक गिरजाघर में
+c) पत्थर की एक खदान (quarry) में
+d) एक बंद पड़े कारख़ाने में
+EXP: K. के इकतीसवें जन्मदिन की पूर्व संध्या पर frock coat पहने दो आदमी उसे पत्थर की एक छोटी, सुनसान खदान में ले जाते हैं और चाकू से मार देते हैं। गिरजाघर यहाँ जाल है: cathedral वह जगह है जहाँ इससे पहले के अध्याय में पादरी उसे "Before the Law" की दृष्टांत-कथा सुनाता है।
+
+N: 8
+T: विश्व साहित्य, पात्र
+Q: पात्रों का उनकी रचनाओं से मिलान कीजिए।
+[table]
+EXP: Telemachus Odysseus का बेटा है, इसलिए i-4, और इससे a और d बचते हैं। Rastignac Balzac के *Old Goriot* का महत्वाकांक्षी छात्र है, और इससे फ़ैसला d के पक्ष में हो जाता है। Anya, Chekhov के नाटक में Madame Ranevskaya की बेटी है।
+
+N: 9
+T: Rilke
+Q: German भाषा के एक कवि Prague में जन्मे, युवावस्था में Tolstoy से मिले और leukaemia से उनकी मृत्यु हुई। उनकी अंतिम दो रचनाओं के शीर्षकों में "sonnets" और "elegies" शब्द आते हैं। वे कौन हैं?
+EXP: ये दो रचनाएँ *Duino Elegies* और *Sonnets to Orpheus* हैं। दोनों 1922 में पूरी हुईं और 1923 में छपीं। Heine और Eichendorff Romantic कवि हैं, जो Tolstoy के प्रसिद्ध होने से पहले ही चल बसे थे, और Hesse सबसे बढ़कर उपन्यासकार के रूप में जाने जाते हैं।
+
+N: 10
+T: Aristophanes, The Clouds
+Q: कौन-सा नाटक Socrates के व्यंग्य-चित्र (caricature) के लिए बदनाम है?
+EXP: Aristophanes ने Socrates को एक टोकरी में लटका हुआ और एक "Thinkery" चलाते हुए दिखाया है, जहाँ कुतर्क सिखाए जाते हैं। Plato की *Apology* में शिकायत है कि इससे कितना नुक़सान हुआ। *The Frogs* Aeschylus और Euripides का मज़ाक उड़ाता है, और *The Wasps* अदालतों का।
+
+N: 11
+T: Dostoevsky, Crime and Punishment
+Q: Raskolnikov बूढ़ी औरत की हत्या क्यों करता है?
+I. उसका पैसा लेकर अपनी महत्वाकांक्षा पूरी करने के लिए
+II. एक चरम nihilist के रूप में राजनीतिक लक्ष्य पाने के लिए
+III. यह साबित करने के लिए कि वह दूसरे नौजवानों से श्रेष्ठ है
+IV. उपर्युक्त सभी
+a) I और II
+b) I और III
+c) II और III
+d) I, II और III
+EXP: वह ग़रीब है और अपना भविष्य बनाने के लिए उस औरत का पैसा चाहता है। साथ ही वह अपना यह सिद्धांत भी परखना चाहता है कि Napoleon जैसे असाधारण लोग क़ानून से ऊपर होते हैं। वह किसी दल का नहीं है और उसका कोई राजनीतिक उद्देश्य नहीं है, इसलिए जिस विकल्प में II हो उसे काट दीजिए।
+
+N: 12
+T: Foucault, The Order of Things
+Q: Foucault ने *The Order of Things* की भूमिका में Latin America के किस लेखक और किस रचना का उल्लेख किया है?
+EXP: Foucault कहते हैं कि उनकी किताब Borges के काल्पनिक Chinese encyclopaedia पर आई हँसी से जन्मी। उसमें जानवरों को "belonging to the Emperor" जैसे बेतुके वर्गों में बाँटा गया है। इससे Foucault पूछते हैं कि वह कौन-सी व्यवस्था है जो हमें सोचने ही देती है। Márquez वाला शीर्षक 1982 का उनका Nobel भाषण है, जो Foucault की 1966 की किताब के बरसों बाद का है।
+
+N: 13
+T: विभाजन के उपन्यास
+Q: इनमें से एक को छोड़कर सभी उपन्यासों में स्त्रियों के शरीर पर हिंसा एक प्रमुख विषय है। अलग कौन-सा है?
+EXP: Khushwant Singh का *Train to Pakistan* (1956) एक पूरे गाँव, Mano Majra, के बारे में है और इस बारे में कि नफ़रत वहाँ कैसे पहुँचती है। बाक़ी तीनों स्त्रियों के लिखे हैं और स्त्रियों की पीड़ा को केंद्र में रखते हैं: a और d Bapsi Sidhwa के हैं, और b Shauna Singh Baldwin का है।
+
+N: 14
+T: अनुवाद में भारतीय कथा साहित्य और कविता
+Q: लेखकों और अनुवादकों का अंग्रेज़ी शीर्षकों से मिलान कीजिए।
+[table]
+EXP: Ramanujan ने U. R. Ananthamurthy के Kannada उपन्यास *Samskara* का अनुवाद किया, और Dilip Chitre ने Tukaram की Marathi कविताओं को *Says Tuka* नाम से अंग्रेज़ी में रखा। इन दो जोड़ों से केवल विकल्प c बचता है। Vijayan ने अपने ही Malayalam उपन्यास को अंग्रेज़ी में *The Saga of Dharmapuri* बनाया।
+
+N: 15
+T: Ezekiel, A Morning Walk
+Q: Nissim Ezekiel की "A Morning Walk" में एक "barbaric city sick with slums" की बात है। यह कौन-सा शहर है?
+EXP: Ezekiel Bombay में जन्मे और लगभग पूरा जीवन वहीं रहे। वहाँ की झुग्गियाँ, शोर और भीड़ उनकी कविताओं में बार-बार आते हैं, जैसे "Island" में। Calcutta इसलिए लुभाता है कि कविता में उसकी अपनी एक छवि है, पर वह Ezekiel का शहर नहीं है।
+
+N: 16
+T: Richards, Practical Criticism
+Q: I. A. Richards की *Practical Criticism* में अर्थ के चार पक्ष कौन-से हैं?
+EXP: Sense वह है जो कहा गया है, feeling विषय के प्रति वक्ता का भाव है, tone श्रोता के प्रति उसका भाव है, और intention उसका उद्देश्य है। हर ग़लत विकल्प में "image" या "voice" जैसे एक-दो मिलते-जुलते शब्द डाल दिए गए हैं, इसलिए चारों को हूबहू याद कीजिए।
+
+N: 17
+T: Coleridge, Christabel
+Q: Coleridge की *Christabel* में Geraldine महल में प्रवेश करती है। इनमें से कौन-सा उसके बाद आने वाला अपशकुन नहीं है?
+a) बीमार mastiff कुतिया की ग़ुस्से भरी कराह
+b) उल्लू के बच्चे की चीख़ (the owlet's scritch)
+c) कराहती हवा
+d) "A tongue of light, a fit of flame"
+EXP: "Is it the wind that moaneth bleak?" वाला प्रश्न पहले, बाहर जंगल में आता है, जब Christabel अभी Geraldine से मिली भी नहीं है। फाटक के अंदर बूढ़ी कुतिया नींद में कराहती है, और Geraldine के गुज़रते ही बुझती लकड़ियाँ भभक उठती हैं। दोनों चेतावनियाँ हैं, जिन्हें Christabel समझ नहीं पाती।
+
+N: 18
+T: Back-formation
+Q: "resurrect" शब्द कैसे बना?
+a) यह एक abbreviation है
+b) यह एक नक़ली क्रिया (spurious verb) है
+c) यह एक back-formation है
+d) यह एक छिपा हुआ compound है
+EXP: पहले संज्ञा "resurrection" आई, और बाद में उसका अंत काटकर क्रिया बनाई गई, जैसे "editor" से "edit" बना। Back-formation में आम तौर पर शब्द का वर्ग बदल जाता है, जबकि clipping, जैसे "lab", शब्द को केवल छोटा करता है।
+
+N: 19
+T: उपन्यास के प्रकार
+Q: उपन्यासों का उनके प्रकार से मिलान कीजिए।
+[table]
+EXP: Goethe का *Werther* पत्रों में कहा गया है, इसलिए iii-4, जो केवल विकल्प b में है। *Annie John* Jamaica Kincaid की कहानी है, Antigua में बड़ी होती एक लड़की की। *Tom Jones* अपने नायक के साथ सड़क पर चलता है, और *Vathek* William Beckford की पूर्व (Orient) की पृष्ठभूमि वाली डरावनी कथा है।
+
+N: 20
+T: Hughes, The Thought-Fox
+Q: Ted Hughes की "The Thought-Fox" के बारे में कौन-से कथन सही हैं?
+I. यह विचार के बारे में है, जो लोमड़ी के रूप में है।
+II. यह लोमड़ी के बारे में है, जो विचार के रूप में है।
+III. यह कविता लिखने की प्रक्रिया के बारे में है।
+IV. यह उस विचार के बारे में है जो अँधेरे से निकली लोमड़ी की तरह कवि के दिमाग़ में घुसता है।
+a) I और II
+b) I और III
+c) I और IV
+d) I, III और IV
+EXP: कवि आधी रात को कोरे पन्ने के सामने बैठा है, लोमड़ी पास आती जाती है, और अंत में वह सिर में घुस जाती है और पन्ना छप जाता है। यानी असली विषय है एक कविता का जन्म लेना। कथन II बिंब को उलट देता है और कविता को एक जानवर के बारे में बना देता है, जो वह नहीं है।
+
+N: 21
+T: Aristotle, Poetics
+Q: "An imitation of an action that is complete, and whole, and of a certain magnitude." यह किसकी परिभाषा है?
+EXP: ये शब्द *Poetics* में tragedy की Aristotle की पूरी परिभाषा के ठीक बाद आते हैं, जहाँ वे समझाते हैं कि whole वह है जिसका आरंभ, मध्य और अंत हो। Epic भी गंभीर action का अनुकरण करता है, पर वे कहते हैं कि उसकी लंबाई की कोई तय सीमा नहीं है।
+
+N: 22
+T: Arnold, touchstone method
+Q: Matthew Arnold के "touchstones" क्या हैं?
+a) lyric कविता के अलंकृत अंश (purple passages)
+b) प्राचीन कवियों के अंश
+c) महान उस्तादों की पंक्तियाँ और अभिव्यक्तियाँ
+d) महाकाव्य जैसी शक्ति और ओज वाले अंश
+EXP: "The Study of Poetry" (1880) में Arnold कहते हैं कि हम "lines and expressions of the great masters" को मन में रखें और दूसरी कविता को उन्हीं से परखें। उनके उदाहरण Homer, Dante, Shakespeare और Milton से हैं, इसलिए विकल्प b बहुत संकरा है।
+
+N: 23
+T: Pidgin और creole
+Q: संपर्क की उस बहुत सरल की हुई भाषा को क्या कहते हैं जिसे ऐसे लोग बरतते हैं जिनकी कोई साझा भाषा नहीं, और जिसका कोई मातृभाषी (native speaker) नहीं होता?
+EXP: जब बच्चे pidgin को मातृभाषा की तरह सीखकर बड़े होते हैं तो वह creole बन जाती है, इसलिए "कोई मातृभाषी नहीं" ही यहाँ कुंजी है। Lingua franca समूहों के बीच की कोई भी साझा भाषा है और उसका सरल होना ज़रूरी नहीं: भारत में अंग्रेज़ी यही काम करती है।
+
+N: 24
+T: Prosodic features
+Q: किसी भाषा के prosodic features हमें क्या बता सकते हैं?
+a) वक्ता की मातृभाषा और उसकी सजातीय (cognate) भाषाएँ
+b) वक्ता की उम्र, भावनात्मक दशा, सामाजिक वर्ग, शिक्षा, मूल स्थान आदि
+c) वक्ता का आत्मविश्वास
+d) भाषा के संसाधनों पर वक्ता की पकड़
+EXP: Prosody में stress, pitch, rhythm, loudness और intonation आते हैं, जो ध्वनियों के ऊपर रहते हैं और व्यक्ति तथा उसकी मनोदशा के संकेत देते हैं। विकल्प c ऐसे केवल एक संकेत का नाम लेता है, इसलिए ज़्यादा व्यापक उत्तर बेहतर है।
+
+N: 25
+T: Byatt, Possession
+Q: एक ब्रिटिश लेखक की 1990 की किस bestseller का उपशीर्षक "A Romance" है, जिसमें पत्र, डायरियाँ और कविताएँ third-person narrative के साथ मिली हैं और कथा वर्तमान तथा Victorian युग दोनों में चलती है?
+EXP: A. S. Byatt ने Victorian कविताएँ ख़ुद लिखीं और उन्हें अपने गढ़े हुए कवियों Ash और LaMotte के नाम कर दिया। *Possession* को 1990 में Booker Prize मिला। विकल्प a भी Byatt का है, पर वह 1978 का है और 1950 के दशक में घटता है।
+
+N: 26
+T: Bible के अनुवाद, अंग्रेज़ी के मुहावरे
+Q: "peace makers", "help-meet", "the fat of the land", "a labour of love", "the eleventh hour" और "the shadow of death" जैसे पदों को किसने लोकप्रिय बनाया?
+a) Greek के ब्रिटिश विद्वानों ने, जैसे Roger Ascham
+b) पंद्रहवीं सदी के ब्रिटिश बड़े पादरियों (prelates) ने
+c) Puritan पुस्तिका-लेखकों (tractarians) ने
+d) Bible के सोलहवीं सदी के अनुवादकों ने
+EXP: ये सारे पद Bible से हैं। उदाहरण के लिए, "the eleventh hour" अंगूर के बाग़ के मज़दूरों वाली दृष्टांत-कथा से है। उस सदी के मुख्य अनुवादक William Tyndale और Miles Coverdale हैं, और 1611 के Authorised Version ने उनके बहुत से शब्द बनाए रखे।
+
+N: 27
+T: Rushdie, Commonwealth literature
+Q: किस लेखक ने घोषणा की कि "Commonwealth Literature" का अस्तित्व ही नहीं है?
+EXP: उनके निबंध का शीर्षक "'Commonwealth Literature' Does Not Exist" यही बात सीधे कहता है, और यह आपको *Imaginary Homelands* में मिलेगा। वे इस नाम को एक ghetto कहते हैं, जो ऐसे लेखकों को English literature से अलग रखता है। Ghosh इसलिए लुभाते हैं कि उन्होंने 2001 में *The Glass Palace* को Commonwealth Writers' Prize से वापस ले लिया था।
+
+N: 28
+T: इंग्लैंड का इतिहास, कालक्रम
+Q: कौन-सा कालक्रम सही है?
+a) Norman Conquest, Geoffrey Chaucer की मृत्यु, William Tyndale का New Testament, William Shakespeare का जन्म
+b) Chaucer की मृत्यु, Tyndale का New Testament, Shakespeare का जन्म, Norman Conquest
+c) Norman Conquest, Tyndale का New Testament, Chaucer की मृत्यु, Shakespeare का जन्म
+d) Tyndale का New Testament, Norman Conquest, Chaucer की मृत्यु, Shakespeare का जन्म
+EXP: तारीख़ें हैं 1066, 1400, 1526 और 1564। Conquest सबसे पहले आना चाहिए, इससे a और c बचते हैं। और Chaucer की मृत्यु उस Reformation से बहुत पहले हुई जिसने हमें Tyndale की Bible दी।
+
+N: 29
+T: Burke और Wollstonecraft, कालक्रम
+Q: कौन-सा कालक्रम सही है?
+a) Wollstonecraft की *A Vindication of the Rights of Woman*, *Lyrical Ballads*, Preface के साथ *Lyrical Ballads* का दूसरा संस्करण, Burke की *Reflections*
+b) Burke की *Reflections*, Wollstonecraft की *Vindication*, *Lyrical Ballads*, Preface के साथ दूसरा संस्करण
+c) Preface के साथ दूसरा संस्करण, *Lyrical Ballads*, Burke की *Reflections*, Wollstonecraft की *Vindication*
+d) *Lyrical Ballads*, Preface के साथ दूसरा संस्करण, Burke की *Reflections*, Wollstonecraft की *Vindication*
+EXP: तारीख़ें हैं 1790, 1792, 1798 और 1800। Burke ने French Revolution शुरू होने के ठीक बाद लिखा। Wollstonecraft ने उन्हें पहला जवाब 1790 में *A Vindication of the Rights of Men* से दिया, स्त्रियों वाली अपनी किताब से पहले। केवल विकल्प b Burke से शुरू होता है।
+
+N: 30
+T: Keats, Ode on a Grecian Urn
+Q: Keats की कविता में "Sylvan historian" कौन या क्या है?
+EXP: यह कलश (urn) अपनी "flowery tale" अपने ऊपर तराशे गए वन-दृश्यों से सुनाता है, इसलिए वह जंगलों का इतिहासकार है। "Bride of quietness" भी उसी कलश को पहली पंक्ति में Keats का दिया एक और नाम है। इसीलिए d एक जाल है, कोई अलग पात्र नहीं।
+
+N: 31
+T: Steele, The Tatler
+Q: कौन-सी पत्रिका 1709 में शुरू हुई, जिसके संस्थापक Isaac Bickerstaff के नाम से लिखते थे, और जिसका उद्देश्य जीवन के झूठे दिखावों को उजागर करना और सादगी की सलाह देना था?
+EXP: Richard Steele ने *The Tatler* अप्रैल 1709 में शुरू किया। Bickerstaff नाम उन्होंने ज्योतिषी Partridge के ख़िलाफ़ Swift के मज़ाक से लिया। *The Spectator* इसके बाद 1711 में आया, और Johnson का *Rambler* 1750 में ही।
+
+N: 32
+T: Bibliography, journal का लेख
+Q: Bibliography में किसी शोध-लेख का ब्योरा किस क्रम में आता है?
+a) पृष्ठ संख्या, निबंध का शीर्षक, journal का शीर्षक, volume और issue, वर्ष
+b) निबंध का शीर्षक, पृष्ठ संख्या, journal का शीर्षक, volume और issue, वर्ष
+c) journal का शीर्षक, निबंध का शीर्षक, पृष्ठ संख्या, volume और issue, वर्ष
+d) निबंध का शीर्षक, journal का शीर्षक, volume और issue, वर्ष, पृष्ठ संख्या
+EXP: प्रविष्टि छोटी चीज़ से उस चीज़ की ओर जाती है जिसमें वह छपी है, और फिर उसके भीतर की जगह की ओर: लेखक, "Essay", *Journal*, volume, issue, वर्ष, पृष्ठ। MLA में आज भी यही क्रम है। पृष्ठ संख्या हमेशा अंत में आती है, और केवल विकल्प d उसे वहाँ रखता है।
+
+N: 33
+T: Dystopian fiction
+Q: इनमें से कौन-सी रचना dystopia नहीं है?
+EXP: Waugh का उपन्यास (1945) दोनों विश्वयुद्धों के बीच के एक Catholic कुलीन परिवार को हसरत से याद करता है। बाक़ी तीनों भविष्य के ऐसे राज्य दिखाते हैं जो व्यक्ति को कुचल देते हैं। Zamyatin का *We*, जो लगभग 1920 में लिखा गया, Huxley और Orwell दोनों से पहले आया।
+
+N: 34
+T: Milton, Areopagitica
+Q: किस रचना में कहा गया है कि जो अच्छी किताब को नष्ट करता है वह विवेक (reason) की ही हत्या करता है, और अच्छी किताब को "the precious life-blood of a master spirit" कहा गया है?
+EXP: Milton ने *Areopagitica* 1644 में उस आदेश के ख़िलाफ़ लिखी जिसके अनुसार छपने से पहले किताबों का license लेना ज़रूरी था। इसीलिए वे किताबों की बात ऐसे करते हैं जैसे वे जीवित हों और मारी जा सकती हों। Sidney कविता को नैतिक हमले से बचाते हैं, किताबों को censor से नहीं।
+
+N: 35
+T: Woolf, Mr Bennett and Mrs Brown
+Q: Virginia Woolf के निबंध "Mr. Bennett and Mrs. Brown" में Mrs Brown कौन हैं?
+a) वह नाम जो Woolf train में संयोग से मिली एक स्त्री को देती हैं
+b) Mr Bennett के घर की एक नौकरानी
+c) Bennett की एक कहानी की पात्र
+d) Mr Bennett की पड़ोसी, जो ख़ुद भी लेखक हैं
+EXP: Woolf कल्पना करती हैं कि Wells, Galsworthy और Bennett डिब्बे के कोने में बैठी उस वृद्धा का वर्णन अपने-अपने ढंग से कैसे करते, और उसके बटन और मकान का किराया गिनते-गिनते ख़ुद उसी को चूक जाते। Mrs Brown मानव स्वभाव की प्रतीक हैं, जिसे उपन्यास को पकड़ना है। इसी निबंध में यह बात भी है कि मानव चरित्र "on or about December 1910" बदल गया।
+
+N: 36
+T: Forster, A Passage to India
+Q: E. M. Forster के *A Passage to India* में बार-बार आने वाले बिंबों (images) में से अलग कौन-सा है?
+a) Wasp (ततैया)
+b) Stone (पत्थर)
+c) Thunder (गरज)
+d) Echo (गूँज)
+EXP: Wasp, Mrs Moore और Professor Godbole को जोड़ती है। पत्थर और गुफाएँ तीनों भागों में लौटते हैं, और Marabar की गूँज Mrs Moore और Adela दोनों का पीछा करती है। अंत का तूफ़ान एक दृश्य है, बार-बार आने वाला बिंब नहीं। Thunder का असली वज़न एक दूसरी रचना में है, *The Waste Land* के अंतिम भाग में।
+
+N: 37
+T: Dryden, Absalom and Achitophel
+Q: "Now stop your noses, readers, all and some, / For here's a tun of midnight work to come, / Og from a treason-tavern rolling home." *Absalom and Achitophel* में Og कौन है?
+EXP: Dryden पहले ही *Mac Flecknoe* में मोटे Shadwell का मज़ाक उड़ा चुके थे, और Bible का विशालकाय राजा Og वही मज़ाक दोहराता है। ये पंक्तियाँ दूसरे भाग (1682) में हैं, जिसका ज़्यादातर हिस्सा Nahum Tate ने लिखा। उसी अंश में Elkanah Settle का नाम Doeg है, और Hervey तथा Addison Pope के निशाने पर थे।
+
+N: 38
+T: Lawrence, Why the Novel Matters
+Q: D. H. Lawrence "the one bright book of life" किसे कहते हैं?
+a) उपन्यास (the novel) को
+b) dramatic monologue को
+c) Bible को
+d) छोटी lyric को
+EXP: "Why the Novel Matters" में Lawrence कहते हैं कि केवल उपन्यास ही पूरे जीवित मनुष्य को दिखा सकता है, जबकि दार्शनिक, वैज्ञानिक और संत उसका एक-एक हिस्सा ही देखते हैं। वे Bible को भी एक महान उपन्यास कहते हैं, और इसी से विकल्प c सही लग सकता है।
+
+N: 39
+T: आधुनिक उपन्यास, कथा-स्थल
+Q: उपन्यासों का उनके कथा-स्थल (setting) से मिलान कीजिए।
+[table]
+EXP: Joyce और Dublin पक्का जोड़ा है, और ii-5 केवल विकल्प a में है। Forster का पहला उपन्यास अपने अंग्रेज़ पात्रों को Italy के Monteriano ले जाता है, Lawrence का उपन्यास Mexico में घटता है, और Conrad के दोनों उपन्यास Malay द्वीपों में और Russia तथा Geneva में जाते हैं।
+
+N: 40
+T: Chaucer, General Prologue
+Q: अभिकथन (A): Chaucer की Prioress इतनी दयालु और कोमल हैं कि चूहे को चूहेदानी में फँसा देखकर रो पड़ें।
+कारण (R): उनके सोने के brooch पर *Amor vincit omnia* लिखा है।
+a) दोनों सही हैं और (R), (A) की व्याख्या करता है
+b) दोनों सही हैं पर (R), (A) की व्याख्या नहीं करता
+c) (A) सही है पर (R) ग़लत है
+d) (A) ग़लत है पर (R) सही है
+EXP: दोनों बातें उनके चित्रण में हैं, पर brooch उनकी दया का कारण नहीं है। "Love conquers all" का अर्थ ईश्वरीय प्रेम भी हो सकता है और सांसारिक प्रेम भी, और Chaucer मुस्कुराना हम पर छोड़ देते हैं। वे यह भी बताते हैं कि उनके आँसू चूहों के लिए हैं और अपने छोटे कुत्तों को वे भुना मांस और महीन रोटी खिलाती हैं।
+
+N: 41
+T: Saussure, langue और parole
+Q: *Langue* और *parole* के बारे में कौन-से कथन सही हैं?
+1. Langue अमूर्त भाषा-व्यवस्था है, यानी किसी भाषा का व्याकरण।
+2. Parole वह भाषा है जो लोग langue के अनुसार सचमुच बोलते हैं।
+3. Langue वह भाषा है जो लोग parole के अनुसार सचमुच बोलते हैं।
+4. Parole अमूर्त भाषा-व्यवस्था है।
+a) 1 और 3
+b) 1 और 2
+c) 2 और 3
+d) 2 और 4
+EXP: *Parole* को बोलने से जोड़िए, यानी बोलने की एक-एक क्रिया से, और *langue* को उसके पीछे की साझा व्यवस्था से। कथन 3 और 4 में बस दोनों शब्द आपस में बदल दिए गए हैं। Chomsky के competence और performance का जोड़ा भी ऐसा ही है, पर उनका competence एक वक्ता के मन में होता है, समाज में नहीं।
+
+N: 42
+T: Monica Ali, Brick Lane
+Q: Monica Ali के *Brick Lane* में किस पात्र का "a face like a frog" है?
+EXP: Chanu वह उम्रदराज़ पति है जिसे Nazneen के लिए चुना गया है, और यह वाक्यांश उसकी तस्वीर देखकर बनी पहली छाप बताता है। Nazneen की बहन Hasina अपनी सुंदरता के लिए जानी जाती है, और Karim वह सुंदर नौजवान है जिससे Nazneen का संबंध होता है, इसलिए यह वाक्यांश इन दोनों पर नहीं बैठता।
+
+N: 43
+T: Shakespeare, Romeo and Juliet
+Q: "The grey-eyed morn smiles on the frowning night, / Chequering the eastern clouds with streaks of light." ये पंक्तियाँ किसका वर्णन करती हैं?
+a) डूबते सूरज का
+b) एक शराबी के घर लौटने का
+c) नए दिन की भोर का
+d) उगते सूरज का
+EXP: *Romeo and Juliet* में Friar Laurence यह तब कहते हैं जब वे भोर में जड़ी-बूटियाँ चुन रहे हैं। विषय सुबह है, रात अभी त्योरी चढ़ाए खड़ी है और सूरज अभी निकला नहीं है: कुछ पंक्तियों बाद वे कहते हैं "ere the sun advance his burning eye", और इससे d कट जाता है। शराबी केवल अगले बिंब का हिस्सा है, जिसमें अँधेरा लड़खड़ाता हुआ हटता है।
+
+N: 44
+T: Shakespeare, Hamlet
+Q: "What a piece of work is a man! How noble in reason, how infinite in faculty!" यहाँ Hamlet किस पर आश्चर्य कर रहा है?
+a) ख़ुद अपने पर
+b) अपने पिता पर
+c) मनुष्य पर
+d) स्त्री पर
+EXP: Act II में Rosencrantz और Guildenstern से कही गई यह बात पूरे Renaissance अंदाज़ में मानव जाति की प्रशंसा करती है और फिर "this quintessence of dust" पर गिर आती है। अपने पिता की प्रशंसा वह दूसरी जगहों पर करता है, जैसे "Hyperion to a satyr"। जब वह जोड़ता है "Man delights not me; no, nor woman neither", तो विषय साफ़ हो जाता है।
+
+N: 45
+T: Said, Orientalism
+Q: Edward Said के अनुसार इनमें से कौन-सी बातें Orientalism को परिभाषित करती हैं?
+I. वह काम जो एक Orientalist करता है
+II. सोचने की वह शैली जो Orient और Occident के भेद पर टिकी है
+III. Orient से निपटने का एक discourse
+IV. प्रकृति का एक तथ्य, न कि मनुष्यों की बनाई कोई चीज़
+a) II और III सही हैं, I और IV ग़लत हैं
+b) I और III सही हैं, II और IV ग़लत हैं
+c) I, II और III सही हैं, IV ग़लत है
+d) IV सही है, I, II और III ग़लत हैं
+EXP: *Orientalism* (1978) की भूमिका तीन जुड़े हुए अर्थ देती है: अध्ययन का क्षेत्र, सोचने की शैली, और Orient पर शासन करने की संस्था या discourse। Said साफ़ कहते हैं कि Orient प्रकृति का कोई जड़ तथ्य नहीं है, इसलिए IV उनके मत का ठीक उलटा है।
+
+N: 46
+T: थिएटरों का बंद होना
+Q: Cromwell और उनके Commonwealth के अधीन Puritans ने इंग्लैंड के थिएटर किस अवधि में बंद रखे?
+a) 1640 से 1660
+b) 1649 से 1660
+c) 1649 से 1659
+d) 1640 से 1659
+EXP: Commonwealth 1649 में Charles I को मृत्युदंड दिए जाने से शुरू हुआ और 1660 में Restoration के साथ ख़त्म हुआ, और उत्तर-कुंजी इन्हीं तारीख़ों को लेती है। जाँच: Parliament ने थिएटर सितंबर 1642 में बंद किए थे, Cromwell के शासन से पहले। इसलिए मानक स्रोत 1642 से 1660 बताते हैं, जो किसी विकल्प में नहीं है।
+
+N: 47
+T: Walker, The Color Purple
+Q: Alice Walker के *The Color Purple* का एक अंश कहता है कि Shug Avery ज़्यादातर मर्दों से "more manly" ढंग से पेश आती है। इससे उसके बारे में क्या पता चलता है?
+a) वह मर्दाना औरत है
+b) वह अपनी lesbian पहचान सामने रखने में खरी और ईमानदार है
+c) वह अपनी बात मनवाने (self-assertion) पर तुली है
+d) b और c दोनों
+EXP: आगे इसी अंश में Shug की प्रशंसा है कि वह खरी है, ईमानदार है और अपने मन की बात कहने को तैयार है। यानी "manly" का अर्थ बहादुर और आज़ाद है, मर्द जैसी नहीं, और a कट जाता है। उपन्यास में Celie के लिए उसका प्रेम b का समर्थन करता है। जाँच: स्रोत पृष्ठ c को भी सही मानता है, क्योंकि उद्धृत पंक्तियाँ केवल उसके self-assertion की बात करती हैं और b बाक़ी किताब पर निर्भर है।
+
+N: 48
+T: Content words और function words
+Q: Content words और function words के बारे में कौन-से कथन सही हैं?
+1. Content word, function word नहीं होता।
+2. Content word में function word से कम अर्थ होता है।
+3. Content word का कोई काम (function) नहीं होता।
+4. Content word में कोशीय (lexical) अर्थ होता है, जबकि function word मुख्य रूप से व्याकरण का काम करता है।
+a) 1 और 4
+b) 1 और 2
+c) 3 और 4
+d) 2 और 4
+EXP: Content words में noun, main verb, adjective और ज़्यादातर adverb आते हैं, और यह वर्ग नए शब्दों के लिए खुला है। Function words में article, preposition, pronoun, conjunction और auxiliary आते हैं, और यह बंद वर्ग है। कथन 3 हद से आगे चला जाता है, क्योंकि वाक्य में हर शब्द का कोई न कोई काम होता है।
+
+N: 49
+T: Webster, American English
+Q: अमेरिकी भाषा और साहित्य में 1828 मील का पत्थर क्यों है?
+a) Mark Twain का *The Adventures of Huckleberry Finn* प्रकाशित हुआ
+b) *The Southern Literary Messenger* का प्रसार बहुत बढ़ गया
+c) Washington Irving को देश का सबसे बड़ा लेखक माना गया
+d) Noah Webster ने *An American Dictionary of the English Language* प्रकाशित की
+EXP: Webster के शब्दकोश ने "color" और "center" जैसी अमेरिकी वर्तनी को मानक बनाया और बहुत से अमेरिकी शब्दों को जगह दी। *Huckleberry Finn* बहुत बाद में, 1884-85 में आया, और *Southern Literary Messenger*, जिसका संपादन Poe ने किया, 1834 में ही शुरू हुआ।
+
+N: 50
+T: Mary Shelley, Frankenstein
+Q: Mary Shelley ने *Frankenstein* को कौन-सा वैकल्पिक शीर्षक दिया था?
+EXP: 1818 का पूरा शीर्षक *Frankenstein; or, The Modern Prometheus* है, उस Titan के नाम पर जिसने मनुष्य को बनाया और देवताओं से आग चुराई। किताब Gothic प्रकार की है, इसलिए a और b संभव लगते हैं, पर "Gothic" उसके शीर्षक में नहीं है।
+
+N: 51
+T: Lamming, In the Castle of My Skin
+Q: George Lamming के *In the Castle of My Skin* (1953) के बारे में कौन-सा कथन सही नहीं है?
+a) एक स्तर पर यह बड़े होने (coming-of-age) की कहानी है।
+b) यह औपनिवेशिक काल के अंतिम दौर में जागरूक होते एक गाँव का शोकपूर्ण (elegiac) वृत्तांत है।
+c) इसके विषय *The Tempest* की parody हैं।
+d) यह Lamming का पहला उपन्यास था।
+EXP: यह किताब 1930 और 1940 के दशकों में लड़के G. और Barbados में उसके गाँव के साथ चलती है। Lamming *The Tempest* का उपयोग ज़रूर करते हैं, पर दूसरी जगहों पर: *The Pleasures of Exile* के निबंधों में और *Water with Berries* उपन्यास में। इसीलिए विकल्प c सही लग सकता है।
+
+N: 52
+T: Dickinson, dashes
+Q: Emily Dickinson की कविता को हम ग़लत पढ़ेंगे अगर हम उनके प्रसिद्ध dashes को यह मान लें कि वे
+a) बिल्कुल निश्चित और एक ही अर्थ वाले हैं
+b) अनेकार्थी और अनिश्चित हैं
+c) अर्थ में आगे और पीछे, दोनों ओर की गति का संकेत देते हैं
+d) संबंधों का संकेत देते हैं, पर दुविधा के साथ
+EXP: Dash दो पदों के बीच के संबंध को खुला छोड़ देता है, इसलिए उसे एक पक्का अर्थ देना कविता का एक हिस्सा खो देना है। विकल्प b, c और d अलग-अलग ढंग से यही कहते हैं कि dashes खुले हैं, और जो विकल्प बाक़ी से असहमत है वही उत्तर है।
+
+N: 53
+T: Salih, Season of Migration to the North
+Q: Tayeb Salih के *Season of Migration to the North* के पाठकों को किन रचनाओं से समानताएँ दिखेंगी?
+I. *Death in Venice*
+II. *Othello*
+III. "Bartleby the Scrivener"
+IV. *Heart of Darkness*
+a) I और II सही हैं।
+b) केवल IV सही है।
+c) II और III सही हैं।
+d) II और IV सही हैं।
+EXP: Mustafa Sa'eed Sudan से London जाता है, और यह Conrad की नदी के ऊपर की यात्रा को उलट देता है। वह Moor के बारे में यूरोपीय धारणाओं से खेलता है और उससे प्रेम करने वाली स्त्रियों को बर्बाद करता है। वह ख़ुद Othello का नाम तक लेता है। विकल्प b आधा सही है, इसलिए "केवल" मानने से पहले जाँचिए कि *Othello* बैठता है या नहीं।
+
+N: 54
+T: Anderson, Imagined Communities
+Q: Benedict Anderson की *Imagined Communities* के बारे में कौन-सा कथन सही नहीं है?
+a) यह El Dorado के मिथक का एक नीरस (prosaic) उत्तर है।
+b) इसका उपशीर्षक *Reflections on the Origin and Spread of Nationalism* है।
+c) Anderson का तर्क है कि राष्ट्र प्राकृतिक चीज़ें नहीं हैं, वे आख्यान (narrative) से बनते हैं।
+d) यह आधुनिक राष्ट्रवाद को पूँजीवाद और छपाई की तकनीक के मिलने का परिणाम मानती है, जिसमें छपाई ने "vernacular" भाषाओं को स्थिर रूप दिया।
+EXP: यह किताब (1983) बताती है कि अख़बार और उपन्यास कैसे अजनबियों को यह कल्पना करने देते हैं कि वे एक ही समुदाय के हैं। Anderson इसे print capitalism का असर कहते हैं। El Dorado South America के सोने के शहर की दंतकथा है और इस तर्क में उसका कोई हिस्सा नहीं है।
+
+N: 55
+T: George Eliot, Middlemarch
+Q: *Twelfth Night* में Feste के गीत की पंक्तियाँ किस उपन्यास में आती हैं?
+EXP: George Eliot पुराने कवियों के उद्धरण अपनी कहानी में बुनती हैं और *Middlemarch* (1871-72) के हर अध्याय के ऊपर पद्य या गद्य का एक motto रखती हैं। अगर वह जगह ख़ुद याद न हो तो यही आदत यहाँ सबसे अच्छा संकेत है। Feste के गीत हैं "O mistress mine", "Come away, death" और "When that I was and a little tiny boy"।
+
+N: 56
+T: Mock-heroic poem
+Q: Mock-heroic poem क्या है?
+a) यह कवियों और आलोचकों के वीरता के ढोंग का मज़ाक उड़ाती है।
+b) यह वीरता का मज़ाक उड़ाती है, जिस गुण को सारे epic बढ़ा-चढ़ाकर दिखाते हैं।
+c) यह दिखावे और बनावट की हँसी उड़ाने के लिए वीर शैली (heroic style) का उपयोग करती है।
+d) यह नायकों और नायक-पूजा की हँसी उड़ाने के लिए उपहास की शैली का उपयोग करती है।
+EXP: Epic की भव्य शैली एक छोटी बात पर लगाई जाती है, जैसे Pope चुराई गई बालों की एक लट को उसके युद्ध और उसके देवता दे देते हैं। हँसी उस छोटी बात पर है, epic पर नहीं, और विकल्प b और d की ग़लती यही है।
+
+N: 57
+T: Sterne, Tristram Shandy
+Q: Laurence Sterne के *Tristram Shandy* के बारे में कौन-सा कथन सही नहीं है?
+a) इसका कथानक सीधी रेखा में (linear) चलता है।
+b) यह जन्म के विषय से शुरू और उसी पर ख़त्म होता है।
+c) इसमें France की एक यात्रा है।
+d) इसमें एक marbled page है।
+EXP: Sterne का उपन्यास (1759-67) विषयांतरों (digressions) से चलता है, और नायक तीसरे खंड तक पैदा भी नहीं होता। वे अपने कथानक की टेढ़ी रेखा पन्ने पर खींचकर दिखाते हैं। France की यात्रा Volume VII में है, और Volume III का marbled page, Volume I के काले पन्ने की तरह, छपाई पर एक मज़ाक है।
+
+N: 58
+T: Aside
+Q: नाटक में aside किससे कहा जाता है?
+a) अभिनेता दर्शकों से कहता है, ऐसे शब्दों में जो मंच के दूसरे पात्रों को सुनने के लिए नहीं हैं
+b) मंच के दूसरे अभिनेताओं से, ऐसे शब्दों में जो दर्शकों को सुनने के लिए नहीं हैं
+c) नाटककार दर्शकों से कहता है
+d) protagonist, antagonist से कहता है
+EXP: Aside छोटा होता है और तब बोला जाता है जब दूसरे भी मंच पर हों, जैसे Hamlet बुदबुदाता है "A little more than kin, and less than kind"। Soliloquy लंबी होती है, और उसमें वक्ता अकेला होता है या ख़ुद को अकेला समझता है।
+
+N: 59
+T: उपन्यासों की अंतिम पंक्तियाँ
+Q: उपन्यासों का उनके अंतिम शब्दों से मिलान कीजिए।
+[table]
+EXP: *The Great Gatsby* की नावें सबसे प्रसिद्ध अंत हैं, और iii-4 केवल विकल्प d में है। Maggie और Tom Tulliver एक-दूसरे की बाँहों में डूब जाते हैं, Hardy की पंक्ति वह सार है जो Elizabeth-Jane ने सीखा, और Paul Morel अँधेरे से मुड़कर शहर की ओर चल देता है।
+
+N: 60
+T: Derrida, Of Grammatology
+Q: "There is nothing outside the text", यह कथन किसका है?
+EXP: यह *Of Grammatology* (1967) के "il n'y a pas de hors-texte" का अनुवाद है। इसका अर्थ है कि हम कभी ऐसे यथार्थ तक नहीं पहुँचते जो संदर्भ और चिह्नों (signs) से मुक्त हो। यह ऐसा नहीं कहता कि केवल किताबें ही होती हैं। Barthes "From Work to Text" और "The Death of the Author" की वजह से लुभाते हैं।
+
+N: 61
+T: Hardy, स्त्री पात्र
+Q: Hardy के उपन्यासों में प्रेमियों की छोड़ी हुई स्त्रियों में से अलग कौन है?
+EXP: Bathsheba के पीछे तीन पुरुष हैं और अंत में वह Gabriel Oak की पत्नी बनती है, इसलिए उत्तर-कुंजी उसे Fanny से, जिसे Troy छोड़ देता है, और Tess से, जिसे Angel छोड़ जाता है, अलग रखती है। जाँच: c, यानी Marty South, का दावा भी मज़बूत है, क्योंकि Giles Winterborne कभी उसका प्रेमी था ही नहीं और इसलिए उसे छोड़ नहीं सकता था, जबकि Troy सचमुच Bathsheba को छोड़कर चला जाता है।
+
+N: 62
+T: Johnson, essay की परिभाषा
+Q: "a loose sally of the mind; an irregular indigested piece" किस विधा का वर्णन है?
+EXP: यह 1755 की *Dictionary* में Samuel Johnson की परिभाषा है। यह French शब्द *essai*, यानी प्रयास, पर ठीक बैठती है, और यही नाम Montaigne ने चुना था। "A piece" से पता चलता है कि यह एक छोटी, अकेली रचना है, और यह बात diary या autobiography पर नहीं बैठती।
+
+N: 63
+T: New Criticism
+Q: कौन-सा आलोचक New Critic नहीं है?
+EXP: Lévi-Strauss French मानवविज्ञानी थे और structuralism के संस्थापकों में से एक, जो मिथक के अध्ययन के लिए जाने जाते हैं। Tate, Warren और Brooks, Vanderbilt में John Crowe Ransom के आसपास के समूह से निकले, और Brooks तथा Warren ने साथ मिलकर *Understanding Poetry* लिखी।
+
+N: 64
+T: Ghosh, स्त्री पात्र
+Q: इनमें से कौन-सी स्त्री Amitav Ghosh के उपन्यासों की नहीं है?
+EXP: Ila *The Shadow Lines* में रिश्ते की बहन (cousin) है, Sonali Das *The Calcutta Chromosome* में है, और Piyali Roy *The Hungry Tide* की वह वैज्ञानिक है जो नदी की dolphins का अध्ययन करती है। Urvashi भारतीय मिथक की स्वर्गीय नर्तकी (अप्सरा) है और Kalidasa के एक नाटक की नायिका।
+
+N: 65
+T: Subaltern Studies
+Q: Subaltern समूह के सदस्यों में से इनमें अलग कौन है?
+EXP: Guha ने *Subaltern Studies* श्रृंखला की स्थापना की और 1982 से उसका संपादन किया, और Chatterjee तथा Chakrabarty उसके साथ बने रहे। Sarkar ने शुरू के खंडों के लिए लिखा, पर फिर अलग हो गए और इस बात की आलोचना की कि समूह मज़दूरों और किसानों के इतिहास से हटकर संस्कृति की ओर मुड़ गया। इसी से वे अलग ठहरते हैं।

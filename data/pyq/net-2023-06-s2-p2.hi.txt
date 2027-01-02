@@ -1,0 +1,662 @@
+N: 1
+T: Henslowe और Rose theatre
+Q: Rose theatre के किस मालिक ने 1592 और 1595 में उसकी मरम्मत करवाई और उसे नया रूप देने व बड़ा करने पर भारी ख़र्च किया?
+EXP: Henslowe की हिसाब की किताब, जिसे उनकी *Diary* कहते हैं, इन ख़र्चों को दर्ज करती है और Elizabethan theatre के इतिहास का एक मुख्य स्रोत है। James Burbage ने the Theatre बनवाया था और Langley ने the Swan।
+
+N: 2
+T: Lyly का Gallathea
+Q: *Gallathea* लिखने वाले नाटककार का नाम बताइए।
+EXP: Lyly ने यह comedy बाल अभिनेताओं की एक मंडली के लिए लिखी थी। इसमें दो लड़कियाँ लड़कों का भेस धरती हैं। *Euphues* के लेखक भी वही हैं, और यहाँ दिए चारों लेखक University Wits में आते हैं।
+
+N: 3
+T: Gosson का रंगमंच पर हमला
+Q: किसने अपने pamphlet *Plays Confuted in Five Actions* (1582) में कहा कि London के playhouses का पेट भरने के लिए Latin, French, Italian और Spanish की अश्लील comedies को खंगाल डाला गया है?
+EXP: Gosson ख़ुद पहले नाटककार थे। बाद में वे रंगमंच के विरोधी हो गए, पहले *The School of Abuse* (1579) में और फिर इस pamphlet में। Farquhar का समय 1700 के आसपास का है, यानी बहुत बाद का।
+
+N: 4
+T: Sinfield की Out on Stage
+Q: *Out on Stage: Lesbian and Gay Theatre in the Twentieth Century* किसने लिखी?
+EXP: Alan Sinfield प्रमुख cultural materialist आलोचक हैं। उन्होंने इसे 1999 में प्रकाशित किया। John Russell Taylor *Anger and After* के लिए जाने जाते हैं, जो 1950 के दशक के नए British drama पर है।
+
+N: 5
+T: Sartre का The Flies
+Q: Electra के myth का रूपांतर *The Flies* किसने लिखा?
+EXP: *Les Mouches* (1943) में Orestes एक existential नायक बन जाता है, जो अपनी स्वतंत्रता और अपने कर्म को स्वीकार करता है। T. S. Eliot ने भी Oresteia की कथा को नए रूप में लिखा, पर *The Family Reunion* में।
+
+N: 6
+T: Indian English drama पर Naik और Narayan
+Q: M. K. Naik और Shyamala Narayan ने *Indian English Literature: 1980-2000: A Critical Survey* में Indian English drama के बारे में क्या दावा किया है?
+a) यह एक गतिशील विधा है
+b) यह Indian English literature का बीमार सदस्य (sick man) है
+c) इसकी जड़ें भारतीय लोक परंपरा में गहरी हैं
+d) यह मूल रूप से एक diasporic परिघटना है
+EXP: आलोचकों ने drama को अक्सर अंग्रेज़ी में भारतीय लेखन की सबसे कमज़ोर शाखा कहा है, क्योंकि उसके पास नियमित theatre, मंडलियाँ और दर्शक नहीं थे। विकल्प c की लोक परंपरा वाली बात Karnad और Tanvir जैसे नाटककारों पर ज़्यादा ठीक बैठती है।
+
+N: 7
+T: Bond का Lear
+Q: Shakespeare के *King Lear* का रूपांतर *Lear* किसने लिखा?
+EXP: Bond का हिंसक और राजनीतिक नाटक *Lear* 1971 में Royal Court में खेला गया। इसमें Lear अपने राज्य की रक्षा के लिए एक दीवार बनवाता है, और वही दीवार सत्ता का प्रतीक बन जाती है।
+
+N: 8
+T: Karnad और Yakshagana
+Q: इनमें से किसके नाटकों में Yakshagana की लोक परंपरा का प्रभाव दिखता है?
+EXP: Yakshagana कर्नाटक का एक नृत्य-नाट्य है। Karnad ने *Hayavadana* में इसके मुखौटे, आधा परदा (half-curtain) और Bhagavata का प्रयोग किया। Dutt ने बंगाल की jatra से प्रेरणा ली, और Sircar ने Third Theatre की रचना की।
+
+N: 9
+T: Kamala Das की A Widow's Lament
+Q: Kamala Das की किस कविता में एक स्त्री कहती है कि उसका पति और बेटे जीवन की धुरी बनाते हैं ("forming the axis"), जबकि पत्नी और माँ के रूप में वह ख़ुद एक मक्खी जितनी तुच्छ है?
+EXP: यह कविता पति और बेटों के इर्द-गिर्द जिए गए जीवन को पीछे मुड़कर देखती है, जिसने स्त्री को बाहर ही छोड़ दिया। "The Old Playhouse" भी ऐसी पत्नी के बारे में है जो ख़ुद को खो देती है, पर वह सीधे पति को संबोधित है।
+
+N: 10
+T: Lovelace की Lucasta
+Q: कवि की मृत्यु के बाद प्रकाशित *Lucasta: Posthume Poems* किसकी रचना है?
+EXP: यह दूसरा संग्रह Lovelace के भाई ने लगभग 1660 में निकाला। पहले *Lucasta* (1649) में प्रसिद्ध कविता "To Lucasta, Going to the Wars" है।
+
+N: 11
+T: D. H. Lawrence पर Larkin
+Q: कौन-सा प्रसिद्ध English कवि कम उम्र से ही D. H. Lawrence का प्रशंसक था, और जिसने *Sons and Lovers* पढ़कर एक मित्र को लिखा कि अब वह मरने को तैयार है?
+EXP: युवा Larkin के पत्र Lawrence की तारीफ़ से भरे हैं। Larkin को अक्सर केवल Hardy और Yeats से बना कवि माना जाता है, और यह बात उस धारणा को सुधारती है।
+
+N: 12
+T: Spenser की The Shepheardes Calender
+Q: Spenser की *The Shepherd's Calender* (1579) किसे समर्पित की गई थी?
+EXP: Spenser ने इसे Philip Sidney को समर्पित किया, जिन्होंने अपनी *Apology for Poetry* में इसकी मिली-जुली प्रशंसा की। Wyatt और Surrey की मृत्यु 1579 से बहुत पहले हो चुकी थी।
+
+N: 13
+T: Pope की An Essay on Criticism
+Q: ये पंक्तियाँ किस कविता से ली गई हैं?
+"Some are bewildered in the maze of schools,
+And some made coxcombs Nature meant but fools."
+EXP: ये पंक्तियाँ Pope की 1711 की कविता के शुरू में आती हैं, जहाँ वे दिखाते हैं कि झूठा ज्ञान निर्णय-शक्ति को कैसे बिगाड़ता है। विकल्प d Dryden की रचना है और गद्य में है।
+
+N: 14
+T: Baillie की Address to a Steamvessel
+Q: "Address to a Steamvessel" कविता किसने लिखी?
+EXP: Scottish कवयित्री और नाटककार Joanna Baillie ने Romantic युग की यह कविता भाप के नए जहाज़ों पर लिखी। वे अपने *Plays on the Passions* के लिए ज़्यादा जानी जाती हैं।
+
+N: 15
+T: Lawrence की Snake
+Q: ये पंक्तियाँ D. H. Lawrence की किस कविता से ली गई हैं?
+"And so, I missed my chance with one of the lords
+Of life."
+EXP: वक्ता अपनी पानी की नाँद पर पानी पीने आए साँप पर लकड़ी का कुंदा फेंकता है, और फिर इसे अपनी "pettiness" (ओछापन) मानकर पछताता है। चारों कविताएँ *Birds, Beasts and Flowers* (1923) में हैं।
+
+N: 16
+T: Jarry का Ubu Roi
+Q: किस नाटक को *Macbeth* की parody माना जा सकता है, जिसमें *Hamlet* और *King Lear* के भी कुछ अंश हैं?
+EXP: *Ubu Roi* (1896) में लालची Père Ubu अपनी पत्नी के उकसाने पर Poland के राजा की हत्या करता है और ताज छीन लेता है। इस नाटक को अक्सर Theatre of the Absurd का पूर्वगामी कहा जाता है।
+
+N: 17
+T: Dryden की Absalom and Achitophel
+Q: Dryden की *Absalom and Achitophel* में Achitophel किसका प्रतिनिधित्व करता है?
+EXP: Shaftesbury ने Catholic Duke of York को राजगद्दी से दूर रखने की Whig कोशिश का नेतृत्व किया। Monmouth Absalom हैं, और Buckingham Zimri के रूप में आते हैं।
+
+N: 18
+T: Bainbridge का पहला उपन्यास
+Q: इनमें से Beryl Bainbridge का पहला उपन्यास कौन-सा है?
+EXP: *A Weekend with Claude* 1967 में आया। *Harriet Said...* यहाँ जाल है: वह लिखा तो पहले गया था, पर प्रकाशित 1972 में ही हुआ।
+
+N: 19
+T: Dickens का Nicholas Nickleby
+Q: Charles Dickens के किस उपन्यास में उन्नीस साल का एक जोशीला लड़का पिता की मृत्यु के बाद अपनी माँ और बहन Kate के साथ कंगाल रह जाता है?
+EXP: Nicholas क्रूर Wackford Squeers के अधीन Dotheboys Hall में पढ़ाने जाता है, जबकि Kate चाचा Ralph की दया पर छोड़ दी जाती है। बहन का नाम Kate ही यहाँ संकेत है।
+
+N: 20
+T: Lawrence का Lady Chatterley's Lover
+Q: D. H. Lawrence के किस उपन्यास को छापने पर Penguin Books पर अश्लीलता का मुक़दमा चला, और बाद में उसे बरी कर दिया गया?
+EXP: 1960 का यह मुक़दमा नए Obscene Publications Act की परीक्षा था, और Richard Hoggart जैसे आलोचकों ने किताब के पक्ष में गवाही दी। Lawrence के ख़िलाफ़ 1915 का मामला *The Rainbow* को लेकर था।
+
+N: 21
+T: Saki का Reginald in Russia
+Q: *Reginald in Russia* संग्रह किसने लिखा?
+EXP: Saki ने इसे Reginald के अपने पहले sketches के बाद 1910 में प्रकाशित किया। शहर का यह हाज़िरजवाब, फ़ैशनेबल युवक Wilde की याद दिलाता है, इसलिए विकल्प c लुभाता है।
+
+N: 22
+T: Melville का Typee
+Q: *Typee: A Peep at Polynesian Life* किसने लिखा?
+EXP: *Typee* (1846) Melville की पहली किताब थी। यह Marquesas Islands में उनके प्रवास पर आधारित है, जहाँ वे whaling ship छोड़कर भाग जाने के बाद रहे थे। उनके जीवनकाल में यह *Moby-Dick* से ज़्यादा लोकप्रिय थी।
+
+N: 23
+T: Bacon का Novum Organum
+Q: *Novum Organum* किसने लिखा?
+EXP: 1620 की इस Latin कृति में Bacon induction (आगमन) को "new instrument" यानी नए साधन के रूप में रखते हैं, जो Aristotle के तर्कशास्त्र, पुराने *Organon*, की जगह ले। इसमें मन के चार idols का भी वर्णन है।
+
+N: 24
+T: Evelyn की Diary
+Q: इनमें से कौन diarist (डायरी लेखक) के रूप में प्रसिद्ध था?
+EXP: Evelyn की diary सत्रहवीं सदी के अधिकांश भाग को समेटती है, यानी उनके मित्र Samuel Pepys की diary से कहीं लंबी अवधि को। यह पहली बार 1818 में प्रकाशित हुई।
+
+N: 25
+T: Burke: Sublime और Beautiful
+Q: Edmund Burke की *Enquiry into the Origin of Our Ideas of the Sublime and Beautiful* किस वर्ष प्रकाशित हुई?
+EXP: 1757 की यह *Enquiry* sublime को भय से, और beautiful को प्रेम व छोटेपन से जोड़ती है। इसने Gothic और Romantic रुचि के लिए, और Kant के लिए भी, ज़मीन तैयार की।
+
+N: 26
+T: Carlyle की रचनाएँ
+Q: इनमें से कौन-सी रचना Thomas Carlyle की नहीं है?
+EXP: *The Stones of Venice* (1851-53) John Ruskin की है और इसमें "The Nature of Gothic" अध्याय है। बाक़ी तीनों Carlyle की हैं।
+
+N: 27
+T: Darwin की The Voyage of the Beagle
+Q: *The Voyage of the Beagle* के लेखक कौन थे?
+EXP: 1831-36 की इस समुद्री यात्रा का Darwin का journal पहली बार 1839 में छपा, *On the Origin of Species* से बीस साल पहले। यह विज्ञान के साथ-साथ यात्रा-लेखन की भी एक classic है।
+
+N: 28
+T: Johnson का Literary Club
+Q: इनमें से कौन Johnson के Literary Club के मूल सदस्यों में नहीं था?
+EXP: Johnson और Joshua Reynolds ने यह Club 1764 में बनाया। Dryden की मृत्यु 1700 में हो चुकी थी, इसलिए केवल तारीख़ों से ही उत्तर मिल जाता है।
+
+N: 29
+T: Macaulay का 1835 का Minute
+Q: भारतीय शिक्षा पर Macaulay का 1835 का Minute क्या तैयार करना चाहता था?
+a) ऐसे लोगों का वर्ग जो ख़ून से Eurasian पर रुचि में European हों
+b) ऐसे लोगों का वर्ग जो ख़ून से Indian पर रुचि में English हों
+c) ऐसे लोगों का वर्ग जो ख़ून से Indian पर पहचान में multinational हों
+d) ऐसे लोगों का वर्ग जो ख़ून से European पर रुचि में Oriental हों
+EXP: Macaulay दुभाषियों का एक वर्ग चाहते थे, जो "Indian in blood and colour, but English in taste, in opinions, in morals, and in intellect" हो, यानी ख़ून और रंग से Indian, पर रुचि, विचार, नैतिकता और बुद्धि से English। बाद में Homi Bhabha ने mimicry पर अपने निबंध में इस वाक्यांश का प्रयोग किया।
+
+N: 30
+T: Oaten की A Sketch of Anglo-Indian Literature
+Q: *A Sketch of Anglo-Indian Literature* किसने लिखी?
+EXP: Edward Farley Oaten की यह किताब (1908) इस क्षेत्र के पहले सर्वेक्षणों में से है, और इसमें ज़्यादातर भारत में रहने वाले British लेखक हैं। Iyengar की *Indian Writing in English* और Naik का इतिहास बहुत बाद में आए।
+
+N: 31
+T: Raymond Williams और British Cultural Studies
+Q: Richard Hoggart और Stuart Hall के साथ British Cultural Studies के संस्थापकों में और कौन था?
+EXP: Williams की *Culture and Society* (1958) और Hoggart की *The Uses of Literacy* (1957) इसके बुनियादी ग्रंथ हैं। चौथा नाम आम तौर पर E. P. Thompson का लिया जाता है।
+
+N: 32
+T: Barthes और myth
+Q: यह विचार किसने रखा कि bourgeois समाज में myth राजनीति से ख़ाली की गई वाणी (depoliticised speech) है?
+EXP: *Mythologies* (1957) के अंतिम निबंध "Myth Today" में Barthes कहते हैं कि myth इतिहास को प्रकृति में बदल देता है और इस तरह अपनी राजनीति छिपा लेता है। Althusser का नाम लुभाता है, क्योंकि ideology पर उनका काम इससे मिलती-जुलती बात कहता है।
+
+N: 33
+T: Raymond Williams की किताबें
+Q: इनमें से कौन-सी किताब Raymond Williams की नहीं है?
+EXP: *Culture and Imperialism* (1993) Edward Said की है, और यह Williams के कुछ विचारों को आगे ले जाती है। शीर्षकों में एक जैसा शब्द "Culture" ही यहाँ जाल है।
+
+N: 34
+T: Stuart Hall: cultural studies का बनना
+Q: British cultural studies के बनने के बारे में किस प्रभावशाली cultural theorist ने कहा कि असली महत्व "the significant breaks" का है, यानी उन मोड़ों का जहाँ सोच की पुरानी धाराएँ टूटती हैं?
+EXP: यह बात Stuart Hall के निबंध "Cultural Studies: Two Paradigms" (1980) की शुरुआत में आती है। ये दो paradigms हैं culturalism (Hoggart, Williams, Thompson) और structuralism।
+
+N: 35
+T: Plato के dialogues
+Q: इनमें से किसे Plato का प्रमुख dialogue नहीं माना जाता?
+EXP: *Metaphysics* Aristotle का ग्रंथ है। बाक़ी तीनों Plato के dialogues हैं, क्रम से क़ानून, आत्मा और प्रेम पर।
+
+N: 36
+T: Aristotle की Poetics Latin में
+Q: इनमें से किसने Aristotle की *Poetics* का Latin में अनुवाद किया?
+EXP: Valla का Latin अनुवाद 1498 में छपा और उसने *Poetics* को Renaissance की बहस में वापस लाने में मदद की। Tredennick और Fyfe प्राचीन classical रचनाओं के आधुनिक English अनुवादक हैं।
+
+N: 37
+T: Coleridge: कविता और गद्य
+Q: किसने कहा कि कविता उन्हीं तत्वों से बनती है जिनसे गद्य, और अंतर इसमें है कि उन्हें किस तरह और किस उद्देश्य से जोड़ा गया है?
+EXP: यह *Biographia Literaria* (1817) के अध्याय 14 में Coleridge का कथन है। आगे वे कविता की परिभाषा उसके तात्कालिक उद्देश्य से करते हैं, जो आनंद है, सत्य नहीं।
+
+N: 38
+T: MLA style में किताब की entry
+Q: *MLA Handbook* के Eighth Edition के अनुसार किताब को cite करने का मानक format क्या है?
+a) Surname, First name. Title (italics में). Place of publication: Publisher, Year.
+b) Surname, Initials. (Year). Title. Place: Publisher.
+c) Surname, First name. Title (italics में). Publisher, Year.
+d) Surname, First name. Title (italics में). Place: Publisher, Year. Print.
+EXP: आठवें संस्करण (2016) ने प्रकाशन का शहर और "Print" जैसा medium का label हटा दिया। विकल्प d सातवें संस्करण की पुरानी शैली है, और विकल्प b APA जैसा दिखता है।
+
+N: 39
+T: Conceptual और empirical research
+Q: कौन-सा विकल्प conceptual और empirical research का अंतर बताता है?
+a) Conceptual research अमूर्त विचारों या सिद्धांत से जुड़ी है, जबकि empirical research केवल अनुभव और प्रेक्षण पर निर्भर है
+b) Conceptual research मात्रा मापने पर आधारित है, जबकि empirical research का संबंध गुणात्मक घटनाओं से है
+c) Conceptual research में सर्वेक्षण और तथ्य जुटाना आता है, जबकि empirical research पहले से मौजूद जानकारी का आलोचनात्मक मूल्यांकन करती है
+d) Conceptual research तात्कालिक समस्याओं के हल खोजती है, जबकि empirical research सामान्यीकरण और सिद्धांत बनाने पर ध्यान देती है
+EXP: दार्शनिक और सिद्धांतकार conceptual ढंग से काम करते हैं, जबकि empirical काम को ऐसे आँकड़े चाहिए जिन्हें दूसरे जाँच सकें। विकल्प b quantitative और qualitative research का वर्णन है, और विकल्प d applied और fundamental research को उलट देता है।
+
+N: 40
+T: Chomsky और Universal Grammar
+Q: "nature-nurture" बहस में किस भाषाविद् ने कहा कि भाषा के रूप के बारे में अमूर्त ज्ञान का एक जन्मजात केंद्र सभी मानव भाषाओं का ढाँचा तय करता है, जिसे अब Universal Grammar कहते हैं?
+EXP: Chomsky का तर्क है कि बच्चे बहुत कम सामग्री से इतनी जल्दी भाषा सीख लेते हैं कि केवल अनुभव से इसे समझाया नहीं जा सकता। इसे poverty of the stimulus का तर्क कहते हैं।
+
+N: 41
+T: Chekhov और Hamlet
+Q: Anton Chekhov के कौन-से दो नाटक Shakespeare के *Hamlet* का रचनात्मक उपयोग करते हैं?
+[list]
+EXP: *The Seagull* पक्का है: Arkadina और Treplev closet scene की पंक्तियाँ बोलते हैं, और Treplev का असफल नाटक play within the play की तरह काम करता है। जाँच: *The Cherry Orchard*, जहाँ Lopakhin Ophelia से कहे Hamlet के शब्दों को ग़लत दोहराता है, *Three Sisters* से बेहतर दूसरा विकल्प है, और तब उत्तर b होगा।
+
+N: 42
+T: Arthur Miller के नाटक
+Q: इनमें से कौन-सी दो रचनाएँ Arthur Miller की हैं?
+[list]
+EXP: *They Too Arise* उनके विद्यार्थी दिनों का नाटक है और *Some Kind of Love Story* 1980 के दशक का एक one-act play। बाक़ी Tom Stoppard, Edward Albee और Thomas Pynchon की रचनाएँ हैं।
+
+N: 43
+T: Aeschylus की Oresteia
+Q: इनमें से कौन Aeschylus की *Oresteia* trilogy के भाग हैं?
+[list]
+EXP: तीसरा भाग *The Eumenides* है। *Antigone*, *Oedipus at Colonus* और एक *Electra* Sophocles की रचनाएँ हैं।
+
+N: 44
+T: Play within the play
+Q: इनमें से किन नाटकों में मुख्य नाटक के भीतर एक नाटक की rehearsal दिखाई गई है?
+[list]
+EXP: Pirandello के नाटक में छह characters rehearsal कर रही एक मंडली के बीच आ धमकते हैं। Tendulkar के नाटक में एक शौक़िया मंडली एक नक़ली मुक़दमे की rehearsal करती है, जो Miss Benare पर असली हमले में बदल जाती है।
+
+N: 45
+T: Brecht के नाटक
+Q: इनमें से कौन-से नाटक Bertolt Brecht के हैं?
+[list]
+a) A, B and C
+b) B, C and D
+c) A, B and E
+d) B, C and D (प्रश्नपत्र में यह विकल्प दो बार छपा है)
+EXP: *Man Equals Man* 1920 के दशक का है, और *Life of Galileo* तथा *The Caucasian Chalk Circle* निर्वासन के वर्षों के। Copernicus और Archimedes यहाँ केवल इसलिए हैं कि वे भी Galileo की तरह वैज्ञानिक थे।
+
+N: 46
+T: Middle English गद्य
+Q: इनमें से किसने चौदहवीं सदी में secular (ग़ैर-धार्मिक) गद्य लिखा?
+[list]
+EXP: Trevisa ने Higden के इतिहास *Polychronicon* का अनुवाद किया, और *Mandeville's Travels* एक यात्रा-पुस्तक है। Julian, Hilton और Bernard ने धार्मिक और रहस्यवादी रचनाएँ लिखीं, और Bernard तो बारहवीं सदी के हैं।
+
+N: 47
+T: Whitman की Out of the Cradle
+Q: 1881 के संस्करण के "Sea-Drift" खंड में अंतिम रूप पाने से पहले Walt Whitman की "Out of the Cradle Endlessly Rocking" के कौन-से दो शीर्षक रहे थे?
+[list]
+EXP: यह कविता 1859 में "A Child's Reminiscence" नाम से और 1860 की *Leaves of Grass* में "A Word Out of the Sea" नाम से छपी। बाक़ी तीनों Whitman की अलग कविताएँ हैं।
+
+N: 48
+T: Robert Lowell की कविताएँ
+Q: इनमें से कौन-सी कविताएँ Robert Lowell ने लिखीं?
+A. "Anecdote of the Jar"
+B. "Skunk Hour"
+C. "Howl"
+D. "Night Sweat"
+E. "The Gift Outright" ("A Gift Outright" छपा है)
+EXP: "Skunk Hour" *Life Studies* (1959) की अंतिम कविता है, वही किताब जिसने confessional poetry को प्रसिद्ध किया। बाक़ी Wallace Stevens, Allen Ginsberg और Robert Frost की हैं।
+
+N: 49
+T: Rich की कविताएँ
+Q: इनमें से कौन-सी कविताएँ Adrienne Rich की नहीं हैं?
+A. "Diving into the Wreck" ("Driving into the Wreck" छपा है)
+B. "Transcendental Etude"
+C. "Snapshots of a Daughter-in-Law"
+D. "The Applicant"
+E. "Ripples on the Surface"
+EXP: "The Applicant" Sylvia Plath की है, *Ariel* से, और "Ripples on the Surface" Gary Snyder की। पहली तीन कविताएँ feminist कवयित्री के रूप में Rich के विकास के पड़ाव हैं।
+
+N: 50
+T: Larkin के कविता-संग्रह
+Q: इनमें से कौन-से कविता-संग्रह Philip Larkin के नहीं हैं?
+[list]
+EXP: *Death of a Naturalist* (1966) Seamus Heaney का पहला प्रमुख संग्रह है और *Responsibilities* (1914) W. B. Yeats का। Larkin की चौथी मुख्य किताब *High Windows* है।
+
+N: 51
+T: Collins के उपन्यास
+Q: इनमें से कौन-से उपन्यास Wilkie Collins ने लिखे?
+[list]
+EXP: *Basil* (1852) और *The Woman in White* (1860) उनके हैं, और दूसरे ने sensation novel को लोकप्रिय बनाया। *A Tale of a Tub* धर्म और विद्वत्ता पर Swift का satire है।
+
+N: 52
+T: Dickens की पत्रिकाएँ
+Q: Charles Dickens इनमें से किन पत्रिकाओं के संस्थापक संपादक थे?
+[list]
+EXP: Dickens ने 1850 में *Household Words* शुरू की और 1859 में उसकी जगह *All the Year Round* निकाली। बाक़ी तीन Gaskell, Thackeray और Trollope के उपन्यास हैं, हालाँकि *North and South* पहले *Household Words* में ही धारावाहिक छपा था।
+
+N: 53
+T: उपन्यासकार और रचनाएँ
+Q: कौन-से उपन्यासकार अपनी रचनाओं के साथ सही मिलाए गए हैं?
+[list]
+EXP: *Henry Esmond* Thackeray का ऐतिहासिक उपन्यास है और *Northanger Abbey* Gothic fiction पर Jane Austen की parody है। B और D को हटा दें तो एक ही विकल्प बचता है।
+
+N: 54
+T: लेखक और देश
+Q: लेखक और देश के इनमें से कौन-से जोड़े सही हैं?
+[list]
+EXP: "The Lottery" की लेखिका Shirley Jackson American थीं। Henry James का जन्म USA में हुआ और बाद में वे British नागरिक बने। Ali Cobby Eckermann एक Aboriginal Australian कवयित्री हैं।
+
+N: 55
+T: Swift का जीवन
+Q: Jonathan Swift के बारे में इनमें से कौन-से कथन सही हैं?
+A. उनका जन्म Dublin में हुआ और उन्होंने Kilkenny Grammar School और Trinity College, Dublin में पढ़ाई की।
+B. उन्होंने Samuel Johnson के साथ मिलकर एक किताब लिखी।
+C. वे 1695 में Church of Ireland में पादरी बने (ordained)।
+D. वे Kit-Cat Club के सदस्य थे।
+E. उन्होंने sensational उपन्यास Lady Audley's Secret लिखा।
+EXP: बाद में Swift, Dublin के St Patrick's के Dean बने। Kit-Cat एक Whig club था, जबकि Swift Scriblerus मंडली के थे, और *Lady Audley's Secret* Mary Elizabeth Braddon का उपन्यास है।
+
+N: 56
+T: 1791 की किताबें
+Q: इनमें से कौन-सी किताबें 1791 में प्रकाशित हुईं?
+[list]
+EXP: Paine की *Rights of Man* का पहला भाग Burke की 1790 की *Reflections* का जवाब था। बाक़ी किताबें 1776 (Smith), 1755 (Johnson की *Dictionary*) और 1770 (Burke की *Thoughts*) की हैं।
+
+N: 57
+T: Addison की पत्रिकाएँ
+Q: Joseph Addison इनमें से किन पत्रिकाओं से जुड़े थे?
+[list]
+EXP: Steele ने 1709 में Addison की मदद से *The Tatler* शुरू की, और 1711 से दोनों ने *The Spectator* चलाई। *The Rambler* Johnson की है, 1750-52 की।
+
+N: 58
+T: Peacock की रचनाएँ
+Q: इनमें से कौन-सी रचनाएँ Thomas Love Peacock की हैं?
+[list]
+EXP: *Nightmare Abbey* (1818) Shelley, Coleridge और Byron पर हल्का-फुल्का मज़ाक करती है। बाक़ी रचनाएँ Landor, Hazlitt और Lamb की हैं।
+
+N: 59
+T: Direct Method
+Q: कक्षा में अंग्रेज़ी पढ़ाने की Direct Method के बारे में इनमें से कौन-सी बातें सही हैं?
+A. मातृभाषा का कोई दख़ल नहीं होता।
+B. सीखने वाला सीधे अंग्रेज़ी भाषा से जुड़ता है, और उसी में सोचता और बोलता है।
+C. पढ़ाना और सीखना अंग्रेज़ी में ही होता है।
+D. यह भीड़ भरी कक्षाओं में उपयोगी है।
+E. यह "Doing by Learning" के सिद्धांत पर आधारित है।
+EXP: Direct Method अनुवाद पर रोक लगाती है और बोलचाल, वस्तुओं और क्रियाओं के ज़रिए पढ़ाती है। इसके लिए छोटी कक्षाएँ और धाराप्रवाह बोलने वाले शिक्षक चाहिए, इसलिए D ग़लत है। E में प्रचलित नारा "learning by doing" उलट दिया गया है।
+
+N: 60
+T: Barthes का From Work to Text
+Q: Roland Barthes "From Work to Text" में इनमें से कौन-सी बातें कहते हैं?
+A. work एक methodological field है।
+B. text को एक गणनीय वस्तु (computable object) समझना चाहिए।
+C. Text बहुल (plural) होता है।
+D. work कभी filiation (वंश-परंपरा) की प्रक्रिया में नहीं फँसता।
+E. work सामान्यतः उपभोग की वस्तु होता है।
+EXP: Barthes work और Text को आमने-सामने रखते हैं। work एक पूरी हो चुकी वस्तु है, जिसे हम हाथ में लेते और उपभोग करते हैं। Text अर्थों का खुला मैदान है, जिसके साथ हम खेलते हैं। A और D में work के बारे में वह कहा गया है जो वे Text के बारे में कहते हैं।
+
+N: 61
+T: Stuart Hall और Birmingham Centre
+Q: Stuart Hall के अनुसार, University of Birmingham में जिस तरह Cultural Studies की जाती थी, उसके बारे में इनमें से कौन-सी बातें सामान्यतः मानी जाती हैं?
+A. उसने high और low culture के बीच की दीवार को मज़बूत करने की कोशिश की।
+B. उसने context से ज़्यादा text के अध्ययन को महत्व दिया।
+C. उसमें मज़दूर वर्ग के जीवन के अध्ययन के लिए जगह बन सकती थी।
+D. उसने सामाजिक और राजनीतिक संदर्भों पर आधारित पाठ को बढ़ावा दिया।
+E. वह मूल रूप से ग़ैर-राजनीतिक थी।
+EXP: Birmingham Centre ने युवाओं, वर्ग, race और मीडिया को ऐसी जगहों के रूप में पढ़ा जहाँ सत्ता को लेकर संघर्ष होता है। A, B और E उन्हीं बातों का वर्णन हैं जिनका वह विरोध करने निकला था।
+
+N: 62
+T: Raymond Williams: culture के अर्थ
+Q: *Re-Imagining Cultural Studies* में Andrew Milner को Raymond Williams के शुरुआती लेखन में "culture" के चार मुख्य अर्थ मिलते हैं। उनमें से कौन-से तीन *Keywords* में भी चलते रहते हैं?
+A. मन की व्यक्तिगत आदत
+B. पूरे समाज के बौद्धिक विकास की स्थिति
+C. समग्र रूप में कलाएँ
+D. किसी समूह या जनसमुदाय की जीवन-शैली
+E. अभिजात्यवाद (elitism)
+EXP: *Keywords* में तीन व्यापक अर्थ बने रहते हैं: विकास की सामान्य प्रक्रिया, जीवन जीने का पूरा ढंग, और कला व बुद्धि की कृतियाँ। मन की व्यक्तिगत आदत वाला अर्थ, जो "cultivated" होने के सबसे पास है, छूट जाता है।
+
+N: 63
+T: Indian English नाटक और नाटककार
+Q: सूची I का सूची II से मिलान कीजिए।
+[table]
+EXP: *A Touch of Brightness*, जो Bombay के red-light इलाक़े में घटित होता है, censors की मुश्किल में फँस गया था। Gurcharan Das का *Mira* संत-कवयित्री Mirabai के बारे में है।
+
+N: 64
+T: Indian English कवि और रचनाएँ
+Q: सूची I का सूची II से मिलान कीजिए।
+[table]
+EXP: *Speaking of Siva* (1973) कन्नड़ vachanas का Ramanujan का किया अनुवाद है। *Rough Passage* निर्वासन और वापसी पर Parthasarathy की लंबी कविता है, और *Missing Person* (1976) Jussawalla की किताब है।
+
+N: 65
+T: American उपन्यासकार और रचनाएँ
+Q: सूची I का सूची II से मिलान कीजिए।
+[table]
+EXP: Hemingway के *Across the River and into the Trees* (1950) का स्वागत ठंडा रहा, *The Old Man and the Sea* से दो साल पहले। Twain का *Pudd'nhead Wilson* (1894) दो शिशुओं की अदला-बदली पर टिका है, जो race की रेखा के आर-पार होती है।
+
+N: 66
+T: Swift की रचनाएँ, उद्धरणों से
+Q: सूची I के उद्धरणों का सूची II में दिए उनके शीर्षकों से मिलान कीजिए।
+[table]
+EXP: चारों Swift की रचनाएँ हैं। A में Gulliver Lilliput को निहार रहा है, "scheme" शब्द *Modest Proposal* की पहचान है, और D पद्य में है, इसलिए वह "City Shower" ही होगा। C की नक़ली चिकित्सा वाली भाषा *A Tale of a Tub* की है।
+
+N: 67
+T: Romantic गद्य लेखक और रचनाएँ
+Q: सूची I का सूची II से मिलान कीजिए।
+[table]
+EXP: Lamb की *Specimens* (1808) ने Elizabethan और Jacobean नाटककारों में रुचि फिर से जगाने में मदद की। Shakespeare के characters पर Hazlitt की किताब 1817 में आई, और *Gryll Grange* Peacock का अंतिम उपन्यास था।
+
+N: 68
+T: अठारहवीं सदी का गद्य
+Q: सूची I का सूची II से मिलान कीजिए।
+[table]
+EXP: Hume ने भी एक *History of England* लिखी थी, इसीलिए Smollett वाला शीर्षक यहाँ जाल है। Godwin की *Political Justice* (1793) ने युवा Romantics को गढ़ा।
+
+N: 69
+T: Milton के आधुनिक आलोचक
+Q: सूची I के आलोचकों का सूची II में दी गई Milton पर उनकी किताबों से मिलान कीजिए।
+[table]
+EXP: शीर्षक हर आलोचक के दृष्टिकोण से मेल खाते हैं: Hill Civil War के Marxist इतिहासकार थे, और Belsey poststructuralist और feminist। Tillyard की *Milton* (1930) एक पारंपरिक अध्ययन है।
+
+N: 70
+T: समकालीन कविता के आलोचक
+Q: सूची I का सूची II से मिलान कीजिए।
+[table]
+EXP: *The Harvest of the Sixties* Patricia Waugh ने लिखी, जो *Metafiction* के लिए भी जानी जाती हैं। यह एक जोड़ा और Kennedy की *New Relations*, उत्तर तक पहुँचने के लिए इतना ही काफ़ी है।
+
+N: 71
+T: Cultural criticism: ग्रंथ और लेखक
+Q: सूची I का सूची II से मिलान कीजिए।
+[table]
+EXP: *Culture and Environment* (1933) ने विद्यार्थियों को विज्ञापन और mass culture का प्रतिरोध करना सिखाया। Hoggart की *The Uses of Literacy* (1957) ने उसी mass culture को मज़दूर वर्ग के जीवन के भीतर से देखा।
+
+N: 72
+T: सिद्धांतकार और अवधारणाएँ
+Q: सूची I का सूची II से मिलान कीजिए।
+[table]
+EXP: Hegemony और interpellation में उलझना आसान है। Gramsci का आशय सहमति के ज़रिए शासन से है, और Althusser का आशय उस तरीक़े से जिसमें ideology लोगों को पुकारकर ("hails") subjects बना देती है।
+
+N: 73
+T: Indian English नाटक, क्रम
+Q: इन रचनाओं को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: key में Ezekiel और Currimbhoy के पुराने नाटक पहले हैं, और Dattani तथा Gieve Patel के बाद में। जाँच: आम तौर पर दी जाने वाली तारीख़ों के अनुसार Currimbhoy के *The Dumb Dancer* और *Goa* 1960 के दशक के हैं और *Marriage-Poem* (1969) से पहले आते हैं, और *Mister Behram* *Tara* से पहले आता है। यह क्रम किसी विकल्प में नहीं है।
+
+N: 74
+T: विश्व के नाटककार, जन्म का क्रम
+Q: इन लेखकों को उनकी जन्मतिथि के क्रम में लगाइए।
+[list]
+EXP: Molière का जन्म 1622 में, Goethe का 1749 में, Wilde का 1854 में, O'Neill का 1888 में और Brecht का 1898 में हुआ।
+
+N: 75
+T: Milton की रचनाओं का क्रम
+Q: John Milton की इन रचनाओं को कालक्रम में लगाइए।
+[list]
+EXP: Nativity Ode 1629 में लिखी गई, "On Shakespeare" 1630 में और "Lycidas" 1637 में। *Paradise Lost* 1667 में और *Paradise Regained* 1671 में आई।
+
+N: 76
+T: Hardy की कविताओं का क्रम
+Q: Thomas Hardy की इन कविताओं को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: "The Darkling Thrush" सदी बदलने (1900) की कविता है, "Channel Firing" 1914 के युद्ध से ठीक पहले और "In Time of 'The Breaking of Nations'" युद्ध के दौरान लिखी गई। "He Never Expected Much" उनके अंतिम वर्षों की कविता है।
+
+N: 77
+T: MacNeice की कविताओं का क्रम
+Q: Louis MacNeice की इन कविताओं को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: "Sunday Morning" और "Bagpipe Music" 1930 के दशक की हैं, और "Prayer Before Birth" Second World War की कविता है। "Star-Gazer" *The Burning Perch* (1963) से है, जो उनकी मृत्यु के ठीक बाद छपी।
+
+N: 78
+T: Ezekiel के संग्रहों का क्रम
+Q: Nissim Ezekiel के इन कविता-संग्रहों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: वर्ष ये हैं: 1952 (*A Time to Change*), 1953 (*Sixty Poems*), 1960 (*The Unfinished Man*), 1965 (*The Exact Name*) और 1982 (*Latter-Day Psalms*)।
+
+N: 79
+T: Victorian उपन्यास, क्रम
+Q: इन उपन्यासों को उनके प्रथम प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: *Jane Eyre* 1847 का है, *The Newcomes* 1853-55 का, *A Tale of Two Cities* 1859 का, *Middlemarch* 1871-72 का और *The Return of the Native* 1878 का।
+
+N: 80
+T: Hardy के उपन्यासों का क्रम
+Q: Thomas Hardy के इन उपन्यासों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: पहले तीन 1872, 1873 और 1874 में आए, *Tess* 1891 में और *Jude* 1895 में। *Jude* पर हुई नाराज़ प्रतिक्रिया ने Hardy को उपन्यास से कविता की ओर मोड़ने में भूमिका निभाई, इसलिए वह सबसे अंत में ही आएगा।
+
+N: 81
+T: Johnson की मंडली, जन्म का क्रम
+Q: इन लेखकों को उनके जन्म-वर्ष के क्रम में लगाइए।
+[list]
+EXP: Johnson का जन्म 1709 में, Burke का 1729 में, Gibbon का 1737 में, Boswell का 1740 में और Sheridan का 1751 में हुआ।
+
+N: 82
+T: अठारहवीं सदी का गद्य, क्रम
+Q: इन रचनाओं को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: Hume की *Treatise* (1739-40) *Enquiry* (1748) से पहले आती है, जो उसी को नए रूप में ढालती है। फिर 1762 में Rousseau, 1765 में Johnson और 1790 में Burke आते हैं।
+
+N: 83
+T: T. S. Eliot की आलोचना का क्रम
+Q: T. S. Eliot की इन रचनाओं को प्रथम प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: वर्ष हैं 1920, 1921, 1923, 1933 और 1948। "Tradition and the Individual Talent" (1919) इनसे भी पहले का है और *The Sacred Wood* में संकलित हुआ।
+
+N: 84
+T: युद्ध के बाद की आलोचना, रचनाओं का क्रम
+Q: इन रचनाओं को प्रथम प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: वर्ष हैं 1948 (Eliot), 1957 (Watt), 1976 (Williams), 1978 (Said) और 1981 (Jameson)।
+
+N: 85
+T: African American और postcolonial theory, क्रम
+Q: इन किताबों को प्रकाशन के क्रम में लगाइए।
+[list]
+EXP: Gates ने 1984 में *Black Literature and Literary Theory* का संपादन किया और 1988 में *The Signifying Monkey* लिखी। इन दोनों के बीच 1987 में Hazel Carby की *Reconstructing Womanhood* आई। Bhabha की *The Location of Culture* 1994 की है, और Gates तथा Cornel West की *The Future of the Race* 1996 की।
+
+N: 86
+T: Althusser और interpellation
+Q: इन दो कथनों पर विचार कीजिए।
+कथन I: Althusser के सिद्धांत में interpellation ऐसे काम करता है जैसे कोई "Hey, you!" कहकर पुकारे। यह क्रिया व्यक्तियों को ऐसे subjects में बदल देती है जो प्रभावी ideology को अपनी सहमति देते हैं।
+कथन II: Interpellation Derrida के deconstruction के विचार से बहुत मिलता-जुलता है।
+a) कथन I और कथन II दोनों सत्य हैं
+b) कथन I और कथन II दोनों असत्य हैं
+c) कथन I सत्य है पर कथन II असत्य है
+d) कथन I असत्य है पर कथन II सत्य है
+EXP: Althusser Ideological State Apparatuses पर अपने निबंध में interpellation को सड़क पर पुलिसवाले की पुकार से समझाते हैं। Deconstruction पढ़ने का एक ढंग है, जो दिखाता है कि कोई text अपने ही विरोधी जोड़ों (oppositions) को कैसे तोड़ देता है। यह बिल्कुल अलग बात है।
+
+N: 87
+T: Ellison का Invisible Man
+Q: इन दो कथनों पर विचार कीजिए।
+कथन I: 1952 में प्रकाशित *Invisible Man* American लेखक Ralph Ellison का उपन्यास है।
+कथन II: यह New York में एक युवा African American के अनुभवों के बारे में एक surreal और दमघोंटू (claustrophobic) उपन्यास है।
+a) कथन I और कथन II दोनों सत्य हैं
+b) कथन I और कथन II दोनों असत्य हैं
+c) कथन I सत्य है पर कथन II असत्य है
+d) कथन I असत्य है पर कथन II सत्य है
+EXP: इसका बेनाम narrator South से Harlem आता है और आख़िर में एक तहख़ाने में रहने लगता है, जिसमें एक हज़ार से ज़्यादा बल्ब जलते हैं। इसे H. G. Wells के *The Invisible Man* (1897) से मत उलझाइए।
+
+N: 88
+T: कविता पर Aristotle और Plato
+Q: इन दो कथनों पर विचार कीजिए।
+कथन I: Plato के विपरीत, Aristotle मानते हैं कि श्रेष्ठ कविता के लिए बड़े कौशल की ज़रूरत होती है, और वे अच्छी और बुरी कविता को स्पष्ट और व्यवस्थित aesthetic आधारों पर अलग करते हैं।
+कथन II: Aristotle Plato की यह बात मानते हैं कि कविता के लिए भावनाएँ महत्वपूर्ण हैं, पर भावनाओं पर Plato के अविश्वास को नहीं मानते।
+a) कथन I और कथन II दोनों सत्य हैं
+b) कथन I और कथन II दोनों असत्य हैं
+c) कथन I सत्य है पर कथन II असत्य है
+d) कथन I असत्य है पर कथन II सत्य है
+EXP: Plato की नज़र में कवि प्रेरणा के आवेश में अपने होश में नहीं रहता, और उन्हें डर है कि कविता वासनाओं को बढ़ाती है। Aristotle कविता को एक शिल्प (*techne*) मानते हैं और catharsis में भावना को एक स्वस्थ उपयोग देते हैं।
+
+N: 89
+T: Poststructuralism और structuralism
+Q: अभिकथन (A) और कारण (R) पर विचार कीजिए।
+अभिकथन (A): Structuralism के बिना poststructuralism की कल्पना नहीं की जा सकती।
+कारण (R): Poststructuralism structuralism के प्रबल humanist दृष्टिकोण को आगे बढ़ाता है और उसी की तरह मानता है कि भाषा ख़ुद को और दुनिया को समझने की कुंजी नहीं है।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों ग़लत हैं
+c) A सही है पर R ग़लत है
+d) A ग़लत है पर R सही है
+EXP: दोनों आंदोलन anti-humanist हैं, और दोनों मानते हैं कि भाषा ही ख़ुद को समझने की कुंजी है, इसलिए R सच का उल्टा कहता है। A सही है, क्योंकि poststructuralism Saussure के difference के विचार से शुरू होता है और उसे और आगे ले जाता है।
+
+N: 90
+T: Ellroy और crime fiction
+Q: अभिकथन (A) और कारण (R) पर विचार कीजिए।
+अभिकथन (A): James Ellroy ने crime fiction लिखने की शुरुआत *Brown's Requiem* (1981) से की।
+कारण (R): Ellroy की माँ की 1958 में हत्या हुई थी।
+a) A और R दोनों सही हैं, और R, A की सही व्याख्या है
+b) A और R दोनों सही हैं, पर हो सकता है कि R, A की सही व्याख्या न हो
+c) A सही है पर R सही नहीं है
+d) A सही नहीं है पर R सही है
+EXP: दोनों तथ्य सत्य हैं, और Ellroy ने अपनी माँ की अनसुलझी हत्या पर *My Dark Places* में लिखा। इस हत्या ने उनकी रुचियों को गढ़ा, पर यह ठीक-ठीक नहीं बताती कि बीस साल से ज़्यादा बाद उन्होंने उसी उपन्यास से शुरुआत क्यों की। इसलिए a लुभाने वाला ग़लत विकल्प है।
+
+N: 91
+T: Millay की Apostrophe to Man
+Q: अंतिम पंक्ति "Breed, crowd, encroach, expand, expunge yourself, die out" में कौन-सा figure of speech है?
+EXP: "Encroach, expand, expunge" में शुरुआती ध्वनि दोहराई जाती है, जो पंक्ति को नगाड़े की तरह आगे बढ़ाती है। Spoonerism में शब्दों की शुरुआती ध्वनियाँ आपस में बदल जाती हैं, और palindrome उल्टा पढ़ने पर भी वही रहता है।
+
+N: 92
+T: Millay की Apostrophe to Man
+Q: कविता में "detestable" का क्या अर्थ है?
+a) Ebullient (जोश से छलकता हुआ)
+b) Contemptible (घृणा या तिरस्कार के योग्य)
+c) Magnanimous (उदार हृदय वाला)
+d) Redoubtable (जिससे डर और सम्मान दोनों हों)
+EXP: Detest करना यानी घृणा और तिरस्कार करना, इसलिए "contemptible" सबसे पास है। "Redoubtable" जाल है: इसका अर्थ है भय और सम्मान के योग्य।
+
+N: 93
+T: Millay की Apostrophe to Man
+Q: कविता के बारे में कौन-सा कथन सत्य है?
+a) इसका सरोकार नस्ली भेदभाव को बेनक़ाब करने से है
+b) इसका सरोकार मनुष्य की उस प्रवृत्ति से है जिसमें वह युद्ध के बाद आने वाली तमाम तबाहियों के बावजूद युद्ध करता है
+c) यह युद्ध के पक्ष में है और राष्ट्र के लिए वीर बलिदान की मानवीय क्षमता की प्रशंसा करती है
+d) इसका समग्र स्वर सकारात्मक है
+EXP: बम गिराने वाले विमान, विस्फोटक और युवाओं के शव, सब युद्ध की ओर इशारा करते हैं। कड़वे आदेश ironic हैं, इसलिए उन्हें प्रशंसा नहीं माना जा सकता।
+
+N: 94
+T: Millay की Apostrophe to Man
+Q: "putrescent" का क्या अर्थ है?
+a) Decomposed (सड़ा हुआ)
+b) Essential (आवश्यक)
+c) Vitalistic (जीवन-शक्ति से जुड़ा)
+d) Efflorescent (खिलता हुआ)
+EXP: "Putrid" की तरह यह शब्द भी "सड़ना" अर्थ वाले Latin शब्द से आया है, और यहाँ शवों का वर्णन करता है। "Efflorescent" का अर्थ है खिलता हुआ, यानी लगभग उल्टा।
+
+N: 95
+T: Millay की Apostrophe to Man
+Q: पूरी कविता को देखते हुए इसका शीर्षक "Apostrophe to Man" कैसा है?
+a) उपयुक्त और प्रासंगिक
+b) ironic और satirical
+c) निजी और भावनात्मक
+d) Homo sapiens की स्तुति और ode
+EXP: Apostrophe किसी व्यक्ति या वस्तु को गंभीर ढंग से संबोधित करना है, अक्सर प्रशंसा में। यहाँ इस भव्य रूप में केवल तिरस्कार भरा है, और यही शीर्षक को ironic बनाता है।
+
+N: 96
+T: Everyday life studies
+Q: Passage में everyday life studies को "small" का विज्ञान क्यों कहा गया है?
+a) क्योंकि यह केवल अधिकारों से वंचित लोगों के जीवन से जुड़ा है
+b) क्योंकि इसकी पद्धति anthropological है, और इसलिए यह एक "small" विज्ञान है
+c) क्योंकि यह सामाजिक विज्ञानों को अपने ज्ञान के ढाँचे से बाहर रखता है
+d) क्योंकि यह उन घटनाओं से जुड़ा है जो हमारी साधारण प्रक्रियाओं और आदतों का हिस्सा हैं
+EXP: "Small" यह बताता है कि अध्ययन की चीज़ें कितनी छोटी हैं, यानी रोज़ की नन्ही क्रियाएँ। यह विज्ञान के आकार या महत्व की बात नहीं है। विकल्प a बहुत संकीर्ण है, क्योंकि रोज़मर्रा का जीवन सबका होता है।
+
+N: 97
+T: Everyday life studies
+Q: इनमें से किसका "interstice" के अर्थ से संबंध नहीं है?
+a) Monolithic (एक ही ठोस खंड जैसा)
+b) In-betweenness (बीच में होना)
+c) Ambivalence (दुविधा, दोहरा भाव)
+d) Slippage (फिसलन, खिसकना)
+EXP: Interstice चीज़ों के बीच की छोटी दरार या जगह है। "Monolithic" का अर्थ है ठोस और एक ही टुकड़े का, इसलिए वही अलग है।
+
+N: 98
+T: Everyday life studies
+Q: एक सिद्धांत के रूप में "Everyday life" किससे जुड़ा है?
+a) विशाल आकार की घटनाओं से
+b) ऐसी घटनाओं से जो मामूली हैं और साधारणपन में डूबी हैं
+c) ऐसी घटनाओं से जो इतिहास के grand narratives का हिस्सा हैं
+d) ऐसी घटनाओं से जो किसी समुदाय या राष्ट्र के जीवन में एक युग की पहचान बनती हैं
+EXP: Passage रोज़ की ऐसी क्रियाओं की बात करता है जो लिखित इतिहास में कोई निशान नहीं छोड़तीं। बाक़ी तीनों विकल्प बड़ी, सार्वजनिक घटनाओं का वर्णन करते हैं।
+
+N: 99
+T: de Certeau और everyday life
+Q: Passage के अनुसार, Michel de Certeau का everyday life का सिद्धांत प्रभावी व्यवस्था (dominant order) के ____ की जगह देता है।
+a) आगे झुक जाने (acquiescing in)
+b) प्रतिरोध (resisting)
+c) सिद्धांतीकरण (theorising)
+d) कल्पना (imagining)
+EXP: *The Practice of Everyday Life* में de Certeau कहते हैं कि साधारण लोग "tactics" के ज़रिए ताक़तवर संस्थाओं की "strategies" को मोड़ लेते हैं। "Acquiescing" का अर्थ है मान जाना या झुक जाना, यानी उल्टा।
+
+N: 100
+T: Everyday life studies
+Q: "quotidian" का क्या अर्थ है?
+a) एक असाधारण स्थिति
+b) उद्धृत करने लायक़ वाक्यांश
+c) रोज़मर्रा की क्रियाएँ
+d) सहस्राब्दी के बाद का युग
+EXP: यह शब्द Latin के *quotidie* से आया है, जिसका अर्थ है "हर दिन"। विकल्प b उनके लिए जाल है जो इसे "quote" से जोड़ देते हैं।
